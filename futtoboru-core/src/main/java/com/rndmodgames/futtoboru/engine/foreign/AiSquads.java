@@ -9,10 +9,13 @@ import com.rndmodgames.futtoboru.data.AiSquad;
 import com.rndmodgames.futtoboru.data.AiSquadMan;
 import com.rndmodgames.futtoboru.data.Position;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
+import com.rndmodgames.futtoboru.engine.regen.Regens;
+import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.data.DataRecord;
 import com.rndmodgames.futtoboru.system.data.GameData;
 import com.rndmodgames.futtoboru.system.generators.NameGenerator;
+import com.rndmodgames.futtoboru.system.generators.NamePool;
 
 /**
  * W65-10 (WORLD_1965 §5.2 "L1 AI club"; LEAGUE_DETAIL §3.4 / LD-07 "Scores to Squads"): the squad of an AI-only club
@@ -49,13 +52,32 @@ public final class AiSquads {
     /** placeholder (D30): a generated man's age on 1 January of the season's first year, [AGE_MIN, AGE_MAX] */
     public static final int AGE_MIN = 18;
     public static final int AGE_MAX = 33;
+    /** RG-1b: the birth decade of a generated man's names is taken from this age (the middle of the range) */
+    static final int MID_AGE = (AGE_MIN + AGE_MAX) / 2;
 
     /** A sourced man the squad is built around; {@code position} and {@code r} may be null (slotted / drawn). */
     public record Star(String personId, String firstName, String lastName, String born, Position position, Double r) {
     }
 
-    /** The name lists generated men are drawn from (the club's country, names.json). */
-    public record Names(List<String> first, List<String> last) {
+    /**
+     * The names generated men are drawn from: RG-1b the club country's pool ({@code core/names/<country>.json}, by
+     * birth decade, barred names re-drawn) when {@code pool} is set, else the flat lists (names.json, tests).
+     */
+    public record Names(List<String> first, List<String> last, NamePool pool) {
+
+        public Names(List<String> first, List<String> last) {
+            this(first, last, null);
+        }
+
+        /** @return the pool's names (empty lists stand in for the flat ones) */
+        public static Names of(NamePool pool) {
+            return new Names(java.util.Collections.emptyList(), java.util.Collections.emptyList(), pool);
+        }
+
+        /** @return {first, last} for a man born in {@code birthYear}; two numbers from {@code rng} either way */
+        public String[] draw(int birthYear, RandomSource rng) {
+            return pool != null ? pool.draw(birthYear, rng) : NameGenerator.generateName(first, last, rng);
+        }
     }
 
     private AiSquads() {
@@ -93,9 +115,17 @@ public final class AiSquads {
         if (saved != null) {
             return saved;
         }
-        AiSquad made = generate(root, league, season, clubId, stars, names);
+        Regens.Door door = Regens.Door.of(game); // RG-6: the generated men may be regens
+        AiSquad made = generate(root, league, season, clubId, stars, names, door,
+                door == null ? null : countryOf(clubId));
         game.getAiSquads().add(made);
         return made;
+    }
+
+    /** @return the data id of the club's country, or null when the club or its country is not known */
+    static String countryOf(String clubId) {
+        com.rndmodgames.futtoboru.data.Club club = DatabaseLoader.getInstance().getClubByDataId(clubId);
+        return club == null || club.getCountry() == null ? null : club.getCountry().getDataId();
     }
 
     /**
@@ -126,6 +156,19 @@ public final class AiSquads {
      */
     public static AiSquad generate(RandomSource root, String league, String season, String clubId, List<Star> stars,
             Names names) {
+        return generate(root, league, season, clubId, stars, names, null, null);
+    }
+
+    /**
+     * As {@link #generate(RandomSource, String, String, String, List, Names)}; RG-6 (D75, REGENS.md §4): with a regen
+     * door, a generated man young enough (18-19) may be a regen of a profile of the club's {@code country}, one of his
+     * slot's position likelier (§4.2): his age the regen's, his name never the template's, his {@code regenOf} and
+     * ceiling kept on the squad (his body takes the shape when his club is raised, {@link DetailMaterialiser}), the
+     * template labelled for the cooldown. Every regen draw is on the slot's own {@code "regen-slot:<n>"} fork, so a man
+     * who is not one, and every man after him, is drawn exactly as before.
+     */
+    public static AiSquad generate(RandomSource root, String league, String season, String clubId, List<Star> stars,
+            Names names, Regens.Door door, String country) {
         RandomSource rng = root.fork(forkName(league, season)).fork("club:" + clubId);
         int year = Integer.parseInt(season.substring(0, 4));
         AiSquad squad = new AiSquad(clubId, league, season);
@@ -139,14 +182,31 @@ public final class AiSquads {
             double r = s.r() != null ? s.r() : STAR_LOW + STAR_SPAN * rng.nextDouble();
             squad.getMen().add(new AiSquadMan(s.personId(), s.firstName(), s.lastName(), s.born(), pos, clamp(r), false));
         }
+        int slot = 0;
         for (Position pos : open) {
-            String[] name = NameGenerator.generateName(names.first(), names.last(), rng);
+            String[] name = names.draw(year - MID_AGE, rng); // RG-1b: drawn before his age, so by the middle age
             int age = AGE_MIN + rng.nextInt(AGE_MAX - AGE_MIN + 1);
             int month = 1 + rng.nextInt(12);
             int day = 1 + rng.nextInt(28);
-            String born = java.time.LocalDate.of(year - age, month, day).toString();
             double r = clamp(LEVEL + SPREAD * rng.nextGaussian());
-            squad.getMen().add(new AiSquadMan(null, name[0], name[1], born, pos, r, true));
+            Regens.Pick regen = door == null || country == null ? null
+                    : door.roll(country, null, p -> pos.name().equals(p), year, AGE_MIN, AGE_MAX,
+                            rng.fork("regen-slot:" + slot));
+            slot++;
+            if (regen != null) {
+                age = regen.age();
+                for (int i = 0; i < Regens.NAME_REDRAWS && Regens.sameName(name[0], name[1], regen.template()); i++) {
+                    name = names.draw(year - age, regen.fork().fork("name:" + i));
+                }
+            }
+            String born = java.time.LocalDate.of(year - age, month, day).toString();
+            AiSquadMan man = new AiSquadMan(null, name[0], name[1], born, pos, r, true);
+            if (regen != null) {
+                man.setCeiling(Regens.ceiling(r, regen.template(), year, regen.fork()));
+                man.setRegenOf(regen.template().getId());
+                regen.template().setLastRegenSeason(year);
+            }
+            squad.getMen().add(man);
         }
         return squad;
     }

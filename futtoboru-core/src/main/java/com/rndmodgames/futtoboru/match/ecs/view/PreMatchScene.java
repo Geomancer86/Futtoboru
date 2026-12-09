@@ -113,6 +113,18 @@ public final class PreMatchScene {
         };
     }
 
+    /** VIEW-ADVERTS-2: where the walk-out comes through for a ground's stands (x, y): its pavilion door, else the stock spot. */
+    static double[] entryFor(GroundStands.Layout stands, PitchGeometry pitch) {
+        if (stands != null) {
+            for (GroundStands.Section s : stands.sections()) {
+                if (s.kind == GroundStands.Kind.PAVILION && !s.open()) {
+                    return pavilionDoor(s, pitch);
+                }
+            }
+        }
+        return new double[] { PAVILION_X * pitch.halfLength(), pitch.halfWidth() + ENTRY_BEYOND_M };
+    }
+
     /** Where the officials come out (x, y): the pavilion door. */
     public double[] entry() {
         return door != null ? door.clone()

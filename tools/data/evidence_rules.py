@@ -36,7 +36,7 @@ def club_games(data_dir: Path) -> dict:
 def load_rows(staging: Path) -> list:
     """[(file name, row)] of every evidence row that has count fields."""
     out = []
-    for p in sorted((Path(staging) / "proposed").glob("evidence_R-*.json")):
+    for p in sorted((Path(staging) / "proposed").glob("evidence_R*.json")):  # R-* and RP-* (H-02a)
         try:
             data = json.loads(p.read_text(encoding="utf-8"))
         except (OSError, ValueError):
@@ -90,3 +90,36 @@ def check(staging: Path, data_dir: Path | None = None) -> tuple[list, list]:
     staging = Path(staging)
     data_dir = Path(data_dir) if data_dir else staging.parent
     return check_rows(load_rows(staging), club_games(data_dir))
+
+
+# ---- H-02a (FUT-05 G3 "the famous are famous"): the rating weights of ratings_from_evidence.py, kept here once --------
+# Every number below is a PLACEHOLDER (D30), set by eye on the 1965 lists, unresearched. How they combine:
+#   form  Q = availability x output factor x club factor, on an ABSOLUTE 0-1 scale. Before H-02a the score was a percentile
+#           inside the man's line, so the best man of a thin pool was 1.0 by rank alone (a stopper with 39 apps and 2 goals
+#           topped a small half-back pool and outranked Charlton and Best), and caps were a percentile among the few capped
+#           men, so 26 caps (Moore) scored low beside 56 (Charlton).
+#           availability = (League apps + CUP_APP_WEIGHT x cup apps) / the club's games, full at REGULAR_SHARE (a regular is
+#           a regular: 39 apps is not better than 33). Output, position-aware: a forward's goals per League game, as a
+#           percentile among the season's forwards, moves him up to FORWARD_OUTPUT x 0.5 either side of the median; every
+#           other line counts as a median scorer (a half-back's goals say nothing), so a regular half equals a regular
+#           forward of average output and caps and honours decide between them. Club factor: CLUB_FLOOR + (1 - CLUB_FLOOR)
+#           x the club's strength percentile (proposed/club_strength_<season>.json, world scale) where the season has one,
+#           else 1 (a regular at Liverpool is not a regular at Huddersfield).
+#   base  = c x Q + (1 - c) x club prior (c = confidence from the counted apps). A man known only by caps and honours (no
+#           counted club row) is taken as a median regular of his club (club factor x (1 - FORWARD_OUTPUT / 2)) where the
+#           club's strength is known, else the club prior; with no caps and no honours he gets no proposal at all.
+#   fame  F = 1 - (1 - caps term)(1 - honours term), absolute: caps term = ln(1 + caps) / ln(1 + CAPS_FULL), capped at 1
+#           (a defender's caps and a forward's count the same: 6 caps about half, 30 full); honours term = the sum of
+#           HONOUR_WEIGHT, capped at 1. Unknown caps or honours give no fame (never a penalty, never a null read as 0).
+#   R     = FORM_CEILING x base + (1 - FORM_CEILING x base) x FAME_LIFT x F: club counts alone stop at FORM_CEILING (a
+#           tier-4/5 regular); only sourced caps and honours lift a man to the top of his country.
+REGULAR_SHARE = 0.70
+CUP_APP_WEIGHT = 0.5
+FORWARD_OUTPUT = 0.40
+CLUB_FLOOR = 0.50
+CAPS_FULL = 30
+HONOUR_WEIGHT = {"world-cup": 0.6, "international-trophy": 0.35, "champion": 0.35, "cup-winner": 0.35,
+                 "cup-finalist": 0.15, "trial": 0.15, "top-scorer": 0.25}
+FORM_CEILING = 0.80
+FAME_LIFT = 0.80
+FAME_ONLY_CONFIDENCE = 0.5  # confidence (so the stars spread) of a man known only by caps and honours

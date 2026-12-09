@@ -87,6 +87,9 @@ public final class FamousFriendlies {
         return false;
     }
 
+    /** FIX-REG-GAP: the tag of the one-off record of a famous side's guarantee (what a refund strikes) */
+    public static final String TAG_GUARANTEE = "FAMOUS_GUARANTEE";
+
     /**
      * Pays the guarantee and fixes the friendly at the club's ground (accepted; both clubs' lists).
      *
@@ -118,6 +121,7 @@ public final class FamousFriendlies {
         plan.opponent().getScheduledMatches().add(match);
         ClubExpenses e = new ClubExpenses(club.getId(), now, now, Shortlists.ONE_OFF);
         e.setOtherExpenses(cost);
+        e.setTag(TAG_GUARANTEE); // FIX-REG-GAP: a refund strikes this record, never another of the same day and sum
         e.calculateTotal();
         club.addExpense(e);
         club.setClubBalance(balance.subtract(cost));
@@ -138,10 +142,21 @@ public final class FamousFriendlies {
         BigDecimal pounds = Shortlists.pounds(match.getGuaranteePence());
         BigDecimal cost = com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(host, pounds); // ECO-06: as it was booked
         match.setGuaranteePence(null);
-        boolean struck = host.getExpensesHistory() != null && host.getExpensesHistory().removeIf(e ->
-                Shortlists.ONE_OFF.equals(e.getPeriodType()) && match.getProposeDateTime() != null
+        // FIX-REG-GAP (D31): only the guarantee's own record (tagged when it was paid), one record at most. An untagged
+        // record of the same day and sum (a week away booked that morning) is not the guarantee: an old save's
+        // untagged guarantee is handed back as income instead, so no other payment ever leaves the books
+        boolean struck = false;
+        if (host.getExpensesHistory() != null && match.getProposeDateTime() != null) {
+            for (java.util.Iterator<ClubExpenses> it = host.getExpensesHistory().iterator(); it.hasNext() && !struck;) {
+                ClubExpenses e = it.next();
+                if (e != null && TAG_GUARANTEE.equals(e.getTag()) && Shortlists.ONE_OFF.equals(e.getPeriodType())
                         && match.getProposeDateTime().equals(e.getPeriodStart()) && e.getOtherExpenses() != null
-                        && e.getOtherExpenses().compareTo(cost) == 0 && e.getTag() == null);
+                        && e.getOtherExpenses().compareTo(cost) == 0) {
+                    it.remove();
+                    struck = true;
+                }
+            }
+        }
         if (struck) {
             BigDecimal balance = host.getClubBalance() != null ? host.getClubBalance() : BigDecimal.ZERO;
             host.setClubBalance(balance.add(cost));

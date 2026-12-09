@@ -207,7 +207,8 @@ public final class KitColours {
         int homeMain = homePlain ? NO_KIT_WHITE : main(shirt(homeKit));
         int homeTone = homePlain ? NO_KIT_WHITE : tone(homeKit);
         String home = homeKit.club();
-        homeSeason = homeKit.season();
+        // a plain kit is drawn on the template sheet but belongs to the match's season, not the template's (1888-89)
+        homeSeason = homePlain && season != null ? season : homeKit.season();
 
         String awaySeason = index.kitSeason(season, awayClub);
         if (awaySeason == null) {
@@ -216,7 +217,7 @@ public final class KitColours {
             }
             int plain = plainShirt(homeTone);
             return new Resolution(home, template.club(), Change.NEUTRAL, homeMain, plain, plain, homeSeason,
-                    template.season(), homePlain, true);
+                    season != null ? season : template.season(), homePlain, true);
         }
         SpriteIndex.Sheet awayKit = index.kit(awaySeason, awayClub, 1);
         if (!clash(homeTone, tone(awayKit))) {

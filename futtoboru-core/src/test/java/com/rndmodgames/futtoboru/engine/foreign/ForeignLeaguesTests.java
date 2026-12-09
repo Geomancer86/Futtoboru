@@ -64,18 +64,21 @@ class ForeignLeaguesTests {
         Season real = ForeignLeagues.season(SEED, 1966);
         Season a = ForeignLeagues.season(SEED, 1967);
         assertTrue(a.generated());
-        // C2-18d: the 1966 link of argentina-afa takes the Primera B champions up (nobody goes down)
+        // C2-18d, ER66-06c: the 1966 link of argentina-afa takes Primera B's first two up (Union and Deportivo Espanol
+        // went up; the game's table order picks the second: placeholder), nobody goes down
         assertEquals(real.clubs(), a.clubs().subList(0, real.clubs().size()));
-        assertEquals(List.of("club-atletico-union-santa-fe"), a.clubs().subList(real.clubs().size(), a.clubs().size()));
+        assertEquals(List.of("club-atletico-union-santa-fe", "argentino-de-quilmes"),
+                a.clubs().subList(real.clubs().size(), a.clubs().size()));
         int n = a.clubs().size();
         assertEquals(n * (n - 1), a.results().size());
         Set<String> pairs = new HashSet<>();
         for (Result r : a.results()) {
             assertTrue(pairs.add(r.home() + ">" + r.away()), "each ordered pair once");
-            assertEquals(DayOfWeek.SUNDAY, r.date().getDayOfWeek());
-            assertTrue(r.date().getYear() >= 1967, "a long season may run into the next year");
+            // ER66-06: the 1967 Metropolitano plays twice a week (Sunday, Wednesday) from March, inside the year
+            assertTrue(r.date().getDayOfWeek() == DayOfWeek.SUNDAY || r.date().getDayOfWeek() == DayOfWeek.WEDNESDAY);
+            assertEquals(1967, r.date().getYear(), "the Metropolitano ends before the Nacional");
         }
-        assertFalse(a.opening().isBefore(LocalDate.of(1967, 4, 1)));
+        assertEquals(LocalDate.of(1967, 3, 5), a.opening());
         // same seed, same season; another seed, another one
         assertEquals(a.results(), ForeignLeagues.season(SEED, 1967).results());
         boolean differs = false;
@@ -85,7 +88,10 @@ class ForeignLeaguesTests {
         assertTrue(differs);
         // it keeps going
         assertTrue(ForeignLeagues.season(SEED, 1968).generated());
-        assertEquals(a.clubs(), ForeignLeagues.season(SEED, 1968).clubs());
+        // ER66-06c: after 1967 two go down and two come up (the printed counts): 22 again, 20 of them stay
+        List<String> y68 = ForeignLeagues.season(SEED, 1968).clubs();
+        assertEquals(a.clubs().size(), y68.size());
+        assertEquals(a.clubs().size() - 2, a.clubs().stream().filter(y68::contains).count());
         assertNotNull(ForeignLeagues.season(SEED, 1968).champion());
     }
 
@@ -155,5 +161,19 @@ class ForeignLeaguesTests {
         LocalDate day = first.date();
         assertTrue(ForeignLeagues.between(SEED, day, day.plusDays(7)).contains(first), "its own Monday opens the week");
         assertFalse(ForeignLeagues.between(SEED, day.minusDays(7), day).contains(first), "not in the paper of that Monday");
+    }
+
+    @Test
+    void theDigestNacionalReadsTheQualificationRows() {
+        // ARG67-06: 12 of the Metropolitano (6 of each of 2 zones) + the 4 interior clubs the 1967 row names, by data id
+        Season metro = ForeignLeagues.season(SEED, 1967);
+        Season nac = ForeignLeagues.editions("argentine-primera-division", SEED, 1967).get(1).season();
+        assertEquals(16, nac.clubs().size());
+        List<String> interior = List.of("club-atletico-central-cordoba-santiago-del-estero", "chaco-for-ever",
+                "san-lorenzo-mar-del-plata-1965", "club-atletico-san-martin-mendoza");
+        assertTrue(nac.clubs().containsAll(interior));
+        assertEquals(12, nac.clubs().stream().filter(metro.clubs()::contains).count());
+        assertEquals(nac.results(), ForeignLeagues.editions("argentine-primera-division", SEED, 1967).get(1).season().results());
+        assertEquals(16 * 15 / 2, nac.results().size());
     }
 }

@@ -75,6 +75,13 @@ public final class UnrestRequests {
     /** Share of AI secretaries that simply refuse (placeholder). */
     static final double AI_REFUSE = 0.2;
 
+    /** FIX-REQUESTS-FLOOD: most letters a club's men may raise in {@link #CAP_DAYS} days, all kinds together (placeholder, D30). */
+    static final int CAP_PER_MONTH = 2;
+    /** The window of that cap, in days (placeholder). */
+    static final int CAP_DAYS = 30;
+    /** A man signed this recently never asks (placeholder). */
+    static final int NEW_SIGNING_DAYS = 56;
+
     private UnrestRequests() {
     }
 
@@ -109,6 +116,7 @@ public final class UnrestRequests {
         }
         for (Club club : ContractManager.uniqueClubs(game)) {
             weekly(game, club, today, root, messages);
+            TransferRequests.weekly(game, club, today, root, messages); // GP-02: the man who asks to be sold
         }
     }
 
@@ -131,7 +139,8 @@ public final class UnrestRequests {
                 p.setLowSince(today);
                 continue;
             }
-            if (made != null || ChronoUnit.DAYS.between(p.getLowSince(), today) < LOW_DAYS || !mayWrite(game, club, p, today)) {
+            if (made != null || ChronoUnit.DAYS.between(p.getLowSince(), today) < LOW_DAYS || !mayWrite(game, club, p, today)
+                    || causeOf(game, club, p, today) == null) {
                 continue;
             }
             RandomSource r = root.fork("unrest:" + club.getId() + ":" + p.getId() + ":" + today.toLocalDate());
@@ -144,9 +153,48 @@ public final class UnrestRequests {
         return made;
     }
 
-    private static boolean mayWrite(SaveGame game, Club club, Player p, LocalDateTime today) {
+    /** FIX-REQUESTS-FLOOD: his real cause (wage, left out, broken promise, results), or null: low spirits alone are no cause. */
+    static String causeOf(SaveGame game, Club club, Player p, LocalDateTime today) {
+        String why = reasonOf(game, club, p, today);
+        return GENERAL.equals(why) ? null : why;
+    }
+
+    /** A man picked for the club's last match, or signed lately, never asks. */
+    static boolean settledOrPicked(Club club, Player p, LocalDateTime today) {
+        var c = club.getContractForPlayer(p.getId());
+        if (c != null && c.getStartDate() != null && ChronoUnit.DAYS.between(c.getStartDate(), today) < NEW_SIGNING_DAYS) {
+            return true;
+        }
+        Match last = null;
+        if (club.getPlayedMatches() != null) {
+            for (Match m : club.getPlayedMatches()) {
+                if (m != null && m.getMatchDateTime() != null && !m.getMatchDateTime().isAfter(today)
+                        && (last == null || m.getMatchDateTime().isAfter(last.getMatchDateTime()))) {
+                    last = m;
+                }
+            }
+        }
+        if (last == null) {
+            return false;
+        }
+        boolean home = club.getId() != null && club.getId().equals(last.getHomeClubId());
+        TeamSheet sheet = home ? last.getHomeSheet() : last.getAwaySheet();
+        return sheet != null && sheet.slotOf(p.getId()) >= 0;
+    }
+
+    static boolean mayWrite(SaveGame game, Club club, Player p, LocalDateTime today) {
         if (p.getAwayUntil() != null || club.getPlayers().size() <= MidSeasonRelease.MIN_MEN
-                || club.getContractForPlayer(p.getId()) == null) {
+                || club.getContractForPlayer(p.getId()) == null || settledOrPicked(club, p, today)) {
+            return false;
+        }
+        int lately = 0;
+        for (UnrestRequest q : game.getUnrestRequests()) {
+            if (club.getId().equals(q.getClubId()) && q.getRaisedOn() != null
+                    && ChronoUnit.DAYS.between(q.getRaisedOn(), today) < CAP_DAYS && !q.getRaisedOn().isAfter(today)) {
+                lately++;
+            }
+        }
+        if (lately >= CAP_PER_MONTH) {
             return false;
         }
         for (UnrestRequest q : game.getUnrestRequests()) {
@@ -165,12 +213,18 @@ public final class UnrestRequests {
      */
     public static UnrestRequest raise(SaveGame game, Club club, Player p, String kind, LocalDateTime today,
             RandomSource root, MessageManager messages) {
+        return raise(game, club, p, kind, null, today, root, messages);
+    }
+
+    /** As {@link #raise} with his reason given (null: worked out from his spirits' movers). */
+    static UnrestRequest raise(SaveGame game, Club club, Player p, String kind, String reason, LocalDateTime today,
+            RandomSource root, MessageManager messages) {
         UnrestRequest r = new UnrestRequest();
         r.setId(nextId(game));
         r.setClubId(club.getId());
         r.setPlayerId(p.getId());
         r.setKind(kind);
-        r.setReason(reasonOf(game, club, p, today));
+        r.setReason(reason != null ? reason : reasonOf(game, club, p, today));
         r.setRaisedOn(today);
         game.getUnrestRequests().add(r);
         if (TeamSheets.isManaged(club, game)) {
@@ -277,6 +331,9 @@ public final class UnrestRequests {
         if (p == null || club == null) {
             return Answer.VOID;
         }
+        if (UnrestRequest.TRANSFER.equals(r.getKind())) {
+            return TransferRequests.advise(game, club, p); // GP-02: one rule
+        }
         if (refuse < AI_REFUSE) {
             return Answer.REFUSE;
         }
@@ -325,6 +382,9 @@ public final class UnrestRequests {
             return null;
         }
         boolean human = TeamSheets.isManaged(club, game);
+        if (UnrestRequest.TRANSFER.equals(r.getKind())) {
+            return TransferRequests.answer(game, r, club, p, a, today, human); // GP-02: list him or refuse
+        }
         String failed = null;
         switch (a) {
             case RELEASE -> failed = MidSeasonRelease.whyNot(club, p) != null ? MidSeasonRelease.whyNot(club, p)
@@ -412,6 +472,7 @@ public final class UnrestRequests {
             case WAGE -> "unrest_reason_wage";
             case LEFT_OUT -> "unrest_reason_left_out";
             case BROKEN_PROMISE -> "unrest_reason_broken_promise";
+            case TransferRequests.BIGGER_CLUB -> "gp02_reason_bigger_club";
             case RESULTS -> "unrest_reason_results";
             default -> "unrest_reason_general";
         });
@@ -426,7 +487,10 @@ public final class UnrestRequests {
         m.setMessageType(MSG_REQUEST);
         m.setPriority(MessagePriority.NORMAL);
         String reason = reasonText(r.getReason());
-        if (UnrestRequest.HOME.equals(r.getKind())) {
+        if (UnrestRequest.TRANSFER.equals(r.getKind())) {
+            m.setTitle(LanguageModLoader.format("gp02_title", name));
+            m.setPlainTextMessage(LanguageModLoader.format("gp02_text", name, reason));
+        } else if (UnrestRequest.HOME.equals(r.getKind())) {
             m.setTitle(LanguageModLoader.format("unrest_title_home", name));
             m.setPlainTextMessage(LanguageModLoader.format("unrest_text_home", name, reason));
         } else {

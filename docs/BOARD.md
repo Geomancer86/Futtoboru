@@ -9,15 +9,10 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| PACK-96 / PACK-97 / C2-18c / C2-18d / W65-13 (research PM lanes) | WORKSTATION | `ws/PACK-96`, `ws/PACK-97`, `ws/C2-18c`, `ws/C2-18d`, `ws/W65-13` | 2026-12-06 |
-| ARG-PLAY-5: Argentina New Game card line, Buenos Aires press + officials, sourced 1885-1900 gold premium (R-ARG-GOLD) replaces the placeholder | WORKSTATION | `ws/ARG-PLAY-5` | 2026-12-06 |
-| PACK-94: season-1894-95 pack at L1 from staged RES-PACK-A (referee era event, Southern League AI-run, Test matches); lane from the research PM's freed slot | WORKSTATION | `ws/PACK-94` | 2026-12-06 |
-| SEASON-2.5 plan (WS PM, 5 Dec): fixes-only patch `v0.6.2` on 15 Dec, then Season 3 pack 1890-91; proposal in futtoboru-private `season-2-5/ROADMAP_PROPOSAL.md` (recommended options taken) | WORKSTATION | (PM, docs) | 2026-12-05 |
+| ENG-AI65 + TAC66-DSN + TAC66-01 + SUCC-04..18 | WS | 2026-12-08 | FUT-05 F12 AI 1965 shapes on ECS (works, test only); modern tactics design + fullBacks ECS bug (D31); D83 succession build cards |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
-| FIX-SCOTREG (D31): ScottishSeasonBotTest red on develop: 1 Sep 1890 Alloa Athletic 9 / Montrose 10 registered men (likely SCOT-PLAY-2's amateur approach rate stripping small Scots). **WS note 6 Dec (research PM, from PACK-91b):** the same test also fails on clean develop with a double registration: player 1003383 registered with club 29 and club 800014 in 1889 (theScottishLeaguePlaysItsFirstSeasonAndEnglandIsUnchanged) | BOOK3PRO | `b3/FIX-SCOTREG` | 2026-12-06 |
-| NAT-01 (B3 next 1; NATIONAL_SIDES §6-7): internationals/*.json (four files) + loader + schema test; home_championship.json still read | BOOK3PRO | `b3/NAT-01` | 2026-12-06 |
-| 1965 start track (D76, plan `docs/design/START_1965.md`; WS 1965 PM session): START65-01..06, TAC65-01..05/08/09, ARG65-01..04, CONT-01/04/05, RG-1a/1b in flight, then the rest of START65/TAC65/ARG65 + RG-2/3a/3b. B3 takes none of these cards (claims recorded late by WS PM, 6 Dec) | WORKSTATION | `ws/START65-*`, `ws/TAC65-*`, `ws/ARG65-*`, `ws/CONT-0*`, `ws/RG-1*` | 2026-12-06 |
-| POL-01 (bug, B3 next v2 #1): friendlies get their own laws (era default, home club's country) in EraRules reads, instant + ECS, so the League substitute rule stops reaching them | BOOK3PRO | `b3/POL-01` | 2026-12-06 |
+| TS-02a/b (B3 next v2; 5.4b): a - August First XI v Reserves trial match, up to 4 trialists, AI too (Opus); b - 1889+ gate (~£19, placeholder) + paper line per trialist | BOOK3PRO | `b3/TS-02a` | 2026-12-07 |
+| FIX-ALLIANCE-AM (D31: amateur old-boys/university/gentlemen clubs - Old Brightonians, Oxford University, Corinthians - elected into the 1889 Football Alliance in the parity career) | BOOK3PRO | `b3/FIX-ALLIANCE-AM` | 2026-12-08 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
 **Producer 6 Dec: B3 runs a polish round like the Season 2.5 patch (fixes, QoL, features, UI/UX) and fleshes out the ECS
@@ -28,22 +23,26 @@ MGR-12, C2-15 were already merged by WS (`b3/ECO-16` duplicates `ws/ECO-16`: dro
 screen card adds a headless layout test (D46). B3 cuts more POL/VIEW/ENG cards from what it finds and adds them here.
 | # | Card | Goal | Model | Needs / source |
 |---|---|---|---|---|
-| 2 | POL-02 (bug) | `GroundRent` / `StartingTerms` estimates read the 1888 subscriptions in economy.json in every era: read the dated economy rows | Sonnet | review §4; ECO-15 note |
-| 3 | POL-03 (bug) | news letters share the game id counter with matches (PARITY-IDS): own counter, old saves load, goldens re-pinned once | Opus (save) | review §5 |
-| 4 | POL-04 (bug) | `dfb-1950` body becomes `germany` after 1990 (dated successor via aliases), no 1965 change | Sonnet | review §7 |
-| 5 | POL-05 (QoL) | transfer deadline and windows on the calendar strip and Fixtures (Candidates only today), with a why line | Sonnet | review §3; TRF-06 |
-| 6 | POL-06 (QoL) | "Laws of this season" page (Club/Info menu, any era): rules in force from `EraRules`/`PostwarRules` in words, mid-season changes dated; START65-13's letter links to it later | Sonnet | review §1 |
-| 7 | POL-07 (UI) | money: converted sum inline (ours, theirs in small type) where hover is the only way today: market, offers, books | Sonnet | review §3-4 |
-| 8 | POL-08 (QoL) | Abroad list: "will not sell" up front (word + why) and a "willing only" filter, so the list stops being refusals | Sonnet | review §3; TRF-11 |
-| 9 | POL-09 (QoL) | pools/TV distribution forecast line on Finances before season end (last year's figure, `placeholder`) | Sonnet | review §4; ECO-12/13 |
-| 10 | POL-10 (UI) | staff overview screen for a multi-post club: posts, holders, effects in words + stars, vacancies | Sonnet | review §8; MGR posts |
-| 11 | POL-11 (UI) | two-leg ties: aggregate in preview, result and cup page; penalties lot / extra time shown as such | Sonnet | review §5; C2 sections |
-| 12 | VIEW-NIGHT | floodlit evening matches in the viewer: pylons from the ground's floodlight flag (1956+), light pools, night sky; dusk grade by clock and date (E-21i rest) | Sonnet | MATCH_VIEWER_PLAN E-21i; ECO-14 |
-| 13 | VIEW-65 | the 1950s-60s look by date: white ball (era rule), shirt numbers, kits and terraces by era; screenshot scenes re-pinned (E-21l) | Sonnet | MATCH_ERA_ATMOSPHERE; ER65 |
-| 14 | ENG-PITCH65 | ECS pitch and nets read the scoped laws for every competition (ER65-01b covered League/FA Cup/Scottish only) | Sonnet | review §1 |
-| 15 | TS-01 | trial day offers drills or a practice game (our men + trialist, small sides); AI picks by position | Sonnet | RECRUITMENT_AND_TRIALS §5.4b |
-| 16 | TS-02a/b | a: August First XI v Reserves trial match, up to 4 trialists, AI too (Opus); b: 1889+ gate (~£19, placeholder) + paper line per trialist (Sonnet) | Opus/Sonnet | TS-01; §5.4b |
-| 17 | TS-03 | trial scenes on the ground's own pitch, weather and turf; hired field plain | Sonnet | PITCH-01b; §5.4b |
+
+## B3 research: Argentina 1965 and after (producer 2026-12-09)
+Producer: BOOK3PRO helps the research track as much as it can, on **Argentina 1965-66 and the seasons after**, beside its 3 code lanes.
+How: each batch runs the lane brief of `docs/data/staging/PLAN.md` unchanged, on branch `b3/R-<id>`, writing ONLY in `docs/data/staging/incoming/<id>/`.
+The B3 PM copies the finished branch's `incoming/<id>/` folder onto `research` as one commit (`git checkout origin/b3/R-<id> -- docs/data/staging/incoming/<id>`; never a branch merge: lanes branch from develop), no fold; the WS research PM folds it and records it in PLAN.md, which stays WS's file.
+WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B3 any Argentina batch you would rather it took (log line).
+
+| Id | Batch | Status | Branch |
+|---|---|---|---|
+| RB3-ARG66SQ | Primera 1966 (20 clubs) squads and men: line-ups and squad lists (RSSSF, es Wikipedia season and club pages, national-football-teams club pages), ids reused, births via Wikidata | merged (research 39f3ce865) | AFA 1966 chronicle PDF: 20 clubs, 536 line-up entries, 237 new men (217 on 1865), 299 reused; needs develop's ARG65-LINEUP-DATA men on research before the fold; 68 unsure pairs in RESEARCH.md |
+| RB3-ARG67R | Metropolitano 1967 and 1968: tables and results (RSSSF), Nacional 1968 results, champions, relegation by promedios | merged (research 531f4d805) | 22+22 Metro tables, 484 Metro results + 6 finals, Nacional 1968 (16, 120 + 3-way decider), Promocional 1967-68, Reclasificatorio 1967-68; all tables re-sum; single source RSSSF; provisional ids huracan-cnq / atletico-de-la-juventud |
+| RB3-ARG69R | Metropolitano and Nacional 1969-72: tables and results, Regional qualifiers' results | merged (research 9dd7d74a5) | 9fdcf18a9: Metro/Nacional/Petit/Reclasificatorio/Regional 1969-72, 52 files, 19/20 tables re-sum (1969 Nacional Union 10 vs 12 kept as printed), 51 -ar-unresolved Regional clubs |
+| RB3-ARG67SQ | Primera 1967-68 squads and men (the Metropolitano clubs), ids reused | merged (research 65c93b9f2) | AFA 1967 + 1968 chronicle PDFs: 32 clubs a year, 813 + 905 entries, 1226 new men (170 Wikidata births), 84 reused; 130 unsure same-name pairs in RESEARCH.md; San Martin Mendoza 67, Huracan Corrientes 68, Huracan Ing. White 68 not staged |
+| RB3-ARG65CD | Primera C and D 1965-66: results where printed, squads where printed | merged (research 1d2ba798f) | es Wikipedia: C 1965+66 306+306 results, D 1965 228 + playoff 3, D 1966 248; D zone tables; re-sum = develop's C/D tables; 6 GP-PP awards without score; C 1965 Reducido winner not printed |
+| RB3-ARG66B | Primera B 1967-72 (+ check of develop's 1966 B files): club lists, tables, results, promotion (RSSSF second-level sections) | merged (research 85b918764) | RSSSF arg2-66..72: 17 tables, 1,821 results 1967-72 + 1966 dates overlay/promedios/playoff; 13/17 re-sum (4 printed-table faults noted); develop 1966 B Tigre v Central Cordoba 10 Dec: RSSSF 1-1 vs es Wikipedia 3-0 |
+| RB3-ARG67F | finals and deciders 1967-68: scorers, line-ups, referees (RSSSF arg67/arg68); es Wikipedia season pages as second source (attendances, venues); resolve Huracan (CNQ) and Atletico de la Juventud via argint67/68 | merged (research 8e277fc19) | 28 finals/deciders (12 both XIs, 5 verified), 62 men (26 sourced births), 48 new clubs, 53/53 unresolved ids resolved; fold after RB3-ARG66SQ (15 of its men) |
+| RB3-ARG67CD | Primera C and D 1967-72: tables, results, promotion (es Wikipedia season articles, RSSSF arg2/arg3 pages; same shapes as RB3-ARG65CD) | merged (research 77138884d) | es Wikipedia: C 2,070 results + 26 tables, D 16 tables + brackets (no D results printed), movements, participants; printed-table faults noted; 6 -ar-unresolved clubs; Talleres RE id duplicate in staging |
+| RB3-ARG65SC | top scorers and referees 1965-72, all four levels, as printed (RSSSF + es Wikipedia) | running | `b3/R-RB3-ARG65SC` |
+| RB3-ARG69SQ | Primera squads and men 1969-70 (Metro + Nacional clubs), ids reused, AFA chronicle PDFs first | running | `b3/R-RB3-ARG69SQ` |
+| RB3-ARG67SQ2 | 1967-68 follow-up: the 3 clubs RB3-ARG67SQ left out (San Martin Mendoza 67, Huracan Corrientes 68, Huracan Ingeniero White 68, using RB3-ARG67F's club ids) + Primera B 1967-68 line-ups from the same AFA chronicle PDFs where printed | running | `b3/R-RB3-ARG67SQ2` |
 
 ## Ready to take (2026-12-05 evening, WS PM; either machine, claim above first; D69: no freeze)
 **1965 era (D72/D73), in dependency order; WS pulls 4 at a time, B3 may claim any card whose deps are merged:**

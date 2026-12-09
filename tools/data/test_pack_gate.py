@@ -267,6 +267,19 @@ def test_generated_capacity_basis_record_then_stands_then_baseline():
     assert gen_fill.capacity_for("g", SEASON, record=rec) == gen_fill.capacity_for("g", SEASON, record=rec)  # deterministic
 
 
+def test_conflict_flagged_record_rows_are_ignored():
+    """H03-DATA: two printed figures for one record (a staged conflict) decide nothing: neither the larger nor the smaller
+    one floors the capacity; an unflagged row and the core record still count."""
+    import gen_fill
+    rows = [{"ground": "g", "conflict": True, "recordGate": [{"crowd": 62522, "date": "1929-03-02"}]},
+            {"ground": "g", "recordGate": [{"crowd": 61783, "date": "1929-03-02", "conflict": True}]}]
+    assert gen_fill.record_attendance(rows, "g", "1965-66") is None
+    rows.append({"ground": "g", "recordGate": [{"crowd": 30000, "date": "1950"}]})
+    assert gen_fill.record_attendance(rows, "g", "1965-66") == 30000
+    core = {"recordGate": {"attendance": 40000, "date": "1960-01-09"}}
+    assert gen_fill.record_attendance(rows, "g", "1965-66", core) == 40000
+
+
 def test_ground_history_record_drives_the_pack_gate_basis(tmp_path):
     staging, core_root = _fixture(tmp_path)
     _no_capacity(staging)
@@ -433,3 +446,35 @@ def test_not_counted_row_is_void():
     import pack_ready
     r = {"home_goals": "", "away_goals": "", "source": "SRC:x; final phase; both teams forfeited; not counted in the printed table"}
     assert pack_ready._void_row(r) is True
+
+
+def test_main_takes_a_staged_start_season_outside_the_pack_list(tmp_path, capsys):
+    """START65-03: `pack_gate.py 1965-66 --profile T1` is accepted when staging holds that season folder."""
+    staging, core_root = _fixture(tmp_path)
+    _w(staging / "seasons" / "1965-66" / "season.json", {"season": "1965-66", "editions": []})
+    assert "1965-66" in pack_gate.staged_seasons(staging)
+    assert pack_gate.main(["1965-66", "--profile", "T1", "--json", "--staging", str(staging), "--core-root", str(core_root)]) == 0
+    assert json.loads(capsys.readouterr().out)["season"] == "1965-66"
+
+
+def test_a_leagueless_season_is_judged_on_its_clubs_not_league_members_tables_or_results(tmp_path):
+    """ARG-PLAY-8b: a season whose editions hold no league (Argentina 1890) fields the clubs with a squad; no league
+    table, results or edition is asked for, news-only press notes are not rules to code; a league season is unchanged."""
+    staging, core_root = _fixture(tmp_path, positions=True, economy=True)
+    _w(core_root / "core" / "clubs.json", [{"id": "blackburn-rovers", "name": "Blackburn Rovers"}])
+    sj = staging / "seasons" / SEASON / "season.json"
+    league = pack_gate.pack_ready.season_report(SEASON, staging, core_root)
+    assert not league["leagueless"] and any("league_table" in b or "reference table" in b for b in league["blockers"])
+    _w(sj, {"editions": [], "countryCalendars": [{"country": "england", "inverted": True, "league": {"opens": {"onOrAfter": "04-12"}}}]})
+    _w(staging / "era" / "events.json", [
+        {"id": "r1", "kind": "rule", "effective": "1892-09-01", "effects": [{"param": "p"}]},
+        {"id": "press", "kind": "rule", "effective": "1892-10-01", "effects": [], "message": {"newsOnly": True}}])
+    rep = pack_gate.pack_ready.season_report(SEASON, staging, core_root)
+    assert rep["leagueless"] and rep["divisions"] == [] and rep["members"] == ["blackburn-rovers"]
+    assert rep["blockers"] == [] and rep["missing_in_core"] == []
+    m = pack_gate.measure(SEASON, staging, core_root)
+    assert m["G1.core"] == 100.0 and m["G1.grounds"] == 100.0 and m["G3.rules"] == 100.0 and m["_detail"]["rule_events"] == 1
+    # cups only is leagueless too; a season.json without `editions`, or with a league edition, is not
+    assert pack_gate.pack_ready.is_leagueless({"editions": [{"competition": "fa-cup"}]})
+    assert not pack_gate.pack_ready.is_leagueless({}) and not pack_gate.pack_ready.is_leagueless(None)
+    assert not pack_gate.pack_ready.is_leagueless({"editions": [{"competition": "football-league"}]})

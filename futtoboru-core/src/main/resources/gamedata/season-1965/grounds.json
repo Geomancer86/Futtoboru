@@ -15,6 +15,10 @@
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
+    "floodlights": {
+      "date": "1960-01-01",
+      "confidence": "placeholder"
+    },
     "notes": "Generated ground for all-boys 1965 (ARG65-03, D30): capacity 61000 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
   },
   {
@@ -28,12 +32,17 @@
   },
   {
     "id": "argentinos-juniors-ground",
-    "name": "Argentinos Juniors ground",
+    "name": "Estadio Argentinos Juniors",
     "capacity": 31500,
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
-    "notes": "Generated ground for argentinos-juniors 1965 (ARG65-03, D30): capacity 31500 by strength band 2, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+    "floodlights": {
+      "date": "1960-01-01",
+      "confidence": "placeholder"
+    },
+    "notes": "Generated ground for argentinos-juniors 1965 (ARG65-03, D30): capacity 31500 by strength band 2, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it. H03ARG-DATA: 1965 name and opening year as RP-H03ARG prints them (es/en Wikipedia ground article); no 1960-70 capacity printed, so the capacity stays the band placeholder.",
+    "opened": 1940
   },
   {
     "id": "arsenal-de-llavallol-1965-ground",
@@ -42,6 +51,10 @@
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
+    "floodlights": {
+      "date": "1960-01-01",
+      "confidence": "placeholder"
+    },
     "notes": "Generated ground for arsenal-de-llavallol-1965 1965 (ARG65-03, D30): capacity 14000 by strength band 3, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
   },
   {
@@ -51,6 +64,10 @@
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
+    "floodlights": {
+      "date": "1960-01-01",
+      "confidence": "placeholder"
+    },
     "notes": "Generated ground for arsenal-de-sarandi 1965 (ARG65-03, D30): capacity 35500 by strength band 2, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
   },
   {
@@ -64,12 +81,17 @@
   },
   {
     "id": "banfield-athletic-club-ground",
-    "name": "Banfield ground",
+    "name": "Estadio del Club Atlético Banfield",
     "capacity": 53000,
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
-    "notes": "Generated ground for banfield-athletic-club 1965 (ARG65-03, D30): capacity 53000 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+    "floodlights": {
+      "date": "1960-01-01",
+      "confidence": "placeholder"
+    },
+    "notes": "Generated ground for banfield-athletic-club 1965 (ARG65-03, D30): capacity 53000 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it. H03ARG-DATA: 1965 name and opening year as RP-H03ARG prints them (es/en Wikipedia ground article); no 1960-70 capacity printed, so the capacity stays the band placeholder.",
+    "opened": 1940
   },
   {
     "id": "barracas-central-ground",
@@ -78,16 +100,56 @@
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
+    "floodlights": {
+      "date": "1960-01-01",
+      "confidence": "placeholder"
+    },
     "notes": "Generated ground for barracas-central 1965 (ARG65-03, D30): capacity 13000 by strength band 3, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
   },
   {
+    "id": "bartolome-mitre-posadas-ground",
+    "name": "Bartolome Mitre ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1972_(Argentina)"
+    ],
+    "notes": "START-89: generated ground for bartolome-mitre-posadas 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
     "id": "boca-juniors-ground",
-    "name": "Boca Juniors ground",
+    "name": "Estadio de Boca Juniors",
     "capacity": 61500,
     "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
+      "https://www.rsssf.org/tablesa/arg65.html",
+      "https://en.wikipedia.org/wiki/La_Bombonera",
+      "https://buenosaires.gob.ar/gcaba_historico/noticias/historias-de-mi-comuna-la-bombonera"
     ],
-    "notes": "Generated ground for boca-juniors 1965 (ARG65-03, D30): capacity 61500 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+    "floodlights": {
+      "date": "1960-01-01",
+      "confidence": "placeholder"
+    },
+    "notes": "Generated ground for boca-juniors 1965 (ARG65-03, D30): capacity 61500 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it. ARG65-SQ-DATA: named 'Estadio de Boca Juniors' as the RP-ARG65G source prints the ground for 1965; capacity stays the band placeholder (no 1965 figure printed). PR-01b: official name in 1965 was 'Estadio de Boca Juniors' (en infobox 1940-86; 'Camilo Cichero' from 1986, 'Alberto J. Armando' from 27 Dec 2000); known as 'La Bombonera'. No capacity printed for 1960-70; placeholder. H03ARG-DATA: es long form of the name: 'Estadio del Club Atlético Boca Juniors' (es infobox 1940-1986, one read); the pack keeps 'Estadio de Boca Juniors' (en infobox). Opened 25 May 1940. Artificial lighting went in with the 1951-53 third tier (no switch-on date printed: the floodlight date stays the placeholder). Source: grounds_1965_RP-H03ARG.json (RP-H03ARG).",
+    "opened": 1940,
+    "works": [
+      {
+        "date": "1941-11-16",
+        "kind": "stand",
+        "name": "second tier, north side (first modification)",
+        "confidence": "medium",
+        "sources": [
+          "https://es.wikipedia.org/wiki/Estadio_Alberto_J._Armando"
+        ]
+      },
+      {
+        "date": "1953",
+        "kind": "stand",
+        "name": "third tier (tercera bandeja), begun 1951, artificial lighting installed in the same works",
+        "confidence": "medium",
+        "sources": [
+          "https://es.wikipedia.org/wiki/Estadio_Alberto_J._Armando"
+        ]
+      }
+    ]
   },
   {
     "id": "brown-de-adrogue-1965-ground",
@@ -123,6 +185,10 @@
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
+    "floodlights": {
+      "date": "1960-01-01",
+      "confidence": "placeholder"
+    },
     "notes": "Generated ground for centro-espanol-villa-sarmiento-1965 1965 (ARG65-03, D30): capacity 17000 by strength band 3, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
   },
   {
@@ -132,7 +198,21 @@
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
-    "notes": "Generated ground for chacarita-juniors 1965 (ARG65-03, D30): capacity 28000 by strength band 2, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+    "floodlights": {
+      "date": "1960-01-01",
+      "confidence": "placeholder"
+    },
+    "notes": "Generated ground for chacarita-juniors 1965 (ARG65-03, D30): capacity 28000 by strength band 2, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it. H03ARG-DATA: Estadio del Club Atlético Chacarita Juniors is the only name printed, no dated name: the pack name stays. Opened 8 Jul 1945. Source: grounds_1965_RP-H03ARG.json (RP-H03ARG).",
+    "opened": 1945
+  },
+  {
+    "id": "chaco-for-ever-ground",
+    "name": "Chaco For Ever ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Chaco_For_Ever"
+    ],
+    "notes": "START-89: generated ground for chaco-for-ever 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   },
   {
     "id": "club-almagro-ground",
@@ -141,6 +221,10 @@
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
+    "floodlights": {
+      "date": "1960-01-01",
+      "confidence": "placeholder"
+    },
     "notes": "Generated ground for club-almagro 1965 (ARG65-03, D30): capacity 36500 by strength band 2, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
   },
   {
@@ -150,6 +234,10 @@
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
+    "floodlights": {
+      "date": "1960-01-01",
+      "confidence": "placeholder"
+    },
     "notes": "Generated ground for club-almirante-brown 1965 (ARG65-03, D30): capacity 33500 by strength band 2, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
   },
   {
@@ -163,12 +251,39 @@
   },
   {
     "id": "club-atletico-atlanta-ground",
-    "name": "Atlanta ground",
+    "name": "Estadio del Club Atlético Atlanta",
     "capacity": 32000,
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
-    "notes": "Generated ground for club-atletico-atlanta 1965 (ARG65-03, D30): capacity 32000 by strength band 2, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+    "floodlights": {
+      "date": "1963-01",
+      "confidence": "medium",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Estadio_Don_Le%C3%B3n_Kolbowski"
+      ],
+      "notes": "floodlights inaugurated January 1963 (night pentagonal tournament); the board decided them in 1962"
+    },
+    "notes": "Generated ground for club-atletico-atlanta 1965 (ARG65-03, D30): capacity 32000 by strength band 2, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it. H03ARG-DATA: 1965 name and opening year as RP-H03ARG prints them (es/en Wikipedia ground article); no 1960-70 capacity printed, so the capacity stays the band placeholder.",
+    "opened": 1960
+  },
+  {
+    "id": "club-atletico-belgrano-ground",
+    "name": "Belgrano ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Belgrano"
+    ],
+    "notes": "START-89: generated ground for club-atletico-belgrano 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "club-atletico-central-cordoba-santiago-del-estero-ground",
+    "name": "Central Córdoba (SdE) ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Central_C%C3%B3rdoba_(Santiago_del_Estero)"
+    ],
+    "notes": "START-89: generated ground for club-atletico-central-cordoba-santiago-del-estero 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   },
   {
     "id": "club-atletico-colegiales-argentina-ground",
@@ -177,6 +292,10 @@
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
+    "floodlights": {
+      "date": "1960-01-01",
+      "confidence": "placeholder"
+    },
     "notes": "Generated ground for club-atletico-colegiales-argentina 1965 (ARG65-03, D30): capacity 30500 by strength band 2, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
   },
   {
@@ -186,7 +305,20 @@
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
+    "floodlights": {
+      "date": "1960-01-01",
+      "confidence": "placeholder"
+    },
     "notes": "Generated ground for club-atletico-defensores-de-belgrano 1965 (ARG65-03, D30): capacity 36500 by strength band 2, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "club-atletico-defensores-unidos-ground",
+    "name": "Defensores Unidos ground",
+    "capacity": 6500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for club-atletico-defensores-unidos 1965 (ARG65-03, D30): capacity 6500 by strength band 4, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
   },
   {
     "id": "club-atletico-ferrocarril-midland-ground",
@@ -199,30 +331,46 @@
   },
   {
     "id": "club-atletico-huracan-ground",
-    "name": "Huracan ground",
+    "name": "Estadio Jorge Newbery",
     "capacity": 52000,
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
-    "notes": "Generated ground for club-atletico-huracan 1965 (ARG65-03, D30): capacity 52000 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+    "floodlights": {
+      "date": "1960-01-01",
+      "confidence": "placeholder"
+    },
+    "notes": "Generated ground for club-atletico-huracan 1965 (ARG65-03, D30): capacity 52000 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it. H03ARG-DATA: Opened by its first match 7 Sep 1947 (officially inaugurated 11 Nov 1949); renamed in 1967. Source: grounds_1965_RP-H03ARG.json (RP-H03ARG).",
+    "opened": 1947
   },
   {
     "id": "club-atletico-independiente-ground",
-    "name": "Independiente ground",
-    "capacity": 63000,
+    "name": "La Doble Visera",
+    "capacity": 90500,
     "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
+      "https://www.rsssf.org/tablesa/arg65.html",
+      "https://en.wikipedia.org/wiki/Estadio_Libertadores_de_Am%C3%A9rica"
     ],
-    "notes": "Generated ground for club-atletico-independiente 1965 (ARG65-03, D30): capacity 63000 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+    "floodlights": {
+      "date": "1960-01-01",
+      "confidence": "placeholder"
+    },
+    "notes": "Generated ground for club-atletico-independiente 1965 (ARG65-03, D30): capacity 63000 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it. ARG65-SQ-DATA: named 'La Doble Visera' as the RP-ARG65G source prints the ground for 1965; capacity stays the band placeholder (no 1965 figure printed). H03ARG-DATA floor: capacity floored from 63000 to 90500 (D67: staged match attendance 80000, not a stated record; the capacity is otherwise still the band placeholder). H03ARG-DATA: Doble Visera opened 1928 (year only, inferred by the page). Match crowds 80,000 (12 Aug 1964), 65,000 (9 Sep 1964) and 45,000 (9 Apr 1965) are staged as match attendance, not a stated record. Source: grounds_1965_RP-H03ARG.json (RP-H03ARG).",
+    "opened": 1928
   },
   {
     "id": "club-atletico-lanus-ground",
-    "name": "Lanús ground",
+    "name": "Estadio Ciudad de Lanús",
     "capacity": 29500,
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
-    "notes": "Generated ground for club-atletico-lanus 1965 (ARG65-03, D30): capacity 29500 by strength band 2, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+    "floodlights": {
+      "date": "1960-01-01",
+      "confidence": "placeholder"
+    },
+    "notes": "Generated ground for club-atletico-lanus 1965 (ARG65-03, D30): capacity 29500 by strength band 2, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it. H03ARG-DATA: 1965 name and opening year as RP-H03ARG prints them (es/en Wikipedia ground article); no 1960-70 capacity printed, so the capacity stays the band placeholder.",
+    "opened": 1929
   },
   {
     "id": "club-atletico-los-andes-ground",
@@ -231,7 +379,38 @@
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
+    "floodlights": {
+      "date": "1960-01-01",
+      "confidence": "placeholder"
+    },
     "notes": "Generated ground for club-atletico-los-andes 1965 (ARG65-03, D30): capacity 59500 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "club-atletico-san-martin-mendoza-ground",
+    "name": "San Martin (Mendoza) ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
+    ],
+    "notes": "START-89: generated ground for club-atletico-san-martin-mendoza 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "club-atletico-san-martin-san-juan-ground",
+    "name": "San Martín (SJ) ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Mart%C3%ADn_(San_Juan)"
+    ],
+    "notes": "START-89: generated ground for club-atletico-san-martin-san-juan 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "club-atletico-san-martin-tucuman-ground",
+    "name": "San Martín de Tucumán ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Mart%C3%ADn_(Tucum%C3%A1n)"
+    ],
+    "notes": "START-89: generated ground for club-atletico-san-martin-tucuman 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   },
   {
     "id": "club-atletico-san-telmo-ground",
@@ -240,6 +419,10 @@
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
+    "floodlights": {
+      "date": "1960-01-01",
+      "confidence": "placeholder"
+    },
     "notes": "Generated ground for club-atletico-san-telmo 1965 (ARG65-03, D30): capacity 35500 by strength band 2, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
   },
   {
@@ -249,6 +432,10 @@
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
+    "floodlights": {
+      "date": "1960-01-01",
+      "confidence": "placeholder"
+    },
     "notes": "Generated ground for club-atletico-sarmiento-junin 1965 (ARG65-03, D30): capacity 28000 by strength band 2, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
   },
   {
@@ -258,6 +445,10 @@
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
+    "floodlights": {
+      "date": "1960-01-01",
+      "confidence": "placeholder"
+    },
     "notes": "Generated ground for club-atletico-temperley 1965 (ARG65-03, D30): capacity 34500 by strength band 2, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
   },
   {
@@ -276,6 +467,10 @@
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
+    "floodlights": {
+      "date": "1960-01-01",
+      "confidence": "placeholder"
+    },
     "notes": "Generated ground for club-atletico-union-santa-fe 1965 (ARG65-03, D30): capacity 29000 by strength band 2, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
   },
   {
@@ -285,6 +480,10 @@
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
+    "floodlights": {
+      "date": "1960-01-01",
+      "confidence": "placeholder"
+    },
     "notes": "Generated ground for club-deportivo-moron 1965 (ARG65-03, D30): capacity 50500 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
   },
   {
@@ -295,6 +494,33 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated ground for club-el-porvenir 1965 (ARG65-03, D30): capacity 14000 by strength band 3, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "club-huracan-ingeniero-white-ground",
+    "name": "Huracan (Ingeniero White) ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)"
+    ],
+    "notes": "START-89: generated ground for club-huracan-ingeniero-white 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "club-sportivo-desamparados-ground",
+    "name": "Desamparados ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1969_(Argentina)"
+    ],
+    "notes": "START-89: generated ground for club-sportivo-desamparados 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "club-sportivo-independiente-rivadavia-ground",
+    "name": "Independiente Rivadavia ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Sportivo_Independiente_Rivadavia"
+    ],
+    "notes": "START-89: generated ground for club-sportivo-independiente-rivadavia 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   },
   {
     "id": "club-tristan-suarez-ground",
@@ -312,6 +538,10 @@
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
+    "floodlights": {
+      "date": "1960-01-01",
+      "confidence": "placeholder"
+    },
     "notes": "Generated ground for colon-santa-fe 1965 (ARG65-03, D30): capacity 61000 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
   },
   {
@@ -339,6 +569,10 @@
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
+    "floodlights": {
+      "date": "1960-01-01",
+      "confidence": "placeholder"
+    },
     "notes": "Generated ground for defensores-de-cambaceres-1965 1965 (ARG65-03, D30): capacity 13000 by strength band 3, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
   },
   {
@@ -357,6 +591,10 @@
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
+    "floodlights": {
+      "date": "1960-01-01",
+      "confidence": "placeholder"
+    },
     "notes": "Generated ground for deportivo-espanol-buenos-aires 1965 (ARG65-03, D30): capacity 34000 by strength band 2, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
   },
   {
@@ -366,6 +604,10 @@
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
+    "floodlights": {
+      "date": "1960-01-01",
+      "confidence": "placeholder"
+    },
     "notes": "Generated ground for deportivo-italiano-buenos-aires 1965 (ARG65-03, D30): capacity 16500 by strength band 3, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
   },
   {
@@ -387,22 +629,51 @@
     "notes": "Generated ground for deportivo-riestra 1965 (ARG65-03, D30): capacity 16000 by strength band 3, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
   },
   {
+    "id": "don-orione-barranqueras-ground",
+    "name": "Don Orione ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)"
+    ],
+    "notes": "START-89: generated ground for don-orione-barranqueras 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
     "id": "estudiantes-buenos-aires-ground",
     "name": "Estudiantes (Buenos Aires) ground",
     "capacity": 48500,
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
+    "floodlights": {
+      "date": "1960-01-01",
+      "confidence": "placeholder"
+    },
     "notes": "Generated ground for estudiantes-buenos-aires 1965 (ARG65-03, D30): capacity 48500 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
   },
   {
     "id": "estudiantes-la-plata-ground",
-    "name": "Estudiantes (La Plata) ground",
+    "name": "Estadio del Club Estudiantes de La Plata",
     "capacity": 61500,
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
-    "notes": "Generated ground for estudiantes-la-plata 1965 (ARG65-03, D30): capacity 61500 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+    "floodlights": {
+      "date": "1960-01-01",
+      "confidence": "placeholder"
+    },
+    "notes": "Generated ground for estudiantes-la-plata 1965 (ARG65-03, D30): capacity 61500 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it. H03ARG-DATA: 1965 name and opening year as RP-H03ARG prints them (es/en Wikipedia ground article); no 1960-70 capacity printed, so the capacity stays the band placeholder.",
+    "opened": 1907,
+    "works": [
+      {
+        "date": "1962",
+        "kind": "stand",
+        "name": "concrete covered platea (the wooden official stand burnt in 1960)",
+        "confidence": "medium",
+        "sources": [
+          "https://es.wikipedia.org/wiki/Estadio_Jorge_Luis_Hirschi"
+        ]
+      }
+    ]
   },
   {
     "id": "excursionistas-buenos-aires-ground",
@@ -420,16 +691,36 @@
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
+    "floodlights": {
+      "date": "1960-01-01",
+      "confidence": "placeholder"
+    },
     "notes": "Generated ground for fenix-buenos-aires-1965 1965 (ARG65-03, D30): capacity 32000 by strength band 2, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
   },
   {
     "id": "ferro-carril-oeste-ground",
-    "name": "Ferro Carril Oeste ground",
+    "name": "Estadio del Club Ferro Carril Oeste",
     "capacity": 57000,
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
-    "notes": "Generated ground for ferro-carril-oeste 1965 (ARG65-03, D30): capacity 57000 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+    "floodlights": {
+      "date": "1960-01-01",
+      "confidence": "placeholder"
+    },
+    "notes": "Generated ground for ferro-carril-oeste 1965 (ARG65-03, D30): capacity 57000 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it. H03ARG-DATA: 1965 name and opening year as RP-H03ARG prints them (es/en Wikipedia ground article); no 1960-70 capacity printed, so the capacity stays the band placeholder.",
+    "opened": 1904,
+    "works": [
+      {
+        "date": "1931",
+        "kind": "stand",
+        "name": "stand rebuilt after the fire",
+        "confidence": "medium",
+        "sources": [
+          "https://es.wikipedia.org/wiki/Estadio_Ricardo_Etcheverri"
+        ]
+      }
+    ]
   },
   {
     "id": "flandria-1965-ground",
@@ -438,6 +729,10 @@
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
+    "floodlights": {
+      "date": "1960-01-01",
+      "confidence": "placeholder"
+    },
     "notes": "Generated ground for flandria-1965 1965 (ARG65-03, D30): capacity 15000 by strength band 3, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
   },
   {
@@ -456,6 +751,10 @@
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
+    "floodlights": {
+      "date": "1960-01-01",
+      "confidence": "placeholder"
+    },
     "notes": "Generated ground for general-mitre-sarandi-1965 1965 (ARG65-03, D30): capacity 54500 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
   },
   {
@@ -468,13 +767,74 @@
     "notes": "Generated ground for general-san-martin-avellaneda-1965 1965 (ARG65-03, D30): capacity 6000 by strength band 4, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
   },
   {
+    "id": "gimnasia-y-esgrima-de-jujuy-ground",
+    "name": "Gimnasia de Jujuy ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gimnasia_y_Esgrima_de_Jujuy"
+    ],
+    "notes": "START-89: generated ground for gimnasia-y-esgrima-de-jujuy 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "gimnasia-y-esgrima-de-mendoza-ground",
+    "name": "Gimnasia y Esgrima de Mendoza ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Gimnasia_y_Esgrima_de_Mendoza"
+    ],
+    "notes": "START-89: generated ground for gimnasia-y-esgrima-de-mendoza 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
     "id": "gimnasia-y-esgrima-la-plata-ground",
-    "name": "Gimnasia y Esgrima La Plata ground",
+    "name": "Estadio del Club de Gimnasia y Esgrima La Plata",
     "capacity": 35000,
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
-    "notes": "Generated ground for gimnasia-y-esgrima-la-plata 1965 (ARG65-03, D30): capacity 35000 by strength band 2, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+    "floodlights": {
+      "date": "1960-01-01",
+      "confidence": "placeholder"
+    },
+    "notes": "Generated ground for gimnasia-y-esgrima-la-plata 1965 (ARG65-03, D30): capacity 35000 by strength band 2, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it. H03ARG-DATA: 1965 name and opening year as RP-H03ARG prints them (es/en Wikipedia ground article); no 1960-70 capacity printed, so the capacity stays the band placeholder.",
+    "opened": 1924,
+    "works": [
+      {
+        "date": "1931",
+        "kind": "stand",
+        "name": "covered official stand",
+        "confidence": "medium",
+        "sources": [
+          "https://es.wikipedia.org/wiki/Estadio_Juan_Carmelo_Zerillo"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "guarani-antonio-franco-posadas-ground",
+    "name": "Guarani Antonio Franco ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)"
+    ],
+    "notes": "START-89: generated ground for guarani-antonio-franco-posadas 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "huracan-comodoro-rivadavia-ground",
+    "name": "Huracan (Comodoro Rivadavia) ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)"
+    ],
+    "notes": "START-89: generated ground for huracan-comodoro-rivadavia 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "independiente-trelew-ground",
+    "name": "Independiente (Trelew) ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1972_(Argentina)"
+    ],
+    "notes": "START-89: generated ground for independiente-trelew 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   },
   {
     "id": "ituzaingo-1965-ground",
@@ -495,6 +855,15 @@
     "notes": "Generated ground for jj-urquiza-1965 1965 (ARG65-03, D30): capacity 15000 by strength band 3, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
   },
   {
+    "id": "juventud-antoniana-salta-ground",
+    "name": "Juventud Antoniana ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)"
+    ],
+    "notes": "START-89: generated ground for juventud-antoniana-salta 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
     "id": "juventud-de-bernal-1965-ground",
     "name": "Juventud de Bernal ground",
     "capacity": 6000,
@@ -513,6 +882,15 @@
     "notes": "Generated ground for juventud-unida-san-miguel-1965 1965 (ARG65-03, D30): capacity 7000 by strength band 4, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
   },
   {
+    "id": "kimberley-mar-del-plata-ground",
+    "name": "Kimberley (Mar del Plata) ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)"
+    ],
+    "notes": "START-89: generated ground for kimberley-mar-del-plata 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
     "id": "la-paternal-1965-ground",
     "name": "La Paternal ground",
     "capacity": 5000,
@@ -528,6 +906,10 @@
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
+    "floodlights": {
+      "date": "1960-01-01",
+      "confidence": "placeholder"
+    },
     "notes": "Generated ground for leandro-n-alem-1965 1965 (ARG65-03, D30): capacity 31500 by strength band 2, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
   },
   {
@@ -537,6 +919,10 @@
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
+    "floodlights": {
+      "date": "1960-01-01",
+      "confidence": "placeholder"
+    },
     "notes": "Generated ground for liniers-1965 1965 (ARG65-03, D30): capacity 13000 by strength band 3, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
   },
   {
@@ -546,6 +932,10 @@
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
+    "floodlights": {
+      "date": "1960-01-01",
+      "confidence": "placeholder"
+    },
     "notes": "Generated ground for lujan-1965 1965 (ARG65-03, D30): capacity 34000 by strength band 2, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
   },
   {
@@ -568,12 +958,75 @@
   },
   {
     "id": "newells-old-boys-ground",
-    "name": "Newell's Old Boys ground",
+    "name": "Estadio Newell's Old Boys",
     "capacity": 48000,
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
-    "notes": "Generated ground for newells-old-boys 1965 (ARG65-03, D30): capacity 48000 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+    "floodlights": {
+      "date": "1960-01-01",
+      "confidence": "placeholder"
+    },
+    "notes": "Generated ground for newells-old-boys 1965 (ARG65-03, D30): capacity 48000 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it. H03ARG-DATA: 1965 name and opening year as RP-H03ARG prints them (es/en Wikipedia ground article); no 1960-70 capacity printed, so the capacity stays the band placeholder.",
+    "opened": 1911,
+    "works": [
+      {
+        "date": "1918-07-09",
+        "kind": "enlargement",
+        "name": "first enlargement",
+        "places": 10000,
+        "confidence": "medium",
+        "sources": [
+          "https://es.wikipedia.org/wiki/Estadio_Marcelo_Bielsa"
+        ]
+      },
+      {
+        "date": "1919",
+        "kind": "stand",
+        "name": "popular stand",
+        "confidence": "medium",
+        "sources": [
+          "https://es.wikipedia.org/wiki/Estadio_Marcelo_Bielsa"
+        ]
+      },
+      {
+        "date": "1925",
+        "kind": "stand",
+        "name": "north end",
+        "confidence": "medium",
+        "sources": [
+          "https://es.wikipedia.org/wiki/Estadio_Marcelo_Bielsa"
+        ]
+      },
+      {
+        "date": "1929",
+        "kind": "stand",
+        "name": "visera stand",
+        "confidence": "medium",
+        "sources": [
+          "https://es.wikipedia.org/wiki/Estadio_Marcelo_Bielsa"
+        ]
+      },
+      {
+        "date": "1929-05-26",
+        "kind": "stand",
+        "name": "west stand",
+        "confidence": "medium",
+        "sources": [
+          "https://es.wikipedia.org/wiki/Estadio_Marcelo_Bielsa"
+        ]
+      },
+      {
+        "date": "1930",
+        "kind": "stand",
+        "name": "north end in concrete",
+        "places": 30000,
+        "confidence": "medium",
+        "sources": [
+          "https://es.wikipedia.org/wiki/Estadio_Marcelo_Bielsa"
+        ]
+      }
+    ]
   },
   {
     "id": "nueva-chicago-ground",
@@ -582,7 +1035,20 @@
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
+    "floodlights": {
+      "date": "1960-01-01",
+      "confidence": "placeholder"
+    },
     "notes": "Generated ground for nueva-chicago 1965 (ARG65-03, D30): capacity 34000 by strength band 2, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "pilar-1965-ground",
+    "name": "Pilar ground",
+    "capacity": 5000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for pilar-1965 1965 (ARG65-03, D30): capacity 5000 by strength band 4, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
   },
   {
     "id": "pirana-buenos-aires-1965-ground",
@@ -591,6 +1057,10 @@
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
+    "floodlights": {
+      "date": "1960-01-01",
+      "confidence": "placeholder"
+    },
     "notes": "Generated ground for pirana-buenos-aires-1965 1965 (ARG65-03, D30): capacity 16000 by strength band 3, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
   },
   {
@@ -600,7 +1070,11 @@
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
-    "notes": "Generated ground for platense 1965 (ARG65-03, D30): capacity 49000 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+    "floodlights": {
+      "date": "1960-01-01",
+      "confidence": "placeholder"
+    },
+    "notes": "Generated ground for platense 1965 (ARG65-03, D30): capacity 49000 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it. H03ARG-DATA: The ground is the street ground of Manuela Pedraza y Crámer (tenure 1917-71, both reads); the page prints no formal name or opening date (1917 is the rental start), so the generated name and no opened year stay. Source: grounds_1965_RP-H03ARG.json (RP-H03ARG)."
   },
   {
     "id": "porteno-ac-1965-ground",
@@ -618,6 +1092,10 @@
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
+    "floodlights": {
+      "date": "1960-01-01",
+      "confidence": "placeholder"
+    },
     "notes": "Generated ground for quilmes-cricket-club 1965 (ARG65-03, D30): capacity 51500 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
   },
   {
@@ -627,16 +1105,38 @@
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
-    "notes": "Generated ground for racing-club-avellaneda 1965 (ARG65-03, D30): capacity 48000 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+    "floodlights": {
+      "date": "1960-01-01",
+      "confidence": "placeholder"
+    },
+    "notes": "Generated ground for racing-club-avellaneda 1965 (ARG65-03, D30): capacity 48000 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it. H03ARG-DATA: Presidente Perón (from 1950); no 1965 name found, the pack name stays. Opened 3 Sep 1950. New light towers inaugurated 19 Dec 1966 (after the start: the floodlight date stays the placeholder). Source: grounds_1965_RP-H03ARG.json (RP-H03ARG).",
+    "opened": 1950
   },
   {
     "id": "river-plate-buenos-aires-ground",
-    "name": "River Plate ground",
+    "name": "Monumental",
     "capacity": 60500,
     "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
+      "https://www.rsssf.org/tablesa/arg65.html",
+      "https://es.wikipedia.org/wiki/Estadio_Monumental_Antonio_Vespucio_Liberti"
     ],
-    "notes": "Generated ground for river-plate-buenos-aires 1965 (ARG65-03, D30): capacity 60500 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+    "floodlights": {
+      "date": "1960-01-01",
+      "confidence": "placeholder"
+    },
+    "notes": "Generated ground for river-plate-buenos-aires 1965 (ARG65-03, D30): capacity 60500 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it. ARG65-SQ-DATA: named 'Monumental' as the RP-ARG65G source prints the ground for 1965; capacity stays the band placeholder (no 1965 figure printed). H03ARG-DATA: Name 'Estadio Monumental' (es infobox 1938-1986, both reads); opened 25 May 1938 (the infobox also prints 26 May), built as a horseshoe, closed in part 1958. No 1965 record or capacity printed; the 99,739 of 18 May 1966 (Libertadores final) is a match attendance, note only. Source: grounds_1965_RP-H03ARG.json (RP-H03ARG).",
+    "opened": 1938,
+    "works": [
+      {
+        "date": "1958",
+        "kind": "stand",
+        "name": "horseshoe closed in part (Sívori stand)",
+        "confidence": "medium",
+        "sources": [
+          "https://es.wikipedia.org/wiki/Estadio_Monumental_Antonio_Vespucio_Liberti"
+        ]
+      }
+    ]
   },
   {
     "id": "rosario-central-ground",
@@ -645,7 +1145,32 @@
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
-    "notes": "Generated ground for rosario-central 1965 (ARG65-03, D30): capacity 60500 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+    "floodlights": {
+      "date": "1960-01-01",
+      "confidence": "placeholder"
+    },
+    "notes": "Generated ground for rosario-central 1965 (ARG65-03, D30): capacity 60500 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it. H03ARG-DATA: 'Originalmente, el estadio nunca tuvo nombre oficial' (es page): the pack name stays. Opened 14 Nov 1926. Source: grounds_1965_RP-H03ARG.json (RP-H03ARG).",
+    "opened": 1926,
+    "works": [
+      {
+        "date": "1957",
+        "kind": "stand",
+        "name": "first codo (north)",
+        "confidence": "medium",
+        "sources": [
+          "https://es.wikipedia.org/wiki/Estadio_Gigante_de_Arroyito"
+        ]
+      },
+      {
+        "date": "1963",
+        "kind": "stand",
+        "name": "second codo",
+        "confidence": "medium",
+        "sources": [
+          "https://es.wikipedia.org/wiki/Estadio_Gigante_de_Arroyito"
+        ]
+      }
+    ]
   },
   {
     "id": "sacachispas-1965-ground",
@@ -663,7 +1188,21 @@
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
-    "notes": "Generated ground for san-lorenzo-de-almagro 1965 (ARG65-03, D30): capacity 59000 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+    "floodlights": {
+      "date": "1960-01-01",
+      "confidence": "placeholder"
+    },
+    "notes": "Generated ground for san-lorenzo-de-almagro 1965 (ARG65-03, D30): capacity 59000 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it. H03ARG-DATA: Estadio del Club Atlético San Lorenzo de Almagro (el Gasómetro) as the es page prints it, no dated name: the pack name stays. Opened 7 May 1916. Source: grounds_1965_RP-H03ARG.json (RP-H03ARG).",
+    "opened": 1916
+  },
+  {
+    "id": "san-lorenzo-mar-del-plata-1965-ground",
+    "name": "San Lorenzo ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Marplatense_de_F%C3%BAtbol"
+    ],
+    "notes": "START-89: generated ground for san-lorenzo-mar-del-plata-1965 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   },
   {
     "id": "sportivo-dock-sud-ground",
@@ -684,12 +1223,25 @@
     "notes": "Generated ground for sportivo-palermo-villa-lynch-1965 1965 (ARG65-03, D30): capacity 6000 by strength band 4, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
   },
   {
+    "id": "talleres-cordoba-ground",
+    "name": "Talleres (Córdoba) ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Talleres_(C%C3%B3rdoba)"
+    ],
+    "notes": "START-89: generated ground for talleres-cordoba 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
     "id": "talleres-remedios-de-escalada-ground",
     "name": "Talleres (RdE) ground",
     "capacity": 14000,
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
+    "floodlights": {
+      "date": "1960-01-01",
+      "confidence": "placeholder"
+    },
     "notes": "Generated ground for talleres-remedios-de-escalada 1965 (ARG65-03, D30): capacity 14000 by strength band 3, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
   },
   {
@@ -699,7 +1251,33 @@
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
-    "notes": "Generated ground for velez-sarsfield 1965 (ARG65-03, D30): capacity 55000 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+    "floodlights": {
+      "date": "1960-01-01",
+      "confidence": "placeholder"
+    },
+    "notes": "Generated ground for velez-sarsfield 1965 (ARG65-03, D30): capacity 55000 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it. H03ARG-DATA: No formal name printed before José Amalfitani (imposed 7 Dec 1968); 'Estadio de Liniers' is a 1943 caption only (one read). Opened 22 Apr 1943 (the page also prints 11 Apr). Source: grounds_1965_RP-H03ARG.json (RP-H03ARG).",
+    "opened": 1943,
+    "works": [
+      {
+        "date": "1944",
+        "kind": "stand",
+        "name": "60 m stand",
+        "places": 10000,
+        "confidence": "medium",
+        "sources": [
+          "https://es.wikipedia.org/wiki/Estadio_Jos%C3%A9_Amalfitani"
+        ]
+      },
+      {
+        "date": "1951-04-22",
+        "kind": "stadium",
+        "name": "new, almost entirely concrete stadium",
+        "confidence": "medium",
+        "sources": [
+          "https://es.wikipedia.org/wiki/Estadio_Jos%C3%A9_Amalfitani"
+        ]
+      }
+    ]
   },
   {
     "id": "victoriano-arenas-1965-ground",
@@ -717,6 +1295,10 @@
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
+    "floodlights": {
+      "date": "1960-01-01",
+      "confidence": "placeholder"
+    },
     "notes": "Generated ground for villa-dalmine 1965 (ARG65-03, D30): capacity 35000 by strength band 2, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
   }
 ]

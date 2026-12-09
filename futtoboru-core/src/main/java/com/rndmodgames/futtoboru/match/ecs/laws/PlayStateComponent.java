@@ -35,6 +35,16 @@ public final class PlayStateComponent implements Component, HashedComponent {
     /** Creation indices tracked by the offside snapshot (players are 0..21). */
     public static final int MAX_TRACKED = 32;
 
+    /**
+     * VIEW-DARKSTOP: the tick at which the referee abandons the match (a lamp failure or bad light), 0 = played out. Set
+     * once by the engine from its input; read by the viewer only; not hashed.
+     */
+    public long abandonAtTick;
+    /**
+     * ENG-FOGSTOP: why the referee abandons it ("darkness", "fog"; null: a lamp failure or played out). Set once by the
+     * engine from its input; read by the viewer only (its caption); not hashed.
+     */
+    public String abandonWhy;
     /** The laws system has set up the first kick-off. */
     public boolean started;
     /** {@link #STOPPED}, {@link #IN_PLAY} or {@link #FULL_TIME}. */
@@ -84,6 +94,14 @@ public final class PlayStateComponent implements Component, HashedComponent {
      */
     public long deadTicksThisHalf, addedFirst, addedSecond;
     public boolean addedDecided;
+    /**
+     * TAC66-08: the ticks a leading side added to its own dead balls ({@code ai.LeadPlay}): this half's (counted from
+     * 1898, the referee adds a share back) and each side's in the match, and each side's cautions for wasting time
+     * (where the era takes names). All stay 0, and out of the state hash, unless a side ahead plays "when ahead".
+     */
+    public long wastedTicksThisHalf;
+    public final long[] wastedTicks = new long[2];
+    public final int[] wasteCautions = new int[2];
 
     /** RULE-EFF2: the tick the second half begins (the first half and its added time). */
     public long secondHalfFrom() {
@@ -206,6 +224,14 @@ public final class PlayStateComponent implements Component, HashedComponent {
             h.mix("play.addedFirst", addedFirst);
             h.mix("play.addedSecond", addedSecond);
             h.mix("play.addedDecided", addedDecided ? 1 : 0);
+        }
+        if (wastedTicks[0] != 0 || wastedTicks[1] != 0 || wasteCautions[0] != 0 || wasteCautions[1] != 0
+                || wastedTicksThisHalf != 0) { // TAC66-08: only a side ahead playing "when ahead"
+            h.mix("play.wastedThisHalf", wastedTicksThisHalf);
+            h.mix("play.wastedHome", wastedTicks[0]);
+            h.mix("play.wastedAway", wastedTicks[1]);
+            h.mix("play.wasteCautionsHome", wasteCautions[0]);
+            h.mix("play.wasteCautionsAway", wasteCautions[1]);
         }
     }
 }

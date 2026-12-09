@@ -81,6 +81,8 @@ public class FuttoboruGameEngine {
     public static final int MATCH_PREVIEW_ACTION = 2;
     public static final int MATCH_RESULT_ACTION = 3;
     public static final int DRAW_ACTION = 4;  // Mandatory draw screen (blocks time advancement)
+    /** FIX-SUCCESSION-CHOICE: the player's man is going (73, or dead) or his career ended: the full-screen choice */
+    public static final int SUCCESSION_ACTION = 5;
 
     public FuttoboruGameEngine(Game parent,
                                ScriptsManager scriptsManager,
@@ -222,12 +224,16 @@ public class FuttoboruGameEngine {
         if (action == DRAW_ACTION) {
             return AutoAdvanceStop.of(AutoAdvanceStop.Kind.DRAW);
         }
+        if (action == SUCCESSION_ACTION) {
+            return AutoAdvanceStop.of(AutoAdvanceStop.Kind.SUCCESSION);
+        }
         // playtest 4 Dec (sitting 3, bug 11): on match day a letter that needs an answer today (the ground call of a
         // frozen or flooded morning) comes before the match: the run stops on the letter, not on "match day"
         if (action != CONTINUE_GAME_ACTION) {
             com.rndmodgames.futtoboru.data.Message call = openGroundCall();
             return call != null ? new AutoAdvanceStop(AutoAdvanceStop.Kind.REPLY_NEEDED, call)
-                    : AutoAdvanceStop.of(AutoAdvanceStop.Kind.MATCH_DAY);
+                    : AutoAdvanceStop.matchDay(gameInstance.getCurrentGame().getGameDate() != null
+                            ? gameInstance.getCurrentGame().getGameDate().toLocalDate() : null);
         }
         com.rndmodgames.futtoboru.data.Message reply = null;
         AutoAdvanceStop important = null;
@@ -248,7 +254,44 @@ public class FuttoboruGameEngine {
                 important = new AutoAdvanceStop(AutoAdvanceStop.Kind.IMPORTANT, letter);
             }
         }
+        if (reply == null && important == null) {
+            return unpickedSheetStop();
+        }
         return reply != null ? new AutoAdvanceStop(AutoAdvanceStop.Kind.REPLY_NEEDED, reply) : important;
+    }
+
+    /**
+     * POL-26b: the day before the player's match, when his team sheet for it was neither picked nor confirmed (no
+     * orders given for it on the standing sheet), the run stops once for that match, unless the top post picks the
+     * side or the player let the sheet pass (the SHEET stop rule off): then the committee's pick plays as before.
+     */
+    private AutoAdvanceStop unpickedSheetStop() {
+        com.rndmodgames.futtoboru.system.SaveGame save = gameInstance.getCurrentGame();
+        Club club = save != null ? save.getCurrentClub() : null;
+        if (club == null || club.getScheduledMatches() == null || save.getGameDate() == null
+                || !com.rndmodgames.futtoboru.system.GameOptions.stopsFor(
+                        com.rndmodgames.futtoboru.system.GameOptions.StopRule.SHEET)) {
+            return null;
+        }
+        LocalDate tomorrow = save.getGameDate().toLocalDate().plusDays(1);
+        for (Match m : club.getScheduledMatches()) {
+            if (m.getId() == null || m.getMatchDateTime() == null || save.getSheetStoppedMatches().contains(m.getId())
+                    || Boolean.TRUE.equals(m.getIsPlayed()) || m.getHomeClubId() == null || m.getAwayClubId() == null
+                    || !tomorrow.equals(m.getMatchDateTime().toLocalDate())
+                    || !(club.getId().equals(m.getHomeClubId()) || club.getId().equals(m.getAwayClubId()))) {
+                continue;
+            }
+            if (!com.rndmodgames.futtoboru.engine.team.TeamSheets.playerPicks(club, save, m.getMatchDateTime())) {
+                return null; // the top post picks
+            }
+            com.rndmodgames.futtoboru.data.TeamSheet sheet = club.getTeamSheet();
+            if (sheet != null && m.getId().equals(sheet.getOrdersMatchId())) {
+                return null; // picked and confirmed
+            }
+            save.getSheetStoppedMatches().add(m.getId());
+            return AutoAdvanceStop.sheetUnpicked(tomorrow);
+        }
+        return null;
     }
 
     /**
@@ -297,6 +340,11 @@ public class FuttoboruGameEngine {
     public int getNextGameAction() {
         
         SaveGame currentGame = gameInstance.getCurrentGame();
+
+        // FIX-SUCCESSION-CHOICE: nothing moves on until the player names his successor or ends the career
+        if (com.rndmodgames.futtoboru.engine.jobs.Succession.awaitsPlayer(currentGame)) {
+            return SUCCESSION_ACTION;
+        }
         
         /**
          * Check for mandatory messages that block time advancement
@@ -395,6 +443,8 @@ public class FuttoboruGameEngine {
         private final MatchSimulator.Prepared prepared;
         private final WatchedMatch watched;
         private final boolean readOnly;
+        /** ER66-09b: the outcome is applied and recorded (at the whistle for a tie that may go to kicks). */
+        private boolean recorded;
 
         private WatchSession(MatchSimulator simulator, MatchSimulator.Prepared prepared, WatchedMatch watched) {
             this(simulator, prepared, watched, false);
@@ -419,6 +469,18 @@ public class FuttoboruGameEngine {
 
         public WatchedMatch watched() {
             return watched;
+        }
+
+        /**
+         * FIX-VIEW-CROWD: the crowd the watched match is played before: a match shown again its recorded attendance,
+         * else the gate the result will record (never the tickets sold so far that sit on the match before kick-off).
+         */
+        public int gate() {
+            Integer recorded = prepared.match().getAttendance();
+            if (readOnly && recorded != null && recorded > 0) {
+                return recorded;
+            }
+            return simulator.gate(prepared);
         }
 
         /** Writes the finished match's outcome on the match, the same step the unwatched result takes. */
@@ -496,11 +558,45 @@ public class FuttoboruGameEngine {
         if (session.readOnly()) {
             return; // F-07: a match watched again records nothing
         }
-        session.apply();
-        resultRecorder().record(session.prepared().match());
+        record(session);
         if (mainMenuManager != null) {
             mainMenuManager.updateDynamicComponents();
         }
+    }
+
+    /** Applies and records the watched match once (ER66-09b: it may already be, at the final whistle). */
+    private void record(WatchSession session) {
+        if (session.recorded) {
+            return;
+        }
+        session.recorded = true;
+        session.apply();
+        resultRecorder().record(session.prepared().match());
+    }
+
+    /**
+     * ER66-09b: at the final whistle of a watched cup tie the era may settle from the penalty mark (the European
+     * cups from 1970-71, {@link com.rndmodgames.futtoboru.engine.cup.PenaltyShootout#mayDecide}), the match is
+     * recorded at once, so the tie's resolver plays any extra time and shoot-out now, on their own streams, and the
+     * screen can show the recorded kicks ({@code Match#getShootoutKicks}) before its result. FIX-ET-WATCH: every cup
+     * tie is recorded at its whistle, so the extra time the resolver plays shows (a.e.t.). {@link #finishWatch} then
+     * records nothing again. Any other match waits for {@link #finishWatch} as before.
+     *
+     * @return true when the match was recorded now
+     */
+    public boolean recordAtWhistle(WatchSession session) {
+        if (session == null || session.readOnly() || session.recorded || !session.watched().live().finished()) {
+            return false;
+        }
+        com.rndmodgames.futtoboru.data.Match match = session.prepared().match();
+        // FIX-ET-WATCH: any cup tie, so extra time played after the whistle is shown (a.e.t.) before the result
+        boolean cup = match != null && match.getMatchType() != null && match.getMatchType() == Match.CUP_MATCH;
+        if (!cup && !com.rndmodgames.futtoboru.engine.cup.PenaltyShootout.mayDecide(gameInstance.getCurrentGame(),
+                match)) {
+            return false;
+        }
+        record(session);
+        return true;
     }
 
     /**
@@ -624,6 +720,15 @@ public class FuttoboruGameEngine {
      * @return true when the match waits at the interval, false when it was finished at once
      */
     public boolean playToInterval(PlayerMatch match) {
+        return playToInterval(match, false);
+    }
+
+    /**
+     * SUB-INSTANT-STOP: as {@link #playToInterval(PlayerMatch)}; with {@code askStops} (the player's "Ask me at 60' and
+     * 75'" option) and a rule of the day that lets any man be changed, the second half is played in stages and the
+     * clock stops again at 60' and 75' for a tactical substitution ({@link #stopMinute}, {@link #giveStopOrder}).
+     */
+    public boolean playToInterval(PlayerMatch match, boolean askStops) {
         settleInterval();
         if (match == null || !match.simulator.hasInterval()) {
             if (match != null) {
@@ -631,8 +736,15 @@ public class FuttoboruGameEngine {
             }
             return false;
         }
-        match.simulator.apply(match.prepared, match.compute());
+        stopAt = 0;
+        stopOrders.clear();
+        stopSteps = java.util.List.of();
+        staged =askStops && stopsOffered(match);
+        match.simulator.apply(match.prepared, staged
+                ? match.simulator.computeStaged(match.prepared, null, java.util.Map.of(), null, java.util.Map.of())
+                : match.compute());
         atInterval = match;
+        stopAt = staged ? MinuteStops.HALF : 0;
         Log.info(Log.ENGINE_MATCH, "FuttoboruGameEngine", "Match " + match.prepared.match().getId()
                 + " waits at the interval");
         return true;
@@ -673,14 +785,193 @@ public class FuttoboruGameEngine {
     public void giveIntervalOrders(com.rndmodgames.futtoboru.data.IntervalWord word,
             java.util.Map<Long, com.rndmodgames.futtoboru.data.HurtCall> calls,
             com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.Order sub) {
+        giveIntervalOrders(word, calls, sub, java.util.List.of());
+    }
+
+    /**
+     * TAC66-14 (INST-PAR): as {@link #giveIntervalOrders(com.rndmodgames.futtoboru.data.IntervalWord, java.util.Map,
+     * com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.Order)} with the secretary's step orders for the
+     * second half ({@code steps}: catalogue step codes, {@code TacticSteps#code}; empty: none).
+     */
+    public void giveIntervalOrders(com.rndmodgames.futtoboru.data.IntervalWord word,
+            java.util.Map<Long, com.rndmodgames.futtoboru.data.HurtCall> calls,
+            com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.Order sub, java.util.List<Integer> steps) {
         PlayerMatch match = atInterval;
         if (match == null) {
             return;
         }
-        atInterval = null;
         Log.info(Log.ENGINE_MATCH, "FuttoboruGameEngine", "Word at the interval: " + word + ", hurt men: " + calls
                 + ", substitution: " + sub);
-        finishMatchResult(match, match.simulator.computeAtInterval(match.prepared, word, calls, sub));
+        if (staged) {
+            // SUB-INSTANT-STOP: the match goes on to the next stop that has a choice, else it is played out
+            stopWord = word;
+            stopCalls = calls != null ? calls : java.util.Map.of();
+            stopSub = sub;
+            stopSteps = steps != null ? java.util.List.copyOf(steps) : java.util.List.of();
+            com.rndmodgames.futtoboru.engine.simulation.MatchOutcome outcome = stagedOutcome(match);
+            match.simulator.apply(match.prepared, outcome);
+            stopAt = nextStop(match, MinuteStops.FIRST_LATER);
+            if (stopAt > 0) {
+                return;
+            }
+            atInterval = null;
+            finishMatchResult(match, outcome);
+            return;
+        }
+        atInterval = null;
+        finishMatchResult(match, match.simulator.computeAtInterval(match.prepared, word, calls, sub,
+                steps != null ? steps : java.util.List.of()));
+    }
+
+    // ------------------------------------------------------------------ SUB-INSTANT-STOP: 60' and 75'
+
+    /** the minutes of the match the instant result stops at */
+    public static final class MinuteStops {
+        public static final int HALF = 45;
+        public static final int FIRST_LATER = 60;
+
+        private MinuteStops() {
+        }
+    }
+
+    /** true while the player's match is played in stages (he asked to be consulted at 60' and 75') */
+    private boolean staged;
+    /** the minute the player's match waits at: 45 (the interval), 60 or 75; 0: none or not staged */
+    private int stopAt;
+    private com.rndmodgames.futtoboru.data.IntervalWord stopWord;
+    private java.util.Map<Long, com.rndmodgames.futtoboru.data.HurtCall> stopCalls = java.util.Map.of();
+    private com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.Order stopSub;
+    /** TAC66-14: the step orders given at the interval of a staged match */
+    private java.util.List<Integer> stopSteps = java.util.List.of();
+    private final java.util.Map<Integer, com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.Order> stopOrders =
+            new java.util.TreeMap<>();
+
+    private boolean homeOf(PlayerMatch match) {
+        Club mine = gameInstance.getCurrentGame().getCurrentClub();
+        return mine != null && mine.getId().equals(match.prepared.match().getHomeClubId());
+    }
+
+    /** true when the rule of the day lets the player's side change any man and a bench is named */
+    private boolean stopsOffered(PlayerMatch match) {
+        return com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.tacticalAtStop(
+                match.prepared.fixture(), homeOf(match), java.util.List.of(), MinuteStops.FIRST_LATER)
+                != com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.TacticalAt.NONE;
+    }
+
+    private com.rndmodgames.futtoboru.engine.simulation.MatchOutcome stagedOutcome(PlayerMatch match) {
+        return match.simulator.computeStaged(match.prepared, stopWord, stopCalls, stopSub, stopOrders, stopSteps);
+    }
+
+    /** the player's side's substitutions the match as written stands on */
+    private java.util.List<com.rndmodgames.futtoboru.data.Substitution> mySubstitutions(PlayerMatch match) {
+        Long mine = homeOf(match) ? match.prepared.match().getHomeClubId() : match.prepared.match().getAwayClubId();
+        java.util.List<com.rndmodgames.futtoboru.data.Substitution> out = new java.util.ArrayList<>();
+        for (com.rndmodgames.futtoboru.data.Substitution s : match.prepared.match().getSubstitutions()) {
+            if (mine.equals(s.getClubId())) {
+                out.add(s);
+            }
+        }
+        return out;
+    }
+
+    /** the first stop from {@code from} on where the player has a choice (a substitute left to send on), 0 if none */
+    private int nextStop(PlayerMatch match, int from) {
+        for (int minute : com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.STOPS) {
+            if (minute >= from && com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.tacticalAtStop(
+                    match.prepared.fixture(), homeOf(match), mySubstitutions(match), minute).open()) {
+                return minute;
+            }
+        }
+        return 0;
+    }
+
+    /** the minute the player's match waits at (45, 60 or 75); 0 when no match waits or it is not played in stages */
+    public int stopMinute() {
+        return atInterval != null ? stopAt : 0;
+    }
+
+    /** true when the match waiting is played in stages (the player asked to be consulted at 60' and 75') */
+    public boolean stagedMatch() {
+        return atInterval != null && staged;
+    }
+
+    /** the player's tactical choice at the stop the match waits at ({@code NONE} at the interval or without one) */
+    public com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.TacticalAt stopTactical() {
+        if (atInterval == null || !staged || stopAt < MinuteStops.FIRST_LATER) {
+            return com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.TacticalAt.NONE;
+        }
+        return com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.tacticalAtStop(
+                atInterval.prepared.fixture(), homeOf(atInterval), mySubstitutions(atInterval), stopAt);
+    }
+
+    /** the player's side's lead (goals up, negative: behind) at the stop, from the match as written */
+    public int stopLead() {
+        if (atInterval == null) {
+            return 0;
+        }
+        Match m = atInterval.prepared.match();
+        long home = m.getHomeGoalMinutes().stream().filter(g -> g <= stopAt).count();
+        long away = m.getAwayGoalMinutes().stream().filter(g -> g <= stopAt).count();
+        return (int) (homeOf(atInterval) ? home - away : away - home);
+    }
+
+    /** the trainer's change still to come for the player's side at this stop (null: none planned) */
+    public com.rndmodgames.futtoboru.data.Substitution stopPlanned() {
+        if (atInterval == null || !staged) {
+            return null;
+        }
+        for (com.rndmodgames.futtoboru.data.Substitution s : mySubstitutions(atInterval)) {
+            if (s.getReason() == com.rndmodgames.futtoboru.data.Substitution.Reason.TACTICAL
+                    && s.getMinute() >= stopAt) {
+                return s;
+            }
+        }
+        return null;
+    }
+
+    /**
+     * SUB-INSTANT-STOP: the secretary's answer at 60' or 75': {@code order} a man off and a bench man on, {@code
+     * Order.KEEP} no change from here (the trainer's plan dropped), null the trainer's way. The match goes on to the
+     * next stop with a choice, or is played out and recorded.
+     *
+     * @return false when the referee refused the order (the match still waits at the stop)
+     */
+    public boolean giveStopOrder(com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.Order order) {
+        PlayerMatch match = atInterval;
+        if (match == null || !staged || stopAt < MinuteStops.FIRST_LATER) {
+            return false;
+        }
+        int at = stopAt;
+        if (order != null) {
+            stopOrders.put(at, order);
+        }
+        com.rndmodgames.futtoboru.engine.simulation.MatchOutcome outcome = stagedOutcome(match);
+        if (order != null && !order.keep() && !carriedOut(outcome, match, at, order)) {
+            stopOrders.remove(at);
+            match.simulator.apply(match.prepared, stagedOutcome(match));
+            Log.info(Log.ENGINE_MATCH, "FuttoboruGameEngine", "Substitution refused at " + at + "': " + order);
+            return false;
+        }
+        match.simulator.apply(match.prepared, outcome);
+        Log.info(Log.ENGINE_MATCH, "FuttoboruGameEngine", "Stop at " + at + "': " + order);
+        stopAt = nextStop(match, at + 1);
+        if (stopAt == 0) {
+            atInterval = null;
+            finishMatchResult(match, outcome);
+        }
+        return true;
+    }
+
+    private boolean carriedOut(com.rndmodgames.futtoboru.engine.simulation.MatchOutcome outcome, PlayerMatch match,
+            int minute, com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.Order order) {
+        Long mine = homeOf(match) ? match.prepared.match().getHomeClubId() : match.prepared.match().getAwayClubId();
+        for (com.rndmodgames.futtoboru.data.Substitution s : outcome.substitutions()) {
+            if (mine.equals(s.getClubId()) && s.getMinute() == minute && order.offId().equals(s.getOffId())
+                    && order.onId().equals(s.getOnId())) {
+                return true;
+            }
+        }
+        return false;
     }
 
     /**
@@ -729,7 +1020,8 @@ public class FuttoboruGameEngine {
         // no bench named: the rule still shows, with nobody to send on (the panel's "why" line)
         com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.Rule rule =
                 com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.rule(
-                        f.kickOff() != null ? f.kickOff().toLocalDate() : null, f.competition());
+                        f.kickOff() != null ? f.kickOff().toLocalDate() : null, f.competition(),
+                        com.rndmodgames.futtoboru.engine.era.EraRules.countryOf(f.home()));
         return rule.allows() ? new com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.AtInterval(rule, 0,
                 java.util.Set.of(), java.util.Set.of(),
                 rule.reason() == com.rndmodgames.futtoboru.engine.era.PostwarRules.SubstituteReason.GOALKEEPER_INJURY)
@@ -743,6 +1035,7 @@ public class FuttoboruGameEngine {
             return;
         }
         atInterval = null;
+        stopAt = 0;
         Log.info(Log.ENGINE_MATCH, "FuttoboruGameEngine", "Interval left to the standing order");
         resultRecorder().record(match.prepared.match());
         if (mainMenuManager != null) {
@@ -816,6 +1109,30 @@ public class FuttoboruGameEngine {
     }
 
     /**
+     * TAC66-02b: true when the club has another match the day would play beside {@code match} (teams set, not played,
+     * dated today or passed by, playable): the day's collection ({@link #collectMatches}) would ready it.
+     */
+    private boolean playsAgainToday(SaveGame game, Match match, Long clubId, LocalDateTime today) {
+        Club club = clubId != null ? game.getClubById(clubId) : null;
+        if (club == null || club.getScheduledMatches() == null) {
+            return false;
+        }
+        for (Match other : club.getScheduledMatches()) {
+            if (other == null || other == match || (other.getId() != null && other.getId().equals(match.getId()))
+                    || Boolean.TRUE.equals(other.getIsPlayed()) || other.getHomeClubId() == null
+                    || other.getAwayClubId() == null || other.getMatchDateTime() == null
+                    || other.getMatchDateTime().toLocalDate().isAfter(today.toLocalDate())
+                    || (!clubId.equals(other.getHomeClubId()) && !clubId.equals(other.getAwayClubId()))) {
+                continue; // A-01: a later cup round every entrant lists is not the club's match
+            }
+            if (resultRecorder().isPlayable(other)) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    /**
      * PERF-2: "Play match and continue" in one: the player's match (readied by {@link #startMatchResult()}, not
      * watched, not stopped at the interval) and the day. On a match day it can share ({@link #canShareDay}) the match
      * becomes the day's first task, computed beside the others by {@link DayAdvance#compute()} and applied and recorded
@@ -838,7 +1155,9 @@ public class FuttoboruGameEngine {
      * PERF-2: true when the player's match may be computed with the day's others and recorded after the day's start
      * with nothing changed: the ECS engine (the instant engine plays its day on the render thread), no match at the
      * interval, not a cup tie (recording it may set the next round's clubs, which the day's start would pick up), and
-     * no letter due today (its delivery, and its id, must still come after the match's letters).
+     * no letter due today (its delivery, and its id, must still come after the match's letters), and no other match of
+     * either club to play today (TAC66-02b, D31: a fixture passed by and played today must be readied after the
+     * player's match is recorded, its injuries and fatigue on the men, as the watched match and Match Result do).
      */
     public boolean canShareDay(PlayerMatch player) {
         if (player == null || !player.slow() || atInterval != null) {
@@ -850,6 +1169,9 @@ public class FuttoboruGameEngine {
         }
         SaveGame game = gameInstance.getCurrentGame();
         LocalDateTime today = game.getGameDate();
+        if (playsAgainToday(game, m, m.getHomeClubId(), today) || playsAgainToday(game, m, m.getAwayClubId(), today)) {
+            return false;
+        }
         if (game.getScheduledMessages() != null) {
             for (com.rndmodgames.futtoboru.data.Message message : game.getScheduledMessages()) {
                 if (message != null && message.getScheduledDate() != null
@@ -882,6 +1204,9 @@ public class FuttoboruGameEngine {
 
         //
         Log.debug(Log.ENGINE_GAME, "FuttoboruGameEngine", "ADVANCING THE SIMULATION");
+        // FIX-SAVE-HANG-a: the world is frozen while a save is written: the day waits for it (the UI polls instead)
+        com.rndmodgames.futtoboru.system.save.SaveJob.awaitIdle(
+                com.rndmodgames.futtoboru.system.save.SaveJob.DAY_WAIT_MILLIS);
         // MATCH-02: a match left at the interval is recorded on its standing order before the day moves on
         step("matches.settleInterval", this::settleInterval);
         
@@ -914,6 +1239,11 @@ public class FuttoboruGameEngine {
         if (hasMandatoryUnreadDrawMessages()) {
             Log.info(Log.ENGINE_GAME, "FuttoboruGameEngine", "BLOCKING continueGame() - mandatory unread draw message exists");
             return DayAdvance.blocked(current); // Do not advance game until draw message is read
+        }
+        // FIX-SUCCESSION-CHOICE: the player's man is never replaced for him; the day waits on his choice
+        if (com.rndmodgames.futtoboru.engine.jobs.Succession.awaitsPlayer(gameInstance.getCurrentGame())) {
+            Log.info(Log.ENGINE_GAME, "FuttoboruGameEngine", "BLOCKING continueGame() - the succession waits on the player");
+            return DayAdvance.blocked(current);
         }
         
         /**
@@ -1022,6 +1352,10 @@ public class FuttoboruGameEngine {
         // G-11: the authorities and the press announce era changes (never twice; ids kept in the save)
         step("era.announce", () -> eraScheduler().announce(gameInstance.getCurrentGame(), current.toLocalDate(),
                 newDate.toLocalDate()));
+        // ER66-08: a club the era dissolves (rescue letter for the player's own, the fold, the news)
+        step("era.clubFolds", () -> com.rndmodgames.futtoboru.engine.era.ClubDissolution.daily(
+                gameInstance.getCurrentGame(), newDate.toLocalDate(), era(), messageManager,
+                gameInstance.getClubStaffManager()));
         // RULE-91: a levy the League calls from its members (five guineas, 19 Sep 1891) is booked on its day, every club
         step("era.levy", () -> com.rndmodgames.futtoboru.engine.era.LeagueLevy.daily(gameInstance.getCurrentGame(),
                 newDate.toLocalDate()));
@@ -1035,6 +1369,9 @@ public class FuttoboruGameEngine {
         // CALL-UP (D44): a Home Championship day takes the chosen men of every club away; letter a week before
         step("internationals.callups", () -> com.rndmodgames.futtoboru.engine.internationals.CallUps.daily(
                 gameInstance.getCurrentGame(), newDate, messageManager));
+        // H-14b (D82 Q-10): the 1966 World Cup squads leave their clubs, and come back with a name
+        step("internationals.worldcup", () -> com.rndmodgames.futtoboru.engine.internationals.WorldCupCallUps.daily(
+                gameInstance.getCurrentGame(), newDate, messageManager));
 
         // Check Game Scripts (may create new scheduled messages)
         step("scripts", scriptsManager::checkGameScripts);
@@ -1042,11 +1379,22 @@ public class FuttoboruGameEngine {
         // Check Competition Schedules
         step("authority.schedule", authorityManager::checkCompetitionsSchedule);
 
+        // CONT-09: a UEFA cup edition made at its season's start (entrants from the qualification graph, round one
+        // drawn and dated in its reserved weeks); nothing before 1955
+        step("continental.cups", () -> com.rndmodgames.futtoboru.engine.cup.ContinentalCups.daily(
+                gameInstance.getCurrentGame(), newDate.toLocalDate(), Futtoboru.randomOf(gameInstance)));
+
         // POST-01: the morning of the new day: a frozen or flooded ground puts its match off (every club alike); the
         // League match is rearranged, the cup tie played on the next free day, a friendly cancelled
         step("matches.postpone", () -> com.rndmodgames.futtoboru.engine.temporal.Postponements.daily(
                 gameInstance.getCurrentGame(), newDate.toLocalDate(), Futtoboru.randomOf(gameInstance),
                 messageManager != null ? messageManager::deliverMessage : null));
+
+        // FIX-LINDEBT3 (D31): an AI club on bare books that cannot meet an away cup tie's fare scratches it (walkover)
+        step("cups.scratch", () -> com.rndmodgames.futtoboru.engine.cup.CupScratch.daily(gameInstance.getCurrentGame(),
+                newDate.toLocalDate(), com.rndmodgames.futtoboru.engine.travel.TravelRules.of(
+                        gameInstance.getDatabase() != null ? gameInstance.getDatabase().getGameData() : null),
+                resultRecorder()::recordWalkover, messageManager != null ? messageManager::deliverMessage : null));
 
         // ALL-01b: the Football Alliance's founding (May 1889 at the earliest, after the League's annual meeting)
         step("alliance.founding", () -> com.rndmodgames.futtoboru.engine.season.AllianceFounding.daily(gameInstance,
@@ -1082,6 +1430,11 @@ public class FuttoboruGameEngine {
                 gameInstance.getCurrentGame(), newDate.toLocalDate(),
                 messageManager != null ? messageManager::deliverMessage : null));
 
+        // MONEY-EVENTS: a club's dated real grant or loan reaches its balance, and a loan its yearly repayment
+        step("money.events", () -> com.rndmodgames.futtoboru.engine.finances.MoneyEvents.daily(
+                gameInstance.getCurrentGame(), newDate.toLocalDate(),
+                messageManager != null ? messageManager::deliverMessage : null));
+
         // Update Job Openings (v1.0)
         if (gameInstance.getJobManager() != null) {
             step("jobs.openings", gameInstance.getJobManager()::updateJobOpenings);
@@ -1113,12 +1466,23 @@ public class FuttoboruGameEngine {
         // R-07: registrations due, answers to offers, close-season approaches, AI clubs' offers
         step("recruitment.signings", () -> com.rndmodgames.futtoboru.engine.recruitment.Signings.daily(
                 gameInstance.getCurrentGame(), newDate, gameInstance.random()));
+        // TS-02a: the August trial match: the secretary's offer, the matches due today, the AI clubs' own
+        step("recruitment.trialmatch", () -> com.rndmodgames.futtoboru.engine.recruitment.TrialMatches.daily(
+                gameInstance.getCurrentGame(), newDate, gameInstance.random()));
         // OPP-WATCH: men sent to watch the next opponent come back with what they saw; AI clubs may send one
         step("matchday.watch", () -> com.rndmodgames.futtoboru.engine.matchday.OppositionWatch.daily(
+                gameInstance.getCurrentGame(), newDate, gameInstance.random()));
+        // GP-03a: chief scouts' orders file their reports; AI clubs may order their scout to watch the next opponent
+        step("matchday.scout", () -> com.rndmodgames.futtoboru.engine.matchday.ScoutOrders.daily(
                 gameInstance.getCurrentGame(), newDate, gameInstance.random()));
         // G-09: every club's training day (week plan or week away, condition, training injuries, AI weeks away)
         // RF-02: training takes its context from the session (no static lookups inside engine/training)
         step("training", () -> com.rndmodgames.futtoboru.engine.training.Training.daily(trainingContext(), newDate));
+        // CLUB-RENAME-LIVE: a dated rename falling today takes effect (first of the month), news or a letter
+        step("clubs.renames", () -> com.rndmodgames.futtoboru.engine.club.ClubRenames.daily(
+                gameInstance.getCurrentGame(), gameInstance.getSession().database() != null
+                        ? gameInstance.getSession().database().getGameData() : null,
+                newDate, messageManager::deliverMessage));
         // TRN-01/02: trainers given notice, applicants arriving, men engaged; an AI club may change its trainer
         step("trainer.hiring", () -> com.rndmodgames.futtoboru.engine.jobs.TrainerHiring.daily(
                 gameInstance.getCurrentGame(), newDate, gameInstance.random()));
@@ -1130,6 +1494,22 @@ public class FuttoboruGameEngine {
                 messageManager));
         step("words.ai", () -> com.rndmodgames.futtoboru.engine.morale.Words.aiWeekly(gameInstance.getCurrentGame(),
                 newDate));
+        // RG-8: Mondays, hype claims ("the next X") re-read, grown, faded or settled; every club's voices may raise new ones
+        // RG-9: the club's own staff write when they raise "the next X" about one of its young men (same step)
+        step("regen.hype", () -> {
+            if (gameInstance.getCurrentGame().isCommitteeInCharge()) {
+                return; // FIX-START-HOLIDAY (D31): no talk of young men before the desk day (a minute of a 1965 start)
+            }
+            com.rndmodgames.futtoboru.engine.regen.Hype.weekly(gameInstance.getCurrentGame(), newDate,
+                    gameInstance.random());
+            com.rndmodgames.futtoboru.engine.regen.HypeLetters.weekly(gameInstance.getCurrentGame(), newDate,
+                    messageManager);
+        });
+        // RG-15: on 1 May the regions and the AI clubs note their boys of 14-16 (era-gated by youth/intake.json)
+        if (com.rndmodgames.futtoboru.engine.regen.YouthIntake.intakeDay(newDate.toLocalDate())) {
+            step("regen.boys", () -> com.rndmodgames.futtoboru.engine.regen.YouthIntake.daily(
+                    gameInstance.getCurrentGame(), newDate, gameInstance.random()));
+        }
         // COM-01: on the 8th the AI secretaries may put a motion to their committee
         step("motions.ai", () -> com.rndmodgames.futtoboru.engine.committee.Motions.aiMonthly(
                 gameInstance.getCurrentGame(), newDate, Futtoboru.randomOf(gameInstance)));
@@ -1146,9 +1526,20 @@ public class FuttoboruGameEngine {
                 gameInstance.getCurrentGame(),
                 com.rndmodgames.futtoboru.engine.messages.PressRules.currentPress(), newDate,
                 com.rndmodgames.futtoboru.engine.messages.PressRules.current(), messageManager));
+        // GP-09a: the chairman's ask of his manager (the player's by letter, an AI club's answered by its manager's trait)
+        step("board.asks", () -> com.rndmodgames.futtoboru.engine.club.BoardAsks.daily(
+                gameInstance.getCurrentGame(), com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getGameData(),
+                newDate, messageManager));
+        // SUCC-05 (D83): the player's man's family: the year's marriage letter (his choice), a child born on the 1st
+        step("family", () -> com.rndmodgames.futtoboru.engine.career.FamilyLife.daily(
+                gameInstance.getCurrentGame(), newDate, messageManager));
         // GRD-01a: a ground work whose date has come is built; the secretary gets a letter
         step("ground-works", () -> com.rndmodgames.futtoboru.engine.grounds.GroundWorks.daily(
                 gameInstance.getCurrentGame(), newDate, messageManager));
+        // GP-09c: AI clubs whose gates fill the ground start the chairman's extension works
+        step("ground-extension", () -> com.rndmodgames.futtoboru.engine.grounds.GroundExtension.aiWeekly(
+                gameInstance.getCurrentGame(), com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getGameData(),
+                newDate, messageManager));
         // GRD-03a: leases come up for renewal in June; searches end; unanswered notices are paid
         step("ground-lease", () -> com.rndmodgames.futtoboru.engine.grounds.GroundLeases.daily(
                 gameInstance.getCurrentGame(), newDate, Futtoboru.randomOf(gameInstance), messageManager));
@@ -1185,6 +1576,9 @@ public class FuttoboruGameEngine {
         // DEL-01a: Mondays, unhappy supporters petition the committee (AI clubs answer at once); old petitions lapse
         step("supporters.petitions", () -> com.rndmodgames.futtoboru.engine.fans.SupportersPetitions.daily(
                 gameInstance.getCurrentGame(), newDate, messageManager));
+        // POL-DARKGATE: a stopped match's gate the secretary left unanswered: the committee's choice is taken
+        step("darkgate.lapse", () -> com.rndmodgames.futtoboru.engine.finances.DarkGates.daily(
+                gameInstance.getCurrentGame(), newDate));
 
         /**
          * STEP 5: Deliver scheduled messages AFTER advancing date
@@ -1205,7 +1599,7 @@ public class FuttoboruGameEngine {
                 gameInstance.getCurrentGame(), newDate.toLocalDate()));
         // CAREER-04a: the secretary learns by doing: answered letters, outcomes now plain, matches; Mondays they grow
         step("secretary.craft", () -> com.rndmodgames.futtoboru.engine.career.CraftLearning.daily(
-                gameInstance.getCurrentGame(), newDate.toLocalDate()));
+                gameInstance.getCurrentGame(), newDate.toLocalDate(), messageManager));
         // NP-03: the week's informational letters past the cap fold into one digest; a quiet week gets one line
         step("inbox.budget", () -> com.rndmodgames.futtoboru.engine.messages.InboxBudget.daily(
                 gameInstance.getCurrentGame(), newDate.toLocalDate()));
@@ -1283,10 +1677,6 @@ public class FuttoboruGameEngine {
             }
         });
 
-        // U-06 / D18: autosave on the 1st of a month and on a season rollover day (never blocks; errors logged)
-        step("autosave", () -> autosave.afterDay(gameInstance.getCurrentGame(),
-                authorityManager != null ? authorityManager.getSeasonRollovers() : 0));
-
         /**
          * Update UI
          * NOTE: this will be null on Unit Tests
@@ -1297,6 +1687,12 @@ public class FuttoboruGameEngine {
         } else {
             Log.warn(Log.ENGINE_GAME, "FuttoboruGameEngine", "WARNING: mainMenuManager is null, UI not updated");
         }
+
+        // U-06 / D18: autosave on the 1st of a month and on a season rollover day (never blocks; errors logged).
+        // FIX-SAVE-RACE (D31): the day's last step, after the screens' refresh: the save worker reads the game from
+        // here on, so nothing of the day may change it after this (the next press waits, SaveJob.awaitIdle)
+        step("autosave", () -> autosave.afterDay(gameInstance.getCurrentGame(),
+                authorityManager != null ? authorityManager.getSeasonRollovers() : 0));
         
         Log.info(Log.ENGINE_GAME, "FuttoboruGameEngine", "continueGame() completed. New date: " + gameInstance.getCurrentGame().getGameDate());
     }
@@ -1348,6 +1744,9 @@ public class FuttoboruGameEngine {
             return;
         }
         
+        if (gameInstance.getCurrentGame().isCommitteeInCharge()) {
+            return; // FIX-START-HOLIDAY (D31): before the desk day the men keep their start ratings (no daily drift)
+        }
         Log.debug(Log.ENGINE_GAME, "FuttoboruGameEngine", "Updating player attributes daily...");
         
         int playersUpdated = 0;
@@ -1427,6 +1826,19 @@ public class FuttoboruGameEngine {
     }
     
     /**
+     * FIX-ARG-MONEY: the week's expense log line. The week and the balance are ledger figures, already in the club's
+     * book money ({@link com.rndmodgames.futtoboru.engine.finances.BookMoney}), so they are written with
+     * {@code BookMoney.text}; {@link Money#format(BigDecimal)} reads engine pounds and turned an m$n figure into m$n a
+     * second time (River Plate's m$n 777,800 week read m$n 353 million, its m$n 12.9 million balance 5.9 billion).
+     */
+    static String expensesLine(Club club, BigDecimal week) {
+        return "Deducted weekly expenses: "
+                + com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, week) + " from " + club.getName()
+                + " (New balance: " + com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club,
+                        club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO) + ")";
+    }
+
+    /**
      * Calculate and deduct weekly expenses for all clubs (v1.0)
      * Expenses are calculated every 7 days and deducted from club balance
      */
@@ -1489,8 +1901,7 @@ public class FuttoboruGameEngine {
                 club.setSeasonExpenditure(club.getSeasonExpenditure().add(totalExpenses));
                 club.setMonthExpenditure(club.getMonthExpenditure().add(totalExpenses));
                 
-                Log.info(Log.ENGINE_GAME, "FuttoboruGameEngine", "Deducted weekly expenses: " + Money.format(totalExpenses) + 
-                           " from " + club.getName() + " (New balance: " + Money.format(club.getClubBalance()) + ")");
+                Log.info(Log.ENGINE_GAME, "FuttoboruGameEngine", expensesLine(club, totalExpenses));
                 expensesCalculated++;
             }
             if (budgetManager != null) {
@@ -1829,8 +2240,11 @@ public class FuttoboruGameEngine {
         if (!matchesToSimulate.isEmpty() && com.rndmodgames.futtoboru.engine.simulation.MatchEngine.ECS
                 .equals(simulator.engine().id())) {
             for (Match match : matchesToSimulate) {
-                if (com.rndmodgames.futtoboru.engine.foreign.QuickLeagues.playsQuick(game, match)) {
-                    day.quick.add(match); // LD-04: a quick league's AI match, on the instant result
+                if (game.isCommitteeInCharge() || com.rndmodgames.futtoboru.engine.foreign.QuickLeagues.playsQuick(game, match)) {
+                    // LD-04: a quick league's AI match, on the instant result; FIX-START-HOLIDAY (D31): so is every
+                    // match of a new career's close season before the desk day (AugustStart: the committee runs the
+                    // club, nobody watches; a 1965 April of world friendlies on the ECS engine took minutes)
+                    day.quick.add(match);
                     continue;
                 }
                 MatchSimulator.Prepared p = resultRecorder().isPlayable(match) ? simulator.prepare(match) : null;

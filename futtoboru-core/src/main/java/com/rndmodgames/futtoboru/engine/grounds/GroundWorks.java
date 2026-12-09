@@ -89,7 +89,8 @@ public final class GroundWorks {
 
     /** @return the bundle key naming a work */
     public static String nameKey(String kind) {
-        return STAND.equals(kind) ? "motion_kind_ground_stand" : BANKING.equals(kind) ? "motion_kind_ground_banking"
+        return GroundExtension.KIND.equals(kind) ? "motion_kind_ground_extension"
+                : STAND.equals(kind) ? "motion_kind_ground_stand" : BANKING.equals(kind) ? "motion_kind_ground_banking"
                 : FENCING.equals(kind) ? "motion_kind_ground_fencing"
                 : TURNSTILES.equals(kind) ? "motion_kind_ground_turnstiles"
                 : DRAINAGE.equals(kind) ? "motion_kind_ground_drainage"
@@ -353,12 +354,14 @@ public final class GroundWorks {
                 }
                 if (ground != null && ground.getCapacity() != null) {
                     int before = ground.getCapacity();
-                    ground.setCapacity(Math.min(MAX_CAPACITY, before + w.getPlaces()));
-                    recordBuilt(ground, w, ground.getCapacity() - before, today);
+                    ground.setCapacity(Math.min(MAX_CAPACITY, before + w.getPlaces() + w.getDipped()));
+                    recordBuilt(ground, w, ground.getCapacity() - before - w.getDipped(), today);
                 }
                 done++;
                 if (messages != null && TeamSheets.isManaged(club, game)) {
                     messages.deliverMessage(readyLetter(club, ground, w, today));
+                } else if (messages != null && GroundExtension.KIND.equals(w.getKind())) {
+                    messages.deliverMessage(GroundExtension.news(club, ground, w, today)); // GP-09c
                 }
             }
         }

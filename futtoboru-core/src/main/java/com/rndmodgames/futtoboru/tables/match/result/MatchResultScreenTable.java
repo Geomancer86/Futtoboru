@@ -85,6 +85,7 @@ public class MatchResultScreenTable extends VisTable {
         this.selectedMatch = match;
         this.olderEngineNote = false;
         this.tickerFlow.select();
+        this.tickerSounds = null;
     }
 
     // ------------------------------------------------------------------ CMP-01: the minute ticker
@@ -101,6 +102,48 @@ public class MatchResultScreenTable extends VisTable {
     /** MD-01g: the newest lines the ticker keeps on screen (older ones roll off the top) */
     static final int TICKER_LINES = 12;
 
+    /** SND-11: the sounds of the running ticker (null: none; "Result only" plays nothing, D77 Q5 A) */
+    private TickerSounds tickerSounds;
+    /** SND-11: the season start year of the ticker's match (the manifest's era entries) */
+    private int tickerSoundYear;
+    /** SND-11: the shipped sound manifest, read once */
+    private static com.rndmodgames.futtoboru.audio.AudioManifest soundManifest;
+
+    private static synchronized com.rndmodgames.futtoboru.audio.AudioManifest soundManifest() {
+        if (soundManifest == null) {
+            soundManifest = com.rndmodgames.futtoboru.audio.AudioManifest.loadShipped();
+        }
+        return soundManifest;
+    }
+
+    /** SND-11: plays the ticker's cues through the game's mixer */
+    private void playTickerSounds(List<String> cues) {
+        if (!cues.isEmpty()) {
+            TickerSounds.play(cues, com.rndmodgames.futtoboru.audio.GameAudio.mixer(), soundManifest(),
+                    tickerSoundYear);
+        }
+    }
+
+    /** SND-11: the season start year of a match (August to July; 1888 when the date is unknown) */
+    static int seasonYear(Match match) {
+        if (match == null || match.getMatchDateTime() == null) {
+            return 1888;
+        }
+        java.time.LocalDateTime d = match.getMatchDateTime();
+        return com.rndmodgames.futtoboru.engine.contracts.SeasonWindow.yearOf(d, java.time.Month.JULY);
+    }
+
+    /** SND-11: the sounds since the last frame; the full-time whistle ends them */
+    private void pollTickerSounds() {
+        if (tickerSounds != null) {
+            List<String> cues = tickerSounds.poll();
+            playTickerSounds(cues);
+            if (cues.contains(com.rndmodgames.futtoboru.audio.AudioCues.WHISTLE_FULL)) {
+                tickerSounds = null;
+            }
+        }
+    }
+
     /** CMP-01: the next build (the match just played) starts with the minute ticker. */
     public void playTickerNext() {
         tickerFlow.playNext();
@@ -113,7 +156,12 @@ public class MatchResultScreenTable extends VisTable {
 
     /** CMP-01: one press: the final score and the report (MATCH-02: a match at the interval keeps its standing order). */
     public void skipTicker() {
+        TickerSounds sounds = tickerSounds;
         if (tickerFlow.skip()) {
+            if (sounds != null) {
+                playTickerSounds(sounds.skip()); // SND-11: straight to the full-time whistle
+            }
+            tickerSounds = null;
             com.rndmodgames.futtoboru.engine.FuttoboruGameEngine engine = game.getGameEngine();
             if (engine != null) {
                 engine.settleInterval();
@@ -125,6 +173,8 @@ public class MatchResultScreenTable extends VisTable {
     // ------------------------------------------------------------------ MATCH-02: the interval panel
 
     /** Name of the interval panel, and prefix of its word buttons' names (the {@code IntervalWord} name follows). */
+    /** POL-11: the tie line under the result of a cup match (tests) */
+    public static final String TIE_LINE_NAME = "result-tie-line";
     public static final String INTERVAL_PANEL_NAME = "interval-panel";
     public static final String INTERVAL_WORD_NAME = "interval-word-";
     /** MATCH-03: prefix of the hurt man's call buttons' names (the {@code HurtCall} name follows). */
@@ -318,7 +368,7 @@ public class MatchResultScreenTable extends VisTable {
         com.badlogic.gdx.scenes.scene2d.utils.ChangeListener listener =
                 new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
                     @Override
-                    public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
+                    public void changed(com.badlogic.gdx.scenes.scene2d.utils.ChangeListener.ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
                         apply.run();
                     }
                 };
@@ -342,6 +392,154 @@ public class MatchResultScreenTable extends VisTable {
 
     private static String surnameOf(Player p) {
         return p != null && MatchVoices.surname(p) != null ? MatchVoices.surname(p) : "?";
+    }
+
+    // ------------------------------------------------------------------ SUB-INSTANT-STOP: the pause at 60' and 75'
+
+    /** names of the stop row's choices, buttons and "why" line (tests) */
+    public static final String STOP_OFF_NAME = "stop-sub-off";
+    public static final String STOP_ON_NAME = "stop-sub-on";
+    public static final String STOP_CARRY_NAME = "stop-sub-carry";
+    public static final String STOP_KEEP_NAME = "stop-sub-keep";
+    public static final String STOP_MAKE_NAME = "stop-sub-make";
+    public static final String STOP_WHY_NAME = "stop-sub-why";
+
+    /** the men the stop row offers (null when no stop is shown) */
+    private com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.TacticalAt stopChoice;
+    private com.kotcrab.vis.ui.widget.VisSelectBox<String> stopOff;
+    private com.kotcrab.vis.ui.widget.VisSelectBox<String> stopOn;
+    private VisTable stopWhy;
+    private float stopWrap;
+
+    /** the choice the stop row offers (tests); null when the match is not stopped at 60' or 75' */
+    public com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.TacticalAt stopChoice() {
+        return stopChoice;
+    }
+
+    /**
+     * SUB-INSTANT-STOP: the secretary's answer at the stop: an order (a man off, a bench man on), {@code Order.KEEP}
+     * (no change from here) or null (the trainer's way). The referee's refusal shows as a line under the row and the
+     * clock stays; otherwise the match goes on.
+     *
+     * @return true when the match went on
+     */
+    public boolean chooseStopOrder(com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.Order order) {
+        MinuteTicker ticker = tickerFlow.ticker();
+        FuttoboruGameEngine engine = game.getGameEngine();
+        if (ticker == null || !ticker.held() || engine == null || engine.stopMinute() < 60) {
+            return false;
+        }
+        if (order != null && !order.keep() && (stopChoice == null || !stopChoice.field().contains(order.offId())
+                || !stopChoice.bench().contains(order.onId()))) {
+            showStopWhy("stop_sub_refused_line", "?");
+            return false;
+        }
+        tickerFlow.resume(ticker.elapsed());
+        if (!engine.giveStopOrder(order)) {
+            tickerFlow.unresume();
+            showStopWhy("stop_sub_refused_line", order != null && order.onId() != null ? "" : "?");
+            return false;
+        }
+        if (tickerFlow.pending()) {
+            updateDynamicComponents();
+        }
+        return true;
+    }
+
+    private void showStopWhy(String key, String name) {
+        if (stopWhy == null) {
+            return;
+        }
+        stopWhy.clear();
+        VisLabel why = CompetitionUi.dim(LanguageModLoader.getValue(key));
+        why.setWrap(true);
+        why.setName(STOP_WHY_NAME);
+        stopWhy.add(why).width(stopWrap).left();
+    }
+
+    /**
+     * SUB-INSTANT-STOP: the pause row at 60' or 75' (only when the secretary asked to be consulted and the rules of
+     * the day let any man be changed): the score, the trainer's change still planned, who goes off and on, and three
+     * ways on: carry on (the trainer's way), keep the eleven, make this change.
+     */
+    private void fillStopPanel(Match match, MinuteTicker ticker) {
+        FuttoboruGameEngine engine = game.getGameEngine();
+        stopChoice = engine.stopTactical();
+        intervalPanel.clear();
+        intervalPanel.setBackground(CompetitionUi.card());
+        intervalPanel.pad(UiTheme.space("sm"));
+        VisLabel title = new WrapLabel(LanguageModLoader.format("stop_sub_title", engine.stopMinute()));
+        title.setColor(UiTheme.color("text.heading"));
+        intervalPanel.add(title).left().row();
+        Club homeClub = game.getSession().getGame().getClubById(match.getHomeClubId());
+        Club awayClub = game.getSession().getGame().getClubById(match.getAwayClubId());
+        intervalPanel.add(new WrapLabel(LanguageModLoader.format("interval_score", homeClub.getName(),
+                ticker.homeScore(), ticker.awayScore(), awayClub.getName()))).left().row();
+        float wrap = cardInner() - 2 * UiTheme.space("sm");
+        stopWrap = wrap;
+        Club mine = game.getSession().getGame().getClubById(
+                engine.intervalHome() ? match.getHomeClubId() : match.getAwayClubId());
+        java.util.Map<Long, Player> squad = com.rndmodgames.futtoboru.engine.team.TeamSheets.squadById(mine);
+        com.rndmodgames.futtoboru.data.Substitution planned = engine.stopPlanned();
+        String trainerText = planned == null
+                ? LanguageModLoader.getValue("stop_sub_trainer_none")
+                : LanguageModLoader.format("stop_sub_trainer_plan", surnameOf(squad.get(planned.getOnId())),
+                        surnameOf(squad.get(planned.getOffId())), planned.getMinute());
+        VisLabel trainer = new WrapLabel(LanguageModLoader.format("interval_voice",
+                LanguageModLoader.getValue(MatchVoices.Voice.TRAINER.labelKey), trainerText));
+        trainer.setWrap(true);
+        intervalPanel.add(trainer).width(wrap).left().padTop(UiTheme.space("xxs")).row();
+
+        com.badlogic.gdx.utils.Array<String> offItems = new com.badlogic.gdx.utils.Array<>();
+        for (Long id : stopChoice.field()) {
+            offItems.add(LanguageModLoader.format("sub_choice_off", surnameOf(squad.get(id))));
+        }
+        com.badlogic.gdx.utils.Array<String> onItems = new com.badlogic.gdx.utils.Array<>();
+        for (Long id : stopChoice.bench()) {
+            onItems.add(LanguageModLoader.format("sub_choice_on", surnameOf(squad.get(id))));
+        }
+        stopOff = new com.kotcrab.vis.ui.widget.VisSelectBox<>();
+        stopOff.setName(STOP_OFF_NAME);
+        stopOff.setItems(offItems);
+        stopOn = new com.kotcrab.vis.ui.widget.VisSelectBox<>();
+        stopOn.setName(STOP_ON_NAME);
+        stopOn.setItems(onItems);
+        VisTable choice = new VisTable(true);
+        choice.add(stopOff).pad(UiTheme.space("xxs"));
+        if (stopChoice.bench().size() > 1) {
+            choice.add(stopOn).pad(UiTheme.space("xxs"));
+        }
+        intervalPanel.add(choice).center().padTop(UiTheme.space("xxs")).row();
+
+        VisTextButton carry = new VisTextButton(LanguageModLoader.getValue("stop_sub_carry"),
+                UiTheme.style("button.primary"));
+        carry.setName(STOP_CARRY_NAME);
+        VisTextButton keep = new VisTextButton(LanguageModLoader.getValue("sub_choice_keep"));
+        keep.setName(STOP_KEEP_NAME);
+        VisTextButton make = new VisTextButton(LanguageModLoader.getValue("stop_sub_make"));
+        make.setName(STOP_MAKE_NAME);
+        carry.addListener(stopListener(() -> null));
+        keep.addListener(stopListener(() -> com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.Order.KEEP));
+        make.addListener(stopListener(() -> new com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.Order(
+                stopChoice.field().get(Math.max(0, stopOff.getSelectedIndex())),
+                stopChoice.bench().get(Math.max(0, stopOn.getSelectedIndex())))));
+        VisTable ways = new VisTable(true);
+        ways.add(carry).pad(UiTheme.space("xxs"));
+        ways.add(keep).pad(UiTheme.space("xxs"));
+        ways.add(make).pad(UiTheme.space("xxs"));
+        intervalPanel.add(ways).center().padTop(UiTheme.space("xs")).row();
+        stopWhy = new VisTable();
+        intervalPanel.add(stopWhy).width(wrap).left().row();
+    }
+
+    private com.badlogic.gdx.scenes.scene2d.utils.ChangeListener stopListener(
+            java.util.function.Supplier<com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.Order> order) {
+        return new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
+            @Override
+            public void changed(com.badlogic.gdx.scenes.scene2d.utils.ChangeListener.ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
+                chooseStopOrder(order.get());
+            }
+        };
     }
 
     /** MATCH-03: the call on the hurt man the panel shows chosen (the trainer's advice until another is pressed). */
@@ -432,7 +630,7 @@ public class MatchResultScreenTable extends VisTable {
             com.rndmodgames.futtoboru.ui.UiTooltips.tip(b, call.tipKey());
             b.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
                 @Override
-                public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
+                public void changed(com.badlogic.gdx.scenes.scene2d.utils.ChangeListener.ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
                     chooseHurtCall(call);
                 }
             });
@@ -444,7 +642,8 @@ public class MatchResultScreenTable extends VisTable {
     private MinuteTicker intervalTicker(Match match, List<MinuteTicker.Goal> goals) {
         MinuteTicker ticker = new MinuteTicker(goals);
         if (game.getGameEngine() != null && game.getGameEngine().matchAtInterval() == match) {
-            ticker.holdAt(MinuteTicker.HALF);
+            int stop = game.getGameEngine().stopMinute(); // SUB-INSTANT-STOP: 60 or 75 when the secretary asked
+            ticker.holdAt(stop >= 60 ? stop : MinuteTicker.HALF);
         }
         return ticker;
     }
@@ -502,7 +701,7 @@ public class MatchResultScreenTable extends VisTable {
             com.rndmodgames.futtoboru.ui.UiTooltips.tip(b, word.tipKey());
             b.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
                 @Override
-                public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
+                public void changed(com.badlogic.gdx.scenes.scene2d.utils.ChangeListener.ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
                     chooseIntervalWord(word);
                 }
             });
@@ -579,7 +778,7 @@ public class MatchResultScreenTable extends VisTable {
         com.rndmodgames.futtoboru.ui.UiTooltips.tip(skip, "tip_ux_ticker_skip");
         skip.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
             @Override
-            public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
+            public void changed(com.badlogic.gdx.scenes.scene2d.utils.ChangeListener.ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
                 skipTicker();
             }
         });
@@ -619,7 +818,7 @@ public class MatchResultScreenTable extends VisTable {
         b.setProgrammaticChangeEvents(false);
         b.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
             @Override
-            public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
+            public void changed(com.badlogic.gdx.scenes.scene2d.utils.ChangeListener.ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
                 if (b.isChecked()) {
                     onCheck.run();
                 }
@@ -680,7 +879,11 @@ public class MatchResultScreenTable extends VisTable {
         }
         if (ticker.held() && !intervalShown && intervalPanel != null && tickerMatch != null) {
             intervalShown = true;
-            fillIntervalPanel(tickerMatch, ticker);
+            if (game.getGameEngine() != null && game.getGameEngine().stopMinute() >= 60) {
+                fillStopPanel(tickerMatch, ticker);
+            } else {
+                fillIntervalPanel(tickerMatch, ticker);
+            }
         }
         int minute = ticker.minute();
         tickerBoard.set(ticker.homeScore(), ticker.awayScore(), clockLine(minute, ticker.length()));
@@ -741,7 +944,9 @@ public class MatchResultScreenTable extends VisTable {
     @Override
     public void act(float delta) {
         super.act(delta);
-        if (tickerFlow.advance(TickerFeed.scaled(delta, GameOptions.tickerSpeed()))) {
+        boolean ended = tickerFlow.advance(TickerFeed.scaled(delta, GameOptions.tickerSpeed()));
+        pollTickerSounds(); // SND-11: goals, half time, full time
+        if (ended) {
             updateDynamicComponents(); // the final score is the report's header
         } else if (tickerFlow.running()) {
             refreshTicker();
@@ -808,8 +1013,13 @@ public class MatchResultScreenTable extends VisTable {
         // after this build, which took the stage away and dropped the ticker: Skip and Space found nothing to skip)
         if (tickerFlow.build(() -> report.isMinutesKnown() ? intervalTicker(match, tickerGoals(report)) : null)) {
             buildTicker(homeClub, awayClub, match);
+            // SND-11: the ticker's sounds, the kick-off whistle at once
+            tickerSoundYear = seasonYear(match);
+            tickerSounds = new TickerSounds(tickerFlow.ticker());
+            pollTickerSounds();
             return;
         }
+        tickerSounds = null;
 
         // Format date
         DateTimeFormatter dateFormatter = GameFormat.formatter(GameFormat.MEDIUM); // U-12: the game language, not the machine's
@@ -845,22 +1055,28 @@ public class MatchResultScreenTable extends VisTable {
         boardRow.add(awayCrest).padLeft(UiTheme.space("sm"));
         card.add(boardRow).center().row();
 
-        // Result
-        String result;
-        if (match.getHomeGoals() != null && match.getAwayGoals() != null) {
-            if (match.getHomeGoals() > match.getAwayGoals()) {
-                result = LanguageModLoader.format("match_won", homeClub.getName());
-            } else if (match.getAwayGoals() > match.getHomeGoals()) {
-                result = LanguageModLoader.format("match_won", awayClub.getName());
-            } else {
-                result = LanguageModLoader.getValue("match_draw");
-            }
-        } else {
-            result = LanguageModLoader.getValue("match_no_result");
+        // Result (POL-27: "after extra time" where the score came after it, with the small a.e.t. tag under the board)
+        boolean extraTime = Boolean.TRUE.equals(match.getExtraTime());
+        String result = com.rndmodgames.futtoboru.engine.cup.FullTimeWords.resultLine(homeClub.getName(),
+                awayClub.getName(), match.getHomeGoals(), match.getAwayGoals(), extraTime);
+        if (extraTime) {
+            VisLabel aetTag = CompetitionUi.dim(com.rndmodgames.futtoboru.engine.cup.FullTimeWords.scoreTag(true));
+            aetTag.setName(AET_TAG_NAME);
+            card.add(aetTag).center().padTop(UiTheme.space("xxs")).row();
         }
         VisLabel resultLabel = new WrapLabel(result);
         resultLabel.setColor(UiTheme.color("text.heading"));
         card.add(resultLabel).center().padTop(UiTheme.space("xs")).row();
+        // POL-11: the tie's state after this match: the aggregate, and how a level tie was settled
+        String tieLine = com.rndmodgames.futtoboru.engine.cup.FullTimeWords.lineOf(game.getSession().getGame(), match,
+                Futtoboru.randomOf(game));
+        if (tieLine != null) {
+            VisLabel tieLabel = new WrapLabel(tieLine, Align.center);
+            tieLabel.setName(TIE_LINE_NAME);
+            tieLabel.setColor(UiTheme.color("text.heading"));
+            tieLabel.setWrap(true);
+            card.add(tieLabel).width(cardInner()).center().padTop(UiTheme.space("xxs")).row();
+        }
         card.add(CompetitionUi.dim(LanguageModLoader.format("match_date_time", matchDate, matchTime))).center()
             .padTop(UiTheme.space("xxs")).row();
         // UX-D9b: both clubs as links (their pages), the ground / weather / gate in one line under the date
@@ -887,6 +1103,7 @@ public class MatchResultScreenTable extends VisTable {
         card.add(groundLine).width(cardInner()).center().padTop(UiTheme.space("xxs")).row();
         this.row().padTop(UiTheme.space("md"));
         this.add(card).width(column).row();
+        this.add(nextButton()).width(column).padTop(UiTheme.space("sm")).row(); // POL-27: the one primary click
 
         // Details: ground, type, attendance, capacity. P2-14: the ground played at is the match's neutral
         // venue (a cup semi-final or final), else the home club's, shown with its picture
@@ -906,6 +1123,7 @@ public class MatchResultScreenTable extends VisTable {
         addFact(facts, LanguageModLoader.getValue("match_venue"), venueName);
         addFact(facts, LanguageModLoader.getValue("match_type_label"), matchType);
         addFact(facts, LanguageModLoader.getValue("match_attendance"), attendance);
+        addGateFacts(facts, match, homeClub, ground); // POST-MATCH-GATE-2: the secretary's own matches, home and away
         if (ground != null && ground.getCapacity() != null) {
             // STARS-04 (D46): the ground's size as a word (and its stars), the figure only with "Show figures"
             addFact(facts, LanguageModLoader.getValue("match_capacity"), com.rndmodgames.futtoboru.tables.club.GroundRating
@@ -1020,6 +1238,35 @@ public class MatchResultScreenTable extends VisTable {
         this.add(reportTable).width(column).padBottom(UiTheme.space("lg")).row();
     }
 
+    /** POL-27: the name of the a.e.t. tag under the scoreboard (tests) */
+    static final String AET_TAG_NAME = "result-aet-tag";
+    /** POL-27: the name of the one primary button of the full-time panel (tests) */
+    public static final String NEXT_NAME = "result-next";
+
+    /**
+     * POL-27: the one primary click of the full-time panel: back to the desk, the screen the match was opened from
+     * (Home when there is none). Enter does the same (MainGameScreen); Space stays the bar's Continue.
+     */
+    private VisTable nextButton() {
+        VisTable bar = new VisTable();
+        VisTextButton next = new VisTextButton(LanguageModLoader.getValue("pol27_back_desk"),
+                UiTheme.style("button.primary"));
+        next.setName(NEXT_NAME);
+        next.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
+            @Override
+            public void changed(com.badlogic.gdx.scenes.scene2d.utils.ChangeListener.ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
+                MainMenuManager menu = game.getGameEngine() == null ? null : game.getGameEngine().getMainMenuManager();
+                if (menu != null) {
+                    menu.leaveMatchResult();
+                }
+            }
+        });
+        bar.add(next).center();
+        bar.row();
+        bar.add(CompetitionUi.dim(LanguageModLoader.getValue("pol27_back_hint"))).center().padTop(UiTheme.space("xxs"));
+        return bar;
+    }
+
     /** REF-01: the report's sentence on the officials */
     static final String OFFICIALS_REPORT_NAME = "result-officials-report";
 
@@ -1036,11 +1283,13 @@ public class MatchResultScreenTable extends VisTable {
         SaveGame save = game.getSession().getGame();
         MatchOfficials.Crew crew = MatchOfficials.of(save, match);
         java.util.Map<String, Integer> seen = MatchOfficials.exposure(save, save.getCurrentClub());
-        OfficialsCard.addRow(facts, LanguageModLoader.getValue("official_referee"), crew.referee(), save.getCurrentClub(), seen);
+        java.util.Map<String, Integer> season = MatchOfficials.exposureInSeasonOf(save, save.getCurrentClub(), match);
+        OfficialsCard.addRow(facts, LanguageModLoader.getValue("official_referee"), crew.referee(), save.getCurrentClub(), seen,
+                season);
         OfficialsCard.addRow(facts, OfficialsCard.umpireLabel(homeClub, crew.linesmen()), crew.homeUmpire(),
-                save.getCurrentClub(), seen);
+                save.getCurrentClub(), seen, season);
         OfficialsCard.addRow(facts, OfficialsCard.umpireLabel(awayClub, crew.linesmen()), crew.awayUmpire(),
-                save.getCurrentClub(), seen);
+                save.getCurrentClub(), seen, season);
     }
 
     /** MD-01h: the full-time lines of the captain and the trainer; empty when the match is not the secretary's */
@@ -1209,6 +1458,70 @@ public class MatchResultScreenTable extends VisTable {
         MatchPreviewData.Forecast f = MatchPreviewData.forecast(new MatchWeather(surfaces[in.surface()], in.wetness()));
         return LanguageModLoader.format("match_weather_value", LanguageModLoader.getValue(f.skyKey()),
                 LanguageModLoader.getValue(f.groundKey()));
+    }
+
+    /** POST-MATCH-GATE: the name of the gate-money fact value and of the assistant's note (tests) */
+    static final String GATE_NAME = "result-gate-money";
+    static final String GATE_NOTE_NAME = "result-gate-note";
+
+    /** POST-MATCH-GATE-2: the name of the ground-fill line (tests) */
+    static final String GATE_FILL_NAME = "result-gate-fill";
+
+    /**
+     * POST-MATCH-GATE / -2: for the secretary's match, home or away: the gross gate, the League levy and visitors'
+     * share the books hold, the club's own take, how full the ground was, and (home only) the assistant's crowd note.
+     * Display only: every sum is read from the ledger rows the gate rules booked.
+     */
+    private void addGateFacts(VisTable facts, Match match, Club homeClub, Stadium ground) {
+        com.rndmodgames.futtoboru.system.SaveGame save = game.getSession().getGame();
+        Club me = save != null ? save.getCurrentClub() : null;
+        if (me == null || homeClub == null || NeutralVenues.isNeutral(match)
+                || match.getMatchRevenue() == null || match.getAttendance() == null) {
+            return;
+        }
+        boolean home = me == homeClub;
+        if (!home && !(match.getAwayClubId() != null && match.getAwayClubId().equals(me.getId()))) {
+            return;
+        }
+        com.rndmodgames.futtoboru.engine.finances.GateFacts.Facts gate =
+                com.rndmodgames.futtoboru.engine.finances.GateFacts.of(me, homeClub, match, ground);
+        if (gate == null) {
+            return;
+        }
+        addFact(facts, LanguageModLoader.getValue("pmg_gross_label"),
+                com.rndmodgames.futtoboru.engine.finances.BookMoney.text(me, gate.gross()));
+        if (gate.levy().signum() > 0) {
+            addFact(facts, LanguageModLoader.getValue("pmg_levy_label"),
+                    com.rndmodgames.futtoboru.engine.finances.BookMoney.text(me, gate.levy()));
+        }
+        if (gate.visitorsShare().signum() != 0) {
+            addFact(facts, LanguageModLoader.getValue(gate.visitorsShare().signum() < 0 ? "pmg_share_paid_label"
+                    : "pmg_share_got_label"), com.rndmodgames.futtoboru.engine.finances.BookMoney.text(me,
+                            gate.visitorsShare().abs()));
+        }
+        WrapLabel money = new WrapLabel(com.rndmodgames.futtoboru.engine.finances.BookMoney.text(me, gate.take()));
+        money.setName(GATE_NAME);
+        facts.add(CompetitionUi.dim(LanguageModLoader.getValue(home ? "pmg_gate_label" : "pmg_take_label"))).left()
+                .width(UiTheme.size("col.long")).padTop(UiTheme.space("xxs"));
+        facts.add(money).left().padTop(UiTheme.space("xxs")).row();
+        String fill = com.rndmodgames.futtoboru.engine.finances.GateFacts.fillText(gate);
+        if (!fill.isEmpty()) {
+            WrapLabel fillLabel = new WrapLabel(fill);
+            fillLabel.setName(GATE_FILL_NAME);
+            facts.add(CompetitionUi.dim(LanguageModLoader.getValue("pmg_fill_label"))).left()
+                    .width(UiTheme.size("col.long")).padTop(UiTheme.space("xxs"));
+            facts.add(fillLabel).left().padTop(UiTheme.space("xxs")).row();
+        }
+        com.rndmodgames.futtoboru.engine.finances.GateNote.Note note = home
+                ? com.rndmodgames.futtoboru.engine.finances.GateNote.of(save, homeClub, match) : null;
+        if (note != null) {
+            WrapLabel words = WrapLabel.wrapped(com.rndmodgames.futtoboru.engine.finances.GateNote.words(homeClub, note));
+            words.setName(GATE_NOTE_NAME);
+            facts.add(CompetitionUi.dim(LanguageModLoader.getValue("pmg_note_label"))).left().top()
+                    .width(UiTheme.size("col.long")).padTop(UiTheme.space("xxs"));
+            // POL-23b: the assistant's crowd note is a sentence: it wraps in what the picture leaves
+            facts.add(words).left().growX().minWidth(WrapLabel.narrowest()).padTop(UiTheme.space("xxs")).row();
+        }
     }
 
     /** a label/value line of the match facts */

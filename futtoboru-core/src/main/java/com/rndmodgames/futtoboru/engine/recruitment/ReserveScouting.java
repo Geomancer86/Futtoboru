@@ -154,7 +154,7 @@ public final class ReserveScouting {
             judges.add(LanguageModLoader.getValue("trial_judge_trainer"));
         }
         Message m = new Message();
-        m.setId(game.getIdAllocator().nextId());
+        m.setId(game.nextLetterId());
         m.setCategory(MessageCategory.RECRUITMENT);
         m.setMessageType(Trials.MSG_TRIAL);
         m.setPriority(MessagePriority.NORMAL);
@@ -181,7 +181,7 @@ public final class ReserveScouting {
      */
     public static ShortlistEntry localStandout(SaveGame game, Club club, boolean home, String side, LocalDate day,
             RandomSource root) {
-        PoolRegion region = CandidatePools.regionOf(club);
+        PoolRegion region = CandidatePools.regionOf(game, club);
         if (game == null || club == null || region == null || root == null) {
             return null;
         }

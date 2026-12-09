@@ -20,11 +20,34 @@ import com.rndmodgames.futtoboru.data.IntervalWord;
  * @param homeSub    SUB-07: the secretary's tactical substitution for the home side (null: the trainer's plan,
  *                   {@code Order.KEEP}: no change); acts only where the rule of the day is {@code ANY}
  * @param awaySub    SUB-07: the away side's
+ * @param cuts       SUB-INSTANT-STOP: the score at 60' and 75' when the second half was drawn in stages for the
+ *                   secretary's stops (null: one second half, as ever)
  */
 public record IntervalDecisions(IntervalWord homeWord, IntervalWord awayWord, Map<Long, HurtCall> homeCalls,
         Map<Long, HurtCall> awayCalls, com.rndmodgames.futtoboru.data.Tactic homeTactic,
         com.rndmodgames.futtoboru.data.Tactic awayTactic, InstantSubstitutes.Order homeSub,
-        InstantSubstitutes.Order awaySub) {
+        InstantSubstitutes.Order awaySub, Cuts cuts) {
+
+    /**
+     * SUB-INSTANT-STOP: the match's goals at 60' and 75' (cumulative, first half included, penalty kicks apart) when
+     * the second half was played in stages; the goal minutes of each stage then fall inside it.
+     */
+    public record Cuts(int home60, int away60, int home75, int away75) {
+    }
+
+    /** SUB-07: the full decisions, the second half in one piece. */
+    public IntervalDecisions(IntervalWord homeWord, IntervalWord awayWord, Map<Long, HurtCall> homeCalls,
+            Map<Long, HurtCall> awayCalls, com.rndmodgames.futtoboru.data.Tactic homeTactic,
+            com.rndmodgames.futtoboru.data.Tactic awayTactic, InstantSubstitutes.Order homeSub,
+            InstantSubstitutes.Order awaySub) {
+        this(homeWord, awayWord, homeCalls, awayCalls, homeTactic, awayTactic, homeSub, awaySub, null);
+    }
+
+    /** SUB-INSTANT-STOP: these decisions with the staged second half's score at the stops. */
+    public IntervalDecisions withCuts(Cuts staged) {
+        return new IntervalDecisions(homeWord, awayWord, homeCalls, awayCalls, homeTactic, awayTactic, homeSub,
+                awaySub, staged);
+    }
 
     /** Nothing decided at the interval. */
     public static final IntervalDecisions NONE = new IntervalDecisions(null, null);

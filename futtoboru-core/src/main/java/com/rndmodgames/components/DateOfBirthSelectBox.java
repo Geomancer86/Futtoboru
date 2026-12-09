@@ -22,10 +22,10 @@ import com.kotcrab.vis.ui.widget.VisTable;
 public class DateOfBirthSelectBox extends VisTable {
 
     /** the youngest and oldest a secretary of the time could start at (placeholder, D30) */
-    public static final int MIN_AGE = 20;
-    public static final int MAX_AGE = 60;
-    /** the age the year box starts at */
-    public static final int DEFAULT_AGE = 30;
+    public static final int MIN_AGE = com.rndmodgames.futtoboru.system.OwnerAge.MIN_AGE;
+    public static final int MAX_AGE = com.rndmodgames.futtoboru.system.OwnerAge.MAX_AGE;
+    /** the age the year box starts at (FIX-OWNER-AGE: about 35 before the start) */
+    public static final int DEFAULT_AGE = com.rndmodgames.futtoboru.system.OwnerAge.DEFAULT_AGE;
 
     public static final String DAY = "day";
     public static final String MONTH = "month";
@@ -165,7 +165,8 @@ public class DateOfBirthSelectBox extends VisTable {
 
     /** the first and last year of birth offered for a career starting in this year */
     public static int[] yearRange(int careerStartYear) {
-        return new int[] { careerStartYear - MAX_AGE, careerStartYear - MIN_AGE };
+        // FIX-OWNER-AGE: the last year born late in December is still MIN_AGE on an early start day
+        return new int[] { careerStartYear - MAX_AGE, careerStartYear - MIN_AGE - 1 };
     }
 
     /** the month names of the locale, capitalised (Latin American Spanish uses Spain's names) */

@@ -131,6 +131,136 @@ class FinancesScreenLayoutTest extends BaseTest {
         }
     }
 
+    /**
+     * POL-07 (D46), at 1280x720 and 2560x1440: a fee that crossed moneys this season shows in the books with our side
+     * in normal type and theirs after it in small type; a season without one has no such block.
+     */
+    @Test
+    void aFeeAcrossMoneysShowsOursAndTheirsInTheBooks() {
+        Club club = world.club(0);
+        Stage stage = stage();
+        try {
+            assertTrue(screen(stage, SIZES[0]).findActor("finance-fees-head") == null, "no fee, no block");
+        } finally {
+            stage.dispose();
+        }
+        // we sold a man to a club keeping its books in pesos: 480,000 m$n at 480 to the pound, paid in 1888 sterling
+        com.rndmodgames.futtoboru.data.recruitment.Approach a = new com.rndmodgames.futtoboru.data.recruitment.Approach(
+                world.club(1).getId(), club.getId(), 1L, 0, LocalDateTime.of(1888, 9, 20, 12, 0),
+                LocalDateTime.of(1888, 9, 26, 12, 0));
+        a.setId(world.game.getIdAllocator().nextId());
+        a.setFeeCurrency("ars-mn");
+        a.setFeeOriginal(new BigDecimal("480000"));
+        a.setFeeReceivedCurrency(com.rndmodgames.futtoboru.engine.finances.Amount.GBP);
+        a.setFeeRate(new BigDecimal("0.0020833333"));
+        a.setFeeAgreed(LocalDateTime.of(1888, 9, 20, 12, 0));
+        world.game.getApproaches().add(a);
+        for (float[] size : new float[][] { { 1280, 720, 1 }, { 2560, 1440, 2 } }) {
+            stage = stage();
+            try {
+                FinancesScreenTable screen = screen(stage, size);
+                String where = (int) size[0] + "x" + (int) size[1];
+                assertNotNull(screen.findActor("finance-fees-head"), where + ": the block");
+                Label small = screen.findActor(com.rndmodgames.futtoboru.tables.ForeignMoneyCell.THEIRS);
+                assertNotNull(small, where + ": theirs, small");
+                assertTrue(small.getText().toString().contains("m$n"), where + ": " + small.getText());
+                Label ours = screen.findActor(com.rndmodgames.futtoboru.tables.ForeignMoneyCell.OURS);
+                assertNotNull(ours, where + ": ours");
+                assertTrue(small.getStyle().font.getScaleY() <= ours.getStyle().font.getScaleY(), where + ": small type");
+                assertFitsSideways(stage, screen, where);
+            } finally {
+                stage.dispose();
+            }
+        }
+        world.game.getApproaches().remove(a);
+    }
+
+    /**
+     * POL-09 (D46), at 1280x720 and 2560x1440: before the League's payment of the season the Finances screen says what
+     * pools and television money to expect; none in 1888-89, and none once it is paid.
+     */
+    @Test
+    void thePoolsAndTelevisionMoneyShowsUntilItIsPaid() {
+        Club club = world.club(0);
+        Stage stage = stage();
+        try {
+            assertTrue(screen(stage, SIZES[0]).findActor("finance-distribution-forecast") == null, "none in 1888");
+        } finally {
+            stage.dispose();
+        }
+        world.game.setGameStartDate(LocalDateTime.of(1964, 8, 1, 12, 0));
+        world.game.setGameDate(LocalDateTime.of(1965, 2, 6, 12, 0));
+        com.rndmodgames.futtoboru.data.League league = new com.rndmodgames.futtoboru.data.League();
+        league.setDataId("football-league");
+        league.setLeagueClubs(new ArrayList<>(List.of(club, world.club(1))));
+        club.setCurrentLeague(league);
+        com.rndmodgames.futtoboru.engine.recruitment.Shortlists.receiveBooks(club, new BigDecimal("4200"),
+                LocalDateTime.of(1964, 5, 1, 12, 0), com.rndmodgames.futtoboru.engine.finances.LeagueDistributions.TAG);
+        for (float[] size : new float[][] { { 1280, 720, 1 }, { 2560, 1440, 2 } }) {
+            stage = stage();
+            try {
+                FinancesScreenTable screen = screen(stage, size);
+                String where = (int) size[0] + "x" + (int) size[1];
+                Label line = screen.findActor("finance-distribution-forecast");
+                assertNotNull(line, where + ": the forecast line");
+                assertTrue(line.getText().toString().contains("Pools and television money"), where);
+                assertTrue(line.getText().toString().contains("4,200") || line.getText().toString().contains("4200"),
+                        where + ": last year's figure: " + line.getText());
+                assertFitsSideways(stage, screen, where);
+            } finally {
+                stage.dispose();
+            }
+        }
+        com.rndmodgames.futtoboru.engine.recruitment.Shortlists.receiveBooks(club, new BigDecimal("4300"),
+                LocalDateTime.of(1965, 1, 20, 12, 0), com.rndmodgames.futtoboru.engine.finances.LeagueDistributions.TAG);
+        stage = stage();
+        try {
+            assertTrue(screen(stage, SIZES[0]).findActor("finance-distribution-forecast") == null, "paid: gone");
+        } finally {
+            stage.dispose();
+        }
+    }
+
+    /**
+     * MONEY-EVENTS-b, at 960x540 and 1280x720: a club with a grant and a loan (a fictional row, as Everton's after a
+     * 1966 date would be) shows "Grants and one-off money", "Loan still owed" and "Loan repaid", and they fit.
+     */
+    @Test
+    void aGrantAndALoanShowTheirLinesAndFit() {
+        Club club = world.club(0);
+        LocalDateTime day = LocalDateTime.of(1888, 10, 1, 0, 0);
+        com.rndmodgames.futtoboru.finances.Budget budget = new com.rndmodgames.futtoboru.finances.Budget();
+        budget.setSeason(1888);
+        budget.setFacilityLimit(new BigDecimal("600"));
+        club.setBudget(budget);
+        club.getMoneyEvents().add(new com.rndmodgames.futtoboru.data.ClubMoneyEntry("t-grant", day, "grant",
+                new BigDecimal("250"), "towards the works"));
+        com.rndmodgames.futtoboru.data.ClubMoneyEntry loan = new com.rndmodgames.futtoboru.data.ClubMoneyEntry("t-loan",
+                day, "loan", new BigDecimal("300"), "a loan for the stand");
+        loan.setOwed(new BigDecimal("200"));
+        loan.setPerSeason(new BigDecimal("100"));
+        club.getMoneyEvents().add(loan);
+        club.getMoneyEvents().add(new com.rndmodgames.futtoboru.data.ClubMoneyEntry("t-loan", day.plusDays(2),
+                "repayment", new BigDecimal("-100"), "a loan for the stand"));
+        for (float[] size : new float[][] { { 960, 540, 1 }, { 1280, 720, 1 } }) {
+            Stage stage = stage();
+            try {
+                FinancesScreenTable screen = screen(stage, size);
+                String where = (int) size[0] + "x" + (int) size[1];
+                assertNotNull(screen.findActor(FinancesScreenTable.MONEY_EVENT_ROW), where + ": grants line");
+                assertNotNull(screen.findActor(FinancesScreenTable.MONEY_EVENT_LOAN_ROW), where + ": loan owed line");
+                assertNotNull(screen.findActor(FinancesScreenTable.MONEY_EVENT_REPAID_ROW), where + ": repaid line");
+                String all = text(screen);
+                assertTrue(all.contains("Grants and one-off money"), where);
+                assertTrue(all.contains("Loan still owed"), where);
+                assertTrue(all.contains("Loan repaid"), where);
+                assertFitsSideways(stage, screen, where);
+            } finally {
+                stage.dispose();
+            }
+        }
+    }
+
     private static Object defaultOf(Class<?> type) {
         if (type == boolean.class) {
             return false;
@@ -201,6 +331,36 @@ class FinancesScreenLayoutTest extends BaseTest {
         return i;
     }
 
+    /** GATE65-01: a season with levy and visitors' shares shows one gate-rules line; a plain 1888 gate shows none. */
+    @Test
+    void theGateRulesLineShowsOnlyWhenARuleRan() {
+        Club club = world.club(0);
+        Stage stage = stage();
+        try {
+            assertTrue(screen(stage, SIZES[0]).findActor("finance-gate-rules-line") == null, "no rule, no line");
+        } finally {
+            stage.dispose();
+        }
+        com.rndmodgames.futtoboru.data.MatchIncome home = income(11L, com.rndmodgames.futtoboru.data.Match.LEAGUE_MATCH,
+                LocalDateTime.of(1888, 9, 8, 15, 0), "100");
+        home.setLeagueLevy(new BigDecimal("4"));
+        home.setVisitorsShare(new BigDecimal("-19.2"));
+        club.getMatchIncomes().add(home);
+        for (float[] size : SIZES) {
+            stage = stage();
+            try {
+                FinancesScreenTable screen = screen(stage, size);
+                String where = (int) size[0] + "x" + (int) size[1];
+                Label line = screen.findActor("finance-gate-rules-line");
+                assertNotNull(line, where + ": the gate-rules line");
+                assertTrue(line.getText().toString().contains("Gate rules"), where + ": " + line.getText());
+                assertFitsSideways(stage, screen, where);
+            } finally {
+                stage.dispose();
+            }
+        }
+    }
+
     /** FIX-INCOME (playtest 4 Dec, bug 6): tickets sold ahead for the next home match get their own row; rows add up. */
     @Test
     void theMatchDayRowsAddUpToTheTotal() {
@@ -222,6 +382,30 @@ class FinancesScreenLayoutTest extends BaseTest {
                     "no empty other row");
         } finally {
             stage.dispose();
+        }
+    }
+
+    /** CONT-14: a continental cup's gates have their own line, by the cup's name, out of the domestic cup row. */
+    @Test
+    void aContinentalCupHasItsOwnIncomeLineByName() {
+        Club club = world.club(0);
+        club.getMatchIncomes().add(income(1L, com.rndmodgames.futtoboru.data.Match.CUP_MATCH,
+                LocalDateTime.of(1888, 9, 8, 15, 0), "40"));
+        com.rndmodgames.futtoboru.data.MatchIncome ec = income(2L, com.rndmodgames.futtoboru.data.Match.CUP_MATCH,
+                LocalDateTime.of(1888, 9, 22, 15, 0), "95");
+        ec.setCompetitionName("European Champion Clubs' Cup");
+        club.getMatchIncomes().add(ec);
+        for (float[] size : SIZES) {
+            Stage stage = stage();
+            try {
+                FinancesScreenTable screen = screen(stage, size);
+                String where = (int) size[0] + "x" + (int) size[1];
+                assertEquals(List.of("European Champion Clubs' Cup"), screen.continentalNames(club), where);
+                assertTrue(text(screen).contains("European Champion Clubs' Cup"), where + ": the line names the cup");
+                assertFitsSideways(stage, screen, where);
+            } finally {
+                stage.dispose();
+            }
         }
     }
 
@@ -431,6 +615,38 @@ class FinancesScreenLayoutTest extends BaseTest {
                 assertTrue(image.getWidth() > 0 && image.getHeight() > 0, where);
                 assertTrue(text(card).contains(LanguageModLoader.getValue("fin_chart_income")), where + ": legend");
                 assertFalse(text(card).contains("{"), where);
+                assertFitsSideways(stage, screen, where);
+            } finally {
+                stage.dispose();
+            }
+        }
+    }
+
+    /** GP-11, at 960x540 and 1280x720: the season forecast lists its lines with their whys, the end balance and a warning */
+    @Test
+    void theSeasonForecastCardFitsAndWarnsBelowZero() {
+        world.game.setGameStartDate(LocalDateTime.of(1888, 9, 3, 0, 0));
+        Club club = world.club(0);
+        club.setClubBalance(new BigDecimal("10"));
+        for (int w = 0; w < 4; w++) { // running costs far above the money in hand
+            LocalDateTime at = LocalDateTime.of(1888, 9, 8, 12, 0).plusWeeks(w);
+            ClubExpenses e = new ClubExpenses(club.getId(), at, at.plusWeeks(1), "WEEKLY");
+            e.setOtherExpenses(new BigDecimal("500"));
+            club.getExpensesHistory().add(e);
+        }
+        for (float[] size : new float[][] { { 960, 540, 1 }, { 1280, 720, 1 } }) {
+            Stage stage = stage();
+            try {
+                FinancesScreenTable screen = screen(stage, size);
+                String where = (int) size[0] + "x" + (int) size[1];
+                Group card = screen.findActor(FinancesScreenTable.SEASON_CARD);
+                assertNotNull(card, where + ": the season forecast card");
+                String all = text(card);
+                assertTrue(all.contains(LanguageModLoader.getValue("finances_season_end")), where + ": " + all);
+                assertNotNull(card.findActor("finance-season-running"), where + ": a running costs line");
+                assertNotNull(card.findActor("finance-season-basis-running"), where + ": the quiet basis mark (MON-65a)");
+                assertNotNull(card.findActor(FinancesScreenTable.SEASON_WARNING), where + ": the warning below zero");
+                assertFalse(all.contains("{"), where + ": " + all);
                 assertFitsSideways(stage, screen, where);
             } finally {
                 stage.dispose();

@@ -90,6 +90,11 @@ public final class ViewLights {
      * @param fade       {@link #lampFade} of the moment; 0 adds nothing
      */
     public void addLamps(double halfLength, double halfWidth, int count, double fade) {
+        addLamps(halfLength, halfWidth, count, fade, GAS_RGB, 1);
+    }
+
+    /** As above, in the colour and brightness of the era's street lamps ({@link StreetLamps}). */
+    public void addLamps(double halfLength, double halfWidth, int count, double fade, int rgb, double brightness) {
         if (fade <= 0 || count <= 0) {
             return;
         }
@@ -98,7 +103,7 @@ public final class ViewLights {
         for (int k = 0; k < count; k++) {
             int slot = k / 2;
             double x = perSide == 1 ? 0 : -halfLength + 2 * halfLength * slot / (perSide - 1);
-            add(x, k % 2 == 0 ? -y : y, LAMP_REACH_M, GAS_RGB, 0.9 * fade, LAMP_FLICKER);
+            add(x, k % 2 == 0 ? -y : y, LAMP_REACH_M, rgb, 0.9 * fade * brightness, LAMP_FLICKER);
         }
     }
 }

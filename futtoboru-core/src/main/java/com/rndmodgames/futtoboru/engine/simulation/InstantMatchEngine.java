@@ -99,6 +99,31 @@ public final class InstantMatchEngine implements MatchEngine {
     /** MATCH-01: the instant result whose second half follows the decisions {@code interval} gives at half time. */
     public InstantMatchEngine(IntervalHook interval) {
         this.interval = interval != null ? interval : IntervalHook.NONE;
+        this.staged = false;
+        this.stopsHome = false;
+        this.stopOrders = Map.of();
+    }
+
+    private InstantMatchEngine(IntervalHook interval, boolean stopsHome, Map<Integer, InstantSubstitutes.Order> orders) {
+        this.interval = interval;
+        this.staged = true;
+        this.stopsHome = stopsHome;
+        this.stopOrders = orders != null ? Map.copyOf(orders) : Map.of();
+    }
+
+    /** SUB-INSTANT-STOP: true when the second half is played in stages (60', 75') for the secretary's stops. */
+    private final boolean staged;
+    private final boolean stopsHome;
+    private final Map<Integer, InstantSubstitutes.Order> stopOrders;
+
+    /**
+     * SUB-INSTANT-STOP: this engine with the second half drawn in three stages (to 60', to 75', to 90', each on its own
+     * stream), so the score at a stop never depends on the order given at it. {@code orders} are the secretary's
+     * tactical orders at 60 and 75 for his side ({@code home}); an order replaces the trainer's change of the day, a
+     * {@link InstantSubstitutes.Order#KEEP} cancels it. The other side keeps its own §6.4 plan.
+     */
+    public InstantMatchEngine withStops(boolean home, Map<Integer, InstantSubstitutes.Order> orders) {
+        return new InstantMatchEngine(interval, home, orders);
     }
 
     @Override
@@ -134,7 +159,9 @@ public final class InstantMatchEngine implements MatchEngine {
         List<Substitution> awaySubs = InstantSubstitutes.of(fixture, false, random);
         home = home.withSubstitutes(homeSubs);
         away = away.withSubstitutes(awaySubs);
-        double homeAdvantage = fixture.neutral() ? 1.0 : HOME_ADVANTAGE_MULTIPLIER;
+        // CAL65-FIX: the post-war home edge (1888-1939 keep CAL-00's)
+        double homeAdvantage = fixture.neutral() ? 1.0
+                : EraScoring.homeAdvantage(fixture, HOME_ADVANTAGE_MULTIPLIER);
 
         // MATCH-04: frost and mud widen the form on the day (the same draw, a wider range); a still dry or wet day
         // keeps CAL-00's range bit for bit
@@ -158,7 +185,9 @@ public final class InstantMatchEngine implements MatchEngine {
         MatchToss toss = MatchToss.draw(fixture.weather(), random.fork("toss"), home.tactic.step("toss"),
                 away.tactic.step("toss"));
         // RULE-EFF2: the laws of the day (added time 1898, the advantage 1903); exactly 1 before, bit for bit
-        double ground = (surface == Surface.MUDDY ? MUD_GOALS : 1.0) * LawGoals.factor(fixture);
+        // CAL65-FIX: the post-war scoring level (exactly 1 before 1946)
+        double ground = (surface == Surface.MUDDY ? MUD_GOALS : 1.0) * LawGoals.factor(fixture)
+                * EraScoring.goals(fixture);
 
         // TAC-02: the tactics' multipliers per half (conditions of the day, counters against the other side)
         boolean mud = surface == Surface.MUDDY;
@@ -207,6 +236,32 @@ public final class InstantMatchEngine implements MatchEngine {
                 decisions.homeSub(), random);
         awaySubs = InstantSubstitutes.tactical(fixture, false, awaySubs, first.awayGoals - first.homeGoals,
                 decisions.awaySub(), random);
+        // SUB-INSTANT-STOP: the secretary's orders at 60' and 75' (his side only; the AI's plan already falls in the
+        // second half), each replacing the trainer's change still to come and checked by the referee as at the interval
+        if (staged) {
+            for (int minute : InstantSubstitutes.STOPS) {
+                InstantSubstitutes.Order order = stopOrders.get(minute);
+                if (order == null) {
+                    continue;
+                }
+                boolean mine = stopsHome;
+                List<Substitution> side = mine ? homeSubs : awaySubs;
+                List<Substitution> kept = new ArrayList<>();
+                for (Substitution sub : side) {
+                    // the trainer's change from this stop on is replaced by the order (earlier ones stand)
+                    if (!(sub.getReason() == Substitution.Reason.TACTICAL && sub.getMinute() >= minute)) {
+                        kept.add(sub);
+                    }
+                }
+                int lead = mine ? first.homeGoals - first.awayGoals : first.awayGoals - first.homeGoals;
+                kept = InstantSubstitutes.tactical(fixture, mine, kept, lead, order, random, minute);
+                if (mine) {
+                    homeSubs = kept;
+                } else {
+                    awaySubs = kept;
+                }
+            }
+        }
         // MATCH-03: each side's hurt men as the interval left them (kept on, on the wing, off; an injury that gets
         // worse is drawn on the side's own stream); with nobody decided the sides are the same objects
         List<MatchInjury> homeAfter = HurtMen.secondHalf(fixture.homeInjuries(), homeSettled.calls(),
@@ -217,21 +272,62 @@ public final class InstantMatchEngine implements MatchEngine {
         Side away2 = away.afterInterval(awayAfter, awaySettled.calls(), awaySubs);
         // TAC-05: a captain's book that put another tactic in force plays the second half by it (no new draw; with no
         // tactic changed the factors are the ones worked out at kick-off, bit for bit)
+        TacticEffect homeLead = home.tactic;
+        TacticEffect awayLead = away.tactic;
         if (decisions.homeTactic() != null || decisions.awayTactic() != null) {
             TacticContext ctx = TacticContext.of(fixture.kickOff()).withAnachronism(fixture.anachronism());
-            TacticEffect h2 = decisions.homeTactic() != null ? TacticCompiler.compile(decisions.homeTactic(), ctx)
+            // TAC65-04: each side's tactic under its own country's gates
+            TacticEffect h2 = decisions.homeTactic() != null
+                    ? TacticCompiler.compile(decisions.homeTactic(), ctx.withCountryOf(fixture.home()))
                     : home.tactic;
-            TacticEffect a2 = decisions.awayTactic() != null ? TacticCompiler.compile(decisions.awayTactic(), ctx)
+            TacticEffect a2 = decisions.awayTactic() != null
+                    ? TacticCompiler.compile(decisions.awayTactic(), ctx.withCountryOf(fixture.away()))
                     : away.tactic;
             homeTactic[2] = tactic(h2, 2, mud, frost, windy, h2.against(a2));
             awayTactic[2] = tactic(a2, 2, mud, frost, windy, a2.against(h2));
+            homeLead = h2;
+            awayLead = a2;
         }
+        // TAC66-04: the side that led at the interval plays its "when ahead" step (neutral without one: bit for bit)
+        homeTactic[2] = ahead(homeTactic[2], homeLead, first.homeGoals > first.awayGoals);
+        awayTactic[2] = ahead(awayTactic[2], awayLead, first.awayGoals > first.homeGoals);
         // MATCH-02: each side's word at the interval moves the second half's goal expectations (no new draw; with
         // nothing said both factors are exactly 1 and the half is MATCH-01's bit for bit)
-        Half second = half(fixture, home2, away2, HALF, FULL_TIME, 1 - firstShare, first.homeGoals, first.awayGoals,
-                decisions.homeGoalFactor() * ground * wind(toss, 2, true),
-                decisions.awayGoalFactor() * ground * wind(toss, 2, false), homeTactic[2], awayTactic[2],
-                random.fork("half:2"));
+        Half second;
+        if (staged) {
+            // SUB-INSTANT-STOP: three stages, each its own stream and its own minutes' share of the half
+            int[] edges = {HALF, 60, 75, FULL_TIME};
+            int homeSoFar = first.homeGoals;
+            int awaySoFar = first.awayGoals;
+            List<Long> homeSecond = new ArrayList<>();
+            List<Long> awaySecond = new ArrayList<>();
+            int[] at = new int[4];
+            for (int k = 0; k < 3; k++) {
+                Half part = half(fixture, home2, away2, edges[k], edges[k + 1],
+                        (1 - firstShare) * (edges[k + 1] - edges[k]) / (double) (FULL_TIME - HALF), homeSoFar,
+                        awaySoFar, decisions.homeGoalFactor() * ground * wind(toss, 2, true),
+                        decisions.awayGoalFactor() * ground * wind(toss, 2, false), homeTactic[2], awayTactic[2],
+                        random.fork("half:2:" + edges[k]));
+                homeSoFar += part.homeGoals;
+                awaySoFar += part.awayGoals;
+                homeSecond.addAll(part.homeScorers);
+                awaySecond.addAll(part.awayScorers);
+                if (k == 0) {
+                    at[0] = homeSoFar;
+                    at[1] = awaySoFar;
+                } else if (k == 1) {
+                    at[2] = homeSoFar;
+                    at[3] = awaySoFar;
+                }
+            }
+            second = new Half(homeSoFar - first.homeGoals, awaySoFar - first.awayGoals, homeSecond, awaySecond);
+            decisions = decisions.withCuts(new IntervalDecisions.Cuts(at[0], at[1], at[2], at[3]));
+        } else {
+            second = half(fixture, home2, away2, HALF, FULL_TIME, 1 - firstShare, first.homeGoals, first.awayGoals,
+                    decisions.homeGoalFactor() * ground * wind(toss, 2, true),
+                    decisions.awayGoalFactor() * ground * wind(toss, 2, false), homeTactic[2], awayTactic[2],
+                    random.fork("half:2"));
+        }
         if (penalties != null) {
             second = penalties(second, home2, away2, HALF, FULL_TIME, first.homeGoals, first.awayGoals,
                     first.homeScorers.size(), first.awayScorers.size(), kicks, penalties, award);
@@ -241,13 +337,54 @@ public final class InstantMatchEngine implements MatchEngine {
         homeScorers.addAll(second.homeScorers);
         List<Long> awayScorers = new ArrayList<>(first.awayScorers);
         awayScorers.addAll(second.awayScorers);
-        MatchOutcome outcome = new MatchOutcome(first.homeGoals + second.homeGoals, first.awayGoals + second.awayGoals,
-                homeScorers, awayScorers, List.of(), List.of(), null, null, null, null,
+        int homeGoals = first.homeGoals + second.homeGoals;
+        int awayGoals = first.awayGoals + second.awayGoals;
+        // INST-PAR: the same stats line the ECS engine saves (shots, corners, possession, substitutes used), on its own
+        // "stats" fork so no other draw moves
+        String stats = statsLine(homeGoals, awayGoals, home, away, homeAfter, awayAfter, homeSubs, awaySubs,
+                random.fork("stats"));
+        MatchOutcome outcome = new MatchOutcome(homeGoals, awayGoals,
+                homeScorers, awayScorers, List.of(), List.of(), null, null, null, stats,
                 new MatchOutcome.HalfScore(first.homeGoals, first.awayGoals), decisions,
                 homeAfter != fixture.homeInjuries() ? homeAfter : null,
                 awayAfter != fixture.awayInjuries() ? awayAfter : null, null, toss, kicks,
                 subs(homeSubs, awaySubs), refused(homeSettled, awaySettled));
         return new Halves(state, outcome);
+    }
+
+    /** INST-PAR: possession bounds of the instant estimate, percent (placeholder, D30). */
+    static final int POSSESSION_MIN = 30;
+    static final int POSSESSION_MAX = 70;
+    /** INST-PAR: shots besides the goals for a side with half the play (placeholder, D30). */
+    static final int SHOTS_BASE = 8;
+
+    /**
+     * INST-PAR: the instant result's {@code T4:} stats line ({@code MatchStats.summary}): possession from each side's
+     * attack times its form on the day, shots its goals plus more drawn by that share, on target its goals plus some of
+     * the rest, corners by its shots; men hurt and substitutes used as the match records them. Draws only on
+     * {@code stats} (placeholder numbers, D30).
+     */
+    static String statsLine(int homeGoals, int awayGoals, Side home, Side away, List<MatchInjury> homeHurt,
+            List<MatchInjury> awayHurt, List<Substitution> homeSubs, List<Substitution> awaySubs,
+            RandomSource stats) {
+        double h = Math.max(0.01, home.strength.attack() * home.form);
+        double a = Math.max(0.01, away.strength.attack() * away.form);
+        int possession = (int) Math.max(POSSESSION_MIN, Math.min(POSSESSION_MAX, Math.round(100 * h / (h + a))));
+        int[] goals = { homeGoals, awayGoals };
+        int[] shots = new int[2];
+        int[] onTarget = new int[2];
+        int[] corners = new int[2];
+        for (int t = 0; t < 2; t++) {
+            double share = (t == 0 ? possession : 100 - possession) / 100.0;
+            int more = (int) Math.round(SHOTS_BASE * 2 * share);
+            shots[t] = goals[t] + more / 2 + stats.nextInt(more / 2 + 1);
+            onTarget[t] = goals[t] + stats.nextInt((shots[t] - goals[t]) / 2 + 1);
+            corners[t] = stats.nextInt(shots[t] / 2 + 3);
+        }
+        int[] hurt = { homeHurt != null ? homeHurt.size() : 0, awayHurt != null ? awayHurt.size() : 0 };
+        int[] subs = { homeSubs != null ? homeSubs.size() : 0, awaySubs != null ? awaySubs.size() : 0 };
+        return com.rndmodgames.futtoboru.engine.report.MatchStats.summary(goals, shots, onTarget, corners, possession,
+                hurt, subs).encode();
     }
 
     /** FIX-UI65: the men of both sides whose substitute the foreigners-per-sheet limit refused (home first). */
@@ -274,6 +411,11 @@ public final class InstantMatchEngine implements MatchEngine {
         return (with > 0) == home ? 1.0 + toss.edge() : 1.0 - toss.edge();
     }
 
+    /** TAC66-04: {@code f} times the "ahead" factors of {@code effect} when its side led at the interval. */
+    static TacticCatalogue.Factors ahead(TacticCatalogue.Factors f, TacticEffect effect, boolean led) {
+        return effect.withAhead(f, led);
+    }
+
     /** TAC-02: a side's tactic multipliers in a half, the counters included (exactly 1 for the default tactic). */
     static TacticCatalogue.Factors tactic(TacticEffect effect, int half, boolean mud, boolean frost, boolean wind,
             TacticCatalogue.Factors counter) {
@@ -294,6 +436,8 @@ public final class InstantMatchEngine implements MatchEngine {
         final int men;
         final double condition;
         final double spirits;
+        /** TAC66-12 (INST-PAR): the named dead-ball men's attack factor (exactly 1 with none named). */
+        final double setPieces;
         /** TAC-02: the side's compiled tactic (TAC-08: with its familiarity and cohesion readings). */
         final TacticEffect tactic;
         /** SUB-03: the side's substitutions in minute order (empty: none), and the sheet and strength after each. */
@@ -320,7 +464,8 @@ public final class InstantMatchEngine implements MatchEngine {
                             kickOff != null ? kickOff.toLocalDate() : null);
             // MOR-03: the eleven's mean spirits move it a little too (exactly 1 at level); no draw
             this.spirits = Spirits.sideFactor(onField);
-            TacticContext context = TacticContext.of(kickOff).withAnachronism(anachronism);
+            this.setPieces = SetPieceSkill.factor(sheet, TeamSheets.squadById(club));
+            TacticContext context = TacticContext.of(kickOff).withAnachronism(anachronism).withCountryOf(club); // TAC65-04
             // TAC-08: the side's familiarity and cohesion move its multipliers and form range (none: as before)
             this.tactic = TacticCompiler.compile(sheet.getTactic(),
                     understanding != null ? understanding.context(context) : context);
@@ -337,6 +482,7 @@ public final class InstantMatchEngine implements MatchEngine {
             this.men = first.men;
             this.condition = first.condition;
             this.spirits = first.spirits;
+            this.setPieces = first.setPieces;
             this.tactic = first.tactic;
             this.form = first.form;
             this.subs = subs;
@@ -539,13 +685,22 @@ public final class InstantMatchEngine implements MatchEngine {
                 * home.condition * home.spirits;
         double awayFactor = away.form * away.hurtFactor(fixture.injuryRules(), from, to)
                 * away.condition * away.spirits;
-        double homeAttack = home.attack(from, to) * homeFactor * homeTactic.attack();
+        // TAC66-12: the named takers' skill (times exactly 1 with none named)
+        double homeAttack = home.attack(from, to) * homeFactor * homeTactic.attack() * home.setPieces;
         double homeDefence = home.defence(from, to) * homeFactor * homeTactic.defence();
-        double awayAttack = away.attack(from, to) * awayFactor * awayTactic.attack();
+        double awayAttack = away.attack(from, to) * awayFactor * awayTactic.attack() * away.setPieces;
         double awayDefence = away.defence(from, to) * awayFactor * awayTactic.defence();
 
-        int homeGoals = generateScore(homeAttack, awayDefence, share * homeWord, MAX_GOALS - homeBefore, random);
-        int awayGoals = generateScore(awayAttack, homeDefence, share * awayWord, MAX_GOALS - awayBefore, random);
+        // CAL65-FIX: the post-war strength exponent (CAL-00's before 1946)
+        double exponent = EraScoring.strengthExponent(fixture, STRENGTH_EXPONENT);
+        // CAL-65d: the era's draw pull on the score so far (0 before 1946 and at kick-off: the half bit for bit)
+        double pull = homeBefore == awayBefore ? 0.0 : EraScoring.drawPull(fixture);
+        double homePull = pull == 0.0 ? 1.0 : homeBefore > awayBefore ? 1.0 - pull : 1.0 + pull;
+        double awayPull = pull == 0.0 ? 1.0 : awayBefore > homeBefore ? 1.0 - pull : 1.0 + pull;
+        int homeGoals = generateScore(homeAttack, awayDefence, share * homeWord * homePull, MAX_GOALS - homeBefore,
+                exponent, random);
+        int awayGoals = generateScore(awayAttack, homeDefence, share * awayWord * awayPull, MAX_GOALS - awayBefore,
+                exponent, random);
         // SUB-03: the eleven at the end of the half (a substitute who came on in it may score; the man he replaced not)
         List<Long> homeScorers = scorers(home.sheetAt(to), home.club, home.injuries, to, homeGoals, random);
         List<Long> awayScorers = scorers(away.sheetAt(to), away.club, away.injuries, to, awayGoals, random);
@@ -668,9 +823,15 @@ public final class InstantMatchEngine implements MatchEngine {
      */
     static int generateScore(double teamStrength, double opponentStrength, double halfShare, int cap,
             RandomSource random) {
+        return generateScore(teamStrength, opponentStrength, halfShare, cap, STRENGTH_EXPONENT, random);
+    }
+
+    /** As {@link #generateScore(double, double, double, int, RandomSource)} with its strength exponent (CAL65-FIX). */
+    static int generateScore(double teamStrength, double opponentStrength, double halfShare, int cap, double exponent,
+            RandomSource random) {
         double totalStrength = teamStrength + opponentStrength;
         double share = totalStrength > 0 ? teamStrength / totalStrength : 0.5;
-        double mean = BASE_MEAN_GOALS * Math.pow(2 * share, STRENGTH_EXPONENT) * halfShare;
+        double mean = BASE_MEAN_GOALS * Math.pow(2 * share, exponent) * halfShare;
         double r = random.nextDouble();
         double p = Math.exp(-mean);
         double cumulative = p;

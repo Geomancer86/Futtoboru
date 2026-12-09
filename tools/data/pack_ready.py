@@ -116,6 +116,16 @@ LATAM_LEAGUES = {"argentine-primera-division": "_argentina", "argentine-primera-
                  "ecuadorian-national-championship": "_ecuador-national"}  # R-891: the national championship from 1957
 
 
+def is_leagueless(sj) -> bool:
+    """ARG-PLAY-8b (D61 gate rule): a season.json with an `editions` list holding no league (nothing but cups, or
+    nothing at all), as Argentina 1890 before its first league. Its pack is judged on the clubs, grounds, squads,
+    economy and era rules it can have, not on league members, tables or results. A season.json without `editions`
+    (not yet staged that far) is not leagueless."""
+    if not isinstance(sj, dict) or not isinstance(sj.get("editions"), list):
+        return False
+    return not any(isinstance(e, dict) and "cup" not in str(e.get("competition", "")).lower() for e in sj["editions"])
+
+
 def divisions_of(season: str, sj) -> list[tuple[str, str]]:
     """(competition, file suffix) per League of a season: from the season.json editions, else the fallback dict."""
     comps = {e.get("competition") for e in (sj or {}).get("editions") or [] if isinstance(e, dict)}
@@ -323,7 +333,9 @@ def season_report(season: str, staging: Path, core_root: Path) -> dict:
     sj_path0 = next((p for p in (staging / "seasons" / season / "season.json", core / "seasons" / season / "season.json")
                      if p.exists()), None)
     sj0 = _json(sj_path0, None) if sj_path0 else None
-    divs = divisions_of(season, sj0)
+    leagueless = is_leagueless(sj0)
+    rep["leagueless"] = leagueless
+    divs = [] if leagueless else divisions_of(season, sj0)
     hist_path = next((p for p in (staging / "seasons" / season / "history.json",
                                   core_root / "core" / "seasons" / season / "history.json") if p.exists()), None)
     history = _json(hist_path, []) if hist_path else []
@@ -358,6 +370,11 @@ def season_report(season: str, staging: Path, core_root: Path) -> dict:
             blockers.append(f"{d['label']}: results do not reproduce the table ({len(d['mismatches'])} clubs, "
                             f"e.g. {d['mismatches'][0]})")
         notes += d["exception_notes"]
+    if leagueless:  # the clubs the season fields: those with a squad in it (no league, so no members list)
+        squads0 = _json(staging / "seasons" / season / "squads.json", None)
+        if squads0 is None:
+            squads0 = _json(core_root / "core" / "seasons" / season / "squads.json", [])
+        members = list(dict.fromkeys(s.get("club") for s in squads0 if isinstance(s, dict) and s.get("club")))
     rep["members"] = members
 
     # clubs: core, staging
@@ -383,6 +400,8 @@ def season_report(season: str, staging: Path, core_root: Path) -> dict:
         if cal_year:  # Argentina (D43): calendar from countryCalendars; no FA Cup in that country
             if not any(isinstance(c, dict) and (c.get("league") or {}).get("opens") for c in sj.get("countryCalendars") or []):
                 blockers.append("countryCalendars has no `league` opens/closes")
+        elif leagueless:
+            pass  # no league: no league opens/closes to ask for
         elif not isinstance(sj.get("calendar"), dict):
             blockers.append("season.json has no `calendar`")
         else:
@@ -390,7 +409,7 @@ def season_report(season: str, staging: Path, core_root: Path) -> dict:
             if not lg:
                 blockers.append("calendar has no `league` opens/closes")
         cup = next((e for e in sj.get("editions") or [] if e.get("competition") == FA_CUP), None)
-        if cup is None and not cal_year:
+        if cup is None and not cal_year and not leagueless:
             blockers.append("no fa-cup edition")
         elif cup is not None and not isinstance(cup.get("format"), dict):
             blockers.append("fa-cup edition has no `format` (qualifying rounds, proper clubs, exemption)")

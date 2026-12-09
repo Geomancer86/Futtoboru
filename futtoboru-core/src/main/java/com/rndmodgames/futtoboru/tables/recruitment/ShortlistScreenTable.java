@@ -128,7 +128,8 @@ public class ShortlistScreenTable extends VisTable {
         top.add(PerceptionCard.toggle(game.getSession(), this::updateDynamicComponents)).left()
                 .padLeft(UiTheme.space("lg"));
         this.add(top).left().row();
-        this.add(controls.filterBar(this::updateDynamicComponents)).left().row();
+        this.add(controls.filterBar(this::updateDynamicComponents, today.toLocalDate(), // POS-c
+                com.rndmodgames.futtoboru.engine.country.CountryContext.of(currentClub))).left().row();
 
         VisTable content = new VisTable(true);
         for (ShortlistEntry e : list) {
@@ -259,7 +260,7 @@ public class ShortlistScreenTable extends VisTable {
             rows.add(nameCell).left().top().minWidth(UiTheme.size("col.label"));
             rows.add(new WrapLabel(person.getBirthDate() != null ? String.valueOf(CandidatePools.age(person, today))
                     : "-")).left();
-            rows.add(new WrapLabel(p.getPosition() != null ? text(p.getPosition().labelKey()) : text("position_unknown")))
+            rows.add(new WrapLabel(com.rndmodgames.futtoboru.engine.positions.PlaceWords.name(p)))
                     .left();
             String playsFor = c != null && c.getPlaysFor() != null ? c.getPlaysFor() : text("candidates_no_club");
             // ROLL-FLOW: the free-text columns wrap in a narrow column; the source, who suggested him and since
@@ -355,6 +356,11 @@ public class ShortlistScreenTable extends VisTable {
                 updateDynamicComponents();
             })).left().row();
             end.add(watchControl(p, today)).left().row();
+            VisTable scoutControl = ScoutManControl.build(save, currentClub, p, game.random(),
+                    this::updateDynamicComponents); // GP-03a
+            if (scoutControl != null) {
+                end.add(scoutControl).left().row();
+            }
             end.add(TrialControl.build(game, save, currentClub, p, today, this::updateDynamicComponents)).left();
             rows.add(end).left();
             rows.row();
@@ -457,7 +463,7 @@ public class ShortlistScreenTable extends VisTable {
                     r != null ? r.v().committee().wage().ordinal() : 1, e.getSuggestedBy() != null,
                     c != null ? c.getPlaysFor() : null,
                     e.getSince() != null ? e.getSince().toLocalDate().toEpochDay() : 0,
-                    r != null && r.favoured()));
+                    r != null && r.favoured(), CandidatesScreenTable.placeId(p, currentClub, today.toLocalDate()))); // POS-c
         }
         List<ShortlistEntry> out = new ArrayList<>();
         for (CandidateListData.Item<ShortlistEntry> i : CandidateListData.apply(items, controls.column(),

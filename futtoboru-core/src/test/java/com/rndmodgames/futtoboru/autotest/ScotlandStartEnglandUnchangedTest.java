@@ -33,7 +33,21 @@ class ScotlandStartEnglandUnchangedTest extends BaseTest {
     // FIX-ECORATE), already gives 86e82a6751db6dfc/127/127 (run in a detached develop worktree); this branch the same
     // FIX-SCOTPIN re-pin (was 86e82a6751db6dfc/127/127): MGR-04 (0c9ce09ea) gives a tied committee wage vote to the
     // chairman's casting vote, so some tied wage votes now carry (AI clubs alike): intended rule change, reseeds play
-    static final String PLAYED_DIGEST = "60e438c131164c75/125/125";
+    // GALA-01 (D31): develop itself already gave c50f591424ad03e7/127/127 here (checked with this lane stashed, and with the gala
+    // AI chance at 0 and at the shipped 0.04: the same); the stale pin is re-pinned, the gala data moves nothing in this run
+    // FIX-SCOT88 (D31) re-pin (was c50f591424ad03e7/127/127): this run ticks no other country, so no Scottish coupling can
+    // move it: develop drift only. Develop 3ce6e7ccc already gave 22a627c0e6a83b95/128/128 (moved after DC-04a 31f4b1c97);
+    // batch 29's GAPS-1 merge (a3e62de02: youth-minded managers lean young in AiOffers, AI-to-AI transfers, H-10a/GP-02
+    // with it) gives a70ddaf2ba87a011/129/129 (bisected on first-parent develop); start and fixtures digests unchanged
+    // FIX-START-HOLIDAY re-pin (was a70ddaf2ba87a011/129/129): close-season days before the desk day are lighter (instant
+    // results, no open-market AiOffers.weekly bids, no regen hype, AI squads filled not strengthened), so the pre-season
+    // AI market that GAPS-1 had moved no longer runs before the desk day
+    // FIX-PINS41 re-pin (was 6ca8695ec85a9cde/128/128): bisected to batch 40's FIX-REQUESTS-FLOOD merge (f8c4ffeac; green
+    // on 0ce16c068 before it): low spirits alone no longer raise a transfer or unrest request (a real cause, a cap of two
+    // a month, no new signing or man just picked), so AI squads keep other men and the AI play moves; intended rule change
+    // STAFF-HIRE-2 (8 Dec): every short list now holds a man within the committee band, so AI clubs engage staff sooner and AI play moves
+    // batch 42 (8 Dec), attributed by FIX-PINS42 (bisect): the whole move is POS-b (merged via POS-c, 545a675d4): ContractManager, Poaching, TrialMatches and PositionAssigner read each club's own shape, so 1888 2-2-6/1-2-7 AI clubs sign for it; intended. SUCC-05/08/13/17, H-02b, H03-DATA, SUCC-02/03 and H16-DATA moved nothing here (pin is identical at 545a675d4 and at the tip)
+    static final String PLAYED_DIGEST = "ebe7feb92ef129c6/129/129";
     static final String FIXTURES_DIGEST = "a556eb7bf3c3a148/132";
 
     @AfterAll

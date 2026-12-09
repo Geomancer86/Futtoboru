@@ -30,8 +30,14 @@ public final class CalendarData {
     /** What an entry is. */
     public enum Kind {
         LEAGUE, FA_CUP, COUNTY_CUP, TEST_MATCH, FRIENDLY, TRAINING, MESSAGE,
+        /** CONT-07: a tie of a continental club competition (European Cup, Libertadores) */
+        CONTINENTAL,
         /** QOL-05: deadlines: the retained list opens / closes, a draw, a letter's reply-by day */
-        RETAINED_OPENS, RETAINED_CLOSES, DRAW, REPLY_DUE
+        RETAINED_OPENS, RETAINED_CLOSES, DRAW, REPLY_DUE,
+        /** POL-05: the league's transfer deadline (registrations close); the entry's opponent holds the why line */
+        TRANSFER_DEADLINE,
+        /** TS-02a: the club's August trial match, First XI v Reserves (own: First XI goals, other: Reserves goals) */
+        TRIAL_MATCH
     }
 
     /** QOL-05: the mandatory draw letters (their day is a draw day on the calendar). */
@@ -73,6 +79,10 @@ public final class CalendarData {
         List<Dated> deadlines = deadlines(game.getContractsSeason(), today, game.getAllMessages(),
                 game.getScheduledMessages(),
                 m -> com.rndmodgames.futtoboru.engine.messages.ReplyMarks.awaiting(game, m, today));
+        deadlines = new ArrayList<>(deadlines);
+        deadlines.addAll(transferDeadlines(com.rndmodgames.futtoboru.engine.recruitment.TransferDeadline.markers(game,
+                game.getCurrentClub(), today)));
+        deadlines.addAll(trialMatches(game.getTrialMatches(), game.getCurrentClub()));
         return cells(month, today, game.getCurrentClub(), competitionsOf(game), clubNames(game),
                 game.getScheduledMessages(), deadlines);
     }
@@ -114,6 +124,32 @@ public final class CalendarData {
         return out;
     }
 
+    /** POL-05: the transfer deadline days of the club's league on the calendar, each with its why line. */
+    public static List<Dated> transferDeadlines(
+            List<com.rndmodgames.futtoboru.engine.recruitment.TransferDeadline.Marker> markers) {
+        List<Dated> out = new ArrayList<>();
+        for (com.rndmodgames.futtoboru.engine.recruitment.TransferDeadline.Marker m : markers) {
+            out.add(new Dated(m.date(), deadline(Kind.TRANSFER_DEADLINE, m.why())));
+        }
+        return out;
+    }
+
+    /** TS-02a: the club's trial matches held or played, on their days. */
+    public static List<Dated> trialMatches(List<com.rndmodgames.futtoboru.data.recruitment.TrialMatch> all, Club club) {
+        List<Dated> out = new ArrayList<>();
+        if (all == null || club == null || club.getId() == null) {
+            return out;
+        }
+        for (com.rndmodgames.futtoboru.data.recruitment.TrialMatch t : all) {
+            if (t != null && club.getId().equals(t.getClub()) && t.getDate() != null
+                    && (t.isArranged() || t.isPlayed())) {
+                out.add(new Dated(t.getDate().toLocalDate(), new Entry(Kind.TRIAL_MATCH, null, true, null,
+                        t.isPlayed(), null, t.getFirstGoals(), t.getReserveGoals())));
+            }
+        }
+        return out;
+    }
+
     private static Entry deadline(Kind kind, String subject) {
         return new Entry(kind, null, false, subject, false, null, 0, 0);
     }
@@ -126,7 +162,7 @@ public final class CalendarData {
     /** @return true for a deadline entry (QOL-05) */
     public static boolean isDeadline(Kind kind) {
         return kind == Kind.RETAINED_OPENS || kind == Kind.RETAINED_CLOSES || kind == Kind.DRAW
-                || kind == Kind.REPLY_DUE;
+                || kind == Kind.REPLY_DUE || kind == Kind.TRANSFER_DEADLINE;
     }
 
     /**
@@ -138,7 +174,7 @@ public final class CalendarData {
             return false;
         }
         for (Entry e : cell.entries()) {
-            if (e.match() != null) {
+            if (e.match() != null || e.kind() == Kind.TRIAL_MATCH) {
                 return false;
             }
         }
@@ -239,10 +275,14 @@ public final class CalendarData {
             return "category.league";
         case FA_CUP:
             return "category.cup";
+        case CONTINENTAL:
+            return "category.continental";
         case COUNTY_CUP:
             return "category.recruitment";
         case TEST_MATCH:
             return "category.authority";
+        case TRIAL_MATCH:
+            return "category.recruitment";
         case TRAINING:
             return "state.warning";
         case MESSAGE:
@@ -251,6 +291,7 @@ public final class CalendarData {
         case RETAINED_OPENS:
         case RETAINED_CLOSES:
         case REPLY_DUE:
+        case TRANSFER_DEADLINE:
             return "state.critical";
         default:
             return "text.secondary";
@@ -327,6 +368,9 @@ public final class CalendarData {
         }
         if (m.isTestMatch()) { // LG-1892g: not a cup tie
             return Kind.TEST_MATCH;
+        }
+        if (m.isContinental()) { // CONT-07: never shown as a domestic cup tie
+            return Kind.CONTINENTAL;
         }
         if (type != null && type == Match.CUP_MATCH) {
             for (Competition c : competitions) {

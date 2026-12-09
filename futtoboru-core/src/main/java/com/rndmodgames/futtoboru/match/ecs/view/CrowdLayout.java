@@ -67,6 +67,18 @@ public final class CrowdLayout {
     }
 
     /**
+     * SND-07: the drawn x of the end a side's supporters stand at, as {@link #homeShareAt} places them: the away pocket
+     * behind the +x goal; on a neutral ground the home support behind the -x goal; else the home crowd is all round
+     * the ground ({@code NaN}: no one end).
+     */
+    public static double supportersEndX(boolean home, double halfLength, boolean neutral) {
+        if (!home) {
+            return halfLength;
+        }
+        return neutral ? -halfLength : Double.NaN;
+    }
+
+    /**
      * How a section reacts to a goal heard at strength {@code cheer} (0..1): it cheers a goal for the side it backs
      * and groans, muted ({@link #DEJECTION}), at one against it. Positive = cheer, negative = dejection.
      */

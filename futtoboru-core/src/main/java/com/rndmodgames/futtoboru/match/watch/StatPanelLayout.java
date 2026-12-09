@@ -12,8 +12,8 @@ public final class StatPanelLayout {
 
     /** The panels, in saved order. Never reorder or rename: ids are saved; append only. */
     public enum Panel {
-        POSSESSION("watch_panel_possession", true, 0f, 0.04f),
-        SHOTS("watch_panel_shots", true, 1f, 0.04f),
+        POSSESSION("watch_panel_possession", false, 0f, 0.04f),
+        SHOTS("watch_panel_shots", false, 1f, 0.04f),
         SET_PIECES("watch_panel_set_pieces", false, 0f, 0.40f),
         FOULS("watch_panel_fouls", false, 1f, 0.40f),
         MEN("watch_panel_men", false, 0f, 1f);

@@ -44,6 +44,7 @@ import com.rndmodgames.futtoboru.data.TeamShape;
 import com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue;
 import com.rndmodgames.futtoboru.engine.tactics.TacticFiles;
 import com.rndmodgames.futtoboru.engine.tactics.TacticLibrary;
+import com.rndmodgames.futtoboru.engine.tactics.TacticWords;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.ui.UiTheme;
@@ -209,8 +210,15 @@ class TacticSheetScreenTest extends BaseTest {
                 noOverlaps(sheet, where, overlaps);
                 assertTrue(overlaps.isEmpty(), String.join("\n", overlaps));
                 for (TacticCatalogue.Setting s : TacticCatalogue.loadDefault().settings()) {
+                    boolean settingShown = TacticWords.shown(s, 1888, false, false);
                     for (TacticCatalogue.Step st : s.steps()) {
-                        VisTextButton b = find(sheet, TacticSheetScreenTable.STEP + s.id() + "-" + st.id());
+                        String name = TacticSheetScreenTable.STEP + s.id() + "-" + st.id();
+                        // TAC65-11: the 1958-70 steps and settings are not in the 1888 book
+                        if (!settingShown || !TacticWords.shown(st, false, null, false, false)) {
+                            assertNull(sheet.findActor(name), name + " is not in the 1888 book");
+                            continue;
+                        }
+                        VisTextButton b = find(sheet, name);
                         assertTrue(b.getWidth() > 0, st.ref());
                     }
                 }
@@ -232,6 +240,105 @@ class TacticSheetScreenTest extends BaseTest {
                 }
             } finally {
                 stage.dispose();
+            }
+        }
+    }
+
+    /** TAC65-11: the 1965 tactics book fits 1280x720 and 960x540, reads in 1965 words, and Overlap reaches the sheet */
+    @Test
+    void the1965BookFitsReadsInItsWordsAndTheFullBacksStepReachesTheSheet(@TempDir Path dir) {
+        SaveGame game = game();
+        Club club = game.getCurrentClub();
+        game.setGameDate(java.time.LocalDate.of(1965, 9, 4).atTime(8, 0));
+        String modernMidfield = com.rndmodgames.localization.LanguageModLoader.getValue("tac_set_winghalves_modern");
+        String oldWingHalves = com.rndmodgames.localization.LanguageModLoader.getValue("tac_set_winghalves");
+        float[][] sizes = { { 1280, 720, 1 }, { 960, 540, 1 } };
+        for (float[] size : sizes) {
+            Stage stage = stage(size);
+            try {
+                String where = "1965 " + (int) size[0] + "x" + (int) size[1];
+                TacticSheetScreenTable sheet = new TacticSheetScreenTable(null);
+                sheet.setFilesDir(dir.toFile());
+                sheet.show(game, club, null);
+                float available = stage.getWidth() - UiTheme.size("game.nav.w") - 3 * UiTheme.size("game.gap");
+                Table frame = new Table();
+                frame.setFillParent(true);
+                frame.top().left();
+                frame.add(sheet).top().left().width(available)
+                        .padLeft(UiTheme.size("game.nav.w") + 2 * UiTheme.size("game.gap"));
+                stage.addActor(frame);
+                validate(frame);
+                validate(frame);
+                // the fit pane gives a screen exactly its width: the sheet's narrowest must fit (FIX-FITPANE)
+                assertTrue(sheet.getMinWidth() <= available + EPS, where + ": " + sheet.getMinWidth()
+                        + " at its narrowest, " + available + " available");
+                float right = sheet.localToStageCoordinates(new Vector2(available, 0)).x;
+                List<String> outside = new ArrayList<>();
+                List<Actor> all = new ArrayList<>();
+                actors(sheet, all);
+                for (Actor a : all) {
+                    if ((a instanceof Label || a instanceof Button) && a.isVisible() && a.getWidth() > 0
+                            && a.localToStageCoordinates(new Vector2(a.getWidth(), 0)).x > right + 1) {
+                        outside.add(describe(a));
+                    }
+                }
+                assertTrue(outside.isEmpty(), where + ": past the panel's right edge: " + outside);
+                List<String> overlaps = new ArrayList<>();
+                noOverlaps(sheet, where, overlaps);
+                assertTrue(overlaps.isEmpty(), String.join("\n", overlaps));
+
+                // the full-backs' setting and the 1965 shapes are in the book; the 1891 step is not
+                find(sheet, TacticSheetScreenTable.STEP + "fullBacks-stay");
+                find(sheet, TacticSheetScreenTable.STEP + "fullBacks-overlap");
+                find(sheet, TacticSheetScreenTable.STEP + "shape-fourTwoFour");
+                assertTrue(((VisTextButton) find(sheet, TacticSheetScreenTable.STEP + "shape-fourFourTwo"))
+                        .isDisabled(), where + ": the 4-4-2 greyed until 1966-67");
+                assertNull(sheet.findActor(TacticSheetScreenTable.STEP + "rushKeeper-always"), where);
+
+                // the words: the 1965 labels, no 1888-only word on any label or button
+                List<String> texts = new ArrayList<>();
+                texts(sheet, texts);
+                assertTrue(texts.contains(modernMidfield), where + ": " + modernMidfield);
+                assertFalse(texts.contains(oldWingHalves), where + ": no " + oldWingHalves);
+                List<String> old = new ArrayList<>();
+                for (String text : texts) {
+                    for (java.util.regex.Pattern p : com.rndmodgames.futtoboru.ui.PeriodWordsGuardTest.OLD_ONLY) {
+                        if (p.matcher(text).find()) {
+                            old.add(text);
+                        }
+                    }
+                }
+                assertTrue(old.isEmpty(), where + ": 1888 words on the 1965 book: " + old);
+            } finally {
+                stage.dispose();
+            }
+        }
+        // Overlap reaches the tactic on the team sheet
+        TacticSheetScreenTable sheet = new TacticSheetScreenTable(null);
+        sheet.setFilesDir(dir.toFile());
+        sheet.show(game, club, null);
+        press(sheet, TacticSheetScreenTable.STEP + "fullBacks-overlap");
+        press(sheet, TacticSheetScreenTable.SAVE);
+        assertEquals("overlap", TacticLibrary.active(club).getStep("fullBacks"));
+        assertEquals("overlap", club.getTeamSheet().getTactic().getStep("fullBacks"));
+    }
+
+    private static void actors(Actor a, List<Actor> out) {
+        out.add(a);
+        if (a instanceof Group g && !(a instanceof Button)) {
+            for (Actor c : g.getChildren()) {
+                actors(c, out);
+            }
+        }
+    }
+
+    private static void texts(Actor a, List<String> out) {
+        if (a instanceof Label l && a.isVisible()) {
+            out.add(l.getText().toString());
+        }
+        if (a instanceof Group g) {
+            for (Actor c : g.getChildren()) {
+                texts(c, out);
             }
         }
     }

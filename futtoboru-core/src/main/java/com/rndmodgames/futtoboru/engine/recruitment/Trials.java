@@ -253,7 +253,7 @@ public final class Trials {
             judges.add(LanguageModLoader.getValue("trial_judge_committee"));
         }
         Message m = new Message();
-        m.setId(game.getIdAllocator().nextId());
+        m.setId(game.nextLetterId());
         m.setCategory(MessageCategory.RECRUITMENT);
         m.setMessageType(MSG_TRIAL);
         m.setPriority(MessagePriority.NORMAL);

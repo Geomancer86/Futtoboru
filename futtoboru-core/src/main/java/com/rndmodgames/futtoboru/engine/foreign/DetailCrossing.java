@@ -154,6 +154,10 @@ public final class DetailCrossing {
         DatabaseLoader db = DatabaseLoader.getInstance();
         Club club = db.getClubByDataId(clubDataId);
         Country country = club != null ? club.getCountry() : null;
+        com.rndmodgames.futtoboru.system.generators.NamePool pool = db.getNamePool(country); // RG-1b (England's fallback)
+        if (pool != null) {
+            return AiSquads.Names.of(pool);
+        }
         if (country == null || db.getFirstNames(country).size() < 2 || db.getLastNames(country).size() < 2) {
             country = db.getCountryByDataId("england");
         }

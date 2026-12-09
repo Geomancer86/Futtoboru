@@ -44,7 +44,7 @@ class SecondLeagueTests extends BaseTest {
 
     private void build(long seed) {
         world = new EngineTestWorld(new Futtoboru(seed), 16);
-        world.league.setDataId(Leagues.FOOTBALL_LEAGUE);
+        world.league.setDataId("football-league");
         flRecord = record(world.league);
         world.league.getLeagueClubs().removeAll(world.clubs.subList(12, 16));
 

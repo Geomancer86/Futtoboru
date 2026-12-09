@@ -32,6 +32,17 @@ public final class Captain {
 
     /** The stance he calls: behind late on, go at them; ahead late on, hold what they have; else balanced. */
     public static int stance(int goalDiff, double minute, double leadership) {
+        return stance(goalDiff, minute, leadership, Double.POSITIVE_INFINITY);
+    }
+
+    /**
+     * CAL-65f: as {@link #stance(int, double, double)}, and a level side goes at them from {@code levelMinute} (the
+     * average captain's minute, {@link AiParams#levelAttackMinute}); infinite or past full time, never.
+     */
+    public static int stance(int goalDiff, double minute, double leadership, double levelMinute) {
+        if (goalDiff == 0 && minute >= actsFrom(levelMinute, leadership)) {
+            return TeamPhaseComponent.STANCE_ATTACK;
+        }
         if (goalDiff < 0 && (minute >= actsFrom(LATE_MINUTE, leadership)
                 || goalDiff <= -2 && minute >= actsFrom(DEEP_TROUBLE_MINUTE, leadership))) {
             return TeamPhaseComponent.STANCE_ATTACK;

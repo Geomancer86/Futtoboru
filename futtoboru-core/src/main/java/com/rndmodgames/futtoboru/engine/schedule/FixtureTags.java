@@ -17,13 +17,17 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * which is the same-locality signal the data holds). CUP is a cup-competition tie ({@link Match#CUP_MATCH}): not a
  * league game, a friendly, or a divisional test match. A fixture may be both (a local derby drawn in the FA Cup), so a
  * fixture's tags are a (possibly empty) list, DERBY before CUP.
+ *
+ * <p>CONT-07: CONTINENTAL is a tie of a cross-border club competition ({@link Match#isContinental()}, stamped on the
+ * fixture when it is made); it takes the place of CUP, so a European Cup tie never reads as a domestic cup tie.
  */
 public final class FixtureTags {
 
     /** A mark a fixture can carry, with its word (a bundle key) and theme colour token for the badge. */
     public enum Tag {
         DERBY("fixture_tag_derby", "category.derby"),
-        CUP("fixture_tag_cup", "category.cup");
+        CUP("fixture_tag_cup", "category.cup"),
+        CONTINENTAL("fixture_tag_continental", "category.continental");
 
         private final String wordKey;
         private final String colorToken;
@@ -47,10 +51,18 @@ public final class FixtureTags {
     private FixtureTags() {
     }
 
-    /** True for a cup-competition tie: match type {@link Match#CUP_MATCH}, not a league game, friendly or test match. */
+    /**
+     * True for a domestic cup-competition tie: match type {@link Match#CUP_MATCH}, not a league game, friendly, test
+     * match or continental tie (CONT-07).
+     */
     public static boolean isCup(Match match) {
         return match != null && match.getMatchType() != null && match.getMatchType() == Match.CUP_MATCH
-                && !match.isTestMatch();
+                && !match.isTestMatch() && !match.isContinental();
+    }
+
+    /** CONT-07: true for a tie of a continental club competition (European Cup, Cup Winners' Cup, Libertadores). */
+    public static boolean isContinental(Match match) {
+        return match != null && match.isContinental();
     }
 
     /**
@@ -74,23 +86,37 @@ public final class FixtureTags {
         return Derbies.isDerby(match);
     }
 
-    /** The fixture's tags (DERBY before CUP), reading the clubs from the save. Never null. */
+    /**
+     * CONT-08: true for a continental tie, the match's own kind first, else the kind of its competition in the save
+     * (a tie made before its kind was stamped).
+     */
+    public static boolean isContinental(SaveGame game, Match match) {
+        return isContinental(match) || (match != null && game != null
+                && com.rndmodgames.futtoboru.engine.temporal.ContinentalCalendar.competitionOf(game,
+                        match.getCompetitionId()) != null);
+    }
+
+    /** The fixture's tags (DERBY, then CUP or CONTINENTAL), reading the clubs from the save. Never null. */
     public static List<Tag> of(SaveGame game, Match match) {
-        return build(isDerby(game, match), isCup(match));
+        boolean continental = isContinental(game, match);
+        return build(isDerby(game, match), isCup(match) && !continental, continental);
     }
 
     /** The fixture's tags, looking the clubs up in the database (screens without a save). Never null. */
     public static List<Tag> of(Match match) {
-        return build(isDerby(match), isCup(match));
+        return build(isDerby(match), isCup(match), isContinental(match));
     }
 
-    private static List<Tag> build(boolean derby, boolean cup) {
+    private static List<Tag> build(boolean derby, boolean cup, boolean continental) {
         List<Tag> tags = new ArrayList<>(2);
         if (derby) {
             tags.add(Tag.DERBY);
         }
         if (cup) {
             tags.add(Tag.CUP);
+        }
+        if (continental) {
+            tags.add(Tag.CONTINENTAL);
         }
         return tags;
     }

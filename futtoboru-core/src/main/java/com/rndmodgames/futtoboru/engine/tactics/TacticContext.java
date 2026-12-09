@@ -2,7 +2,8 @@ package com.rndmodgames.futtoboru.engine.tactics;
 
 import java.time.LocalDateTime;
 
-import com.rndmodgames.futtoboru.data.Tactic;
+import com.rndmodgames.futtoboru.data.Tactic;
+
 import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
 /**
@@ -25,9 +26,17 @@ import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
  * @param adherence   TAC-05 hook
  * @param anachronism TAC-13: the world's anachronism option, which lifts the era gates of the tactic steps (never the
  *                    engine gate of a later-era placeholder)
+ * @param country     TAC65-04: the side's country data id for the country-scoped gates ({@code countryFrom}, e.g.
+ *                    catenaccio in Italy from 1960); null: the general gates
  */
 public record TacticContext(int season, Familiarity familiarity, Cohesion cohesion, Adherence adherence,
-        boolean anachronism) {
+        boolean anachronism, String country) {
+
+    /** No country: the general gates. */
+    public TacticContext(int season, Familiarity familiarity, Cohesion cohesion, Adherence adherence,
+            boolean anachronism) {
+        this(season, familiarity, cohesion, adherence, anachronism, null);
+    }
 
     /** Era gates in force (the anachronism option off). */
     public TacticContext(int season, Familiarity familiarity, Cohesion cohesion, Adherence adherence) {
@@ -92,21 +101,31 @@ public record TacticContext(int season, Familiarity familiarity, Cohesion cohesi
 
     /** The same context with the TAC-06 hook. */
     public TacticContext withFamiliarity(Familiarity f) {
-        return new TacticContext(season, f, cohesion, adherence, anachronism);
+        return new TacticContext(season, f, cohesion, adherence, anachronism, country);
     }
 
     /** The same context with the TAC-07 hook. */
     public TacticContext withCohesion(Cohesion c) {
-        return new TacticContext(season, familiarity, c, adherence, anachronism);
+        return new TacticContext(season, familiarity, c, adherence, anachronism, country);
     }
 
     /** The same context with the TAC-05 hook. */
     public TacticContext withAdherence(Adherence a) {
-        return new TacticContext(season, familiarity, cohesion, a, anachronism);
+        return new TacticContext(season, familiarity, cohesion, a, anachronism, country);
     }
 
     /** TAC-13: the same context with the anachronism option (true: era gates lifted). */
     public TacticContext withAnachronism(boolean on) {
-        return new TacticContext(season, familiarity, cohesion, adherence, on);
+        return new TacticContext(season, familiarity, cohesion, adherence, on, country);
+    }
+
+    /** TAC65-04: the same context in {@code countryId} (a country data id; null: the general gates). */
+    public TacticContext withCountry(String countryId) {
+        return new TacticContext(season, familiarity, cohesion, adherence, anachronism, countryId);
+    }
+
+    /** TAC65-04: the same context in {@code club}'s country (null club or country: unchanged). */
+    public TacticContext withCountryOf(com.rndmodgames.futtoboru.data.Club club) {
+        return club == null || club.getCountry() == null ? this : withCountry(club.getCountry().getDataId());
     }
 }

@@ -44,8 +44,15 @@ public final class ScotchProfessors {
     public static final String MSG_NOTICE = "SCOTPRO_NOTICE";
     /** SCOT-PRO2: the one-time letter that points an English club at the Scots (opens Candidates on Scotland) */
     public static final String MSG_POINTER = "SCOTPRO_POINTER";
-    /** SCOT-PRO2: the pointer letter comes on the first day of the season of the ban from this day (1890-91 preseason) */
-    static final LocalDate POINTER_FROM = LocalDate.of(1890, 8, 1);
+    /**
+     * SCOT-PRO2: the pointer letter comes from the poached country's {@code poachPointerFrom} day (countries.json,
+     * DC-06r: Scotland's 1890-91 preseason), or never when the data gives none.
+     */
+    static LocalDate pointerFrom(Club club) {
+        String own = club != null && club.getCountry() != null ? club.getCountry().getDataId() : null;
+        String source = com.rndmodgames.futtoboru.engine.country.CountryFacts.poachSourceOf(own);
+        return source == null ? null : com.rndmodgames.futtoboru.engine.country.CountryFacts.poachPointerFrom(source);
+    }
 
     // results of approach()
     public static final String SENT = "sent";
@@ -55,8 +62,6 @@ public final class ScotchProfessors {
     public static final String BUSY = "busy";
     public static final String NO_MONEY = "no_money";
 
-    static final String SCOTLAND = "scotland";
-    static final String ENGLAND = "england";
 
     /** what sending a man north costs at once (fares, lodging, a drink or two): £3 (placeholder, D30) */
     public static final int EXPENSES_PENCE = 720;
@@ -114,11 +119,11 @@ public final class ScotchProfessors {
     }
 
     public static boolean isScottishClub(Club c) {
-        return c != null && c.getCountry() != null && SCOTLAND.equals(c.getCountry().getDataId());
+        return c != null && c.getCountry() != null && com.rndmodgames.futtoboru.engine.country.CountryFacts.isPoachSource(c.getCountry().getDataId());
     }
 
     public static boolean isEnglishClub(Club c) {
-        return c != null && c.getCountry() != null && ENGLAND.equals(c.getCountry().getDataId());
+        return c != null && c.getCountry() != null && com.rndmodgames.futtoboru.engine.country.CountryFacts.isPoacher(c.getCountry().getDataId());
     }
 
     /** @return true when the lever is open to this club today: an English club in the season of the ban */
@@ -401,7 +406,8 @@ public final class ScotchProfessors {
         LocalDate day = now.toLocalDate();
         Club club = game.getCurrentClub();
         String region = scottishRegion();
-        if (day.isBefore(POINTER_FROM) || !openTo(club, day) || region == null) {
+        LocalDate from = pointerFrom(club);
+        if (from == null || day.isBefore(from) || !openTo(club, day) || region == null) {
             return null;
         }
         game.setScotchPointerSent(true);
@@ -421,7 +427,7 @@ public final class ScotchProfessors {
             return null;
         }
         for (com.rndmodgames.futtoboru.data.recruitment.PoolRegion r : data.getPools().values()) {
-            if (SCOTLAND.equals(r.country())) {
+            if (com.rndmodgames.futtoboru.engine.country.CountryFacts.isPoachSource(r.country())) {
                 return r.dataId();
             }
         }
@@ -432,14 +438,15 @@ public final class ScotchProfessors {
     static void aiApproaches(SaveGame game, LocalDateTime now, RandomSource root) {
         LocalDate day = now.toLocalDate();
         int season = CandidatePools.poolSeason(game, day);
-        double rate = com.rndmodgames.futtoboru.engine.era.Amateurism.strictCountry(SCOTLAND, day) ? AI_A_WEEK_AMATEUR
-                : AI_A_WEEK; // SCOT-PLAY-2
         for (Club club : ContractManager.uniqueClubs(game)) {
             if (club.getId() == null || !isEnglishClub(club) || Shortlists.isHuman(game, club)
                     || openCount(game, club) > 0) {
                 continue;
             }
             RandomSource rng = root.fork("scotpro:ai:" + CandidateSources.clubKey(club) + ":" + day);
+            // SCOT-PLAY-2: slower while the poached country (DC-05b: countries.json poachedBy) is strictly amateur
+            double rate = com.rndmodgames.futtoboru.engine.era.Amateurism.strictCountry(
+                    com.rndmodgames.futtoboru.engine.country.CountryFacts.poachSourceOf(club.getCountry().getDataId()), day) ? AI_A_WEEK_AMATEUR : AI_A_WEEK;
             if (rng.nextDouble() >= rate) {
                 continue;
             }

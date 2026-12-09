@@ -34,6 +34,9 @@ public final class SkylinePass extends EntitySystem implements DrawPass {
     public static final double PARALLAX = 0.8;
     /** Puffs per chimney at full density. */
     public static final int PUFFS = 7;
+    /** Stars in the night sky, and the darkness (0..1) from which they show. placeholder */
+    public static final int STARS = 90;
+    public static final double STAR_DARKNESS = 0.6;
     /** Seconds between wind changes, on average. */
     public static final double GUST_SECONDS = 5;
 
@@ -45,6 +48,8 @@ public final class SkylinePass extends EntitySystem implements DrawPass {
     private double nextGust;
     private int puffsDrawn;
     private int lampsLit;
+    private int steamDrawn;
+    private int starsDrawn;
 
     public SkylinePass(ViewFrame view) {
         super(SystemPriority.DRAW_SKYLINE);
@@ -71,7 +76,10 @@ public final class SkylinePass extends EntitySystem implements DrawPass {
         Batch batch = view.batch();
         batch.begin();
         TextureRegion white = art.white();
-        ViewColors.set(batch, SkylineArt.SKY_TOP, 1f);
+        double darkness = view.kickOff() == null ? 0
+                : LightGrade.darkness(LightGrade.elevationAt(view.kickOff(), view.tick() * view.tickSeconds(),
+                        view.latitude(), view.longitude()));
+        ViewColors.set(batch, NightLight.skyColour(SkylineArt.SKY_TOP, darkness), 1f);
         if (!skyline) {
             batch.draw(white, 0, base, width, Math.max(0, top - base));
             ViewColors.white(batch);
@@ -84,14 +92,74 @@ public final class SkylinePass extends EntitySystem implements DrawPass {
             batch.draw(white, 0, stripTop, width, top - stripTop);
         }
         ViewColors.white(batch);
+        stars(batch, white, darkness, base + sky.height, width, top);
         int offset = Math.floorMod((int) Math.round(cam.x() * PARALLAX), sky.width);
         strip(batch, art.skyline(), sky, offset, base, width);
         if (smoke) {
             smoke(batch, white, sky, offset, base, width, frame.viewSeconds());
         }
+        steam(batch, white, sky, offset, base, width);
         lamps(batch, white, sky, offset, base, width);
         ViewColors.white(batch);
         batch.end();
+    }
+
+    /**
+     * VIEW-STEAM: the plume of a passing train behind the stand ({@link TrainSteam}), at a ground beside a railway when
+     * the era row allows it. A function of the match clock and the wind, so a scrubbed replay shows the same plume.
+     */
+    private void steam(Batch batch, TextureRegion white, SkylineArt sky, int offset, float base, float width) {
+        steamDrawn = 0;
+        if (!TrainSteam.active(view)) {
+            return;
+        }
+        double clock = view.tick() * view.tickSeconds();
+        double wind = TrainSteam.windPx(view.windX());
+        float line = base + 4;
+        for (TrainSteam.Puff p : TrainSteam.plume(view.vfxSeed(), clock, wind)) {
+            float sx = Math.floorMod(Math.round(p.along() * sky.width) - offset, sky.width);
+            if (sx > width + 24) {
+                sx -= sky.width;
+            }
+            float px = (float) Math.round(sx + p.dx());
+            float py = (float) Math.round(line + p.rise());
+            float r = (float) Math.round(p.radius());
+            if (px < -40 || px > width + 40) {
+                continue;
+            }
+            ViewColors.set(batch, p.steam() ? TrainSteam.STEAM_RGB : TrainSteam.COAL_RGB, (float) p.alpha());
+            batch.draw(white, px - r, py - r, r * 2, r * 2);
+            steamDrawn++;
+        }
+    }
+
+    /** Train puffs drawn in the last frame (0 headless, without the flag, or with the era row off). */
+    public int steamDrawn() {
+        return steamDrawn;
+    }
+
+    /** VIEW-NIGHT: stars in the night sky above the skyline: fixed spots (a hash of the index), they do not scroll. */
+    private void stars(Batch batch, TextureRegion white, double darkness, float from, float width, float top) {
+        starsDrawn = 0;
+        double night = (darkness - STAR_DARKNESS) / (1 - STAR_DARKNESS);
+        if (night <= 0 || top - from < 4) {
+            return;
+        }
+        for (int i = 0; i < STARS; i++) {
+            long h = VfxEvents.mix(0x57A25L + i);
+            float x = (int) ((h >>> 11 & 0xFFFF) / 65536.0 * width);
+            float y = from + 1 + (int) ((VfxEvents.mix(h) >>> 11 & 0xFFFF) / 65536.0 * (top - from - 2));
+            double twinkle = 0.6 + 0.4 * ((h >>> 40 & 1) == 0 ? 1 : 0.7);
+            ViewColors.set(batch, 0xFFFFFF, (float) Math.min(1, night * twinkle));
+            batch.draw(white, x, y, 1, 1);
+            starsDrawn++;
+        }
+        ViewColors.white(batch);
+    }
+
+    /** Stars drawn in the last frame (0 by day, headless, or with the skyline module off). */
+    public int starsDrawn() {
+        return starsDrawn;
     }
 
     /** The strip from column {@code offset}, wrapping once. */
@@ -160,11 +228,13 @@ public final class SkylinePass extends EntitySystem implements DrawPass {
         }
     }
 
-    /** FUT-03 E-04: the town's gas lamps at dusk, small warm dots on the street line (never the pitch). */
+    /** FUT-03 E-04: the town's street lamps at dusk (gas, electric or sodium by the date), small dots on the street line (never the pitch). */
     private void lamps(Batch batch, TextureRegion white, SkylineArt sky, int offset, float base, float width) {
         lampsLit = 0;
         GraphicsQuality quality = view.quality();
-        int count = Math.min(SkylineLamps.MAX_LAMPS, Math.round(quality.knob(MODULE, LAMPS)));
+        GroundLamps.Points points = view.stands() == null ? null : GroundLamps.shared().points(view.stands().groundId);
+        int most = points == null ? SkylineLamps.MAX_LAMPS : points.size();
+        int count = Math.min(most, Math.round(quality.knob(MODULE, LAMPS)));
         if (count <= 0 || view.kickOff() == null) {
             return;
         }
@@ -173,25 +243,26 @@ public final class SkylinePass extends EntitySystem implements DrawPass {
         if (dusk <= SkylineLamps.FIRST_DUSK) {
             return;
         }
-        int stride = Math.max(1, SkylineLamps.MAX_LAMPS / count);
+        StreetLamps.Look look = SkylineLamps.look(view.kickOff());
+        int stride = points == null ? Math.max(1, SkylineLamps.MAX_LAMPS / count) : 1;
         batch.setBlendFunction(GL20.GL_SRC_ALPHA, GL20.GL_ONE);
         for (int n = 0; n < count; n++) {
-            double lit = SkylineLamps.lit(n, count, dusk);
+            double lit = SkylineLamps.lit(n, count, dusk) * look.brightness();
             if (lit <= 0) {
                 continue;
             }
             int i = n * stride;
-            float sx = Math.floorMod(SkylineLamps.column(i, sky.width) - offset, sky.width);
+            float sx = Math.floorMod(SkylineLamps.column(i, sky.width, points) - offset, sky.width);
             if (sx > width + 4) {
                 sx -= sky.width;
             }
             if (sx < -4 || sx > width + 4) {
                 continue;
             }
-            float sy = base + SkylineLamps.height(i);
-            ViewColors.set(batch, SkylineLamps.GAS_RGB, (float) (0.25 * lit)); // soft halo
+            float sy = base + SkylineLamps.height(i, points);
+            ViewColors.set(batch, look.rgb(), (float) (0.25 * lit)); // soft halo
             batch.draw(white, sx - 2, sy - 2, 5, 5);
-            ViewColors.set(batch, SkylineLamps.GAS_RGB, (float) lit);
+            ViewColors.set(batch, look.rgb(), (float) lit);
             batch.draw(white, sx - 1, sy - 1, 2, 2);
             lampsLit++;
         }

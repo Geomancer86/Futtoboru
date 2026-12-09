@@ -125,28 +125,28 @@ class ThirdDivisionTests extends BaseTest {
     @Test
     void theSecondDivisionsReElectionEndsWith1920() {
         EraProfile real = EraRules.profile();
-        assertEquals(4, real.at(LocalDate.of(1920, 8, 27), null, Leagues.FOOTBALL_LEAGUE)
+        assertEquals(4, real.at(LocalDate.of(1920, 8, 27), null, "football-league")
                 .getInt(SecondDivision.REELECTION));
-        EraProfile.Resolved opening = real.at(LocalDate.of(1920, 8, 28), null, Leagues.FOOTBALL_LEAGUE);
+        EraProfile.Resolved opening = real.at(LocalDate.of(1920, 8, 28), null, "football-league");
         assertEquals(0, opening.getInt(SecondDivision.REELECTION));
         assertEquals(3, EraRules.divisions(opening));
-        ReElectionRule four = ReElectionRule.of(null, SecondDivision.DATA_ID);
-        assertEquals(4, ReElectionManager.withEraPlaces(four, SecondDivision.DATA_ID,
-                real.at(LocalDate.of(1920, 5, 10), null, Leagues.FOOTBALL_LEAGUE)).getPlaces(), "the 1920 meeting");
-        assertEquals(0, ReElectionManager.withEraPlaces(four, SecondDivision.DATA_ID,
-                real.at(LocalDate.of(1921, 5, 10), null, Leagues.FOOTBALL_LEAGUE)).getPlaces(), "the 1921 meeting");
+        ReElectionRule four = ReElectionRule.of(null, "football-league-second");
+        assertEquals(4, ReElectionManager.withEraPlaces(four, "football-league-second",
+                real.at(LocalDate.of(1920, 5, 10), null, "football-league")).getPlaces(), "the 1920 meeting");
+        assertEquals(0, ReElectionManager.withEraPlaces(four, "football-league-second",
+                real.at(LocalDate.of(1921, 5, 10), null, "football-league")).getPlaces(), "the 1921 meeting");
     }
 
     @Test
     void theThrowInAndCornerLawsStartOnTheOpeningDays() {
         EraProfile real = EraRules.profile();
-        assertTrue(real.at(LocalDate.of(1920, 8, 27), null, Leagues.FOOTBALL_LEAGUE)
+        assertTrue(real.at(LocalDate.of(1920, 8, 27), null, "football-league")
                 .getBoolean("rules.offsideFromThrowIn"), "the eve of 1920-21");
-        assertFalse(real.at(LocalDate.of(1920, 8, 28), null, Leagues.FOOTBALL_LEAGUE)
+        assertFalse(real.at(LocalDate.of(1920, 8, 28), null, "football-league")
                 .getBoolean("rules.offsideFromThrowIn"), "Sat 28 Aug 1920, the opening day");
-        assertFalse(real.at(LocalDate.of(1924, 8, 29), null, Leagues.FOOTBALL_LEAGUE)
+        assertFalse(real.at(LocalDate.of(1924, 8, 29), null, "football-league")
                 .getBoolean("rules.goalFromCorner"), "the eve of 1924-25");
-        assertTrue(real.at(LocalDate.of(1924, 8, 30), null, Leagues.FOOTBALL_LEAGUE)
+        assertTrue(real.at(LocalDate.of(1924, 8, 30), null, "football-league")
                 .getBoolean("rules.goalFromCorner"), "Sat 30 Aug 1924, the opening day");
     }
 
@@ -156,9 +156,9 @@ class ThirdDivisionTests extends BaseTest {
     void theSectionsTakeLevelThreeAndScotlandKeepsItsOwn() {
         assertEquals(Integer.valueOf(3), Leagues.pyramidLevel(NORTH));
         assertEquals(Integer.valueOf(3), Leagues.pyramidLevel(SOUTH));
-        assertEquals(Integer.valueOf(3), Leagues.pyramidLevel(ThirdDivision.PREFIX));
+        assertEquals(Integer.valueOf(3), Leagues.pyramidLevel("football-league-third"));
         assertEquals(Integer.valueOf(1), Leagues.pyramidLevel("scottish-league"), "C2-17: the top of its own pyramid, scotland-sl");
-        assertEquals(Integer.valueOf(1), Leagues.pyramidLevel(Leagues.FOOTBALL_LEAGUE)); // C2-05a: the top of england-fl
+        assertEquals(Integer.valueOf(1), Leagues.pyramidLevel("football-league")); // C2-05a: the top of england-fl
         EngineTestWorld w = new EngineTestWorld(new Futtoboru(3), 2);
         League north = new League();
         north.setDataId(NORTH);
@@ -167,7 +167,7 @@ class ThirdDivisionTests extends BaseTest {
         assertEquals(3, Leagues.levelOf(w.game, north), "a save made before levels came from data");
         assertEquals(1, Leagues.levelOf(w.game, scots), "C2-17: level 1 of scotland-sl, not England's level 2");
         League second = new League();
-        second.setDataId(SecondDivision.DATA_ID);
+        second.setDataId("football-league-second");
         second.setLevel(2);
         assertFalse(Leagues.mayApplyFrom(w.game, second, north), "a Second Division club never applies down");
         assertTrue(Leagues.mayApplyFrom(w.game, north, second));
@@ -183,9 +183,9 @@ class ThirdDivisionTests extends BaseTest {
     private void build(String... sectionIds) {
         world = new EngineTestWorld(new Futtoboru(1925), 10 + 4 * sectionIds.length);
         world.league.setName("Football League");
-        world.league.setDataId(Leagues.FOOTBALL_LEAGUE);
+        world.league.setDataId("football-league");
         world.league.getLeagueClubs().removeAll(world.clubs.subList(4, world.clubs.size()));
-        second = league(SecondDivision.DATA_ID, "Football League Second Division", 2, 4, 6);
+        second = league("football-league-second", "Football League Second Division", 2, 4, 6);
         // the Second's bottom two: 8 northern (Stockport), 9 southern (Bristol City)
         world.club(8).setDataId("stockport-county");
         world.club(9).setDataId("bristol-city");
@@ -274,7 +274,7 @@ class ThirdDivisionTests extends BaseTest {
 
     @Test
     void oneSectionIn1920SendsOneUpAndTakesTheBottomClub() {
-        build(ThirdDivision.PREFIX);
+        build("football-league-third");
         League only = sections.get(0);
         ReElection vote = new ReElection();
         vote.getRetiringIds().add(world.club(9).getId());

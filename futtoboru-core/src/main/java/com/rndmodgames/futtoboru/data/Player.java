@@ -190,6 +190,34 @@ public class Player implements Serializable {
      */
     private Double temperament;
 
+    /**
+     * RG-3a (D75): his hidden ceiling, the best he can become, on the 0-1 R scale ({@code engine.season.Ceiling}); set
+     * by every generator, derived on load for an older save. Optional in saves. Never shown to the player.
+     */
+    private Double ceiling;
+
+    /**
+     * RG-10 (D75): what the public talk about him adds to his wage ask (0.12 = +12 %), set each Monday by
+     * {@code engine.regen.HypeEffects} from the live paper and town claims; null = nothing. Optional in saves.
+     */
+    private Double hypeAsk;
+
+    public Double getHypeAsk() {
+        return hypeAsk;
+    }
+
+    public void setHypeAsk(Double hypeAsk) {
+        this.hypeAsk = hypeAsk;
+    }
+
+    public Double getCeiling() {
+        return ceiling;
+    }
+
+    public void setCeiling(Double ceiling) {
+        this.ceiling = ceiling;
+    }
+
     public Double getConstitution() {
         return constitution;
     }
@@ -317,6 +345,25 @@ public class Player implements Serializable {
 
     public void setCallUpActive(boolean active) {
         this.callUpActive = active ? Boolean.TRUE : null;
+    }
+
+    /** H-14b: the country whose World Cup squad he is called into (null: not called); optional in saves. */
+    private String worldCupSide;
+    /** H-14b: true when he is one of his side's eleven who play the tournament; optional in saves. */
+    private Boolean worldCupPlayed;
+
+    public String getWorldCupSide() {
+        return worldCupSide;
+    }
+
+    public boolean isWorldCupPlayed() {
+        return Boolean.TRUE.equals(worldCupPlayed);
+    }
+
+    /** Calls him into {@code side}'s squad ({@code played}: a starter); null side clears it. */
+    public void setWorldCup(String side, boolean played) {
+        this.worldCupSide = side;
+        this.worldCupPlayed = side != null && played ? Boolean.TRUE : null;
     }
 
     /** MOR-04: when the secretary last had a word with him (one a week); null when never. Optional in saves. */

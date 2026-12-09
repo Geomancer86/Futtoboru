@@ -89,7 +89,11 @@ public final class FriendlyChoices {
         return opponents(own, candidates, filter, CandidatePools::regionOf);
     }
 
-    /** As above with the region lookup given (tests). */
+    /**
+     * As above with the region lookup given (tests). FIX-ARG65-POOLS: a club with no pool region is near a club of its
+     * own country ({@link #COUNTRY}); when no club is in the club's region the REGION filter shows its country's clubs
+     * instead ({@link #regionFallsBack} tells the screen to say so).
+     */
     public static List<Opponent> opponents(Club own, List<Club> candidates, Filter filter,
             Function<Club, PoolRegion> regionOf) {
         List<Opponent> out = new ArrayList<>();
@@ -97,25 +101,68 @@ public final class FriendlyChoices {
             return out;
         }
         PoolRegion mine = regionOf.apply(own);
+        List<Opponent> country = new ArrayList<>();
         for (Club club : candidates) {
             if (club == null || club == own) {
                 continue;
             }
             PoolRegion theirs = regionOf.apply(club);
-            Opponent o = new Opponent(club, sameLeague(own, club), nearness(mine, theirs),
+            Opponent o = new Opponent(club, sameLeague(own, club), nearness(own, club, mine, theirs),
                     theirs != null ? theirs.name() : null);
+            if (filter == Filter.REGION && o.nearness() <= COUNTRY) {
+                country.add(o);
+            }
             if (filter == Filter.LEAGUE && !o.sameLeague() || filter == Filter.REGION && o.nearness() != NEAR) {
                 continue;
             }
             out.add(o);
+        }
+        if (filter == Filter.REGION && out.isEmpty()) {
+            out.addAll(country); // FIX-ARG65-POOLS: no club in the region: the country's
         }
         out.sort(Comparator.comparing((Opponent o) -> !o.sameLeague()).thenComparingInt(Opponent::nearness)
                 .thenComparing(o -> o.club().getName() != null ? o.club().getName() : ""));
         return out;
     }
 
+    /** @return true when the REGION filter finds no club in the club's region and shows its country's clubs instead */
+    public static boolean regionFallsBack(Club own, List<Club> candidates) {
+        return regionFallsBack(own, candidates, CandidatePools::regionOf);
+    }
+
+    /** As above with the region lookup given (tests). */
+    public static boolean regionFallsBack(Club own, List<Club> candidates, Function<Club, PoolRegion> regionOf) {
+        if (own == null || candidates == null) {
+            return false;
+        }
+        PoolRegion mine = regionOf.apply(own);
+        for (Club club : candidates) {
+            if (club != null && club != own && nearness(own, club, mine, regionOf.apply(club)) == NEAR) {
+                return false;
+            }
+        }
+        return !opponents(own, candidates, Filter.REGION, regionOf).isEmpty();
+    }
+
     private static boolean sameLeague(Club a, Club b) {
         return a.getCurrentLeague() != null && a.getCurrentLeague() == b.getCurrentLeague();
+    }
+
+    /** As {@link #nearness(PoolRegion, PoolRegion)}; a club with no region: its country's (FIX-ARG65-POOLS). */
+    static int nearness(Club own, Club club, PoolRegion mine, PoolRegion theirs) {
+        if (mine != null && theirs != null) {
+            return nearness(mine, theirs);
+        }
+        String a = countryOf(own, mine);
+        String b = countryOf(club, theirs);
+        return a != null && a.equals(b) ? COUNTRY : FAR;
+    }
+
+    private static String countryOf(Club club, PoolRegion region) {
+        if (region != null && region.country() != null) {
+            return region.country();
+        }
+        return club != null && club.getCountry() != null ? club.getCountry().getDataId() : null;
     }
 
     static int nearness(PoolRegion mine, PoolRegion theirs) {

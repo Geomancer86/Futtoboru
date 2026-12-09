@@ -245,15 +245,9 @@ public final class SandboxScope {
         return rules(EraRules.currentGame(), league);
     }
 
-    /** A league's country: its own field, else its competition record's. */
+    /** A league's country (DC-02: {@link com.rndmodgames.futtoboru.engine.country.CountryContext#of(League)}). */
     public static String countryOf(League league) {
-        if (league.getCountryDataId() != null) {
-            return league.getCountryDataId();
-        }
-        if (league.getCountry() != null && league.getCountry().getDataId() != null) {
-            return league.getCountry().getDataId();
-        }
-        return EraRules.competitionScope(league.getDataId())[0];
+        return com.rndmodgames.futtoboru.engine.country.CountryContext.of(league);
     }
 
     /** A league's governing body: its pyramid's {@code body}, else its competition's {@code family}. */

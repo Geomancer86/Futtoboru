@@ -437,6 +437,13 @@ public final class AiParams {
     public double markingWeightGain = 0.6;
     /** B-17: metres the outfield lines move up (stance "go at them") or back ("hold what we have"), placeholder D30. */
     public double stanceLineM = 4;
+    /**
+     * CAL-65f (D78): from this minute (an average captain, on 90; {@link Captain#actsFrom} by leadership) a captain
+     * whose side is level calls "go at them" as when a goal behind, so fewer games stay level. Placeholder (D30) set
+     * only through the era scoring rows' {@code ecs} block; the default 999 never acts (1888 and every golden as
+     * before).
+     */
+    public double levelAttackMinute = 999;
     /** Area control: the keeper punches a high ball when an opponent is within {@code 2.5 m x (1.5 - areaControl)}. */
     public double areaControlCrowdM = 2.5;
     /** Rushing out: the margin (s) by which he must beat the quickest opponent to a loose ball, worst to best. */
@@ -461,6 +468,22 @@ public final class AiParams {
     public double understandingIndependentShare = 0.4;
     /** The backs' offside line steps up in fits and starts: knob-equivalent noise x the backs' cohesion deficit. */
     public double understandingLineNoise = 0.15;
+
+    // TAC66-07 (D84 Q-4, placeholders D30): the back four's coordinated offside trap
+    /** Metres the back four steps up together when the trap is sprung (times the {@code trapStep} knob). */
+    public double trapStepM = 12;
+    /** Seconds the four hold the stepped-up line after the leader's last call. */
+    public double trapHoldS = 2.5;
+    /** The ball must move at least this fast (m/s) for the leader to call it (a pass or a carry turned back). */
+    public double trapTriggerSpeed = 3;
+    /** A square ball counts: its speed toward our goal may be up to this share of its speed. */
+    public double trapSquareShare = 0.25;
+    /** The ball must be at least this far ahead of the line (m) for the step to pay. */
+    public double trapBallAheadM = 8;
+    /** Chance per call that one man misses the step, with the backs as one (cohesion and familiarity at neutral). */
+    public double trapMisstepBase = 0.08;
+    /** Extra misstep chance per unit of the backs' cohesion or the side's familiarity deficit (the larger). */
+    public double trapMisstepGain = 0.5;
 
     /** B-15: the noise factor behind his back for a man of this perception share (see {@link #behindPerceptionGain}). */
     public double behindScale(double perception) {
@@ -524,6 +547,36 @@ public final class AiParams {
         return m <= 1 || ((tick + i) / every) % m == 0;
     }
 
+    // ---- ENG-SIGHT-c: the sides adapt to fog, unlit patches and dusk (SightAdaptation; placeholder under D30) --------
+    /**
+     * The murk of the day, 0..1: fog counts from {@code sightFogStartM} of visibility (a rainy day's thinner mist
+     * does not) to full at {@code sightFogFullM}; unlit patches by the share of the ground they cover, full at
+     * {@code sightDarkFullShare}; dusk by its gloom (0 until the sun is past the darkness stop's start elevation).
+     */
+    public double sightFogStartM = 160, sightFogFullM = 80, sightDarkFullShare = 0.5;
+    /**
+     * The shift at full murk of a side with no long-ball game: the lofted pass's weight, the ground pass's, metres off
+     * the distance a pass counts as short, metres the back line drops, the share of his ground the keeper gives up,
+     * and the wingers' width (factor 1 + v).
+     */
+    public double sightLoftShift = -0.35, sightPassShift = 0.10, sightShortPassShiftM = -4, sightBackLineShiftM = -3,
+            sightKeeperHomeShift = 0.35, sightWingerWidthShift = -0.2;
+    /**
+     * A long-ball side changes more (its game is the one the murk spoils): the shift is times 1 + gain x its long
+     * game (0..1: the tactic's lofted-pass weight over {@code sightLongLoftRef}, plus {@code sightDribblingLong} for
+     * the dribbling game's long kicks forward).
+     */
+    public double sightLongGain = 0.8, sightLongLoftRef = 0.5, sightDribblingLong = 0.25;
+    /** The share of the shift an order against it holds back (an in-match order, a man's place note). */
+    public double sightOrderHold = 0.6;
+    /**
+     * ORD-FOG: the share of the shift a side ordered to "play our usual game" holds back (every part of it; "keep it
+     * on the ground" holds nothing back, not even for an order or a place note).
+     */
+    public double sightUsualHold = 0.6;
+    /** The shift changes in steps of 1 / {@code sightSteps} (a side rethinks its game in steps, not every tick). */
+    public int sightSteps = 20;
+
     /** Throws on values the AI cannot run with. Returns this. */
     public AiParams validate() {
         req(reactionTicks >= 0 && reactionTicks <= 30, "reaction ticks");
@@ -574,7 +627,7 @@ public final class AiParams {
                 && senseHigh <= 1 && senseMaxExtraTicks >= 0 && senseMaxExtraTicks <= 15 && senseBallPull >= 0
                 && senseBallPull <= 1 && senseSimplicity >= 0 && eraSimplicity >= 0 && partnerMinSense >= 0,
                 "football sense");
-        req(perceptionNoiseGain >= 0 && behindPerceptionGain >= 0 && stanceLineM >= 0 && concentrationNoiseGain >= 0
+        req(perceptionNoiseGain >= 0 && behindPerceptionGain >= 0 && stanceLineM >= 0 && levelAttackMinute >= 0 && concentrationNoiseGain >= 0
                 && concentrationFatigueLoss >= 0
                 && concentrationFatigueLoss <= 1 && courageTackleGain >= 0 && determinationPaceGain >= 0
                 && determinationPaceGain <= 2 && leadershipTalkGain >= 0 && positioningRecoverM >= 0
@@ -585,6 +638,9 @@ public final class AiParams {
                 && understandingSpellRate <= 1 && understandingLeadProtect >= 0 && understandingLeadProtect <= 1
                 && understandingDriftM >= 0 && understandingDutyLoss >= 0 && understandingDutyLoss <= 1
                 && understandingIndependentShare >= 0 && understandingLineNoise >= 0, "understanding (TAC-08)");
+        req(trapStepM >= 0 && trapHoldS >= 0 && trapTriggerSpeed >= 0 && trapSquareShare >= 0 && trapSquareShare <= 1
+                && trapBallAheadM >= 0 && trapMisstepBase >= 0 && trapMisstepBase <= 1 && trapMisstepGain >= 0,
+                "offside trap (TAC66-07)");
         req(rankSelfSigmaS >= 0, "shared ranking (A-07)");
         req(spotEveryS > 0 && spotsCombination >= 0 && spotsCombination <= 3 && spotsDribbling >= 0
                 && spotsDribbling <= 3 && spotCols >= 1 && spotRows >= 2 && spotColStepM > 0 && spotPassMps > 0
@@ -596,6 +652,10 @@ public final class AiParams {
         req(jockeyGoalSideM >= 0 && jockeyHoldS >= 0 && jockeyPounceM >= 0 && commitAt >= 0 && coverSupportM >= 0
                 && coverLaneM >= 0 && dangerM >= 0 && dribblerM >= 0 && coverBehindM >= 0 && dutyRadiusM >= 0 && dutyWeight >= 0
                 && dutyWeight <= 1, "unit defending (B-08)");
+        req(sightFogStartM > sightFogFullM && sightFogFullM > 0 && sightDarkFullShare > 0 && sightLongGain >= 0
+                && sightLongLoftRef > 0 && sightDribblingLong >= 0 && sightOrderHold >= 0 && sightOrderHold <= 1 && sightUsualHold >= 0 && sightUsualHold <= 1
+                && sightSteps >= 1 && sightKeeperHomeShift >= 0 && sightKeeperHomeShift * (1 + sightLongGain) < 1
+                && sightWingerWidthShift * (1 + sightLongGain) > -1, "sight adaptation (ENG-SIGHT-c)");
         req(separationM >= 0 && separationWeight >= 0 && steerFromBallM >= 0 && avoidLookM >= 0 && avoidClearM >= 0 && avoidWeight >= 0,
                 "steering (B-07)");
         return this;

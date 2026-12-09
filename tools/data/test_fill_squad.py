@@ -30,6 +30,12 @@ def run(staging, seed=1, to=14, **kw):
     return fs.fill("tclub", "1888-89", to, seed, staging, fs.CORE, **kw)
 
 
+def test_slug_folds_accents_to_ascii():
+    assert fs.slug("Ríos") == "rios"
+    assert fs.slug("José Ángel") == "jose-angel"
+    assert fs.slug("O'Neill") == "oneill"
+
+
 def test_deterministic_and_seed_changes_men(staging):
     assert run(staging) == run(staging)
     assert [p["id"] for p in run(staging, seed=2)["people"]] != [p["id"] for p in run(staging)["people"]]
@@ -83,3 +89,23 @@ def test_write_batch_files(staging):
     sq = json.loads((d / "seasons/1888-89/squads.json").read_text(encoding="utf-8"))
     assert sq[0]["club"] == "tclub" and len(sq[0]["players"]) == 12
     assert set(sq[0]["positions"]) == set(sq[0]["players"]) == set(sq[0]["ratings"])
+
+
+def test_rg1b_names_from_club_country_pool_by_birth_decade_no_alias(tmp_path):
+    """RG-1b: an Argentine club draws the Argentine pool (no argentina->england alias), a Scottish club Scotland's;
+    each man's names come from his birth decade, and no barred (sourced) full name is drawn."""
+    import name_pool as names
+    d = tmp_path / "staging"
+    put(d, "clubs.json", [{"id": "aclub", "country": "argentina", "sources": []},
+                          {"id": "sclub", "country": "scotland", "sources": []}])
+    put(d, "people.json", [])
+    put(d, "seasons/1965/squads.json", [])
+    assert not hasattr(fs, "POOL_ALIAS")
+    for club, country in (("aclub", "argentina"), ("sclub", "scotland")):
+        pool = names.load(country)
+        men = fs.fill(club, "1965", 20, 1, d, fs.CORE)["people"]
+        for p in men:
+            dec = names.decade_for(pool, int(p["born"]))
+            assert p["country"] == country
+            assert p["firstName"] in dec["firstNames"] and p["lastName"] in dec["lastNames"]
+            assert not names.is_barred(pool, p["firstName"], p["lastName"])

@@ -38,6 +38,50 @@ public class NameGenerator {
     }
 
     /**
+     * RG-1b (D75, REGENS.md §6.1): a name from the country's pool for a man born in {@code birthYear}
+     * ({@code core/names/<country>.json}, his birth decade or the nearest well-filled one; England's pool when the
+     * country has none), never a sourced man's barred full name. Two numbers from {@code rng}, like the flat lists;
+     * with no pools loaded at all it falls back to {@link #generateName(Country, RandomSource)} on England.
+     */
+    public static String [] generateName(Country country, int birthYear, RandomSource rng) {
+        DatabaseLoader db = DatabaseLoader.getInstance();
+        NamePool pool = db.getNamePool(country);
+        if (pool != null) {
+            return pool.draw(birthYear, rng);
+        }
+        Country flat = country;
+        if (flat == null || db.getFirstNames(flat).size() < 2 || db.getLastNames(flat).size() < 2) {
+            flat = db.getCountryByDataId("england");
+        }
+        return generateName(flat, rng);
+    }
+
+    /**
+     * SUCC-12 (D83 Q-1): the same as {@link #generateName(Country, int, RandomSource)} for a chosen sex. MALE is that
+     * method, draw for draw. FEMALE draws her first name from the country's women's list (the default country's when it
+     * has none, so a country without women's names still gives a name), her surname from the men's pool.
+     */
+    public static String [] generateName(Country country, int birthYear, NameSex sex, RandomSource rng) {
+        if (sex != NameSex.FEMALE) {
+            return generateName(country, birthYear, rng);
+        }
+        DatabaseLoader db = DatabaseLoader.getInstance();
+        NamePool pool = db.getNamePool(country);
+        if (pool != null && pool.hasFemale()) {
+            return pool.drawFemale(birthYear, rng);
+        }
+        NamePool home = db.getNamePool(null); // the default country's pool (CountryContext)
+        if (home != null && home.hasFemale()) {
+            String[] name = home.drawFemale(birthYear, rng);
+            if (pool != null) { // keep the country's own surnames
+                name[1] = pool.draw(birthYear, rng.fork("female-last"))[1];
+            }
+            return name;
+        }
+        return generateName(country, birthYear, rng);
+    }
+
+    /**
      * W65-10: a first name and a last name drawn from the given lists, the same draws as
      * {@link #generateName(Country, RandomSource)}, for callers that already hold the lists (an AI-only club's squad).
      */

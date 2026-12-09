@@ -112,10 +112,18 @@ abstract class SaveScreenHarness {
         UiScale.setSystemScale(1f);
         graphics.set(SIZES[0][0], SIZES[0][1]);
         Log.addErrorListener(errorListener);
+        // FIX-SAVE-HANG-a: the screens never read (or write) the player's Documents saves: the menu's Continue row
+        // and the load list are the same on every machine
+        harnessFolder = java.nio.file.Files.createTempDirectory("futtoboru-screens").toFile();
+        com.rndmodgames.futtoboru.system.SaveLoadSystem.setGameFolder(harnessFolder);
     }
+
+    /** the game folder of the screen tests (a temporary folder) */
+    static java.io.File harnessFolder;
 
     @AfterAll
     static void tearDownHarness() {
+        com.rndmodgames.futtoboru.system.SaveLoadSystem.setGameFolder(null);
         Log.removeErrorListener(errorListener);
         MatchEngines.reset();
         GameOptions.reset();

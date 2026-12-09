@@ -48,6 +48,22 @@ class NextIncidentTest {
         assertEquals(2, NextIncident.next(log, -4));
     }
 
+    /** MATCH-UX-3: the transport bar's Next incident lands on the next key event's tick, and Highlights/Full toggles */
+    @Test
+    void nextIncidentJumpsToTheNextKeyEventTick() {
+        MatchEventLog log = new MatchEventLog(HZ, 45, -1, 0);
+        log.add(10, MatchEventType.KICK_OFF, 0, -1, -1, 0, 0, 0);
+        log.add(200, MatchEventType.SHOT, 0, MatchEvent.ref(0, 9), -1, 0, 0, 0);
+        log.add(400, MatchEventType.INJURY, 1, MatchEvent.ref(1, 3), -1, 0, 0, 0);
+        log.add(900, MatchEventType.GOAL, 0, MatchEvent.ref(0, 9), -1, 0, 0, 0);
+        assertEquals(400, NextIncident.nextTick(log, 0));
+        assertEquals(900, NextIncident.nextTick(log, 400), "strictly after the tick it is on");
+        assertEquals(-1, NextIncident.nextTick(log, 900));
+        assertEquals(-1, NextIncident.nextTick(null, 0));
+        assertEquals(MatchEventLevel.FULL, TransportBar.toggled(MatchEventLevel.KEY));
+        assertEquals(MatchEventLevel.KEY, TransportBar.toggled(MatchEventLevel.EXTENDED));
+    }
+
     @Test
     void theButtonWorksOnlyWhileTheMatchIsOnScreen() {
         assertTrue(NextIncident.canJump(false, false, false, false, ClipPlayback.Phase.LIVE, false));

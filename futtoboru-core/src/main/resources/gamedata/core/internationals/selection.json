@@ -1,0 +1,139 @@
+[
+  {
+    "id": "selection-england-1888",
+    "country": "england",
+    "from": "1888-09-01",
+    "until": "1946-09-01",
+    "mode": "committee",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_football_team",
+      "docs/design/NATIONAL_SIDES.md"
+    ],
+    "notes": "NAT-01 (D30): placeholder from NATIONAL_SIDES 2 (B-NAT-1 will source it). FA International Selection Committee; clubs were not bound to release a man."
+  },
+  {
+    "id": "selection-england-1946",
+    "country": "england",
+    "from": "1946-09-01",
+    "until": "1963-05-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Walter_Winterbottom",
+      "docs/design/NATIONAL_SIDES.md"
+    ],
+    "notes": "NAT-01 (D30): placeholder from NATIONAL_SIDES 2 (B-NAT-1 will source it). Winterbottom manager, committee kept the final say (verify)."
+  },
+  {
+    "id": "selection-england-1963",
+    "country": "england",
+    "from": "1963-05-01",
+    "mode": "manager",
+    "clubMustRelease": true,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alf_Ramsey",
+      "docs/design/NATIONAL_SIDES.md"
+    ],
+    "notes": "NAT-01 (D30): placeholder from NATIONAL_SIDES 2 (B-NAT-1 will source it). Ramsey, full selection power (verify)."
+  },
+  {
+    "id": "selection-scotland-1888",
+    "country": "scotland",
+    "from": "1888-09-01",
+    "until": "1954-01-01",
+    "mode": "committee",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": false,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team",
+      "docs/design/NATIONAL_SIDES.md"
+    ],
+    "notes": "NAT-01 (D30): placeholder from NATIONAL_SIDES 2 (B-NAT-1 will source it). SFA selectors. The SFA bar on Anglo-Scots (1888 on) is picksAbroad false; its end is to verify (NAT-03 moves the rule to data)."
+  },
+  {
+    "id": "selection-scotland-1954",
+    "country": "scotland",
+    "from": "1954-01-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "placeholder",
+    "sources": [
+      "docs/design/NATIONAL_SIDES.md"
+    ],
+    "notes": "NAT-01 (D30): placeholder from NATIONAL_SIDES 2 (B-NAT-1 will source it). Part-time managers with the SFA committee still choosing at times (verify)."
+  },
+  {
+    "id": "selection-wales-1888",
+    "country": "wales",
+    "from": "1888-09-01",
+    "mode": "committee",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wales_national_football_team",
+      "docs/design/NATIONAL_SIDES.md"
+    ],
+    "notes": "NAT-01 (D30): placeholder from NATIONAL_SIDES 2 (B-NAT-1 will source it). FAW selectors; Dave Bowen part-time in the 1960s (verify)."
+  },
+  {
+    "id": "selection-ireland-1888",
+    "country": "ireland",
+    "from": "1888-09-01",
+    "mode": "committee",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team",
+      "docs/design/NATIONAL_SIDES.md"
+    ],
+    "notes": "NAT-01 (D30): placeholder from NATIONAL_SIDES 2 (B-NAT-1 will source it). IFA selectors; Bertie Peacock part-time in the 1960s (verify)."
+  },
+  {
+    "id": "selection-argentina-1893",
+    "country": "argentina",
+    "from": "1893-01-01",
+    "mode": "technical-commission",
+    "clubMustRelease": false,
+    "leagueStops": true,
+    "picksAbroad": true,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team",
+      "docs/design/NATIONAL_SIDES.md"
+    ],
+    "notes": "NAT-01 (D30): placeholder from NATIONAL_SIDES 2 (B-NAT-1 will source it). AFA commission or coach by tournament (verify; Lorenzo for 1966)."
+  },
+  {
+    "id": "selection-uruguay-1900",
+    "country": "uruguay",
+    "from": "1900-01-01",
+    "mode": "technical-commission",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Uruguay_national_football_team",
+      "docs/design/NATIONAL_SIDES.md"
+    ],
+    "notes": "NAT-01 (D30): placeholder from NATIONAL_SIDES 2 (B-NAT-1 will source it). Association commission or coach (verify)."
+  }
+]

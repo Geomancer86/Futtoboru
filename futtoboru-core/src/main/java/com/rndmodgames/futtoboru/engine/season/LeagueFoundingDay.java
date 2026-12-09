@@ -72,9 +72,11 @@ public final class LeagueFoundingDay {
         }
         for (FoundedLeague f : ctx.database().getFoundedLeagues()) {
             if (now.isBefore(f.founded()) || !f.founded().isAfter(ctx.game().getGameStartDate())
+                    || !selected(ctx.game(), f.countryDataId()) // DC-03c: a country the career did not tick has no league
                     || Leagues.byDataId(ctx.game(), f.competitionDataId()) != null
                     || opensByEdition(ctx.database(), f.competitionDataId()) // FIX-ARG-DOUBLE: started with it
-                    || replacedBy(ctx.database(), f.competitionDataId(), now)) { // FOUND-DIV3: taken over
+                    || replacedBy(ctx.database(), f.competitionDataId(), now) // FOUND-DIV3: taken over
+                    || dissolvedBy(ctx.database(), f.competitionDataId(), now)) { // ARG-PLAY-8: its body is gone
                 continue;
             }
             League replaced = f.replaces() != null ? Leagues.byDataId(ctx.game(), f.replaces()) : null;
@@ -93,7 +95,8 @@ public final class LeagueFoundingDay {
      * START-1892 (D31, the Scotland gap): at a new career's start, every league the data founded on or before the start
      * day (the Scottish League of 30 April 1890 in an 1892-93 start) that the start season does not open by its own
      * edition: it exists from the start, with its founders and its edition for the start season. No letter (it is
-     * old news). An 1888-89 start has none, so nothing is read or drawn there.
+     * old news). An 1888-89 start has none, so nothing is read or drawn there. PLAY65-01: only a league founded
+     * within {@link #FOUNDING_REACH_YEARS} of the start ({@link #withinReach}).
      */
     public static List<League> atStart(Context ctx) {
         List<League> out = new ArrayList<>();
@@ -104,9 +107,12 @@ public final class LeagueFoundingDay {
         LocalDateTime start = ctx.game().getGameStartDate();
         for (FoundedLeague f : ctx.database().getFoundedLeagues()) {
             if (f.founded().isAfter(start) || Leagues.byDataId(ctx.game(), f.competitionDataId()) != null
+                    || !selected(ctx.game(), f.countryDataId()) // DC-03c
                     || opensByEdition(ctx.database(), f.competitionDataId())
                     || replacedBy(ctx.database(), f.competitionDataId(), start)
-                    || f.replaces() != null) { // FOUND-DIV3: a take-over is a day of play, never a start
+                    || f.replaces() != null // FOUND-DIV3: a take-over is a day of play, never a start
+                    || !withinReach(f, start) // PLAY65-01: its founders no longer stand for it
+                    || dissolvedBy(ctx.database(), f.competitionDataId(), start)) { // ARG-PLAY-8: its body is gone
                 continue;
             }
             League league = found(new Context(ctx.game(), ctx.database(), ctx.random(), null), f, start);
@@ -116,6 +122,46 @@ public final class LeagueFoundingDay {
         }
         com.rndmodgames.futtoboru.engine.cup.NationalCups.join(ctx.game(), ctx.database()); // SCO-CUP
         return out;
+    }
+
+    /**
+     * DC-03c (D80): true when the league's country is one the career selected (any country, from data). A game with no
+     * selected countries recorded (a bare test game) and a league of no country are not filtered.
+     */
+    public static boolean selected(SaveGame game, String countryDataId) {
+        if (game == null || countryDataId == null || game.getSelectedCountries() == null
+                || game.getSelectedCountries().isEmpty()) {
+            return true;
+        }
+        for (com.rndmodgames.futtoboru.data.Country c : game.getSelectedCountries()) {
+            if (c != null && countryDataId.equals(c.getDataId())) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    /**
+     * PLAY65-01 (placeholder, D30): how long after its founding a league can still be built at a start from its
+     * founders. Within it the founders stand for the league (the Scottish League of 1890 in an 1892-93 start, the 1894
+     * Southern League in a 1919-20 one, every start before 1930 as before); beyond it they do not: a 1965-66 start
+     * built the Third Division North of 1921 (gone in 1958), the 1894 Southern League and the 1890 Irish League from
+     * their founders, playing beside the four divisions of the pack. Such a league waits for an edition of its own.
+     */
+    static final int FOUNDING_REACH_YEARS = 40;
+
+    /** PLAY65-01: true when the league was founded no more than {@link #FOUNDING_REACH_YEARS} before {@code start} */
+    public static boolean withinReach(FoundedLeague f, LocalDateTime start) {
+        return !f.founded().plusYears(FOUNDING_REACH_YEARS).isBefore(start);
+    }
+
+    /**
+     * ARG-PLAY-8: true when the body that runs the competition was dissolved on or before {@code day} (the 1891
+     * Argentine Association Football League, founded 7 March 1891 and gone in 1892): an 1893 start never founds it.
+     */
+    public static boolean dissolvedBy(DatabaseLoader db, String competitionDataId, LocalDateTime day) {
+        LocalDate gone = db.getCompetitionDissolved(competitionDataId);
+        return gone != null && day != null && !gone.isAfter(day.toLocalDate());
     }
 
     /**
@@ -283,6 +329,9 @@ public final class LeagueFoundingDay {
         }
         ClubIdentities identities = ClubIdentities.loadDefault();
         for (Club club : founders) {
+            if (save.getClubById(club.getId()) == null) {
+                leaveMenInGame(save, club);
+            }
             if (save.addClub(club)) {
                 // what every club of a new game gets on its first day (NewCareerBuilder step 12b)
                 CommitteeManager.ensure(save, club, ctx.random());
@@ -309,6 +358,9 @@ public final class LeagueFoundingDay {
             if (club == null || f.founders().contains(id) || out.contains(club) || Leagues.of(save, club) != null) {
                 continue;
             }
+            if (save.getClubById(club.getId()) == null) {
+                leaveMenInGame(save, club);
+            }
             if (save.addClub(club)) {
                 if (identities == null) {
                     identities = ClubIdentities.loadDefault();
@@ -326,11 +378,77 @@ public final class LeagueFoundingDay {
         return out;
     }
 
-    /** true when {@code other} is a league of the same country above {@code level} (a smaller number). */
+    /**
+     * FIX-DOUBLEREG (D31): a club entering the world from the data brings its squad as of the day, but a man of it
+     * already in the game (registered at a club that arrived earlier, CLUB-ARRIVALS, or a free agent) stays where the
+     * save has him: he leaves this club's squad with its contract, never two registrations (John Waterston, at St
+     * Bernard's from its 1889 arrival, is also in Hearts' 1890 squad). {@link #fillShort} tops a squad left short up. A
+     * pack man waiting in a pool as a candidate joins his club instead, as an arrival's does.
+     *
+     * @return how many men were left out
+     */
+    static int leaveMenInGame(SaveGame save, Club club) {
+        if (club.getPlayers() == null || club.getPlayers().isEmpty()) {
+            return 0;
+        }
+        java.util.Set<Long> taken = new java.util.HashSet<>();
+        if (save.getAllClubs() != null) {
+            for (Club c : save.getAllClubs()) {
+                if (c != null && c != club && c.getPlayers() != null) {
+                    for (com.rndmodgames.futtoboru.data.Player p : c.getPlayers()) {
+                        if (p != null && p.getId() != null) {
+                            taken.add(p.getId());
+                        }
+                    }
+                }
+            }
+        }
+        if (save.getFreeAgents() != null) {
+            for (com.rndmodgames.futtoboru.data.Player p : save.getFreeAgents()) {
+                if (p != null && p.getId() != null) {
+                    taken.add(p.getId());
+                }
+            }
+        }
+        List<com.rndmodgames.futtoboru.data.Player> out = new ArrayList<>();
+        for (com.rndmodgames.futtoboru.data.Player p : club.getPlayers()) {
+            if (p != null && p.getId() != null && taken.contains(p.getId())) {
+                out.add(p);
+            }
+        }
+        for (com.rndmodgames.futtoboru.data.Player p : out) {
+            club.getPlayers().remove(p);
+            club.getPlayerContracts().removeIf(k -> p.getId().equals(k.getPlayerId()));
+            Log.info(Log.ENGINE_AUTHORITY, "LeagueFoundingDay", club.getName() + ": " + p.getId()
+                    + " is already registered in the game, left out of its squad");
+        }
+        java.util.Set<Long> joining = new java.util.HashSet<>();
+        for (com.rndmodgames.futtoboru.data.Player p : club.getPlayers()) {
+            if (p != null && p.getId() != null) {
+                joining.add(p.getId());
+            }
+        }
+        if (save.getCandidates() != null) {
+            save.getCandidates().removeIf(c -> c != null && c.getPlayer() != null
+                    && joining.contains(c.getPlayer().getId()));
+        }
+        return out.size();
+    }
+
+    /**
+     * true when {@code other} is a league of the same country above {@code level} (a smaller number).
+     * FIX-DIV3-SOUTHERN (D31): when the founded league stands in a pyramid, only a league of that pyramid outranks it:
+     * a league outside it (the 1894 Southern League a 1919-20 start builds from its founders, level 1 of its own) never
+     * holds a founder back, as the Southern League's clubs left it en bloc for the Third Division in 1920.
+     */
     private static boolean higher(SaveGame save, League other, League league, int level) {
         String a = other.getCountryDataId();
         String b = league.getCountryDataId();
         boolean sameCountry = a == null || b == null || a.equals(b);
+        String pyramid = Leagues.pyramidOf(save, league);
+        if (pyramid != null && !pyramid.equals(Leagues.pyramidOf(save, other))) {
+            return false;
+        }
         return sameCountry && Leagues.levelOf(save, other) < level;
     }
 

@@ -20118,16 +20118,6 @@
     "notes": "PM scan: same last name and same full birth date 1940-11-11 (placeholder id with a club suffix whose birth was set later)."
   },
   {
-    "keep": "ruben-marino-navarro-1933",
-    "drop": "ruben-navarro-club-atletico-independiente-1865",
-    "confidence": "certain",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1965_Intercontinental_Cup",
-      "https://en.wikipedia.org/wiki/Rub%C3%A9n_Navarro_(Argentine_footballer)"
-    ],
-    "notes": "PM scan: same last name and same full birth date 1933-03-30 (placeholder id with a club suffix whose birth was set later)."
-  },
-  {
     "keep": "jim-herriot-1939",
     "drop": "jim-herriot-small-heath-1865",
     "confidence": "certain",
@@ -20188,13 +20178,1687 @@
     "notes": "PM scan: same name stem and same full birth date 1944-08-28 (placeholder id whose birth was corrected later)."
   },
   {
+    "keep": "luis-artime-1938",
+    "drop": "luis-artime-1938-2",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Luis_Artime",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "notes": "ARG65-SQ-LINK: same man, same full birth date 1938-12-02; the article record merged into the older one.",
+    "applied": true
+  },
+  {
+    "keep": "raul-decaria-1939",
+    "drop": "raul-decaria-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Ra%C3%BAl_Decaria"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1939-05-22 per his own article."
+  },
+  {
+    "keep": "luis-suarez-1938-2",
+    "drop": "luis-suarez-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Luis_Eduardo_Su%C3%A1rez"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1938-07-15 per his own article."
+  },
+  {
+    "keep": "alex-hamilton-1936",
+    "drop": "alex-hamilton-1936-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alex_Hamilton_(footballer,_born_1936)"
+    ],
+    "notes": "DEDUPE65: same man (same name, same full birth date 1936-04-05); the link rests on the squad man's own sourced birth, https://en.wikipedia.org/wiki/Alex_Hamilton_(footballer,_born_1936), agreeing with the old record's date (its Wikidata birth is legacy provenance only); the kept record has no club or only dundee, in no squad/staff/officials file; the squad man's record merged into the older one.",
+    "applied": true
+  },
+  {
+    "keep": "bobby-cox-1934",
+    "drop": "bobby-cox-1934-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bobby_Cox_(footballer)"
+    ],
+    "notes": "DEDUPE65: same man (same name, same full birth date 1934-01-24); the link rests on the squad man's own sourced birth, https://en.wikipedia.org/wiki/Bobby_Cox_(footballer), agreeing with the old record's date (its Wikidata birth is legacy provenance only); the kept record has no club or only dundee, in no squad/staff/officials file; the squad man's record merged into the older one.",
+    "applied": true
+  },
+  {
+    "keep": "david-clements-1945",
+    "drop": "dave-clements-1945",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dave_Clements"
+    ],
+    "notes": "DEDUPE65: same man (variant name, same full birth date 1945-09-15); the link rests on the squad man's own sourced birth, https://en.wikipedia.org/wiki/Dave_Clements, agreeing with the old record's date (its Wikidata birth is legacy provenance only); the kept record has no club or only coventry-city, in no squad/staff/officials file; the squad man's record merged into the older one.",
+    "applied": true
+  },
+  {
+    "keep": "george-ryden-1940",
+    "drop": "george-ryden-1940-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Ryden"
+    ],
+    "notes": "DEDUPE65: same man (same name, same full birth date 1940-07-14); the link rests on the squad man's own sourced birth, https://en.wikipedia.org/wiki/George_Ryden, agreeing with the old record's date (its Wikidata birth is legacy provenance only); the kept record has no club or only dundee, in no squad/staff/officials file; the squad man's record merged into the older one.",
+    "applied": true
+  },
+  {
+    "keep": "jocky-scott-1948",
+    "drop": "jocky-scott-1948-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jocky_Scott"
+    ],
+    "notes": "DEDUPE65: same man (same name, same full birth date 1948-01-14); the link rests on the squad man's own sourced birth, https://en.wikipedia.org/wiki/Jocky_Scott, agreeing with the old record's date (its Wikidata birth is legacy provenance only); the kept record has no club or only dundee, in no squad/staff/officials file; the squad man's record merged into the older one.",
+    "applied": true
+  },
+  {
+    "keep": "malcolm-page-1947",
+    "drop": "malcolm-page-small-heath-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Malcolm_Page_(footballer)"
+    ],
+    "notes": "DEDUPE65: same man (same name, same full birth date 1947-02-05); the link rests on the squad man's own sourced birth, https://en.wikipedia.org/wiki/Malcolm_Page_(footballer), agreeing with the old record's date (its Wikidata birth is legacy provenance only); the kept record has no club or only small-heath, in no squad/staff/officials file; the squad man's record merged into the older one.",
+    "applied": true
+  },
+  {
+    "keep": "alex-willoughby-1944",
+    "drop": "alex-willoughby-1944-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alex_Willoughby"
+    ],
+    "notes": "DEDUPE65: same man (same name, same full birth date 1944-09-17); the link rests on the squad man's own sourced birth, https://en.wikipedia.org/wiki/Alex_Willoughby, agreeing with the old record's date (its Wikidata birth is legacy provenance only); the kept record has no club or only rangers, in no squad/staff/officials file; the squad man's record merged into the older one.",
+    "applied": true
+  },
+  {
+    "keep": "bobby-watson-1946",
+    "drop": "bobby-watson-1946-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bobby_Watson_(footballer)"
+    ],
+    "notes": "DEDUPE65: same man (same name, same full birth date 1946-05-15); the link rests on the squad man's own sourced birth, https://en.wikipedia.org/wiki/Bobby_Watson_(footballer), agreeing with the old record's date (its Wikidata birth is legacy provenance only); the kept record has no club or only rangers, in no squad/staff/officials file; the squad man's record merged into the older one.",
+    "applied": true
+  },
+  {
+    "keep": "david-provan-1941",
+    "drop": "dave-provan-1941",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/David_Provan_(footballer,_born_1941)"
+    ],
+    "notes": "DEDUPE65: same man (variant name, same full birth date 1941-03-11); the link rests on the squad man's own sourced birth, https://en.wikipedia.org/wiki/David_Provan_(footballer,_born_1941), agreeing with the old record's date (its Wikidata birth is legacy provenance only); the kept record has no club or only rangers, in no squad/staff/officials file; the squad man's record merged into the older one.",
+    "applied": true
+  },
+  {
+    "keep": "roald-jensen-1943",
+    "drop": "roald-jensen-1943-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Roald_Jensen"
+    ],
+    "notes": "DEDUPE65: same man (same name, same full birth date 1943-01-11); the link rests on the squad man's own sourced birth, https://en.wikipedia.org/wiki/Roald_Jensen, agreeing with the old record's date (its Wikidata birth is legacy provenance only); the kept record has no club or only heart-of-midlothian, in no squad/staff/officials file; the squad man's record merged into the older one.",
+    "applied": true
+  },
+  {
+    "keep": "roy-barry-1942",
+    "drop": "roy-barry-1942-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Roy_Barry"
+    ],
+    "notes": "DEDUPE65: same man (same name, same full birth date 1942-09-19); the link rests on the squad man's own sourced birth, https://en.wikipedia.org/wiki/Roy_Barry, agreeing with the old record's date (its Wikidata birth is legacy provenance only); the kept record has no club or only heart-of-midlothian, in no squad/staff/officials file; the squad man's record merged into the older one.",
+    "applied": true
+  },
+  {
+    "keep": "wilson-wood-1943",
+    "drop": "wilson-wood-1943-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wilson_Wood_(footballer)"
+    ],
+    "notes": "DEDUPE65: same man (same name, same full birth date 1943-01-25); the link rests on the squad man's own sourced birth, https://en.wikipedia.org/wiki/Wilson_Wood_(footballer), agreeing with the old record's date (its Wikidata birth is legacy provenance only); the kept record has no club or only rangers, in no squad/staff/officials file; the squad man's record merged into the older one.",
+    "applied": true
+  },
+  {
+    "keep": "manuel-giudice-1917",
+    "drop": "manuel-giudice-1919",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Manuel_G%C3%BAdice"
+    ],
+    "applied": true,
+    "notes": "VERIFY-STAFF65b: same man; the seeded birth year in the id was no source (confirm)."
+  },
+  {
+    "keep": "angel-tulio-zof-1928",
+    "drop": "angel-tulio-zof-1923",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/%C3%81ngel_Tulio_Zof"
+    ],
+    "applied": true,
+    "notes": "VERIFY-STAFF65b: same man; the seeded birth year in the id was no source (confirm)."
+  },
+  {
+    "keep": "juan-jose-pizzuti-1927",
+    "drop": "juan-jose-pizzuti-1918",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Juan_Jos%C3%A9_Pizzuti"
+    ],
+    "applied": true,
+    "notes": "VERIFY-STAFF65b: same man (the SAME es article as the staged record (b. 1927-05-09): Chacarita 1964-65 ('a mediados de 1965 renunció'), Racing from September 1965)."
+  },
+  {
+    "keep": "juan-carlos-lorenzo-1922",
+    "drop": "juan-carlos-lorenzo-1916",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Juan_Carlos_Lorenzo"
+    ],
+    "applied": true,
+    "notes": "VERIFY-STAFF65b: same man (his es article (b. 1922-10-27) has the 1965 San Lorenzo row (20 matches) and FC Nancy 1952-54 as player; the staged record is the Nancy Coupe de France 1953 man, birth year 1922)."
+  },
+  {
+    "keep": "jose-garcia-perez-1921",
+    "drop": "jose-manuel-garcia-perez-1909",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Jos%C3%A9_Garc%C3%ADa_P%C3%A9rez_(futbolista)"
+    ],
+    "applied": true,
+    "notes": "VERIFY-STAFF65b: same man (es 'José García Pérez (futbolista)' (linked from the Racing Anexo for 1965; Racing player 1938-58, b. 1921-12-03) is the staged Racing man of the 1956 squad, same full date)."
+  },
+  {
+    "keep": "alejandro-galan-u",
+    "drop": "alejandro-galan-1907",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "applied": true,
+    "notes": "VERIFY-STAFF65b: same man; the seeded birth year in the id was no source (unconfirmed)."
+  },
+  {
+    "keep": "antonio-faldutti-u",
+    "drop": "antonio-faldutti-1926",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "applied": true,
+    "notes": "VERIFY-STAFF65b: same man; the seeded birth year in the id was no source (unconfirmed)."
+  },
+  {
+    "keep": "antonio-mario-imbelloni-u",
+    "drop": "antonio-mario-imbelloni-1908",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "applied": true,
+    "notes": "VERIFY-STAFF65b: same man; the seeded birth year in the id was no source (unconfirmed)."
+  },
+  {
+    "keep": "benicio-jose-acosta-u",
+    "drop": "benicio-jose-acosta-1914",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "applied": true,
+    "notes": "VERIFY-STAFF65b: same man; the seeded birth year in the id was no source (unconfirmed)."
+  },
+  {
+    "keep": "emilio-baldonedo-u",
+    "drop": "emilio-baldonedo-1908",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "applied": true,
+    "notes": "VERIFY-STAFF65b: same man; the seeded birth year in the id was no source (unconfirmed)."
+  },
+  {
+    "keep": "ernesto-bernardo-cucchiaroni-u",
+    "drop": "ernesto-bernardo-cucchiaroni-1915",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "applied": true,
+    "notes": "VERIFY-STAFF65b: same man; the seeded birth year in the id was no source (unconfirmed)."
+  },
+  {
+    "keep": "geronimo-diaz-u",
+    "drop": "geronimo-diaz-1924",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "applied": true,
+    "notes": "VERIFY-STAFF65b: same man; the seeded birth year in the id was no source (unconfirmed)."
+  },
+  {
+    "keep": "horacio-amable-torres-u",
+    "drop": "horacio-amable-torres-1917",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "applied": true,
+    "notes": "VERIFY-STAFF65b: same man; the seeded birth year in the id was no source (unconfirmed)."
+  },
+  {
+    "keep": "jose-antonio-morales-u",
+    "drop": "jose-antonio-morales-1927",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "applied": true,
+    "notes": "VERIFY-STAFF65b: same man; the seeded birth year in the id was no source (unconfirmed)."
+  },
+  {
+    "keep": "jose-damico-u",
+    "drop": "jose-damico-1919",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "applied": true,
+    "notes": "VERIFY-STAFF65b: same man; the seeded birth year in the id was no source (unconfirmed)."
+  },
+  {
+    "keep": "juan-carlos-gimenez-u",
+    "drop": "juan-carlos-gimenez-1912",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "applied": true,
+    "notes": "VERIFY-STAFF65b: same man; the seeded birth year in the id was no source (unconfirmed)."
+  },
+  {
+    "keep": "luis-raul-cardoso-u",
+    "drop": "luis-raul-cardoso-1919",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "applied": true,
+    "notes": "VERIFY-STAFF65b: same man; the seeded birth year in the id was no source (unconfirmed)."
+  },
+  {
+    "keep": "nicolas-palma-u",
+    "drop": "nicolas-palma-1912",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "applied": true,
+    "notes": "VERIFY-STAFF65b: same man; the seeded birth year in the id was no source (unconfirmed)."
+  },
+  {
+    "keep": "roberto-resquin-u",
+    "drop": "roberto-resquin-1919",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "applied": true,
+    "notes": "VERIFY-STAFF65b: same man; the seeded birth year in the id was no source (unconfirmed)."
+  },
+  {
+    "keep": "vicente-de-la-mata-u",
+    "drop": "vicente-de-la-mata-1914",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "applied": true,
+    "notes": "VERIFY-STAFF65b: same man; the seeded birth year in the id was no source (unconfirmed)."
+  },
+  {
+    "keep": "victor-hugo-bagnulo-u",
+    "drop": "victor-hugo-bagnulo-1915",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Hugo_Bagnulo"
+    ],
+    "applied": true,
+    "notes": "VERIFY-STAFF65b: same man; the seeded birth year in the id was no source (rename_u)."
+  },
+  {
+    "keep": "jose-maria-casullo-u",
+    "drop": "jose-maria-casullo-1911",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Rosario_Central"
+    ],
+    "applied": true,
+    "notes": "VERIFY-STAFF65b: same man; the seeded birth year in the id was no source (rename_u)."
+  },
+  {
+    "keep": "alejandro-galan-1912",
+    "drop": "alejandro-galan-u",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Jim_Lopes"
+    ],
+    "applied": true,
+    "notes": "VERIFY-STAFF65b: same man; the seeded birth year in the id was no source (confirm)."
+  },
+  {
+    "keep": "roberto-resquin-1929",
+    "drop": "roberto-resquin-u",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Roberto_Resqu%C3%ADn"
+    ],
+    "applied": true,
+    "notes": "VERIFY-STAFF65b: same man; the seeded birth year in the id was no source (confirm)."
+  },
+  {
+    "keep": "bertie-auld-1938",
+    "drop": "bertie-auld-1938-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bertie_Auld",
+      "https://www.wikidata.org/wiki/Q828189"
+    ],
+    "notes": "DEDUPE-XSEASON rule 2: same man, and the older record stands at the same club (celtic) in a season within 10 years of 1965-66 and at no other club in an overlapping season (same name, same full birth date 1938-03-23); the link rests on the squad man's own sourced birth, https://en.wikipedia.org/wiki/Bertie_Auld, agreeing with the old record's date (its Wikidata birth is legacy provenance only); the squad man's record merged into the older one.",
+    "applied": true
+  },
+  {
+    "keep": "jim-craig-1943",
+    "drop": "jim-craig-1943-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jim_Craig_(Scottish_footballer)",
+      "https://www.wikidata.org/wiki/Q719897"
+    ],
+    "notes": "DEDUPE-XSEASON rule 2: same man, and the older record stands at the same club (celtic) in a season within 10 years of 1965-66 and at no other club in an overlapping season (same name, same full birth date 1943-04-30); the link rests on the squad man's own sourced birth, https://en.wikipedia.org/wiki/Jim_Craig_(Scottish_footballer), agreeing with the old record's date (its Wikidata birth is legacy provenance only); the squad man's record merged into the older one.",
+    "applied": true
+  },
+  {
+    "keep": "john-fallon-1940",
+    "drop": "john-fallon-1940-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Fallon_(footballer)",
+      "https://www.wikidata.org/wiki/Q332384"
+    ],
+    "notes": "DEDUPE-XSEASON rule 2: same man, and the older record stands at the same club (celtic) in a season within 10 years of 1965-66 and at no other club in an overlapping season (same name, same full birth date 1940-08-16); the link rests on the squad man's own sourced birth, https://en.wikipedia.org/wiki/John_Fallon_(footballer), agreeing with the old record's date (its Wikidata birth is legacy provenance only); the squad man's record merged into the older one.",
+    "applied": true
+  },
+  {
+    "keep": "willie-oneill-1940",
+    "drop": "willie-oneill-1940-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_O'Neill_(footballer,_born_1940)",
+      "https://www.wikidata.org/wiki/Q2165405"
+    ],
+    "notes": "DEDUPE-XSEASON rule 2: same man, and the older record stands at the same club (celtic) in a season within 10 years of 1965-66 and at no other club in an overlapping season (same name, same full birth date 1940-12-30); the link rests on the squad man's own sourced birth, https://en.wikipedia.org/wiki/Willie_O'Neill_(footballer,_born_1940), agreeing with the old record's date (its Wikidata birth is legacy provenance only); the squad man's record merged into the older one.",
+    "applied": true
+  },
+  {
+    "keep": "agustin-cejas-1945",
+    "drop": "agustin-mario-cejas-1945",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Agust%C3%ADn_Mario_Cejas",
+      "https://en.wikipedia.org/wiki/Agust%C3%ADn_Cejas"
+    ],
+    "notes": "DEDUPE-XSEASON rule 2: same man, and the older record stands at the same club (racing-club-avellaneda) in a season within 10 years of 1965 and at no other club in an overlapping season (variant name, same full birth date 1945-03-22); the link rests on the squad man's own sourced birth, https://es.wikipedia.org/wiki/Agust%C3%ADn_Mario_Cejas, agreeing with the old record's date (its Wikidata birth is legacy provenance only); the squad man's record merged into the older one.",
+    "applied": true
+  },
+  {
+    "keep": "alfio-basile-1943",
+    "drop": "alfio-ruben-basile-1943",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Alfio_Basile",
+      "https://en.wikipedia.org/wiki/Alfio_Basile"
+    ],
+    "notes": "DEDUPE-XSEASON rule 2: same man, and the older record stands at the same club (racing-club-avellaneda) in a season within 10 years of 1965 and at no other club in an overlapping season (variant name, same full birth date 1943-11-01); the link rests on the squad man's own sourced birth, https://es.wikipedia.org/wiki/Alfio_Basile, agreeing with the old record's date (its Wikidata birth is legacy provenance only); the squad man's record merged into the older one.",
+    "applied": true
+  },
+  {
+    "keep": "dante-mircoli-1947",
+    "drop": "dante-mircoli-1947-2",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Dante_Mircoli",
+      "https://en.wikipedia.org/wiki/Dante_Mircoli"
+    ],
+    "notes": "DEDUPE-XSEASON rule 2: same man, and the older record stands at the same club (club-atletico-independiente) in a season within 10 years of 1965 and at no other club in an overlapping season (same name, same full birth date 1947-03-12); the link rests on the squad man's own sourced birth, https://es.wikipedia.org/wiki/Dante_Mircoli, agreeing with the old record's date (its Wikidata birth is legacy provenance only); the squad man's record merged into the older one.",
+    "applied": true
+  },
+  {
+    "keep": "eduardo-flores-1944",
+    "drop": "eduardo-raul-flores-1944",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Eduardo_Flores",
+      "https://en.wikipedia.org/wiki/Eduardo_Flores"
+    ],
+    "notes": "DEDUPE-XSEASON rule 2: same man, and the older record stands at the same club (estudiantes-la-plata) in a season within 10 years of 1965 and at no other club in an overlapping season (variant name, same full birth date 1944-04-23); the link rests on the squad man's own sourced birth, https://es.wikipedia.org/wiki/Eduardo_Flores, agreeing with the old record's date (its Wikidata birth is legacy provenance only); the squad man's record merged into the older one.",
+    "applied": true
+  },
+  {
+    "keep": "ernesto-grillo-1929",
+    "drop": "ernesto-grillo-1929-2",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Ernesto_Grillo",
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads"
+    ],
+    "notes": "DEDUPE-XSEASON rule 2: same man, and the older record stands at the same club (boca-juniors) in a season within 10 years of 1965 and at no other club in an overlapping season (same name, same full birth date 1929-10-01); the link rests on the squad man's own sourced birth, https://es.wikipedia.org/wiki/Ernesto_Grillo, agreeing with the old record's date (its Wikidata birth is legacy provenance only); the squad man's record merged into the older one.",
+    "applied": true
+  },
+  {
+    "keep": "jose-maria-silvero-1931",
+    "drop": "jose-maria-silvero-1931-2",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Jos%C3%A9_Mar%C3%ADa_Silvero",
+      "https://historiadeboca.com.ar/jugadores/jose-maria-silvero/322/1966/1966/9.html"
+    ],
+    "notes": "DEDUPE-XSEASON rule 2: same man, and the older record stands at the same club (boca-juniors) in a season within 10 years of 1965 and at no other club in an overlapping season (same name, same full birth date 1931-09-21); the link rests on the squad man's own sourced birth, https://es.wikipedia.org/wiki/Jos%C3%A9_Mar%C3%ADa_Silvero, agreeing with the old record's date (its Wikidata birth is legacy provenance only); the squad man's record merged into the older one.",
+    "applied": true
+  },
+  {
+    "keep": "juan-carlos-cardenas-1945",
+    "drop": "juan-carlos-cardenas-1945-2",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Juan_Carlos_C%C3%A1rdenas",
+      "https://en.wikipedia.org/wiki/Juan_Carlos_C%C3%A1rdenas"
+    ],
+    "notes": "DEDUPE-XSEASON rule 2: same man, and the older record stands at the same club (racing-club-avellaneda) in a season within 10 years of 1965 and at no other club in an overlapping season (same name, same full birth date 1945-07-25); the link rests on the squad man's own sourced birth, https://es.wikipedia.org/wiki/Juan_Carlos_C%C3%A1rdenas, agreeing with the old record's date (its Wikidata birth is legacy provenance only); the squad man's record merged into the older one.",
+    "applied": true
+  },
+  {
+    "keep": "marcos-conigliaro-1942",
+    "drop": "marcos-norberto-conigliaro-1942",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Marcos_Conigliaro",
+      "https://en.wikipedia.org/wiki/Marcos_Conigliaro"
+    ],
+    "notes": "DEDUPE-XSEASON rule 2: same man, and the older record stands at the same club (estudiantes-la-plata) in a season within 10 years of 1965 and at no other club in an overlapping season (variant name, same full birth date 1942-12-09); the link rests on the squad man's own sourced birth, https://es.wikipedia.org/wiki/Marcos_Conigliaro, agreeing with the old record's date (its Wikidata birth is legacy provenance only); the squad man's record merged into the older one.",
+    "applied": true
+  },
+  {
+    "keep": "nestor-errea-1939",
+    "drop": "nestor-martin-errea-1939",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/N%C3%A9stor_Errea",
+      "https://en.wikipedia.org/wiki/1959_South_American_Championship_(Ecuador)_squads"
+    ],
+    "notes": "DEDUPE-XSEASON rule 2: same man, and the older record stands at the same club (boca-juniors) in a season within 10 years of 1965 and at no other club in an overlapping season (variant name, same full birth date 1939-04-27); the link rests on the squad man's own sourced birth, https://es.wikipedia.org/wiki/N%C3%A9stor_Errea, agreeing with the old record's date (its Wikidata birth is legacy provenance only); the squad man's record merged into the older one.",
+    "applied": true
+  },
+  {
+    "keep": "norberto-claudio-bautista-1940",
+    "drop": "norberto-claudio-bautista-1940-2",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Norberto_Claudio_Bautista",
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "DEDUPE-XSEASON rule 2: same man, and the older record stands at the same club (rosario-central) in a season within 10 years of 1965 and at no other club in an overlapping season (same name, same full birth date 1940-12-30); the link rests on the squad man's own sourced birth, https://es.wikipedia.org/wiki/Norberto_Claudio_Bautista, agreeing with the old record's date (its Wikidata birth is legacy provenance only); the squad man's record merged into the older one.",
+    "applied": true
+  },
+  {
+    "keep": "oscar-pianetti-1942",
+    "drop": "oscar-antonio-pianetti-1942",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Oscar_Pianetti",
+      "https://historiadeboca.com.ar/jugadores/oscar-antonio-pianetti/341/1966/1966/9.html"
+    ],
+    "notes": "DEDUPE-XSEASON rule 2: same man, and the older record stands at the same club (boca-juniors) in a season within 10 years of 1965 and at no other club in an overlapping season (variant name, same full birth date 1942-10-01); the link rests on the squad man's own sourced birth, https://es.wikipedia.org/wiki/Oscar_Pianetti, agreeing with the old record's date (its Wikidata birth is legacy provenance only); the squad man's record merged into the older one.",
+    "applied": true
+  },
+  {
+    "keep": "ruben-bedogni-1944",
+    "drop": "ruben-delfor-bedogni-1944",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Rub%C3%A9n_Bedogni",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "DEDUPE-XSEASON rule 2: same man, and the older record stands at the same club (estudiantes-la-plata) in a season within 10 years of 1965 and at no other club in an overlapping season (variant name, same full birth date 1944-12-30); the link rests on the squad man's own sourced birth, https://es.wikipedia.org/wiki/Rub%C3%A9n_Bedogni, agreeing with the old record's date (its Wikidata birth is legacy provenance only); the squad man's record merged into the older one.",
+    "applied": true
+  },
+  {
     "keep": "ruben-alfredo-magdalena-1942",
     "drop": "ruben-magdalena-1865",
     "confidence": "certain",
     "sources": [
-      "https://en.wikipedia.org/wiki/1963_Copa_Libertadores_Finals",
-      "https://en.wikipedia.org/wiki/1963_Copa_Libertadores"
+      "https://es.wikipedia.org/wiki/Rub%C3%A9n_Magdalena",
+      "https://historiadeboca.com.ar/jugadores/ruben-alfredo-magdalena/334/1966/1966/9.html"
     ],
-    "notes": "PM scan: same last name and same full birth date 1942-03-30 (placeholder id with a club suffix whose birth was set later)."
+    "notes": "DEDUPE-XSEASON rule 2: same man, and the older record stands at the same club (boca-juniors) in a season within 10 years of 1965 and at no other club in an overlapping season (same name, same full birth date 1942-03-30); the link rests on the squad man's own sourced birth, https://es.wikipedia.org/wiki/Rub%C3%A9n_Magdalena, agreeing with the old record's date (its Wikidata birth is legacy provenance only); the squad man's record merged into the older one.",
+    "applied": true
+  },
+  {
+    "keep": "ruben-marino-navarro-1933",
+    "drop": "ruben-navarro-club-atletico-independiente-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rub%C3%A9n_Navarro_(Argentine_footballer)",
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "DEDUPE-XSEASON rule 2: same man, and the older record stands at the same club (club-atletico-independiente) in a season within 10 years of 1965-66 and at no other club in an overlapping season (variant name, same full birth date 1933-03-30); the link rests on the squad man's own sourced birth, https://en.wikipedia.org/wiki/Rub%C3%A9n_Navarro_(Argentine_footballer), agreeing with the old record's date (its Wikidata birth is legacy provenance only); the squad man's record merged into the older one.",
+    "applied": true
+  },
+  {
+    "keep": "antonio-mario-imbelloni-1924",
+    "drop": "antonio-mario-imbelloni-u",
+    "confidence": "certain",
+    "sources": [
+      "https://laferropedia.com/persona/antonio-mario-imbelloni-di-leo/"
+    ],
+    "applied": true,
+    "notes": "VERIFY-STAFF65b: same man; the seeded birth year in the id was no source (confirm)."
+  },
+  {
+    "keep": "geronimo-diaz-1905",
+    "drop": "geronimo-diaz-u",
+    "confidence": "certain",
+    "sources": [
+      "https://cunadeases.com/2021/10/13/geronimo-diaz-el-oso/"
+    ],
+    "applied": true,
+    "notes": "VERIFY-STAFF65b: same man; the seeded birth year in the id was no source (confirm)."
+  },
+  {
+    "keep": "joe-baker-1940",
+    "drop": "joe-baker-royal-arsenal-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Baker"
+    ],
+    "applied": true,
+    "notes": "ENG65D1 mover: same man; he starts 1965-66 at royal-arsenal, not at nottingham-forest, where the older record stood."
+  },
+  {
+    "keep": "martin-britt-1946",
+    "drop": "martin-britt-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Martin_Britt"
+    ],
+    "applied": true,
+    "notes": "ENG65D1 mover: same man; he starts 1965-66 at west-ham-united, not at blackburn-rovers, where the older record stood."
+  },
+  {
+    "keep": "bryan-harvey-1938",
+    "drop": "bryan-harvey-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bryan_Harvey_(footballer)"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1938-08-26 from his own article, the id takes the year."
+  },
+  {
+    "keep": "vic-cockcroft-1941",
+    "drop": "vic-cockcroft-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vic_Cockcroft"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1941-02-25 from his own article, the id takes the year."
+  },
+  {
+    "keep": "mike-everitt-1941",
+    "drop": "mike-everitt-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mike_Everitt_(footballer)"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1941-01-16 from his own article, the id takes the year."
+  },
+  {
+    "keep": "theo-foley-1937",
+    "drop": "theo-foley-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Theo_Foley"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1937-04-02 from his own article, the id takes the year."
+  },
+  {
+    "keep": "terry-branston-1938",
+    "drop": "terry-branston-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Terry_Branston"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1938-07-25 from his own article, the id takes the year."
+  },
+  {
+    "keep": "graham-carr-1944",
+    "drop": "graham-carr-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Graham_Carr"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1944-10-25 from his own article, the id takes the year."
+  },
+  {
+    "keep": "joe-kiernan-1942",
+    "drop": "joe-kiernan-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Kiernan"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1942-10-22 from his own article, the id takes the year."
+  },
+  {
+    "keep": "john-kurila-1941",
+    "drop": "john-kurila-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Kurila"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1941-04-10 from his own article, the id takes the year."
+  },
+  {
+    "keep": "billy-best-1942",
+    "drop": "billy-best-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Best"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1942-09-07 from his own article, the id takes the year."
+  },
+  {
+    "keep": "joe-broadfoot-1940",
+    "drop": "joe-broadfoot-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Broadfoot"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1940-03-04 from his own article, the id takes the year."
+  },
+  {
+    "keep": "barry-lines-1942",
+    "drop": "barry-lines-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Barry_Lines"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1942-05-16 from his own article, the id takes the year."
+  },
+  {
+    "keep": "harry-walden-1940",
+    "drop": "harry-walden-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Walden"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1940-12-22 from his own article, the id takes the year."
+  },
+  {
+    "keep": "jim-hall-1945",
+    "drop": "jim-hall-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jim_Hall_(footballer,_born_1945)"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1945-03-21 from his own article, the id takes the year."
+  },
+  {
+    "keep": "don-martin-1944",
+    "drop": "don-martin-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Don_Martin_(footballer)"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1944-02-15 from his own article, the id takes the year."
+  },
+  {
+    "keep": "graham-moore-1941-2",
+    "drop": "graham-moore-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Graham_Moore_(footballer)"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1941-03-07 from his own article, the id takes the year."
+  },
+  {
+    "keep": "bobby-brown-northampton-town-1940",
+    "drop": "bobby-brown-northampton-town-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bobby_Brown_(footballer,_born_1940)"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1940-05-02 from his own article, the id takes the year."
+  },
+  {
+    "keep": "colin-withers-1940",
+    "drop": "colin-withers-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Colin_Withers"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1940-03-21 from his own article, the id takes the year."
+  },
+  {
+    "keep": "john-sleeuwenhoek-1944",
+    "drop": "john-sleeuwenhoek-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Sleeuwenhoek"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1944-02-26 from his own article, the id takes the year."
+  },
+  {
+    "keep": "mick-wright-1946",
+    "drop": "mick-wright-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mick_Wright_(footballer,_born_1946)"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1946-09-25 from his own article, the id takes the year."
+  },
+  {
+    "keep": "alan-deakin-1941",
+    "drop": "alan-deakin-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alan_Deakin"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1941-11-27 from his own article, the id takes the year."
+  },
+  {
+    "keep": "ray-bloomfield-1944",
+    "drop": "ray-bloomfield-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ray_Bloomfield"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1944-10-15 from his own article, the id takes the year."
+  },
+  {
+    "keep": "mike-tindall-1941",
+    "drop": "mike-tindall-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mike_Tindall_(footballer)"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1941-04-05 from his own article, the id takes the year."
+  },
+  {
+    "keep": "lew-chatterley-1945",
+    "drop": "lew-chatterley-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lew_Chatterley"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1945-02-15 from his own article, the id takes the year."
+  },
+  {
+    "keep": "johnny-macleod-1938",
+    "drop": "johnny-macleod-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Johnny_MacLeod"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1938-11-23 from his own article, the id takes the year."
+  },
+  {
+    "keep": "dave-pountney-1939",
+    "drop": "dave-pountney-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dave_Pountney"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1939-10-12 from his own article, the id takes the year."
+  },
+  {
+    "keep": "willie-hamilton-1938-2",
+    "drop": "willie-hamilton-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_Hamilton_(footballer,_born_1938)"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1938-02-16 from his own article, the id takes the year."
+  },
+  {
+    "keep": "jimmy-macewan-1929",
+    "drop": "jimmy-macewan-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_MacEwan"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1929-03-22 from his own article, the id takes the year."
+  },
+  {
+    "keep": "barry-stobart-1938-2",
+    "drop": "barry-stobart-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Barry_Stobart"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1938-06-06 from his own article, the id takes the year."
+  },
+  {
+    "keep": "phil-woosnam-1932-2",
+    "drop": "phil-woosnam-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Phil_Woosnam"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1932-12-22 from his own article, the id takes the year."
+  },
+  {
+    "keep": "tony-hateley-1941-2",
+    "drop": "tony-hateley-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tony_Hateley"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1941-06-13 from his own article, the id takes the year."
+  },
+  {
+    "keep": "eric-skeels-1939",
+    "drop": "eric-skeels-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eric_Skeels"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1939-10-27 from his own article, the id takes the year."
+  },
+  {
+    "keep": "maurice-setters-1936-2",
+    "drop": "maurice-setters-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Maurice_Setters"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1936-12-16 from his own article, the id takes the year."
+  },
+  {
+    "keep": "calvin-palmer-1940",
+    "drop": "calvin-palmer-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Calvin_Palmer"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1940-10-21 from his own article, the id takes the year."
+  },
+  {
+    "keep": "harry-burrows-1941",
+    "drop": "harry-burrows-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Burrows"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1941-03-17 from his own article, the id takes the year."
+  },
+  {
+    "keep": "dennis-viollet-1933-2",
+    "drop": "dennis-viollet-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dennis_Viollet"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1933-09-20 from his own article, the id takes the year."
+  },
+  {
+    "keep": "george-kinnell-1937",
+    "drop": "george-kinnell-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Kinnell"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1937-12-22 from his own article, the id takes the year."
+  },
+  {
+    "keep": "keith-bebbington-1943",
+    "drop": "keith-bebbington-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Keith_Bebbington"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1943-08-04 from his own article, the id takes the year."
+  },
+  {
+    "keep": "gerry-bridgwood-1944",
+    "drop": "gerry-bridgwood-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gerry_Bridgwood"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1944-10-17 from his own article, the id takes the year."
+  },
+  {
+    "keep": "lawrie-leslie-1935-2",
+    "drop": "lawrie-leslie-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lawrie_Leslie"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1935-03-17 from his own article, the id takes the year."
+  },
+  {
+    "keep": "john-farmer-1947",
+    "drop": "john-farmer-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Farmer_(footballer)"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1947-08-31 from his own article, the id takes the year."
+  },
+  {
+    "keep": "fred-pickering-1941-2",
+    "drop": "fred-pickering-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fred_Pickering"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1941-01-19 from his own article, the id takes the year."
+  },
+  {
+    "keep": "andy-rankin-1944",
+    "drop": "andy-rankin-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andy_Rankin"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1944-05-11 from his own article, the id takes the year."
+  },
+  {
+    "keep": "dennis-burnett-1944",
+    "drop": "dennis-burnett-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dennis_Burnett"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1944-09-27 from his own article, the id takes the year."
+  },
+  {
+    "keep": "don-howe-1935-2",
+    "drop": "don-howe-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Don_Howe"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1935-10-12 from his own article, the id takes the year."
+  },
+  {
+    "keep": "tony-burns-1944",
+    "drop": "tony-burns-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tony_Burns"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1944-03-27 from his own article, the id takes the year."
+  },
+  {
+    "keep": "pat-dunne-1943",
+    "drop": "pat-dunne-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pat_Dunne"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1943-02-09 from his own article, the id takes the year."
+  },
+  {
+    "keep": "alf-arrowsmith-1942",
+    "drop": "alf-arrowsmith-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alf_Arrowsmith"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1942-12-11 from his own article, the id takes the year."
+  },
+  {
+    "keep": "fred-pickering-1941",
+    "drop": "fred-pickering-1941-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fred_Pickering"
+    ],
+    "notes": "DEDUPE65: same man (same name, same full birth date 1941-01-19); the link rests on the squad man's own sourced birth, https://en.wikipedia.org/wiki/Fred_Pickering, agreeing with the old record's date (its Wikidata birth is legacy provenance only); the kept record has no club or only everton, in no squad/staff/officials file; the squad man's record merged into the older one.",
+    "applied": true
+  },
+  {
+    "keep": "eddie-presland-1943",
+    "drop": "eddie-presland-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eddie_Presland"
+    ],
+    "applied": true,
+    "notes": "ENG65D2: same man; the line-up record's placeholder birth is replaced by 1943-03-27 from his own article, the id takes the year."
+  },
+  {
+    "keep": "bobby-noble-1945",
+    "drop": "bobby-noble-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bobby_Noble_(footballer,_born_1945)"
+    ],
+    "applied": true,
+    "notes": "ENG65D2: same man; the line-up record's placeholder birth is replaced by 1945-12-18 from his own article, the id takes the year."
+  },
+  {
+    "keep": "alex-bryce-1944-2",
+    "drop": "alex-bryce-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alex_Bryce_(footballer)"
+    ],
+    "applied": true,
+    "notes": "ENG65D2: same man; the line-up record's placeholder birth is replaced by 1944-05-22 from his own article, the id takes the year."
+  },
+  {
+    "keep": "david-white-1933",
+    "drop": "david-white-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/David_White_(Scottish_footballer)"
+    ],
+    "applied": true,
+    "notes": "ENG65D2: same man; the line-up record's placeholder birth is replaced by 1933-08-23 from his own article, the id takes the year."
+  },
+  {
+    "keep": "harry-glasgow-1939",
+    "drop": "harry-glasgow-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Glasgow"
+    ],
+    "applied": true,
+    "notes": "ENG65D2: same man; the line-up record's placeholder birth is replaced by 1939-06-20 from his own article, the id takes the year."
+  },
+  {
+    "keep": "andy-roxburgh-1943",
+    "drop": "andy-roxburgh-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andy_Roxburgh"
+    ],
+    "applied": true,
+    "notes": "ENG65D2: same man; the line-up record's placeholder birth is replaced by 1943-08-05 from his own article, the id takes the year."
+  },
+  {
+    "keep": "tommy-gibb-1944-2",
+    "drop": "tommy-gibb-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Gibb"
+    ],
+    "applied": true,
+    "notes": "ENG65D2: same man; the line-up record's placeholder birth is replaced by 1944-12-13 from his own article, the id takes the year."
+  },
+  {
+    "keep": "allan-mcgraw-1939-2",
+    "drop": "allan-mcgraw-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Allan_McGraw"
+    ],
+    "applied": true,
+    "notes": "ENG65D2: same man; the line-up record's placeholder birth is replaced by 1939-07-29 from his own article, the id takes the year."
+  },
+  {
+    "keep": "joe-harper-1948-2",
+    "drop": "joe-harper-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Harper_(footballer)"
+    ],
+    "applied": true,
+    "notes": "ENG65D2: same man; the line-up record's placeholder birth is replaced by 1948-01-11 from his own article, the id takes the year."
+  },
+  {
+    "keep": "preben-arentoft-1942-2",
+    "drop": "preben-arentoft-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Preben_Arentoft"
+    ],
+    "applied": true,
+    "notes": "ENG65D2: same man; the line-up record's placeholder birth is replaced by 1942-11-01 from his own article, the id takes the year."
+  },
+  {
+    "keep": "archie-gemmill-1947-2",
+    "drop": "archie-gemmill-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Archie_Gemmill"
+    ],
+    "applied": true,
+    "notes": "ENG65D2: same man; the line-up record's placeholder birth is replaced by 1947-03-24 from his own article, the id takes the year."
+  },
+  {
+    "keep": "jim-clunie-1933-2",
+    "drop": "jim-clunie-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jim_Clunie"
+    ],
+    "applied": true,
+    "notes": "ENG65D2: same man; the line-up record's placeholder birth is replaced by 1933-09-04 from his own article, the id takes the year."
+  },
+  {
+    "keep": "allan-mcgraw-1939",
+    "drop": "allan-mcgraw-1939-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Allan_McGraw"
+    ],
+    "notes": "DEDUPE65: same man (same name, same full birth date 1939-07-29); the link rests on the squad man's own sourced birth, https://en.wikipedia.org/wiki/Allan_McGraw, agreeing with the old record's date (its Wikidata birth is legacy provenance only); the kept record has no club or only greenock-morton, in no squad/staff/officials file; the squad man's record merged into the older one.",
+    "applied": true
+  },
+  {
+    "keep": "jim-clunie-1933",
+    "drop": "jim-clunie-1933-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jim_Clunie",
+      "https://www.wikidata.org/wiki/Q177315"
+    ],
+    "notes": "DEDUPE-XSEASON rule 2: same man, and the older record stands at the same club (st-mirren) in a season within 10 years of 1965-66 and at no other club in an overlapping season (same name, same full birth date 1933-09-04); the link rests on the squad man's own sourced birth, https://en.wikipedia.org/wiki/Jim_Clunie, agreeing with the old record's date (its Wikidata birth is legacy provenance only); the squad man's record merged into the older one.",
+    "applied": true
+  },
+  {
+    "keep": "jimmy-gabriel-1865",
+    "drop": "jim-gabriel-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Gabriel",
+      "https://www.londonhearts.com/scotland/games/19601022.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=237"
+    ],
+    "applied": true,
+    "notes": "FIX-GABRIEL: same man standing twice in the everton squad of 1965-66 under a nickname pair; Jim Gabriel (Wikidata Q676161, born 1940-10-10, Dundee; Everton, Southampton, Scotland) and the squad-table Jimmy Gabriel are one man: the Everton wing-half of the 1966 FA Cup final; his own article prints born 1940-10-10 (ENG65D2)."
+  },
+  {
+    "keep": "jimmy-gabriel-1940",
+    "drop": "jimmy-gabriel-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Gabriel"
+    ],
+    "applied": true,
+    "notes": "ENG65D2: same man; the line-up record's placeholder birth is replaced by 1940-10-10 from his own article, the id takes the year."
+  },
+  {
+    "keep": "julio-etchevest-1939",
+    "drop": "julio-etchevest-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://laferropedia.com/persona/julio-alfredo-etchevest/"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1939-07-13 per his own article."
+  },
+  {
+    "keep": "sergio-de-gioia-1937",
+    "drop": "sergio-de-gioia-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://laferropedia.com/persona/sergio-de-gioia/"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1937-12-23 per his own article."
+  },
+  {
+    "keep": "hector-beron-1932",
+    "drop": "hector-beron-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://laferropedia.com/persona/hector-cochero-beron-jugador-ferro/"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1932-06-19 per his own article."
+  },
+  {
+    "keep": "alberto-mogaburu-1933",
+    "drop": "alberto-mogaburu-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://laferropedia.com/persona/alberto-pedro-mogaburu/"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1933-10-29 per his own article."
+  },
+  {
+    "keep": "jose-leonardi-1939",
+    "drop": "jose-leonardi-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://laferropedia.com/persona/jose-bernabe-leonardi/"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1939-06-11 per his own article."
+  },
+  {
+    "keep": "roque-marapodi-1929",
+    "drop": "roque-marapodi-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://laferropedia.com/persona/roque-saverio-marapodi/"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1929-06-18 per his own article."
+  },
+  {
+    "keep": "hector-luppo-1944",
+    "drop": "hector-luppo-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://laferropedia.com/persona/hector-luis-luppo/"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1944-04-01 per his own article."
+  },
+  {
+    "keep": "carlos-m-rodriguez-1944",
+    "drop": "carlos-m-rodriguez-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://laferropedia.com/persona/carlos-manuel-rodriguez/"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1944-01-31 per his own article."
+  },
+  {
+    "keep": "juan-pastorini-1941",
+    "drop": "juan-pastorini-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://laferropedia.com/persona/juan-andres-pastorini/"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1941-08-20 per his own article."
+  },
+  {
+    "keep": "angel-marcos-1943",
+    "drop": "angel-marcos-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://laferropedia.com/persona/angel-alberto-marcos/"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1943-04-07 per his own article."
+  },
+  {
+    "keep": "ruben-fernandez-1940",
+    "drop": "ruben-fernandez-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://laferropedia.com/persona/ruben-emilio-fernandez/"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1940-07-21 per his own article."
+  },
+  {
+    "keep": "eduardo-collado-1942",
+    "drop": "eduardo-collado-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://laferropedia.com/persona/eduardo-collado-2/"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1942-07-31 per his own article."
+  },
+  {
+    "keep": "alan-jarvis-1943",
+    "drop": "alan-jarvis-1943-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alan_Jarvis"
+    ],
+    "notes": "DEDUPE65: same man (same name, same full birth date 1943-08-04); the link rests on the squad man's own sourced birth, https://en.wikipedia.org/wiki/Alan_Jarvis, agreeing with the old record's date (its Wikidata birth is legacy provenance only); the kept record has no club or only hull-city, in no squad/staff/officials file; the squad man's record merged into the older one.",
+    "applied": true
+  },
+  {
+    "keep": "jose-diez-1942",
+    "drop": "jose-diez-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://national-football-teams.com/player/45499/Jose_Diez.html"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1942-04-21 per the club-season page."
+  },
+  {
+    "keep": "marcelo-etchegaray-1935",
+    "drop": "marcelo-etchegaray-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://national-football-teams.com/player/48037/Marcelo_Etchegaray.html"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1935-02-11 per the club-season page."
+  },
+  {
+    "keep": "alberto-mariotti-1935-2",
+    "drop": "alberto-mariotti-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://national-football-teams.com/player/48011/Alberto_Mariotti.html"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1935-08-23 per the club-season page."
+  },
+  {
+    "keep": "julio-dalmao-1940-2",
+    "drop": "julio-dalmao-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://national-football-teams.com/player/67122/Julio_Dalmao.html"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1940-05-05 per the club-season page."
+  },
+  {
+    "keep": "domingo-lejona-1938",
+    "drop": "domingo-lejona-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://national-football-teams.com/player/48040/Domingo_Lejona.html"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1938-02-02 per the club-season page."
+  },
+  {
+    "keep": "julio-cortes-1941",
+    "drop": "julio-cortes-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://national-football-teams.com/player/33689/Julio_Cesar_Cortes.html"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1941-03-29 per the club-season page."
+  },
+  {
+    "keep": "mario-bonczuk-1939",
+    "drop": "mario-bonczuk-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://national-football-teams.com/player/45516/Mario_Bonczuk.html"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1939-10-22 per the club-season page."
+  },
+  {
+    "keep": "hugo-tedesco-1947",
+    "drop": "hugo-tedesco-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://national-football-teams.com/player/45491/Hugo_Tedesco.html"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1947-02-20 per the club-season page."
+  },
+  {
+    "keep": "jose-luna-1940",
+    "drop": "jose-luna-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://national-football-teams.com/player/45502/Jose_Luis_Luna.html"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1940-10-31 per the club-season page."
+  },
+  {
+    "keep": "jorge-fernandez-1942",
+    "drop": "jorge-fernandez-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://national-football-teams.com/player/45478/Jorge_Hugo_Fernandez.html"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1942-02-24 per the club-season page."
+  },
+  {
+    "keep": "hugo-zarich-1940",
+    "drop": "hugo-zarich-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://national-football-teams.com/player/48062/Hugo_Zarich.html"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1940-03-17 per the club-season page."
+  },
+  {
+    "keep": "antonio-cabrera-1943",
+    "drop": "antonio-cabrera-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://national-football-teams.com/player/45447/Antonio_Cabrera.html"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1943-10-17 per the club-season page."
+  },
+  {
+    "keep": "mario-pardo-1943",
+    "drop": "mario-pardo-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://national-football-teams.com/player/45465/Mario_Pardo.html"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1943-06-01 per the club-season page."
+  },
+  {
+    "keep": "ediberto-righi-1936",
+    "drop": "ediberto-righi-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://national-football-teams.com/player/20669/Ediberto_Righi.html"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1936-07-04 per the club-season page."
+  },
+  {
+    "keep": "adolfo-vazquez-1936",
+    "drop": "adolfo-vazquez-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://national-football-teams.com/player/76611/Adolfo_Vazquez.html"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1936-08-06 per the club-season page."
+  },
+  {
+    "keep": "julio-san-lorenzo-1934",
+    "drop": "julio-san-lorenzo-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://national-football-teams.com/player/48001/Julio_San_Lorenzo.html"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1934-12-20 per the club-season page."
+  },
+  {
+    "keep": "jorge-masalis-1945",
+    "drop": "jorge-masalis-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://national-football-teams.com/player/45485/Jorge_Masalis.html"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1945-03-10 per the club-season page."
+  },
+  {
+    "keep": "juan-schneider-1939",
+    "drop": "juan-schneider-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://national-football-teams.com/player/48061/Juan_Carlos_Schneider.html"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1939-06-21 per the club-season page."
+  },
+  {
+    "keep": "juan-j-rodriguez-1937",
+    "drop": "juan-j-rodriguez-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://national-football-teams.com/player/48075/Juan_Jose_Rodriguez.html"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1937-01-11 per the club-season page."
+  },
+  {
+    "keep": "benicio-ferreira-1941",
+    "drop": "benicio-ferreira-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://national-football-teams.com/player/50922/Benicio_Ferreira.html"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1941-08-23 per the club-season page."
+  },
+  {
+    "keep": "jose-vazquez-1940",
+    "drop": "jose-vazquez-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://national-football-teams.com/player/45513/Jose_Vazquez.html"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1940-12-07 per the club-season page."
+  },
+  {
+    "keep": "antonio-laginestra-1943",
+    "drop": "antonio-laginestra-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://national-football-teams.com/player/45481/Antonio_Laginestra.html"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1943-08-25 per the club-season page."
+  },
+  {
+    "keep": "roberto-blanco-1938",
+    "drop": "roberto-blanco-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://national-football-teams.com/player/48018/Roberto_Blanco.html"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1938-11-26 per the club-season page."
+  },
+  {
+    "keep": "andres-bertolotti-1943",
+    "drop": "andres-bertolotti-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://national-football-teams.com/player/45473/Andres_Bertolotti.html"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1943-09-01 per the club-season page."
+  },
+  {
+    "keep": "roberto-aguirre-1942",
+    "drop": "roberto-aguirre-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://national-football-teams.com/player/45443/Roberto_Aguirre.html"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1942-02-10 per the club-season page."
+  },
+  {
+    "keep": "angel-cabrera-1939",
+    "drop": "angel-cabrera-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://national-football-teams.com/player/63775/Angel_Cabrera.html"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1939-10-09 per the club-season page."
+  },
+  {
+    "keep": "jorge-hugo-fernandez-1942",
+    "drop": "jorge-fernandez-1942",
+    "confidence": "certain",
+    "sources": [
+      "https://national-football-teams.com/player/45478/Jorge_Hugo_Fernandez.html",
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "DEDUPE-XSEASON rule 2: same man, and the older record stands at the same club (club-atletico-atlanta) in a season within 10 years of 1965 and at no other club in an overlapping season (variant name, same full birth date 1942-02-24); the link rests on the squad man's own sourced birth, https://national-football-teams.com/player/45478/Jorge_Hugo_Fernandez.html, agreeing with the old record's date (its Wikidata birth is legacy provenance only); the squad man's record merged into the older one.",
+    "applied": true
+  },
+  {
+    "keep": "juan-jose-rodriguez-1937",
+    "drop": "juan-j-rodriguez-1937",
+    "confidence": "certain",
+    "sources": [
+      "https://national-football-teams.com/player/48075/Juan_Jose_Rodriguez.html",
+      "https://en.wikipedia.org/wiki/1959_South_American_Championship_(Argentina)_squads"
+    ],
+    "notes": "DEDUPE-XSEASON rule 2: same man, and the older record stands at the same club (racing-club-avellaneda) in a season within 10 years of 1965 and at no other club in an overlapping season (variant name, same full birth date 1937-01-11); the link rests on the squad man's own sourced birth, https://national-football-teams.com/player/48075/Juan_Jose_Rodriguez.html, agreeing with the old record's date (its Wikidata birth is legacy provenance only); the squad man's record merged into the older one.",
+    "applied": true
   }
 ]

@@ -42,6 +42,8 @@ public class MatchSimulator {
     private final MatchEngine engine;
     /** TRAVEL-01: the travel numbers of the game's data (the code defaults without a database) */
     private final com.rndmodgames.futtoboru.engine.travel.TravelRules travelRules;
+    /** ENG-DARKSTOP: the atmosphere era table of the game's data (the darkness law); null without a database */
+    private final com.rndmodgames.futtoboru.match.ecs.view.AtmosphereEra atmosphere;
 
     /** Draws from the game's random source ({@code game.random()}) with the selected engine. */
     public MatchSimulator(Futtoboru gameInstance) {
@@ -71,6 +73,7 @@ public class MatchSimulator {
         this.engine = engine;
         com.rndmodgames.futtoboru.system.DatabaseLoader db = gameInstance.getDatabase();
         this.travelRules = com.rndmodgames.futtoboru.engine.travel.TravelRules.of(db != null ? db.getGameData() : null);
+        this.atmosphere = db != null && db.getGameData() != null ? db.getGameData().atmosphere() : null;
     }
 
     /** The engine deciding this simulator's results. */
@@ -86,9 +89,20 @@ public class MatchSimulator {
         private final String matchKey;
         private final boolean neutral;
         private final MatchFixture fixture;
+        /** ENG-DARKSTOP: the minute the referee stops it for bad light (ENG-FOGSTOP: or fog), 0 = none */
+        private final int darkMinute;
+        /** ENG-FOGSTOP: why the referee stops it ({@link DarkStops#WHY} or {@link FogStops#WHY}), null = no stop */
+        private final String stopWhy;
 
         private Prepared(Match match, Club homeClub, Club awayClub, String matchKey, boolean neutral,
                 MatchFixture fixture) {
+            this(match, homeClub, awayClub, matchKey, neutral, fixture, 0, null);
+        }
+
+        private Prepared(Match match, Club homeClub, Club awayClub, String matchKey, boolean neutral,
+                MatchFixture fixture, int darkMinute, String stopWhy) {
+            this.darkMinute = darkMinute;
+            this.stopWhy = darkMinute > 0 ? stopWhy : null;
             this.match = match;
             this.homeClub = homeClub;
             this.awayClub = awayClub;
@@ -111,6 +125,26 @@ public class MatchSimulator {
 
         public MatchFixture fixture() {
             return fixture;
+        }
+
+        /** ENG-DARKSTOP: the minute the referee stops this match for bad light, 0 when it is played out (or fogbound). */
+        public int darkMinute() {
+            return DarkStops.WHY.equals(stopWhy) ? darkMinute : 0;
+        }
+
+        /** ENG-FOGSTOP: the minute the referee stops this match for fog, 0 when it is played out (or stopped for dark). */
+        public int fogMinute() {
+            return FogStops.WHY.equals(stopWhy) ? darkMinute : 0;
+        }
+
+        /** ENG-FOGSTOP: the minute the referee stops this match (bad light or fog), 0 when it is played out. */
+        public int stopMinute() {
+            return darkMinute;
+        }
+
+        /** ENG-FOGSTOP: why the referee stops it ({@link DarkStops#WHY}, {@link FogStops#WHY}), null when he does not. */
+        public String stopWhy() {
+            return stopWhy;
         }
     }
 
@@ -152,7 +186,9 @@ public class MatchSimulator {
                 neutral, match.getHomeSheet(), match.getAwaySheet(), match.getHomeInjuries(), match.getAwayInjuries(),
                 InjuryRules.current(), match.getEngineSnapshot(), competitionDataId(currentGame, match),
                 abandonMinuteOf(match)).withAnachronism(WorldOptions.anachronism(currentGame))
-                .withVenue(neutral ? match.getVenue() : null);
+                .withVenue(neutral ? match.getVenue() : null).withExhibition(match.getExhibition())
+                .withContinental(match.isContinental())
+                .withAbandonWhy(DarkStops.stopped(match) ? match.getAbandonedWhy() : null); // ENG-FOGSTOP: the caption
         // TAC-08: the readings the match was played with (none before TAC-08: played and replayed without)
         com.rndmodgames.futtoboru.engine.tactics.SideUnderstanding[] read =
                 com.rndmodgames.futtoboru.engine.tactics.SideUnderstanding.decodePair(match.getUnderstanding());
@@ -199,8 +235,14 @@ public class MatchSimulator {
             WatchedMatch w = start();
             w.playToEnd();
             MatchOutcome o = w.outcome();
-            return match.getHomeGoals() != null && match.getAwayGoals() != null
-                    && o.homeGoals() == match.getHomeGoals() && o.awayGoals() == match.getAwayGoals()
+            // FIX-ET-WATCH: extra time (instant, after the match: goals with no scorers or events) is not in the
+            // rebuild; its goals are the record less the ninety minutes, shown after the play (never below them)
+            boolean scoreMatches = com.rndmodgames.futtoboru.engine.cup.ExtraTimeScore.played(match)
+                    ? com.rndmodgames.futtoboru.engine.cup.ExtraTimeScore.goals(match, o.homeGoals(),
+                            o.awayGoals()) != null
+                    : match.getHomeGoals() != null && match.getAwayGoals() != null
+                            && o.homeGoals() == match.getHomeGoals() && o.awayGoals() == match.getAwayGoals();
+            return scoreMatches
                     && o.homeScorerIds().equals(match.getHomeScorerIds())
                     && o.awayScorerIds().equals(match.getAwayScorerIds())
                     && java.util.Objects.equals(o.eventLog(), match.getEventLog());
@@ -217,12 +259,21 @@ public class MatchSimulator {
      * the offer was accepted), 0 for every other match, so no seeded result moves unless an exhibition is involved.
      */
     static int abandonMinuteOf(Match match) {
-        return match.getExhibition() != null ? match.getExhibition().abandonAtMinute() : 0;
+        if (match.getExhibition() != null) {
+            return match.getExhibition().abandonAtMinute();
+        }
+        // ENG-DARKSTOP: a played match the referee stopped for bad light is rebuilt to the same minute (watch again)
+        return DarkStops.stopped(match) ? match.getAbandonedAtMinute() : 0;
     }
 
+    /**
+     * The key of the match's streams; ENG-DARKSTOP: the replay of a meeting voided for bad light plays on streams of
+     * its own ({@code "<id>#dark<n>"}), so it is a new match, not the voided one again.
+     */
     static String matchKeyOf(Match match) {
-        return match.getId() != null ? String.valueOf(match.getId())
+        String key = match.getId() != null ? String.valueOf(match.getId())
                 : match.getHomeClubId() + "-" + match.getAwayClubId() + "@" + match.getMatchDateTime();
+        return DarkStops.voids(match) > 0 ? key + "#dark" + DarkStops.voids(match) : key;
     }
 
     /** Simulate a match and generate result: prepare, compute, apply. */
@@ -290,7 +341,8 @@ public class MatchSimulator {
         // RULE-EFF1: dangerous play a foul from 1892, a little fewer knocks (1 before: the same draws as ever)
         double lawKnocks = MatchInjuries.lawKnockFactor(
                 match.getMatchDateTime() != null ? match.getMatchDateTime().toLocalDate() : null,
-                competitionDataId(currentGame, match)); // ER65-01: the scoped read
+                competitionDataId(currentGame, match),
+                com.rndmodgames.futtoboru.engine.era.EraRules.countryOf(homeClub)); // ER65-01 / POL-01: the scoped read
         match.setHomeInjuries(MatchInjuries.roll(InstantMatchEngine.onField(homeSheet, homeClub), injuryRules,
                 injuries.fork("home"), lawKnocks));
         match.setAwayInjuries(MatchInjuries.roll(InstantMatchEngine.onField(awaySheet, awayClub), injuryRules,
@@ -301,12 +353,32 @@ public class MatchSimulator {
         String groundKey = neutral && match.getVenue() != null ? match.getVenue() : MatchWeather.groundOf(homeClub);
         MatchWeather weather = MatchWeather.of(root,
                 match.getMatchDateTime() != null ? match.getMatchDateTime().toLocalDate() : null, groundKey);
+        // ENG-DARKSTOP: from the 1889 law the referee may stop a match running into the dark, on its own stream and
+        // before either engine plays, so both stop at the same minute (an exhibition keeps its lamps' minute)
+        int abandon = abandonMinuteOf(match);
+        int dark = abandon > 0 ? 0 : DarkStops.decide(atmosphere, match, homeClub, neutral,
+                neutral ? NeutralVenues.stadiumOf(match, currentGame) : homeClub.getStadium(),
+                root.fork("darkstop:" + matchKey));
+        // ENG-FOGSTOP: the fog may thicken until the referee cannot see both goals, on a stream of its own (the dark
+        // draws are as before); at most one stop a match: the earlier of the two
+        int fog = abandon > 0 ? 0 : FogStops.decide(atmosphere, match, homeClub, weather,
+                root.fork("fogstop:" + matchKey));
+        String stopWhy = null;
+        if (fog > 0 && (dark == 0 || fog < dark)) {
+            dark = fog;
+            stopWhy = FogStops.WHY;
+        } else if (dark > 0) {
+            stopWhy = DarkStops.WHY;
+        }
         MatchFixture fixture = new MatchFixture(matchKey, homeClub, awayClub, match.getMatchDateTime(),
                 weather, neutral, homeSheet, awaySheet, match.getHomeInjuries(), match.getAwayInjuries(), injuryRules,
-                null, competitionDataId(currentGame, match), abandonMinuteOf(match))
+                null, competitionDataId(currentGame, match), abandon > 0 ? abandon : dark)
                 .withAnachronism(WorldOptions.anachronism(currentGame)).withVenue(neutral ? match.getVenue() : null)
-                .withUnderstanding(homeUnderstanding, awayUnderstanding);
-        return new Prepared(match, homeClub, awayClub, matchKey, neutral, fixture);
+                .withUnderstanding(homeUnderstanding, awayUnderstanding)
+                .withExhibition(match.getExhibition()) // ENG-SIGHT-a: the lamps' unlit patches
+                .withContinental(match.isContinental()) // FIX-CONTSLICE-b
+                .withAbandonWhy(stopWhy); // ENG-FOGSTOP: the viewer's caption
+        return new Prepared(match, homeClub, awayClub, matchKey, neutral, fixture, dark, stopWhy);
     }
 
     /**
@@ -370,8 +442,41 @@ public class MatchSimulator {
      */
     public MatchOutcome computeAtInterval(Prepared p, com.rndmodgames.futtoboru.data.IntervalWord said,
             java.util.Map<Long, com.rndmodgames.futtoboru.data.HurtCall> calls, InstantSubstitutes.Order sub) {
+        return computeAtInterval(p, said, calls, sub, java.util.List.of());
+    }
+
+    /**
+     * TAC66-14 (INST-PAR): as {@link #computeAtInterval(Prepared, com.rndmodgames.futtoboru.data.IntervalWord,
+     * java.util.Map, InstantSubstitutes.Order)} with the secretary's step orders for the second half ({@code steps}:
+     * catalogue step codes, {@code TacticSteps#code}), on the same stream: the first half is the same draw for draw.
+     */
+    public MatchOutcome computeAtInterval(Prepared p, com.rndmodgames.futtoboru.data.IntervalWord said,
+            java.util.Map<Long, com.rndmodgames.futtoboru.data.HurtCall> calls, InstantSubstitutes.Order sub,
+            java.util.List<Integer> steps) {
         InstantMatchEngine instant = new InstantMatchEngine(
-                IntervalWords.hook(playerClubIdOf(currentGame), said, calls, sub, roomShift(currentGame)));
+                IntervalWords.hook(playerClubIdOf(currentGame), said, calls, sub, roomShift(currentGame), steps));
+        return instant.play(p.fixture, root.fork("match:" + p.matchKey));
+    }
+
+    /**
+     * SUB-INSTANT-STOP: as {@link #computeAtInterval(Prepared, com.rndmodgames.futtoboru.data.IntervalWord,
+     * java.util.Map, InstantSubstitutes.Order)} with the second half played in stages to 60' and 75' ({@code later}:
+     * the secretary's orders by stop minute, a {@link InstantSubstitutes.Order#KEEP} cancels the trainer's change).
+     * Goals before a stop never depend on the order given at it. The player's side is the club of the game.
+     */
+    public MatchOutcome computeStaged(Prepared p, com.rndmodgames.futtoboru.data.IntervalWord said,
+            java.util.Map<Long, com.rndmodgames.futtoboru.data.HurtCall> calls, InstantSubstitutes.Order sub,
+            java.util.Map<Integer, InstantSubstitutes.Order> later) {
+        return computeStaged(p, said, calls, sub, later, java.util.List.of());
+    }
+
+    /** TAC66-14: {@link #computeStaged} with the secretary's step orders given at the interval. */
+    public MatchOutcome computeStaged(Prepared p, com.rndmodgames.futtoboru.data.IntervalWord said,
+            java.util.Map<Long, com.rndmodgames.futtoboru.data.HurtCall> calls, InstantSubstitutes.Order sub,
+            java.util.Map<Integer, InstantSubstitutes.Order> later, java.util.List<Integer> steps) {
+        InstantMatchEngine instant = new InstantMatchEngine(
+                IntervalWords.hook(playerClubIdOf(currentGame), said, calls, sub, roomShift(currentGame), steps))
+                .withStops(p.homeClub.getId().equals(playerClubIdOf(currentGame)), later);
         return instant.play(p.fixture, root.fork("match:" + p.matchKey));
     }
 
@@ -533,14 +638,56 @@ public class MatchSimulator {
         return out;
     }
 
+
+    private static Stadium groundOf(Match match, Club homeClub, boolean neutral) {
+        Stadium ground = neutral ? DatabaseLoader.getInstance().getGroundByDataId(match.getVenue()) : null;
+        if (ground == null || ground.getCapacity() == null) {
+            ground = homeClub.getStadium();
+        }
+        return ground;
+    }
+
+    /** The gate of a match: 60-90% of the capacity by the day's {@code draw} (0-1), times the crowd factors. */
+    public static int gateFor(int capacity, double draw, double leagueFactor, double groundFactor) {
+        return (int) (capacity * (0.6 + draw * 0.3) * leagueFactor * groundFactor);
+    }
+
+    /**
+     * MATCH-UX-9: the gate the pre-match card shows before the match is played: the same model as the result with the
+     * middle draw (75%); 0 when the ground has no capacity.
+     */
+    public static int expectedGate(SaveGame currentGame, Match match, Club homeClub) {
+        Stadium ground = groundOf(match, homeClub, NeutralVenues.isNeutral(match));
+        if (ground == null || ground.getCapacity() == null) {
+            return 0;
+        }
+        return gateFor(ground.getCapacity(), 0.5,
+                com.rndmodgames.futtoboru.engine.finances.LeagueGate.crowdFactor(currentGame, match),
+                com.rndmodgames.futtoboru.engine.temporal.GroundCalls.crowdFactor(match));
+    }
+
+    /**
+     * FIX-VIEW-CROWD: the gate {@link #apply} records for this match, on its own stream {@code fork("gate:" + key)} (so
+     * asking first never changes it): 60-90% of the capacity of the ground played at (P2-14: a neutral venue) times the
+     * crowd factors, 1000-5000 without a capacity. The watch screen fills its stands with it before the result is written.
+     */
+    public int gate(Prepared p) {
+        RandomSource gate = root.fork("gate:" + p.matchKey);
+        Stadium ground = groundOf(p.match, p.homeClub, p.neutral);
+        if (ground != null && ground.getCapacity() != null) {
+            return gateFor(ground.getCapacity(), gate.nextDouble(),
+                    com.rndmodgames.futtoboru.engine.finances.LeagueGate.crowdFactor(currentGame, p.match), // ALL-01e
+                    com.rndmodgames.futtoboru.engine.temporal.GroundCalls.crowdFactor(p.match)); // WEATHER-01
+        }
+        return 1000 + gate.nextInt(4000); // default attendance if no stadium data
+    }
+
     /** Step 3 (single thread, in the day's order): writes the outcome and the gate on the match. */
     public void apply(Prepared p, MatchOutcome outcome) {
         Match match = p.match;
         Club homeClub = p.homeClub;
         Club awayClub = p.awayClub;
         String matchKey = p.matchKey;
-        boolean neutral = p.neutral;
-        RandomSource gate = root.fork("gate:" + matchKey);
 
         match.setHomeGoals(outcome.homeGoals());
         match.setAwayGoals(outcome.awayGoals());
@@ -557,7 +704,8 @@ public class MatchSimulator {
             match.setAwayGoalMinutes(new java.util.ArrayList<>(outcome.awayGoalMinutes()));
         } else {
             // MATCH-01: a result played in two halves puts each goal in its half
-            GoalMinutes.assign(match, outcome.halfTime(), root.fork("minutes:" + matchKey));
+            GoalMinutes.assign(match, outcome.halfTime(), outcome.interval() != null ? outcome.interval().cuts() : null,
+                    root.fork("minutes:" + matchKey));
         }
         // E-05 (S10): an abandoned match (a total lamp failure) is recorded as played to the minute the referee stopped
         // it. The ECS engine stopped at that minute itself; the instant result drew its minutes above, so the goals
@@ -570,8 +718,10 @@ public class MatchSimulator {
                 kicks = kicks == null ? null : kicks.stream().filter(k -> k.minute() < abandon).toList();
             }
             match.setAbandonedAtMinute(abandon);
+            match.setAbandonedWhy(p.stopWhy); // ENG-DARKSTOP: the light failed; ENG-FOGSTOP: or the fog came down
         } else {
             match.setAbandonedAtMinute(null);
+            match.setAbandonedWhy(null);
         }
         // E-17 (D19-9): every event, compact, for the ticker and the report (null from the instant engine)
         match.setEventLog(outcome.eventLog());
@@ -580,6 +730,7 @@ public class MatchSimulator {
         match.setAwayInjuries(outcome.awayInjuries() != null ? outcome.awayInjuries() : p.fixture.awayInjuries());
         groundRiskKnocks(p, match);
         // SUB-03: the substitutions made (none before the era allows them; an abandoned match keeps those before it)
+        match.clearSubstitutions(); // applied again at the interval or a stop: the outcome is the whole record
         for (com.rndmodgames.futtoboru.data.Substitution s : outcome.substitutions()) {
             if (abandon <= 0 || s.getMinute() < abandon) {
                 match.addSubstitution(s);
@@ -614,6 +765,7 @@ public class MatchSimulator {
                 com.rndmodgames.futtoboru.engine.officials.MatchOfficials.of(currentGame, match, homeClub, awayClub)));
         // F-12b: the team stats counted live (ball control, corners), so the result screen shows what was played
         match.setStats(outcome.stats());
+        match.setSightShift(outcome.sight()); // ENG-SIGHT-c: how far each side adapted to the murk (ECS only)
         // F-06: ratings and the man of the match, from the events (or the result for an instant match)
         com.rndmodgames.futtoboru.engine.report.MatchRatings.apply(match, homeClub, awayClub);
         // F-07: what a "watch again" needs to rebuild the match: the engine version and the manager's orders
@@ -627,21 +779,7 @@ public class MatchSimulator {
         match.setSeed(root.fork("match:" + matchKey).getSeed());
 
         // Calculate attendance (simple: based on the capacity of the ground played at, P2-14: a neutral venue)
-        Stadium ground = neutral ? DatabaseLoader.getInstance().getGroundByDataId(match.getVenue()) : null;
-        if (ground == null || ground.getCapacity() == null) {
-            ground = homeClub.getStadium();
-        }
-        if (ground != null && ground.getCapacity() != null) {
-            // 60-90% attendance for v1.0
-            int capacity = ground.getCapacity();
-            int attendance = (int)(capacity * (0.6 + gate.nextDouble() * 0.3)
-                    * com.rndmodgames.futtoboru.engine.finances.LeagueGate.crowdFactor(currentGame, match) // ALL-01e
-                    * com.rndmodgames.futtoboru.engine.temporal.GroundCalls.crowdFactor(match)); // WEATHER-01
-            match.setAttendance(attendance);
-        } else {
-            // Default attendance if no stadium data
-            match.setAttendance(1000 + gate.nextInt(4000)); // 1000-5000
-        }
+        match.setAttendance(gate(p));
 
         Log.info(Log.ENGINE_MATCH, "MatchSimulator: " + homeClub.getName() + " " + outcome.homeGoals() +
                 " - " + outcome.awayGoals() + " " + awayClub.getName() + " (" + engine.id() + ")");

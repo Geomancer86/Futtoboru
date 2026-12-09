@@ -32,7 +32,9 @@ public final class CommitteeHoliday {
         /** the first League Saturday of the next League season */
         LEAGUE_OPENING,
         /** a day he picked */
-        DATE
+        DATE,
+        /** ARG-PLAY-8 (D71 Q5): jump ahead to the next milestone ({@link Milestones#next}), its day passed as picked */
+        MILESTONE
     }
 
     /** Why the holiday ended. */
@@ -70,6 +72,13 @@ public final class CommitteeHoliday {
         this.desk = new CommitteeDesk(app, Futtoboru.randomOf(app).fork("committee-holiday"));
         desk.skipExisting();
         this.summary = new HolidaySummary(g);
+        if (kind == Until.MILESTONE) { // ARG-PLAY-8b: the digest letter names the milestone the jump runs to
+            com.rndmodgames.futtoboru.system.DatabaseLoader db = app.getSession() == null ? null
+                    : app.getSession().database();
+            Milestones.Milestone m = db == null ? null : Milestones.next(g, db.getFoundedLeagues(),
+                    db::getCompetitionByDataId, today);
+            summary.milestone = m != null && m.day().equals(this.until) ? m : null;
+        }
         this.rolloversBefore = rollovers();
         this.totalDays = (int) Math.max(0, this.until.toEpochDay() - today.toEpochDay());
         Log.info(Log.ENGINE_GAME, "CommitteeHoliday", "The committee runs the club from " + today + " until "
@@ -78,7 +87,7 @@ public final class CommitteeHoliday {
 
     // ------------------------------------------------------------------------------------------------ the dialog's days
 
-    /** The day each choice means from {@code today}; {@code picked} is used for {@link Until#DATE}. */
+    /** The day each choice means from {@code today}; {@code picked} is used for {@link Until#DATE} and MILESTONE. */
     public static LocalDate dateFor(LocalDate today, Until kind, LocalDate picked) {
         SeasonCalendar cal = SeasonCalendar.forDate(today);
         switch (kind) {
@@ -219,6 +228,10 @@ public final class CommitteeHoliday {
      * a draw opened, then the engine's day started. Null when the holiday is over ({@link #end()}).
      */
     public Press begin() {
+        // FIX-SAVE-RACE (D31): the desk's letters and sheet change the game: never while a save (the month's autosave
+        // of the day before) is still reading it on the save worker (the window's loop skips the frame instead)
+        com.rndmodgames.futtoboru.system.save.SaveJob.awaitIdle(
+                com.rndmodgames.futtoboru.system.save.SaveJob.DAY_WAIT_MILLIS);
         while (true) {
             if (end != null) {
                 return null;
@@ -261,6 +274,10 @@ public final class CommitteeHoliday {
             }
             FuttoboruGameEngine engine = app.getGameEngine();
             int action = engine.getNextGameAction();
+            if (action == FuttoboruGameEngine.SUCCESSION_ACTION) {
+                stopWith(End.STUCK); // FIX-SUCCESSION-CHOICE: the holiday never chooses a successor for him
+                return null;
+            }
             if (action == FuttoboruGameEngine.DRAW_ACTION) {
                 desk.openDraws();
                 continue;

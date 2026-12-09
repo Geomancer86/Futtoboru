@@ -112,6 +112,12 @@ def calendar_seasons(staging: Path = STAGING) -> list[str]:
     return out
 
 
+def staged_seasons(staging: Path = STAGING) -> list[str]:
+    """Every season folder of staging with a season.json (START65-03: a start season such as 1965-66 is outside
+    pack_ready.SEASONS but is measured the same way)."""
+    return sorted(d.name for d in (staging / "seasons").glob("*") if (d / "season.json").exists())
+
+
 def _rows(path: Path) -> list:
     d = _json(path, [])
     if isinstance(d, dict) and isinstance(d.get("rows"), list):  # sidecars written as {"_comment": ..., "rows": [...]}
@@ -268,6 +274,9 @@ def measure(season: str, staging: Path = STAGING, core_root: Path = CORE_ROOT) -
     events = _rows(staging / "era" / "events.json") + pack_ready.loaded(core_root, "era/events.json")
     rules = [e for e in events if isinstance(e, dict) and e.get("kind") == "rule"
              and lo <= _norm(e.get("effective") or e.get("announced")) <= hi]
+    # ARG-PLAY-8b: a news-only press note (no effect by design) is not a rule the season must code; every pack since
+    # DC-04a (the 1891 IFAB penalty-vote letters are news-only rule rows)
+    rules = [e for e in rules if not (e.get("message") or {}).get("newsOnly")]
     coded = sum(1 for e in rules if e.get("effects"))
 
     # D65: what the generator's fill (gen_fill, run by promote_season) adds on top of the sourced values
@@ -397,10 +406,10 @@ def main(argv=None) -> int:
     a = ap.parse_args(argv)
     if a.all:
         seasons = pack_ready.SEASONS
-    elif a.season in pack_ready.SEASONS or a.season in calendar_seasons(a.staging):
+    elif a.season in pack_ready.SEASONS or a.season in calendar_seasons(a.staging) or a.season in staged_seasons(a.staging):
         seasons = [a.season]
     else:
-        ap.error(f"give a season of {pack_ready.SEASONS[0]}..{pack_ready.SEASONS[-1]}, a staged calendar-year season, or --all")
+        ap.error(f"give a season of {pack_ready.SEASONS[0]}..{pack_ready.SEASONS[-1]}, a staged season folder, or --all")
     results = [evaluate(s, a.staging, a.core_root, a.profile) for s in seasons]
     if a.json:
         print(json.dumps(results if a.all else results[0], indent=2))

@@ -84,6 +84,12 @@ class StaffPostsLayoutTest extends SaveScreenHarness {
             assertTrue(shown.contains(StaffPosts.describe(game, first, Profession.PHYSIO, s.getAsks().get(0))),
                     where + ": the physio's applicant");
             assertFalse(shown.contains("staff_post"), where + ": no raw key");
+            for (String post : StaffPosts.POSTS) { // MGR65-DESK: each empty post says what it costs
+                if (StaffPosts.holderOf(game, mine, post) == null) {
+                    assertTrue(shown.contains(LanguageModLoader.getValue("staff_posts_why_" + post.replace('-', '_'))),
+                            where + ": the why line of the empty " + post);
+                }
+            }
             Actor section = stage().getRoot().findActor("staff-posts");
             assertNotNull(section, where);
             Actor page = section;

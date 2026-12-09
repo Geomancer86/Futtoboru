@@ -40,8 +40,6 @@ import com.rndmodgames.localization.LanguageModLoader;
  */
 public final class ThirdDivision {
 
-    /** The data id prefix of the Third Division sections (football-league-third, -third-north, -third-south). */
-    public static final String PREFIX = "football-league-third";
     /** The rule file with the latitudes of the clubs' towns. */
     static final String RULE = PyramidSeason.LATITUDES;
 
@@ -60,7 +58,8 @@ public final class ThirdDivision {
     /** @return true when the league is a Third Division section (by its data id) */
     public static boolean isSection(SaveGame game, League league) {
         String id = league != null ? Leagues.dataIdOf(game, league) : null;
-        return id != null && id.startsWith(PREFIX);
+        // DC-06w2 (D80): a level-3 division of the legacy pyramid (the Third Division, its North and South sections)
+        return id != null && Integer.valueOf(3).equals(Pyramids.levelOf(Leagues.legacyPyramid(), id));
     }
 
     /** @return the game's Third Division sections that are not lapsed, in the authority's order */
@@ -249,7 +248,7 @@ public final class ThirdDivision {
                     LanguageModLoader.format(promoted ? "third_moves_own_up_title" : "third_moves_own_down_title",
                             own.getName(), season),
                     LanguageModLoader.format(promoted ? "third_moves_own_up_text" : "third_moves_own_down_text",
-                            own.getName(), second.getName(), sectionName)));
+                            own.getName(), second.getName(), sectionName) + "\n\n" + whyOwn(series, mine, promoted, second, section)));
         }
     }
 
@@ -269,6 +268,18 @@ public final class ThirdDivision {
             }
         }
         return null;
+    }
+
+    /** FIX-SQUADTARGET: the why line of the player's own move: the rule and the table place. */
+    private static String whyOwn(TestMatchSeries series, TestMatchTie mine, boolean promoted, League second,
+            League section) {
+        int n = series.getTies().size();
+        if (promoted) {
+            int size = Math.max(1, section != null && section.getLeagueClubs() != null ? section.getLeagueClubs().size() : 1);
+            return MoveWhy.line("move_why_third_up", 0, Math.max(1, mine.getSecondPlace()), size);
+        }
+        int size = Math.max(1, second.getLeagueClubs().size());
+        return MoveWhy.line("move_why_down" + (n == 1 ? "_one" : ""), n == 1 ? 0 : n, Math.max(1, mine.getFirstPlace()), size);
     }
 
     private static String name(SaveGame game, Long id) {

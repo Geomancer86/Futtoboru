@@ -101,7 +101,7 @@ public final class Registrations {
      * from abroad and is not a Scottish import; a free agent whose late club is of the same region.
      */
     public static boolean isLocal(SaveGame game, Club club, Player p) {
-        PoolRegion own = CandidatePools.regionOf(club);
+        PoolRegion own = CandidatePools.regionOf(game, club);
         if (own == null || p == null) {
             return false;
         }
@@ -112,19 +112,18 @@ public final class Registrations {
         }
         Long late = p.getPerson() != null ? p.getPerson().getPreviousClubId() : null;
         Club lateClub = late != null ? game.getClubById(late) : null;
-        PoolRegion region = lateClub != null ? CandidatePools.regionOf(lateClub) : null;
+        PoolRegion region = lateClub != null ? CandidatePools.regionOf(game, lateClub) : null;
         return region != null && own.dataId().equals(region.dataId());
     }
 
-    /** @return true for a man of a Scottish pool region, or Scottish-born */
+    /** @return true for a man of a Scottish pool region, or Scottish-born (DC-05b: a poached country, countries.json poachedBy) */
     public static boolean isScottish(SaveGame game, Player p) {
         Candidate c = p != null ? Perception.candidateOf(game, p) : null;
         RecruitmentData d = data();
         if (c != null && d != null && c.getRegion() != null && d.getPools().get(c.getRegion()) != null) {
-            return "scotland".equals(d.getPools().get(c.getRegion()).country());
+            return com.rndmodgames.futtoboru.engine.country.CountryFacts.isPoachSource(d.getPools().get(c.getRegion()).country());
         }
-        return p != null && p.getPerson() != null && p.getPerson().getCountry() != null
-                && "scotland".equals(p.getPerson().getCountry().getDataId());
+        return p != null && Perception.ofPoachedCountry(p.getPerson());
     }
 
     /**
@@ -147,6 +146,39 @@ public final class Registrations {
             }
         }
         return null;
+    }
+
+    /**
+     * FIX-REG-GAP (D31): true when {@code p} holds a live registration this season with another club of the same
+     * association as {@code club} and the day's rules ask the FA Council's consent for a second professional one. Such
+     * a man may move only by a consented registration ({@link Signings}, {@link Poaching}); an engagement that writes no
+     * registration (the committee's {@code ContractManager} fills: rollover, keep-eleven, proposals) must pass him by.
+     * Derby County's man of May 1892, released, was engaged by Stoke's keep-eleven with no registration, and
+     * Liverpool's approach then read Stoke, not Derby, as the club whose consent it needed. Every club alike.
+     */
+    public static boolean heldByRegistration(SaveGame game, Player p, Club club, LocalDate day) {
+        if (game == null || p == null || p.getId() == null || club == null || club.getId() == null || day == null
+                || rule(RegistrationRule.Kind.SECOND_REGISTRATION_CONSENT, day, true) == null) {
+            return false;
+        }
+        int season = CandidatePools.poolSeason(game, day);
+        for (Registration r : game.getRegistrations()) {
+            if (p.getId().equals(r.getPlayer()) && Integer.valueOf(season).equals(r.getSeason())
+                    && !Registration.REFUSED.equals(r.getStatus()) && !club.getId().equals(r.getClub())
+                    && sameAssociation(game.getClubById(r.getClub()), club)) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    /** SCOT-PLAY-2: both clubs register with the same association (same country; unknown counts as same) */
+    static boolean sameAssociation(Club a, Club b) {
+        if (a == null || b == null || a.getCountry() == null || b.getCountry() == null
+                || a.getCountry().getDataId() == null) {
+            return true;
+        }
+        return a.getCountry().getDataId().equals(b.getCountry().getDataId());
     }
 
     /**
@@ -248,6 +280,7 @@ public final class Registrations {
         LocalDate today = now.toLocalDate();
         SquadMoves.daily(game, now); // GD-PACK2: the sourced moves of the start season's squads
         HistoricalAnchors.daily(game, now); // TRF-16: dated real moves, Historical only
+        com.rndmodgames.futtoboru.engine.jobs.StaffAnchors.daily(game, now); // STAFF-ANCHOR: dated staff changes, same
         List<Registration> due = new ArrayList<>();
         for (Registration r : game.getRegistrations()) {
             if (r.isPending() && r.getApproval() != null && !r.getApproval().toLocalDate().isAfter(today)) {
@@ -337,7 +370,7 @@ public final class Registrations {
     }
 
     /** a man in a squad, the pools or the free agents */
-    static Player findMan(SaveGame game, Long id) {
+    public static Player findMan(SaveGame game, Long id) {
         if (id == null) {
             return null;
         }

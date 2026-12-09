@@ -107,7 +107,11 @@ public class DatabaseLoader {
     private Set<String> laterClubs = new HashSet<>();
     /** People already given to a squad at load (a second listing gets a copy), over both squad passes */
     private Set<String> squadListed = new HashSet<>();
+    /** START65-09: each start-season squad's own posts (its {@code manager} and {@code president}), by club data id */
+    private Map<String, SquadPosts> squadPosts = new HashMap<>();
     private Set<String> squadGrounds = new HashSet<>();
+    /** ARG65-08: the books a pack's squad entries state in their own money, by club data id */
+    private Map<String, com.rndmodgames.futtoboru.engine.finances.PackBooks.Row> packBooks = new HashMap<>();
     private HashMap<String, Season> seasonsByDataId = new HashMap<>();
     private HashMap<String, Continent> continentsByDataId = new HashMap<>();
     private HashMap<String, PlayerProfession> playerProfessionsByDataId = new HashMap<>();
@@ -126,6 +130,8 @@ public class DatabaseLoader {
     private Map<String, RegionModifier> regionModifiers = new LinkedHashMap<>(); // key: REGION_countryId
     private Map<Long, List<String>> firstNamesByCountry = new HashMap<>();
     private Map<Long, List<String>> lastNamesByCountry = new HashMap<>();
+    // RG-1b: core/names/<country>.json by country data id
+    private Map<String, com.rndmodgames.futtoboru.system.generators.NamePool> namePools = new HashMap<>();
 
     // number of squad places that are runtime copies of a person already in another squad
     private int personCopies;
@@ -137,6 +143,14 @@ public class DatabaseLoader {
     private java.util.TreeMap<Integer, Set<String>> seasonLeagueClubs = new java.util.TreeMap<>();
     /** LOAD-02: data ids of the start season's editions (the only data editions a career plays) */
     private Set<String> startEditions = new HashSet<>();
+    /** FIX-ARG65-WORLD: data ids of the editions a companion season brings (play editions of other countries) */
+    private Set<String> companionEditions = new HashSet<>();
+    /** FIX-COMPANION-SEASON: each companion edition's own season start (England 1965-66: 1 April 1965) */
+    private Map<String, LocalDateTime> companionStarts = new HashMap<>();
+    /** FIX-COMPANION-SEASON: the day each companion country joins (its own season's start), by country data id */
+    private Map<String, LocalDateTime> companionJoins = new HashMap<>();
+    /** FIX-ARG65-WORLD: the creation scripts of those editions, kept apart: a career takes those of ticked countries */
+    private List<com.rndmodgames.futtoboru.data.scripts.BasicScript> companionScripts = new ArrayList<>();
     private java.util.TreeMap<Integer, List<com.rndmodgames.futtoboru.data.ContractBand>> contractBands =
             new java.util.TreeMap<>();
     /**
@@ -164,6 +178,41 @@ public class DatabaseLoader {
      * player does not depend on load order.
      */
     private RandomSource random = RandomSource.seeded(RandomSource.newSeed());
+
+    /** FIX-NEWCAREER-LOAD: the mod pack set the held {@link #gameData} was read with; null = unknown (always reused) */
+    private String packSignature;
+
+    /** FIX-NEWCAREER-LOAD: how many times the default packs were read from disk/classpath (tests count it) */
+    private static final java.util.concurrent.atomic.AtomicInteger packReads = new java.util.concurrent.atomic.AtomicInteger();
+
+    public static int packReadCount() {
+        return packReads.get();
+    }
+
+    private static GameData readDefault(DatabaseLoader db) {
+        packReads.incrementAndGet();
+        db.packSignature = packSetSignature();
+        return GameData.loadDefault();
+    }
+
+    /** the mods folder and the pack folders in it with their time stamps: a change means the packs must be read again */
+    static String packSetSignature() {
+        java.io.File mods = GameData.getModsFolder();
+        StringBuilder sb = new StringBuilder(String.valueOf(mods));
+        java.io.File[] folders = mods == null ? null : mods.listFiles(java.io.File::isDirectory);
+        if (folders != null) {
+            java.util.Arrays.sort(folders);
+            for (java.io.File f : folders) {
+                java.io.File pack = new java.io.File(f, "pack.json");
+                sb.append('|').append(f.getName()).append(':').append(pack.lastModified()).append(':').append(pack.length());
+            }
+        }
+        return sb.toString();
+    }
+
+    private boolean packsChanged() {
+        return packSignature != null && !packSignature.equals(packSetSignature());
+    }
 
     /** True once built (what the old singleton's "instance != null" meant); {@link #resetDatabaseLoaderInstance()} clears it. */
     private boolean loaded;
@@ -274,7 +323,7 @@ public class DatabaseLoader {
     public static synchronized DatabaseLoader getInstance() {
         DatabaseLoader db = holder();
         if (!db.loaded && !db.loading) {
-            db.reload(GameData.loadDefault(), db.random);
+            db.reload(readDefault(db), db.random);
             db.loaded = true;
         }
         return db;
@@ -432,59 +481,132 @@ public class DatabaseLoader {
     }
 
     private void build(GameData data, RandomSource rng) {
+        buildSteps(data, null, () -> rng, new LoadProgress()).runAll();
+    }
 
-        clear();
-        gameData = data;
-        data.useStartSeason(startSeasonChoice); // START-89: the season New Game picked or the save started in
-        languageData = LanguageData.from(data);
-        recruitmentData = RecruitmentData.from(data);
-        press = com.rndmodgames.futtoboru.engine.messages.Press.from(data);
-        com.rndmodgames.futtoboru.engine.messages.PressRules.install(
-                com.rndmodgames.futtoboru.engine.messages.PressRules.from(data), press); // PRESS-01: placeholder numbers
-
-        DataReport report = data.getReport();
-        for (String error : report.getErrors()) {
-            Log.error(Log.DATA_LOADING, "GameData", error);
+    /**
+     * FIX-LOADING: the database built in steps for the splash or a loading overlay (a frame budget per call, on the
+     * render thread). The first load reads the game data in its own step; a database already built is rebuilt from
+     * the data it holds. The same steps as {@link #getInstance()} / {@link #rebuild()}, which run them at once.
+     */
+    public static synchronized LoadProgress loadSteps() {
+        DatabaseLoader db = holder();
+        LoadProgress steps = new LoadProgress();
+        if (db.loaded && db.gameData != null && !db.packsChanged()) {
+            db.buildSteps(db.gameData, null, () -> db.random, steps);
+        } else if (!db.loaded || db.gameData != null) {
+            GameData[] read = new GameData[1];
+            steps.add("load_step_read", () -> {
+                synchronized (DatabaseLoader.class) {
+                    db.loading = true;
+                    try {
+                        read[0] = readDefault(db);
+                    } catch (RuntimeException | Error e) {
+                        db.loading = false;
+                        throw e;
+                    }
+                }
+            });
+            db.buildSteps(null, read, () -> db.random, steps);
         }
-        for (String warning : report.getWarnings()) {
-            Log.warn(Log.DATA_LOADING, "GameData", warning);
-        }
-        Log.info(Log.DATA_LOADING, "GameData",
-                "Read packs " + data.getPacks() + ": " + report);
+        return steps;
+    }
 
-        // a copy: every build (start, rebuild before a load or a new game) hands out the same derived ids (P2-10)
-        IdAllocator dataIds = new IdAllocator(data.getDataIdAllocator().peek());
+    /** the build as steps; {@code given} is the data, or an earlier step reads it into {@code lazy[0]} */
+    private LoadProgress buildSteps(GameData given, GameData[] lazy, java.util.function.Supplier<RandomSource> rngOf,
+            LoadProgress steps) {
+        final Object[] ctx = new Object[2]; // GameData, IdAllocator
+        Runnable fail = () -> loading = false;
+        steps.add("load_step_world", () -> guarded(fail, () -> {
+            loading = true;
+            builtOn = Thread.currentThread().getName();
+            GameData data = given != null ? given : lazy[0];
+            ctx[0] = data;
+            clear();
+            gameData = data;
+            data.useStartSeason(startSeasonChoice); // START-89: the season New Game picked or the save started in
+            languageData = LanguageData.from(data);
+            recruitmentData = RecruitmentData.from(data);
+            press = com.rndmodgames.futtoboru.engine.messages.Press.from(data);
+            com.rndmodgames.futtoboru.engine.messages.PressRules.install(
+                    com.rndmodgames.futtoboru.engine.messages.PressRules.from(data), press); // PRESS-01: placeholder numbers
 
-        loadContinents(data);
-        for (DataRecord p : data.all(GameData.PLACE)) { // PLACE-01: before the clubs that point at them
-            placesByDataId.put(p.id(), Place.of(p));
-        }
-        loadCountries(data);
-        loadNames(data);
-        loadAuthorities(data, dataIds);
-        loadProfessions(data);
-        loadOccupations(data);
-        loadModifiers(data, dataIds);
-        loadCompetitions(data);
-        loadPeople(data, rng);
-        loadCalendars(data); // P2-14: before the seasons, whose cup scripts run on the calendar's opening day
-        foundedLeagues.removeIf(f -> !foundsInThisCareer(data, f)); // ARG-PLAY-7, LD-03: the league's detail decides
-        loadSeasons(data, dataIds, rng);
-        loadGrounds(data);
-        numberAuthorities(data, dataIds);
-        // PARITY-IDS: the later clubs (and their grounds and men) number from a band of their own, so a record added
-        // to the start world (an authority, a modifier...) never moves their ids or the seeded draws keyed on them
-        if (dataIds.peek() > IdAllocator.LATER_START) {
-            Log.error(Log.DATA_LOADING, "GameData", "Start world derived ids reached " + dataIds.peek()
-                    + ", the band of later clubs starts at " + IdAllocator.LATER_START);
-        }
-        dataIds.reserveUpTo(IdAllocator.LATER_START - 1);
-        loadLaterClubs(data, dataIds, rng); // SCO-1890: after every start id, so the start world's ids never move
+            DataReport report = data.getReport();
+            if (data.markReportLogged()) { // once per read: a rebuild from the same data does not repeat thousands of lines
+            for (String error : report.getErrors()) {
+                Log.error(Log.DATA_LOADING, "GameData", error);
+            }
+            for (String warning : report.getWarnings()) {
+                Log.warn(Log.DATA_LOADING, "GameData", warning);
+            }
+            Log.info(Log.DATA_LOADING, "GameData",
+                    "Read packs " + data.getPacks() + ": " + report);
+            }
+            // a copy: every build (start, rebuild before a load or a new game) hands out the same derived ids (P2-10)
+            ctx[1] = new IdAllocator(data.getDataIdAllocator().peek());
+        }));
+        steps.add("load_step_places", () -> guarded(fail, () -> {
+            GameData data = (GameData) ctx[0];
+            loadContinents(data);
+            for (DataRecord p : data.all(GameData.PLACE)) { // PLACE-01: before the clubs that point at them
+                placesByDataId.put(p.id(), Place.of(p));
+            }
+            loadCountries(data);
+            loadNames(data);
+        }));
+        steps.add("load_step_rules", () -> guarded(fail, () -> {
+            GameData data = (GameData) ctx[0];
+            IdAllocator dataIds = (IdAllocator) ctx[1];
+            loadAuthorities(data, dataIds);
+            loadProfessions(data);
+            loadOccupations(data);
+            loadModifiers(data, dataIds);
+            loadCompetitions(data);
+        }));
+        steps.add("load_step_people", () -> guarded(fail, () -> {
+            GameData data = (GameData) ctx[0];
+            RandomSource rng = rngOf.get();
+            loadPeople(data, rng);
+            loadCalendars(data); // P2-14: before the seasons, whose cup scripts run on the calendar's opening day
+            foundedLeagues.removeIf(f -> !foundsInThisCareer(data, f)); // ARG-PLAY-7, LD-03: the league's detail decides
+        }));
+        steps.add("load_step_seasons", () -> guarded(fail, () -> {
+            loadSeasons((GameData) ctx[0], (IdAllocator) ctx[1], rngOf.get());
+        }));
+        steps.add("load_step_clubs", () -> guarded(fail, () -> {
+            GameData data = (GameData) ctx[0];
+            IdAllocator dataIds = (IdAllocator) ctx[1];
+            loadGrounds(data);
+            numberAuthorities(data, dataIds);
+            // PARITY-IDS: the later clubs (and their grounds and men) number from a band of their own, so a record added
+            // to the start world (an authority, a modifier...) never moves their ids or the seeded draws keyed on them
+            if (dataIds.peek() > IdAllocator.LATER_START) {
+                Log.error(Log.DATA_LOADING, "GameData", "Start world derived ids reached " + dataIds.peek()
+                        + ", the band of later clubs starts at " + IdAllocator.LATER_START);
+            }
+            dataIds.reserveUpTo(IdAllocator.LATER_START - 1);
+            loadLaterClubs(data, dataIds, rngOf.get()); // SCO-1890: after every start id, so the start world's ids never move
 
-        if (dataIds.peek() >= IdAllocator.GAME_START) {
-            Log.error(Log.DATA_LOADING, "GameData",
-                    "Data runtime ids reached " + dataIds.peek() + ", the range of game objects starts at "
-                            + IdAllocator.GAME_START);
+            if (dataIds.peek() >= IdAllocator.GAME_START) {
+                Log.error(Log.DATA_LOADING, "GameData",
+                        "Data runtime ids reached " + dataIds.peek() + ", the range of game objects starts at "
+                                + IdAllocator.GAME_START);
+            }
+            bound = false;
+            loading = false;
+            loaded = true;
+        }));
+        return steps;
+    }
+
+    private static void guarded(Runnable onFail, Runnable body) {
+        synchronized (DatabaseLoader.class) {
+            try {
+                body.run();
+            } catch (RuntimeException | Error e) {
+                onFail.run();
+                throw e;
+            }
         }
     }
 
@@ -500,7 +622,9 @@ public class DatabaseLoader {
         laterSquadSeasons = new ArrayList<>();
         laterClubs = new HashSet<>();
         squadListed = new HashSet<>();
+        squadPosts = new HashMap<>();
         squadGrounds = new HashSet<>();
+        packBooks = new HashMap<>();
         competitions = new ArrayList<>();
         continents = new ArrayList<>();
         countries = new ArrayList<>();
@@ -531,6 +655,7 @@ public class DatabaseLoader {
         regionModifiers = new LinkedHashMap<>();
         firstNamesByCountry = new HashMap<>();
         lastNamesByCountry = new HashMap<>();
+        namePools = new HashMap<>();
         personCopies = 0;
         contractBands = new java.util.TreeMap<>();
         economies = new java.util.TreeMap<>();
@@ -538,6 +663,10 @@ public class DatabaseLoader {
         calendarYearEconomies = new java.util.TreeMap<>();
         seasonLeagueClubs = new java.util.TreeMap<>();
         startEditions = new HashSet<>();
+        companionEditions = new HashSet<>();
+        companionStarts = new HashMap<>();
+        companionJoins = new HashMap<>();
+        companionScripts = new ArrayList<>();
         mainAuthority = null;
     }
 
@@ -555,6 +684,7 @@ public class DatabaseLoader {
             countriesByContinent.put(continent.getId(), new ArrayList<>());
         }
         Log.info(Log.DATA_LOADING, "FINISHED LOADING " + continents.size() + " CONTINENTS");
+        LoadProgress.note(continents.size() + " CONTINENTS");
     }
 
     private void loadCountries(GameData data) {
@@ -593,6 +723,7 @@ public class DatabaseLoader {
         com.rndmodgames.futtoboru.engine.temporal.Climate.install(southern);
         com.rndmodgames.futtoboru.engine.temporal.FriendlyReach.install(reach);
         Log.info(Log.DATA_LOADING, "FINISHED LOADING " + countries.size() + " COUNTRIES");
+        LoadProgress.note(countries.size() + " COUNTRIES");
     }
 
     private void loadNames(GameData data) {
@@ -600,6 +731,12 @@ public class DatabaseLoader {
             Country country = countriesByDataId.get(r.ref("country"));
             firstNamesByCountry.computeIfAbsent(country.getId(), k -> new ArrayList<>()).addAll(r.strs("firstNames"));
             lastNamesByCountry.computeIfAbsent(country.getId(), k -> new ArrayList<>()).addAll(r.strs("lastNames"));
+        }
+        for (DataRecord r : data.records("name_pool", null)) { // RG-1b
+            com.rndmodgames.futtoboru.system.generators.NamePool pool = com.rndmodgames.futtoboru.system.generators.NamePool.of(r);
+            if (!pool.isEmpty()) {
+                namePools.put(pool.getCountry(), pool);
+            }
         }
     }
 
@@ -650,6 +787,7 @@ public class DatabaseLoader {
             }
         }
         Log.info(Log.DATA_LOADING, "FINISHED LOADING " + authorities.size() + " AUTHORITIES");
+        LoadProgress.note(authorities.size() + " AUTHORITIES");
     }
 
     /** MC-01: derived ids for the authorities that have none yet, then the competitions' authority links. */
@@ -783,6 +921,7 @@ public class DatabaseLoader {
             professionsByDataId.put(profession.getDataId(), profession);
         }
         Log.info(Log.DATA_LOADING, "FINISHED LOADING " + professions.size() + " PROFESSIONS");
+        LoadProgress.note(professions.size() + " PROFESSIONS");
     }
 
     private void loadOccupations(GameData data) {
@@ -887,6 +1026,7 @@ public class DatabaseLoader {
                 new HashMap<>();
         Map<String, java.util.NavigableMap<Integer, com.rndmodgames.futtoboru.engine.cup.NeutralVenues.Rules>> neutral =
                 new HashMap<>();
+        java.util.Set<String> base = new java.util.HashSet<>();
         Map<String, Integer[]> earliest = new HashMap<>(); // PACK-91: country -> {first key, its start day's season}
         for (DataRecord r : data.all(GameData.SEASON)) {
             int startYear = com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar.defaultStartYearOf(
@@ -900,8 +1040,20 @@ public class DatabaseLoader {
             int n = 0;
             for (com.badlogic.gdx.utils.JsonValue c = own == null ? null : own.child; c != null; c = c.next, n++) {
                 String country = first(r.refs("countryCalendars[" + n + "].country"));
+                // ARG67-04: a regional body's own calendar (`body`, an authority id) is keyed by the body
+                String body = c.getString("body", null);
+                if (body != null) {
+                    country = body;
+                }
                 if (country == null) {
                     continue; // unknown country (reported by GameData)
+                }
+                if (shellCalendar(c)) {
+                    base.add(country); // D80 DC-03a2: England's explicit entry: its calendar is the seasons' own block
+                    // START65-09: an entry with no rules of its own (the 1965-66 England shell, notes only) is no own
+                    // calendar: read as one it took the code defaults, FA Cup included, and moved the FA Cup of every
+                    // English career (an 1888 start too) onto a country calendar (NationalCups.ownCalendar)
+                    continue;
                 }
                 final int at = n;
                 com.rndmodgames.futtoboru.engine.temporal.CalendarRules rules =
@@ -934,9 +1086,20 @@ public class DatabaseLoader {
             own.putIfAbsent(first[1], own.get(first[0]));
         });
         com.rndmodgames.futtoboru.engine.temporal.CalendarRules.install(calendars, countryCalendars);
+        com.rndmodgames.futtoboru.engine.temporal.CalendarRules.installBase(base);
         com.rndmodgames.futtoboru.engine.cup.NeutralVenues.install(neutral);
         useContractYear(data);
         Log.info(Log.DATA_LOADING, "Season calendars: " + calendars.keySet() + "; neutral grounds: " + neutral.keySet());
+    }
+
+    /** START65-09: true for a {@code countryCalendars} entry that holds nothing but its country, notes and sources */
+    static boolean shellCalendar(com.badlogic.gdx.utils.JsonValue entry) {
+        for (com.badlogic.gdx.utils.JsonValue f = entry == null ? null : entry.child; f != null; f = f.next) {
+            if (!"country".equals(f.name) && !"notes".equals(f.name) && !"sources".equals(f.name)) {
+                return false;
+            }
+        }
+        return true;
     }
 
     /**
@@ -1182,15 +1345,20 @@ public class DatabaseLoader {
                 edition.setDataId(e.id());
                 edition.setName(e.str("name"));
                 edition.setUrlSource(e.first("sources"));
+                List<String> leftOut = new ArrayList<>();
                 for (String clubId : e.refs("participants")) {
                     Club club = clubsByDataId.get(clubId);
                     if (club == null) {
-                        Log.error(Log.DATA_LOADING, "GameData", e.where()
-                                + ": club `" + clubId + "` has no squad in season " + season.getDataId() + ", left out");
+                        leftOut.add(clubId);
                         continue;
                     }
                     edition.getParticipantClubsIds().add(club.getId());
                 }
+                if (namesOnlyRegional(data, competition, leftOut, e, season.getDataId())) {
+                    continue; // ARG67-04: a regional division whose clubs are not all in the world: names only
+                }
+                logLeftOut(e, season.getDataId(), leftOut);
+                sourcedQualifying(e, edition);
                 startEditions.add(canonical(GameData.EDITION, edition.getDataId()));
                 competition.getEditions().add(edition);
                 editions.put(edition, competition);
@@ -1200,6 +1368,7 @@ public class DatabaseLoader {
             ScriptsLoader.load(season, editions, id -> countriesById(id), c -> authorityFounded(c));
         }
         Log.info(Log.DATA_LOADING, "FINISHED LOADING " + seasons.size() + " SEASONS");
+        LoadProgress.note(seasons.size() + " SEASONS");
     }
 
     /**
@@ -1215,11 +1384,14 @@ public class DatabaseLoader {
         for (DataRecord r : data.records("contract_band", season)) {
             com.rndmodgames.futtoboru.data.ContractBand b = new com.rndmodgames.futtoboru.data.ContractBand();
             b.setStanding(r.str("standing"));
+            b.setCountry(r.str("country")); // WAGE-NOCAP-SCO
             b.setClubs(new ArrayList<>(r.refs("clubs")));
             b.setProfessionalShare(r.decimal("professionalShare").doubleValue());
             b.setSeasonWageMin(com.rndmodgames.futtoboru.data.ContractBand.pounds(r.decimal("seasonWageMin")));
+            b.setSeasonWageUncapped(r.isNone("seasonWageMax")); // WAGE-NOCAP: "none" = no maximum at all
             b.setSeasonWageMax(com.rndmodgames.futtoboru.data.ContractBand.pounds(r.decimal("seasonWageMax")));
             b.setSummerWageMin(com.rndmodgames.futtoboru.data.ContractBand.pounds(r.decimal("summerWageMin")));
+            b.setSummerWageUncapped(r.isNone("summerWageMax"));
             b.setSummerWageMax(com.rndmodgames.futtoboru.data.ContractBand.pounds(r.decimal("summerWageMax")));
             b.setSummerPayShare(r.decimal("summerPayShare").doubleValue());
             b.setAmateurExpenses(com.rndmodgames.futtoboru.data.ContractBand.pounds(r.decimal("amateurExpenses")));
@@ -1250,6 +1422,9 @@ public class DatabaseLoader {
             if (r.has("friendlyGuarantee")) {
                 e.setFriendlyGuarantee(r.decimal("friendlyGuarantee").doubleValue());
             }
+            if (r.has("domesticGuaranteeShare")) {
+                e.setDomesticGuaranteeShare(r.decimal("domesticGuaranteeShare").doubleValue());
+            }
             if (r.has("friendlyGateShare")) {
                 e.setFriendlyGateShare(r.decimal("friendlyGateShare").doubleValue());
             }
@@ -1260,11 +1435,101 @@ public class DatabaseLoader {
                 }
                 e.setAdmissionSteps(steps.stream().mapToDouble(Double::doubleValue).toArray());
             }
+            if (r.has("leagueCrowdScale")) { // CAL-GATE65b: the League crowd curve on members' money
+                java.util.List<Double> levels = new ArrayList<>();
+                if (r.has("leagueCrowdLevels")) {
+                    for (com.badlogic.gdx.utils.JsonValue x = r.raw("leagueCrowdLevels").child; x != null; x = x.next) {
+                        levels.add(x.asDouble());
+                    }
+                }
+                e.setLeagueCrowd(r.decimal("leagueCrowdScale").doubleValue(),
+                        r.has("leagueCrowdPull") ? r.decimal("leagueCrowdPull").doubleValue() : 1.0,
+                        levels.stream().mapToDouble(Double::doubleValue).toArray());
+            }
             e.setConfidence(r.str("confidence"));
             e.setSources(r.strs("sources")); // FILLER-MARK
             out.add(e);
         }
         return out;
+    }
+
+    /**
+     * FA-QUAL65: a start-season cup edition whose {@code format} dates its qualifying rounds ({@code qualifyingDays})
+     * plays them: the edition takes the round count, the days and the clubs entering after the first qualifying round
+     * ({@code qualifyingEntry}, start state like the participants). Who comes through is played for (D17).
+     */
+    private void sourcedQualifying(DataRecord e, CompetitionEdition edition) {
+        com.badlogic.gdx.utils.JsonValue f = e.raw("format");
+        com.badlogic.gdx.utils.JsonValue days = f != null && f.isObject() ? f.get("qualifyingDays") : null;
+        if (days == null || !days.isArray() || days.size == 0) {
+            return;
+        }
+        List<String> out = new ArrayList<>();
+        for (com.badlogic.gdx.utils.JsonValue d = days.child; d != null; d = d.next) {
+            out.add(d.asString());
+        }
+        edition.setQualifyingDays(out);
+        edition.setQualifyingRounds(f.getInt("qualifyingRounds", out.size()));
+        com.badlogic.gdx.utils.JsonValue entry = f.get("qualifyingEntry");
+        for (com.badlogic.gdx.utils.JsonValue r = entry != null && entry.isArray() ? entry.child : null; r != null;
+                r = r.next) {
+            String round = r.getString("round", null);
+            com.badlogic.gdx.utils.JsonValue clubs = r.get("clubs");
+            for (com.badlogic.gdx.utils.JsonValue c = clubs != null && clubs.isArray() ? clubs.child : null; c != null;
+                    c = c.next) {
+                Club club = clubsByDataId.get(canonical(GameData.CLUB, c.asString()));
+                if (club != null && round != null && edition.getParticipantClubsIds().contains(club.getId())) {
+                    edition.getLateEntryIds().add(club.getId());
+                    edition.getLateEntryRounds().add(round);
+                }
+            }
+        }
+    }
+
+    /** RG-3a: the R a squad rating stands for (R, else the middle of the hand tier), for the man's ceiling. */
+    public static double ratingR(GameData.SquadRating rating) {
+        return rating.continuous() ? rating.r() : com.rndmodgames.futtoboru.engine.season.Ceiling.tierR(rating.tier());
+    }
+
+    /**
+     * RG-2: sets a man's reputation from his sourced evidence and rating ({@link com.rndmodgames.futtoboru.system.generators.PlayerFame});
+     * a man with no entry gets only the base of his club's band. Deterministic, same value for every club that sees him.
+     */
+    public static void applyFame(Person person, String standing, GameData.SquadRating rating) {
+        applyFame(person, standing, rating, null);
+    }
+
+    /** START65-15: as above; a man with no rating entry takes the caps and honours of the squad's {@code fame} table. */
+    public static void applyFame(Person person, String standing, GameData.SquadRating rating, GameData.Evidence fame) {
+        if (person != null && rating == null && fame != null) {
+            com.rndmodgames.futtoboru.system.generators.PlayerFame.Facts facts = new com.rndmodgames.futtoboru.system.generators.PlayerFame.Facts(
+                    0, 0, 0, fame.caps() == null ? 0 : fame.caps(),
+                    fame.honours() == null ? java.util.List.of() : fame.honours(), false);
+            // ARG65-02b (placeholder, D30): a sourced star with no R is credited full strength and a small bonus
+            int rep = com.rndmodgames.futtoboru.system.generators.PlayerFame.reputation(standing, facts,
+                    com.rndmodgames.futtoboru.system.generators.PlayerFame.FAME_ONLY_STRENGTH);
+            person.setReputation(Math.min(com.rndmodgames.futtoboru.system.generators.PlayerFame.MAX,
+                    rep + com.rndmodgames.futtoboru.system.generators.PlayerFame.FAME_ONLY_BONUS));
+            return;
+        }
+        if (person == null) {
+            return;
+        }
+        com.rndmodgames.futtoboru.system.generators.PlayerFame.Facts facts = null;
+        Double strength = null;
+        if (rating != null) {
+            GameData.Evidence ev = rating.evidence();
+            boolean captain = (ev != null && ev.captain()) || rating.roles().contains("captain-leader");
+            facts = new com.rndmodgames.futtoboru.system.generators.PlayerFame.Facts(
+                    ev == null || ev.leagueApps() == null ? 0 : ev.leagueApps(),
+                    ev == null || ev.leagueGoals() == null ? 0 : ev.leagueGoals(),
+                    ev == null || ev.cupApps() == null ? 0 : ev.cupApps(),
+                    ev == null || ev.caps() == null ? 0 : ev.caps(),
+                    ev == null || ev.honours() == null ? java.util.List.of() : ev.honours(), captain);
+            strength = rating.continuous() ? rating.r()
+                    : com.rndmodgames.futtoboru.system.generators.PlayerFame.tierStrength(rating.tier());
+        }
+        person.setReputation(com.rndmodgames.futtoboru.system.generators.PlayerFame.reputation(standing, facts, strength));
     }
 
     /** RAT-E8 (D46): how a squad rating was made, for the page's "why" line: a hand tier, or the counted evidence. */
@@ -1352,6 +1617,175 @@ public class DatabaseLoader {
             }
             loadFoundedBeforeStart(data, season, dataIds, rng);
             loadFoundersFromFirstSeason(data, season, dataIds, rng);
+            loadCompanions(data, season, dataIds, rng);
+        }
+    }
+
+    /** FIX-ARG65-WORLD: a companion season starts within this many days of the career's start */
+    private static final long COMPANION_REACH_DAYS = 366;
+
+    /**
+     * FIX-ARG65-WORLD: a calendar-year start of the modern era (Argentina 1965) that other countries are ticked with
+     * takes each such country from its own start season nearest the start day (England and Scotland 1965-66): that
+     * season's squads, and its editions as play editions with their creation scripts (kept in
+     * {@link #getCompanionScripts()}; the career takes those of the countries it ticks). A country no start season
+     * holds near the start has no clubs here, so New Game greys it. After every start id and draw.
+     */
+    private void loadCompanions(GameData data, Season start, IdAllocator dataIds, RandomSource rng) {
+        DataRecord startRecord = data.get(GameData.SEASON, start.getDataId());
+        if (startRecord == null || !startRecord.bool("companions", false)
+                || !isCalendarYearRecord(startRecord)) {
+            return;
+        }
+        Map<String, DataRecord> nearest = new LinkedHashMap<>();
+        Map<String, Long> gaps = new HashMap<>();
+        for (DataRecord r : data.all(GameData.SEASON)) {
+            if (r.id().equals(start.getDataId()) || !r.has("start") || !data.isStartSeason(r.id())) {
+                continue;
+            }
+            long gap = Math.abs(java.time.temporal.ChronoUnit.DAYS.between(start.getStartDate(),
+                    LocalDateTime.parse(r.str("start"))));
+            if (gap > COMPANION_REACH_DAYS) {
+                continue;
+            }
+            for (String country : r.refs("countries")) {
+                if (startRecord.refs("countries").contains(country) || data.playsCountry(startRecord, country)) {
+                    continue;
+                }
+                if (!nearest.containsKey(country) || gap < gaps.get(country)) {
+                    nearest.put(country, r);
+                    gaps.put(country, gap);
+                }
+            }
+        }
+        for (DataRecord r : new java.util.LinkedHashSet<>(nearest.values())) {
+            Set<String> countries = new HashSet<>();
+            for (Map.Entry<String, DataRecord> e : nearest.entrySet()) {
+                if (e.getValue() == r) {
+                    countries.add(e.getKey());
+                }
+            }
+            loadCompanion(data, r, countries, dataIds, rng);
+        }
+    }
+
+    private void loadCompanion(GameData data, DataRecord r, Set<String> countries, IdAllocator dataIds,
+            RandomSource rng) {
+        LocalDateTime day = LocalDateTime.parse(r.str("start"));
+        int startYear = com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar.forDate(day).getStartYear();
+        Season source = new Season(); // the companion's own squads and scripts (never a season of play)
+        source.setDataId(r.id());
+        source.setStartDate(day);
+        source.setClubs(new ArrayList<>());
+        source.setCountries(new ArrayList<>());
+        for (String country : r.refs("countries")) {
+            if (countries.contains(country)) {
+                source.getCountries().add(countriesByDataId.get(country));
+            }
+        }
+        for (String country : countries) {
+            companionJoins.put(country, day);
+        }
+        Set<String> leagueClubs = new HashSet<>();
+        Map<CompetitionEdition, Competition> editions = new LinkedHashMap<>();
+        List<DataRecord> records = new ArrayList<>();
+        for (DataRecord e : r.children()) {
+            Competition competition = competitionsByDataId.get(e.ref("competition"));
+            if (competition == null || competition.getCountryId() == null) {
+                continue;
+            }
+            Country country = countriesById(competition.getCountryId());
+            if (country == null || !countries.contains(country.getDataId())) {
+                continue;
+            }
+            records.add(e);
+            if (Competition.COMPETITION_LEAGUE.equals(competition.getCompetitionType())) {
+                leagueClubs.addAll(e.refs("participants"));
+            }
+        }
+        Set<String> here = new java.util.LinkedHashSet<>();
+        for (DataRecord sq : data.records("squad", r.id())) {
+            DataRecord club = data.get(GameData.CLUB, sq.ref("club"));
+            // FIX-FACUP-252: a club of another country that plays in a ticked country's league (Cardiff in the English
+            // divisions) loads with it
+            if (club != null && (countries.contains(club.ref("country")) || leagueClubs.contains(club.id()))) {
+                here.add(club.id());
+            }
+        }
+        seasonLeagueClubs.computeIfAbsent(startYear, k -> new HashSet<>()).addAll(leagueClubs);
+        loadSquads(data, source, dataIds, rng, startYear, leagueClubs, here, day);
+        for (DataRecord e : records) {
+            Competition competition = competitionsByDataId.get(e.ref("competition"));
+            CompetitionEdition edition = new CompetitionEdition();
+            edition.setId(e.runtimeId());
+            edition.setDataId(e.id());
+            edition.setName(e.str("name"));
+            edition.setUrlSource(e.first("sources"));
+            List<String> leftOut = new ArrayList<>();
+            for (String clubId : e.refs("participants")) {
+                Club club = clubsByDataId.get(clubId);
+                if (club == null) {
+                    leftOut.add(clubId);
+                    continue;
+                }
+                edition.getParticipantClubsIds().add(club.getId());
+            }
+            if (namesOnlyRegional(data, competition, leftOut, e, r.id())) {
+                continue; // ARG67-04: names only
+            }
+            logLeftOut(e, r.id(), leftOut);
+            sourcedQualifying(e, edition);
+            startEditions.add(canonical(GameData.EDITION, edition.getDataId()));
+            companionEditions.add(canonical(GameData.EDITION, edition.getDataId()));
+            companionStarts.put(canonical(GameData.EDITION, edition.getDataId()), day);
+            competition.getEditions().add(edition);
+            editions.put(edition, competition);
+        }
+        ScriptsLoader.load(source, editions, id -> countriesById(id), c -> authorityFounded(c));
+        for (com.rndmodgames.futtoboru.data.scripts.BasicScript script : source.getSeasonScripts()) {
+            // FIX-COMPANION-SEASON: the league is made, dated and labelled on its own season (1965-66), never the
+            // career's (an Argentine 1 January 1965 start gave England's leagues the 1964-65 calendar)
+            script.getScriptValues().put(ScriptsLoader.SEASON_START, day);
+        }
+        companionScripts.addAll(source.getSeasonScripts());
+        Log.info(Log.DATA_LOADING, "Companion season " + r.id() + " for " + countries + ": " + here.size() + " clubs, "
+                + editions.size() + " editions");
+    }
+
+    /** FIX-ARG65-WORLD: true when the edition came from a companion season (another country's start season) */
+    public boolean isCompanionEdition(CompetitionEdition edition) {
+        synchronized (DatabaseLoader.class) {
+            return edition != null && edition.getDataId() != null
+                    && companionEditions.contains(canonical(GameData.EDITION, edition.getDataId()));
+        }
+    }
+
+    /**
+     * FIX-COMPANION-SEASON: the day a companion edition's own season starts (England 1965-66: 1 April 1965), or null
+     * for any other edition. A ticked country joins the career on that day: its competitions wait for their scripts.
+     */
+    public LocalDateTime getCompanionStart(CompetitionEdition edition) {
+        synchronized (DatabaseLoader.class) {
+            return edition == null || edition.getDataId() == null ? null
+                    : companionStarts.get(canonical(GameData.EDITION, edition.getDataId()));
+        }
+    }
+
+    /**
+     * FIX-COMPANION-SEASON: the day a ticked country of a companion season joins the career (England and Scotland:
+     * 1 April 1965 in an Argentina 1965 start), or null when the country is no companion. Before it, its clubs play no
+     * competition (no charity cup of the season before either).
+     */
+    public LocalDateTime getCompanionJoin(String countryDataId) {
+        synchronized (DatabaseLoader.class) {
+            return countryDataId == null ? null : companionJoins.get(countryDataId);
+        }
+    }
+
+    /** FIX-ARG65-WORLD: the creation scripts of the companion seasons' editions (leagues and cups), data order */
+    public List<com.rndmodgames.futtoboru.data.scripts.BasicScript> getCompanionScripts() {
+        synchronized (DatabaseLoader.class) {
+            return new ArrayList<>(companionScripts);
         }
     }
 
@@ -1422,7 +1856,9 @@ public class DatabaseLoader {
         for (com.rndmodgames.futtoboru.system.data.FoundedLeague f : foundedLeagues) {
             // FOUND-DIV3: a league of a country the start season plays (England's Third Division sections in a
             // 1925-26 start) has its clubs in the start world already, or never had them: nothing to borrow
-            if (f.founded().isAfter(start.getStartDate())
+            // FIX-ARG65-WORLD: nor the 1888 founders of a league the era left behind (LeagueFoundingDay.withinReach)
+            if (!com.rndmodgames.futtoboru.engine.season.LeagueFoundingDay.withinReach(f, start.getStartDate())
+                    || f.founded().isAfter(start.getStartDate())
                     || data.playsCountry(data.get(GameData.SEASON, start.getDataId()), f.countryDataId())) {
                 continue;
             }
@@ -1519,7 +1955,7 @@ public class DatabaseLoader {
         Club club = new Club();
         club.setId(record.runtimeId());
         club.setDataId(record.id());
-        club.setName(record.str("name"));
+        club.setName(com.rndmodgames.futtoboru.system.data.ClubNames.nameIn(data, record, season));
         club.setFullName(record.str("fullName", record.str("name")));
         club.setUrlSource(record.first("sources"));
         club.setYear(record.integer("founded"));
@@ -1582,7 +2018,7 @@ public class DatabaseLoader {
         Club club = new Club();
         club.setId(record.runtimeId());
         club.setDataId(record.id());
-        club.setName(record.str("name"));
+        club.setName(com.rndmodgames.futtoboru.system.data.ClubNames.nameIn(data, record, year));
         club.setFullName(record.str("fullName", record.str("name")));
         club.setUrlSource(record.first("sources"));
         club.setYear(record.integer("founded"));
@@ -1641,9 +2077,16 @@ public class DatabaseLoader {
         for (com.rndmodgames.futtoboru.system.data.SquadMove m : data.squadMoves(squadSeason)) {
             moves.computeIfAbsent(m.person(), k -> new ArrayList<>()).add(m);
         }
-        Map<String, Position> positions = data.squadPositions(sq);
+        // POS-b: the arriving men are read against the era's usual shape of the club's country that season
+        com.rndmodgames.futtoboru.data.TeamShape shape = com.rndmodgames.futtoboru.engine.team.ClubShape.eraShape(
+                com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar.startYearOf(day.toLocalDate()),
+                countryOfClub(data, clubDataId));
+        Map<String, Position> positions = data.squadPositions(sq, shape);
+        java.util.Set<String> unsourcedIds = data.placeholderPositions(sq); // FIX-CB65
+        java.util.Set<Player> unsourced = java.util.Collections.newSetFromMap(new java.util.IdentityHashMap<>());
         Map<String, GameData.SquadRating> ratings = "off".equals(System.getProperty("futtoboru.ratings"))
                 ? java.util.Collections.emptyMap() : data.squadRatings(sq);
+        Map<String, GameData.Evidence> fameOf = data.squadFame(sq); // START65-15
         int year = com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar.startYearOf(day.toLocalDate());
         for (String personId : sq.refs("players")) {
             Person canonical = personsByDataId.get(personId);
@@ -1658,6 +2101,9 @@ public class DatabaseLoader {
             RandomSource playerRng = rng.fork("player:" + person.getId());
             new PlayerAttributeGenerator().generatePlayerAttributes(player, person, day, playerRng.fork("attributes"));
             player.setPosition(positions.get(personId));
+            if (unsourcedIds.contains(personId)) {
+                unsourced.add(player);
+            }
             GameData.SquadRating rating = ratings.get(personId);
             if (rating != null && rating.continuous()) {
                 DataRecord personRecord = data.get(GameData.PERSON, personId);
@@ -1671,11 +2117,24 @@ public class DatabaseLoader {
             }
             if (rating != null) {
                 player.setRatingBasis(basisOf(rating));
+                com.rndmodgames.futtoboru.engine.season.Ceiling.assignSourced(player, ratingR(rating), day.toLocalDate()); // RG-3a
             }
+            applyFame(person, com.rndmodgames.futtoboru.data.ContractBand.forClub(getContractBands(year), clubDataId,
+                    seasonLeagueClubs.getOrDefault(year, java.util.Set.of()).contains(clubDataId)).getStanding(),
+                    rating, fameOf.get(personId)); // RG-2
             out.add(player);
         }
-        com.rndmodgames.futtoboru.system.generators.PositionAssigner.fillMissing(out);
+        com.rndmodgames.futtoboru.system.generators.PositionAssigner.fillMissing(out, shape);
+        if (com.rndmodgames.futtoboru.engine.tactics.TacticEra.modernSheet(year, countryOfClub(data, clubDataId))) {
+            com.rndmodgames.futtoboru.system.generators.PositionAssigner.modernBacks(out, unsourced); // FIX-CB65
+        }
         return out;
+    }
+
+    /** FIX-CB65: a club's country data id (null when unknown) */
+    private static String countryOfClub(GameData data, String clubDataId) {
+        DataRecord club = data.get(GameData.CLUB, clubDataId);
+        return club == null ? null : club.ref("country");
     }
 
     /** CLUB-ARRIVALS: the club's squad record in a season's squads.json, or null. */
@@ -1720,6 +2179,18 @@ public class DatabaseLoader {
         return before != null ? before : after;
     }
 
+    /**
+     * START65-09: a squad's own posts in the data: the man in its top post, its chairman (both people.json records,
+     * sourced or labelled placeholders) and its yearly wage bill in its own money; any of them may be null.
+     */
+    public record SquadPosts(Person manager, Person president, java.math.BigDecimal wageBill) {
+    }
+
+    /** START65-09: the posts the start season's squad of this club (data id) names, or null when it names none */
+    public SquadPosts getSquadPosts(String clubDataId) {
+        return clubDataId == null ? null : squadPosts.get(clubDataId);
+    }
+
     /** SCO-1890: true when the club (data id) enters the world on a later founding day, not at the start. */
     public boolean entersLater(String clubDataId) {
         return clubDataId != null && laterClubs.contains(clubDataId);
@@ -1752,7 +2223,7 @@ public class DatabaseLoader {
             Club club = new Club();
             club.setId(clubRecord.runtimeId());
             club.setDataId(clubRecord.id());
-            club.setName(clubRecord.str("name"));
+            club.setName(com.rndmodgames.futtoboru.system.data.ClubNames.nameIn(data, clubRecord, startYear));
             club.setFullName(clubRecord.str("fullName", clubRecord.str("name")));
             club.setUrlSource(clubRecord.first("sources"));
             club.setYear(clubRecord.integer("founded"));
@@ -1762,6 +2233,24 @@ public class DatabaseLoader {
             // G-12a: a squad's own balance, else its standing's starting balance (economy.json)
             club.setClubBalance(sq.has("balance") ? sq.decimal("balance")
                     : startingBalance(startYear, club.getDataId(), leagueClubs.contains(club.getDataId())));
+
+            if (sq.has("subscriptions")) { // ECO65-PH2: the club's own members' money (pounds a year)
+                club.setSubscriptions(sq.decimal("subscriptions"));
+            }
+            if (sq.has("foreignGuarantee")) { // ECO65-PH3: what the club pays a foreign visitor (shillings)
+                club.setForeignGuarantee(sq.decimal("foreignGuarantee"));
+            }
+            // START65-09: the squad's own top post and chairman (people.json), for the start (PackPosts)
+            if (sq.ref("manager") != null || sq.ref("president") != null) {
+                squadPosts.put(club.getDataId(), new SquadPosts(personsByDataId.get(sq.ref("manager")),
+                        personsByDataId.get(sq.ref("president")),
+                        sq.has("wageBill") ? sq.decimal("wageBill") : null));
+            }
+            if (sq.ref("currency") != null && sq.has("balance")) { // ARG65-08: books stated in the pack's own money
+                packBooks.put(club.getDataId(), new com.rndmodgames.futtoboru.engine.finances.PackBooks.Row(
+                        sq.ref("currency"), sq.decimal("balance"), sq.has("wageBill") ? sq.decimal("wageBill") : null,
+                        sq.has("socios") ? sq.integer("socios") : 0, sq.ref("president")));
+            }
 
             // Ground
             if (sq.ref("ground") != null) {
@@ -1784,15 +2273,32 @@ public class DatabaseLoader {
             }
 
             // Players (E-01: this season's position and any sourced dribbling come from the squad entry)
-            Map<String, Position> positions = data.squadPositions(sq);
+            // POS-b (D31): a squad is read against the era's usual shape of its country that season (no sheet yet)
+            com.rndmodgames.futtoboru.data.TeamShape shape = com.rndmodgames.futtoboru.engine.team.ClubShape.eraShape(
+                    startYear, clubRecord.ref("country"));
+            Map<String, Position> positions = data.squadPositions(sq, shape);
+            java.util.Set<String> unsourcedIds = data.placeholderPositions(sq); // FIX-CB65
+            java.util.Set<Player> unsourced = java.util.Collections.newSetFromMap(new java.util.IdentityHashMap<>());
             Map<String, Integer> dribbling = data.squadDribbling(sq);
             Map<String, Integer> footballIq = data.squadFootballIq(sq); // FUT-03 IQ-03
             // RAT-01 (D39): a sourced rating tier and role notes set the man's attributes; no entry = generated ones.
             // -Dfuttoboru.ratings=off ignores them (to compare with the generated squads)
             Map<String, GameData.SquadRating> ratings = "off".equals(System.getProperty("futtoboru.ratings"))
                     ? java.util.Collections.emptyMap() : data.squadRatings(sq);
+            Map<String, GameData.Evidence> fameOf = data.squadFame(sq); // START65-15
             com.rndmodgames.futtoboru.data.ContractBand band = com.rndmodgames.futtoboru.data.ContractBand.forClub(
                     getContractBands(startYear), club.getDataId(), leagueClubs.contains(club.getDataId()));
+            // the club's money (economy, starting balance) stays that of its standing, whatever band its wages read
+            String economyStanding = band.getStanding();
+            // WAGE-NOCAP-SCO: a League club starts on its country's own band when the data gives one (a Scottish
+            // League club: the Scottish band; same as ContractManager.bandOf), else the common band (D80: data only)
+            if (leagueClubs.contains(club.getDataId()) && club.getCountry() != null) {
+                band = com.rndmodgames.futtoboru.data.ContractBand.forStanding(getContractBands(startYear),
+                        club.getDataId(), band.getStanding(), club.getCountry().getDataId());
+            }
+            // WAGE-NOCAP: a band with no maximum starts on the wage band of an ordinary League club (the bill fits it)
+            band = com.rndmodgames.futtoboru.engine.contracts.UncappedWages.resolve(band, "middling",
+                    start.toLocalDate(), null);
             // RULE-WAGE: a League club's squad starts within the maximum wage (none before 1901)
             band = com.rndmodgames.futtoboru.engine.contracts.WageCap.capped(band,
                     com.rndmodgames.futtoboru.engine.contracts.WageCap.forStanding(band.getStanding(), startYear));
@@ -1818,6 +2324,9 @@ public class DatabaseLoader {
                 }
                 Player player = createPlayer(person, club, start, dataIds, rng, startYear, band);
                 player.setPosition(positions.get(personId));
+                if (unsourcedIds.contains(personId)) {
+                    unsourced.add(player);
+                }
                 GameData.SquadRating rating = ratings.get(personId);
                 if (rating != null && rating.continuous()) {
                     // RAT-E4 (D62): scored from evidence, R drives the attributes (age step from a full birth date)
@@ -1831,9 +2340,11 @@ public class DatabaseLoader {
                     com.rndmodgames.futtoboru.system.generators.RatingProfile.apply(player, player.getPosition(),
                             rating.tier(), rating.roles(), rng.fork("player:" + person.getId()).fork("rating"));
                 }
+                applyFame(person, economyStanding, rating, fameOf.get(personId)); // RG-2
                 if (rating != null) {
                     ratedMen.put(player, personId);
                     player.setRatingBasis(basisOf(rating)); // RAT-E8: the page's "why" line
+                    com.rndmodgames.futtoboru.engine.season.Ceiling.assignSourced(player, ratingR(rating), start.toLocalDate()); // RG-3a
                 }
                 if (rating == null && evidencePack) {
                     priorMen.put(player, personId); // RAT-E5: the c = 0 prior, once positions are filled
@@ -1850,13 +2361,19 @@ public class DatabaseLoader {
                 club.getPlayers().add(player);
             }
             // E-01b: a squad player without a positions entry (a validator warning) gets the slot the squad is
-            // shortest of, so every squad can field a 2-3-5
-            int filled = com.rndmodgames.futtoboru.system.generators.PositionAssigner.fillMissing(club.getPlayers());
+            // shortest of, so every squad can field its shape (POS-b: the era's, a 4-2-4 in 1965)
+            int filled = com.rndmodgames.futtoboru.system.generators.PositionAssigner.fillMissing(club.getPlayers(),
+                    shape);
+            if (com.rndmodgames.futtoboru.engine.tactics.TacticEra.modernSheet(startYear, clubRecord.ref("country"))) {
+                // FIX-CB65: a back four needs centre-halves; only a placeholder position moves
+                com.rndmodgames.futtoboru.system.generators.PositionAssigner.modernBacks(club.getPlayers(), unsourced);
+            }
             // RAT-02: an unrated man of a League squad takes the tier 2-3 band of his own line (his position is known now)
             for (Map.Entry<Player, String> e : placeholders.entrySet()) {
                 Player p = e.getKey();
                 com.rndmodgames.futtoboru.system.generators.RatingProfile.applyPlaceholder(p, p.getPosition(),
                         rng.fork("player:" + p.getId()).fork("placeholder"));
+                com.rndmodgames.futtoboru.engine.season.Ceiling.assignDerived(p, start.toLocalDate()); // RG-3a: from his new attributes, no dice
                 if (dribbling.containsKey(e.getValue())) {
                     p.setDribbling(dribbling.get(e.getValue()).floatValue());
                 }
@@ -1886,6 +2403,7 @@ public class DatabaseLoader {
                             com.rndmodgames.futtoboru.system.generators.RatingProfile.ageOn(
                                     personRecord == null ? null : personRecord.str("born"), startYear),
                             java.util.Collections.emptyList(), rng.fork("player:" + p.getId()).fork("rating"));
+                    com.rndmodgames.futtoboru.engine.season.Ceiling.assignSourced(p, r, start.toLocalDate()); // RG-3a
                     if (dribbling.containsKey(e.getValue())) {
                         p.setDribbling(dribbling.get(e.getValue()).floatValue());
                     }
@@ -1896,13 +2414,19 @@ public class DatabaseLoader {
             }
             if (filled > 0) {
                 Log.warn(Log.DATA_LOADING, "GameData", "season " + season.getDataId() + ": " + filled
-                        + " players of " + club.getDataId() + " have no position in the data; assigned a 2-3-5 slot");
+                        + " players of " + club.getDataId() + " have no position in the data; assigned a " + shape.label() + " slot");
             }
             // FIX-STOKE: reserves on expenses, a League club's wages within what its ground takes (no draw)
             boolean league = leagueClubs.contains(club.getDataId());
-            com.rndmodgames.futtoboru.engine.contracts.StartingTerms.fit(club, band,
-                    com.rndmodgames.futtoboru.data.ClubEconomy.forStanding(getEconomies(startYear), band.getStanding()),
-                    league ? leagueClubs.size() - 1 : 0);
+            if (sq.has("wageBill")) { // START65-09: the squad's own yearly bill (1965-66 pack) sets its wages
+                com.rndmodgames.futtoboru.engine.contracts.StartingTerms.fitToBill(club, band,
+                        billInPounds(data, club, sq.ref("currency"), sq.decimal("wageBill"), start.toLocalDate()));
+            } else {
+                com.rndmodgames.futtoboru.engine.contracts.StartingTerms.fit(club, band,
+                        com.rndmodgames.futtoboru.data.ClubEconomy.forStanding(getEconomies(startYear),
+                                economyStanding),
+                        league ? leagueClubs.size() - 1 : 0);
+            }
 
             if (only == null) {
                 season.getClubs().add(club); // SCO-1890: a later club is no start-season club
@@ -1920,6 +2444,7 @@ public class DatabaseLoader {
                     + " they play as separate copies until the data review (docs/data/REVIEW_1888-89.md)");
         }
         Log.info(Log.DATA_LOADING, "FINISHED LOADING " + season.getClubs().size() + " SEASON CLUBS");
+        LoadProgress.note(season.getClubs().size() + " SEASON CLUBS");
     }
 
     /**
@@ -1945,6 +2470,7 @@ public class DatabaseLoader {
         for (Player p : season.getFreeAgents()) {
             com.rndmodgames.futtoboru.system.generators.RatingProfile.applyPlaceholder(p, p.getPosition(),
                     rng.fork("player:" + p.getId()).fork("placeholder"));
+            com.rndmodgames.futtoboru.engine.season.Ceiling.assignDerived(p, season.getStartDate() == null ? null : season.getStartDate().toLocalDate()); // RG-3a
         }
     }
 
@@ -2073,9 +2599,18 @@ public class DatabaseLoader {
 
     /** G-12a: the club economies of the latest data season starting on or before {@code startYear} (may be empty) */
     public List<com.rndmodgames.futtoboru.data.ClubEconomy> getEconomies(int startYear) {
+        return getEconomies(startYear, calendarYearRules());
+    }
+
+    /**
+     * POL-02: the same for a club's own calendar ({@code calendarYear}: the club's country plays on the calendar year,
+     * so its rows are the calendar-year season's, not the career's): the rows in force in {@code startYear}, the
+     * earlier row when no row starts that year.
+     */
+    public List<com.rndmodgames.futtoboru.data.ClubEconomy> getEconomies(int startYear, boolean calendarYear) {
         synchronized (DatabaseLoader.class) {
             java.util.TreeMap<Integer, List<com.rndmodgames.futtoboru.data.ClubEconomy>> m =
-                    calendarYearRules() && !calendarYearEconomies.isEmpty() ? calendarYearEconomies : economies;
+                    calendarYear && !calendarYearEconomies.isEmpty() ? calendarYearEconomies : economies;
             Map.Entry<Integer, List<com.rndmodgames.futtoboru.data.ClubEconomy>> e = m.floorEntry(startYear);
             if (e == null) {
                 e = m.firstEntry();
@@ -2111,6 +2646,14 @@ public class DatabaseLoader {
                 e = seasonLeagueClubs.firstEntry();
             }
             return e != null ? e.getValue() : java.util.Collections.emptySet();
+        }
+    }
+
+    /** POL-02: tests put an economy row of a data season in force from {@code startYear} (as the loader does) */
+    public void putEconomiesForTest(int startYear, boolean calendarYear,
+            List<com.rndmodgames.futtoboru.data.ClubEconomy> rows) {
+        synchronized (DatabaseLoader.class) {
+            (calendarYear ? calendarYearEconomies : economies).put(startYear, rows);
         }
     }
 
@@ -2279,6 +2822,26 @@ public class DatabaseLoader {
         return clubsByDataId.get(canonical(GameData.CLUB, dataId));
     }
 
+    /**
+     * FIX-START-TERMS-MN (D31): a start squad's yearly wage bill in engine pounds. Contracts are fitted in pounds and
+     * {@code BookMoney.assign} turns them into the club's money once; a bill the pack states in its own money (m$n)
+     * is divided by that money's rate first, so it is converted once and not twice. Pounds (or no rate) unchanged.
+     */
+    public static java.math.BigDecimal billInPounds(GameData data, Club club, String currency, java.math.BigDecimal bill,
+            java.time.LocalDate day) {
+        if (bill == null || currency == null || club.getCountry() == null) {
+            return bill;
+        }
+        java.math.BigDecimal rate = com.rndmodgames.futtoboru.engine.finances.BookMoney
+                .perPound(club.getCountry().getDataId(), currency, data, day);
+        return rate == null ? bill : bill.divide(rate, 6, java.math.RoundingMode.HALF_UP);
+    }
+
+    /** ARG65-08: the books the loaded pack's squads state in their own money, by club data id */
+    public Map<String, com.rndmodgames.futtoboru.engine.finances.PackBooks.Row> getPackBooks() {
+        return packBooks;
+    }
+
     /** @return the canonical Person with this data id (aliases followed) or null */
     public Person getPersonByDataId(String dataId) {
         return personsByDataId.get(canonical(GameData.PERSON, dataId));
@@ -2336,6 +2899,16 @@ public class DatabaseLoader {
         return names == null ? Collections.emptyList() : names;
     }
 
+    /**
+     * RG-1b: the name pool of a country (core/names/&lt;country&gt;.json), else the default country's
+     * (DC-06w, D80: the one {@code transfers/markets.json} flags {@code default: true}), else null (no pools loaded).
+     */
+    public com.rndmodgames.futtoboru.system.generators.NamePool getNamePool(Country country) {
+        com.rndmodgames.futtoboru.system.generators.NamePool pool = country == null ? null : namePools.get(country.getDataId());
+        return pool != null ? pool
+                : namePools.get(com.rndmodgames.futtoboru.engine.country.CountryContext.economyDefault());
+    }
+
     /** @return the last names the generator uses for a country (empty when there are none) */
     public List<String> getLastNames(Country country) {
         List<String> names = country == null ? null : lastNamesByCountry.get(country.getId());
@@ -2376,5 +2949,29 @@ public class DatabaseLoader {
 
     public void setMainAuthority(Authority mainAuthority) {
         this.mainAuthority = mainAuthority;
+    }
+
+    /**
+     * ARG67-04: true for the edition of a regional division (a {@code kind: regional} body's pyramid) that lists a
+     * club the world does not hold (no squad): the division is names only that season (a seeded table, no league), so
+     * the edition is neither played nor scripted (logged once, not as an error)
+     */
+    private static boolean namesOnlyRegional(GameData data, Competition competition, List<String> leftOut,
+            DataRecord edition, String season) {
+        if (leftOut.isEmpty() || competition == null || !com.rndmodgames.futtoboru.engine.season.RegionalLeagues
+                .isRegionalDivision(data, competition.getDataId())) {
+            return false;
+        }
+        Log.info(Log.DATA_LOADING, edition.where() + ": regional division " + competition.getDataId() + " is names only in "
+                + season + " (" + leftOut.size() + " clubs without a squad)");
+        return true;
+    }
+
+    /** POL-29: clubs with no squad in a season are left out of its edition: one summary line (log file), never stderr */
+    private static void logLeftOut(DataRecord edition, String season, List<String> leftOut) {
+        if (!leftOut.isEmpty()) {
+            Log.error(Log.DATA_LOADING, "GameData", edition.where() + ": " + leftOut.size() + " clubs have no squad in season "
+                    + season + ", left out: " + leftOut);
+        }
     }
 }

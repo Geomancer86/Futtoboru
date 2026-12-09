@@ -27,34 +27,54 @@ import com.rndmodgames.futtoboru.system.data.RecruitmentData;
  */
 public final class AuthorityOverview {
 
-    /** The bodies of the era events, in the order the screen lists them. */
-    public static final List<String> BODIES = List.of("football-league", "fa", "ifab");
+    /**
+     * The bodies of the era events, in the order the screen lists them: the legacy pyramid's body (DC-06w2, D80: its
+     * {@code pyramids.json} {@code body}, the Football League), then the FA and the IFAB.
+     */
+    public static List<String> bodies() {
+        String league = com.rndmodgames.futtoboru.engine.season.Pyramids.bodyOfWithoutLoading(
+                com.rndmodgames.futtoboru.engine.season.Leagues.legacyPyramid());
+        return league != null ? List.of(league, "fa", "ifab") : List.of("fa", "ifab");
+    }
 
     /** How many circulars the screen lists. */
     public static final int MAX_CIRCULARS = 8;
+
+    private static final java.util.function.Function<String, com.rndmodgames.futtoboru.data.Country> DEFAULT_LOOKUP =
+            id -> com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getCountryByDataId(id);
 
     private AuthorityOverview() {
     }
 
     /**
      * FIX-ARG-WORLD: the bodies the screen lists for a club of {@code country}: the bodies of that country in the
-     * file ({@code era/bodies.json}, the AAFL for Argentina), or {@link #BODIES} when the country is one of theirs,
+     * file ({@code era/bodies.json}, the AAFL for Argentina), or {@link #bodies} when the country is one of theirs,
      * has no body of its own, or is unknown (England's careers unchanged).
      */
     public static List<String> bodiesFor(LivingHistoryData data, String country) {
+        return bodiesFor(data, country, null);
+    }
+
+    /** FU-SUCCESSOR: {@link #bodiesFor(LivingHistoryData, String)} on a day: a body of an ended state is its successor's (the DFB is Germany's from 3 Oct 1990). */
+    public static List<String> bodiesFor(LivingHistoryData data, String country, java.time.LocalDate day) {
+        return bodiesFor(data, country, day, DEFAULT_LOOKUP);
+    }
+
+    public static List<String> bodiesFor(LivingHistoryData data, String country, java.time.LocalDate day,
+            java.util.function.Function<String, com.rndmodgames.futtoboru.data.Country> lookup) {
         if (data == null || country == null) {
-            return BODIES;
+            return bodies();
         }
         List<String> own = new ArrayList<>();
         for (LivingHistoryData.Body b : data.bodies()) {
-            if (country.equals(countryOf(data, b))) {
-                if (BODIES.contains(b.id())) {
-                    return BODIES;
+            if (country.equals(countryOf(data, b, day, lookup))) {
+                if (bodies().contains(b.id())) {
+                    return bodies();
                 }
                 own.add(b.id());
             }
         }
-        return own.isEmpty() ? BODIES : own;
+        return own.isEmpty() ? bodies() : own;
     }
 
     /**
@@ -62,17 +82,23 @@ public final class AuthorityOverview {
      * England); null for an international body
      */
     public static String countryOf(LivingHistoryData data, LivingHistoryData.Body body) {
+        return countryOf(data, body, null, null);
+    }
+
+    /** FU-SUCCESSOR: {@link #countryOf(LivingHistoryData, LivingHistoryData.Body)} on a day, following the successor of an ended state. */
+    public static String countryOf(LivingHistoryData data, LivingHistoryData.Body body, java.time.LocalDate day,
+            java.util.function.Function<String, com.rndmodgames.futtoboru.data.Country> lookup) {
         if (body == null) {
             return null;
         }
         if (body.country() != null) {
-            return body.country();
+            return com.rndmodgames.futtoboru.system.data.StatesByDate.countryIdOn(body.country(), day, lookup);
         }
         if (data != null && body.parents() != null) {
             for (LivingHistoryData.Parent p : body.parents()) {
                 LivingHistoryData.Body parent = data.body(p.id());
                 if (parent != null && parent != body && parent.country() != null) {
-                    return parent.country();
+                    return com.rndmodgames.futtoboru.system.data.StatesByDate.countryIdOn(parent.country(), day, lookup);
                 }
             }
         }
@@ -84,10 +110,15 @@ public final class AuthorityOverview {
      * seek: his club is in their country, or he has no club or country
      */
     public static boolean officesInCountry(LivingHistoryData data, String country, String officeBody) {
+        return officesInCountry(data, country, officeBody, null);
+    }
+
+    /** FU-SUCCESSOR: {@link #officesInCountry(LivingHistoryData, String, String)} on a day. */
+    public static boolean officesInCountry(LivingHistoryData data, String country, String officeBody, java.time.LocalDate day) {
         if (country == null || data == null) {
             return true;
         }
-        String own = countryOf(data, data.body(officeBody));
+        String own = countryOf(data, data.body(officeBody), day, DEFAULT_LOOKUP);
         return own == null || own.equals(country);
     }
 
@@ -109,7 +140,7 @@ public final class AuthorityOverview {
         List<EraProfile.Event> events = new ArrayList<>(era.events());
         events.sort(Comparator.comparing(EraProfile.Event::announced).reversed());
         for (EraProfile.Event e : events) {
-            if (!BODIES.contains(e.authority()) || e.announced().isAfter(today)
+            if (!bodies().contains(e.authority()) || e.announced().isAfter(today)
                     || (start != null && e.announced().isBefore(start))) {
                 continue;
             }

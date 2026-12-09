@@ -133,6 +133,34 @@ public class SaveGame implements Serializable {
      */
     private List<String> announcedEraEvents = new ArrayList<>();
 
+    /**
+     * GP-16: the letter kinds (message types) whose one-time help line was already shown in this career. Optional:
+     * null in older saves ({@link #getSeenLetterKinds()} makes it), so no save version bump.
+     */
+    private List<String> seenLetterKinds;
+
+    /** @return the letter kinds whose first-time help line was shown (never null; mutable) */
+    public List<String> getSeenLetterKinds() {
+        if (seenLetterKinds == null) {
+            seenLetterKinds = new ArrayList<>();
+        }
+        return seenLetterKinds;
+    }
+
+    /**
+     * POL-26b (QOL-B3a): the matches whose unpicked team sheet already stopped a run (once per match, kept across a
+     * load). Optional: null in older saves ({@link #getSheetStoppedMatches()} makes it), so no save version bump.
+     */
+    private List<Long> sheetStoppedMatches;
+
+    /** @return the ids of the matches whose unpicked-sheet stop was already given (never null; mutable) */
+    public List<Long> getSheetStoppedMatches() {
+        if (sheetStoppedMatches == null) {
+            sheetStoppedMatches = new ArrayList<>();
+        }
+        return sheetStoppedMatches;
+    }
+
     /** FS-01: the guided pre-season's progress. Optional: null in older saves ({@link #getPreseason()} makes it). */
     private com.rndmodgames.futtoboru.data.PreseasonProgress preseason;
 
@@ -193,6 +221,12 @@ public class SaveGame implements Serializable {
      * Runtime ids of every object made during play (P2-4): starts at IdAllocator.GAME_START, saved with the game
      */
     private IdAllocator idAllocator = new IdAllocator(IdAllocator.GAME_START);
+
+    /**
+     * POL-03: ids of inbox letters, from IdAllocator.LETTER_START, saved with the game (an older save has none: it
+     * starts there, above every letter it holds, see {@link #reserveLetterIds()})
+     */
+    private IdAllocator letterIdAllocator = new IdAllocator(IdAllocator.LETTER_START);
 
     /**
      * The save slot's name (P2-5): set when the game is saved or loaded, not saved inside the game itself
@@ -346,6 +380,16 @@ public class SaveGame implements Serializable {
     private List<com.rndmodgames.futtoboru.data.DormantMan> dormantMen = new ArrayList<>();
     /** LD-11: league detail changes asked for in a running game, pending then applied at the rollover (optional, no bump) */
     private List<com.rndmodgames.futtoboru.data.DetailChange> detailLedger = new ArrayList<>();
+    /**
+     * RG-4 (D75): the regen profile pool, source A (the record, read when the career started) and source B (men who
+     * retired in this career), see {@code engine.regen.RegenProfiles}. Null in a save from before v12: the load builds
+     * it from source A.
+     */
+    private List<com.rndmodgames.futtoboru.data.RegenProfile> regenProfiles;
+    /** RG-8 (D75): hype claims about young men, raised/grown/faded by {@code engine.regen.Hype} (optional, no bump) */
+    private List<com.rndmodgames.futtoboru.data.HypeClaim> hypeClaims = new ArrayList<>();
+    /** RG-14 (REGENS.md §12): boys of 14-16 noted before the pools at 17 (optional, no bump; older saves: empty) */
+    private List<com.rndmodgames.futtoboru.data.Boy> boys = new ArrayList<>();
 
     /**
      * Proposed Matches
@@ -487,6 +531,42 @@ public class SaveGame implements Serializable {
 
     public void setIdAllocator(IdAllocator idAllocator) {
         this.idAllocator = idAllocator;
+    }
+
+    /** POL-03: @return the allocator for inbox letter ids (never null; its own band, see IdAllocator.LETTER_START) */
+    public IdAllocator getLetterIdAllocator() {
+        if (letterIdAllocator == null) {
+            letterIdAllocator = new IdAllocator(IdAllocator.LETTER_START);
+        }
+        return letterIdAllocator;
+    }
+
+    public void setLetterIdAllocator(IdAllocator letterIdAllocator) {
+        this.letterIdAllocator = letterIdAllocator;
+    }
+
+    /** POL-03: @return a new inbox letter id; never a game id, so letters never move a match's or a man's id */
+    public long nextLetterId() {
+        return getLetterIdAllocator().nextId();
+    }
+
+    /**
+     * POL-03: puts the letter allocator above every letter the game holds (delivered and scheduled). A save from
+     * before POL-03 has no letter allocator and letters numbered by the game allocator; they keep their ids and the
+     * next letter is still unique. Idempotent: a current save is already above its letters.
+     */
+    public void reserveLetterIds() {
+        IdAllocator letters = getLetterIdAllocator();
+        if (letters.peek() < IdAllocator.LETTER_START) {
+            letters.reserveUpTo(IdAllocator.LETTER_START - 1);
+        }
+        for (List<Message> list : List.of(getAllMessages(), getScheduledMessages())) {
+            for (Message m : list) {
+                if (m != null && m.getId() != null) {
+                    letters.reserveUpTo(m.getId());
+                }
+            }
+        }
     }
 
     /**
@@ -641,6 +721,31 @@ public class SaveGame implements Serializable {
             detailUpgrades = new ArrayList<>();
         }
         return detailUpgrades;
+    }
+
+    /** RG-4: the regen profile pool; null until {@code RegenProfiles.ensure} builds it */
+    public List<com.rndmodgames.futtoboru.data.RegenProfile> getRegenProfiles() {
+        return regenProfiles;
+    }
+
+    public void setRegenProfiles(List<com.rndmodgames.futtoboru.data.RegenProfile> regenProfiles) {
+        this.regenProfiles = regenProfiles;
+    }
+
+    /** RG-14: the boys (never null; empty in older saves) */
+    public List<com.rndmodgames.futtoboru.data.Boy> getBoys() {
+        if (boys == null) {
+            boys = new ArrayList<>();
+        }
+        return boys;
+    }
+
+    /** RG-8: the hype claims (never null; empty in older saves) */
+    public List<com.rndmodgames.futtoboru.data.HypeClaim> getHypeClaims() {
+        if (hypeClaims == null) {
+            hypeClaims = new ArrayList<>();
+        }
+        return hypeClaims;
     }
 
     /** LD-09: the dormant pool (never null; empty in older saves) */
@@ -995,6 +1100,17 @@ public class SaveGame implements Serializable {
         return oppositionWatches;
     }
 
+    /** GP-03a: the orders clubs gave their chief scouts. Optional in saves (no version bump). */
+    private List<com.rndmodgames.futtoboru.data.matchday.ScoutOrder> scoutOrders = new ArrayList<>();
+
+    /** @return the chief scouts' orders (never null) */
+    public List<com.rndmodgames.futtoboru.data.matchday.ScoutOrder> getScoutOrders() {
+        if (scoutOrders == null) {
+            scoutOrders = new ArrayList<>();
+        }
+        return scoutOrders;
+    }
+
     /** RES-03b: the played matches of the reserve competitions. Optional in saves. */
     private List<com.rndmodgames.futtoboru.data.ReserveFixtureResult> reserveFixtures = new ArrayList<>();
 
@@ -1026,6 +1142,17 @@ public class SaveGame implements Serializable {
             trialDays = new ArrayList<>();
         }
         return trialDays;
+    }
+
+    /** TS-02a: the clubs' August trial matches (First XI v Reserves with trialists). Optional in saves. */
+    private List<com.rndmodgames.futtoboru.data.recruitment.TrialMatch> trialMatches = new ArrayList<>();
+
+    /** @return the trial matches (never null) */
+    public List<com.rndmodgames.futtoboru.data.recruitment.TrialMatch> getTrialMatches() {
+        if (trialMatches == null) {
+            trialMatches = new ArrayList<>();
+        }
+        return trialMatches;
     }
 
     /** TRN-01: the clubs' trainers in change (engine/jobs/TrainerHiring). Optional in saves. */
@@ -1062,6 +1189,16 @@ public class SaveGame implements Serializable {
             familiarity = new java.util.TreeMap<>();
         }
         return familiarity;
+    }
+
+    /** GP-05a: each club's results per shape and book, packed, by club id (engine/report/ShapeRecords). Optional in saves. */
+    private java.util.Map<String, String> shapeRecords = new java.util.TreeMap<>();
+
+    public java.util.Map<String, String> getShapeRecords() {
+        if (shapeRecords == null) {
+            shapeRecords = new java.util.TreeMap<>();
+        }
+        return shapeRecords;
     }
 
     /** TAC-10: each club's tactics ledger, packed, by club id (engine/report/TacticLedger). Optional in saves, no bump. */

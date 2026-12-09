@@ -84,6 +84,9 @@ class TurnProfessionalTests extends BaseTest {
         person.setCurrentClubId(club.getId());
         p.setPerson(person);
         p.setPosition(Position.values()[club.getPlayers().size() % (Position.LEFT_WING.ordinal() + 1)]); // the 2-3-5 places
+        // RG-3a: every man of a current game has a hidden ceiling (a man without one is an older save's, and the
+        // load derives his: the second save would differ); FIX-REDDEV
+        com.rndmodgames.futtoboru.engine.season.Ceiling.assignDerived(p, AUG.toLocalDate());
         club.getPlayers().add(p);
         PlayerContract c = new PlayerContract(p.getId(), club.getId(), ContractType.AMATEUR);
         c.setId(g.getIdAllocator().nextId());

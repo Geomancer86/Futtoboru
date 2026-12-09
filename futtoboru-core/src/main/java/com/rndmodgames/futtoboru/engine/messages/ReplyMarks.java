@@ -45,7 +45,19 @@ public final class ReplyMarks {
     /** True when {@code m} is marked, not deleted, not lapsed and not answered. */
     public static boolean awaiting(SaveGame game, Message m, LocalDate today) {
         return m != null && Boolean.TRUE.equals(m.getNeedsReply()) && !Boolean.TRUE.equals(m.getIsDeleted())
-                && !lapsed(m, today) && !answered(game, m);
+                && !lapsed(m, today) && !quietUntilLapse(game, m, today) && !answered(game, m);
+    }
+
+    /**
+     * GP-06: an AI club's bid for the player's man ({@code Approach.isOffer}) does not stop "Continue" while it waits:
+     * it is on the Home card, and its letter needs an answer on its last day only (the day it lapses).
+     */
+    static boolean quietUntilLapse(SaveGame game, Message m, LocalDate today) {
+        if (!Poaching.MSG_APPROACH.equals(m.getMessageType()) || m.getReplyBy() == null) {
+            return false;
+        }
+        Approach a = approachOf(game, m);
+        return a != null && a.isOffer() && m.getReplyBy().toLocalDate().isAfter(today);
     }
 
     /**
@@ -59,6 +71,12 @@ public final class ReplyMarks {
         }
         if (com.rndmodgames.futtoboru.engine.cup.CharityCups.MSG_INVITATION.equals(type)) {
             return com.rndmodgames.futtoboru.engine.cup.CharityCups.answered(game, m); // CHARITY-01: accept / decline
+        }
+        if (com.rndmodgames.futtoboru.engine.cup.CupOptIn.MSG_LETTER.equals(type)) {
+            return com.rndmodgames.futtoboru.engine.cup.CupOptIn.answered(game, m); // START65-12: enter / decline
+        }
+        if (com.rndmodgames.futtoboru.engine.recruitment.TrialMatches.MSG_OFFER.equals(type)) {
+            return com.rndmodgames.futtoboru.engine.recruitment.TrialMatches.answered(game, m); // TS-02a: hold / decline
         }
         if (Poaching.MSG_APPROACH.equals(type)) {
             for (Approach a : game.getApproaches()) {
@@ -107,8 +125,14 @@ public final class ReplyMarks {
         if (com.rndmodgames.futtoboru.engine.committee.TabledMotions.MSG_TABLED.equals(type)) {
             return com.rndmodgames.futtoboru.engine.committee.TabledMotions.answered(game, m); // DEPTH-PRESS
         }
+        if (com.rndmodgames.futtoboru.engine.club.BoardAsks.MSG_ASK.equals(type)) {
+            return com.rndmodgames.futtoboru.engine.club.BoardAsks.answered(game, m); // GP-09a
+        }
         if (PressLetters.MSG_REPORTER.equals(type)) {
             return PressLetters.answered(game, m); // DEPTH-PRESS
+        }
+        if (com.rndmodgames.futtoboru.engine.finances.DarkGates.MSG_LETTER.equals(type)) {
+            return com.rndmodgames.futtoboru.engine.finances.DarkGates.answered(game, m); // POL-DARKGATE
         }
         if (com.rndmodgames.futtoboru.engine.fans.SupportersPetitions.MSG_PETITION.equals(type)) {
             return com.rndmodgames.futtoboru.engine.fans.SupportersPetitions.answered(game, m); // DEL-01a
@@ -133,6 +157,9 @@ public final class ReplyMarks {
         if (com.rndmodgames.futtoboru.engine.season.ReElectionManager.MSG_CANVASS.equals(type)) {
             return com.rndmodgames.futtoboru.engine.season.ReElectionCanvass.answered(game); // RE-01: the canvass is chosen
         }
+        if (com.rndmodgames.futtoboru.engine.season.ReElectionManager.MSG_BALLOT.equals(type)) {
+            return com.rndmodgames.futtoboru.engine.season.ReElectionBallot.answered(game, m); // ER66-07: back / leave
+        }
         if (com.rndmodgames.futtoboru.engine.season.ReElectionManager.MSG_APPLY.equals(type)
                 || (com.rndmodgames.futtoboru.engine.season.ReElectionManager.MSG_RESULT.equals(type)
                         && com.rndmodgames.futtoboru.engine.season.ReElectionManager.voteOfLetter(game, m) != null)) {
@@ -140,6 +167,12 @@ public final class ReplyMarks {
         }
         if (com.rndmodgames.futtoboru.engine.club.Handover.MSG_LETTER.equals(type)) {
             return com.rndmodgames.futtoboru.engine.club.Handover.answered(game, m); // MGR-07: accept / refuse
+        }
+        if (com.rndmodgames.futtoboru.engine.career.FamilyLife.MSG_SCHOOLING.equals(type)) {
+            return com.rndmodgames.futtoboru.engine.career.FamilyLife.schoolingAnswered(game, m); // SUCC-06: the child's path
+        }
+        if (com.rndmodgames.futtoboru.engine.career.FamilyLife.MSG_MARRIAGE.equals(type)) {
+            return com.rndmodgames.futtoboru.engine.career.FamilyLife.answered(game, m); // SUCC-05: marry / not yet / never
         }
         if (com.rndmodgames.futtoboru.engine.season.AllianceFounding.MSG_INVITATION.equals(type)) {
             return com.rndmodgames.futtoboru.engine.season.AllianceFounding.answered(game, m); // ALL-01b: join / decline

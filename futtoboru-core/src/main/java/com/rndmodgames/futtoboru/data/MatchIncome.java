@@ -35,6 +35,14 @@ public class MatchIncome implements Serializable {
     private BigDecimal leagueLevy;
     /** ECO-12: the visitors' share, paid (negative) or received (positive), book money. */
     private BigDecimal visitorsShare;
+    /** CONT-14: the organiser's levy off a continental gate (home club, book money), a record only. */
+    private BigDecimal organiserLevy;
+    /** CONT-14: the competition the gate was taken in (a continental cup), for the ledger line; null otherwise. */
+    private String competitionName;
+    /** CONT-14: the money of the ground when a share came from a gate taken in another money, else null. */
+    private String gateCurrency;
+    /** CONT-14: that share in the ground's money ({@link #gateCurrency}), a record only. */
+    private BigDecimal gateAmount;
 
     // Constructors
     public MatchIncome() {
@@ -161,5 +169,37 @@ public class MatchIncome implements Serializable {
 
     public void setVisitorsShare(BigDecimal visitorsShare) {
         this.visitorsShare = visitorsShare;
+    }
+
+    public BigDecimal getOrganiserLevy() {
+        return organiserLevy != null ? organiserLevy : BigDecimal.ZERO;
+    }
+
+    public void setOrganiserLevy(BigDecimal organiserLevy) {
+        this.organiserLevy = organiserLevy;
+    }
+
+    public String getCompetitionName() {
+        return competitionName;
+    }
+
+    public void setCompetitionName(String competitionName) {
+        this.competitionName = competitionName;
+    }
+
+    public String getGateCurrency() {
+        return gateCurrency;
+    }
+
+    public void setGateCurrency(String gateCurrency) {
+        this.gateCurrency = gateCurrency;
+    }
+
+    public BigDecimal getGateAmount() {
+        return gateAmount != null ? gateAmount : BigDecimal.ZERO;
+    }
+
+    public void setGateAmount(BigDecimal gateAmount) {
+        this.gateAmount = gateAmount;
     }
 }

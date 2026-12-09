@@ -27,7 +27,8 @@
         "https://bluecorrespondent.co.uk/1965-66/july1965.html"
       ],
       "confidence": "single-source",
-      "note": "Liverpool Echo 30 July 1965 as reproduced there: directors 'elected Mr. E. Holland Hughes as chairman to succeed Mr. John Moores'; Moores told the AGM 'he was resigning as chairman'. No end date printed. CONFLICT kept: see next row."
+      "note": "Liverpool Echo 30 July 1965 as reproduced there: directors 'elected Mr. E. Holland Hughes as chairman to succeed Mr. John Moores'; Moores told the AGM 'he was resigning as chairman'. No end date printed. CONFLICT kept: see next row.",
+      "caveat": "name as printed only. Liverpool Echo 30 Jul 1965 and toffeeweb (Jul 1965 to Jun 1968) agree. Conflicts with the Liverpool F.C. article (Moores chairman 1961-73); the 1961-73 span is coarse; chosen by name in DECIDED_CHAIRMEN (WS PM, H06-DATA)"
     },
     {
       "club": "everton",
@@ -97,7 +98,8 @@
         "https://safcstats.co.uk/chairmen"
       ],
       "confidence": "single-source",
-      "note": "Entry 'Syd Collings (1957-1969)'; before 'Frederick W. Yule (1951-1957)', after 'Keith Collings (1969-1980)'. A search summary (not re-read) gave other dates: Sunderland Echo 1960-1968, roker-roar 'end of the 1959/60 season'. Start year differs between sources; all cover 1965-66."
+      "note": "Entry 'Syd Collings (1957-1969)'; before 'Frederick W. Yule (1951-1957)', after 'Keith Collings (1969-1980)'. A search summary (not re-read) gave other dates: Sunderland Echo 1960-1968, roker-roar 'end of the 1959/60 season'. Start year differs between sources; all cover 1965-66.",
+      "caveat": "start 1957 (safcstats) vs 1960 (Echo, search summary): both cover 21 Aug 1965, so no conflict"
     },
     {
       "club": "rangers",
@@ -153,7 +155,8 @@
         "https://en.wikipedia.org/wiki/Sam_Longson"
       ],
       "confidence": "single-source",
-      "note": "Quotes: 'became the chairman in December 1965'; 'He became chairman on 3 December 1965'. Page is inconsistent on the end (lead: resigned 24 February 1980; body 1977; infobox 1965-1977). He covers only from December 1965: the chairman at the start of 1965-66 (Aug-Dec) is NOT found."
+      "note": "Quotes: 'became the chairman in December 1965'; 'He became chairman on 3 December 1965'. Page is inconsistent on the end (lead: resigned 24 February 1980; body 1977; infobox 1965-1977). He covers only from December 1965: the chairman at the start of 1965-66 (Aug-Dec) is NOT found.",
+      "caveat": "Longson became chairman on 3 Dec 1965, after the start; nobody found for Aug-Dec 1965, so the club opens on a generated chairman and the change is the staff anchor staff-1965-derby-county-president-sam-longson"
     },
     {
       "club": "crystal-palace",
@@ -194,8 +197,9 @@
       "source": [
         "http://addickschampionshipdiary.blogspot.com/2009/02/michael-gliksten.html"
       ],
-      "confidence": "single-source",
-      "note": "Fan blog: 'the chairman of Charlton from 1962 to 1982.' Single fan-blog source."
+      "confidence": "low",
+      "note": "Fan blog: 'the chairman of Charlton from 1962 to 1982.' Single fan-blog source.",
+      "caveat": "unverified: one fan blog (addickschampionshipdiary)"
     }
   ]
 }

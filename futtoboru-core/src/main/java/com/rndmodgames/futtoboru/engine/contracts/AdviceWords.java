@@ -8,7 +8,6 @@ import com.rndmodgames.futtoboru.engine.contracts.RetainedAdvice.Reason;
 import com.rndmodgames.futtoboru.engine.contracts.RetainedAdvice.TrainerFacts;
 import com.rndmodgames.futtoboru.engine.contracts.RetainedAdvice.Verdict;
 import com.rndmodgames.futtoboru.engine.contracts.RetainedAdvice.Voice;
-import com.rndmodgames.futtoboru.engine.finances.Money;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /**
@@ -56,7 +55,8 @@ public final class AdviceWords {
     /** @return the verdict in words; keep if cheap names the wage when there is one ("keep at 25s or under") */
     public static String verdict(Verdict v, BigDecimal wage) {
         if (v == Verdict.KEEP_IF_CHEAP && wage != null && wage.signum() > 0) {
-            return LanguageModLoader.format("retained_verdict_keep_if_cheap_at", Money.format(wage));
+            return LanguageModLoader.format("retained_verdict_keep_if_cheap_at",
+                    com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(wage));
         }
         if (v == Verdict.KEEP_IF_CHEAP && wage != null) {
             return LanguageModLoader.getValue(ON_EXPENSES); // FIX-LINDEBT2: the books carry no wage
@@ -71,7 +71,7 @@ public final class AdviceWords {
      */
     public static String sentence(Reason r, TrainerFacts facts, BigDecimal asking) {
         String key = reasonKey(r);
-        String ask = asking != null ? Money.format(asking) : "";
+        String ask = asking != null ? com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(asking) : ""; // terms: book money
         switch (r) {
         case FIRST_ELEVEN:
         case SELDOM_PICKED:

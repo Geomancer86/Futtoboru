@@ -12,13 +12,15 @@
         "https://www.rsssf.org/tablesa/arg65.html"
       ]
     },
-    "president": "anibal-garcia-1919",
+    "president": "juan-bautista-molinari-1901",
     "presidentSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1962",
+      "to": "1966",
       "sources": [
-        "https://www.rsssf.org/tablesa/arg65.html"
-      ]
+        "https://en.wikipedia.org/wiki/Argentinos_Juniors"
+      ],
+      "confidence": "single-source"
     },
     "ground": "argentinos-juniors-ground",
     "capacity": 31500,
@@ -38,91 +40,104 @@
     "band": 1,
     "percentileWorld": 83.5,
     "currency": "ars-mn",
-    "manager": "julio-cesar-caruso-1915",
+    "manager": "benicio-jose-acosta-u",
     "managerSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "18 de abril de 1965",
+      "to": "4 de julio de 1965",
       "sources": [
-        "https://www.rsssf.org/tablesa/arg65.html"
-      ]
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+      ],
+      "confidence": "single-source"
     },
-    "president": "fermin-ayala-1922",
+    "president": "juan-carlos-fontela-1900",
     "presidentSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1963",
+      "to": "1965",
       "sources": [
-        "https://www.rsssf.org/tablesa/arg65.html"
-      ]
+        "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Banfield"
+      ],
+      "confidence": "single-source"
     },
     "ground": "banfield-athletic-club-ground",
     "capacity": 53000,
     "floodlights": true,
     "balance": 12179000,
-    "wageBill": 45669000,
+    "wageBill": 35520000,
     "socios": 60900,
     "confidence": "placeholder",
     "generated": true,
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
-    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py ARG65-WAGE: band-1 wageBill x35/45 so the wage band x club scale stays inside the 1965 stars' pay (74,000 m$n a week)."
   },
   {
     "club": "boca-juniors",
     "band": 1,
     "percentileWorld": 100.0,
     "currency": "ars-mn",
-    "manager": "nestor-rossi-1911",
+    "manager": "aristobulo-deambrossi-1917",
     "managerSource": {
       "kind": "sourced",
-      "from": "18 de abril de 1965",
-      "to": "2 de octubre de 1966",
+      "from": "31 de julio de 1963",
+      "to": "5 de abril de 1965",
       "sources": [
         "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Boca_Juniors"
       ],
       "confidence": "single-source"
     },
-    "president": "teodoro-martinez-1920",
+    "president": "alberto-j-armando-1899",
     "presidentSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1960",
+      "to": "1980",
       "sources": [
-        "https://www.rsssf.org/tablesa/arg65.html"
-      ]
+        "https://en.wikipedia.org/wiki/List_of_Boca_Juniors_chairmen",
+        "https://en.wikipedia.org/wiki/Alberto_Armando",
+        "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atlético_Boca_Juniors"
+      ],
+      "confidence": "three-pages-agree"
     },
     "ground": "boca-juniors-ground",
     "capacity": 61500,
     "floodlights": true,
     "balance": 11646000,
-    "wageBill": 43672000,
+    "wageBill": 33967000,
     "socios": 58200,
     "confidence": "placeholder",
     "generated": true,
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
-    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py ARG65-WAGE: band-1 wageBill x35/45 so the wage band x club scale stays inside the 1965 stars' pay (74,000 m$n a week)."
   },
   {
     "club": "chacarita-juniors",
     "band": 2,
     "percentileWorld": 62.0,
     "currency": "ars-mn",
-    "manager": "nestor-fabian-pereyra-1908",
+    "manager": "juan-jose-pizzuti-1927",
     "managerSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "18 de abril de 1965",
+      "to": "12 de septiembre de 1965",
       "sources": [
-        "https://www.rsssf.org/tablesa/arg65.html"
-      ]
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+        "https://es.wikipedia.org/wiki/Juan_José_Pizzuti"
+      ],
+      "confidence": "probable"
     },
-    "president": "bartolome-pellegrini-1900",
+    "president": "pedro-m-belloni-1917",
     "presidentSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1965",
+      "to": "1966",
       "sources": [
-        "https://www.rsssf.org/tablesa/arg65.html"
-      ]
+        "https://en.wikipedia.org/wiki/Chacarita_Juniors"
+      ],
+      "confidence": "single-source"
     },
     "ground": "chacarita-juniors-ground",
     "capacity": 28000,
@@ -142,21 +157,25 @@
     "band": 2,
     "percentileWorld": 74.7,
     "currency": "ars-mn",
-    "manager": "vicente-ledesma-1918",
+    "manager": "luis-raul-cardoso-u",
     "managerSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "18 de abril de 1965",
+      "to": "19 de diciembre de 1965",
       "sources": [
-        "https://www.rsssf.org/tablesa/arg65.html"
-      ]
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+      ],
+      "confidence": "single-source"
     },
-    "president": "raul-alberto-costa-1901",
+    "president": "leon-kolbowski-1900",
     "presidentSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1959",
+      "to": "1968",
       "sources": [
-        "https://www.rsssf.org/tablesa/arg65.html"
-      ]
+        "https://es.wikipedia.org/wiki/Club_Atlético_Atlanta"
+      ],
+      "confidence": "single-source"
     },
     "ground": "club-atletico-atlanta-ground",
     "capacity": 32000,
@@ -176,41 +195,45 @@
     "band": 1,
     "percentileWorld": 75.9,
     "currency": "ars-mn",
-    "manager": "ruben-pereyra-1923",
+    "manager": "ernesto-bernardo-cucchiaroni-u",
     "managerSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "18 de abril de 1965",
+      "to": "10 de octubre de 1965",
       "sources": [
-        "https://www.rsssf.org/tablesa/arg65.html"
-      ]
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+      ],
+      "confidence": "single-source"
     },
-    "president": "atilio-barrionuevo-1912",
+    "president": "carmelo-jose-marotta-1914",
     "presidentSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1964",
+      "to": "1967",
       "sources": [
-        "https://www.rsssf.org/tablesa/arg65.html"
-      ]
+        "https://primeradivision.com.ar/club-atletico-huracan/"
+      ],
+      "confidence": "single-source"
     },
     "ground": "club-atletico-huracan-ground",
     "capacity": 52000,
     "floodlights": true,
     "balance": 11141000,
-    "wageBill": 41778000,
+    "wageBill": 32494000,
     "socios": 55700,
     "confidence": "placeholder",
     "generated": true,
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
-    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py ARG65-WAGE: band-1 wageBill x35/45 so the wage band x club scale stays inside the 1965 stars' pay (74,000 m$n a week)."
   },
   {
     "club": "club-atletico-independiente",
     "band": 1,
     "percentileWorld": 82.3,
     "currency": "ars-mn",
-    "manager": "manuel-giudice-1919",
+    "manager": "manuel-giudice-1917",
     "managerSource": {
       "kind": "sourced",
       "from": "1963",
@@ -220,26 +243,28 @@
       ],
       "confidence": "single-source"
     },
-    "president": "jose-luis-palacios-1902",
+    "president": "herminio-sande-1922",
     "presidentSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1964",
+      "to": "1966",
       "sources": [
-        "https://www.rsssf.org/tablesa/arg65.html"
-      ]
+        "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atlético_Independiente"
+      ],
+      "confidence": "single-source"
     },
     "ground": "club-atletico-independiente-ground",
-    "capacity": 63000,
+    "capacity": 90500,
     "floodlights": true,
     "balance": 11635000,
-    "wageBill": 43631000,
+    "wageBill": 33935000,
     "socios": 58200,
     "confidence": "placeholder",
     "generated": true,
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
-    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py ARG65-WAGE: band-1 wageBill x35/45 so the wage band x club scale stays inside the 1965 stars' pay (74,000 m$n a week)."
   },
   {
     "club": "club-atletico-lanus",
@@ -256,13 +281,15 @@
       ],
       "confidence": "single-source"
     },
-    "president": "rodolfo-schmidt-1906",
+    "president": "antonio-rotili-1920",
     "presidentSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1964",
+      "to": "1967",
       "sources": [
-        "https://www.rsssf.org/tablesa/arg65.html"
-      ]
+        "https://es.wikipedia.org/wiki/Club_Atlético_Lanús"
+      ],
+      "confidence": "single-source"
     },
     "ground": "club-atletico-lanus-ground",
     "capacity": 29500,
@@ -292,81 +319,92 @@
       ],
       "confidence": "single-source"
     },
-    "president": "mario-etchegaray-1919",
+    "president": "mariano-mangano-1900",
     "presidentSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1960",
+      "to": "1970",
       "sources": [
-        "https://www.rsssf.org/tablesa/arg65.html"
-      ]
+        "https://es.wikipedia.org/wiki/Presidentes_del_Club_Estudiantes_de_La_Plata"
+      ],
+      "confidence": "single-source"
     },
     "ground": "estudiantes-la-plata-ground",
     "capacity": 61500,
     "floodlights": true,
     "balance": 13011000,
-    "wageBill": 48789000,
+    "wageBill": 37947000,
     "socios": 65100,
     "confidence": "placeholder",
     "generated": true,
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
-    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py ARG65-WAGE: band-1 wageBill x35/45 so the wage band x club scale stays inside the 1965 stars' pay (74,000 m$n a week)."
   },
   {
     "club": "ferro-carril-oeste",
     "band": 1,
     "percentileWorld": 89.9,
     "currency": "ars-mn",
-    "manager": "enrique-daniel-vera-1916",
+    "manager": "pedro-dellacha-1924",
     "managerSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1965",
+      "to": "1965",
       "sources": [
-        "https://www.rsssf.org/tablesa/arg65.html"
-      ]
+        "https://es.wikipedia.org/wiki/Club_Ferro_Carril_Oeste"
+      ],
+      "confidence": "single-source"
     },
-    "president": "aldo-palumbo-1921",
+    "president": "santiago-leyden-1920",
     "presidentSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1964",
+      "to": "1993",
       "sources": [
-        "https://www.rsssf.org/tablesa/arg65.html"
-      ]
+        "https://en.wikipedia.org/wiki/Ferro_Carril_Oeste"
+      ],
+      "confidence": "single-source"
     },
     "ground": "ferro-carril-oeste-ground",
     "capacity": 57000,
     "floodlights": true,
     "balance": 12913000,
-    "wageBill": 48422000,
+    "wageBill": 37662000,
     "socios": 64600,
     "confidence": "placeholder",
     "generated": true,
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
-    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py ARG65-WAGE: band-1 wageBill x35/45 so the wage band x club scale stays inside the 1965 stars' pay (74,000 m$n a week)."
   },
   {
     "club": "gimnasia-y-esgrima-la-plata",
     "band": 2,
     "percentileWorld": 63.3,
     "currency": "ars-mn",
-    "manager": "jose-fontana-1911",
+    "manager": "alejandro-galan-1912",
     "managerSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "18 de abril de 1965",
+      "to": "25 de mayo de 1965",
       "sources": [
-        "https://www.rsssf.org/tablesa/arg65.html"
-      ]
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+      ],
+      "confidence": "single-source"
     },
-    "president": "anibal-ernesto-zarate-1901",
+    "president": "laureano-duran-1914",
     "presidentSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1957",
+      "to": "1967",
       "sources": [
-        "https://www.rsssf.org/tablesa/arg65.html"
-      ]
+        "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Gimnasia_y_Esgrima_La_Plata",
+        "https://en.wikipedia.org/wiki/Presidents_of_Club_de_Gimnasia_y_Esgrima_La_Plata"
+      ],
+      "confidence": "two-source"
     },
     "ground": "gimnasia-y-esgrima-la-plata-ground",
     "capacity": 35000,
@@ -386,13 +424,15 @@
     "band": 1,
     "percentileWorld": 86.1,
     "currency": "ars-mn",
-    "manager": "ubaldo-ledesma-1914",
+    "manager": "geronimo-diaz-1905",
     "managerSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "18 de abril de 1965",
+      "to": "25 de mayo de 1965",
       "sources": [
-        "https://www.rsssf.org/tablesa/arg65.html"
-      ]
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+      ],
+      "confidence": "single-source"
     },
     "president": "walter-castro-1912",
     "presidentSource": {
@@ -406,84 +446,90 @@
     "capacity": 48000,
     "floodlights": true,
     "balance": 12529000,
-    "wageBill": 46984000,
+    "wageBill": 36543000,
     "socios": 62600,
     "confidence": "placeholder",
     "generated": true,
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
-    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py ARG65-WAGE: band-1 wageBill x35/45 so the wage band x club scale stays inside the 1965 stars' pay (74,000 m$n a week)."
   },
   {
     "club": "platense",
     "band": 1,
     "percentileWorld": 94.9,
     "currency": "ars-mn",
-    "manager": "pascual-marino-1925",
+    "manager": "antonio-faldutti-u",
     "managerSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "18 de abril de 1965",
+      "to": "19 de diciembre de 1965",
       "sources": [
-        "https://www.rsssf.org/tablesa/arg65.html"
-      ]
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+      ],
+      "confidence": "single-source"
     },
-    "president": "juan-carlos-montenegro-1918",
+    "president": "luis-julio-brennan-1909",
     "presidentSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1960",
+      "to": "1967",
       "sources": [
-        "https://www.rsssf.org/tablesa/arg65.html"
-      ]
+        "https://es.wikipedia.org/wiki/Club_Atlético_Platense"
+      ],
+      "confidence": "single-source"
     },
     "ground": "platense-ground",
     "capacity": 49000,
     "floodlights": true,
     "balance": 12263000,
-    "wageBill": 45985000,
+    "wageBill": 35766000,
     "socios": 61300,
     "confidence": "placeholder",
     "generated": true,
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
-    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py ARG65-WAGE: band-1 wageBill x35/45 so the wage band x club scale stays inside the 1965 stars' pay (74,000 m$n a week)."
   },
   {
     "club": "racing-club-avellaneda",
     "band": 1,
     "percentileWorld": 96.2,
     "currency": "ars-mn",
-    "manager": "juan-jose-pizzuti-1911",
+    "manager": "jose-garcia-perez-1921",
     "managerSource": {
       "kind": "sourced",
-      "from": "1965",
-      "to": null,
+      "from": "18 de abril de 1965",
+      "to": "13 de junio de 1965",
       "sources": [
-        "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_Racing_Club"
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
       ],
       "confidence": "single-source"
     },
-    "president": "jorge-contreras-1921",
+    "president": "santiago-saccol-1899",
     "presidentSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1964",
+      "to": "1967",
       "sources": [
-        "https://www.rsssf.org/tablesa/arg65.html"
-      ]
+        "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Racing_Club"
+      ],
+      "confidence": "single-source"
     },
     "ground": "racing-club-avellaneda-ground",
     "capacity": 48000,
     "floodlights": true,
     "balance": 12417000,
-    "wageBill": 46563000,
+    "wageBill": 36216000,
     "socios": 62100,
     "confidence": "placeholder",
     "generated": true,
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
-    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py ARG65-WAGE: band-1 wageBill x35/45 so the wage band x club scale stays inside the 1965 stars' pay (74,000 m$n a week)."
   },
   {
     "club": "river-plate-buenos-aires",
@@ -512,82 +558,91 @@
     "capacity": 60500,
     "floodlights": true,
     "balance": 12938000,
-    "wageBill": 48519000,
-    "socios": 64700,
+    "wageBill": 37737000,
+    "socios": 60000,
     "confidence": "placeholder",
     "generated": true,
     "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
+      "https://www.rsssf.org/tablesa/arg65.html",
+      "https://www.magicasruinas.com.ar/revistero/argentinas/futbol-y-politica.htm"
     ],
-    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py ARG65-WAGE: band-1 wageBill x35/45 so the wage band x club scale stays inside the 1965 stars' pay (74,000 m$n a week). RP-ARG65MONEY: socios 60,000 is sourced (Panorama, Oct 1965, 'los dirigentes de River Plate, que cuentan con 60.000 socios'; read twice; replaces the generated 64,700); the other money figures stay placeholders."
   },
   {
     "club": "rosario-central",
     "band": 1,
     "percentileWorld": 79.7,
     "currency": "ars-mn",
-    "manager": "roberto-garcia-1907",
+    "manager": "jose-damico-1914",
     "managerSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "26/04/1964",
+      "to": "20/06/1965",
       "sources": [
-        "https://www.rsssf.org/tablesa/arg65.html"
-      ]
+        "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Rosario_Central"
+      ],
+      "confidence": "single-source"
     },
-    "president": "bernardo-roldan-1906",
+    "president": "adolfo-boerio-1915",
     "presidentSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1965",
+      "to": "1968",
       "sources": [
-        "https://www.rsssf.org/tablesa/arg65.html"
-      ]
+        "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Rosario_Central"
+      ],
+      "confidence": "single-source"
     },
     "ground": "rosario-central-ground",
     "capacity": 60500,
     "floodlights": true,
     "balance": 10979000,
-    "wageBill": 41170000,
+    "wageBill": 32021000,
     "socios": 54900,
     "confidence": "placeholder",
     "generated": true,
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
-    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py ARG65-WAGE: band-1 wageBill x35/45 so the wage band x club scale stays inside the 1965 stars' pay (74,000 m$n a week)."
   },
   {
     "club": "san-lorenzo-de-almagro",
     "band": 1,
     "percentileWorld": 88.6,
     "currency": "ars-mn",
-    "manager": "hector-morales-1913",
+    "manager": "nicolas-palma-u",
     "managerSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "18 de abril de 1965",
+      "to": "2 de mayo de 1965",
       "sources": [
-        "https://www.rsssf.org/tablesa/arg65.html"
-      ]
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+      ],
+      "confidence": "single-source"
     },
-    "president": "gerardo-marino-1914",
+    "president": "ricardo-soriva-1922",
     "presidentSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1963",
+      "to": "1965",
       "sources": [
-        "https://www.rsssf.org/tablesa/arg65.html"
-      ]
+        "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atlético_San_Lorenzo_de_Almagro"
+      ],
+      "confidence": "single-source"
     },
     "ground": "san-lorenzo-de-almagro-ground",
     "capacity": 59000,
     "floodlights": true,
     "balance": 12333000,
-    "wageBill": 46251000,
+    "wageBill": 35973000,
     "socios": 61700,
     "confidence": "placeholder",
     "generated": true,
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
-    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py ARG65-WAGE: band-1 wageBill x35/45 so the wage band x club scale stays inside the 1965 stars' pay (74,000 m$n a week)."
   },
   {
     "club": "velez-sarsfield",
@@ -604,26 +659,28 @@
       ],
       "confidence": "single-source"
     },
-    "president": "hector-hugo-duarte-1919",
+    "president": "jose-amalfitani-1909",
     "presidentSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1941",
+      "to": "1969",
       "sources": [
-        "https://www.rsssf.org/tablesa/arg65.html"
-      ]
+        "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atlético_Vélez_Sarsfield"
+      ],
+      "confidence": "single-source"
     },
     "ground": "velez-sarsfield-ground",
     "capacity": 55000,
     "floodlights": true,
     "balance": 12950000,
-    "wageBill": 48564000,
+    "wageBill": 37772000,
     "socios": 64800,
     "confidence": "placeholder",
     "generated": true,
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
-    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py ARG65-WAGE: band-1 wageBill x35/45 so the wage band x club scale stays inside the 1965 stars' pay (74,000 m$n a week)."
   },
   {
     "club": "all-boys",
@@ -650,14 +707,14 @@
     "capacity": 61000,
     "floodlights": true,
     "balance": 11615000,
-    "wageBill": 43556000,
+    "wageBill": 33877000,
     "socios": 58100,
     "confidence": "placeholder",
     "generated": true,
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
-    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py ARG65-WAGE: band-1 wageBill x35/45 so the wage band x club scale stays inside the 1965 stars' pay (74,000 m$n a week)."
   },
   {
     "club": "club-almagro",
@@ -808,26 +865,28 @@
         "https://www.rsssf.org/tablesa/arg65.html"
       ]
     },
-    "president": "pedro-pablo-gimenez-1916",
+    "president": "italo-pedro-gimenez-1903",
     "presidentSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "febrero de 1964",
+      "to": "23 de junio de 1970",
       "sources": [
-        "https://www.rsssf.org/tablesa/arg65.html"
-      ]
+        "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atlético_Colón"
+      ],
+      "confidence": "single-source"
     },
     "ground": "colon-santa-fe-ground",
     "capacity": 61000,
     "floodlights": true,
     "balance": 11798000,
-    "wageBill": 44243000,
+    "wageBill": 34411000,
     "socios": 59000,
     "confidence": "placeholder",
     "generated": true,
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
-    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py ARG65-WAGE: band-1 wageBill x35/45 so the wage band x club scale stays inside the 1965 stars' pay (74,000 m$n a week)."
   },
   {
     "club": "club-atletico-defensores-de-belgrano",
@@ -922,14 +981,14 @@
     "capacity": 50500,
     "floodlights": true,
     "balance": 13102000,
-    "wageBill": 49132000,
+    "wageBill": 38214000,
     "socios": 65500,
     "confidence": "placeholder",
     "generated": true,
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
-    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py ARG65-WAGE: band-1 wageBill x35/45 so the wage band x club scale stays inside the 1965 stars' pay (74,000 m$n a week)."
   },
   {
     "club": "sportivo-dock-sud",
@@ -1092,14 +1151,14 @@
     "capacity": 59500,
     "floodlights": true,
     "balance": 11490000,
-    "wageBill": 43087000,
+    "wageBill": 33512000,
     "socios": 57400,
     "confidence": "placeholder",
     "generated": true,
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
-    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py ARG65-WAGE: band-1 wageBill x35/45 so the wage band x club scale stays inside the 1965 stars' pay (74,000 m$n a week)."
   },
   {
     "club": "nueva-chicago",
@@ -1160,14 +1219,14 @@
     "capacity": 51500,
     "floodlights": true,
     "balance": 12247000,
-    "wageBill": 45925000,
+    "wageBill": 35719000,
     "socios": 61200,
     "confidence": "placeholder",
     "generated": true,
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
-    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py ARG65-WAGE: band-1 wageBill x35/45 so the wage band x club scale stays inside the 1965 stars' pay (74,000 m$n a week)."
   },
   {
     "club": "club-atletico-san-telmo",
@@ -1466,14 +1525,14 @@
     "capacity": 48500,
     "floodlights": true,
     "balance": 12993000,
-    "wageBill": 48723000,
+    "wageBill": 37896000,
     "socios": 65000,
     "confidence": "placeholder",
     "generated": true,
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
-    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py ARG65-WAGE: band-1 wageBill x35/45 so the wage band x club scale stays inside the 1965 stars' pay (74,000 m$n a week)."
   },
   {
     "club": "club-atletico-colegiales-argentina",
@@ -2384,14 +2443,14 @@
     "capacity": 54500,
     "floodlights": true,
     "balance": 10963000,
-    "wageBill": 41111000,
+    "wageBill": 31975000,
     "socios": 54800,
     "confidence": "placeholder",
     "generated": true,
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
-    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py ARG65-WAGE: band-1 wageBill x35/45 so the wage band x club scale stays inside the 1965 stars' pay (74,000 m$n a week)."
   },
   {
     "club": "general-san-martin-avellaneda-1965",
@@ -2725,6 +2784,74 @@
     "floodlights": false,
     "balance": 763000,
     "wageBill": 2860000,
+    "socios": 1900,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "club-atletico-defensores-unidos",
+    "band": 4,
+    "percentileWorld": 8.9,
+    "currency": "ars-mn",
+    "manager": "jose-fogel-1918",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "juan-chiesa-1900",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "club-atletico-defensores-unidos-ground",
+    "capacity": 6500,
+    "floodlights": false,
+    "balance": 812000,
+    "wageBill": 3047000,
+    "socios": 2000,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "pilar-1965",
+    "band": 4,
+    "percentileWorld": 8.9,
+    "currency": "ars-mn",
+    "manager": "juan-pizarro-1923",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "celestino-arrieta-1916",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "pilar-1965-ground",
+    "capacity": 5000,
+    "floodlights": false,
+    "balance": 764000,
+    "wageBill": 2865000,
     "socios": 1900,
     "confidence": "placeholder",
     "generated": true,

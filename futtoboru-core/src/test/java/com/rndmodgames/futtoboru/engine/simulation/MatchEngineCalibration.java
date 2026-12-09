@@ -31,6 +31,10 @@ import com.rndmodgames.futtoboru.system.generators.PlayerAttributeGenerator;
  */
 final class MatchEngineCalibration {
 
+    /** POL-01: the competition of the calibration matches (a friendly would lose the League-scoped laws). */
+    private static final String LEAGUE = "football-league";
+
+
     /** E-20 band from the real 1888-89 season: target and tolerance. */
     record Band(String name, double target, double tolerance) {
         boolean holds(double v) {
@@ -260,7 +264,7 @@ final class MatchEngineCalibration {
                                 hurt.fork("home")),
                         MatchInjuries.roll(InstantMatchEngine.onField(awaySheet, away), rules,
                                 hurt.fork("away")),
-                        rules));
+                        rules, null, LEAGUE)); // POL-01: the real results are League matches, not friendlies
                 streams.add(root.fork("match:" + key));
             }
         }
@@ -311,7 +315,8 @@ final class MatchEngineCalibration {
         RandomSource hurt = root.fork("injuries:" + key);
         return new MatchFixture(key, home, away, p.date().atTime(15, 30), weather, false, homeSheet, awaySheet,
                 MatchInjuries.roll(InstantMatchEngine.onField(homeSheet, home), rules, hurt.fork("home")),
-                MatchInjuries.roll(InstantMatchEngine.onField(awaySheet, away), rules, hurt.fork("away")), rules);
+                MatchInjuries.roll(InstantMatchEngine.onField(awaySheet, away), rules, hurt.fork("away")), rules, null,
+                LEAGUE);
     }
 
     /**

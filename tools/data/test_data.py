@@ -416,6 +416,14 @@ def test_contract_band_typos_and_bad_ranges_are_errors(pack):
     assert "standing `league` has 2 bands" in out
 
 
+def test_a_wage_maximum_may_be_none_but_not_any_other_word(pack):
+    """WAGE-NOCAP: "none" (no maximum at all) is a value of its own; the order check skips it"""
+    edit(pack.joinpath(*CONTRACTS), lambda d: d[0].update(seasonWageMax="none", summerWageMax="none"))
+    assert "seasonWageMax" not in errors(pack)
+    edit(pack.joinpath(*CONTRACTS), lambda d: d[0].update(seasonWageMax="unlimited"))
+    assert "`seasonWageMax`: expected a number or \"none\"" in errors(pack) or "expected a number or" in errors(pack)
+
+
 # ---------------------------------------------------------------------------------------------- G-12a club economy
 ECONOMY = ("core", "seasons", "1888-89", "economy.json")
 
@@ -602,6 +610,35 @@ def test_er65_02_baseline_problems_taken_together():
     assert any("pointsDraw" in p for p in bp({**ok, "league.pointsDraw": 2}))
 
 
+def test_data_darkparams_baseline_checks():
+    bp = validate.era_baseline_problems
+    ok = {"rules.darkStartElevation": -6, "rules.darkFullElevation": -11, "rules.darkMaxHazard": 0.05,
+          "rules.darkKickOffHour": 15, "rules.kickOffCut1": 0.01, "rules.kickOffCut2": 0.1, "rules.kickOffCut3": 0.25,
+          "rules.kickOffCut4": 0.6, "rules.kickOffEarliest": 840, "rules.kickOffLatest": 930}
+    assert bp(ok) == []
+    assert any("darkFullElevation" in p for p in bp({**ok, "rules.darkFullElevation": -5}))
+    assert any("darkMaxHazard" in p for p in bp({**ok, "rules.darkMaxHazard": 2}))
+    assert any("kickOffCut" in p for p in bp({**ok, "rules.kickOffCut2": 0.5}))
+    assert any("kickOffLatest" in p for p in bp({**ok, "rules.kickOffEarliest": 960}))
+    assert any("darkKickOffHour" in p for p in bp({**ok, "rules.darkKickOffHour": 18}))
+    assert validate.era_value_problem("rules.kickOffAiMaxBand", 6)
+    assert validate.era_value_problem("rules.darkMaxVoids", 1.5)
+
+
+def test_eng_fogstop_baseline_checks():
+    bp = validate.era_baseline_problems
+    ok = {"rules.fogThickenChance": 0.15, "rules.fogThickenMax": 0.8, "rules.fogGoalDistanceM": 55,
+          "rules.fogFullVisibilityM": 25, "rules.fogMaxHazard": 0.1}
+    assert bp(ok) == []
+    assert any("fogThickenChance" in p for p in bp({**ok, "rules.fogThickenChance": 1.5}))
+    assert any("fogMaxHazard" in p for p in bp({**ok, "rules.fogMaxHazard": -0.1}))
+    assert any("fogThickenMax" in p for p in bp({**ok, "rules.fogThickenMax": -1}))
+    assert any("fogFullVisibilityM" in p for p in bp({**ok, "rules.fogFullVisibilityM": 60}))
+    assert validate.era_value_problem("rules.fogMonthFirst", 13)
+    assert validate.era_value_problem("rules.fogMonthLast", 0.5)
+    assert validate.era_value_problem("rules.fogThickenMinutes", 0)
+
+
 def test_er65_02_bad_baseline_value_and_bad_set_effect_are_errors(pack):
     edit(era(pack, "baseline.json"), lambda d: (d["parameters"]["rules"].update({"substituteReason": "TACTICAL",
                                                                                  "maxSubstitutes": 2}),
@@ -620,7 +657,7 @@ def test_er65_02_bad_baseline_value_and_bad_set_effect_are_errors(pack):
 
 def test_every_baseline_parameter_is_used_or_documented_in_a_group():
     base = json.loads((ROOT / "core" / "era" / "baseline.json").read_text(encoding="utf-8"))
-    assert set(base["parameters"]) == {"rules", "ball", "kit", "league"}
+    assert set(base["parameters"]) == {"rules", "ball", "kit", "league", "tie"}  # ER66-09: tie.decider
 # ---------------------------------------------------------------------------------------------- history data (H-05)
 TEXT_EN = ("core", "text", "en", "history.json")
 SQUADS = ("core", "seasons", "1888-89", "squads.json")
@@ -1103,6 +1140,86 @@ def test_placeholder_register_is_current():
     assert text == validate.render_register(ROOT).split(cut)[0], "stale: run python tools/data/validate.py"
 
 
+# VIEW-LAMPS-ERA street lamps by date (era/street_lamps.json)
+def lamp_edit(pack, fn):
+    edit(pack / "core" / "era" / "street_lamps.json", lambda d: fn(d["rows"]))
+
+
+def test_street_lamps_unknown_kind_is_an_error(pack):
+    lamp_edit(pack, lambda r: r[0].update({"kind": "candle"}))
+    assert "unknown lamp kind `candle`" in errors(pack)
+
+
+def test_street_lamps_bad_colour_and_brightness_are_errors(pack):
+    lamp_edit(pack, lambda r: r[0].update({"rgb": "orange", "brightness": 0}))
+    e = errors(pack)
+    assert "six hex digits" in e and "above 0 and at most 1" in e
+
+
+def test_street_lamps_overlap_and_reversed_span_are_errors(pack):
+    lamp_edit(pack, lambda r: r[1].update({"from": 1920}))
+    assert "overlap in time" in errors(pack)
+    lamp_edit(pack, lambda r: r[0].update({"to": 1800}))
+    assert "is before `from`" in errors(pack)
+
+
+def test_street_lamps_unsourced_non_placeholder_is_an_error(pack):
+    lamp_edit(pack, lambda r: r[0].update({"confidence": "high"}))
+    assert "no source" in errors(pack)
+
+
+def test_street_lamps_unlisted_file_is_an_error(pack):
+    edit(pack / "core" / "pack.json", lambda d: d["files"].remove("era/street_lamps.json"))
+    assert errors(pack)
+
+
+# POS-a places by date and country (era/positions.json)
+def test_positions_bad_rows_and_places_are_errors(pack):
+    def bad(d):
+        d["rows"][0].update({"set": "wm", "country": "atlantis", "from": "1925"})
+        d["sets"][0]["places"][0].update({"line": "back", "from": ["forward"], "side": "middle"})
+    edit(pack / "core" / "era" / "positions.json", bad)
+    e = errors(pack)
+    assert "unknown set `wm`" in e and "unknown country `atlantis`" in e and "yyyy-mm-dd" in e
+    assert "goal" in e and "stored positions" in e and "right or left" in e
+
+
+# CAL-DATA engine scoring level by date and country (era/scoring.json)
+def scoring_edit(pack, fn):
+    edit(pack / "core" / "era" / "scoring.json", lambda d: fn(d["rows"]))
+
+
+def test_scoring_bad_values_are_errors(pack):
+    scoring_edit(pack, lambda r: r[0].update({"from": "1946", "goals": 0, "country": "atlantis",
+                                              "ecs": {"cover": "x"}}))
+    e = errors(pack)
+    assert "yyyy-mm-dd" in e and "must be above 0" in e and "unknown country `atlantis`" in e
+    assert "not a tuning path" in e and "must be a number" in e
+
+
+def test_scoring_two_rows_one_country_one_day_is_an_error(pack):
+    scoring_edit(pack, lambda r: r[1].pop("country"))
+    assert "two scoring rows start on" in errors(pack)
+
+
+def test_scoring_competition_rows_draw_pull_range_and_a_knob(pack):
+    """CAL-65d/e: a row may scope a known competition, set only some knobs (or only `ecs`), a draw pull in range."""
+    scoring_edit(pack, lambda r: r.append({"id": "t-league", "from": "1965-07-01", "competition": "football-league",
+                                           "drawPull": 0.2, "ecs": {"ai.coverBehindMinM": 3.0},
+                                           "confidence": "placeholder", "sources": []}))
+    assert errors(pack) == ""
+    scoring_edit(pack, lambda r: r[-1].update({"competition": "atlantis-cup", "drawPull": 0.9}))
+    e = errors(pack)
+    assert "unknown competition `atlantis-cup`" in e and "must be a number -0.5..0.5" in e
+    scoring_edit(pack, lambda r: [r[-1].pop(k) for k in ("drawPull", "ecs")])
+    assert "sets no knob" in errors(pack)
+
+
+def test_scoring_unsourced_non_placeholder_is_an_error(pack):
+    scoring_edit(pack, lambda r: r[0].update({"confidence": "high"}))
+    assert "no source" in errors(pack)
+
+
 # E-02 atmosphere era gate table (era/atmosphere.json)
 def atmo_edit(pack, fn):
     edit(pack / "core" / "era" / "atmosphere.json", lambda d: fn(d["rows"]))
@@ -1151,6 +1268,17 @@ def test_atmosphere_unknown_field_and_bad_rarity_are_errors(pack):
     assert "unknown field `colour`" in out and "plenty" in out
 
 
+def test_atmosphere_papelitos_row_is_argentine_and_a_placeholder(pack):
+    """VIEW-PAPELITOS: goal-toss-paper has one active row, Argentina only, and says it is a placeholder (D30)."""
+    import json
+    rows = json.loads((pack / "core" / "era" / "atmosphere.json").read_text(encoding="utf-8"))["rows"]
+    paper = [r for r in rows if r["effect"] == "goal-toss-paper" and r["status"] == "active"]
+    assert len(paper) == 1
+    assert paper[0]["region"] == ["argentina"]
+    assert paper[0]["confidence"] == "placeholder"
+    assert not errors(pack)
+
+
 def test_atmosphere_unlisted_file_is_an_error(pack):
     edit(pack / "core" / "pack.json", lambda d: d["files"].remove("era/atmosphere.json"))
     assert "not listed in `files`" in errors(pack)
@@ -1184,6 +1312,41 @@ def test_exhibition_bad_rules_are_errors(pack):
     exh_edit(pack, f)
     out = errors(pack)
     assert "months 1..12" in out and "weekdays" in out and "adding to 1" in out and "failure minutes" in out
+
+
+# GALA-01 gala kinds and rules (era/occasions.json)
+def occ_edit(pack, fn):
+    edit(pack / "core" / "era" / "occasions.json", fn)
+
+
+def test_occasion_bad_kind_fields_are_errors(pack):
+    def f(d):
+        d["kinds"][0].update({"months": [13], "costShillings": -1, "gateBonus": 3})
+    occ_edit(pack, f)
+    out = errors(pack)
+    assert "months 1..12" in out and "must be 0 or more" in out and "must be between 0 and 2" in out
+
+
+def test_occasion_duplicate_kind_and_reversed_years_are_errors(pack):
+    def f(d):
+        d["kinds"].append(dict(d["kinds"][0]))
+        d["kinds"][0].update({"from": 1900, "to": 1888})
+    occ_edit(pack, f)
+    out = errors(pack)
+    assert "duplicate kind id" in out and "`to` is before `from`" in out
+
+
+def test_occasion_bad_rules_are_errors(pack):
+    def f(d):
+        d["rules"].update({"weekdays": [], "aiChance": 1.5, "noticeDays": -2})
+    occ_edit(pack, f)
+    out = errors(pack)
+    assert "weekdays" in out and "aiChance" in out and "noticeDays" in out
+
+
+def test_occasion_unsourced_confident_kind_is_an_error(pack):
+    occ_edit(pack, lambda d: d["kinds"][0].update({"confidence": "high", "sources": []}))
+    assert "no source" in errors(pack)
 
 
 def test_brains_profile_coverage_and_known_names(pack):

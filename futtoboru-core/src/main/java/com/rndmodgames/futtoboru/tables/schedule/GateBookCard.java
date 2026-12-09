@@ -271,6 +271,11 @@ final class GateBookCard {
             head.setName("gate-line");
             head.setWrap(true);
             lines.add(head).growX().minWidth(UiTheme.space("none")).row();
+            if (row.gala()) { // GALA-01: the day's cost and what its bonus brought, booked apart from the gate
+                VisLabel gala = small(GateBook.galaLine(row), "text.muted");
+                gala.setName("gate-gala");
+                lines.add(gala).growX().minWidth(UiTheme.space("none")).row();
+            }
             // FRIENDLY-MOTIVE: the one-line reason the committee arranged this friendly, naming the motive
             Match fixture = matchById(club, row.matchId());
             if (fixture != null && fixture.getMotiveWhyKey() != null) {

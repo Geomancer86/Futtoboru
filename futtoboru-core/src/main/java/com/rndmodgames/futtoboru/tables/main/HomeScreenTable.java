@@ -84,6 +84,11 @@ public class HomeScreenTable extends VisTable {
             // QOL2-U7: three columns and two rows under the desk card, so every widget shows above the fold at 1280x720
             cards.add(businessCard(dashboard)).colspan(3); // QOL-01: the first card, across the columns
             cards.row();
+            VisTable week = managerWeekCard(dashboard); // GP-06: the manager rung only; 1888 keeps its layout
+            if (week != null) {
+                cards.add(week).colspan(3);
+                cards.row();
+            }
             cards.add(fixtureCard(dashboard));
             cards.add(leagueCard(dashboard));
             cards.add(lastResultCard(dashboard));
@@ -154,6 +159,23 @@ public class HomeScreenTable extends VisTable {
         card.add(rows).growX().left();
         card.row();
         return card;
+    }
+
+    /** GP-06: "This week" for a club on the manager's rung (by the rung, no era literal, D80); null on any other */
+    private VisTable managerWeekCard(HomeDashboard dashboard) {
+        com.rndmodgames.futtoboru.system.SaveGame save = ((Futtoboru) game).getSession().getGame();
+        com.rndmodgames.futtoboru.data.Club club = save.getCurrentClub();
+        if (club == null || dashboard.getDate() == null || !com.rndmodgames.futtoboru.engine.club.ClubRoles
+                .isManager(com.rndmodgames.futtoboru.engine.club.TopPost.rungToday(save, club))) {
+            return null;
+        }
+        HomeDashboard.Fixture next = dashboard.getNextFixture();
+        return new ManagerWeekCard(ManagerWeek.of(save, club, dashboard.getDate().toLocalDate(),
+                next != null ? next.opponent() : null, next != null ? next.daysUntil() : 0), screen -> {
+                    if (menuManager != null) {
+                        menuManager.openMenuEntry(screen);
+                    }
+                });
     }
 
     private static String openLabel(DeskData.Line line) {
@@ -346,8 +368,14 @@ public class HomeScreenTable extends VisTable {
                 line(card, format("dashboard_table_more", slice.totalClubs()), "text.muted");
             }
         }
-        // the expand control: the full league table on the Competitions screen
-        link(card, "dashboard_view_table", GameScreenId.COMPETITIONS);
+        // the expand control: the table of the league the widget shows (FIX-HOME-TABLE), not the list of divisions
+        com.rndmodgames.futtoboru.system.SaveGame save = ((Futtoboru) game).getSession().getGame();
+        com.rndmodgames.futtoboru.data.League own = HomeDashboard.ownLeague(save, save.getCurrentClub());
+        if (own == null) {
+            link(card, "dashboard_view_table", GameScreenId.COMPETITIONS);
+        } else {
+            link(card, "dashboard_view_table", () -> openLeagueTable(menuManager, own));
+        }
         return card;
     }
 
@@ -467,15 +495,26 @@ public class HomeScreenTable extends VisTable {
         card.row();
     }
 
+    /** FIX-HOME-TABLE: "Full Table" opens this league's own detail screen (Back returns to Home). */
+    static void openLeagueTable(MainMenuManager menu, com.rndmodgames.futtoboru.data.League league) {
+        com.rndmodgames.futtoboru.tables.widgets.EntityLink.openLeague(menu, league);
+    }
+
     /** A button to the screen with the details; it opens that menu entry (so its button lights up). */
     private void link(VisTable card, String labelKey, final GameScreenId screen) {
+        link(card, labelKey, () -> {
+            if (menuManager != null) {
+                menuManager.openMenuEntry(screen);
+            }
+        });
+    }
+
+    private void link(VisTable card, String labelKey, final Runnable action) {
         VisTextButton button = new VisTextButton(text(labelKey));
         button.addListener(new ChangeListener() {
             @Override
             public void changed(ChangeEvent event, Actor actor) {
-                if (menuManager != null) {
-                    menuManager.openMenuEntry(screen);
-                }
+                action.run();
             }
         });
         // the button at the bottom left, under a spacer, so the buttons of a row of cards line up

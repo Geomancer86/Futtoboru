@@ -239,8 +239,14 @@ public final class LivingHistoryData {
 
     /** The body that holds {@code power} in {@code country} on {@code date}: the first alive one (file order), or null. */
     public Body owner(String power, String country, LocalDate date) {
+        return owner(power, country, date, id -> com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getCountryByDataId(id));
+    }
+
+    /** FU-SUCCESSOR: {@link #owner(String, String, LocalDate)} where a body of an ended state reads as its successor ({@link StatesByDate#countryIdOn}). */
+    public Body owner(String power, String country, LocalDate date,
+            java.util.function.Function<String, com.rndmodgames.futtoboru.data.Country> lookup) {
         for (Body b : bodies.values()) {
-            if ((country == null || b.country() == null || country.equals(b.country()))
+            if ((country == null || b.country() == null || country.equals(StatesByDate.countryIdOn(b.country(), date, lookup)))
                     && b.powersOn(date).contains(power)) {
                 return b;
             }

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "staff-1965-derby-county-president-sam-longson",
+    "date": "1965-12-03",
+    "dateCertainty": "day",
+    "club": "derby-county",
+    "role": "president",
+    "outgoing": "george-pringle-1907",
+    "incoming": "sam-longson-1895",
+    "incomingName": "Sam Longson",
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sam_Longson"
+    ],
+    "notes": "STAFF-ANCHOR (H06-DATA): the en Sam_Longson article says he became Derby County chairman on 3 December 1965 (end year printed inconsistently, 1977 / 1980). Nobody was found for Aug-Dec 1965, so the club opens on a generated placeholder chairman (the outgoing id) and Longson takes the chairmanship on the day. `president` is the squad post (`president` = chairman)."
+  }
+]

@@ -48,8 +48,7 @@ public final class DelegateEyes {
             minutes = Math.max(minutes, ownMinutes);
         }
         Person person = p.getPerson();
-        boolean scot = person != null && person.getCountry() != null
-                && Perception.SCOTLAND.equals(person.getCountry().getDataId());
+        boolean scot = Perception.ofPoachedCountry(person);
         String region = game != null ? Perception.regionOfPlayer(game, p) : null;
         List<String> network = delegate.judgement().getNetwork();
         boolean local = region != null && network != null && !network.isEmpty() && region.equals(network.get(0));

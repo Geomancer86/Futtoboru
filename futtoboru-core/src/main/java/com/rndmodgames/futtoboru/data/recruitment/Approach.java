@@ -58,6 +58,10 @@ public class Approach implements Serializable {
     private java.math.BigDecimal feeQuoted;
     private LocalDateTime feeAgreed;
     private java.util.List<FeeInstalment> feeInstalments = new java.util.ArrayList<>();
+    /** GP-01c: an AI club's open-market bid for the man (AiOffers), not a poaching approach (optional in saves) */
+    private Boolean offer;
+    /** GP-01c: the bid's why line, as the letter said it (optional in saves) */
+    private String why;
 
     public Approach() {
     }
@@ -69,6 +73,24 @@ public class Approach implements Serializable {
         this.offeredPence = offeredPence;
         this.made = made;
         this.due = due;
+    }
+
+    /** GP-01c: true for an AI club's open-market bid ({@code AiOffers}) */
+    public boolean isOffer() {
+        return Boolean.TRUE.equals(offer);
+    }
+
+    public void setOffer(boolean offer) {
+        this.offer = offer ? Boolean.TRUE : null;
+    }
+
+    /** GP-01c: the bid's why line, or null */
+    public String getWhy() {
+        return why;
+    }
+
+    public void setWhy(String why) {
+        this.why = why;
     }
 
     public boolean isOpen() {

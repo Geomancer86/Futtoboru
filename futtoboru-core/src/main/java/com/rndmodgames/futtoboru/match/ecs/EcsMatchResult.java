@@ -17,10 +17,20 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
  * @param goals       each goal with the side and slot of the last touch (E-17a)
  * @param events      every event of the match in tick order (E-17), never null
  * @param stats       F-12b: the team stats in their saved form ({@code MatchStats.encode()}), null when not kept
+ * @param sight       ENG-SIGHT-c: how far each side adapted its game to the murk
+ *                    ({@code SightAdaptation.encode}), null when neither did
  */
 public record EcsMatchResult(String matchKey, String engineVersion, long seed, long ticks, long finalStateHash,
         double halfTimeBallMassKg, double fullTimeBallMassKg, int homeGoals, int awayGoals, long ballActions,
-        int offsides, int fouls, List<Goal> goals, MatchEventLog events, String stats) {
+        int offsides, int fouls, List<Goal> goals, MatchEventLog events, String stats, String sight) {
+
+    /** Without the sides' adaptation to the murk (ENG-SIGHT-c). */
+    public EcsMatchResult(String matchKey, String engineVersion, long seed, long ticks, long finalStateHash,
+            double halfTimeBallMassKg, double fullTimeBallMassKg, int homeGoals, int awayGoals, long ballActions,
+            int offsides, int fouls, List<Goal> goals, MatchEventLog events, String stats) {
+        this(matchKey, engineVersion, seed, ticks, finalStateHash, halfTimeBallMassKg, fullTimeBallMassKg, homeGoals,
+                awayGoals, ballActions, offsides, fouls, goals, events, stats, null);
+    }
 
     /** Without the stored team stats (F-12b). */
     public EcsMatchResult(String matchKey, String engineVersion, long seed, long ticks, long finalStateHash,

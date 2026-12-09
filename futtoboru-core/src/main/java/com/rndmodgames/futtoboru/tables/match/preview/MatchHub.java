@@ -18,6 +18,25 @@ public final class MatchHub {
     private MatchHub() {
     }
 
+    /**
+     * TAC65-13: a shape as the preview and the hub name it. The shapes of 1888-1957 keep their figures ("2-3-5",
+     * "3-2-2-3": the 1888 preview reads as before); a 1958-70 shape takes its era word from the tactic book
+     * ({@code tac_step_shape_*}: "Catenaccio (1-4-3-2)", "4-2-4").
+     *
+     * @return the shape's name on screen, or "" for none
+     */
+    public static String shapeWord(com.rndmodgames.futtoboru.data.TeamShape shape) {
+        if (shape == null) {
+            return "";
+        }
+        if (!shape.modern()) {
+            return shape.label();
+        }
+        String key = "tac_step_shape_" + shape.name().toLowerCase(java.util.Locale.ROOT).replace("_", "");
+        String word = LanguageModLoader.getValue(key);
+        return word == null || word.isEmpty() || word.equals(key) ? shape.label() : word;
+    }
+
     /** The four steps, in the order the strip shows them. */
     public enum Step {
         OTHER_SIDE("hub_step_other_side", null),

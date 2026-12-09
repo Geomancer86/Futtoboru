@@ -119,6 +119,20 @@ public class Club implements Serializable {
     private ClubRecords records;
     /** ECO-15: socios and dues (member clubs) or directors' loans and dividend (board clubs); optional in saves. */
     private ClubMembership membership;
+    /** MONEY-EVENTS: dated real grants, loans and their repayments ({@code engine.finances.MoneyEvents}); optional in saves. */
+    private java.util.List<ClubMoneyEntry> moneyEvents;
+
+    /**
+     * ECO65-PH2: the club's own members' money (season tickets and members' subscriptions), pounds a year, from its
+     * start squad's {@code subscriptions}; null = its standing's figure ({@code economy.json}). Optional in saves.
+     */
+    private java.math.BigDecimal subscriptions;
+
+    /**
+     * ECO65-PH3: what this club pays a FOREIGN visiting side for a friendly at its ground, in shillings, scaled by its
+     * division (squad {@code foreignGuarantee}); null = the visitors' standing figure ({@code friendlyGuarantee}).
+     */
+    private java.math.BigDecimal foreignGuarantee;
 
     /**
      * D60 P6: the club's stature, 0-100 points ({@code engine.club.ClubStature}: words and 1-5 stars cut at
@@ -126,6 +140,9 @@ public class Club implements Serializable {
      * ({@code ClubStature.ensureAll}).
      */
     private Double stature;
+
+    /** GP-09a: the chairman's and the AI manager's traits and the chairman's open ask; optional in saves. */
+    private BoardBook board;
 
     /** G-09: the club's training ({@code engine.training.Training#of}); optional in saves. */
     private ClubTraining training;
@@ -153,6 +170,22 @@ public class Club implements Serializable {
      * reckons in pounds until ECO-06 (the save codec converts at its boundary).
      */
     private String bookCurrency;
+
+    /**
+     * FIX-ARG-WAGES: the factor a start pack's stated wage bill set the opening contracts by ({@code PackBooks}), kept
+     * so every later band (asking wages, offers, renewals, AI signings) is scaled the same way; and a pack's wage bill
+     * is a year's pay over 52 weeks, so a club with one pays its men the playing wage the year round. Null (no pack
+     * books, every 1888-1893 and England club) changes nothing.
+     */
+    private BigDecimal wageScale;
+
+    public BigDecimal getWageScale() {
+        return wageScale;
+    }
+
+    public void setWageScale(BigDecimal wageScale) {
+        this.wageScale = wageScale;
+    }
 
     /**
      * MGR-03b (D73, MANAGER_CAREER §5): the highest rung of the role ladder the club has reached ({@code secretary},
@@ -305,6 +338,28 @@ public class Club implements Serializable {
 
     public void setName(String name) {
         this.name = name;
+    }
+
+    /** CLUB-RENAME-LIVE: old name by the last year it was in use (null on an old save: no rename seen yet) */
+    private java.util.TreeMap<Integer, String> formerNames;
+
+    /** CLUB-RENAME-LIVE: records that {@code oldName} was the club's name up to and including {@code lastYear} */
+    public void rememberFormerName(int lastYear, String oldName) {
+        if (formerNames == null) {
+            formerNames = new java.util.TreeMap<>();
+        }
+        formerNames.put(lastYear, oldName);
+    }
+
+    /** CLUB-RENAME-LIVE: the name the club bore in {@code year}: a former name if it had since been renamed */
+    public String nameInYear(int year) {
+        if (formerNames != null) {
+            java.util.Map.Entry<Integer, String> e = formerNames.ceilingEntry(year);
+            if (e != null) {
+                return e.getValue();
+            }
+        }
+        return name;
     }
 
     public String getFullName() {
@@ -543,6 +598,23 @@ public class Club implements Serializable {
         return tours;
     }
 
+    /** TS-02b: the evening of the club's booked trial match (offered or held), null when none; optional in saves */
+    private java.time.LocalDateTime trialMatchAt;
+
+    /** TS-02b: the club's booked trial match evening, or null. */
+    public java.time.LocalDateTime getTrialMatchAt() {
+        return trialMatchAt;
+    }
+
+    public void setTrialMatchAt(java.time.LocalDateTime trialMatchAt) {
+        this.trialMatchAt = trialMatchAt;
+    }
+
+    /** TS-02b: true when the club has its trial match booked on {@code day}: no friendly may take the day. */
+    public boolean hasTrialMatchOn(java.time.LocalDate day) {
+        return trialMatchAt != null && day != null && trialMatchAt.toLocalDate().equals(day);
+    }
+
     /** XI2-FR: second-eleven friendlies arranged (and the last few called off or played); optional in saves */
     private List<ReserveFriendly> reserveFriendlies = new ArrayList<>();
 
@@ -590,6 +662,15 @@ public class Club implements Serializable {
         this.stature = stature;
     }
 
+    /** GP-09a: the board book, or null before the traits were drawn ({@code engine.club.BoardTraits}). */
+    public BoardBook getBoard() {
+        return board;
+    }
+
+    public void setBoard(BoardBook board) {
+        this.board = board;
+    }
+
     /** ECO-15: the club's membership books, or null before the first month ({@code engine.finances.MemberClubs}). */
     public ClubMembership getMembership() {
         return membership;
@@ -597,6 +678,14 @@ public class Club implements Serializable {
 
     public void setMembership(ClubMembership membership) {
         this.membership = membership;
+    }
+
+    /** MONEY-EVENTS: the club's money-event ledger, oldest first (empty for a save without one) */
+    public java.util.List<ClubMoneyEntry> getMoneyEvents() {
+        if (moneyEvents == null) {
+            moneyEvents = new java.util.ArrayList<>();
+        }
+        return moneyEvents;
     }
 
     public ClubRecords getRecords() {
@@ -937,5 +1026,22 @@ public class Club implements Serializable {
 
     public void setDataId(String dataId) {
         this.dataId = dataId;
+    }
+
+    /** ECO65-PH2: the club's own members' money, pounds a year, or null for its standing's figure */
+    public java.math.BigDecimal getSubscriptions() {
+        return subscriptions;
+    }
+
+    public java.math.BigDecimal getForeignGuarantee() {
+        return foreignGuarantee;
+    }
+
+    public void setForeignGuarantee(java.math.BigDecimal foreignGuarantee) {
+        this.foreignGuarantee = foreignGuarantee;
+    }
+
+    public void setSubscriptions(java.math.BigDecimal subscriptions) {
+        this.subscriptions = subscriptions;
     }
 }

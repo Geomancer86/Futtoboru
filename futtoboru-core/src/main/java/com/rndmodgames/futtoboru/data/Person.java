@@ -110,6 +110,12 @@ public class Person implements Serializable {
     private String homeLanguage;
     private String birthArea;
     private String parentsOrigin;
+    /**
+     * RG-5 (D75, REGENS.md §4.6): the regen profile he takes after ({@code A:<data id>} or {@code B:<key>}, the source
+     * letter first); null for every man who is not a regen. Hidden: never shown before the press names the likeness
+     * (RG-8). Optional, no save bump.
+     */
+    private String regenOf;
 
     /** R-09: how he judges a footballer (staff, the secretary), null for a man who has never been asked to judge */
     private StaffJudgement judgement;
@@ -123,6 +129,16 @@ public class Person implements Serializable {
     private Long successorId;
     /** CAREER-12: the committee's goodwill a successful predecessor left him (confidence points, once); optional */
     private Integer legacyTrust;
+    /** SUCC-11: the old man who stayed on the committee backs (or, disgraced, harms) his successor: name, weekly points, until; optional */
+    private String backerName;
+    private Integer backingWeekly;
+    private LocalDateTime backingUntil;
+    /** SUCC-02: the fan standing a predecessor's legacy left him at his club (points, may be negative); optional */
+    private Integer legacyFans;
+    /** SUCC-06: the schooling path an heir had as a boy ({@code ground-staff}, {@code grammar}, {@code trade}); optional */
+    private String schooling;
+    /** SUCC-08: his standing with the fans of each club he has held the top post at (club id to standing); optional */
+    private java.util.Map<Long, ManagerFans> managerFans;
     /** CAREER-12: the retirement letters sent to him (1 may retire, 2 asked to); optional */
     private Integer retirementLetter;
     /** CAREER-12: since when he has had no post (first seen); optional */
@@ -135,6 +151,29 @@ public class Person implements Serializable {
      * later). Optional: null for a man who never held a top post.
      */
     private String contractTitle;
+
+    /**
+     * SUCC-05 (D83, SUCCESSION_V2 3.1, 8; save 14): the player's man's wife, children and brothers and sisters and the
+     * marriage letters' state ({@code engine/career/FamilyLife}). Optional: null for every man without one.
+     */
+    private Family family;
+
+    /** @return his family, or null when he has none yet */
+    public Family getFamily() {
+        return family;
+    }
+
+    public void setFamily(Family family) {
+        this.family = family;
+    }
+
+    /** SUCC-05: his family, made now when he had none */
+    public Family family() {
+        if (family == null) {
+            family = new Family();
+        }
+        return family;
+    }
 
     public String getContractTitle() {
         return contractTitle;
@@ -160,12 +199,60 @@ public class Person implements Serializable {
         this.successorId = successorId;
     }
 
+    public String getBackerName() {
+        return backerName;
+    }
+
+    /** SUCC-11: signed confidence points a week while {@link #getBackingUntil()} lasts (0: none) */
+    public int getBackingWeekly() {
+        return backingWeekly != null ? backingWeekly : 0;
+    }
+
+    public LocalDateTime getBackingUntil() {
+        return backingUntil;
+    }
+
+    public void setBacking(String backerName, Integer weekly, LocalDateTime until) {
+        this.backerName = backerName;
+        this.backingWeekly = weekly;
+        this.backingUntil = until;
+    }
+
     public int getLegacyTrust() {
         return legacyTrust != null ? legacyTrust : 0;
     }
 
     public void setLegacyTrust(Integer legacyTrust) {
         this.legacyTrust = legacyTrust;
+    }
+
+    public String getSchooling() {
+        return schooling;
+    }
+
+    public void setSchooling(String schooling) {
+        this.schooling = schooling;
+    }
+
+    public int getLegacyFans() {
+        return legacyFans != null ? legacyFans : 0;
+    }
+
+    public void setLegacyFans(Integer legacyFans) {
+        this.legacyFans = legacyFans;
+    }
+
+    /** SUCC-08: his record and standing at this club, or null when he has none yet */
+    public ManagerFans managerFansAt(Long clubId) {
+        return managerFans == null || clubId == null ? null : managerFans.get(clubId);
+    }
+
+    /** SUCC-08: his record and standing at this club, created on first use */
+    public ManagerFans managerFansOrCreate(Long clubId) {
+        if (managerFans == null) {
+            managerFans = new java.util.LinkedHashMap<>();
+        }
+        return managerFans.computeIfAbsent(clubId, k -> new ManagerFans());
     }
 
     public int getRetirementLetter() {
@@ -464,6 +551,15 @@ public class Person implements Serializable {
     }
 
     /** @return the country data id his parents came from when not his own, else null */
+    /** RG-5: the regen profile id he takes after, or null */
+    public String getRegenOf() {
+        return regenOf;
+    }
+
+    public void setRegenOf(String regenOf) {
+        this.regenOf = regenOf;
+    }
+
     public String getParentsOrigin() {
         return parentsOrigin;
     }

@@ -52,10 +52,24 @@ public final class ReferenceResults {
             DataRecord competition = edition != null ? data.get(GameData.COMPETITION, edition.ref("competition")) : null;
             String name = competition != null ? competition.str("name") : e.getKey();
             boolean cup = competition != null && "CUP".equals(competition.str("type"));
-            out.add(cup ? cup(data, season, startYear, name, e.getValue())
-                    : league(data, season, startYear, name, e.getValue()));
+            HistoryEntry entry = cup ? cup(data, season, startYear, name, e.getValue())
+                    : league(data, season, startYear, name, e.getValue());
+            out.add(place(data, competition, entry));
         }
         return out;
+    }
+
+    /** FIX-HISTORY: the entry with its competition's country and league level (a league without a level is the top, bar a "second") */
+    private static HistoryEntry place(GameData data, DataRecord competition, HistoryEntry entry) {
+        if (competition == null) {
+            return entry;
+        }
+        String country = competition.ref("country");
+        DataRecord rec = country != null ? data.get(GameData.COUNTRY, country) : null;
+        String countryName = rec != null && rec.str("name") != null ? rec.str("name") : country;
+        Integer level = data.competitionLevel(competition.id());
+        int tier = entry.cup ? 0 : level != null ? level : competition.id().endsWith("-second") ? 2 : 1;
+        return entry.located(country, countryName, tier);
     }
 
     /** The final table recomputed from the matches: points, then goal average (goals for / against), then name. */

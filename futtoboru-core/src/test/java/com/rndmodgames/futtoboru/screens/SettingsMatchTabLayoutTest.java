@@ -26,6 +26,7 @@ import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.ui.UiScale;
 import com.rndmodgames.futtoboru.ui.gfx.GraphicsQuality;
 import com.rndmodgames.futtoboru.ui.gfx.MatchGraphics;
+import com.rndmodgames.futtoboru.ui.gfx.QualityPick;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /** CRAM-MATCH-UI (D46): the Settings Match tab builds headless at 1280x720 and 2560x1440 and fits. */
@@ -135,6 +136,52 @@ class SettingsMatchTabLayoutTest extends BaseTest {
                 }
                 assertEquals(LanguageModLoader.getValue("settings_match_full"), settings.reducedText("gfx_light"));
                 assertEquals(LanguageModLoader.getValue("settings_match_full_tip"), settings.reducedWhy("gfx_light"));
+            } finally {
+                settings.dispose();
+            }
+        }
+    }
+
+    /** VIEW-QPICK: the measured suggestion shows on the Match tab, "Measure again" clears it, and it all fits. */
+    @Test
+    void theSuggestionShowsAndCanBeMeasuredAgain() {
+        for (float[] size : SIZES) {
+            UiScale.setSetting(size[0]);
+            UiScale.setSystemScale(size[1]);
+            int w = (int) size[2];
+            int h = (int) size[3];
+            graphics.set(w, h);
+            application.preferences.updateMatchSetting(QualityPick.SUGGESTED, "");
+            SettingsScreen settings = new SettingsScreen(application, Futtoboru.GAME_SCREEN);
+            try {
+                String where = w + "x" + h;
+                settings.resize(w, h);
+                settings.showTabNow(settings.tabIndex(SettingsScreen.TAB_MATCH));
+                settings.resize(w, h);
+                settings.render(1 / 60f);
+                assertEquals(LanguageModLoader.getValue("settings_match_suggested_none"), settings.suggestedText(), where);
+                check(settings.stage().getRoot(), where, new HashSet<>());
+            } finally {
+                settings.dispose();
+            }
+
+            application.preferences.updateMatchSetting(QualityPick.SUGGESTED, GraphicsQuality.HIGH);
+            settings = new SettingsScreen(application, Futtoboru.GAME_SCREEN);
+            try {
+                String where = w + "x" + h;
+                settings.resize(w, h);
+                settings.showTabNow(settings.tabIndex(SettingsScreen.TAB_MATCH));
+                settings.resize(w, h);
+                settings.render(1 / 60f);
+                assertEquals("Suggested: High (measured on this machine)", settings.suggestedText(), where);
+                Set<String> texts = new HashSet<>();
+                check(settings.stage().getRoot(), where, texts);
+                assertTrue(texts.contains(LanguageModLoader.getValue("settings_match_measure_again")), where);
+
+                settings.measureAgain();
+                settings.render(1 / 60f);
+                assertEquals(LanguageModLoader.getValue("settings_match_suggested_none"), settings.suggestedText(), where);
+                assertEquals("", application.preferences.getMatchSetting(QualityPick.SUGGESTED), where);
             } finally {
                 settings.dispose();
             }

@@ -168,11 +168,41 @@ public class FriendlyArranger {
     }
 
     /**
+     * GALA-01: the same invitation as a daytime gala: the host's friendly carrying {@code kind}. Refused (null) unless
+     * {@link GalaArranger#check} lets the day through as well as {@link #check}; the cost is booked when the offer
+     * is accepted.
+     */
+    public Match propose(Club own, Club opponent, LocalDate date, boolean atHome, GalaKinds.Kind kind) {
+        GameData data = DatabaseLoader.getInstance().getGameData();
+        GalaArranger.Refusal no = GalaArranger.check(game(), data, own, date, kind, atHome);
+        if (no != GalaArranger.Refusal.NONE) {
+            Log.info(Log.ENGINE_SCHEDULING, "FriendlyArranger", "Gala not proposed: " + no);
+            return null;
+        }
+        Match match = propose(own, opponent, date, atHome);
+        if (match != null) {
+            GalaArranger.attach(match, kind);
+            match.setExpectedGate(null);
+            com.rndmodgames.futtoboru.engine.finances.GateBook.fix(game(), match); // with the gala's crowd
+        }
+        return match;
+    }
+
+    /**
      * Sends the invitation: a friendly in {@code own}'s proposed list, answered the next day.
      *
      * @return the proposed match, or null when {@link #check} refuses it
      */
     public Match propose(Club own, Club opponent, LocalDate date, boolean atHome) {
+        return propose(own, opponent, date, atHome, (java.time.LocalTime) null);
+    }
+
+    /**
+     * POL-KICKOFF-LIGHT: the same invitation at the kick-off the secretary picked ({@code kickOff}, one of
+     * {@link com.rndmodgames.futtoboru.engine.grounds.KickOffLight#CHOICES}); null or a lit weekday evening: the
+     * usual one.
+     */
+    public Match propose(Club own, Club opponent, LocalDate date, boolean atHome, java.time.LocalTime kickOff) {
         Reason reason = check(own, opponent, date);
         if (reason != Reason.NONE) {
             Log.info(Log.ENGINE_SCHEDULING, "FriendlyArranger", "Friendly not proposed: " + reason);
@@ -186,10 +216,14 @@ public class FriendlyArranger {
         match.setProposeDateTime(game().getGameDate());
         match.setMatchDateTime(com.rndmodgames.futtoboru.engine.grounds.Floodlights.kickOff(atHome ? own : opponent,
                 date)); // ECO-14: a lit ground's weekday friendly is an evening match
+        if (kickOff != null && com.rndmodgames.futtoboru.engine.grounds.KickOffLight.settable(atHome ? own : opponent,
+                date)) {
+            match.setMatchDateTime(date.atTime(kickOff)); // POL-KICKOFF-LIGHT: the secretary's time
+        }
         match.setIsProposed(true);
         match.setIsAccepted(false);
         // FC-01b: the manager's own offers carry terms too, from the visitors' figures (stream apart)
-        match.setFriendlyTerms(FixtureOffers.termsFor(game(), atHome ? opponent : own, date,
+        match.setFriendlyTerms(FixtureOffers.termsFor(game(), atHome ? opponent : own, atHome ? own : opponent, date,
                 Futtoboru.randomOf(app).fork(FixtureOffers.streamName(own, date))));
         com.rndmodgames.futtoboru.engine.finances.GateBook.fix(game(), match); // FC-01c
         own.getProposedMatches().add(match);
@@ -321,6 +355,7 @@ public class FriendlyArranger {
         match.setIsAccepted(true);
         com.rndmodgames.futtoboru.engine.finances.GateBook.fix(g, match); // FC-01c: kept if the offer fixed it
         ExhibitionArranger.onAccepted(g, DatabaseLoader.getInstance().getGameData(), match); // E-05
+        GalaArranger.onAccepted(g, DatabaseLoader.getInstance().getGameData(), match); // GALA-01
         proposer.getScheduledMatches().add(match);
         manager.getScheduledMatches().add(match);
         FixtureOffers.close(g, match.getId(), FixtureOffer.ACCEPTED);
@@ -350,6 +385,10 @@ public class FriendlyArranger {
                 ground, FixtureOffers.describe(match.getFriendlyTerms()),
                 answerBy != null ? formatDate(answerBy.atStartOfDay()) : "")
                 + ExhibitionLetters.offerLine(DatabaseLoader.getInstance().getGameData(), match, from) // E-05 S11
+                + GalaArranger.offerLine(DatabaseLoader.getInstance().getGameData(), match, from) // GALA-01
+                + com.rndmodgames.futtoboru.engine.grounds.KickOffLight.letterLine( // POL-KICKOFF-LIGHT
+                        com.rndmodgames.futtoboru.engine.grounds.KickOffLight.of(FixtureOffers.atmosphere(), game(),
+                                match), match.getMatchDateTime())
                 + com.rndmodgames.futtoboru.engine.finances.GateBook.expectedLine(match)); // FC-01c
         message.setIsRead(false);
         message.setIsDeleted(false);
@@ -420,6 +459,7 @@ public class FriendlyArranger {
                 match.setIsProposed(false);
                 match.setIsAccepted(true);
                 ExhibitionArranger.onAccepted(game(), DatabaseLoader.getInstance().getGameData(), match); // E-05
+                GalaArranger.onAccepted(game(), DatabaseLoader.getInstance().getGameData(), match); // GALA-01
                 club.getScheduledMatches().add(match);
                 opponent.getScheduledMatches().add(match);
                 Log.info(Log.ENGINE_SCHEDULING, "FriendlyArranger", opponent.getName() + " accept the friendly on "
@@ -521,8 +561,17 @@ public class FriendlyArranger {
             ExhibitionArranger.AiNight night = ExhibitionArranger.aiRoll(g,
                     DatabaseLoader.getInstance().getGameData(), Futtoboru.randomOf(app), host, visitor, day);
             // FC-01a (D31): AI clubs write and answer through the same offer functions as the manager's club
+            // GALA-01 (D31): or as a daytime gala on its own fork (no draw at all while the chance is 0)
+            GalaKinds.Kind gala = night != null ? null
+                    : GalaArranger.aiRoll(g, DatabaseLoader.getInstance().getGameData(), Futtoboru.randomOf(app), host,
+                            day);
             Match match = FixtureOffers.send(g, Futtoboru.randomOf(app), own, opponent,
                     night != null ? night.date() : day, atHome);
+            if (gala != null) {
+                GalaArranger.attach(match, gala);
+                match.setExpectedGate(null);
+                com.rndmodgames.futtoboru.engine.finances.GateBook.fix(g, match); // with the gala's crowd
+            }
             if (night != null) {
                 ExhibitionArranger.attach(match, night.kind(),
                         DatabaseLoader.getInstance().getGameData().exhibitions().rules());
@@ -680,8 +729,8 @@ public class FriendlyArranger {
                 match.setHomeClubId(atHome ? own.getId() : opponent.getId());
                 match.setAwayClubId(atHome ? opponent.getId() : own.getId());
                 match.setProposeDateTime(g.getGameDate());
-                match.setMatchDateTime(com.rndmodgames.futtoboru.engine.grounds.Floodlights.kickOff(
-                        atHome ? own : opponent, day)); // ECO-14
+                match.setMatchDateTime(com.rndmodgames.futtoboru.engine.grounds.KickOffLight.aiKickOff(
+                        FixtureOffers.atmosphere(), atHome ? own : opponent, day)); // ECO-14, POL-KICKOFF-LIGHT
                 match.setIsProposed(false);
                 match.setIsAccepted(true);
                 com.rndmodgames.futtoboru.engine.finances.GateBook.fix(g, match); // FC-01c
@@ -734,8 +783,15 @@ public class FriendlyArranger {
         if (night != null) {
             atHome = true;
         }
+        GalaKinds.Kind gala = night != null || !atHome ? null
+                : GalaArranger.aiRoll(game(), data, Futtoboru.randomOf(app), from, day); // GALA-01 (D31)
         Match match = FixtureOffers.send(game(), Futtoboru.randomOf(app), from, player,
                 night != null ? night.date() : day, atHome);
+        if (gala != null) {
+            GalaArranger.attach(match, gala);
+            match.setExpectedGate(null);
+            com.rndmodgames.futtoboru.engine.finances.GateBook.fix(game(), match);
+        }
         if (night != null) {
             ExhibitionArranger.attach(match, night.kind(), data.exhibitions().rules());
             com.rndmodgames.futtoboru.engine.finances.GateBook.fix(game(), match);
@@ -881,6 +937,9 @@ public class FriendlyArranger {
     public static boolean hasMatchOn(Club club, LocalDate day, Match except) {
         if (com.rndmodgames.futtoboru.engine.travel.Tours.awayOn(club, day)) {
             return true; // TOUR-01: the first team is abroad
+        }
+        if (club.hasTrialMatchOn(day)) {
+            return true; // TS-02b: the August trial match takes the evening (the player's and the AI's alike)
         }
         if (club.getScheduledMatches() == null) {
             return false;

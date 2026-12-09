@@ -69,10 +69,50 @@ public final class CalendarRules {
         final int daysBetweenRounds;
         final DayOfWeek earlyRoundsOn;
         final int maxEarlyRounds;
+        /** START65-10: the proper rounds' own days (month-days, earliest first); empty = fortnightly back from the final */
+        final List<MonthDay> roundDays;
+        /** START65-11: a groups stage's match days (the Scottish League Cup's sections), earliest first */
+        final List<MonthDay> groupDays;
+        /** START65-11: first leg, second leg, first leg, second leg...: the two-legged rounds' own second-leg days */
+        final List<MonthDay> legPairs;
+        /**
+         * LC65-SF: first-leg days of a round's ties that differ from the round's own day. Each day that is not a round day
+         * belongs to the latest round day before it; that round's ties take [round day, extra days...] in bracket order
+         */
+        final List<MonthDay> tieDays;
+        /** LAWS-65: where the round days come from, and how sure (read after construction from the data) */
+        String roundDaysSource;
+        String roundDaysConfidence;
 
         Cup(String competition, DayRule opens, DayRule firstDraw, boolean openDraw, int drawDaysAfterRound,
                 DayRule finalDay, MonthDay properFrom, int daysBetweenRounds, DayOfWeek earlyRoundsOn,
                 int maxEarlyRounds) {
+            this(competition, opens, firstDraw, openDraw, drawDaysAfterRound, finalDay, properFrom, daysBetweenRounds,
+                    earlyRoundsOn, maxEarlyRounds, List.of());
+        }
+
+        Cup(String competition, DayRule opens, DayRule firstDraw, boolean openDraw, int drawDaysAfterRound,
+                DayRule finalDay, MonthDay properFrom, int daysBetweenRounds, DayOfWeek earlyRoundsOn,
+                int maxEarlyRounds, List<MonthDay> roundDays) {
+            this(competition, opens, firstDraw, openDraw, drawDaysAfterRound, finalDay, properFrom, daysBetweenRounds,
+                    earlyRoundsOn, maxEarlyRounds, roundDays, List.of(), List.of());
+        }
+
+        Cup(String competition, DayRule opens, DayRule firstDraw, boolean openDraw, int drawDaysAfterRound,
+                DayRule finalDay, MonthDay properFrom, int daysBetweenRounds, DayOfWeek earlyRoundsOn,
+                int maxEarlyRounds, List<MonthDay> roundDays, List<MonthDay> groupDays, List<MonthDay> legPairs) {
+            this(competition, opens, firstDraw, openDraw, drawDaysAfterRound, finalDay, properFrom, daysBetweenRounds,
+                    earlyRoundsOn, maxEarlyRounds, roundDays, groupDays, legPairs, List.of());
+        }
+
+        Cup(String competition, DayRule opens, DayRule firstDraw, boolean openDraw, int drawDaysAfterRound,
+                DayRule finalDay, MonthDay properFrom, int daysBetweenRounds, DayOfWeek earlyRoundsOn,
+                int maxEarlyRounds, List<MonthDay> roundDays, List<MonthDay> groupDays, List<MonthDay> legPairs,
+                List<MonthDay> tieDays) {
+            this.tieDays = List.copyOf(tieDays);
+            this.groupDays = List.copyOf(groupDays);
+            this.legPairs = List.copyOf(legPairs);
+            this.roundDays = List.copyOf(roundDays);
             this.competition = competition;
             this.opens = opens;
             this.firstDraw = firstDraw;
@@ -87,6 +127,21 @@ public final class CalendarRules {
 
         public String getCompetition() {
             return competition;
+        }
+
+        /** LAWS-65: the source (a URL or file) the data gives for the cup's round days; null when it names none */
+        public String getRoundDaysSource() {
+            return roundDaysSource;
+        }
+
+        /** LAWS-65: how sure the data is of the round days (verified, unverified, placeholder); null when unsaid */
+        public String getRoundDaysConfidence() {
+            return roundDaysConfidence;
+        }
+
+        /** LAWS-65: the first round's month-day when the season names its rounds' days, else null */
+        public MonthDay firstRoundDay() {
+            return roundDays.isEmpty() ? null : roundDays.get(0);
         }
 
         /** Each round drawn after the round before is decided (true), or paired by the first draw's bracket */
@@ -115,19 +170,56 @@ public final class CalendarRules {
      * October, its proper rounds are drawn from January (placeholder), fortnightly Saturdays back from the last
      * Saturday of March from February on, extra rounds on Wednesdays (at most 8), each round drawn after the last.
      */
-    public static final CalendarRules DEFAULTS = new CalendarRules(
+    public static final CalendarRules DEFAULTS;
+
+    /**
+     * DC-06w2 (D80): the code's day rules under the core calendar, for a part a calendar block leaves out; its cup has
+     * no competition (the cup's id comes from the data). {@link #DEFAULTS} is this with the core calendar read over it.
+     */
+    static final CalendarRules BASE = new CalendarRules(
             new DayRule(MonthDay.of(Month.SEPTEMBER, 8), true, DayOfWeek.SATURDAY),
             new DayRule(MonthDay.of(Month.APRIL, 20), false, DayOfWeek.SATURDAY),
             DayOfWeek.WEDNESDAY, List.of(MonthDay.of(Month.DECEMBER, 25)),
-            List.of(new Cup("fa-cup", new DayRule(MonthDay.of(Month.OCTOBER, 1), true, DayOfWeek.SATURDAY),
+            List.of(new Cup(null, new DayRule(MonthDay.of(Month.OCTOBER, 1), true, DayOfWeek.SATURDAY),
                     new DayRule(MonthDay.of(Month.JANUARY, 1), true, DayOfWeek.MONDAY), true, 2,
                     new DayRule(MonthDay.of(Month.MARCH, 31), false, DayOfWeek.SATURDAY),
                     MonthDay.of(Month.FEBRUARY, 1), 14, DayOfWeek.WEDNESDAY, 8)));
+
+    /** DC-06w2: the core pack's first season, whose {@code calendar} block is the no-data default ({@link #DEFAULTS}) */
+    static final String CORE_CALENDAR = "/gamedata/core/seasons/1888-89/season.json";
+
+    static {
+        DEFAULTS = coreDefaults();
+    }
+
+    /**
+     * DC-06w2 (D80): the classpath core season's calendar read over {@link #BASE} (its cups' ids as the data writes
+     * them); {@link #BASE} itself when the file cannot be read. Pure: never builds the database.
+     */
+    static CalendarRules coreDefaults() {
+        try (java.io.InputStream in = CalendarRules.class.getResourceAsStream(CORE_CALENDAR)) {
+            JsonValue season = in != null ? new com.badlogic.gdx.utils.JsonReader().parse(in) : null;
+            JsonValue calendar = season != null ? season.get("calendar") : null;
+            if (calendar == null) {
+                return BASE;
+            }
+            JsonValue cups = calendar.get("cups");
+            return read(calendar, i -> cups != null && cups.get(i) != null ? cups.get(i).getString("competition", null)
+                    : null, BASE);
+        } catch (java.io.IOException | RuntimeException e) {
+            return BASE;
+        }
+    }
 
     final DayRule leagueOpens;
     final DayRule leagueCloses;
     final DayOfWeek midweek;
     final List<MonthDay> noLeagueOn;
+    /** START65-10: days a league must play on whatever the weekly rhythm (holiday and Easter fixtures, a Wednesday opening) */
+    final List<MonthDay> leagueExtraDays;
+    /** ARG65-06: a winter break, the league plays on no day from {@code breakFrom} to {@code breakTo} inclusive (both null = none) */
+    final MonthDay breakFrom;
+    final MonthDay breakTo;
     /** MC-03: a calendar-year season (southern hemisphere: Argentina 1891 = Mar to Nov 1891), labelled "1891" */
     final boolean inverted;
     /** MC-03: the month a date starts the next season (April in England; January for an inverted season) */
@@ -147,6 +239,23 @@ public final class CalendarRules {
 
     CalendarRules(DayRule leagueOpens, DayRule leagueCloses, DayOfWeek midweek, List<MonthDay> noLeagueOn,
             List<Cup> cupList, boolean inverted, Month seasonTurns, MonthDay rollover, MonthDay founding) {
+        this(leagueOpens, leagueCloses, midweek, noLeagueOn, cupList, inverted, seasonTurns, rollover, founding,
+                List.of());
+    }
+
+    CalendarRules(DayRule leagueOpens, DayRule leagueCloses, DayOfWeek midweek, List<MonthDay> noLeagueOn,
+            List<Cup> cupList, boolean inverted, Month seasonTurns, MonthDay rollover, MonthDay founding,
+            List<MonthDay> leagueExtraDays) {
+        this(leagueOpens, leagueCloses, midweek, noLeagueOn, cupList, inverted, seasonTurns, rollover, founding,
+                leagueExtraDays, null, null);
+    }
+
+    CalendarRules(DayRule leagueOpens, DayRule leagueCloses, DayOfWeek midweek, List<MonthDay> noLeagueOn,
+            List<Cup> cupList, boolean inverted, Month seasonTurns, MonthDay rollover, MonthDay founding,
+            List<MonthDay> leagueExtraDays, MonthDay breakFrom, MonthDay breakTo) {
+        this.breakFrom = breakFrom;
+        this.breakTo = breakTo;
+        this.leagueExtraDays = List.copyOf(leagueExtraDays);
         this.inverted = inverted;
         this.seasonTurns = seasonTurns;
         this.rollover = rollover;
@@ -229,6 +338,19 @@ public final class CalendarRules {
         byCountry = m;
     }
 
+    /** D80 DC-03a2: the countries whose calendar is the seasons' own {@code calendar} block (England: a shell entry in data) */
+    private static volatile java.util.Set<String> baseCountries = java.util.Set.of();
+
+    /** DatabaseLoader: the countries a season record's shell {@code countryCalendars} entry names as the base calendar's */
+    public static void installBase(java.util.Set<String> countries) {
+        baseCountries = countries == null ? java.util.Set.of() : java.util.Set.copyOf(countries);
+    }
+
+    /** D80 DC-03a2: true when the data names this country's calendar as the seasons' base {@code calendar} (England) */
+    public static boolean isBase(String countryDataId) {
+        return countryDataId != null && baseCountries.contains(countryDataId);
+    }
+
     /** LOAD-02: true when the game data gives the season starting in {@code startYear} a calendar of its own */
     public static boolean declares(int startYear) {
         return bySeason.containsKey(startYear);
@@ -308,11 +430,20 @@ public final class CalendarRules {
         if (calendar == null) {
             return DEFAULTS;
         }
-        DayRule opens = DEFAULTS.leagueOpens;
-        DayRule closes = DEFAULTS.leagueCloses;
-        DayOfWeek midweek = DEFAULTS.midweek;
-        List<MonthDay> noMatch = DEFAULTS.noLeagueOn;
-        MonthDay founding = DEFAULTS.founding;
+        return read(calendar, competitionRef, DEFAULTS);
+    }
+
+    /** {@link #read(JsonValue, Function)} over these defaults (DC-06w2: {@link #BASE} while reading the core calendar) */
+    private static CalendarRules read(JsonValue calendar, Function<Integer, String> competitionRef,
+            CalendarRules base) {
+        DayRule opens = base.leagueOpens;
+        DayRule closes = base.leagueCloses;
+        DayOfWeek midweek = base.midweek;
+        List<MonthDay> noMatch = base.noLeagueOn;
+        MonthDay founding = null; // D80 DC-03a2: the league block says it (`founding`); no code date for a data game
+        List<MonthDay> extra = new ArrayList<>();
+        MonthDay breakFrom = null;
+        MonthDay breakTo = null;
         JsonValue league = calendar.get("league");
         if (league != null) {
             if (league.has("founding")) {
@@ -321,6 +452,13 @@ public final class CalendarRules {
             opens = dayRule(league.get("opens"), opens);
             closes = dayRule(league.get("closes"), closes);
             midweek = weekday(league.getString("midweek", null), midweek);
+            if (league.has("breakFrom") && league.has("breakTo")) {
+                breakFrom = monthDay(league.getString("breakFrom"));
+                breakTo = monthDay(league.getString("breakTo"));
+            }
+            for (JsonValue d = league.has("extraDays") ? league.get("extraDays").child : null; d != null; d = d.next) {
+                extra.add(monthDay(d.asString()));
+            }
             JsonValue days = league.get("noMatchOn");
             if (days != null) {
                 noMatch = new ArrayList<>();
@@ -337,23 +475,36 @@ public final class CalendarRules {
             if (competition == null) {
                 continue; // an unknown competition (reported by GameData)
             }
-            Cup d = DEFAULTS.cup(null);
+            Cup d = base.cup(null);
             String early = c.getString("earlyRoundsOn", null);
-            cups.add(new Cup(competition, dayRule(c.get("opens"), d.opens), dayRule(c.get("firstDraw"), d.firstDraw),
+            Cup made = new Cup(competition, dayRule(c.get("opens"), d.opens), dayRule(c.get("firstDraw"), d.firstDraw),
                     "open-draw".equals(c.getString("laterDraws", "open-draw")),
                     c.getInt("drawDaysAfterRound", d.drawDaysAfterRound), dayRule(c.get("final"), d.finalDay),
                     c.has("properFrom") ? monthDay(c.getString("properFrom")) : d.properFrom,
                     c.getInt("daysBetweenRounds", d.daysBetweenRounds), weekday(early, d.earlyRoundsOn),
-                    c.getInt("maxEarlyRounds", d.maxEarlyRounds)));
+                    c.getInt("maxEarlyRounds", d.maxEarlyRounds), monthDays(c.get("roundDays")),
+                    monthDays(c.get("groupDays")), monthDays(c.get("legPairs")), monthDays(c.get("tieDays")));
+            made.roundDaysSource = c.getString("roundDaysSource", null);
+            made.roundDaysConfidence = c.getString("roundDaysConfidence", null);
+            cups.add(made);
         }
         if (list == null) {
-            cups.addAll(DEFAULTS.cups.values());
+            cups.addAll(base.cups.values());
         }
         boolean inverted = calendar.getBoolean("inverted", false);
         Month turns = calendar.has("seasonTurns") ? Month.of(monthDay(calendar.getString("seasonTurns")).getMonthValue())
-                : inverted ? Month.JANUARY : DEFAULTS.seasonTurns;
-        MonthDay rollover = calendar.has("rollover") ? monthDay(calendar.getString("rollover")) : DEFAULTS.rollover;
-        return new CalendarRules(opens, closes, midweek, noMatch, cups, inverted, turns, rollover, founding);
+                : inverted ? Month.JANUARY : base.seasonTurns;
+        MonthDay rollover = calendar.has("rollover") ? monthDay(calendar.getString("rollover")) : base.rollover;
+        return new CalendarRules(opens, closes, midweek, noMatch, cups, inverted, turns, rollover, founding, extra, breakFrom,
+                breakTo);
+    }
+
+    private static List<MonthDay> monthDays(JsonValue list) {
+        List<MonthDay> out = new ArrayList<>();
+        for (JsonValue d = list == null ? null : list.child; d != null; d = d.next) {
+            out.add(monthDay(d.asString()));
+        }
+        return out;
     }
 
     private static DayRule dayRule(JsonValue v, DayRule def) {

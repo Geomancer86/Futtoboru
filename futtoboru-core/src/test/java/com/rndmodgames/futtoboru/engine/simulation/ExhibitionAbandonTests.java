@@ -146,7 +146,8 @@ public class ExhibitionAbandonTests extends BaseTest {
         MatchSimulator sim = new MatchSimulator(application, RandomSource.seeded(1888), new EcsMatchEngineAdapter());
         int goalsBefore = 0;
         for (long id = 4000; id < 4003; id++) {
-            Match full = fixture(world.club(0), world.club(1), id, null);
+            // ENG-SIGHT-b: the same lamps all match, so the same unlit patches until the failure
+            Match full = fixture(world.club(0), world.club(1), id, new ExhibitionPlan("wells-light", 14, 800));
             Match stopped = fixture(world.club(0), world.club(1), id, total(MINUTE));
             assertTrue(sim.simulateMatch(full));
             assertTrue(sim.simulateMatch(stopped));

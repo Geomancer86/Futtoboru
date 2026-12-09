@@ -74,7 +74,7 @@ class StartSeasonTests extends BaseTest {
         GameData data = withPack();
         assertEquals(List.of(), data.getReport().getErrors(), "the shipped packs are valid data");
         List<String> starts = data.startableSeasons();
-        assertEquals(List.of("1888-89", "1889-90", "1890-91", START_1892, "1893-94", "1898-99", "1905-06", "1919-20", "1925-26", "1893", "1891"), starts, "the packs' start seasons, in order");
+        assertEquals(List.of("1888-89", "1889-90", "1890-91", START_1892, "1893-94", "1898-99", "1905-06", "1919-20", "1925-26", "1965-66", "1893", "1891", "1965", "1890"), starts, "the packs' start seasons, in order");
         assertEquals("1888-89", data.startSeason(), "the default stays 1888-89");
         data.useStartSeason("1891-92"); // SCOT-PLAY-1: 1890-91 starts Scotland
         assertEquals("1888-89", data.startSeason(), "not a start season");
@@ -137,7 +137,8 @@ class StartSeasonTests extends BaseTest {
             if (s.getScriptType() == BasicScript.LEAGUE_CREATION_SCRIPT) {
                 sizes.add(((com.badlogic.gdx.utils.Array<?>) s.getScriptValues()
                         .get(ScriptsLoader.LEAGUE_FOUNDING_TEAMS)).size);
-                assertEquals(LocalDate.of(1892, 4, 17), s.getExecutionTime().toLocalDate());
+                // FIX-START-LEAGUES: the League (founded 1888) is older than 1892-93: there from the first day
+                assertEquals(LocalDate.of(1892, 4, 1), s.getExecutionTime().toLocalDate());
             }
         }
         assertEquals(List.of(16, 12), sizes);
@@ -182,7 +183,7 @@ class StartSeasonTests extends BaseTest {
     void aLeagueFoundedBeforeTheStartExistsFromTheStart() {
         DatabaseLoader.load(withPack(), RandomSource.seeded(SEED));
         application.prepareNewGame();
-        SaveGame game = career(START_1892, "small-heath");
+        SaveGame game = career(START_1892, "small-heath", "scotland"); // D80 DC-03c: an unticked country founds no league
         League scottish = Leagues.byDataId(game, "scottish-league");
         assertNotNull(scottish, "the Scottish League (30 April 1890) is there on 1 April 1892");
         assertEquals(11, scottish.getLeagueClubs().size(), "its founders, from their latest squads");
@@ -257,7 +258,7 @@ class StartSeasonTests extends BaseTest {
     }
 
     /** a new career in {@code seasonId} as secretary-manager of {@code clubDataId} */
-    private static SaveGame career(String seasonId, String clubDataId) {
+    private static SaveGame career(String seasonId, String clubDataId, String... alsoCountries) {
         NewCareerBuilder builder = new NewCareerBuilder(application);
         Season season = useSeason(builder, seasonId);
         assertNotNull(season, seasonId);
@@ -270,6 +271,9 @@ class StartSeasonTests extends BaseTest {
         owner.setCountry(england);
         List<Country> selected = new ArrayList<>();
         selected.add(england);
+        for (String c : alsoCountries) {
+            selected.add(db.getCountryByDataId(c));
+        }
         Club club = db.getClubByDataId(clubDataId);
         assertNotNull(club, clubDataId);
         return builder.start(new NewCareerChoices().season(season).manager(owner).countries(selected)

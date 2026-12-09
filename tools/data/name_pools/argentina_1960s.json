@@ -1,7 +1,8 @@
 {
-  "_comment": "ARG65-02: Rioplatense name pool for generated men of 1960s Argentina (Spanish given names; Spanish, Italian, Basque and central-European surnames typical of the era's immigrant mix). Invented combinations only, no real-person imitation. Read by tools/data/fill_arg65.py.",
+  "_comment": "ARG65-02: Rioplatense name pool for generated men of 1960s Argentina (Spanish given names; Spanish, Italian, Basque and central-European surnames typical of the era's immigrant mix). Invented combinations only, no real-person imitation. RG-1b: folded by tools/data/build_name_pools.py into gamedata/core/names/argentina.json (weight 1 each) for the birth decades below, the one pool the game and the fillers draw from.",
   "country": "argentina",
   "era": "1960s",
+  "birthDecades": [1930, 1940],
   "firstNames": [
     "Juan Carlos", "José Luis", "Carlos Alberto", "Luis Alberto", "Jorge Omar", "Roberto Oscar", "Héctor Hugo",
     "Raúl Alberto", "Oscar Alfredo", "Ricardo Daniel", "Eduardo Miguel", "Alberto Rubén", "Rubén Darío",

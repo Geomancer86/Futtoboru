@@ -44,5 +44,6 @@
       ],
       "notes": "R-566: Scottish League Division One 1918-19, final table (W D L GF GA as printed; played and points computed, the page prints neither). The 20/18-club grid in docs/data/scottish_results_1918-19.csv reproduces every row in code (18 clubs)."
     }
-  ]
+  ],
+  "historyOnly": true
 }

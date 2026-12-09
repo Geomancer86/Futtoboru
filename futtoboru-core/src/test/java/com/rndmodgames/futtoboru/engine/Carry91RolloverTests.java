@@ -110,9 +110,9 @@ class Carry91RolloverTests extends BaseTest {
                 start + ": 1890-91 opened on 6 September");
         assertEquals(LocalDate.of(1891, 9, 5), opening, start + ": the pack's 1891-92 opening, 5 September 1891");
 
-        assertEquals(12, EraRules.at(SeasonCalendar.forSeason(before).leagueOpening(), Leagues.FOOTBALL_LEAGUE)
+        assertEquals(12, EraRules.at(SeasonCalendar.forSeason(before).leagueOpening(), "football-league")
                 .getInt(ReElectionManager.TOP_DIVISION_CLUBS), start + ": a League of 12 in 1890-91");
-        assertEquals(14, EraRules.at(opening, Leagues.FOOTBALL_LEAGUE).getInt(ReElectionManager.TOP_DIVISION_CLUBS),
+        assertEquals(14, EraRules.at(opening, "football-league").getInt(ReElectionManager.TOP_DIVISION_CLUBS),
                 start + ": a League of 14 in 1891-92");
 
         assertEquals(100, ContractBand.shillings(leagueBand(db, after).getSeasonWageMax()),
@@ -173,7 +173,7 @@ class Carry91RolloverTests extends BaseTest {
                 .startingCountry(england).profession(db.getProfessionByDataId(Profession.SECRETARY))
                 .club(db.getClubByDataId("preston-north-end")).seed(1889L));
         // the League's script forms it a few days in: walk the career until it is there
-        for (int day = 0; day < 120 && Leagues.topOf(g, Leagues.ENGLAND_FL) == null; day++) {
+        for (int day = 0; day < 120 && Leagues.topOf(g, "england-fl") == null; day++) {
             for (com.rndmodgames.futtoboru.data.Message m : g.getAllMessages()) {
                 if (m != null && Boolean.TRUE.equals(m.getIsMandatory())) {
                     m.setIsRead(true);
@@ -189,7 +189,7 @@ class Carry91RolloverTests extends BaseTest {
     @Test
     void theSeptemberLevyChargesTheCarriedLeague() {
         SaveGame g = career1889();
-        League fl = Leagues.topOf(g, Leagues.ENGLAND_FL);
+        League fl = Leagues.topOf(g, "england-fl");
         assertNotNull(fl, "the Football League formed by " + g.getGameDate());
         Club mine = g.getCurrentClub();
         assertTrue(fl.getLeagueClubs().stream().anyMatch(c -> c.getId().equals(mine.getId())), "Preston is a member");

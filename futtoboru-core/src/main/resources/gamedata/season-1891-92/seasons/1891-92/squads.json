@@ -41,6 +41,14 @@
         "position": "half-back",
         "source": "https://en.wikipedia.org/wiki/John_Auld_(footballer)"
       },
+      "jimmy-hannah-1868": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/Jimmy_Hannah"
+      },
+      "john-winning-murray-1865": {
+        "position": "full-back",
+        "source": "https://en.wikipedia.org/wiki/John_Murray_(footballer,_born_1865)"
+      },
       "hughie-wilson-1869": {
         "position": "forward",
         "source": "https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season"
@@ -65,33 +73,25 @@
         "position": "forward",
         "source": "https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season"
       },
+      "john-oliver-1865": {
+        "position": "full-back",
+        "source": "https://en.wikipedia.org/wiki/John_Oliver_(footballer,_born_1867)"
+      },
       "tom-porteous-1865": {
         "position": "right-wing",
         "source": "placeholder"
       },
-      "jimmy-hannah-1868": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
-      "john-winning-murray-1865": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
       "will-gibson-1865": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "john-oliver-1865": {
-        "position": "full-back",
+        "position": "inside-right",
         "source": "placeholder"
       }
     },
     "ratings": {
       "ned-doig-1866": {
-        "R": 0.87,
+        "R": 0.568,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:ned-doig-1866:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:ned-doig-1866:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 26,
           "leagueGoals": 0,
@@ -99,10 +99,10 @@
         }
       },
       "donald-gow-1868": {
-        "R": 0.3777,
+        "R": 0.568,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:donald-gow-1868:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:donald-gow-1868:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 16,
           "leagueGoals": 0,
@@ -110,10 +110,10 @@
         }
       },
       "tom-porteous-1865": {
-        "R": 0.7163,
+        "R": 0.568,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:tom-porteous-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:tom-porteous-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 25,
           "leagueGoals": 0,
@@ -121,12 +121,12 @@
         }
       },
       "john-auld-1862": {
-        "R": 0.7811,
+        "R": 0.568,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:john-auld-1862:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:john-auld-1862:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 24,
           "leagueGoals": 4,
@@ -134,12 +134,12 @@
         }
       },
       "jimmy-hannah-1868": {
-        "R": 0.8274,
+        "R": 0.7395,
         "confidence": 0.8,
         "roles": [
           "prolific-scorer"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jimmy-hannah-1868:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:jimmy-hannah-1868:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 21,
           "leagueGoals": 16,
@@ -147,10 +147,10 @@
         }
       },
       "will-gibson-1865": {
-        "R": 0.5607,
+        "R": 0.568,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:will-gibson-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:will-gibson-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 20,
           "leagueGoals": 2,
@@ -158,10 +158,10 @@
         }
       },
       "hughie-wilson-1869": {
-        "R": 0.648,
+        "R": 0.6632,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:hughie-wilson-1869:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:hughie-wilson-1869:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 22,
           "leagueGoals": 8,
@@ -169,13 +169,13 @@
         }
       },
       "john-campbell-1869": {
-        "R": 0.9092,
+        "R": 0.7558,
         "confidence": 0.8,
         "roles": [
           "prolific-scorer",
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:john-campbell-1869:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:john-campbell-1869:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 24,
           "leagueGoals": 30,
@@ -183,12 +183,12 @@
         }
       },
       "jimmy-millar-1871": {
-        "R": 0.8602,
+        "R": 0.7258,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jimmy-millar-1871:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:jimmy-millar-1871:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 24,
           "leagueGoals": 16,
@@ -196,12 +196,12 @@
         }
       },
       "john-scott-1865": {
-        "R": 0.8112,
+        "R": 0.6877,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:john-scott-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:john-scott-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 24,
           "leagueGoals": 10,
@@ -209,10 +209,10 @@
         }
       },
       "james-logan-1865": {
-        "R": 0.5467,
+        "R": 0.5183,
         "confidence": 0.16,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:james-logan-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:james-logan-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 2,
           "leagueGoals": 0,
@@ -220,10 +220,10 @@
         }
       },
       "david-hannah-1867": {
-        "R": 0.5092,
+        "R": 0.6414,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:david-hannah-1867:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:david-hannah-1867:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 18,
           "leagueGoals": 5,
@@ -231,10 +231,10 @@
         }
       },
       "john-oliver-1865": {
-        "R": 0.4553,
+        "R": 0.2381,
         "confidence": 0.24,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:john-oliver-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:john-oliver-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 3,
           "leagueGoals": 0,
@@ -371,106 +371,106 @@
     },
     "ratings": {
       "david-jardine-1867": {
-        "R": 0.26,
+        "R": 0.5307,
         "confidence": 0.6,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): https://en.wikipedia.org/wiki/1891%E2%80%9392_Everton_F.C._season",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/1891%E2%80%9392_Everton_F.C._season",
         "evidence": {
           "leagueApps": 17
         }
       },
       "duncan-mclean-1868": {
-        "R": 0.44,
+        "R": 0.496,
         "confidence": 0.6,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): https://en.wikipedia.org/wiki/1891%E2%80%9392_Everton_F.C._season",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/1891%E2%80%9392_Everton_F.C._season",
         "evidence": {
           "leagueApps": 20
         }
       },
       "bob-howarth-1865": {
-        "R": 0.16,
+        "R": 0.4041,
         "confidence": 0.6,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): https://en.wikipedia.org/wiki/1891%E2%80%9392_Everton_F.C._season",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/1891%E2%80%9392_Everton_F.C._season",
         "evidence": {
           "leagueApps": 11
         }
       },
       "bob-kelso-1865": {
-        "R": 0.5067,
+        "R": 0.496,
         "confidence": 0.6,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): https://en.wikipedia.org/wiki/1891%E2%80%9392_Everton_F.C._season",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/1891%E2%80%9392_Everton_F.C._season",
         "evidence": {
           "leagueApps": 23
         }
       },
       "johnny-holt-1865": {
-        "R": 0.4067,
+        "R": 0.496,
         "confidence": 0.6,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): https://en.wikipedia.org/wiki/1891%E2%80%9392_Everton_F.C._season",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/1891%E2%80%9392_Everton_F.C._season",
         "evidence": {
           "leagueApps": 21
         }
       },
       "hope-robertson-1868": {
-        "R": 0.36,
+        "R": 0.556,
         "confidence": 0.6,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): https://en.wikipedia.org/wiki/1891%E2%80%9392_Everton_F.C._season",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/1891%E2%80%9392_Everton_F.C._season",
         "evidence": {
           "leagueApps": 20
         }
       },
       "alex-latta-1867": {
-        "R": 0.7203,
+        "R": 0.592,
         "confidence": 0.6,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): https://en.wikipedia.org/wiki/1891%E2%80%9392_Everton_F.C._season",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/1891%E2%80%9392_Everton_F.C._season",
         "evidence": {
           "leagueApps": 25
         }
       },
       "tom-wylie-1865": {
-        "R": 0.21,
+        "R": 0.5096,
         "confidence": 0.6,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): https://en.wikipedia.org/wiki/1891%E2%80%9392_Everton_F.C._season",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/1891%E2%80%9392_Everton_F.C._season",
         "evidence": {
           "leagueApps": 16
         }
       },
       "alan-maxwell-1865": {
-        "R": 0.21,
+        "R": 0.5096,
         "confidence": 0.6,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): https://en.wikipedia.org/wiki/1891%E2%80%9392_Everton_F.C._season",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/1891%E2%80%9392_Everton_F.C._season",
         "evidence": {
           "leagueApps": 16
         }
       },
       "edgar-chadwick-1869": {
-        "R": 0.7203,
+        "R": 0.592,
         "confidence": 0.6,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): https://en.wikipedia.org/wiki/1891%E2%80%9392_Everton_F.C._season",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/1891%E2%80%9392_Everton_F.C._season",
         "evidence": {
           "leagueApps": 25
         }
       },
       "alf-milward-1865": {
-        "R": 0.7876,
+        "R": 0.592,
         "confidence": 0.6,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): https://en.wikipedia.org/wiki/1891%E2%80%9392_Everton_F.C._season",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/1891%E2%80%9392_Everton_F.C._season",
         "evidence": {
           "leagueApps": 26
         }
@@ -582,10 +582,10 @@
     },
     "ratings": {
       "jack-hillman-1871": {
-        "R": 0.5589,
+        "R": 0.568,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jack-hillman-1871:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:jack-hillman-1871:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 26,
           "leagueGoals": 0,
@@ -593,12 +593,12 @@
         }
       },
       "billy-bowes-1865": {
-        "R": 0.5226,
+        "R": 0.5923,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:billy-bowes-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:billy-bowes-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 24,
           "leagueGoals": 6,
@@ -606,10 +606,10 @@
         }
       },
       "jock-espie-1868": {
-        "R": 0.3103,
+        "R": 0.3506,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jock-espie-1868:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:jock-espie-1868:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 10,
           "leagueGoals": 2,
@@ -617,10 +617,10 @@
         }
       },
       "hugh-galbraith-1866": {
-        "R": 0.3758,
+        "R": 0.3334,
         "confidence": 0.4,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:hugh-galbraith-1866:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:hugh-galbraith-1866:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 5,
           "leagueGoals": 2,
@@ -628,10 +628,10 @@
         }
       },
       "william-graham-1865": {
-        "R": 0.294,
+        "R": 0.5355,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:william-graham-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:william-graham-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 17,
           "leagueGoals": 2,
@@ -639,10 +639,10 @@
         }
       },
       "jimmy-hill-1865": {
-        "R": 0.4083,
+        "R": 0.5841,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jimmy-hill-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:jimmy-hill-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 21,
           "leagueGoals": 5,
@@ -650,10 +650,10 @@
         }
       },
       "robert-haresnape-1866": {
-        "R": 0.3482,
+        "R": 0.3977,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:robert-haresnape-1866:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:robert-haresnape-1866:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 1,
@@ -661,10 +661,10 @@
         }
       },
       "william-jeffrey-1865": {
-        "R": 0.2514,
+        "R": 0.3089,
         "confidence": 0.56,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:william-jeffrey-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:william-jeffrey-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 7,
           "leagueGoals": 0,
@@ -672,10 +672,10 @@
         }
       },
       "jack-keenan-1865": {
-        "R": 0.2404,
+        "R": 0.3609,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jack-keenan-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:jack-keenan-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 9,
           "leagueGoals": 0,
@@ -683,10 +683,10 @@
         }
       },
       "sandy-lang-1865": {
-        "R": 0.8136,
+        "R": 0.5897,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:sandy-lang-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:sandy-lang-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 26,
           "leagueGoals": 2,
@@ -694,10 +694,10 @@
         }
       },
       "james-matthew-1865": {
-        "R": 0.5959,
+        "R": 0.5297,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:james-matthew-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:james-matthew-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 15,
           "leagueGoals": 1,
@@ -705,12 +705,12 @@
         }
       },
       "bill-mcfettridge-1865": {
-        "R": 0.4626,
+        "R": 0.5916,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:bill-mcfettridge-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:bill-mcfettridge-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 25,
           "leagueGoals": 0,
@@ -718,12 +718,12 @@
         }
       },
       "alexander-mclardie-1865": {
-        "R": 0.7021,
+        "R": 0.6522,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:alexander-mclardie-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:alexander-mclardie-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 24,
           "leagueGoals": 10,
@@ -731,13 +731,12 @@
         }
       },
       "tom-nicol-1870": {
-        "R": 0.8328,
+        "R": 0.6985,
         "confidence": 0.8,
         "roles": [
-          "prolific-scorer",
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:tom-nicol-1870:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:tom-nicol-1870:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 25,
           "leagueGoals": 17,
@@ -745,10 +744,10 @@
         }
       },
       "walter-place-1865": {
-        "R": 0.2745,
+        "R": 0.3161,
         "confidence": 0.64,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:walter-place-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:walter-place-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 8,
           "leagueGoals": 1,
@@ -756,10 +755,10 @@
         }
       },
       "daniel-spiers-1865": {
-        "R": 0.2427,
+        "R": 0.3083,
         "confidence": 0.48,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:daniel-spiers-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:daniel-spiers-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 6,
           "leagueGoals": 0,
@@ -767,10 +766,10 @@
         }
       },
       "alec-stewart-1865": {
-        "R": 0.245,
+        "R": 0.4951,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:alec-stewart-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:alec-stewart-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 18,
           "leagueGoals": 0,
@@ -778,10 +777,10 @@
         }
       },
       "john-walker-1865": {
-        "R": 0.4751,
+        "R": 0.5897,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:john-walker-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:john-walker-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 19,
           "leagueGoals": 0,
@@ -929,10 +928,10 @@
     },
     "ratings": {
       "ike-brookes-1865": {
-        "R": 0.3118,
+        "R": 0.2465,
         "confidence": 0.16,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:ike-brookes-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:ike-brookes-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 2,
           "leagueGoals": 0,
@@ -940,10 +939,10 @@
         }
       },
       "bill-rowley-1863": {
-        "R": 0.6922,
+        "R": 0.568,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:bill-rowley-1863:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:bill-rowley-1863:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 24,
           "leagueGoals": 0,
@@ -951,10 +950,10 @@
         }
       },
       "george-bateman-1865": {
-        "R": 0.2408,
+        "R": 0.2383,
         "confidence": 0.4,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:george-bateman-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:george-bateman-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 5,
           "leagueGoals": 0,
@@ -962,10 +961,10 @@
         }
       },
       "tommy-clare-1865": {
-        "R": 0.6546,
+        "R": 0.568,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:tommy-clare-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:tommy-clare-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 22,
           "leagueGoals": 0,
@@ -973,10 +972,10 @@
         }
       },
       "jesse-stanley-1865": {
-        "R": 0.266,
+        "R": 0.2381,
         "confidence": 0.24,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jesse-stanley-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:jesse-stanley-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 3,
           "leagueGoals": 0,
@@ -984,10 +983,10 @@
         }
       },
       "alf-underwood-1869": {
-        "R": 0.6546,
+        "R": 0.568,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:alf-underwood-1869:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:alf-underwood-1869:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 22,
           "leagueGoals": 0,
@@ -995,12 +994,12 @@
         }
       },
       "davy-brodie-1863": {
-        "R": 0.7006,
+        "R": 0.5986,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:davy-brodie-1863:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:davy-brodie-1863:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 24,
           "leagueGoals": 1,
@@ -1008,12 +1007,12 @@
         }
       },
       "davy-christie-1867": {
-        "R": 0.6561,
+        "R": 0.5986,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:davy-christie-1867:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:davy-christie-1867:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 26,
           "leagueGoals": 0,
@@ -1021,10 +1020,10 @@
         }
       },
       "hughie-clifford-1873": {
-        "R": 0.3894,
+        "R": 0.4523,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:hughie-clifford-1873:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:hughie-clifford-1873:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 13,
           "leagueGoals": 1,
@@ -1032,10 +1031,10 @@
         }
       },
       "billy-draycott-1865": {
-        "R": 0.3626,
+        "R": 0.4011,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:billy-draycott-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:billy-draycott-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 0,
@@ -1043,10 +1042,10 @@
         }
       },
       "jack-proctor-1865": {
-        "R": 0.3006,
+        "R": 0.4664,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jack-proctor-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:jack-proctor-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 12,
           "leagueGoals": 0,
@@ -1054,10 +1053,10 @@
         }
       },
       "bobby-smith-1865": {
-        "R": 0.3626,
+        "R": 0.4011,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:bobby-smith-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:bobby-smith-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 0,
@@ -1065,10 +1064,10 @@
         }
       },
       "tommy-arthern-1865": {
-        "R": 0.3604,
+        "R": 0.4378,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:tommy-arthern-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:tommy-arthern-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 0,
@@ -1076,10 +1075,10 @@
         }
       },
       "lewis-ballham-1864": {
-        "R": 0.4618,
+        "R": 0.6149,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:lewis-ballham-1864:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:lewis-ballham-1864:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 18,
           "leagueGoals": 5,
@@ -1087,10 +1086,10 @@
         }
       },
       "john-cameron-1865": {
-        "R": 0.5502,
+        "R": 0.3883,
         "confidence": 0.72,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:john-cameron-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:john-cameron-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 9,
           "leagueGoals": 4,
@@ -1098,12 +1097,12 @@
         }
       },
       "billy-dunn-1865": {
-        "R": 0.4047,
+        "R": 0.5658,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:billy-dunn-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:billy-dunn-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 23,
           "leagueGoals": 4,
@@ -1111,10 +1110,10 @@
         }
       },
       "ted-evans-1865": {
-        "R": 0.4863,
+        "R": 0.6079,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:ted-evans-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:ted-evans-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 15,
           "leagueGoals": 5,
@@ -1122,10 +1121,10 @@
         }
       },
       "billy-forrester-1865": {
-        "R": 0.3604,
+        "R": 0.4378,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:billy-forrester-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:billy-forrester-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 0,
@@ -1133,10 +1132,10 @@
         }
       },
       "billy-fraser-1865": {
-        "R": 0.3387,
+        "R": 0.3803,
         "confidence": 0.24,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:billy-fraser-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:billy-fraser-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 3,
           "leagueGoals": 0,
@@ -1144,10 +1143,10 @@
         }
       },
       "willie-naughton-1870": {
-        "R": 0.3394,
+        "R": 0.5399,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:willie-naughton-1870:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:willie-naughton-1870:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 16,
           "leagueGoals": 3,
@@ -1155,10 +1154,10 @@
         }
       },
       "joe-schofield-1865": {
-        "R": 0.7312,
+        "R": 0.6911,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:joe-schofield-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:joe-schofield-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 16,
           "leagueGoals": 9,
@@ -1166,10 +1165,10 @@
         }
       },
       "john-tunnicliffe-1865": {
-        "R": 0.3387,
+        "R": 0.3803,
         "confidence": 0.24,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:john-tunnicliffe-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:john-tunnicliffe-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 3,
           "leagueGoals": 0,
@@ -1177,12 +1176,12 @@
         }
       },
       "wilmot-turner-1865": {
-        "R": 0.5843,
+        "R": 0.5876,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:wilmot-turner-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:wilmot-turner-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 26,
           "leagueGoals": 6,
@@ -1228,6 +1227,10 @@
         "position": "forward",
         "source": "https://en.wikipedia.org/wiki/Jack_Devey"
       },
+      "charlie-athersmith-1865": {
+        "position": "right-wing",
+        "source": "https://en.wikipedia.org/wiki/Charlie_Athersmith"
+      },
       "percy-hislop-1865": {
         "position": "forward",
         "source": "https://en.wikipedia.org/wiki/Percy_Hislop"
@@ -1248,11 +1251,11 @@
         "position": "half-back",
         "source": "https://en.wikipedia.org/wiki/Harry_Devey"
       },
-      "billy-dickson-1866": {
-        "position": "right-wing",
-        "source": "placeholder"
+      "john-baird-1865": {
+        "position": "full-back",
+        "source": "https://www.wikidata.org/wiki/Q16031155"
       },
-      "charlie-athersmith-1865": {
+      "billy-dickson-1866": {
         "position": "inside-right",
         "source": "placeholder"
       },
@@ -1260,27 +1263,23 @@
         "position": "half-back",
         "source": "placeholder"
       },
-      "john-baird-1865": {
+      "lewis-campbell-1864": {
         "position": "centre-forward",
         "source": "placeholder"
       },
-      "lewis-campbell-1864": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
       "w-harper-1872": {
-        "position": "half-back",
+        "position": "inside-left",
         "source": "placeholder"
       }
     },
     "ratings": {
       "dennis-hodgetts-1863": {
-        "R": 0.7394,
+        "R": 0.6034,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): https://en.wikipedia.org/wiki/Dennis_Hodgetts",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/Dennis_Hodgetts",
         "evidence": {
           "leagueApps": 24,
           "leagueGoals": 9,
@@ -1288,12 +1287,12 @@
         }
       },
       "billy-dickson-1866": {
-        "R": 0.8256,
+        "R": 0.568,
         "confidence": 0.8,
         "roles": [
           "prolific-scorer"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): https://en.wikipedia.org/wiki/William_Dickson_(footballer,_born_1866)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/William_Dickson_(footballer,_born_1866)",
         "evidence": {
           "leagueApps": 20,
           "leagueGoals": 15,
@@ -1301,10 +1300,10 @@
         }
       },
       "jimmy-warner-1865": {
-        "R": 0.3367,
+        "R": 0.4674,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): https://en.wikipedia.org/wiki/Jimmy_Warner",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/Jimmy_Warner",
         "evidence": {
           "leagueApps": 11,
           "leagueGoals": 0,
@@ -1312,10 +1311,10 @@
         }
       },
       "gershom-cox-1863": {
-        "R": 0.5623,
+        "R": 0.568,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): https://en.wikipedia.org/wiki/Gershom_Cox",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/Gershom_Cox",
         "evidence": {
           "leagueApps": 17,
           "leagueGoals": 0,
@@ -1323,10 +1322,10 @@
         }
       },
       "harry-devey-1864": {
-        "R": 0.5144,
+        "R": 0.4217,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): https://en.wikipedia.org/wiki/Harry_Devey",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/Harry_Devey",
         "evidence": {
           "leagueApps": 10,
           "leagueGoals": 1,
@@ -1404,6 +1403,10 @@
         "position": "full-back",
         "source": "https://en.wikipedia.org/wiki/Mark_Nicholson_(footballer)"
       },
+      "robert-crone-1870": {
+        "position": "full-back",
+        "source": "https://en.wikipedia.org/wiki/Bob_Crone"
+      },
       "tom-pearson-1866": {
         "position": "right-wing",
         "source": "placeholder"
@@ -1427,18 +1430,14 @@
       "tom-mcculloch-1865": {
         "position": "half-back",
         "source": "placeholder"
-      },
-      "robert-crone-1870": {
-        "position": "left-wing",
-        "source": "placeholder"
       }
     },
     "ratings": {
       "bob-roberts-1859": {
-        "R": 0.538,
+        "R": 0.5392,
         "confidence": 0.72,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): https://en.wikipedia.org/wiki/Bob_Roberts_(footballer,_born_1859)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/Bob_Roberts_(footballer,_born_1859)",
         "evidence": {
           "leagueApps": 9,
           "leagueGoals": 0,
@@ -1480,9 +1479,17 @@
         "position": "full-back",
         "source": "https://en.wikipedia.org/wiki/Thomas_McKeown_(footballer)"
       },
+      "tom-brandon-1867": {
+        "position": "full-back",
+        "source": "https://en.wikipedia.org/wiki/Tom_Brandon_(footballer,_born_1867)"
+      },
       "jimmy-forrest-1864": {
         "position": "half-back",
         "source": "https://en.wikipedia.org/wiki/Jimmy_Forrest_(footballer)"
+      },
+      "albert-smith-1869": {
+        "position": "half-back",
+        "source": "https://www.wikidata.org/wiki/Q4711233"
       },
       "john-barton-1866": {
         "position": "full-back",
@@ -1500,48 +1507,40 @@
         "position": "forward",
         "source": "https://en.wikipedia.org/wiki/Nat_Walton"
       },
+      "william-townley-1866": {
+        "position": "half-back",
+        "source": "https://www.wikidata.org/wiki/Q1364003"
+      },
       "willie-almond-1868": {
         "position": "half-back",
         "source": "https://en.wikipedia.org/wiki/Willie_Almond"
+      },
+      "coombe-hall-1871": {
+        "position": "forward",
+        "source": "https://www.wikidata.org/wiki/Q16029325"
       },
       "john-forbes-1862": {
         "position": "right-wing",
         "source": "placeholder"
       },
-      "tom-brandon-1867": {
+      "geordie-dewar-1867": {
         "position": "inside-right",
         "source": "placeholder"
       },
-      "geordie-dewar-1867": {
+      "joe-lofthouse-1864": {
         "position": "centre-forward",
         "source": "placeholder"
       },
-      "joe-lofthouse-1864": {
+      "jimmy-douglas-1859": {
         "position": "inside-left",
         "source": "placeholder"
       },
-      "albert-smith-1869": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "jimmy-douglas-1859": {
+      "henry-chippendale-1870": {
         "position": "left-wing",
         "source": "placeholder"
       },
-      "william-townley-1866": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "henry-chippendale-1870": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "coombe-hall-1871": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
       "rowland-pennington-1870": {
-        "position": "right-wing",
+        "position": "goalkeeper",
         "source": "placeholder"
       }
     }
@@ -1569,9 +1568,45 @@
     ],
     "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/662/1891/Bolton_Wanderers.html (only the players that page lists). R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Alexander Barbour; David McFetteridge; Handel Bentley; Harry Gardiner; James McNee; Jim Cassidy; Jimmy Munro; John Somerville. Sources: https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players ; https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players_(25%E2%80%9399_appearances) Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03, full statements; rule: first year to the year before the end year, as R-282): Alex Paton 1890-99; James Brogan 1884-92; Peter Bullough 1888-92. Year spans only, unverified.",
     "positions": {
+      "di-jones-1867": {
+        "position": "full-back",
+        "source": "https://en.wikipedia.org/wiki/1894_FA_Cup_final"
+      },
+      "jimmy-turner-1865-2": {
+        "position": "half-back",
+        "source": "https://en.wikipedia.org/wiki/Jimmy_Turner_(English_footballer)"
+      },
+      "kenny-davenport-1862": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/Kenny_Davenport"
+      },
+      "alexander-barbour-1862": {
+        "position": "forward",
+        "source": "https://www.wikidata.org/wiki/Q4718306"
+      },
+      "harry-gardiner-1865": {
+        "position": "half-back",
+        "source": "https://en.wikipedia.org/wiki/1894_FA_Cup_final"
+      },
+      "jimmy-munro-1870": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/Jimmy_Munro_(footballer,_born_1870)"
+      },
       "handel-bentley-1865": {
         "position": "forward",
         "source": "https://en.wikipedia.org/wiki/Handel_Bentley"
+      },
+      "john-somerville-1865": {
+        "position": "full-back",
+        "source": "https://en.wikipedia.org/wiki/1894_FA_Cup_final"
+      },
+      "jim-cassidy-1865": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/1894_FA_Cup_final"
+      },
+      "alex-paton-1865": {
+        "position": "half-back",
+        "source": "https://en.wikipedia.org/wiki/1894_FA_Cup_final"
       },
       "james-brogan-1864": {
         "position": "forward",
@@ -1585,52 +1620,16 @@
         "position": "goalkeeper",
         "source": "placeholder"
       },
-      "di-jones-1867": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "jimmy-turner-1865-2": {
+      "bob-roberts-1864": {
         "position": "right-wing",
         "source": "placeholder"
       },
-      "bob-roberts-1864": {
+      "james-mcnee-1865": {
         "position": "inside-right",
         "source": "placeholder"
       },
-      "kenny-davenport-1862": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "alexander-barbour-1862": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "james-mcnee-1865": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "harry-gardiner-1865": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
-      "jimmy-munro-1870": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
       "david-mcfetteridge-1865": {
-        "position": "left-wing",
-        "source": "placeholder"
-      },
-      "john-somerville-1865": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "jim-cassidy-1865": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "alex-paton-1865": {
-        "position": "half-back",
+        "position": "centre-forward",
         "source": "placeholder"
       }
     }
@@ -1677,6 +1676,10 @@
       }
     ],
     "positions": {
+      "william-rose-1861": {
+        "position": "goalkeeper",
+        "source": "https://en.wikipedia.org/wiki/1893_FA_Cup_final"
+      },
       "dickie-baugh-1864": {
         "position": "full-back",
         "source": "https://en.wikipedia.org/wiki/Dickie_Baugh"
@@ -1684,6 +1687,10 @@
       "charlie-mason-1863": {
         "position": "full-back",
         "source": "https://en.wikipedia.org/wiki/Charlie_Mason_(footballer,_born_1863)"
+      },
+      "george-kinsey-1866": {
+        "position": "half-back",
+        "source": "https://en.wikipedia.org/wiki/George_Kinsey"
       },
       "harry-allen-1866": {
         "position": "half-back",
@@ -1701,6 +1708,10 @@
         "position": "half-back",
         "source": "https://en.wikipedia.org/wiki/Albert_Fletcher_(footballer,_born_1867)"
       },
+      "robert-topham-1867": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/1893_FA_Cup_final"
+      },
       "harry-wood-1868": {
         "position": "forward",
         "source": "https://en.wikipedia.org/wiki/Harry_Wood_(footballer,_born_1868)"
@@ -1708,6 +1719,14 @@
       "david-wykes-1867": {
         "position": "forward",
         "source": "https://en.wikipedia.org/wiki/David_Wykes"
+      },
+      "charles-booth-1865": {
+        "position": "forward",
+        "source": "https://www.wikidata.org/wiki/Q5075679"
+      },
+      "george-swift-1870": {
+        "position": "full-back",
+        "source": "https://en.wikipedia.org/wiki/George_Swift_(footballer)"
       },
       "billy-heath-1865-2": {
         "position": "forward",
@@ -1717,40 +1736,20 @@
         "position": "forward",
         "source": "https://en.wikipedia.org/wiki/Charles_Baker_(footballer)"
       },
-      "william-rose-1861": {
-        "position": "goalkeeper",
-        "source": "placeholder"
+      "will-devey-1866": {
+        "position": "forward",
+        "source": "https://www.wikidata.org/wiki/Q8002785"
       },
-      "george-kinsey-1866": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
-      "robert-topham-1867": {
-        "position": "inside-right",
-        "source": "placeholder"
+      "tommy-dunn-1865": {
+        "position": "full-back",
+        "source": "https://www.wikidata.org/wiki/Q2440972"
       },
       "jack-bowdler-1869": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "charles-booth-1865": {
-        "position": "inside-left",
+        "position": "right-wing",
         "source": "placeholder"
       },
       "jim-burleigh-1869": {
-        "position": "left-wing",
-        "source": "placeholder"
-      },
-      "george-swift-1870": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "will-devey-1866": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "tommy-dunn-1865": {
-        "position": "right-wing",
+        "position": "inside-right",
         "source": "placeholder"
       }
     }
@@ -1794,9 +1793,21 @@
         "position": "forward",
         "source": "https://en.wikipedia.org/wiki/Tom_McInnes_(footballer,_born_1869)"
       },
+      "jimmy-oswald-1868": {
+        "position": "forward",
+        "source": "https://www.wikidata.org/wiki/Q6201008"
+      },
       "harry-daft-1866": {
         "position": "forward",
         "source": "https://en.wikipedia.org/wiki/Harry_Daft"
+      },
+      "harry-walkerdine-1870": {
+        "position": "forward",
+        "source": "https://www.wikidata.org/wiki/Q10552265"
+      },
+      "andrew-mcgregor-1865": {
+        "position": "half-back",
+        "source": "https://www.wikidata.org/wiki/Q4757953"
       },
       "archie-osborne-1869": {
         "position": "half-back",
@@ -1814,32 +1825,20 @@
         "position": "inside-right",
         "source": "placeholder"
       },
-      "jimmy-oswald-1868": {
+      "billy-gunn-1858": {
         "position": "centre-forward",
         "source": "placeholder"
       },
-      "billy-gunn-1858": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
       "james-abrahams-1868": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
-      "harry-walkerdine-1870": {
-        "position": "left-wing",
+        "position": "full-back",
         "source": "placeholder"
       },
       "jack-hendry-1865": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "andrew-mcgregor-1865": {
-        "position": "full-back",
+        "position": "inside-left",
         "source": "placeholder"
       },
       "charlie-bramley-1865": {
-        "position": "half-back",
+        "position": "left-wing",
         "source": "placeholder"
       }
     }
@@ -1855,6 +1854,10 @@
     ],
     "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/681/1891/Crewe_Alexandra.html (only the players that page lists). R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): Harry Stafford (1890-1896). Items: https://www.wikidata.org/wiki/Q2347898",
     "positions": {
+      "john-pearson-1868": {
+        "position": "forward",
+        "source": "https://www.wikidata.org/wiki/Q255431"
+      },
       "edwin-williams-1868": {
         "position": "goalkeeper",
         "source": "placeholder"
@@ -1863,12 +1866,8 @@
         "position": "full-back",
         "source": "placeholder"
       },
-      "john-pearson-1868": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
       "harry-stafford-1869": {
-        "position": "right-wing",
+        "position": "half-back",
         "source": "placeholder"
       }
     }
@@ -1883,16 +1882,16 @@
     ],
     "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/712/1891/Grimsby_Town.html (only the players that page lists). R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): John Ackroyd (1891-1894). Items: https://www.wikidata.org/wiki/Q6218109",
     "positions": {
+      "john-ackroyd-1868": {
+        "position": "forward",
+        "source": "https://www.wikidata.org/wiki/Q6218109"
+      },
       "allan-elleman-1866": {
         "position": "goalkeeper",
         "source": "placeholder"
       },
       "jimmy-lundie-1861": {
         "position": "full-back",
-        "source": "placeholder"
-      },
-      "john-ackroyd-1868": {
-        "position": "half-back",
         "source": "placeholder"
       }
     }
@@ -1929,6 +1928,22 @@
         "position": "full-back",
         "source": "https://en.wikipedia.org/wiki/Bob_Holmes_(footballer)"
       },
+      "jack-gordon-1861": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/Jack_Gordon_(footballer,_born_1863)"
+      },
+      "jimmy-ross-1866": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/Jimmy_Ross_(footballer,_born_1866)"
+      },
+      "thomas-towie-1865": {
+        "position": "forward",
+        "source": "https://www.wikidata.org/wiki/Q16198137"
+      },
+      "hugh-gallacher-1865": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/Hugh_Gallacher_(footballer,_born_1870)"
+      },
       "james-trainer-1863": {
         "position": "goalkeeper",
         "source": "placeholder"
@@ -1949,32 +1964,16 @@
         "position": "half-back",
         "source": "placeholder"
       },
-      "jack-gordon-1861": {
+      "moses-sanders-1873": {
         "position": "centre-forward",
         "source": "placeholder"
       },
-      "moses-sanders-1873": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "jimmy-ross-1866": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
       "george-drummond-1865": {
-        "position": "half-back",
+        "position": "full-back",
         "source": "placeholder"
       },
       "fred-dewhurst-1863": {
-        "position": "left-wing",
-        "source": "placeholder"
-      },
-      "thomas-towie-1865": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "hugh-gallacher-1865": {
-        "position": "full-back",
+        "position": "inside-left",
         "source": "placeholder"
       }
     }
@@ -2002,6 +2001,22 @@
     ],
     "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/683/1891/Derby_County.html (only the players that page lists). R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Jimmy Methven; Johnny McMillan; Walter Roulstone. Sources: https://en.wikipedia.org/wiki/List_of_Derby_County_F.C._players RS-91, unverified: Wikipedia 'List of Derby County F.C. players' gives Derby 1891-1901; the person record says only sporadic first-team games until 1898-99, so he is a squad man, not a regular. Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03, full statements; rule: first year to the year before the end year, as R-282): Charles Bunyan Sr. 1889-92; Ernest Hickinbottom 1888-93; Arthur Latham 1888-92; Jimmy McLachlan 1890-93; Arthur Hardy 1891-93 (Q4798973); George Ekins 1891-93 (Q5538929). Year spans only, unverified; Wikipedia gives Hardy and Ekins Derby 1891-1893. RS-SQ90: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03; first year to the year before the end year) with Wikipedia article: Samuel Mills (1891-1892). Year span only, unverified. Sources: https://en.wikipedia.org/wiki/Samuel_Mills_(footballer).",
     "positions": {
+      "jack-robinson-1870": {
+        "position": "goalkeeper",
+        "source": "https://en.wikipedia.org/wiki/Jack_Robinson_(footballer,_born_1870)"
+      },
+      "john-cox-1870": {
+        "position": "half-back",
+        "source": "https://en.wikipedia.org/wiki/John_Cox_(footballer)"
+      },
+      "walter-roulstone-1864": {
+        "position": "half-back",
+        "source": "https://en.wikipedia.org/wiki/Walter_Roulstone"
+      },
+      "johnny-mcmillan-1871": {
+        "position": "inside-left",
+        "source": "https://en.wikipedia.org/wiki/Johnny_McMillan"
+      },
       "jimmy-methven-1868": {
         "position": "full-back",
         "source": "https://en.wikipedia.org/wiki/Jimmy_Methven"
@@ -2026,40 +2041,24 @@
         "position": "forward",
         "source": "https://en.wikipedia.org/wiki/George_Ekins"
       },
-      "jack-robinson-1870": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "john-cox-1870": {
+      "archie-goodall-1865": {
         "position": "right-wing",
         "source": "placeholder"
       },
-      "archie-goodall-1865": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
       "john-goodall-1863": {
-        "position": "half-back",
+        "position": "inside-right",
         "source": "placeholder"
       },
       "steve-bloomer-1874": {
         "position": "centre-forward",
         "source": "placeholder"
       },
-      "walter-roulstone-1864": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
-      "johnny-mcmillan-1871": {
+      "ernest-hickinbottom-1864": {
         "position": "half-back",
         "source": "placeholder"
       },
-      "ernest-hickinbottom-1864": {
-        "position": "left-wing",
-        "source": "placeholder"
-      },
       "jimmy-mclachlan-1865": {
-        "position": "goalkeeper",
+        "position": "left-wing",
         "source": "placeholder"
       },
       "samuel-mills-1871": {
@@ -2069,10 +2068,10 @@
     },
     "ratings": {
       "jack-robinson-1870": {
-        "R": 0.5589,
+        "R": 0.568,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): https://en.wikipedia.org/wiki/Jack_Robinson_(footballer,_born_1870)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/Jack_Robinson_(footballer,_born_1870)",
         "evidence": {
           "leagueApps": 25,
           "leagueGoals": 0,
@@ -2080,10 +2079,10 @@
         }
       },
       "john-goodall-1863": {
-        "R": 0.5717,
+        "R": 0.532,
         "confidence": 0.7,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): https://en.wikipedia.org/wiki/John_Goodall",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/John_Goodall",
         "evidence": {
           "leagueApps": 22,
           "leagueGoals": 15
@@ -2126,6 +2125,18 @@
         "position": "goalkeeper",
         "source": "https://en.wikipedia.org/wiki/John_Lindsay_(footballer,_born_1862)"
       },
+      "john-mcvicker-1868": {
+        "position": "full-back",
+        "source": "https://www.wikidata.org/wiki/Q16066707"
+      },
+      "jimmy-whitehead-1870": {
+        "position": "inside-right",
+        "source": "https://en.wikipedia.org/wiki/Jimmy_Whitehead"
+      },
+      "john-b-kirkham-1869": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/John_B._Kirkham"
+      },
       "pat-gallocher-1865": {
         "position": "forward",
         "source": "https://en.wikipedia.org/wiki/Pat_Gallocher"
@@ -2133,6 +2144,10 @@
       "tom-pendergast-1870": {
         "position": "forward",
         "source": "https://en.wikipedia.org/wiki/Tom_Pendergast_(footballer)"
+      },
+      "arthur-elliott-1865": {
+        "position": "forward",
+        "source": "https://www.wikidata.org/wiki/Q16066728"
       },
       "joe-clegg-1869": {
         "position": "half-back",
@@ -2146,40 +2161,24 @@
         "position": "half-back",
         "source": "https://en.wikipedia.org/wiki/William_Shuttleworth_(footballer)"
       },
-      "john-mcvicker-1868": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
       "george-haworth-1863": {
         "position": "right-wing",
         "source": "placeholder"
       },
-      "jimmy-whitehead-1870": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
-      "john-b-kirkham-1869": {
+      "john-mclellan-1863": {
         "position": "centre-forward",
         "source": "placeholder"
       },
-      "john-mclellan-1863": {
+      "john-stevenson-1862": {
         "position": "full-back",
         "source": "placeholder"
       },
-      "john-stevenson-1862": {
+      "james-tattersall-1864": {
         "position": "inside-left",
         "source": "placeholder"
       },
-      "james-tattersall-1864": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "arthur-elliott-1865": {
-        "position": "left-wing",
-        "source": "placeholder"
-      },
       "joe-barr-1868": {
-        "position": "goalkeeper",
+        "position": "half-back",
         "source": "placeholder"
       }
     }
@@ -2214,6 +2213,14 @@
       }
     ],
     "positions": {
+      "john-mcpherson-1863": {
+        "position": "half-back",
+        "source": "https://en.wikipedia.org/wiki/John_McPherson_(footballer,_born_1867)"
+      },
+      "alex-higgins-1863": {
+        "position": "forward",
+        "source": "https://www.wikidata.org/wiki/Q4717180"
+      },
       "archie-ritchie-1872": {
         "position": "goalkeeper",
         "source": "placeholder"
@@ -2222,24 +2229,16 @@
         "position": "full-back",
         "source": "placeholder"
       },
-      "john-mcpherson-1863": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "alex-higgins-1863": {
+      "tinsley-lindley-1865": {
         "position": "right-wing",
         "source": "placeholder"
       },
-      "tinsley-lindley-1865": {
+      "frank-burton-1865": {
         "position": "inside-right",
         "source": "placeholder"
       },
-      "frank-burton-1865": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
       "david-russel-1863": {
-        "position": "centre-forward",
+        "position": "half-back",
         "source": "placeholder"
       }
     }
@@ -2387,6 +2386,14 @@
     ],
     "notes": "Champions 1891-92 (37 points). Source: https://en.wikipedia.org/wiki/1891%E2%80%9392_Dumbarton_F.C._season. The fetch cut the table after John Taylor/Willie Thomson; surname-only entries (Richmond, Black, Buchan, Hodge, W. Bell) and Richard Hunter, John Gillan were not staged. R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1891-92; not a full squad. Sources: https://londonhearts.com/scores/games/189108291.html, https://londonhearts.com/scores/games/189201021.html R-443: Duncan Stewart: Dumbarton 1887-1892 (Wikipedia infobox; year span) - https://en.wikipedia.org/wiki/Duncan_Stewart_(footballer,_born_1860). Year-level club span on the man's own article, not an appearance record.",
     "positions": {
+      "jack-bell-1868": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/Jack_Bell_(footballer,_born_1869)"
+      },
+      "john-miller-1870": {
+        "position": "forward",
+        "source": "https://www.wikidata.org/wiki/Q3413117"
+      },
       "john-barr-1865": {
         "position": "goalkeeper",
         "source": "placeholder"
@@ -2423,40 +2430,32 @@
         "position": "inside-left",
         "source": "placeholder"
       },
-      "jack-bell-1868": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
       "james-mcnaught-1870": {
-        "position": "left-wing",
-        "source": "placeholder"
-      },
-      "john-miller-1870": {
-        "position": "goalkeeper",
+        "position": "half-back",
         "source": "placeholder"
       },
       "james-galbraith-1865": {
-        "position": "full-back",
+        "position": "left-wing",
         "source": "placeholder"
       },
       "jack-taylor-1872": {
-        "position": "half-back",
+        "position": "goalkeeper",
         "source": "placeholder"
       },
       "william-thomson-1865": {
-        "position": "right-wing",
+        "position": "full-back",
         "source": "placeholder"
       },
       "thomas-mcmillan-1865": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
-      "john-daniel-taylor-1865": {
         "position": "half-back",
         "source": "placeholder"
       },
+      "john-daniel-taylor-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
       "duncan-stewart-1860": {
-        "position": "centre-forward",
+        "position": "inside-right",
         "source": "placeholder"
       }
     }
@@ -2704,10 +2703,10 @@
     },
     "ratings": {
       "chris-charsley-1864": {
-        "R": 0.2478,
+        "R": 0.3054,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:chris-charsley-1864:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:chris-charsley-1864:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 4,
           "leagueGoals": 0,
@@ -2715,10 +2714,10 @@
         }
       },
       "george-hollis-1869": {
-        "R": 0.4256,
+        "R": 0.568,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:george-hollis-1869:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:george-hollis-1869:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 17,
           "leagueGoals": 0,
@@ -2726,10 +2725,10 @@
         }
       },
       "charlie-simms-1865": {
-        "R": 0.322,
+        "R": 0.2609,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:charlie-simms-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:charlie-simms-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 0,
@@ -2737,10 +2736,10 @@
         }
       },
       "tom-bayley-1868": {
-        "R": 0.7854,
+        "R": 0.5955,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:tom-bayley-1868:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:tom-bayley-1868:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 20,
           "leagueGoals": 0,
@@ -2748,10 +2747,10 @@
         }
       },
       "fred-speller-1863": {
-        "R": 0.9085,
+        "R": 0.5955,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:fred-speller-1863:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:fred-speller-1863:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 22,
           "leagueGoals": 0,
@@ -2759,10 +2758,10 @@
         }
       },
       "bill-taylor-1865": {
-        "R": 0.2931,
+        "R": 0.3495,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:bill-taylor-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:bill-taylor-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 6,
           "leagueGoals": 0,
@@ -2770,12 +2769,12 @@
         }
       },
       "ted-devey-1871": {
-        "R": 0.9552,
+        "R": 0.616,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:ted-devey-1871:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:ted-devey-1871:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 22,
           "leagueGoals": 1,
@@ -2783,12 +2782,12 @@
         }
       },
       "caesar-jenkyns-1866": {
-        "R": 0.9107,
+        "R": 0.616,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:caesar-jenkyns-1866:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:caesar-jenkyns-1866:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 20,
           "leagueGoals": 2,
@@ -2796,10 +2795,10 @@
         }
       },
       "w-kendrick-1865": {
-        "R": 0.7227,
+        "R": 0.4817,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:w-kendrick-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:w-kendrick-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 0,
@@ -2807,12 +2806,12 @@
         }
       },
       "billy-ollis-1871": {
-        "R": 0.8219,
+        "R": 0.616,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:billy-ollis-1871:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:billy-ollis-1871:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 22,
           "leagueGoals": 0,
@@ -2820,10 +2819,10 @@
         }
       },
       "fred-allen-1865": {
-        "R": 0.453,
+        "R": 0.4269,
         "confidence": 0.24,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:fred-allen-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:fred-allen-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 3,
           "leagueGoals": 0,
@@ -2831,10 +2830,10 @@
         }
       },
       "walter-brown-1865": {
-        "R": 0.5706,
+        "R": 0.4381,
         "confidence": 0.24,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:walter-brown-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:walter-brown-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 3,
           "leagueGoals": 2,
@@ -2842,10 +2841,10 @@
         }
       },
       "edward-burton-1865": {
-        "R": 0.4948,
+        "R": 0.4902,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:edward-burton-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:edward-burton-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 0,
@@ -2853,10 +2852,10 @@
         }
       },
       "len-curryer-1865": {
-        "R": 0.4694,
+        "R": 0.4559,
         "confidence": 0.16,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:len-curryer-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:len-curryer-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 2,
           "leagueGoals": 0,
@@ -2864,12 +2863,12 @@
         }
       },
       "jack-hallam-1865": {
-        "R": 0.8573,
+        "R": 0.6888,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jack-hallam-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:jack-hallam-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 22,
           "leagueGoals": 10,
@@ -2877,12 +2876,12 @@
         }
       },
       "tommy-hands-1870": {
-        "R": 0.5308,
+        "R": 0.5935,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:tommy-hands-1870:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:tommy-hands-1870:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 19,
           "leagueGoals": 4,
@@ -2890,10 +2889,10 @@
         }
       },
       "wilbert-harrison-1865": {
-        "R": 0.5462,
+        "R": 0.4917,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:wilbert-harrison-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:wilbert-harrison-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 2,
@@ -2901,10 +2900,10 @@
         }
       },
       "arthur-millard-1865": {
-        "R": 0.4856,
+        "R": 0.4089,
         "confidence": 0.32,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:arthur-millard-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:arthur-millard-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 3,
           "leagueGoals": 1,
@@ -2912,10 +2911,10 @@
         }
       },
       "harry-morris-1866": {
-        "R": 0.3186,
+        "R": 0.4561,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:harry-morris-1866:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:harry-morris-1866:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 9,
           "leagueGoals": 1,
@@ -2923,10 +2922,10 @@
         }
       },
       "billy-pratt-1865": {
-        "R": 0.4948,
+        "R": 0.4902,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:billy-pratt-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:billy-pratt-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 0,
@@ -2934,10 +2933,10 @@
         }
       },
       "george-short-1866": {
-        "R": 0.4948,
+        "R": 0.4902,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:george-short-1866:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:george-short-1866:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 0,
@@ -2945,10 +2944,10 @@
         }
       },
       "billy-walton-1865": {
-        "R": 0.6451,
+        "R": 0.6616,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:billy-walton-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:billy-walton-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 15,
           "leagueGoals": 6,
@@ -2956,13 +2955,13 @@
         }
       },
       "fred-wheldon-1869": {
-        "R": 0.9063,
+        "R": 0.7296,
         "confidence": 0.8,
         "roles": [
           "prolific-scorer",
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:fred-wheldon-1869:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:fred-wheldon-1869:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 22,
           "leagueGoals": 21,
@@ -2970,10 +2969,10 @@
         }
       },
       "frederick-wilkes-1865": {
-        "R": 0.4578,
+        "R": 0.392,
         "confidence": 0.4,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:frederick-wilkes-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:frederick-wilkes-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 4,
           "leagueGoals": 1,
@@ -3019,6 +3018,10 @@
         "position": "forward",
         "source": "https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season"
       },
+      "david-robson-1865": {
+        "position": "full-back",
+        "source": "https://en.wikipedia.org/wiki/David_Robson_(footballer,_born_1873)"
+      },
       "alec-boggie-1865": {
         "position": "forward",
         "source": "https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season"
@@ -3034,10 +3037,6 @@
       "bob-milarvie-1864": {
         "position": "forward",
         "source": "https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season"
-      },
-      "david-robson-1865": {
-        "position": "full-back",
-        "source": "placeholder"
       },
       "davie-weir-1863": {
         "position": "half-back",
@@ -3066,10 +3065,10 @@
     },
     "ratings": {
       "william-douglas-1865": {
-        "R": 0.7811,
+        "R": 0.568,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:william-douglas-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:william-douglas-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 22,
           "leagueGoals": 0,
@@ -3077,10 +3076,10 @@
         }
       },
       "john-milne-1865": {
-        "R": 0.5384,
+        "R": 0.6206,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:john-milne-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:john-milne-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 18,
           "leagueGoals": 5,
@@ -3088,10 +3087,10 @@
         }
       },
       "david-robson-1865": {
-        "R": 0.4256,
+        "R": 0.568,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:david-robson-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:david-robson-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 19,
           "leagueGoals": 0,
@@ -3099,10 +3098,10 @@
         }
       },
       "danny-whittle-1865": {
-        "R": 0.3811,
+        "R": 0.568,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:danny-whittle-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:danny-whittle-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 16,
           "leagueGoals": 1,
@@ -3110,10 +3109,10 @@
         }
       },
       "alec-boggie-1865": {
-        "R": 0.6853,
+        "R": 0.5226,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:alec-boggie-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:alec-boggie-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 11,
           "leagueGoals": 6,
@@ -3121,10 +3120,10 @@
         }
       },
       "william-hopkins-1865": {
-        "R": 0.2544,
+        "R": 0.2511,
         "confidence": 0.4,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:william-hopkins-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:william-hopkins-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 5,
           "leagueGoals": 0,
@@ -3132,10 +3131,10 @@
         }
       },
       "harry-middleton-1865": {
-        "R": 0.294,
+        "R": 0.2485,
         "confidence": 0.16,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:harry-middleton-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:harry-middleton-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 2,
           "leagueGoals": 0,
@@ -3143,12 +3142,12 @@
         }
       },
       "hugh-morris-1865": {
-        "R": 0.8159,
+        "R": 0.6832,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:hugh-morris-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:hugh-morris-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 22,
           "leagueGoals": 10,
@@ -3156,10 +3155,10 @@
         }
       },
       "robert-robinson-1865": {
-        "R": 0.4544,
+        "R": 0.4646,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:robert-robinson-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:robert-robinson-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 0,
@@ -3167,10 +3166,10 @@
         }
       },
       "bob-milarvie-1864": {
-        "R": 0.3914,
+        "R": 0.5661,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:bob-milarvie-1864:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:bob-milarvie-1864:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 19,
           "leagueGoals": 3,
@@ -3229,84 +3228,84 @@
     ],
     "notes": "3rd in 1891-92. Names from the Hearts line-ups on the London Hearts match pages (league and Scottish Cup); surname-only entries (Hastie, Thomson, A Greig, R Davy) skipped. John McPherson: only the 7 May 1892 line-up (Wikipedia: Forest from 1891, back at Hearts on loan in 1892). Sources: https://londonhearts.com/scores/games/189108151.html, https://londonhearts.com/scores/games/189108221.html, https://londonhearts.com/scores/games/189109051.html, https://londonhearts.com/scores/games/189109121.html, https://londonhearts.com/scores/games/189109191.html, https://londonhearts.com/scores/games/189109211.html (and 18 more match pages). R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for Hearts' own matches in 1891-92; not a full squad. Sources: https://londonhearts.com/scores/games/189108081.html, https://londonhearts.com/scores/games/189108181.html, https://londonhearts.com/scores/games/189108291.html, https://londonhearts.com/scores/games/189111211.html, https://londonhearts.com/scores/games/189111281.html, https://londonhearts.com/scores/games/189112121.html, https://londonhearts.com/scores/games/189112191.html, https://londonhearts.com/scores/games/189201011.html, https://londonhearts.com/scores/games/189201021.html, https://londonhearts.com/scores/games/189202131.html, https://londonhearts.com/scores/games/189202271.html, https://londonhearts.com/scores/games/189204021.html, https://londonhearts.com/scores/games/189204181.html, https://londonhearts.com/scores/games/189204231.html, https://londonhearts.com/scores/games/189205141.html, https://londonhearts.com/scores/games/189205161.html, https://londonhearts.com/scores/games/189205201.html, https://londonhearts.com/scores/games/189205211.html, https://londonhearts.com/scores/games/189205281.html, https://londonhearts.com/scores/games/189205311.html | PREP-DEDUPE2: removed john-mcpherson-1863 (wrong listing for 1891-92: at Nottingham Forest 1891-1901). Source: https://en.wikipedia.org/wiki/John_McPherson_(footballer,_born_1863)",
     "positions": {
+      "george-goodfellow-1865": {
+        "position": "full-back",
+        "source": "https://londonhearts.com/scores/newplayers/h00242.html"
+      },
+      "johnny-hill-1860": {
+        "position": "half-back",
+        "source": "https://londonhearts.com/scores/newplayers/h00217.html"
+      },
+      "davie-ross-1865": {
+        "position": "inside-right",
+        "source": "https://londonhearts.com/scores/newplayers/h00273.html"
+      },
+      "john-waterston-1865": {
+        "position": "half-back",
+        "source": "https://londonhearts.com/scores/newplayers/h00274.html"
+      },
+      "william-nicoll-1865": {
+        "position": "half-back",
+        "source": "https://londonhearts.com/scores/newplayers/h00283.html"
+      },
+      "james-fairbairn-1865": {
+        "position": "forward",
+        "source": "https://londonhearts.com/scores/newplayers/h01996.html"
+      },
+      "robert-craigie-gray-1865": {
+        "position": "half-back",
+        "source": "https://londonhearts.com/scores/newplayers/h00280.html"
+      },
+      "robert-baird-moyes-1865": {
+        "position": "half-back",
+        "source": "https://londonhearts.com/scores/newplayers/h02514.html"
+      },
+      "john-stirling-1865": {
+        "position": "half-back",
+        "source": "https://londonhearts.com/scores/newplayers/h00255.html"
+      },
       "jock-fairbairn-1871": {
         "position": "goalkeeper",
         "source": "placeholder"
       },
       "jimmy-adams-1864": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "george-goodfellow-1865": {
-        "position": "half-back",
+        "position": "right-wing",
         "source": "placeholder"
       },
       "isaac-begbie-1868": {
-        "position": "right-wing",
+        "position": "centre-forward",
         "source": "placeholder"
       },
       "james-masterton-1865": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
-      "johnny-hill-1860": {
-        "position": "half-back",
+        "position": "full-back",
         "source": "placeholder"
       },
       "willie-taylor-1869": {
-        "position": "centre-forward",
+        "position": "inside-left",
         "source": "placeholder"
       },
       "davie-baird-1869": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "davie-russell-1871": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
-      "davie-ross-1865": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "george-scott-1865": {
         "position": "left-wing",
         "source": "placeholder"
       },
-      "john-waterston-1865": {
+      "davie-russell-1871": {
         "position": "goalkeeper",
         "source": "placeholder"
       },
-      "william-nicoll-1865": {
+      "george-scott-1865": {
         "position": "full-back",
-        "source": "placeholder"
-      },
-      "james-fairbairn-1865": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "robert-craigie-gray-1865": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
-      "robert-baird-moyes-1865": {
-        "position": "inside-right",
         "source": "placeholder"
       },
       "david-ellis-1865": {
-        "position": "half-back",
+        "position": "right-wing",
         "source": "placeholder"
       },
       "bob-brand-1865-2": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "john-stirling-1865": {
-        "position": "full-back",
+        "position": "inside-right",
         "source": "placeholder"
       },
       "james-fraser-1868": {
-        "position": "inside-left",
+        "position": "centre-forward",
         "source": "placeholder"
       }
     }
@@ -3374,6 +3373,10 @@
         "position": "half-back",
         "source": "https://en.wikipedia.org/wiki/James_Kelly_(footballer,_born_1865)"
       },
+      "peter-dowds-1871": {
+        "position": "half-back",
+        "source": "https://en.wikipedia.org/wiki/Peter_Dowds"
+      },
       "neil-mccallum-1868": {
         "position": "forward",
         "source": "https://en.wikipedia.org/wiki/Neil_McCallum_(footballer,_born_1868)"
@@ -3406,16 +3409,12 @@
         "position": "centre-forward",
         "source": "placeholder"
       },
-      "peter-dowds-1871": {
+      "alec-brady-1865": {
         "position": "full-back",
         "source": "placeholder"
       },
-      "alec-brady-1865": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
       "john-madden-1865": {
-        "position": "half-back",
+        "position": "inside-left",
         "source": "placeholder"
       },
       "james-mcghee-1865-2": {
@@ -3739,6 +3738,14 @@
         "position": "half-back",
         "source": "https://en.wikipedia.org/wiki/John_McNicol"
       },
+      "daniel-bruce-1865": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/Daniel_Bruce_(footballer,_born_1868)"
+      },
+      "john-cowan-1865": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/John_Cowan_(footballer,_born_1870)"
+      },
       "walter-bruce-1865": {
         "position": "half-back",
         "source": "https://en.wikipedia.org/wiki/Walter_Bruce_(Scottish_footballer)"
@@ -3763,20 +3770,12 @@
         "position": "centre-forward",
         "source": "placeholder"
       },
-      "daniel-bruce-1865": {
+      "peter-mcfarlane-1865": {
         "position": "full-back",
         "source": "placeholder"
       },
-      "john-cowan-1865": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
-      "peter-mcfarlane-1865": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
       "jimmy-mclachlan-1865-2": {
-        "position": "left-wing",
+        "position": "inside-left",
         "source": "placeholder"
       }
     }
@@ -3896,6 +3895,14 @@
       }
     ],
     "positions": {
+      "andrew-hannah-1864": {
+        "position": "full-back",
+        "source": "https://en.wikipedia.org/wiki/Andrew_Hannah"
+      },
+      "james-mcbride-1865": {
+        "position": "half-back",
+        "source": "https://en.wikipedia.org/wiki/James_McBride_(footballer)"
+      },
       "john-murray-1865-2": {
         "position": "forward",
         "source": "https://en.wikipedia.org/wiki/John_Murray_(footballer,_born_1874)"
@@ -3904,19 +3911,11 @@
         "position": "forward",
         "source": "https://en.wikipedia.org/wiki/Joseph_Lindsay"
       },
-      "andrew-hannah-1864": {
+      "archibald-mccall-1865": {
         "position": "goalkeeper",
         "source": "placeholder"
       },
-      "archibald-mccall-1865": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
       "daniel-gerard-devine-1865": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "james-mcbride-1865": {
         "position": "right-wing",
         "source": "placeholder"
       },
@@ -3979,6 +3978,10 @@
       }
     ],
     "positions": {
+      "claude-lambie-1868": {
+        "position": "forward",
+        "source": "https://www.wikidata.org/wiki/Q5128921"
+      },
       "thomas-mcinnes-1865": {
         "position": "forward",
         "source": "https://en.wikipedia.org/wiki/Tom_McInnes_(footballer,_born_1873)"
@@ -3999,36 +4002,32 @@
         "position": "right-wing",
         "source": "placeholder"
       },
-      "claude-lambie-1868": {
+      "john-harvey-1865": {
         "position": "inside-right",
         "source": "placeholder"
       },
-      "john-harvey-1865": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
       "john-mclachlan-1865": {
-        "position": "centre-forward",
+        "position": "half-back",
         "source": "placeholder"
       },
       "thomas-mcintosh-1865": {
-        "position": "full-back",
+        "position": "centre-forward",
         "source": "placeholder"
       },
       "john-mccorkindale-1865": {
-        "position": "inside-left",
+        "position": "full-back",
         "source": "placeholder"
       },
       "william-bowie-1865": {
-        "position": "half-back",
+        "position": "inside-left",
         "source": "placeholder"
       },
       "john-cherrie-1865": {
-        "position": "left-wing",
+        "position": "half-back",
         "source": "placeholder"
       },
       "andrew-johnstone-1865": {
-        "position": "goalkeeper",
+        "position": "left-wing",
         "source": "placeholder"
       }
     }
@@ -4128,6 +4127,14 @@
     "notes": "Irish League and Irish Cup winners 1891-92 (Cup final 12 Mar 1892, 7-0 v Black Watch; scorers Hill 4, S Torrans, R Torrans, Dalton). Same four men from their Wikipedia pages. Not the full squad. Sources: https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_Cup, https://en.wikipedia.org/wiki/George_Gaffikin, https://en.wikipedia.org/wiki/Sam_Torrans, https://en.wikipedia.org/wiki/Jack_Peden, https://en.wikipedia.org/wiki/William_Dalton_(footballer). R-11: added from the Home Championship line-ups of 1891-92 (club as named in the cap source). R-285: men Wikidata places at the club with a career span (infobox start/end years) covering this season (spans read as first season to the season before the last year; single-year spans ignored; spans over 5 years only at 15 or more apps a year): bob-hill-1865. Sources: https://en.wikipedia.org/wiki/Bob_Hill_(footballer) ; https://www.wikidata.org/wiki/Q4932795 R-446: only the men added by this lane (fold unions them into the staged squad). Sources: international_caps_1888-93.json rows for the Ireland XIs of 25 Mar and 8 Apr 1893 (clubs as printed) and Wikipedia player articles (Milne, Forbes) for club spans.",
     "moves": [],
     "positions": {
+      "jack-peden-1863": {
+        "position": "left-wing",
+        "source": "https://en.wikipedia.org/wiki/Jack_Peden"
+      },
+      "bob-hill-1865": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/Bob_Hill_(footballer)"
+      },
       "samuel-torrans-1869": {
         "position": "goalkeeper",
         "source": "placeholder"
@@ -4140,24 +4147,16 @@
         "position": "half-back",
         "source": "placeholder"
       },
-      "jack-peden-1863": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
       "nathaniel-mckeown-1868": {
-        "position": "inside-right",
+        "position": "right-wing",
         "source": "placeholder"
       },
       "william-gordon-1871": {
         "position": "half-back",
         "source": "placeholder"
       },
-      "bob-hill-1865": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
       "robert-milne-1870": {
-        "position": "full-back",
+        "position": "inside-right",
         "source": "placeholder"
       }
     }
@@ -4257,12 +4256,12 @@
     ],
     "notes": "Partial: Chirk men in the 1892 Wales line-ups (archive ids 41, 42). Welsh Cup winners 1891-92 (2-1 v Westminster Rovers, 18 April 1892). Not a full squad.",
     "positions": {
+      "william-egan-1872": {
+        "position": "forward",
+        "source": "https://www.wikidata.org/wiki/Q8008498"
+      },
       "billy-owen-1865": {
         "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "william-egan-1872": {
-        "position": "full-back",
         "source": "placeholder"
       }
     },
@@ -4413,11 +4412,23 @@
     ],
     "positions": {
       "e-lilley-1868": {
-        "position": "goalkeeper",
-        "source": "placeholder"
+        "position": "full-back",
+        "source": "https://en.wikipedia.org/wiki/Harry_Lilley"
+      },
+      "sandy-wallace-1865": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/Sandy_Wallace"
+      },
+      "bob-cain-1866": {
+        "position": "full-back",
+        "source": "https://en.wikipedia.org/wiki/Bob_Cain_(footballer)"
+      },
+      "harry-hammond-1868": {
+        "position": "left-wing",
+        "source": "https://en.wikipedia.org/wiki/Harry_Hammond_(footballer)"
       },
       "michael-whitham-1867": {
-        "position": "full-back",
+        "position": "goalkeeper",
         "source": "placeholder"
       },
       "fred-davies-1865": {
@@ -4429,35 +4440,23 @@
         "source": "placeholder"
       },
       "will-lilley-1865": {
-        "position": "inside-right",
+        "position": "half-back",
         "source": "placeholder"
       },
       "ned-stringer-1865": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "sandy-wallace-1865": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "bob-cain-1866": {
-        "position": "full-back",
+        "position": "inside-right",
         "source": "placeholder"
       },
       "billy-hendry-1865": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
-      "harry-hammond-1868": {
-        "position": "half-back",
+        "position": "centre-forward",
         "source": "placeholder"
       },
       "charlie-howlett-1865": {
-        "position": "left-wing",
+        "position": "half-back",
         "source": "placeholder"
       },
       "john-drummond-1865": {
-        "position": "goalkeeper",
+        "position": "inside-left",
         "source": "placeholder"
       }
     }
@@ -4474,23 +4473,23 @@
     ],
     "notes": "Birmingham St George's (Alliance 7th 1889-90, 4th 1890-91, bottom 1891-92; disbanded 1892). Partial. McVicker 1891 (then Accrington); Harrison 1891-92 per his infobox (also given as 1886-); Perrins until 1892. Club finished bottom, lost two points for two ineligible players at Walsall. Sources: https://en.wikipedia.org/wiki/Birmingham_St_George%27s_F.C., https://en.wikipedia.org/wiki/John_McVicker, https://en.wikipedia.org/wiki/Wilbert_Harrison_(footballer), https://en.wikipedia.org/wiki/George_Perrins ALL-00: Joe Wilson, Birmingham St George's 1891-92 (https://en.wikipedia.org/wiki/Joe_Wilson_(footballer,_born_1861)); Jimmy Whitehouse 1890-92 (Wikidata Q6201561).",
     "positions": {
-      "wilbert-harrison-1865": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
       "john-mcvicker-1868": {
         "position": "full-back",
-        "source": "placeholder"
+        "source": "https://www.wikidata.org/wiki/Q16066707"
       },
-      "george-perrins-1873": {
+      "james-whitehouse-1865": {
+        "position": "goalkeeper",
+        "source": "https://en.wikipedia.org/wiki/Jimmy_Whitehouse_(footballer,_born_1873)"
+      },
+      "wilbert-harrison-1865": {
         "position": "half-back",
         "source": "placeholder"
       },
-      "joe-wilson-1865": {
+      "george-perrins-1873": {
         "position": "right-wing",
         "source": "placeholder"
       },
-      "james-whitehouse-1865": {
+      "joe-wilson-1865": {
         "position": "inside-right",
         "source": "placeholder"
       }
@@ -4548,6 +4547,14 @@
         "position": "half-back",
         "source": "https://en.wikipedia.org/wiki/James_Haddow"
       },
+      "david-alexander-1869": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/David_Alexander_(footballer)"
+      },
+      "jonty-entwistle-1868": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/Jonty_Entwistle"
+      },
       "joseph-walton-1868": {
         "position": "goalkeeper",
         "source": "https://en.wikipedia.org/wiki/Joseph_Walton_(footballer,_born_1868)"
@@ -4576,24 +4583,16 @@
         "position": "forward",
         "source": "https://en.wikipedia.org/wiki/Robert_Smith_(Darwen_footballer)"
       },
-      "david-alexander-1869": {
+      "billy-mcowen-1871": {
         "position": "right-wing",
         "source": "placeholder"
       },
-      "jonty-entwistle-1868": {
+      "john-leach-1866": {
         "position": "inside-right",
         "source": "placeholder"
       },
-      "billy-mcowen-1871": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "john-leach-1866": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
       "michael-mcavoy-1865": {
-        "position": "inside-left",
+        "position": "centre-forward",
         "source": "placeholder"
       }
     }
@@ -4642,16 +4641,16 @@
     ],
     "notes": "Midland League champions. Wharton 1889-94 (Wikipedia). Herrod joined after a short spell at Leicester Fosse (signed Sept 1891), and Rotherham beat Leicester 11-0 in April 1892 (https://en.wikipedia.org/wiki/Bob_Herrod). McCabe moved from Rotherham to Sheffield United in July 1892 (https://en.wikipedia.org/wiki/Arthur_McCabe_(footballer)): placed in 1891-92 by that transfer only, unverified; id is the staged placeholder arthur-mccabe-1865 (Wikipedia gives b. 1871 Sheffield).",
     "positions": {
+      "arthur-mccabe-1865": {
+        "position": "forward",
+        "source": "https://www.wikidata.org/wiki/Q10553379"
+      },
       "arthur-wharton-1865": {
         "position": "goalkeeper",
         "source": "placeholder"
       },
       "bob-herrod-1866": {
         "position": "full-back",
-        "source": "placeholder"
-      },
-      "arthur-mccabe-1865": {
-        "position": "half-back",
         "source": "placeholder"
       }
     }
@@ -4822,6 +4821,30 @@
     "ground": "corinthians-ground"
   },
   {
+    "club": "kilmarnock",
+    "ground": "rugby-park-1877",
+    "players": [
+      "james-campbell-1869",
+      "david-mcpherson-1872",
+      "james-orr-1871"
+    ],
+    "notes": "R-29: only the men a source places at this club in a Home Championship XI of 1891-92 (englandfootballonline, londonhearts, RSSSF, Welsh Soccer Archive; clubs as printed in R-11 event notes). Not a full squad.",
+    "positions": {
+      "james-campbell-1869": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/James_Campbell_(footballer,_born_1869)"
+      },
+      "david-mcpherson-1872": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "james-orr-1871": {
+        "position": "full-back",
+        "source": "placeholder"
+      }
+    }
+  },
+  {
     "club": "queens-park",
     "ground": "hampden-park-1884",
     "players": [
@@ -4842,20 +4865,32 @@
     ],
     "notes": "R-29: only the men a source places at this club in a Home Championship XI of 1891-92 (englandfootballonline, londonhearts, RSSSF, Welsh Soccer Archive; clubs as printed in R-11 event notes). Not a full squad. R-68: the men named in the final XIs and/or the club-season appearance table of the Wikipedia page(s) https://en.wikipedia.org/wiki/1892_Scottish_Cup_final (printed names; surname-only and initial-only entries skipped); not a full squad. Same-club ids reused where staged; other ids are new placeholders.",
     "positions": {
-      "thomas-robertson-1863": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
       "walter-arnott-1861": {
         "position": "full-back",
-        "source": "placeholder"
+        "source": "https://en.wikipedia.org/wiki/Walter_Arnott"
       },
-      "william-gulliland-1871": {
+      "andrew-baird-1866": {
+        "position": "goalkeeper",
+        "source": "https://en.wikipedia.org/wiki/Andrew_Baird_(footballer)"
+      },
+      "james-hamilton-1869": {
+        "position": "centre-forward",
+        "source": "https://en.wikipedia.org/wiki/James_Hamilton_(footballer,_born_1869)"
+      },
+      "robert-smellie-1867": {
+        "position": "full-back",
+        "source": "https://en.wikipedia.org/wiki/Bob_Smellie"
+      },
+      "thomas-robertson-1863": {
         "position": "half-back",
         "source": "placeholder"
       },
-      "donald-sillars-1868": {
+      "william-gulliland-1871": {
         "position": "right-wing",
+        "source": "placeholder"
+      },
+      "donald-sillars-1868": {
+        "position": "half-back",
         "source": "placeholder"
       },
       "thomas-waddell-1870": {
@@ -4863,22 +4898,10 @@
         "source": "placeholder"
       },
       "william-sellar-1864": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "andrew-baird-1866": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "william-lambie-1873": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "james-hamilton-1869": {
         "position": "inside-left",
         "source": "placeholder"
       },
-      "robert-smellie-1867": {
+      "william-lambie-1873": {
         "position": "half-back",
         "source": "placeholder"
       },
@@ -4933,6 +4956,25 @@
       }
     },
     "ground": "loughborough-town-ground"
+  },
+  {
+    "club": "montrose",
+    "ground": "links-park-1887",
+    "players": [
+      "alexander-keiller-1867",
+      "george-bowman-1872"
+    ],
+    "notes": "R-35: only the men a source places at this club in a Home Championship XI of the season (R-11 event notes); not a full squad.",
+    "positions": {
+      "alexander-keiller-1867": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "george-bowman-1872": {
+        "position": "full-back",
+        "source": "placeholder"
+      }
+    }
   },
   {
     "club": "st-bernards",
@@ -5029,6 +5071,25 @@
     "ground": "st-bernards-ground"
   },
   {
+    "club": "broxburn-shamrock",
+    "players": [
+      "john-mccabe-1865",
+      "james-mccabe-1865"
+    ],
+    "notes": "R-40: the men named with a full name in the London Hearts match page for this club's 1891-92 match against Hearts (initial-only and surname-only entries skipped); not a full squad. Source: https://londonhearts.com/scores/games/189112191.html",
+    "positions": {
+      "john-mccabe-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "james-mccabe-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      }
+    },
+    "ground": "broxburn-shamrock-ground"
+  },
+  {
     "club": "burslem-port-vale",
     "players": [
       "john-nash-1865",
@@ -5095,32 +5156,32 @@
     "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Frank Smallman; John Irving; Quentin Neill. Sources: https://en.wikipedia.org/wiki/List_of_Lincoln_City_F.C._players | R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): Isaac Moore (1890-1893). Items: https://www.wikidata.org/wiki/Q6076799 R-440: Wikipedia/Wikidata P54 club spans cover the season: Herbert Simpson Lincoln 1884-93 (https://en.wikipedia.org/wiki/Herbert_Simpson), Ned Mettam 1889-96 (Wikidata Q10556411), Slotch Shaw 1887-96 (Wikidata Q7541419); spans read as first season to the season before the last year.",
     "ground": "john-o-gaunts",
     "positions": {
+      "isaac-moore-1865": {
+        "position": "half-back",
+        "source": "https://www.wikidata.org/wiki/Q6076799"
+      },
+      "herbert-simpson-1863": {
+        "position": "full-back",
+        "source": "https://www.wikidata.org/wiki/Q16030203"
+      },
       "ned-mettam-1868": {
         "position": "half-back",
         "source": "https://en.wikipedia.org/wiki/Ned_Mettam"
+      },
+      "slotch-shaw-1865": {
+        "position": "half-back",
+        "source": "https://www.wikidata.org/wiki/Q7541419"
       },
       "quentin-neill-1865": {
         "position": "goalkeeper",
         "source": "placeholder"
       },
       "john-irving-1865": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "frank-smallman-1865": {
         "position": "right-wing",
         "source": "placeholder"
       },
-      "isaac-moore-1865": {
+      "frank-smallman-1865": {
         "position": "inside-right",
-        "source": "placeholder"
-      },
-      "herbert-simpson-1863": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "slotch-shaw-1865": {
-        "position": "centre-forward",
         "source": "placeholder"
       }
     }
@@ -5148,32 +5209,32 @@
       }
     ],
     "positions": {
-      "peter-connolly-1865": {
+      "charlie-williams-1873": {
         "position": "goalkeeper",
-        "source": "placeholder"
+        "source": "https://www.wikidata.org/wiki/Q2658342"
       },
-      "jack-mcbean-1865": {
+      "charles-ambler-1868": {
+        "position": "goalkeeper",
+        "source": "https://www.wikidata.org/wiki/Q5075104"
+      },
+      "peter-connolly-1865": {
         "position": "full-back",
         "source": "placeholder"
       },
-      "edmund-bee-1865": {
+      "jack-mcbean-1865": {
         "position": "half-back",
         "source": "placeholder"
       },
-      "bill-julian-1865": {
+      "edmund-bee-1865": {
         "position": "right-wing",
         "source": "placeholder"
       },
-      "charlie-williams-1873": {
+      "bill-julian-1865": {
         "position": "inside-right",
         "source": "placeholder"
       },
       "gavin-crawford-1865": {
         "position": "half-back",
-        "source": "placeholder"
-      },
-      "charles-ambler-1868": {
-        "position": "centre-forward",
         "source": "placeholder"
       }
     }
@@ -5188,16 +5249,16 @@
     "notes": "R-440: Johnny Horne: Wikipedia infobox John_Kay_Horne lists Burton Swifts 1891-1892 (https://en.wikipedia.org/wiki/Johnny_Horne); Teddy May: Wikipedia lists Burton Swifts 1891-1893 (https://en.wikipedia.org/wiki/Teddy_May); Ted Hadley: the Birmingham St George's club page says the goalkeeper left for Burton Swifts before 1891-92 (https://en.wikipedia.org/wiki/Birmingham_St_George%27s_F.C.). No printed XI of the season found; thin. PM (R-451): ground None → peel-croft: No ground set; staged peel-croft note: Swifts bought the ground in 1890 and it was officially opened as a football stadium on 2 September 1891 (Swifts used it 1890-1901). Sources: https://en.wikipedia.org/wiki/Peel_Croft https://en.wikipedia.org/wiki/Burton_Swifts_F.C.",
     "ground": "peel-croft",
     "positions": {
+      "teddy-may-1865": {
+        "position": "left-wing",
+        "source": "https://en.wikipedia.org/wiki/Teddy_May"
+      },
       "johnny-horne-1862": {
         "position": "goalkeeper",
         "source": "placeholder"
       },
-      "teddy-may-1865": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
       "ted-hadley-1865": {
-        "position": "half-back",
+        "position": "full-back",
         "source": "placeholder"
       }
     }
@@ -5230,66 +5291,5 @@
       }
     },
     "ground": "cowlairs-ground"
-  },
-  {
-    "club": "kilmarnock",
-    "ground": "rugby-park-1877",
-    "players": [
-      "james-campbell-1869",
-      "david-mcpherson-1872",
-      "james-orr-1871"
-    ],
-    "notes": "R-29: only the men a source places at this club in a Home Championship XI of 1891-92 (englandfootballonline, londonhearts, RSSSF, Welsh Soccer Archive; clubs as printed in R-11 event notes). Not a full squad.",
-    "positions": {
-      "james-campbell-1869": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "david-mcpherson-1872": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "james-orr-1871": {
-        "position": "half-back",
-        "source": "placeholder"
-      }
-    }
-  },
-  {
-    "club": "montrose",
-    "ground": "links-park-1887",
-    "players": [
-      "alexander-keiller-1867",
-      "george-bowman-1872"
-    ],
-    "notes": "R-35: only the men a source places at this club in a Home Championship XI of the season (R-11 event notes); not a full squad.",
-    "positions": {
-      "alexander-keiller-1867": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "george-bowman-1872": {
-        "position": "half-back",
-        "source": "placeholder"
-      }
-    }
-  },
-  {
-    "club": "broxburn-shamrock",
-    "players": [
-      "john-mccabe-1865",
-      "james-mccabe-1865"
-    ],
-    "notes": "R-40: the men named with a full name in the London Hearts match page for this club's 1891-92 match against Hearts (initial-only and surname-only entries skipped); not a full squad. Source: https://londonhearts.com/scores/games/189112191.html",
-    "positions": {
-      "john-mccabe-1865": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "james-mccabe-1865": {
-        "position": "half-back",
-        "source": "placeholder"
-      }
-    }
   }
 ]

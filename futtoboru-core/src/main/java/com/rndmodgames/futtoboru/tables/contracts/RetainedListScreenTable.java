@@ -257,14 +257,15 @@ public class RetainedListScreenTable extends VisTable {
             if (p == null) {
                 continue;
             }
+            // POL-23: wrapping cells, so a long term or money text narrows the column instead of widening the page
             rows.add(nameLink(p)).left().width(UiTheme.size("col.label"));
-            rows.add(new WrapLabel(p.getPosition() != null ? text(p.getPosition().labelKey())
+            rows.add(WrapLabel.wrapped(p.getPosition() != null ? com.rndmodgames.futtoboru.engine.positions.PlaceWords.name(p)
                     : text("position_unknown"))).left();
-            rows.add(new WrapLabel(String.valueOf(ContractTerms.age(p, today)))).left();
-            rows.add(new WrapLabel(text(ContractType.labelKey(c.getContractType())))).left();
-            rows.add(new WrapLabel(ContractManager.terms(c))).left();
-            rows.add(new WrapLabel(com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(RetainedListState.yearCost(c)))).left();
-            rows.add(new WrapLabel(c.getEndDate() != null ? ContractManager.formatDate(c.getEndDate().toLocalDate())
+            rows.add(WrapLabel.wrapped(String.valueOf(ContractTerms.age(p, today)))).left();
+            rows.add(WrapLabel.wrapped(text(ContractType.labelKey(c.getContractType())))).left();
+            rows.add(WrapLabel.wrapped(ContractManager.terms(c))).left();
+            rows.add(WrapLabel.wrapped(com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(RetainedListState.yearCost(c)))).left();
+            rows.add(WrapLabel.wrapped(c.getEndDate() != null ? ContractManager.formatDate(c.getEndDate().toLocalDate())
                     : end)).left();
             rows.add(trainerWord(p, advice.get(c))).left(); // RET-02c: the trainer's word only
             rows.row();
@@ -406,7 +407,7 @@ public class RetainedListScreenTable extends VisTable {
     private void addRow(ContractManager manager, Player p, PlayerContract c, BigDecimal asking, int columns) {
         LocalDate today = game.getSession().getGame().getGameDate().toLocalDate();
         rows.add(nameLink(p)).left().width(UiTheme.size("col.label"));
-        rows.add(new WrapLabel(p.getPosition() != null ? text(p.getPosition().labelKey()) : text("position_unknown")))
+        rows.add(new WrapLabel(com.rndmodgames.futtoboru.engine.positions.PlaceWords.name(p)))
                 .left();
         rows.add(new WrapLabel(String.valueOf(ContractTerms.age(p, today)))).left();
         rows.add(new WrapLabel(text(ContractType.labelKey(c.getContractType())))).left();
@@ -617,12 +618,19 @@ public class RetainedListScreenTable extends VisTable {
             panel.add(new WrapLabel(LanguageModLoader.format("retained_terms_amateur",
                     com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(c.getWeeklyExpenses())))).left().colspan(2).row();
         } else {
-            BandBar bar = new BandBar(RetainedTerms.marks(manager.bandOf(currentClub, season + 1), asks, c));
+            ContractBand wageBand = manager.bandOf(currentClub, season + 1);
+            BandBar bar = new BandBar(RetainedTerms.marks(wageBand, asks, c));
             panel.add(bar).left();
             VisLabel askLine = new WrapLabel(LanguageModLoader.format("retained_terms_ask", com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(asks),
                     com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(c.getOfferedWage() != null ? c.getOfferedWage() : c.getWeeklyWage())));
             askLine.setName("terms-ask");
             panel.add(askLine).left().padLeft(UiTheme.space("sm")).row();
+            // HON-a: the band the wage is set in is an estimate where the data does not source it
+            if (com.rndmodgames.futtoboru.ui.RecordMarks.enabled()
+                    && com.rndmodgames.futtoboru.engine.finances.FinanceEstimates.wageBand(wageBand)) {
+                panel.add(com.rndmodgames.futtoboru.ui.RecordMarks.estimated("record_estimated_wages_tip")).left()
+                        .colspan(2).row();
+            }
         }
 
         if (RetainedTerms.termsEditable(c)) {
@@ -883,7 +891,7 @@ public class RetainedListScreenTable extends VisTable {
         t.add(qualityWord(quality)).left().padRight(gap);
         t.add(PerceptionCard.stars(quality)).left().padRight(gap);
         if (a != null) {
-            VisLabel verdict = new WrapLabel(AdviceWords.verdict(a.trainer().verdict(), a.trainer().wage()));
+            VisLabel verdict = WrapLabel.wrapped(AdviceWords.verdict(a.trainer().verdict(), a.trainer().wage())); // POL-23
             verdict.setColor(UiTheme.color(verdictColour(a.trainer())));
             t.add(verdict).left();
         }

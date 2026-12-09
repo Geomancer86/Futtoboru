@@ -1,0 +1,162 @@
+[
+ {
+  "id": "testland-ashby",
+  "name": "Ashby Town",
+  "country": "testland",
+  "founded": 1880,
+  "sources": [
+   "fictional: DC-01 test data"
+  ],
+  "notes": "DC-01 fictional"
+ },
+ {
+  "id": "testland-barlow",
+  "name": "Barlow Rovers",
+  "country": "testland",
+  "founded": 1881,
+  "sources": [
+   "fictional: DC-01 test data"
+  ],
+  "notes": "DC-01 fictional"
+ },
+ {
+  "id": "testland-crook",
+  "name": "Crook United",
+  "country": "testland",
+  "founded": 1882,
+  "sources": [
+   "fictional: DC-01 test data"
+  ],
+  "notes": "DC-01 fictional"
+ },
+ {
+  "id": "testland-dixon",
+  "name": "Dixon Athletic",
+  "country": "testland",
+  "founded": 1883,
+  "sources": [
+   "fictional: DC-01 test data"
+  ],
+  "notes": "DC-01 fictional"
+ },
+ {
+  "id": "testland-eccles",
+  "name": "Eccles City",
+  "country": "testland",
+  "founded": 1884,
+  "sources": [
+   "fictional: DC-01 test data"
+  ],
+  "notes": "DC-01 fictional"
+ },
+ {
+  "id": "testland-fenton",
+  "name": "Fenton Wanderers",
+  "country": "testland",
+  "founded": 1885,
+  "sources": [
+   "fictional: DC-01 test data"
+  ],
+  "notes": "DC-01 fictional"
+ },
+ {
+  "id": "testland-gill",
+  "name": "Gill Albion",
+  "country": "testland",
+  "founded": 1886,
+  "sources": [
+   "fictional: DC-01 test data"
+  ],
+  "notes": "DC-01 fictional"
+ },
+ {
+  "id": "testland-hulme",
+  "name": "Hulme Rangers",
+  "country": "testland",
+  "founded": 1887,
+  "sources": [
+   "fictional: DC-01 test data"
+  ],
+  "notes": "DC-01 fictional"
+ },
+ {
+  "id": "testland-ivy",
+  "name": "Ivy Park",
+  "country": "testland",
+  "founded": 1890,
+  "sources": [
+   "fictional: ARG67-04 test data"
+  ],
+  "notes": "ARG67-04 fictional"
+ },
+ {
+  "id": "testland-jarrow",
+  "name": "Jarrow Thistle",
+  "country": "testland",
+  "founded": 1891,
+  "sources": [
+   "fictional: ARG67-04 test data"
+  ],
+  "notes": "ARG67-04 fictional"
+ },
+ {
+  "id": "testland-kirk",
+  "name": "Kirk Harriers",
+  "country": "testland",
+  "founded": 1892,
+  "sources": [
+   "fictional: ARG67-04 test data"
+  ],
+  "notes": "ARG67-04 fictional"
+ },
+ {
+  "id": "testland-lowe",
+  "name": "Lowe Celtic",
+  "country": "testland",
+  "founded": 1893,
+  "sources": [
+   "fictional: ARG67-04 test data"
+  ],
+  "notes": "ARG67-04 fictional"
+ },
+ {
+  "id": "testland-moss",
+  "name": "Moss Side Juniors",
+  "country": "testland",
+  "founded": 1894,
+  "sources": [
+   "fictional: ARG67-04 test data"
+  ],
+  "notes": "ARG67-04 fictional"
+ },
+ {
+  "id": "testland-nash",
+  "name": "Nash Villa",
+  "country": "testland",
+  "founded": 1895,
+  "sources": [
+   "fictional: ARG67-04 test data"
+  ],
+  "notes": "ARG67-04 fictional"
+ },
+ {
+  "id": "testland-orme",
+  "name": "Orme Athletic",
+  "country": "testland",
+  "founded": 1896,
+  "sources": [
+   "fictional: ARG67-04 test data"
+  ],
+  "notes": "ARG67-04 fictional"
+ },
+ {
+  "id": "testland-pike",
+  "name": "Pike Lane",
+  "country": "testland",
+  "founded": 1897,
+  "sources": [
+   "fictional: ARG67-04 test data"
+  ],
+  "notes": "ARG67-04 fictional"
+ }
+]

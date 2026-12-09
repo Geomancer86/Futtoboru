@@ -43,12 +43,29 @@ public final class NewCareerChoices {
     private com.rndmodgames.futtoboru.engine.inbox.DeskPreset deskPreset =
             com.rndmodgames.futtoboru.engine.inbox.DeskPreset.DEFAULT;
 
+    /** POL-18: true once the player (or a test) picked a preset; else the club's rung decides at the start */
+    private boolean deskPresetPicked;
+
     public com.rndmodgames.futtoboru.engine.inbox.DeskPreset deskPreset() {
         return deskPreset;
     }
 
+    public boolean deskPresetPicked() {
+        return deskPresetPicked;
+    }
+
+    /**
+     * POL-18: the preset the career starts on: the picked one, else the one of the start rung. FIX-DEV7: a pick the
+     * rung does not offer (the manager's desk, then a secretary's start) falls back to the rung's own.
+     */
+    public com.rndmodgames.futtoboru.engine.inbox.DeskPreset deskPresetFor(String rung) {
+        return deskPresetPicked && com.rndmodgames.futtoboru.engine.inbox.DeskPreset.offered(rung).contains(deskPreset)
+                ? deskPreset : com.rndmodgames.futtoboru.engine.inbox.DeskPreset.forRung(rung);
+    }
+
     public NewCareerChoices deskPreset(com.rndmodgames.futtoboru.engine.inbox.DeskPreset preset) {
         this.deskPreset = preset != null ? preset : com.rndmodgames.futtoboru.engine.inbox.DeskPreset.DEFAULT;
+        this.deskPresetPicked = preset != null;
         return this;
     }
 
@@ -61,6 +78,18 @@ public final class NewCareerChoices {
 
     public NewCareerChoices startDate(StartDate start) {
         this.startDate = start != null ? start : StartDate.DEFAULT;
+        return this;
+    }
+
+    /** FIX-START-HOLIDAY: told each day of the close season played before the desk day (not a choice: a listener) */
+    private StartProgress progress = StartProgress.NONE;
+
+    public StartProgress progress() {
+        return progress;
+    }
+
+    public NewCareerChoices progress(StartProgress listener) {
+        this.progress = listener != null ? listener : StartProgress.NONE;
         return this;
     }
 
@@ -86,6 +115,71 @@ public final class NewCareerChoices {
 
     public NewCareerChoices anachronism(boolean on) {
         this.anachronism = on;
+        return this;
+    }
+
+    /** RG-7: regens on (the default) or off, and the share of generated newcomers that are regens */
+    private boolean regens = true;
+    private RegenShare regenShare = RegenShare.DEFAULT;
+
+    public boolean regens() {
+        return regens;
+    }
+
+    public NewCareerChoices regens(boolean on) {
+        this.regens = on;
+        return this;
+    }
+
+    /** RG-7b: press hype on (the default) or off */
+    private boolean hype = true;
+
+    public boolean hype() {
+        return hype;
+    }
+
+    public NewCareerChoices hype(boolean on) {
+        this.hype = on;
+        return this;
+    }
+
+    public RegenShare regenShare() {
+        return regenShare;
+    }
+
+    public NewCareerChoices regenShare(RegenShare share) {
+        this.regenShare = share != null ? share : RegenShare.DEFAULT;
+        return this;
+    }
+
+    /** RG-19: true when only sourced youth dates count; false (placeholder dates on) by default (Q-P5-5) */
+    private boolean youthSourcedOnly;
+
+    public boolean youthSourcedOnly() {
+        return youthSourcedOnly;
+    }
+
+    public NewCareerChoices youthSourcedOnly(boolean on) {
+        this.youthSourcedOnly = on;
+        return this;
+    }
+
+    /** RG-11: the regen archives (mod folder ids) the career opts into; none by default (REGENS Q3) */
+    private final java.util.TreeSet<String> regenArchives = new java.util.TreeSet<>();
+
+    /** @return the chosen archive ids, sorted (a copy) */
+    public java.util.List<String> regenArchives() {
+        return new java.util.ArrayList<>(regenArchives);
+    }
+
+    public NewCareerChoices regenArchive(String id, boolean on) {
+        if (id != null) {
+            if (on) {
+                regenArchives.add(id);
+            } else {
+                regenArchives.remove(id);
+            }
+        }
         return this;
     }
 

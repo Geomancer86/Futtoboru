@@ -4,6 +4,7 @@
     "name": "The Football League",
     "body": "football-league",
     "country": "england",
+    "nationalCup": "fa-cup",
     "levels": [
       {
         "from": "1888-89",

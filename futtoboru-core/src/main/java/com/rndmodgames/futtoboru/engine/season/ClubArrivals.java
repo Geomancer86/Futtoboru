@@ -242,6 +242,8 @@ public final class ClubArrivals {
                 && joining.contains(c.getPlayer().getPerson().getDataId()));
         save.addClub(club);
         CommitteeManager.ensure(save, club, ctx.random());
+        // FU-FLOODLIT: an arriving club's ground has its lights when the data says they were on by today
+        com.rndmodgames.futtoboru.engine.grounds.Floodlights.fitFromData(club, db.getGameData(), now.toLocalDate());
         // FIX-PACKROLL: its own stature only (ensureAll stamped every club lacking one, so an arrival moved the gates
         // of the clubs already in the world and a later pack changed the earlier season)
         com.rndmodgames.futtoboru.engine.club.ClubStature.ensure(save, club, db.getGameData());
@@ -308,7 +310,7 @@ public final class ClubArrivals {
     /** At load (no message manager): the item goes straight into the game's messages with an id of its own. */
     public static Consumer<Message> intoGame(SaveGame game) {
         return m -> {
-            m.setId(game.getIdAllocator().nextId());
+            m.setId(game.nextLetterId());
             if (game.getAllMessages() == null) {
                 game.setAllMessages(new ArrayList<>());
             }

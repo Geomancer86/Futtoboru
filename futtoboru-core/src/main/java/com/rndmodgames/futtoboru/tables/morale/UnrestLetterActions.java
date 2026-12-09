@@ -37,6 +37,13 @@ public final class UnrestLetterActions {
             return t;
         }
         VisLabel note = new WrapLabel();
+        if (UnrestRequest.TRANSFER.equals(r.getKind())) { // GP-02: only list him or refuse
+            t.add(button("gp02_btn_list", UnrestRequests.Answer.LIST, game, r, letter, messages, refresh, note));
+            t.add(button("unrest_btn_refuse", UnrestRequests.Answer.REFUSE, game, r, letter, messages, refresh, note));
+            t.row();
+            t.add(note).colspan(2).left();
+            return t;
+        }
         t.add(button("unrest_btn_release", UnrestRequests.Answer.RELEASE, game, r, letter, messages, refresh, note));
         t.add(button("unrest_btn_terms", UnrestRequests.Answer.TERMS, game, r, letter, messages, refresh, note));
         t.add(button("unrest_btn_promise", UnrestRequests.Answer.PROMISE, game, r, letter, messages, refresh, note));

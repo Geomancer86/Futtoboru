@@ -56,7 +56,10 @@ public class Message implements Serializable {
     private String handledVerdict;   // DEL-01d: how his answer turned out (DelegateTrust outcome code), null until judged
     private Boolean handledByPolicy; // CAREER-04a: answered under a standing desk policy (not handed over by hand), null otherwise
     private String craftNote;        // CAREER-04a: what the secretary learned of it: null not yet, "done", or "await:<practice>"
+    private Boolean isPushing;  // GP-10: the week's digest carries the trainer's pushing-for-a-place lines
+    private String answeredChoice;  // POL-26: the reply button the secretary pressed (its words), null when none recorded
     private Long foldedInto;  // NP-03: the id of the week's digest letter this notice was folded into (null: not folded)
+    private List<String> mentions;  // POL-25: the men and clubs the letter names, as "P:<id>" / "C:<id>" / "N:<id>" (see Mentions); null = none
 
     public Long getId() {
         return id;
@@ -187,6 +190,15 @@ public class Message implements Serializable {
         return expirationDate != null && currentDate.isAfter(expirationDate);
     }
     
+    /** POL-25: the people and clubs the letter names, as {@code kind:id} references; null when it names none */
+    public List<String> getMentions() {
+        return mentions;
+    }
+
+    public void setMentions(List<String> mentions) {
+        this.mentions = mentions;
+    }
+
     public String getSender() {
         return sender;
     }
@@ -331,6 +343,15 @@ public class Message implements Serializable {
         return handledByPersonId != null || handledByRole != null;
     }
 
+    /** GP-10: the trainer's "pushing for a place" lines are in this digest (null: not yet) */
+    public Boolean getIsPushing() {
+        return isPushing;
+    }
+
+    public void setIsPushing(Boolean isPushing) {
+        this.isPushing = isPushing;
+    }
+
     public Long getFoldedInto() {
         return foldedInto;
     }
@@ -358,5 +379,14 @@ public class Message implements Serializable {
 
     public void setCraftNote(String craftNote) {
         this.craftNote = craftNote;
+    }
+
+    /** POL-26: the words of the reply button the secretary pressed, shown in place of the buttons; null when none. */
+    public String getAnsweredChoice() {
+        return answeredChoice;
+    }
+
+    public void setAnsweredChoice(String answeredChoice) {
+        this.answeredChoice = answeredChoice;
     }
 }

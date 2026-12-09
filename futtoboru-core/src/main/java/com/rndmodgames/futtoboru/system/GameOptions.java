@@ -26,7 +26,9 @@ public final class GameOptions {
 
     /** The kinds of letter the player can let pass during a run. Every kind stops by default. */
     public enum StopRule {
-        FIXTURES, PLAYERS, CONTRACTS, CANDIDATES, INJURIES;
+        FIXTURES, PLAYERS, CONTRACTS, CANDIDATES, INJURIES,
+        /** POL-26b: Continue stops the day before a match whose team sheet is not picked (off: the committee picks) */
+        SHEET;
 
         /** "fixtures": the preferences key suffix and the bundle key suffix ({@code settings_stop_fixtures}) */
         public String id() {
@@ -230,6 +232,9 @@ public final class GameOptions {
     /** ARG-PLAY-4 (D71 Q3): a faint "(about £X)" under sums that matter in a non-£ career; on by default */
     public static final boolean DEFAULT_POUND_LINE = true;
     private static volatile boolean poundLine = DEFAULT_POUND_LINE;
+    /** QM-01 (D82 Q-7): the quiet record marks ("estimated", "N of M men from the record" ...); on by default */
+    public static final boolean DEFAULT_RECORD_MARKS = true;
+    private static volatile boolean recordMarks = DEFAULT_RECORD_MARKS;
     /** QOL-INBOX: other clubs' results go into one weekly "Back numbers" digest (on) or arrive one letter each (off) */
     public static final boolean DEFAULT_RESULTS_DIGEST = true;
     private static volatile boolean resultsDigest = DEFAULT_RESULTS_DIGEST;
@@ -353,6 +358,17 @@ public final class GameOptions {
         return followMode;
     }
 
+    /** SUB-INSTANT-STOP: "Ask me at 60' and 75'" (default off): the followed instant result stops for a substitution */
+    private static volatile boolean askAtStops;
+
+    public static boolean askAtStops() {
+        return askAtStops;
+    }
+
+    public static void setAskAtStops(boolean ask) {
+        askAtStops = ask;
+    }
+
     /** MD-01e: null keeps the default */
     public static void setFollowMode(FollowMode mode) {
         followMode = mode == null ? DEFAULT_FOLLOW_MODE : mode;
@@ -419,6 +435,15 @@ public final class GameOptions {
     /** ARG-PLAY-4: true when sums in a non-£ career show "(about £X)" at the era rate */
     public static boolean poundLine() {
         return poundLine;
+    }
+
+    /** QM-01: true when the quiet record marks show */
+    public static boolean recordMarks() {
+        return recordMarks;
+    }
+
+    public static void setRecordMarks(boolean on) {
+        recordMarks = on;
     }
 
     public static void setPoundLine(boolean on) {
@@ -508,7 +533,8 @@ public final class GameOptions {
                 || Signings.MSG_VOTE.equals(type) || Registrations.MSG_REGISTERED.equals(type)
                 || Registrations.MSG_COUNCIL.equals(type) || TeamSheets.MSG_SWAP.equals(type)
                 || TeamSheets.MSG_COMMITTEE_NIGHT.equals(type)
-                || com.rndmodgames.futtoboru.engine.internationals.CallUps.MSG_CALL_UP.equals(type)) {
+                || com.rndmodgames.futtoboru.engine.internationals.CallUps.MSG_CALL_UP.equals(type)
+                || com.rndmodgames.futtoboru.engine.internationals.WorldCupCallUps.MSG.equals(type)) {
             return StopRule.PLAYERS;
         }
         if (ContractManager.MESSAGE_RETAINED_LIST.equals(type) || ContractManager.MESSAGE_REPLIES.equals(type)
@@ -545,10 +571,12 @@ public final class GameOptions {
         lsdStyle = preferences.getLsdStyle();
         todayValue = preferences.getTodayValue();
         poundLine = preferences.getPoundLine();
+        recordMarks = preferences.getRecordMarks();
         resultsDigest = preferences.getResultsDigest();
         feedLevel = preferences.getFeedLevel();
         labelMode = preferences.getLabelMode();
         followMode = preferences.getFollowMode();
+        askAtStops = preferences.getAskAtStops();
         tickerMode = preferences.getTickerMode();
         tickerSpeed = preferences.getTickerSpeed();
         autosaveMode = preferences.getAutosaveMode();
@@ -569,6 +597,7 @@ public final class GameOptions {
         feedLevel = DEFAULT_FEED_LEVEL;
         labelMode = LabelPass.Mode.BALL;
         followMode = DEFAULT_FOLLOW_MODE;
+        askAtStops = false;
         tickerMode = DEFAULT_TICKER_MODE;
         tickerSpeed = DEFAULT_TICKER_SPEED;
         autosaveMode = DEFAULT_AUTOSAVE_MODE;

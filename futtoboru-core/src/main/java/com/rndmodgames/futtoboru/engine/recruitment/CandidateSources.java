@@ -6,9 +6,11 @@ import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.Comparator;
+import java.util.HashSet;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
+import java.util.Set;
 
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Message;
@@ -98,7 +100,6 @@ public final class CandidateSources {
     static final int NOT_RETAINED_AI_TAKES = 2;
     /** a club places one advert in a paper at a time: not again in the same paper within these days */
     public static final int ADVERT_GAP_DAYS = 14;
-    static final String SCOTLAND = "scotland";
     /** bundle key prefixes: an observer role ({@code perceive_role_trainer}) */
     static final String ROLE_KEY = "perceive_role_";
 
@@ -185,7 +186,7 @@ public final class CandidateSources {
 
     /** the club's own pool, else (now and then) a region the secretary knows or a Scottish one */
     private static String letterRegion(SaveGame game, Club club, RandomSource rng) {
-        PoolRegion own = CandidatePools.regionOf(club);
+        PoolRegion own = CandidatePools.regionOf(game, club);
         double u = rng.nextDouble();
         double v = rng.nextDouble();
         int pick = rng.nextInt(1 << 16);
@@ -193,9 +194,9 @@ public final class CandidateSources {
             return own.dataId();
         }
         List<String> regions = new ArrayList<>();
-        boolean scottishClub = own != null && SCOTLAND.equals(own.country());
+        boolean scottishClub = own != null && com.rndmodgames.futtoboru.engine.country.CountryFacts.isPoachSource(own.country());
         for (PoolRegion r : CandidatePools.regions(game)) { // ARG-POOL: the regions this career builds
-            boolean scottish = SCOTLAND.equals(r.country());
+            boolean scottish = com.rndmodgames.futtoboru.engine.country.CountryFacts.isPoachSource(r.country()); // DC-05b: a poached country (Scotland)
             if (r != own && (v < LETTER_SCOTTISH ? scottish && !scottishClub : !scottish)) {
                 regions.add(r.dataId());
             }
@@ -432,7 +433,7 @@ public final class CandidateSources {
         }
         Observers.Observer o = tippers.get(rng.nextInt(tippers.size()));
         List<String> network = o.judgement().getNetwork();
-        PoolRegion own = CandidatePools.regionOf(club);
+        PoolRegion own = CandidatePools.regionOf(game, club);
         String region = network.isEmpty() ? (own != null ? own.dataId() : null)
                 : rng.nextDouble() < 0.7 ? network.get(0) : network.get(rng.nextInt(network.size()));
         // he weighs a few men he knows of and names the one he likes best, by his own (biased) eye
@@ -492,8 +493,7 @@ public final class CandidateSources {
         float minutes = Math.max(Perception.minutes(game, o, p, c), Perception.HEARD_MINUTES);
         List<String> network = o.judgement().getNetwork();
         boolean local = c != null && c.getRegion() != null && !network.isEmpty() && c.getRegion().equals(network.get(0));
-        boolean scot = p.getPerson() != null && p.getPerson().getCountry() != null
-                && SCOTLAND.equals(p.getPerson().getCountry().getDataId());
+        boolean scot = Perception.ofPoachedCountry(p.getPerson());
         Map<Attr, Range> out = new LinkedHashMap<>();
         for (Attr a : Perception.ATTRIBUTES) {
             out.put(a, Perception.perceive(root, o, p, a, minutes, local, scot));
@@ -507,12 +507,43 @@ public final class CandidateSources {
         if (rng.nextDouble() >= AGENT_A_WEEK || data().getAgents().isEmpty()) {
             return;
         }
-        PoolRegion own = CandidatePools.regionOf(club);
-        if (own != null && SCOTLAND.equals(own.country())) {
-            return; // the agents sell Scots to English clubs
+        PoolRegion own = CandidatePools.regionOf(game, club);
+        if (own != null && com.rndmodgames.futtoboru.engine.country.CountryFacts.isPoachSource(own.country())) {
+            return; // the agents sell Scots to English clubs (DC-05b: a poached country's clubs get none)
         }
-        List<Agent> agents = new ArrayList<>(data().getAgents().values());
+        List<Agent> agents = agentsFor(game, club, now);
+        if (agents.isEmpty()) {
+            return;
+        }
         agentWrites(game, club, agents.get(rng.nextInt(agents.size())), now, rng);
+    }
+
+    /**
+     * FIX-ARG65-POOLS: the agents who write to this club now: in their era ({@code from}/{@code until}), serving the
+     * club's country ({@code clubCountries}; a club of no known country: its region's), and selling men of a region
+     * this career builds this season. The player's club and the AI clubs alike (D31).
+     */
+    public static List<Agent> agentsFor(SaveGame game, Club club, LocalDateTime now) {
+        List<Agent> out = new ArrayList<>();
+        if (data() == null || game == null || club == null || now == null) {
+            return out;
+        }
+        int season = CandidatePools.poolSeason(game, now.toLocalDate());
+        String country = club.getCountry() != null ? club.getCountry().getDataId() : null;
+        PoolRegion own = CandidatePools.regionOf(game, club);
+        if (country == null && own != null) {
+            country = own.country();
+        }
+        Set<String> built = new HashSet<>();
+        for (PoolRegion r : CandidatePools.regions(game, season)) {
+            built.add(r.dataId());
+        }
+        for (Agent a : data().getAgents().values()) {
+            if (built.contains(a.region()) && a.writesTo(country, season)) {
+                out.add(a);
+            }
+        }
+        return out;
     }
 
     /**
@@ -562,9 +593,15 @@ public final class CandidateSources {
             }
             return entries;
         }
+        // FIX-ARG65-POOLS: an agent of the club's own country (a representante) writes as one, his fee in the club's money
+        PoolRegion from = data().getPools().get(agent.region());
+        boolean home = from != null && club.getCountry() != null && from.country().equals(club.getCountry().getDataId());
+        String fee = home ? com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club,
+                com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(club, Shortlists.pounds(agent.feePence())))
+                : Money.format(Shortlists.pounds(agent.feePence()));
         post(game, club, now, MSG_AGENT, LanguageModLoader.format("recruit_agent_title", agent.name(), agent.place()),
-                LanguageModLoader.format("recruit_agent_body", entries.size(), regionName(agent.region()), Money.format(
-                        Shortlists.pounds(agent.feePence())), agent.name(), agent.place()),
+                LanguageModLoader.format(home ? "recruit_agent_body_home" : "recruit_agent_body", entries.size(),
+                        regionName(agent.region()), fee, agent.name(), agent.place()),
                 entries);
         return entries;
     }
@@ -754,7 +791,7 @@ public final class CandidateSources {
     static void post(SaveGame game, Club club, LocalDateTime now, String type, String title, String body,
             List<ShortlistEntry> entries) {
         Message m = new Message();
-        m.setId(game.getIdAllocator().nextId());
+        m.setId(game.nextLetterId());
         m.setCategory(MessageCategory.RECRUITMENT);
         m.setMessageType(type);
         m.setPriority(MessagePriority.NORMAL);
@@ -787,7 +824,7 @@ public final class CandidateSources {
     }
 
     static String position(Player p) {
-        return LanguageModLoader.getValue(p.getPosition() != null ? p.getPosition().labelKey() : "position_unknown");
+        return com.rndmodgames.futtoboru.engine.positions.PlaceWords.name(p); // POS-c
     }
 
     static int age(Person person, LocalDateTime now) {

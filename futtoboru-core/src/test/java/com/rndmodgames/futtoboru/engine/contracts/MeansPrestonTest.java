@@ -89,7 +89,7 @@ class MeansPrestonTest extends BaseTest {
 
     /** the Football League with its twelve clubs, as the game has it once the League is formed */
     private static void formLeague(SaveGame g) {
-        com.rndmodgames.futtoboru.data.League league = com.rndmodgames.futtoboru.engine.season.Leagues.topOf(g, com.rndmodgames.futtoboru.engine.season.Leagues.ENGLAND_FL);
+        com.rndmodgames.futtoboru.data.League league = com.rndmodgames.futtoboru.engine.season.Leagues.topOf(g, "england-fl");
         if (league == null) { // a new game founds it in its first days: here it is made at once
             league = new com.rndmodgames.futtoboru.data.League();
             league.setLevel(1);
@@ -99,7 +99,7 @@ class MeansPrestonTest extends BaseTest {
             }
             g.getMainAuthority().getLeagues().add(0, league);
         }
-        assertNotNull(com.rndmodgames.futtoboru.engine.season.Leagues.topOf(g, com.rndmodgames.futtoboru.engine.season.Leagues.ENGLAND_FL), "the game's Football League");
+        assertNotNull(com.rndmodgames.futtoboru.engine.season.Leagues.topOf(g, "england-fl"), "the game's Football League");
         java.util.Collection<String> ids = com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance()
                 .getSeasonLeagueClubs(1888);
         for (Club c : ContractManager.uniqueClubs(g)) {

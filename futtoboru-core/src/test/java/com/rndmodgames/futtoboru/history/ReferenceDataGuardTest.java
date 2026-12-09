@@ -55,7 +55,11 @@ class ReferenceDataGuardTest {
                 // PROMO-91: AI-only foreign leagues (Scotland, Ireland) have no vote of their own, so their membership
                 // follows the season's edition at rollover, as the AI Argentine league follows its real seasons
                 // (producer 5 Dec). Membership only, never matches; a league holding the player's club is skipped (D17).
-                "com/rndmodgames/futtoboru/engine/season/LeagueRollCall.java"));
+                "com/rndmodgames/futtoboru/engine/season/LeagueRollCall.java",
+                // ARG65-07b: the AI Argentine pyramid's new affiliates (clubs the season's sourced edition lists that no league
+                // holds) join from the edition's participants: membership only, never matches or results (D17); it reads
+                // no results.json / "result" records (the READS guard above still covers this file)
+                "com/rndmodgames/futtoboru/engine/season/PyramidRollCall.java"));
         assertTrue(hits.isEmpty(), "a season's real members, entries and AGM outcomes are start state of the start"
                 + " season (DatabaseLoader) or reference (history/), never read by play (D17, LOAD-02):\n"
                 + String.join("\n", hits));

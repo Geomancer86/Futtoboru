@@ -124,7 +124,8 @@ public final class MatchOfficials {
         Official homeUmpire = clubUmpire(pool, home, match.getHomeClubId(), season, null);
         Official awayUmpire = clubUmpire(pool, away, match.getAwayClubId(), season, homeUmpire.id());
         boolean linesmen = match.getMatchDateTime() != null
-                && EraRules.refereeOnField(match.getMatchDateTime().toLocalDate(), EraRules.competitionOf(match));
+                && EraRules.refereeOnField(match.getMatchDateTime().toLocalDate(), EraRules.competitionOf(match),
+                        EraRules.countryOf(home)); // POL-01: a friendly reads the home club's default
         return recorded(new Crew(referee, homeUmpire, awayUmpire, linesmen), match.getOfficials());
     }
 
@@ -226,6 +227,27 @@ public final class MatchOfficials {
         }
         for (Match m : observer.getPlayedMatches()) {
             if (m == null || m.getHomeClubId() == null || m.getAwayClubId() == null) {
+                continue;
+            }
+            for (Official o : of(game, m).all()) {
+                out.merge(o.id(), 1, Integer::sum);
+            }
+        }
+        return out;
+    }
+
+    /**
+     * POL-25: as {@link #exposure(SaveGame, Club)} but only the observer's played matches in the football year of
+     * {@code current}: the "matches taken this season" of an official's card.
+     */
+    public static Map<String, Integer> exposureInSeasonOf(SaveGame game, Club observer, Match current) {
+        Map<String, Integer> out = new HashMap<>();
+        if (game == null || observer == null || current == null || observer.getPlayedMatches() == null) {
+            return out;
+        }
+        int season = seasonOf(current);
+        for (Match m : observer.getPlayedMatches()) {
+            if (m == null || m.getHomeClubId() == null || m.getAwayClubId() == null || seasonOf(m) != season) {
                 continue;
             }
             for (Official o : of(game, m).all()) {

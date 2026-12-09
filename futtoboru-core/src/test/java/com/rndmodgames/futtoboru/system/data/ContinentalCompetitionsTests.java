@@ -50,7 +50,9 @@ class ContinentalCompetitionsTests {
         assertTrue(ec.edition("1957-58").fin().extraTime());
         assertEquals("Internazionale", ec.edition("1964-65").fin().winner());
         assertNull(ec.edition("1965-66"), "the 1965-66 edition is played, not history");
-        assertTrue(shipped.get("copa-libertadores").editions().isEmpty());
+        // CONT-16a: the 1965 final (the holders of 1966) and the 1966 entrants
+        assertEquals("Independiente", shipped.get("copa-libertadores").edition("1965").fin().winner());
+        assertEquals(14, shipped.get("copa-libertadores").edition("1966").entries().size());
     }
 
     @Test

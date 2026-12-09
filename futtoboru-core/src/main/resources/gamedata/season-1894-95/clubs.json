@@ -117,7 +117,24 @@
       "https://en.wikipedia.org/wiki/1894%E2%80%9395_Southern_Football_League",
       "https://en.wikipedia.org/wiki/The_Den"
     ],
-    "notes": "R-63: founded 1885 as Millwall Rovers by workers at J.T. Morton's canning factory on the Isle of Dogs (secretary Jasper Sexton, 17); first match 3 Oct 1885 (lost 5-0 at Fillebrook), first home game 24 Oct 1885 v St Luke's (2-1) on waste ground at Glengall Road. Lord Nelson Ground from 1886-87; Rovers dropped for Millwall Athletic in April 1889; the Athletic Grounds after that (move date not given); forced to North Greenwich in 1901 (Dock Company wanted the land for a timber yard). Founder member and initiator of the Southern League 1894; champions 1894-95 (unbeaten, 12-4-0) and 1895-96; invited to the Football League Second Division in 1895 and declined (travel costs, loyalty to the Southern League). Nickname Dockers, later Lions after the 1899-1900 FA Cup win over Aston Villa. The Den opened 22 Oct 1910. | R-80: North Greenwich 1901-10, then The Den (the-den-1910) from 1910 to 1993."
+    "notes": "R-63: founded 1885 as Millwall Rovers by workers at J.T. Morton's canning factory on the Isle of Dogs (secretary Jasper Sexton, 17); first match 3 Oct 1885 (lost 5-0 at Fillebrook), first home game 24 Oct 1885 v St Luke's (2-1) on waste ground at Glengall Road. Lord Nelson Ground from 1886-87; Rovers dropped for Millwall Athletic in April 1889; the Athletic Grounds after that (move date not given); forced to North Greenwich in 1901 (Dock Company wanted the land for a timber yard). Founder member and initiator of the Southern League 1894; champions 1894-95 (unbeaten, 12-4-0) and 1895-96; invited to the Football League Second Division in 1895 and declined (travel costs, loyalty to the Southern League). Nickname Dockers, later Lions after the 1899-1900 FA Cup win over Aston Villa. The Den opened 22 Oct 1910. | R-80: North Greenwich 1901-10, then The Den (the-den-1910) from 1910 to 1993.",
+    "nameHistory": [
+      {
+        "name": "Millwall Athletic",
+        "from": 1889,
+        "to": 1920,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Millwall_F.C."
+        ]
+      },
+      {
+        "name": "Millwall",
+        "from": 1920,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Millwall_F.C."
+        ]
+      }
+    ]
   },
   {
     "id": "new-brompton",

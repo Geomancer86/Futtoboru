@@ -4,6 +4,7 @@
     "name": "Argentine Association Football League",
     "body": "argentine-association-football-league",
     "country": "argentina",
+    "movesByTable": true,
     "levels": [
       {
         "from": "1893",
@@ -85,15 +86,149 @@
         "up": [
           {
             "kind": "auto",
-            "count": 1
+            "count": 2
           }
         ],
         "down": [],
         "sources": [
-          "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_B_1966_(Argentina)"
+          "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_B_1966_(Argentina)",
+          "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1967_(Argentina)"
         ],
-        "confidence": "placeholder",
-        "notes": "C2-18c (D30): after 1966 the champion (Union de Santa Fe) goes up; the es Wikipedia text also names Deportivo Espanol through a reduced tournament, inconsistent with its own list, so the count is the game's word until the 1967 edition is staged. Nobody goes down."
+        "confidence": "medium",
+        "notes": "C2-18c, ER66-06c: after 1966 two clubs go up (the 1967 Metropolitano page's 'Equipos ascendidos': Union, Primera B champion, and Deportivo Espanol through the reduced tournament; the 1967 zones list both, 22 clubs). Nobody goes down."
+      },
+      {
+        "from": "1967",
+        "until": "1967",
+        "upper": 1,
+        "lower": 2,
+        "up": [
+          {
+            "kind": "auto",
+            "count": 2
+          }
+        ],
+        "down": [
+          {
+            "kind": "auto",
+            "count": 2
+          }
+        ],
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1967_(Argentina)"
+        ],
+        "confidence": "medium",
+        "notes": "ER66-06c: after the 1967 Metropolitano 2 down and 2 up (es Wikipedia: after the Reclasificatorio (six Metropolitano clubs and four of Primera B) Deportivo Espanol and Union went down, Tigre and Los Andes came up for 1968). The game plays no Reclasificatorio, Eliminatorio or Promocion: the Primera's bottom 2 (the Metropolitano's final table) and Primera B's top 2 move (which clubs: the game's own tables, placeholder D30)."
+      },
+      {
+        "from": "1968",
+        "until": "1968",
+        "upper": 1,
+        "lower": 2,
+        "up": [
+          {
+            "kind": "auto",
+            "count": 2
+          }
+        ],
+        "down": [
+          {
+            "kind": "auto",
+            "count": 2
+          }
+        ],
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1968_(Argentina)"
+        ],
+        "confidence": "medium",
+        "notes": "ER66-06c: after the 1968 Metropolitano 2 down and 2 up (es Wikipedia: after the Torneo Reclasificatorio Tigre and Ferro Carril Oeste went down, Union and Deportivo Moron came up for 1969). The game plays no Reclasificatorio, Eliminatorio or Promocion: the Primera's bottom 2 (the Metropolitano's final table) and Primera B's top 2 move (which clubs: the game's own tables, placeholder D30)."
+      },
+      {
+        "from": "1969",
+        "until": "1969",
+        "upper": 1,
+        "lower": 2,
+        "up": [],
+        "down": [
+          {
+            "kind": "auto",
+            "count": 1
+          }
+        ],
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1969_(Argentina)"
+        ],
+        "confidence": "medium",
+        "notes": "ER66-06c: after the 1969 Metropolitano 1 down and 0 up (es Wikipedia: after the relegation stages Deportivo Moron went back to Primera B and no club replaced it (21 clubs in 1970)). The game plays no Reclasificatorio, Eliminatorio or Promocion: the Primera's bottom 1 (the Metropolitano's final table) and Primera B's top 0 move (which clubs: the game's own tables, placeholder D30)."
+      },
+      {
+        "from": "1970",
+        "until": "1970",
+        "upper": 1,
+        "lower": 2,
+        "up": [
+          {
+            "kind": "auto",
+            "count": 1
+          }
+        ],
+        "down": [
+          {
+            "kind": "auto",
+            "count": 3
+          }
+        ],
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1970_(Argentina)"
+        ],
+        "confidence": "medium",
+        "notes": "ER66-06c: after the 1970 Metropolitano 3 down and 1 up (es Wikipedia: Lanus, Union and Quilmes went down; Ferro Carril Oeste came up through the Torneo de Promocion (19 clubs in 1971)). The game plays no Reclasificatorio, Eliminatorio or Promocion: the Primera's bottom 3 (the Metropolitano's final table) and Primera B's top 1 move (which clubs: the game's own tables, placeholder D30)."
+      },
+      {
+        "from": "1971",
+        "until": "1971",
+        "upper": 1,
+        "lower": 2,
+        "up": [
+          {
+            "kind": "auto",
+            "count": 1
+          }
+        ],
+        "down": [
+          {
+            "kind": "auto",
+            "count": 2
+          }
+        ],
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1971_(Argentina)"
+        ],
+        "confidence": "medium",
+        "notes": "ER66-06c: after the 1971 Metropolitano 2 down and 1 up (es Wikipedia: Los Andes and Platense went down (18th and 19th); one club came up (the page names Ferro Carril Oeste in one place and Lanus in another: the count is printed, 18 clubs in 1972)). The game plays no Reclasificatorio, Eliminatorio or Promocion: the Primera's bottom 2 (the Metropolitano's final table) and Primera B's top 1 move (which clubs: the game's own tables, placeholder D30)."
+      },
+      {
+        "from": "1972",
+        "until": "1972",
+        "upper": 1,
+        "lower": 2,
+        "up": [
+          {
+            "kind": "auto",
+            "count": 1
+          }
+        ],
+        "down": [
+          {
+            "kind": "auto",
+            "count": 2
+          }
+        ],
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1972_(Argentina)"
+        ],
+        "confidence": "medium",
+        "notes": "ER66-06c: after the 1972 Metropolitano 2 down and 1 up (es Wikipedia: Banfield and Lanus went down after the Reclasificatorio; All Boys came up (17 clubs in 1973)). The game plays no Reclasificatorio, Eliminatorio or Promocion: the Primera's bottom 2 (the Metropolitano's final table) and Primera B's top 1 move (which clubs: the game's own tables, placeholder D30)."
       },
       {
         "from": "1965",

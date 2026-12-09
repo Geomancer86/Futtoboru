@@ -1,0 +1,455 @@
+{
+  "_comment": "POS-99: positions carried to 1892-93 from the same man's own-article row in the nearest other season (tools/data/carry_positions.py).",
+  "rows": [
+    {
+      "person": "john-lindsay-1862",
+      "club": "accrington",
+      "season": "1892-93",
+      "position": "goalkeeper",
+      "source": "https://en.wikipedia.org/wiki/John_Lindsay_(footballer,_born_1862)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1891-92: position from his own article as printed for that season"
+    },
+    {
+      "person": "william-almond-tottenham-hotspur-1865",
+      "club": "accrington",
+      "season": "1892-93",
+      "position": "half-back",
+      "source": "https://en.wikipedia.org/wiki/Willie_Almond",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "william-shuttleworth-1865",
+      "club": "accrington",
+      "season": "1892-93",
+      "position": "half-back",
+      "source": "https://en.wikipedia.org/wiki/William_Shuttleworth_(footballer)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1891-92: position from his own article as printed for that season"
+    },
+    {
+      "person": "bob-roberts-1859",
+      "club": "aston-villa",
+      "season": "1892-93",
+      "position": "goalkeeper",
+      "source": "https://en.wikipedia.org/wiki/Bob_Roberts_(footballer,_born_1859)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1891-92: position from his own article as printed for that season"
+    },
+    {
+      "person": "nat-walton-1867",
+      "club": "blackburn-rovers",
+      "season": "1892-93",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/Nat_Walton",
+      "confidence": "low",
+      "note": "POS-99: carried from 1891-92: position from his own article as printed for that season"
+    },
+    {
+      "person": "harry-gardiner-1865",
+      "club": "bolton-wanderers",
+      "season": "1892-93",
+      "position": "half-back",
+      "source": "https://en.wikipedia.org/wiki/1894_FA_Cup_final",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "jim-wilson-1865",
+      "club": "bolton-wanderers",
+      "season": "1892-93",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/1894_FA_Cup_final",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "jimmy-munro-1870",
+      "club": "bolton-wanderers",
+      "season": "1892-93",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/Jimmy_Munro_(footballer,_born_1870)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "robert-tannahill-1865",
+      "club": "bolton-wanderers",
+      "season": "1892-93",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/1894_FA_Cup_final",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "archie-bastock-1869",
+      "club": "burton-swifts",
+      "season": "1892-93",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/Archie_Bastock",
+      "confidence": "low",
+      "note": "POS-99: carried from 1891-92: position from his own article as printed for that season"
+    },
+    {
+      "person": "seth-powell-1862",
+      "club": "burton-swifts",
+      "season": "1892-93",
+      "position": "full-back",
+      "source": "https://en.wikipedia.org/wiki/Seth_Powell",
+      "confidence": "low",
+      "note": "POS-99: carried from 1891-92: position from his own article as printed for that season"
+    },
+    {
+      "person": "james-kelly-1865",
+      "club": "celtic",
+      "season": "1892-93",
+      "position": "half-back",
+      "source": "https://en.wikipedia.org/wiki/James_Kelly_(footballer,_born_1865)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1891-92: position from his own article as printed for that season"
+    },
+    {
+      "person": "sandy-mcmahon-1870",
+      "club": "celtic",
+      "season": "1892-93",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/Sandy_McMahon",
+      "confidence": "low",
+      "note": "POS-99: carried from 1891-92: position from his own article as printed for that season"
+    },
+    {
+      "person": "thomas-towie-1865",
+      "club": "celtic",
+      "season": "1892-93",
+      "position": "forward",
+      "source": "https://www.wikidata.org/wiki/Q16198137",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "willie-maley-1868",
+      "club": "celtic",
+      "season": "1892-93",
+      "position": "half-back",
+      "source": "https://en.wikipedia.org/wiki/Willie_Maley",
+      "confidence": "low",
+      "note": "POS-99: carried from 1891-92: position from his own article as printed for that season"
+    },
+    {
+      "person": "joe-lofthouse-1864",
+      "club": "darwen",
+      "season": "1892-93",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/Joe_Lofthouse",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "joe-marsden-1868",
+      "club": "darwen",
+      "season": "1892-93",
+      "position": "full-back",
+      "source": "https://en.wikipedia.org/wiki/Joe_Marsden",
+      "confidence": "low",
+      "note": "POS-99: carried from 1891-92: position from his own article as printed for that season"
+    },
+    {
+      "person": "olphie-stanfield-1869",
+      "club": "distillery",
+      "season": "1892-93",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/Olphert_Stanfield",
+      "confidence": "low",
+      "note": "POS-99: carried from 1891-92: position from his own article as printed for that season"
+    },
+    {
+      "person": "george-forbes-1868",
+      "club": "glentoran",
+      "season": "1892-93",
+      "position": "full-back",
+      "source": "https://en.wikipedia.org/wiki/George_Forbes_(footballer,_born_1868)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1891-92: position from his own article as printed for that season"
+    },
+    {
+      "person": "david-ellis-1865",
+      "club": "heart-of-midlothian",
+      "season": "1892-93",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/Dave_Ellis_(footballer)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1891-92: position from his own article as printed for that season"
+    },
+    {
+      "person": "harry-marshall-1865",
+      "club": "heart-of-midlothian",
+      "season": "1892-93",
+      "position": "half-back",
+      "source": "https://en.wikipedia.org/wiki/Harry_Marshall_(Scottish_footballer)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1891-92: position from his own article as printed for that season"
+    },
+    {
+      "person": "tom-chambers-1865",
+      "club": "heart-of-midlothian",
+      "season": "1892-93",
+      "position": "inside-right",
+      "source": "https://londonhearts.com/scores/newplayers/h00296.html",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "peter-meehan-1865",
+      "club": "hibernian",
+      "season": "1892-93",
+      "position": "full-back",
+      "source": "https://en.wikipedia.org/wiki/Peter_Meehan",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "jack-peden-1863",
+      "club": "linfield",
+      "season": "1892-93",
+      "position": "left-wing",
+      "source": "https://en.wikipedia.org/wiki/Jack_Peden",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "andrew-hannah-1864",
+      "club": "liverpool",
+      "season": "1892-93",
+      "position": "full-back",
+      "source": "https://en.wikipedia.org/wiki/Andrew_Hannah",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "duncan-mclean-1868",
+      "club": "liverpool",
+      "season": "1892-93",
+      "position": "full-back",
+      "source": "https://en.wikipedia.org/wiki/Duncan_McLean_(footballer,_born_1868)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1891-92: position from his own article as printed for that season"
+    },
+    {
+      "person": "james-mcbride-1865",
+      "club": "liverpool",
+      "season": "1892-93",
+      "position": "half-back",
+      "source": "https://en.wikipedia.org/wiki/James_McBride_(footballer)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "john-miller-1870",
+      "club": "liverpool",
+      "season": "1892-93",
+      "position": "forward",
+      "source": "https://www.wikidata.org/wiki/Q3413117",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "john-smith-1866-2",
+      "club": "liverpool",
+      "season": "1892-93",
+      "position": "forward",
+      "source": "https://www.wikidata.org/wiki/Q6258336",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "willie-graham-1865",
+      "club": "newcastle-east-end",
+      "season": "1892-93",
+      "position": "half-back",
+      "source": "https://www.wikidata.org/wiki/Q8021538",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "alf-farman-1869",
+      "club": "newton-heath",
+      "season": "1892-93",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/Alf_Farman",
+      "confidence": "low",
+      "note": "POS-99: carried from 1891-92: position from his own article as printed for that season"
+    },
+    {
+      "person": "harry-daft-1866",
+      "club": "nottingham-forest",
+      "season": "1892-93",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/Harry_Daft",
+      "confidence": "low",
+      "note": "POS-99: carried from 1891-92: position from his own article as printed for that season"
+    },
+    {
+      "person": "neil-mccallum-1868",
+      "club": "nottingham-forest",
+      "season": "1892-93",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/Neil_McCallum_(footballer,_born_1868)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1891-92: position from his own article as printed for that season"
+    },
+    {
+      "person": "alf-shelton-1865",
+      "club": "notts-county",
+      "season": "1892-93",
+      "position": "half-back",
+      "source": "https://en.wikipedia.org/wiki/Alf_Shelton",
+      "confidence": "low",
+      "note": "POS-99: carried from 1891-92: position from his own article as printed for that season"
+    },
+    {
+      "person": "george-toone-1868",
+      "club": "notts-county",
+      "season": "1892-93",
+      "position": "goalkeeper",
+      "source": "https://en.wikipedia.org/wiki/George_Toone_(footballer,_born_1868)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1891-92: position from his own article as printed for that season"
+    },
+    {
+      "person": "harry-daft-1866",
+      "club": "notts-county",
+      "season": "1892-93",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/Harry_Daft",
+      "confidence": "low",
+      "note": "POS-99: carried from 1891-92: position from his own article as printed for that season"
+    },
+    {
+      "person": "walter-arnott-1861",
+      "club": "queens-park",
+      "season": "1892-93",
+      "position": "full-back",
+      "source": "https://en.wikipedia.org/wiki/Walter_Arnott",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "donald-gow-1868",
+      "club": "rangers",
+      "season": "1892-93",
+      "position": "full-back",
+      "source": "https://en.wikipedia.org/wiki/Donald_Gow",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "john-lindsay-1862",
+      "club": "renton",
+      "season": "1892-93",
+      "position": "goalkeeper",
+      "source": "https://en.wikipedia.org/wiki/John_Lindsay_(footballer,_born_1862)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1891-92: position from his own article as printed for that season"
+    },
+    {
+      "person": "john-murray-1865-2",
+      "club": "renton",
+      "season": "1892-93",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/John_Murray_(footballer,_born_1874)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1891-92: position from his own article as printed for that season"
+    },
+    {
+      "person": "joseph-lindsay-1865",
+      "club": "renton",
+      "season": "1892-93",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/Joseph_Lindsay",
+      "confidence": "low",
+      "note": "POS-99: carried from 1891-92: position from his own article as printed for that season"
+    },
+    {
+      "person": "thomas-towie-1865",
+      "club": "renton",
+      "season": "1892-93",
+      "position": "forward",
+      "source": "https://www.wikidata.org/wiki/Q16198137",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "charlie-leatherbarrow-1865",
+      "club": "rotherham-town",
+      "season": "1892-93",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/Charlie_Leatherbarrow",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "percy-watson-1865",
+      "club": "rotherham-town",
+      "season": "1892-93",
+      "position": "full-back",
+      "source": "https://en.wikipedia.org/wiki/Percy_Watson_(English_footballer)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "walter-arnott-1861",
+      "club": "st-bernards",
+      "season": "1892-93",
+      "position": "full-back",
+      "source": "https://en.wikipedia.org/wiki/Walter_Arnott",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "alex-lochhead-1863",
+      "club": "third-lanark",
+      "season": "1892-93",
+      "position": "half-back",
+      "source": "https://en.wikipedia.org/wiki/Alex_Lochhead",
+      "confidence": "low",
+      "note": "POS-99: carried from 1891-92: position from his own article as printed for that season"
+    },
+    {
+      "person": "archie-bastock-1869",
+      "club": "west-bromwich-albion",
+      "season": "1892-93",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/Archie_Bastock",
+      "confidence": "low",
+      "note": "POS-99: carried from 1891-92: position from his own article as printed for that season"
+    },
+    {
+      "person": "charlie-perry-1864",
+      "club": "west-bromwich-albion",
+      "season": "1892-93",
+      "position": "half-back",
+      "source": "https://en.wikipedia.org/wiki/Charlie_Perry_(footballer,_born_1866)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1891-92: position from his own article as printed for that season"
+    },
+    {
+      "person": "willie-groves-1865",
+      "club": "west-bromwich-albion",
+      "season": "1892-93",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/Willie_Groves",
+      "confidence": "low",
+      "note": "POS-99: carried from 1891-92: position from his own article as printed for that season"
+    },
+    {
+      "person": "joe-davies-1864",
+      "club": "wolverhampton-wanderers",
+      "season": "1892-93",
+      "position": "half-back",
+      "source": "https://en.wikipedia.org/wiki/Joe_Davies_(footballer_born_1864)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1891-92: position from his own article as printed for that season"
+    }
+  ]
+}

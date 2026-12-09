@@ -105,9 +105,9 @@ class Carry92RolloverTests extends BaseTest {
         assertEquals(LocalDate.of(1893, 9, 2), o93, start + ": 1893-94 opens on 2 September 1893");
 
         // the era: one division of 14 in 1891-92; two with test matches from 1892-93, First 16, Second 12 then 15
-        EraProfile.Resolved e91 = EraRules.at(o91, Leagues.FOOTBALL_LEAGUE);
-        EraProfile.Resolved e92 = EraRules.at(o92, Leagues.FOOTBALL_LEAGUE);
-        EraProfile.Resolved e93 = EraRules.at(o93, Leagues.FOOTBALL_LEAGUE);
+        EraProfile.Resolved e91 = EraRules.at(o91, "football-league");
+        EraProfile.Resolved e92 = EraRules.at(o92, "football-league");
+        EraProfile.Resolved e93 = EraRules.at(o93, "football-league");
         assertEquals(1, EraRules.divisions(e91), start + ": one division in 1891-92");
         assertEquals(14, e91.getInt(ReElectionManager.TOP_DIVISION_CLUBS));
         assertEquals(2, EraRules.divisions(e92), start + ": the Second Division from 1892-93");

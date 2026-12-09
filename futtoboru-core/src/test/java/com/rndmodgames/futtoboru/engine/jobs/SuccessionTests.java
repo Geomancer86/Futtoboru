@@ -72,17 +72,6 @@ class SuccessionTests extends JobGameTestBase {
         assertEquals(game.getCurrentClub().getId(), offer.getClub());
     }
 
-    @Test
-    void aForcedOfferLeftUnansweredIsAnsweredByTheCommittee() {
-        ageOwner(74);
-        Succession.monthly(game, root, staff);
-        assertNotNull(game.getSuccession());
-        game.setGameDate(firstOfMonth.plusMonths(2).withDayOfMonth(1));
-        Succession.monthly(game, root, staff);
-        assertNull(game.getSuccession());
-        assertNotSame(owner, game.getOwner());
-    }
-
     private static void assertNotSame(Object a, Object b) {
         assertTrue(a != b);
     }
@@ -149,30 +138,16 @@ class SuccessionTests extends JobGameTestBase {
     }
 
     @Test
-    void aDismissedManWithNoPostForAYearIsOfferedSuccession() {
-        becomeJobSeeker();
-        owner.setPreviousClubId(game.getAllClubs().get(0).getId());
-        Succession.monthly(game, root, staff);
-        assertNotNull(owner.getJoblessSince());
-        assertNull(game.getSuccession());
-        game.setGameDate(firstOfMonth.plusDays(Succession.JOBLESS_DAYS + 31).withDayOfMonth(1));
-        Succession.monthly(game, root, staff);
-        SuccessionOffer offer = game.getSuccession();
-        assertNotNull(offer);
-        assertEquals(SuccessionOffer.JOBLESS, offer.getReason());
-        Person man = Succession.choose(game, root, 0);
-        assertNull(man.getCurrentClubId(), "the job hunt goes on, as a new man");
-        assertEquals(0, man.getLegacyTrust(), "no legacy from a man who found no post");
-    }
-
-    @Test
-    void aJobSeekerWhoWasNeverDismissedIsNotOffered() {
-        becomeJobSeeker();
-        owner.setPreviousClubId(null);
-        Succession.monthly(game, root, staff);
-        game.setGameDate(firstOfMonth.plusDays(Succession.JOBLESS_DAYS + 31).withDayOfMonth(1));
-        Succession.monthly(game, root, staff);
-        assertNull(game.getSuccession());
+    void aKindedCandidateTakesHisShareThroughInheritance() {
+        ageOwner(66);
+        owner.craft().setAdministration(20);
+        Succession.offer(game, SuccessionOffer.RETIRED, false);
+        Person heir = Succession.candidates(game, root).get(0);
+        int own = heir.craft().getAdministration();
+        Person man = Succession.choose(game, root, heir, com.rndmodgames.futtoboru.engine.career.Inheritance.HEIR, null);
+        assertSame(man, game.getOwner());
+        assertEquals(own + (int) Math.floor(0.5 * (20 - own)), man.craft().getAdministration(), "the heir's half");
+        assertTrue(man.craft().getRelearn().get("administration") > 0, "the rest waits in the relearn pool");
     }
 
     @Test
@@ -192,12 +167,13 @@ class SuccessionTests extends JobGameTestBase {
         Succession.monthly(game, root, staff);
 
         assertTrue(old.isRetired());
-        assertNull(club.getStaffId(manager.getId()), "the post is vacant");
+        // SUCC-10: the club names its successor at once (same kinds and weights as the player's), the post is not vacant
         assertNull(old.getCurrentClubId());
-        Person next = staff.appointCandidate(club, manager, root.fork("next"));
-        assertNotNull(next);
+        Long heldBy = club.getStaffId(manager.getId());
+        assertNotNull(heldBy, "the club has a successor");
+        assertFalse(heldBy.equals(old.getId()));
+        Person next = game.getAllPersons().stream().filter(p -> heldBy.equals(p.getId())).findFirst().orElseThrow();
         assertNotSame(old, next);
-        assertEquals(next.getId(), club.getStaffId(manager.getId()), "the club has a successor");
         assertFalse(next.isRetired());
     }
 

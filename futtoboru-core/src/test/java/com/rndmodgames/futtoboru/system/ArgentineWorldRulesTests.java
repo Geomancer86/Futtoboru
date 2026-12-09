@@ -94,8 +94,8 @@ class ArgentineWorldRulesTests {
     @Test
     void theBodiesAndOfficesFollowTheClubsCountry() {
         LivingHistoryData data = LivingHistoryData.loadDefault();
-        assertEquals(AuthorityOverview.BODIES, AuthorityOverview.bodiesFor(data, "england"), "England unchanged");
-        assertEquals(AuthorityOverview.BODIES, AuthorityOverview.bodiesFor(data, null), "no club: unchanged");
+        assertEquals(AuthorityOverview.bodies(), AuthorityOverview.bodiesFor(data, "england"), "England unchanged");
+        assertEquals(AuthorityOverview.bodies(), AuthorityOverview.bodiesFor(data, null), "no club: unchanged");
         assertEquals(List.of("aafl"), AuthorityOverview.bodiesFor(data, "argentina"));
         assertEquals(List.of("sfa", "scottish-league"), AuthorityOverview.bodiesFor(data, "scotland"));
         assertEquals("england", AuthorityOverview.countryOf(data, data.body("football-league")), "under the FA");

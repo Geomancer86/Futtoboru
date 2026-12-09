@@ -99,6 +99,17 @@ class MidSeasonReleaseTests extends BaseTest {
     }
 
     @Test
+    void aClubPaidTheYearRoundPaysThePlayingWageInTheCloseSeason() {
+        Player man = lastMan(mine);
+        PlayerContract c = mine.getContractForPlayer(man.getId());
+        c.setSummerWage(ContractBand.ofShillings(10));
+        java.time.LocalDate june = java.time.LocalDate.of(1889, 6, 30); // close season, one week left
+        assertEquals(10 * 12, MidSeasonRelease.payUpPence(mine, c, june), "summer pay in the close season");
+        mine.setWageScale(BigDecimal.ONE); // PLAY65-01: a pack's stated wage bill, paid year round (FIX-ARG-WAGES)
+        assertEquals(30 * 12, MidSeasonRelease.payUpPence(mine, c, june), "the playing wage the year round");
+    }
+
+    @Test
     void theCostIsBookedAndHeLeavesTheBooksAndJoinsTheFreeAgents() {
         Player man = lastMan(mine);
         int before = mine.getPlayers().size();

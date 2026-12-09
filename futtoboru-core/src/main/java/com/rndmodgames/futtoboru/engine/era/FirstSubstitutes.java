@@ -48,7 +48,7 @@ public final class FirstSubstitutes {
             return out;
         }
         String competition = EraRules.competitionOf(game, match);
-        boolean before = ruledBeforeTheGame(game, competition);
+        boolean before = ruledBeforeTheGame(game, competition, EraRules.homeCountryOf(game, match));
         Club own = game.getCurrentClub();
         for (Substitution s : match.getSubstitutions()) {
             Club club = s == null || s.getClubId() == null ? null : game.getClubById(s.getClubId());
@@ -79,13 +79,13 @@ public final class FirstSubstitutes {
     }
 
     /** @return true when substitutes were already allowed in the competition on the day before the game began */
-    static boolean ruledBeforeTheGame(SaveGame game, String competition) {
+    static boolean ruledBeforeTheGame(SaveGame game, String competition, String homeCountry) {
         LocalDateTime start = game.getGameStartDate();
         if (start == null) {
             return false;
         }
         LocalDate dayBefore = start.toLocalDate().minusDays(1);
-        return PostwarRules.substitutesAllowed(EraRules.at(dayBefore, null, competition));
+        return PostwarRules.substitutesAllowed(EraRules.matchAt(dayBefore, competition, homeCountry));
     }
 
     /** @return true when the id was not yet in the save's announced list (it is now) */

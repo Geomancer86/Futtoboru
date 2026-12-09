@@ -28,3 +28,13 @@ def test_manifest_and_squads(season):
     people = {p["id"]: p for p in json.loads((pack / "people.json").read_text(encoding="utf-8"))}
     men = [people[x] for s in squads for x in s["players"] if x in people]
     assert any(p.get("generated") for p in men)  # fillers are labelled, never passed off as sourced
+
+
+def test_the_pre_league_1890_pack_reaches_l2_as_a_leagueless_season():
+    """ARG-PLAY-8b: no league edition, so the gate judges its clubs, grounds, squads, economy and era rules."""
+    sj = json.loads((pack_gate.STAGING / "seasons" / "1890" / "season.json").read_text(encoding="utf-8"))
+    assert pack_gate.pack_ready.is_leagueless(sj)
+    res = pack_gate.evaluate("1890")
+    assert LEVELS[res["level"]] >= 2, [c["key"] for c in res["conditions"] if c["pass"]["L2"] is False]
+    m = json.loads((ROOT / "season-1890" / "pack.json").read_text(encoding="utf-8"))
+    assert m["level"] == "L2" and m["squadTarget"] == 16

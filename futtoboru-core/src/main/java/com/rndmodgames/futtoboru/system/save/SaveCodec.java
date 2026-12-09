@@ -64,7 +64,7 @@ import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
  *   <li><b>Game objects</b> (the eight tables) are written exactly once, sorted by runtime id; everywhere else a
  *       reference to one is its runtime id. On load every table entry becomes one object first, then the fields are
  *       read, so every reference resolves to that single object.</li>
- *   <li>Everything else (messages, contracts, finances, jobs, scripts, snapshots, the id allocator) is plain state
+ *   <li>Everything else (messages, contracts, finances, jobs, scripts, snapshots, the id allocators) is plain state
  *       owned by one object and written inside it.</li>
  *   <li>A reference that doesn't resolve is left out (null, or dropped from its list) and reported in
  *       {@link LoadResult#getProblems()}; loading goes on.</li>
@@ -88,12 +88,23 @@ public final class SaveCodec {
      * 10: a club's committee wage band is in its book money, ECO-11;
      * 11: clubs have an optional latched {@code rung} and a top post's person a {@code contractTitle}; an older save's
      * {@code manager} loads as a secretary-manager and every club latches its rung on load
-     * ({@link com.rndmodgames.futtoboru.engine.club.TopPost}), MGR-03b).
+     * ({@link com.rndmodgames.futtoboru.engine.club.TopPost}), MGR-03b;
+     * 12: the game holds its regen profile pool ({@code game.regenProfiles}); an older save gets it built from the
+     * record (source A) on load ({@link com.rndmodgames.futtoboru.engine.regen.RegenProfiles#ensure}), RG-4;
+     * 13: every league, club and domestic competition carries its country ({@code country}, {@code countryId}); an
+     * older save's objects without one get England's ({@link SaveMigrations#addCountries}), DC-02;
+     * 14: persons have an optional {@code family} (spouse, children, siblings, the marriage letters' state); an older
+     * save's owner gets a seeded family backfilled on load ({@link #FAMILY_BACKFILL_BEFORE}), SUCC-05).
      */
-    public static final int SAVE_VERSION = 11;
+    public static final int SAVE_VERSION = 14;
+
+    /** SUCC-05: a save older than this version gets its owner's family drawn on load (siblings; marriage, children) */
+    public static final int FAMILY_BACKFILL_BEFORE = 14;
 
     /** CAREER-02: a save older than this version gets the player's secretary's fame rebuilt from his career record. */
     public static final int FAME_BACKFILL_BEFORE = 7;
+    /** RG-4: a save older than this has no regen profile pool; the load builds it (source A) */
+    public static final int REGEN_POOL_BEFORE = 12;
 
     /** SAVE-RED: a save older than this version is an older career that E06-FLIP switches to the ECS engine on load. */
     public static final int ENGINE_SWITCH_BEFORE = 5;
@@ -184,6 +195,27 @@ public final class SaveCodec {
      * @param saveName the name the player gave the save (shown in the load list)
      */
     public static void encodeTo(SaveGame game, String saveName, LocalDateTime savedAt, Writer out) {
+        prepare(game);
+        encodePreparedTo(game, saveName, savedAt, out, key -> { });
+    }
+
+    /** FIX-SAVE-HANG-a: the step keys {@link #encodePreparedTo} reports, in order (the progress bar's steps) */
+    public static List<String> encodeStepKeys() {
+        List<String> keys = new ArrayList<>();
+        keys.add("save_step_gathering");
+        keys.add("save_step_game");
+        for (Kind<?> kind : KINDS) {
+            keys.add("save_step_" + kind.table);
+        }
+        return keys;
+    }
+
+    /**
+     * FIX-SAVE-HANG-a: the first part of {@link #encodeTo}, the only one that changes the live game (the fill-ups and
+     * the pruning that make save -> load -> save identical). Run on the thread that owns the game (the render thread)
+     * before {@link #encodePreparedTo} goes to a worker, so a screen drawn meanwhile never sees a list change.
+     */
+    public static void prepare(SaveGame game) {
         // FIX-06: the same current-country fill-up the load does (PT-E01), so save -> load -> save is identical
         SaveDefaults.fillCurrentCountry(game.getAllPersons());
         // SAVE-02: old report letters, old replays and thinned attribute snapshots go, on the live game too
@@ -192,6 +224,15 @@ public final class SaveCodec {
         com.rndmodgames.futtoboru.engine.finances.BookMoney.assign(game.getAllClubs(), game.getGameDate());
         // MGR-03b: the same latch and titles the load gives, so save -> load -> save is identical
         com.rndmodgames.futtoboru.engine.club.TopPost.ensure(game);
+    }
+
+    /**
+     * FIX-SAVE-HANG-a: the second part of {@link #encodeTo}, after {@link #prepare}: it reads the game, so it may run on
+     * a save worker while the world is frozen. {@code step} hears each of {@link #encodeStepKeys()} as it begins.
+     */
+    public static void encodePreparedTo(SaveGame game, String saveName, LocalDateTime savedAt, Writer out,
+            java.util.function.Consumer<String> step) {
+        step.accept("save_step_gathering");
         Writing w = collect(game);
         Json json = w.json;
 
@@ -215,10 +256,12 @@ public final class SaveCodec {
         json.writeArrayEnd();
         json.writeValue("savedAt", savedAt.withNano(0).toString());
         writeSummary(json, game, saveName);
+        step.accept("save_step_game");
         json.writeObjectStart("game");
         json.writeFields(game);
         json.writeObjectEnd();
         for (Kind<?> kind : KINDS) {
+            step.accept("save_step_" + kind.table);
             json.writeArrayStart(kind.table);
             for (Object o : w.tables.get(kind).values()) {
                 json.writeObjectStart();
@@ -534,7 +577,10 @@ public final class SaveCodec {
             // ECO-06 + ECO-11: the books and the contract terms stay in each club's money (no conversion)
             LoadResult result = new Reading(root).read();
             if (result.isLoaded() && result.getGame() != null) {
-                // E-01b: a player the save and the data give no position (e.g. moved in the data since) gets the
+                // POL-03: letters have their own id counter (optional field, no version bump); an older save starts it
+                // above every letter it holds, first, before any load step below writes a letter
+                result.getGame().reserveLetterIds();
+                // E-01b:a player the save and the data give no position (e.g. moved in the data since) gets the
                 // slot his squad is shortest of
                 com.rndmodgames.futtoboru.system.generators.PositionAssigner.fillMissing(
                         result.getGame().getAllClubs(), "loaded save");
@@ -571,6 +617,9 @@ public final class SaveCodec {
                 }
                 // TRF-03: an old save's single SFA flag becomes one SFA bar on the man (optional field, no version bump)
                 com.rndmodgames.futtoboru.engine.recruitment.Bars.migrate(loaded);
+                // RG-3a: a man an older save gives no ceiling gets one from his ability and age (optional field, no
+                // dice, no version bump; a current save has them all, so the load stays idempotent)
+                com.rndmodgames.futtoboru.engine.season.Ceiling.backfill(loaded);
                 // CAREER-02: a career from before the fame log is not stuck at 50
                 if (parsed.fileVersion < FAME_BACKFILL_BEFORE) {
                     com.rndmodgames.futtoboru.engine.jobs.SecretaryFame.backfill(loaded);
@@ -578,11 +627,6 @@ public final class SaveCodec {
                 // FIX-ECORATE: the pound rate is read on the loaded game's day
                 com.rndmodgames.futtoboru.engine.finances.BookMoney.useDay(
                         loaded.getGameDate() == null ? null : loaded.getGameDate().toLocalDate());
-                // ECO-05: a club the save gives no book money (none should: the v9 step tags them) gets its country's
-                com.rndmodgames.futtoboru.engine.finances.BookMoney.assign(loaded.getAllClubs(), loaded.getGameDate());
-                // MGR-03b: an older save's manager becomes a secretary-manager, every club latches its rung and every
-                // top post gets his title (a current save has them already: the load stays idempotent)
-                com.rndmodgames.futtoboru.engine.club.TopPost.ensure(loaded);
                 // CLUB-ARRIVALS: a save from before arrivals takes in the clubs formed since its start, one paper item
                 // (a save the day loop kept up to date has none: the load stays idempotent)
                 if (loaded.getSeed() != null && loaded.getGameDate() != null) {
@@ -590,11 +634,36 @@ public final class SaveCodec {
                             new com.rndmodgames.futtoboru.engine.season.ClubArrivals.Context(loaded,
                                     DatabaseLoader.getInstance(), RandomSource.seeded(loaded.getSeed()),
                                     com.rndmodgames.futtoboru.engine.season.ClubArrivals.intoGame(loaded)));
+                    // ARG67-04: a save made before its data had regional pyramids gains their full divisions (their
+                    // clubs arrive, a creation script makes each league for its next season); a save that has them,
+                    // and every save while the data has no regional pyramid, is left as it was
+                    com.rndmodgames.futtoboru.engine.season.RegionalLeagues.joinOnLoad(loaded,
+                            DatabaseLoader.getInstance(), RandomSource.seeded(loaded.getSeed()).fork("regional-join"));
                 }
+                // ECO-05: a club the save gives no book money (none should: the v9 step tags them) gets its country's.
+                // FIX-REDDEV: after the arrivals, so a club the catch-up just took in opens its books on the loaded
+                // day as the save would (before, it kept pounds until the next save opened them on that day)
+                com.rndmodgames.futtoboru.engine.finances.BookMoney.assign(loaded.getAllClubs(), loaded.getGameDate());
+                // MGR-03b: an older save's manager becomes a secretary-manager, every club latches its rung and every
+                // top post gets his title (a current save has them already: the load stays idempotent); FIX-REDDEV:
+                // after the arrivals too, as the save does
+                com.rndmodgames.futtoboru.engine.club.TopPost.ensure(loaded);
                 if (loaded.getCandidatePoolSeason() == null && loaded.getSeed() != null
                         && loaded.getGameDate() != null) {
                     com.rndmodgames.futtoboru.engine.recruitment.Recruitment.afterDay(loaded, loaded.getGameDate(),
                             RandomSource.seeded(loaded.getSeed()));
+                }
+                // RG-4 (last, once the world is complete): a save from before the regen pool (v11 or older) gets its source A profiles from the world it
+                // holds; a current save has its pool (even an empty one), so the load stays idempotent. RG-6 (D31): a
+                // current save without one (a hand-built game) is left as saved, so save-load-save is stable
+                if (parsed.fileVersion < REGEN_POOL_BEFORE) {
+                    com.rndmodgames.futtoboru.engine.regen.RegenProfiles.ensure(loaded,
+                            DatabaseLoader.getInstance().getGameData());
+                }
+                // SUCC-05 (D83): a save from before families (v13 or older) gets its owner's family, seeded; a current
+                // save has its own (or none drawn yet), so the load stays idempotent
+                if (parsed.fileVersion < FAMILY_BACKFILL_BEFORE) {
+                    com.rndmodgames.futtoboru.engine.career.FamilyLife.backfill(loaded);
                 }
             }
             return result;

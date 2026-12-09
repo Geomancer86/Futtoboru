@@ -103,6 +103,7 @@ class ScottishCupLayoutTest extends BaseTest {
     void theScottishCupPageShowsItsEditionAndWhyForestIsNotInIt() {
         PlayerBot.Strategy s = new PlayerBot.Strategy();
         s.clubDataId = "nottingham-forest";
+        s.alsoCountries = java.util.List.of("scotland", "ireland"); // DC-03c: an unticked Scotland founds no cup
         PlayerBot bot = PlayerBot.newGame(1888L, s);
         SaveGame g = bot.game();
         LocalDateTime founded = LocalDateTime.of(1890, 4, 30, 0, 0);

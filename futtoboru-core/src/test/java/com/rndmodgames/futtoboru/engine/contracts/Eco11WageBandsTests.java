@@ -4,6 +4,7 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
 import static org.junit.jupiter.api.Assertions.assertNull;
 import static org.junit.jupiter.api.Assertions.assertSame;
+import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.math.BigDecimal;
 import java.time.LocalDate;
@@ -54,6 +55,13 @@ class Eco11WageBandsTests extends BaseTest {
         assertEquals(0, BigDecimal.valueOf(100).compareTo(top.weeklyMax()), "Haynes's £100 a week");
         assertEquals("band-small-1961", data().band("small", LocalDate.of(1965, 9, 1)).getDataId());
         assertEquals("gbp", top.getCurrency());
+        // ARG65-WAGE part 2: the Division 1 top of 1965-66 stays the Haynes £100 (no staged anchor is higher; Banks's
+        // £60 at Leicester, RP-31e, is inside it), the middling and small tops £45 and £25
+        WageRecord d1 = data().band("leading", LocalDate.of(1965, 9, 1));
+        assertEquals(0, BigDecimal.valueOf(100).compareTo(d1.weeklyMax()));
+        assertTrue(d1.weeklyMax().compareTo(BigDecimal.valueOf(60)) > 0);
+        assertEquals(0, BigDecimal.valueOf(45).compareTo(data().band("middling", LocalDate.of(1965, 9, 1)).weeklyMax()));
+        assertEquals(0, BigDecimal.valueOf(25).compareTo(data().band("small", LocalDate.of(1965, 9, 1)).weeklyMax()));
     }
 
     @Test

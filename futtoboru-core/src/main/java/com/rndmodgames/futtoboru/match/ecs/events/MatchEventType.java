@@ -95,7 +95,14 @@ public enum MatchEventType {
      * allow: side = the side, actor = the man he meant to take off (his ref), other = -1; data = bench place |
      * {@code SubstitutionSystem.Refusal} ordinal &lt;&lt; 8. Its report line is {@code Refusal.key()}.
      */
-    SUB_REFUSED(24);
+    SUB_REFUSED(24),
+    /**
+     * PEN-WHISTLE: a penalty kick awarded (from 1891, {@code RulesProfile#penalties}), on the tick the referee gives
+     * it: side = the side that will take it, actor = the offender, other = the man wronged (-1 for a handball); x, y =
+     * where the offence was; data = the LawRecord type (FOUL, HANDBALL or CARRYING). The kick's result is the later
+     * {@link #PENALTY}; this one is for the referee's whistle and has no reporter's line.
+     */
+    PENALTY_AWARDED(25);
 
     private static final MatchEventType[] BY_CODE = new MatchEventType[32];
     static {

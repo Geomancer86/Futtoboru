@@ -41,6 +41,11 @@ public final class LeagueDistributions {
 
     /** The tag of the income record, so the books can name it */
     public static final String TAG = "LEAGUE_DISTRIBUTION";
+    /**
+     * FU-LEVYTAG: the tag of the levy share, its own line in the books. Saves from before it hold the levy under
+     * {@link #TAG}, mixed with pools and TV; the forecast cannot split those records.
+     */
+    public static final String LEVY_TAG = "LEAGUE_LEVY_SHARE";
     /** The message type of the letter to the player's club */
     public static final String MESSAGE_TYPE = "FINANCE_LEAGUE_DISTRIBUTION";
     public static final String POOLS = "pools";
@@ -72,16 +77,29 @@ public final class LeagueDistributions {
     private LeagueDistributions() {
     }
 
-    /** The shipped records (the same as the data file), for a game data without the file. */
+    static final String RESOURCE = "gamedata/core/finances/league_distributions.json";
+
+    /**
+     * The shipped records (the core data file read from the classpath), for a game data without the file. DC-06r
+     * (D80): no body or competition is named in the code.
+     */
     public static List<Distribution> defaults() {
-        List<String> fl = List.of("football-league", "football-league-second", "football-league-third",
-                "football-league-fourth");
         List<Distribution> s = new ArrayList<>();
-        s.add(new Distribution("league-dist-fl-pools-1959", "football-league", POOLS, 1959, new BigDecimal("245000"),
-                92, fl));
-        s.add(new Distribution("league-dist-sl-pools-1959", "scottish-league", POOLS, 1959, new BigDecimal("50000"),
-                37, List.of("scottish-league", "scottish-league-second")));
-        s.add(new Distribution("league-dist-fl-tv-1964", "football-league", TV, 1964, new BigDecimal("5000"), 92, fl));
+        try (java.io.InputStream in = LeagueDistributions.class.getClassLoader().getResourceAsStream(RESOURCE)) {
+            if (in == null) {
+                return s;
+            }
+            com.badlogic.gdx.utils.JsonValue root = new com.badlogic.gdx.utils.JsonReader()
+                    .parse(new String(in.readAllBytes(), java.nio.charset.StandardCharsets.UTF_8));
+            for (com.badlogic.gdx.utils.JsonValue v = root.child; v != null; v = v.next) {
+                com.badlogic.gdx.utils.JsonValue comps = v.get("competitions");
+                s.add(new Distribution(v.getString("id", null), v.getString("body"), v.getString("kind"),
+                        v.getInt("season"), new BigDecimal(v.get("total").asString()), v.getInt("members", 0),
+                        comps != null ? List.of(comps.asStringArray()) : List.of()));
+            }
+        } catch (java.io.IOException e) {
+            return s;
+        }
         return s;
     }
 
@@ -204,11 +222,24 @@ public final class LeagueDistributions {
                     continue;
                 }
                 BigDecimal books = BookMoney.toBooks(c, pounds);
-                Shortlists.receive(c, pounds, now, TAG);
+                Shortlists.receive(c, pounds, now, tagOf(d));
                 paid.add(new Payment(c, d, pounds, books));
             }
         }
         return paid;
+    }
+
+    /** @return the ledger tag a payment of {@code d} is booked under: the levy share has its own */
+    public static String tagOf(Distribution d) {
+        return d != null && LEVY.equals(d.kind()) ? LEVY_TAG : TAG;
+    }
+
+    /**
+     * @return true when {@code tag} is money the League shared out (pools, TV or the levy share), for readers of total
+     *         league income; the pools/TV forecast reads {@link #TAG} alone
+     */
+    public static boolean isLeagueIncome(String tag) {
+        return TAG.equals(tag) || LEVY_TAG.equals(tag);
     }
 
     /** {@link #pay} with the loaded game data's records and the season's levy pool (since {@code from}). */

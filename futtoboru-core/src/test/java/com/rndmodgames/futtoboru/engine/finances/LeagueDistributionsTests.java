@@ -121,7 +121,7 @@ class LeagueDistributionsTests {
         assertEquals(4, paid.size());
         for (Club c : l.getLeagueClubs()) {
             assertEquals(0, new BigDecimal("1010").compareTo(c.getClubBalance()));
-            assertEquals(LeagueDistributions.TAG, c.getExpensesHistory().get(0).getTag());
+            assertEquals(LeagueDistributions.LEVY_TAG, c.getExpensesHistory().get(0).getTag());
         }
         assertTrue(paid.stream().allMatch(p -> LeagueDistributions.LEVY.equals(p.distribution().kind())));
         Message m = LeagueDistributions.letter(l.getLeagueClubs().get(0), paid, "1964-65", END, (k, a) -> k);

@@ -102,6 +102,17 @@ public final class ClubFrontPage {
                 ground += " (" + GroundRating.capacityText(club.getStadium(), save.getCurrentClub()) + ")";
             }
             line(info, "club_stadium", ground);
+            if (com.rndmodgames.futtoboru.ui.RecordMarks.capacityEstimated(game.getSession().database().getGameData(),
+                    club.getStadium(), com.rndmodgames.futtoboru.ui.RecordMarks.enabled())) { // QM-01
+                info.add(com.rndmodgames.futtoboru.ui.RecordMarks.estimated()).left().colspan(2).row();
+            }
+        }
+        // QM-01: how many of the club's men have a record of their own
+        String menLine = com.rndmodgames.futtoboru.ui.RecordMarks.menLine(com.rndmodgames.futtoboru.ui.RecordMarks.men(
+                game.getSession().database().getGameData(), club.getPlayers()),
+                com.rndmodgames.futtoboru.ui.RecordMarks.enabled());
+        if (menLine != null) {
+            info.add(com.rndmodgames.futtoboru.ui.RecordMarks.menLabel(menLine)).left().colspan(2).row();
         }
         info.add(new WrapLabel(LanguageModLoader.getValue("club_front_kit"))).left();
         LocalDate today = save.getGameDate() == null ? null : save.getGameDate().toLocalDate();
@@ -150,8 +161,12 @@ public final class ClubFrontPage {
         t.add(new WrapLabel(value)).left().row();
     }
 
+    /** POL-23b: portraits to a row of the squad strip */
+    private static final int STRIP_PER_ROW = 6;
+
     private static VisTable strip(ClubDetailData data, Club club, MainMenuManager menu, LocalDate today) {
         VisTable strip = new VisTable(true);
+        int inRow = 0;
         for (Player p : data.strip) {
             Person person = p.getPerson();
             VisTable cell = new VisTable();
@@ -169,6 +184,10 @@ public final class ClubFrontPage {
                 }
             });
             strip.add(cell).top();
+            if (++inRow == STRIP_PER_ROW) { // POL-23b: a full strip of twelve was wider than the page at 1280x720
+                strip.row();
+                inRow = 0;
+            }
         }
         return strip;
     }

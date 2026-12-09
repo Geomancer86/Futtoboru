@@ -53,8 +53,14 @@ public final class TouchlineLife {
 
     /** What the era table and the quality knobs allow for this match. */
     public record Plan(boolean umpires, boolean linesmen, boolean pigeon, boolean wall, boolean band, int cap,
-            int wallMax, int bandMax) {
-        public static final Plan NONE = new Plan(false, false, false, false, false, 0, 0, 0);
+            int wallMax, int bandMax, double bandAt) {
+        public static final Plan NONE = new Plan(false, false, false, false, false, 0, 0, 0, BAND_AT);
+
+        /** The stock band place (GALA-02: a gala band stands nearer the centre, {@link GalaDressing#BAND_AT}). */
+        public Plan(boolean umpires, boolean linesmen, boolean pigeon, boolean wall, boolean band, int cap, int wallMax,
+                int bandMax) {
+            this(umpires, linesmen, pigeon, wall, band, cap, wallMax, bandMax, BAND_AT);
+        }
     }
 
     private TouchlineLife() {
@@ -88,7 +94,7 @@ public final class TouchlineLife {
             int n = Math.min(plan.bandMax(), cap - out.size());
             for (int i = 0; i < n; i++) {
                 double sway = Math.sin(t * 2.2 + i * 0.9) * 0.05;
-                out.add(new Figure(Kind.BANDSMAN, BAND_AT * hl + i * BAND_SPACING_M + sway, hw + 1.2, 0, false, -1));
+                out.add(new Figure(Kind.BANDSMAN, plan.bandAt() * hl + i * BAND_SPACING_M + sway, hw + 1.2, 0, false, -1));
             }
         }
         if (plan.wall()) {

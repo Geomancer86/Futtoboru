@@ -29,6 +29,12 @@ final class TickerFlow {
         resumeAt = seconds;
     }
 
+    /** SUB-INSTANT-STOP: the referee refused the order at a stop: the ticker stays where it stands */
+    void unresume() {
+        next = false;
+        resumeAt = -1;
+    }
+
     /** @return true when the next build starts a ticker */
     boolean pending() {
         return next;

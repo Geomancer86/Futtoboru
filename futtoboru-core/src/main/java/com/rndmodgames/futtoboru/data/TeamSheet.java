@@ -52,8 +52,14 @@ public class TeamSheet implements Serializable {
     private Long ordersCaptainId;
     /** MATCH-02: the standing order for the change of ends (null: none, as {@link StandingOrder#NONE}). */
     private StandingOrder standingOrder;
+    /** ORD-FOG: the order for a murky day (null: none, as {@link MurkOrder#CAPTAIN}). */
+    private MurkOrder murkOrder;
     /** MATCH-05: the man the secretary names to take penalty kicks (optional; null: the best by attributes) */
     private Long penaltyTakerId;
+    /** ER66-09: the secretary's shoot-out order (optional; null: the trainer's list) */
+    private List<Long> shootoutTakerIds;
+    /** TAC66-12: corner, free-kick and long-throw takers and a named man-marker (optional; null: none named) */
+    private SetPieceTakers setPieceTakers;
     /** XI-ROTATE: the mode the eleven was last filled by (optional; null: Best XI, as an old save). */
     private SelectionMode selectionMode;
     /**
@@ -101,7 +107,10 @@ public class TeamSheet implements Serializable {
         c.ordersStyle = ordersStyle;
         c.ordersCaptainId = ordersCaptainId;
         c.standingOrder = standingOrder;
+        c.murkOrder = murkOrder;
         c.penaltyTakerId = penaltyTakerId;
+        c.shootoutTakerIds = shootoutTakerIds != null ? new ArrayList<>(shootoutTakerIds) : null;
+        c.setPieceTakers = setPieceTakers != null ? setPieceTakers.copy() : null;
         c.selectionMode = selectionMode;
         c.tactic = tactic != null ? tactic.copy() : null;
         c.captainsBook = captainsBook != null ? captainsBook.copy() : null;
@@ -414,6 +423,16 @@ public class TeamSheet implements Serializable {
         this.standingOrder = standingOrder;
     }
 
+    /** ORD-FOG: the order for a murky day, never null ({@link MurkOrder#CAPTAIN}: left to the captain). */
+    public MurkOrder getMurkOrder() {
+        return MurkOrder.orCaptain(murkOrder);
+    }
+
+    /** ORD-FOG: sets the order for a murky day (null or {@link MurkOrder#CAPTAIN}: left to the captain, not stored). */
+    public void setMurkOrder(MurkOrder order) {
+        this.murkOrder = order == MurkOrder.CAPTAIN ? null : order;
+    }
+
     /**
      * TAC-05: the captain's book, never null: the one written on this sheet, or (none written) the book of the old
      * standing order ({@link CaptainsBook#fromStandingOrder}), a fresh object that is not stored: read it, and write
@@ -461,6 +480,31 @@ public class TeamSheet implements Serializable {
 
     public void setPenaltyTakerId(Long penaltyTakerId) {
         this.penaltyTakerId = penaltyTakerId;
+    }
+
+    /**
+     * TAC66-12: the named corner, free-kick and long-throw takers and man-marker, or null when none is named (the
+     * side's best by attribute takes every dead ball, as before).
+     */
+    public SetPieceTakers getSetPieceTakers() {
+        return setPieceTakers;
+    }
+
+    /** TAC66-12: puts a copy on the sheet; null or one naming nobody clears it (the save writes nothing new). */
+    public void setSetPieceTakers(SetPieceTakers takers) {
+        this.setPieceTakers = takers == null || takers.none() ? null : takers.copy();
+    }
+
+    /**
+     * ER66-09: the order the secretary chose for a shoot-out's kicks (player ids; null or empty: the trainer's list,
+     * {@code engine.cup.PenaltyShootout#trainerList}). A man not on the sheet on the day is skipped.
+     */
+    public List<Long> getShootoutTakerIds() {
+        return shootoutTakerIds;
+    }
+
+    public void setShootoutTakerIds(List<Long> ids) {
+        this.shootoutTakerIds = ids == null || ids.isEmpty() ? null : new ArrayList<>(ids);
     }
 
     /** XI-ROTATE: the mode the eleven was last filled by, never null ({@link SelectionMode#BEST_XI} by default). */

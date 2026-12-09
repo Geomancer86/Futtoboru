@@ -498,6 +498,8 @@ def draw_pitch(cv: Canvas, sc: Scene):
     # halfway line (1888 pitches had one; no penalty area before 1891)
     mx = (FAR_L + FAR_R) // 2
     cv.line(mx, sc.far_y(mx) + 1, W // 2, NEAR_Y - 2, line)
+    if sc.d.get("pitch", {}).get("boxes"):
+        draw_boxes(cv, sc, line)
     # goals: posts, tape-or-bar crossbar, no nets (nets came in 1891)
     for side in (0, 1):
         fx, fy = (FAR_L, sc.far_yl) if side == 0 else (FAR_R, sc.far_yr)
@@ -515,6 +517,23 @@ def draw_pitch(cv: Canvas, sc: Scene):
     for x, y in ((FAR_L, sc.far_yl), (FAR_R, sc.far_yr), (6, NEAR_Y - 2), (W - 7, NEAR_Y - 2)):
         cv.vline(x, y - 5, y, "ink")
         cv.rect(x + 1, y - 5, x + 2, y - 4, "red")
+
+
+def draw_boxes(cv: Canvas, sc: Scene, line):
+    """MENU-ERA: a modern pitch (descriptor pitch.boxes): the penalty area and the six-yard box at both ends."""
+    for side in (0, 1):
+        fx, fy = (FAR_L, sc.far_yl) if side == 0 else (FAR_R, sc.far_yr)
+        nx = 6 if side == 0 else W - 7
+        sign = 1 if side == 0 else -1
+        for lo, hi, depth in ((0.30, 0.70, 34), (0.43, 0.57, 12)):
+            pts = []
+            for t in (lo, hi):
+                gx = int(fx + (nx - fx) * t)
+                gy = int(fy + (NEAR_Y - 2 - fy) * t)
+                pts.append((gx, gy, gx + sign * int(depth * (0.6 + 0.8 * t)), gy))
+            cv.line(pts[0][0], pts[0][1], pts[0][2], pts[0][3], line)
+            cv.line(pts[1][0], pts[1][1], pts[1][2], pts[1][3], line)
+            cv.line(pts[0][2], pts[0][3], pts[1][2], pts[1][3], line)
 
 
 def draw_players(cv: Canvas, sc: Scene):

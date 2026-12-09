@@ -111,7 +111,8 @@ public final class SecretaryMoves {
         LocalDate monday = day.toLocalDate().with(DayOfWeek.MONDAY);
         int n = 0;
         for (SecretaryMove m : game.getSecretaryMoves()) {
-            if (m != null && m.getDate() != null && m.getDate().toLocalDate().with(DayOfWeek.MONDAY).equals(monday)) {
+            if (m != null && m.getSucceeded() == null && m.getDate() != null
+                    && m.getDate().toLocalDate().with(DayOfWeek.MONDAY).equals(monday)) {
                 n++;
             }
         }
@@ -228,7 +229,7 @@ public final class SecretaryMoves {
         String why = former != null ? "secretary_move_why_former" : "secretary_move_why_rival";
         Club about = former != null ? former : rival;
         Message message = new Message();
-        message.setId(game.getIdAllocator().nextId());
+        message.setId(game.nextLetterId());
         message.setMessageTime(game.getGameDate());
         message.setCategory(MessageCategory.JOB);
         message.setPriority(MessagePriority.NORMAL);

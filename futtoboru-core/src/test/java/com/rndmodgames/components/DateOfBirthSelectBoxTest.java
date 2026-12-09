@@ -34,8 +34,8 @@ class DateOfBirthSelectBoxTest {
 
     @Test
     void yearsKeepTheSecretaryTwentyToSixty() {
-        assertArrayEquals(new int[] { 1828, 1868 }, DateOfBirthSelectBox.yearRange(1888));
-        assertArrayEquals(new int[] { 1831, 1871 }, DateOfBirthSelectBox.yearRange(1891));
+        assertArrayEquals(new int[] { 1828, 1867 }, DateOfBirthSelectBox.yearRange(1888));
+        assertArrayEquals(new int[] { 1831, 1870 }, DateOfBirthSelectBox.yearRange(1891));
     }
 
     @Test

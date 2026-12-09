@@ -55,6 +55,7 @@ public class CarryOverSavePicker implements Screen {
     private boolean working;
     private boolean leaving;
     private Label status;
+    private com.rndmodgames.futtoboru.system.newgame.CareerCarryOver.Result carried;
 
     public CarryOverSavePicker(Futtoboru game, Season target, int fromYear) {
         this(game, new UiStage(UiScale.newViewport()), target, fromYear);
@@ -285,11 +286,16 @@ public class CarryOverSavePicker implements Screen {
         working = true;
         RuntimeException failure = null;
         try {
-            builder.carryOn(saves.get(picked).getFile(), target);
+            carried = builder.carryOn(saves.get(picked).getFile(), target);
         } catch (RuntimeException e) {
             failure = e;
         }
         return finish(failure);
+    }
+
+    /** What the last {@link #carryOnNow} carried (the headless flow test), or null */
+    com.rndmodgames.futtoboru.system.newgame.CareerCarryOver.Result carried() {
+        return carried;
     }
 
     private boolean finish(RuntimeException failure) {

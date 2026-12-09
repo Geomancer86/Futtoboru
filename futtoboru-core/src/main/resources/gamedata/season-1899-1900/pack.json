@@ -1,0 +1,24 @@
+{
+  "id": "season-1899-1900",
+  "name": "Season 1899-1900 (follow-on season)",
+  "version": 1,
+  "dataVersion": 1,
+  "seasons": [
+    "1899-1900"
+  ],
+  "startSeasons": [],
+  "files": [
+    "clubs.json",
+    "grounds.json",
+    "people.json",
+    "seasons/1899-1900/contracts.json",
+    "seasons/1899-1900/economy.json",
+    "seasons/1899-1900/history.json",
+    "seasons/1899-1900/results.json",
+    "seasons/1899-1900/season.json",
+    "seasons/1899-1900/squads.json",
+    "text/en/history.json",
+    "text/es/history.json",
+    "ids.json"
+  ]
+}

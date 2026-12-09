@@ -30,6 +30,8 @@ public final class TrialDayControl {
 
     static final int WATCH = 2;
     static final int READ = 1;
+    static final int GAME = 3;
+    static final int WATCH_GAME = 4;
     static final int NO = 0;
 
     private TrialDayControl() {
@@ -82,24 +84,31 @@ public final class TrialDayControl {
                     return;
                 }
                 String name = CandidateSourcesText.name(man.getPerson());
+                // TS-01: drills (watch or read) or a practice game (a report only)
+                // FU-PRACTICEWATCH: the game too can be held and watched when there is a viewer
                 String[] labels = viewer
                         ? new String[] { LanguageModLoader.getValue("trialday_watch"),
-                                LanguageModLoader.getValue("trialday_read"), LanguageModLoader.getValue("cancel") }
+                                LanguageModLoader.getValue("trialday_read"),
+                                LanguageModLoader.getValue("trialday_game"),
+                                LanguageModLoader.getValue("trialday_game_watch"), LanguageModLoader.getValue("cancel") }
                         : new String[] { LanguageModLoader.getValue("trialday_read"),
-                                LanguageModLoader.getValue("cancel") };
-                Integer[] returns = viewer ? new Integer[] { WATCH, READ, NO } : new Integer[] { READ, NO };
+                                LanguageModLoader.getValue("trialday_game"), LanguageModLoader.getValue("cancel") };
+                Integer[] returns = viewer ? new Integer[] { WATCH, READ, GAME, WATCH_GAME, NO }
+                        : new Integer[] { READ, GAME, NO };
                 var stage = button.getStage();
                 UiDialogs.confirm(stage, LanguageModLoader.format("trialday_confirm_title", name),
-                        LanguageModLoader.format("trialday_confirm_text", name), labels, returns, NO, result -> {
+                        LanguageModLoader.format("trialday_choice_text", name), labels, returns, NO, result -> {
                             if (result == null || result == NO) {
                                 return;
                             }
-                            TrialDays.Session s = TrialDays.hold(save, club, man, today, root);
+                            boolean game = result == GAME || result == WATCH_GAME;
+                            TrialDays.Session s = TrialDays.hold(save, club, man, today, root,
+                                    game ? TrialDays.Kind.GAME : TrialDays.Kind.DRILLS, result == WATCH_GAME);
                             refresh.run();
                             if (s == null) {
                                 return;
                             }
-                            if (result == WATCH && watcher.test(s)) {
+                            if ((result == WATCH || result == WATCH_GAME) && watcher.test(s)) {
                                 return;
                             }
                             UiDialogs.info(stage, LanguageModLoader.format("trialday_report_title", name),

@@ -29,6 +29,7 @@ public final class PostwarRules {
     public static final String RELEGATION = "league.relegation";
     public static final String AVERAGE_SEASONS = "league.averageSeasons";
     public static final String FOREIGN_ON_FIELD = "league.foreignOnField";
+    public static final String REELECTION = "league.reelection";
     public static final String POINTS_WIN = "league.pointsWin";
     public static final String TIE_BREAK = "league.tieBreak";
 
@@ -42,6 +43,14 @@ public final class PostwarRules {
         INJURY,
         /** Any man, any minute (England from 1966-67). */
         ANY
+    }
+
+    /** ER66-02: how the lowest division's bottom places keep their seats ({@code league.reelection}). */
+    public enum Reelection {
+        /** The members vote on the applicants (the League, 1890-91 to 1986-87). */
+        VOTE,
+        /** No vote: the places are settled on the table alone. */
+        NONE
     }
 
     /** How a tie on points for the title or a relegation place is settled ({@code league.titleTie}). */
@@ -138,6 +147,11 @@ public final class PostwarRules {
     public static Relegation relegation(EraProfile.Resolved r) {
         Relegation rel = word(r, RELEGATION, Relegation.class, Relegation.PLACES);
         return rel == Relegation.AVERAGES && averageSeasons(r) == 0 ? Relegation.PLACES : rel;
+    }
+
+    /** ER66-02: how bottom places keep their seats; VOTE when the era says nothing. */
+    public static Reelection reelection(EraProfile.Resolved r) {
+        return word(r, REELECTION, Reelection.class, Reelection.VOTE);
     }
 
     /** Seasons in a relegation average; 0 when the era says nothing. */

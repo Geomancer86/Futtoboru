@@ -79,6 +79,21 @@ public final class TravelRules {
         DEFAULTS.put("tour-ai-max", 3.0);
         DEFAULTS.put("tour-ai-reserve-mul", 2.0);
         DEFAULTS.put("tour-rumour-chance", 0.3);
+        // CONT-13 (D30): the away leg of a continental tie by air
+        DEFAULTS.put("air-from-season", 1950.0);
+        DEFAULTS.put("air-kmh", 400.0);
+        DEFAULTS.put("air-airport-hours", 2.0);
+        DEFAULTS.put("air-unknown-km", 1500.0);
+        DEFAULTS.put("air-party", 18.0);
+        DEFAULTS.put("air-fare-pounds-per-man", 30.0);
+        DEFAULTS.put("air-hotel-pounds-per-man-night", 8.0);
+        DEFAULTS.put("air-fatigue-base", 5.0);
+        DEFAULTS.put("air-fatigue-per-hour", 1.5);
+        DEFAULTS.put("air-fatigue-max", 16.0);
+        DEFAULTS.put("air-keep-day-before", 0.5);
+        DEFAULTS.put("air-keep-two-days", 0.2);
+        DEFAULTS.put("air-letter-days", 5.0);
+        DEFAULTS.put("air-ai-early-pounds", 5000.0);
     }
 
     /** The code defaults alone (tests, headless tools, no game data). */

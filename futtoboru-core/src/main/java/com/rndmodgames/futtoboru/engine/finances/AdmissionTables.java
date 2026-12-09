@@ -33,22 +33,60 @@ import com.rndmodgames.futtoboru.system.data.GameData;
 public final class AdmissionTables {
 
     /** A country's admission from {@code day}: {@code price} in {@code currency}; {@code monthly} steps to the next. */
-    public record Price(String country, String currency, LocalDate day, BigDecimal price, boolean monthly) {
+    public record Price(String country, String currency, LocalDate day, BigDecimal price, boolean monthly,
+            String region, List<String> clubs, LocalDate until) {
+
+        /** A national record (no scope, open-ended). */
+        public Price(String country, String currency, LocalDate day, BigDecimal price, boolean monthly) {
+            this(country, currency, day, price, monthly, null, List.of(), null);
+        }
+
+        /** @return true for a record scoped to a pool region and/or a club list (ADM-REGION), false for the country's own */
+        public boolean scoped() {
+            return region != null || !clubs.isEmpty();
+        }
+
+        /** @return true when {@code day} is in the record's from/until window */
+        boolean holdsOn(LocalDate when) {
+            return !when.isBefore(day) && (until == null || !when.isAfter(until));
+        }
     }
 
     /** A country's League gate rule from {@code day}: the visitors' share (after the levy) and the levy. */
-    public record Share(String country, LocalDate day, BigDecimal visitorsShare, BigDecimal levy) {
+    public record Share(String country, LocalDate day, BigDecimal visitorsShare, BigDecimal levy,
+            BigDecimal cupVisitorsShare, BigDecimal cupLevy) {
+
+        /** A League-only rule (no cup rule). */
+        public Share(String country, LocalDate day, BigDecimal visitorsShare, BigDecimal levy) {
+            this(country, day, visitorsShare, levy, null, null);
+        }
+
+        /** @return true when the country's cup ties at the home ground are split too (GATE65-01) */
+        public boolean hasCupRule() {
+            return cupVisitorsShare != null && cupLevy != null;
+        }
+
+        /** @return the rule a cup tie is split by: the cup shares in the League's place (GATE65-01) */
+        public Share forCup() {
+            return new Share(country, day, cupVisitorsShare, cupLevy, null, null);
+        }
     }
 
     /** The money split of one gate: the league's levy, the visitors' share, and what the home club keeps. */
     public record Split(BigDecimal levy, BigDecimal visitors, BigDecimal kept) {
     }
 
-    /** A club of a country without its own table that keeps its books in pounds reads this one (Welsh FL clubs). */
-    static final String POUND_FALLBACK = "england";
+    /**
+     * A club of a country without its own table that keeps its books in pounds reads the default country's (Welsh FL
+     * clubs): the country of the default transfer market, the one the data flags (DC-03b).
+     */
+    static String poundFallback() {
+        return com.rndmodgames.futtoboru.engine.recruitment.TransferMarkets.defaultCountry();
+    }
 
     private static GameData cachedFor;
     private static Map<String, List<Price>> prices = Map.of();
+    private static Map<String, List<Price>> scopedPrices = Map.of();
     private static Map<String, List<Share>> shares = Map.of();
 
     private AdmissionTables() {
@@ -64,6 +102,7 @@ public final class AdmissionTables {
             return;
         }
         Map<String, List<Price>> p = new LinkedHashMap<>();
+        Map<String, List<Price>> sp = new LinkedHashMap<>();
         Map<String, List<Share>> s = new LinkedHashMap<>();
         if (data != null) {
             for (DataRecord r : data.records("admission_price", null)) {
@@ -73,9 +112,18 @@ public final class AdmissionTables {
                         || price.signum() <= 0) {
                     continue;
                 }
-                p.computeIfAbsent(r.str("country"), k -> new ArrayList<>()).add(new Price(r.str("country"),
-                        r.str("currency", Amount.GBP), LocalDate.parse(day), price,
-                        Boolean.TRUE.equals(r.bool("monthly", false))));
+                List<String> clubs = new ArrayList<>();
+                if (r.has("clubs")) {
+                    for (com.badlogic.gdx.utils.JsonValue x = r.raw("clubs").child; x != null; x = x.next) {
+                        clubs.add(x.asString());
+                    }
+                }
+                String until = r.str("until");
+                Price rec = new Price(r.str("country"), r.str("currency", Amount.GBP), LocalDate.parse(day), price,
+                        Boolean.TRUE.equals(r.bool("monthly", false)), r.str("region"),
+                        Collections.unmodifiableList(clubs),
+                        until != null && until.length() == 10 ? LocalDate.parse(until) : null);
+                (rec.scoped() ? sp : p).computeIfAbsent(r.str("country"), k -> new ArrayList<>()).add(rec);
             }
             for (DataRecord r : data.records("gate_share", null)) {
                 String day = r.str("date");
@@ -83,14 +131,19 @@ public final class AdmissionTables {
                     continue;
                 }
                 s.computeIfAbsent(r.str("country"), k -> new ArrayList<>()).add(new Share(r.str("country"),
-                        LocalDate.parse(day), share(r, "visitorsShare"), share(r, "levy")));
+                        LocalDate.parse(day), share(r, "visitorsShare"), share(r, "levy"),
+                        r.has("cupVisitorsShare") ? share(r, "cupVisitorsShare") : null,
+                        r.has("cupLevy") ? share(r, "cupLevy") : null));
             }
         }
         p.values().forEach(l -> l.sort(Comparator.comparing(Price::day)));
+        sp.values().forEach(l -> l.sort(Comparator.comparing(Price::day)));
+        sp.replaceAll((k, l) -> Collections.unmodifiableList(l));
         s.values().forEach(l -> l.sort(Comparator.comparing(Share::day)));
         p.replaceAll((k, l) -> Collections.unmodifiableList(l));
         s.replaceAll((k, l) -> Collections.unmodifiableList(l));
         prices = p;
+        scopedPrices = sp;
         shares = s;
         cachedFor = data;
     }
@@ -104,6 +157,43 @@ public final class AdmissionTables {
     public static synchronized List<Price> prices(String country) {
         load(data());
         return prices.getOrDefault(country, List.of());
+    }
+
+    /** ADM-REGION: the region- or club-scoped admission records of {@code country} (empty without any), by day */
+    public static synchronized List<Price> scopedPrices(String country) {
+        load(data());
+        return scopedPrices.getOrDefault(country, List.of());
+    }
+
+    /**
+     * ADM-REGION: the most specific scoped record in force on {@code day} for a club: one naming the club beats one
+     * naming its pool region; within a scope the latest from-date wins. Null when none applies (the country's own
+     * record then holds). Pure: the caller passes the club's data id and its pool region id.
+     */
+    public static Price scopedOn(List<Price> rows, String clubId, String regionId, LocalDate day) {
+        Price byRegion = null;
+        for (Price r : rows) {
+            if (day == null || !r.holdsOn(day)) {
+                continue;
+            }
+            if (clubId != null && r.clubs().contains(clubId)) {
+                return latest(rows, day, p -> p.clubs().contains(clubId));
+            }
+            if (regionId != null && regionId.equals(r.region()) && r.clubs().isEmpty()) {
+                byRegion = r;
+            }
+        }
+        return byRegion == null ? null : latest(rows, day, p -> regionId.equals(p.region()) && p.clubs().isEmpty());
+    }
+
+    private static Price latest(List<Price> rows, LocalDate day, java.util.function.Predicate<Price> in) {
+        Price best = null;
+        for (Price r : rows) {
+            if (r.holdsOn(day) && in.test(r) && (best == null || r.day().isAfter(best.day()))) {
+                best = r;
+            }
+        }
+        return best;
     }
 
     /** @return the gate rules of {@code country} (empty without one), by day */
@@ -153,14 +243,15 @@ public final class AdmissionTables {
         return v.setScale(2, RoundingMode.HALF_UP);
     }
 
-    /** @return the table country of {@code club}: its own when it has one, else England's for a pound club, or null */
+    /** @return the table country of {@code club}: its own when it has one, else the default country's for a pound club, or null */
     static String tableCountry(Club club, List<String> withTable) {
         String own = club == null || club.getCountry() == null ? null : club.getCountry().getDataId();
         if (own != null && withTable.contains(own)) {
             return own;
         }
-        return Amount.GBP.equals(BookMoney.ledgerMoney(club)) && withTable.contains(POUND_FALLBACK) ? POUND_FALLBACK
-                : null;
+        String fallback = poundFallback();
+        return Amount.GBP.equals(BookMoney.ledgerMoney(club)) && fallback != null && withTable.contains(fallback)
+                ? fallback : null;
     }
 
     /**
@@ -175,6 +266,15 @@ public final class AdmissionTables {
         load(data());
         String country = tableCountry(club, new ArrayList<>(prices.keySet()));
         Price p = country == null ? null : priceOn(country, day);
+        if (country != null) {
+            com.rndmodgames.futtoboru.data.recruitment.PoolRegion region =
+                    com.rndmodgames.futtoboru.engine.recruitment.CandidatePools.regionOf(club);
+            Price scoped = scopedOn(scopedPrices(country), club.getDataId(), region == null ? null : region.dataId(),
+                    day);
+            if (scoped != null) {
+                p = scoped;
+            }
+        }
         if (p == null) {
             return null;
         }

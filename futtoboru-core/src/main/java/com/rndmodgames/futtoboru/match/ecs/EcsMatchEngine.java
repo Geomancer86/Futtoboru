@@ -44,7 +44,7 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
 public final class EcsMatchEngine {
 
     /** Saved with every match (§5.3); bump when a change alters any simulated bit. */
-    public static final String ENGINE_VERSION = "ecs-0.50"; // CAL-25: a side three or more down loses heart (noise, wins by 5+ about 11 %), the keeper holds his ground at a penalty kick and dives late, a penalty struck truer (conversion about 70 %), 1891 referee discretion 0.11 -> 0.105; ecs-0.49 FIX-CAL91: 1891 referee discretion share 0.15 -> 0.11 (1891-92 back in its bands); ecs-0.48 RULE-EFF2: added time (1898) and the advantage (1903) from the era day; ecs-0.47 RULE-EFF1: 1889-93 laws (referee without appeal 1889/1891, kicker's second touch and dangerous play 1892, penalty for pushing 1893); ecs-0.46 ERA-25: 1903-25 laws from the era day (restarts, ten yards, offside line of the day), third back, W-M, free-kick specialist; ecs-0.45 ERA-94: Pack A laws (1895 referee full control, penalty area and nets from the era day); ecs-0.43 TAC-CAL: tuning after TAC-11 identities (dry roll drag, dribble space, away noise); ecs-0.42 TAC-08: familiarity and cohesion (pass noise, confusion spells, duties, offside line); ecs-0.41 PITCH-01b: each ground's size, slope and season wear
+    public static final String ENGINE_VERSION = "ecs-0.64"; // ecs-0.64 TAC66-07: the back four steps up together for offside on its leader's call (a ball back or square), a man out of step by cohesion plays the runners on (offsideTrap with a flat back four under the two-opponent law; the old shapes keep the static line); ecs-0.63 TAC66-05: the ECS AI plays tempo (patient: safer lanes, sideways passes, the ball kept; quick: forward first, through and long balls, released sooner) and the counter-attack (a window after winning the ball in open play: forward passes, balls in behind, the carry, runs sooner and one more runner); neutral knobs play bit for bit; TAC66-06 the press zone, TAC66-10 per-slot roles and TAC66-12: named corner, free-kick and long-throw takers and a named man-marker (SetPieceRole, UnitDefence) ride the same version (default knobs play bit for bit); TAC66-11 rides ecs-0.64 too: the new roles on ECS (ball-winner closes down in his zone, team-mates look for the playmaker who takes no man, long balls and crosses to the target man who holds it up, the free role drifts to the ball side and space, the wide man cuts inside and shoots; per-slot knobs chaser, outletWeight, targetWeight, freedom, wShot, cutInside; hug the line reads its early cross; no roles plays bit for bit); ecs-0.62 ENG-FOGSTOP: the referee may stop a match when the fog comes down and he cannot see both goals (a seeded thickening of the day's fog in the fog months, FogStops; the ECS match plays to that minute as for darkness, the earlier of the two stops wins, one voids budget); (ecs-0.60 never used: reserved for ENG-FOGSTOP, which shipped as 0.62); ecs-0.61 FIX-CONTSLICE-b: a continental tie has no dusk window (a floodlit night, as the darkness stop reads it; fog and lamps unchanged); ecs-0.59 ORD-FOG: the secretary's order for a murky day (keep it on the ground: the whole shift, whatever the orders and place notes; play our usual game: the shift times 1 - sightUsualHold; leave it to the captain: as ecs-0.57), the AI's from its identity and the forecast; (ecs-0.58 never used: claimed by ENG-FOGSTOP, which shipped as 0.62); ecs-0.57 ENG-SIGHT-c: the sides adapt to fog, unlit patches and deep dusk (shorter passing and a lower ball, the back line a little deeper, the keeper nearer his line, the wingers infield; the shift grows with the murk and a long-ball side's long game, an order or a place note for the long ball holds part of it back; SightAdaptation through TacticKnobs, AiParams sight*; dusk from the darkness stop's gloom, read only by the adaptation; the report's why line); (ecs-0.56 never used: claimed by ENG-FOGSTOP, which shipped as 0.62); ecs-0.55 ENG-DARKSTOP: from the IFAB law of 1889 the referee may stop a match running into the dark (a seeded chance rising with the gloom, DarkStops; the ECS match plays to that minute as for a lamp failure); ecs-0.54 ENG-SPIRITS: MOR-03 spirits scale each man's ratings (Spirits.manFactor via the adapter's dayFactor; 1 at level, so no golden moves); ecs-0.53 ENG-SIGHT-b: sight on (fog and unlit patches make far and dark men harder to read: noisier beliefs, long balls into the murk riskier; a long ball weighs the clarity of its target; Sight weight 1, fog loss 1.0 by the square of distance over visibility, dark loss 0.4, floor 0.3; lamp sightReach so a lit night is ~90 % lit); ecs-0.52 TAC65-06: catenaccio in ECS (the libero sweeps behind the line, stoppers mark the strikers man for man, brains.json markingSweeper), an in-match order from its era gate; ecs-0.51 TAC65-05: ECS anchors for 4-2-4, 4-3-3 and 4-4-2 (a spot per phase from each slot's duty, overlapping full backs, brains.json markingModern; the 1888-1957 shapes play bit for bit as before); ecs-0.50 CAL-25: a side three or more down loses heart (noise, wins by 5+ about 11 %), the keeper holds his ground at a penalty kick and dives late, a penalty struck truer (conversion about 70 %), 1891 referee discretion 0.11 -> 0.105; ecs-0.49 FIX-CAL91: 1891 referee discretion share 0.15 -> 0.11 (1891-92 back in its bands); ecs-0.48 RULE-EFF2: added time (1898) and the advantage (1903) from the era day; ecs-0.47 RULE-EFF1: 1889-93 laws (referee without appeal 1889/1891, kicker's second touch and dangerous play 1892, penalty for pushing 1893); ecs-0.46 ERA-25: 1903-25 laws from the era day (restarts, ten yards, offside line of the day), third back, W-M, free-kick specialist; ecs-0.45 ERA-94: Pack A laws (1895 referee full control, penalty area and nets from the era day); ecs-0.43 TAC-CAL: tuning after TAC-11 identities (dry roll drag, dribble space, away noise); ecs-0.42 TAC-08: familiarity and cohesion (pass noise, confusion spells, duties, offside line); ecs-0.41 PITCH-01b: each ground's size, slope and season wear
 
     private final PhysicsParams params;
     private final PitchParams pitchParams;
@@ -155,6 +155,16 @@ public final class EcsMatchEngine {
         private final java.util.Set<Team> autoCaptains = java.util.EnumSet.noneOf(Team.class);
         /** B-17: sides whose manager has given an instruction: their captain leaves the orders to him. */
         private final java.util.Set<Team> managed = java.util.EnumSet.noneOf(Team.class);
+        /** TAC65-10: these sides' AI takes off a man whose name was taken (under ANY, after 60'), logged as an order. */
+        private final java.util.Set<Team> autoSubs = java.util.EnumSet.noneOf(Team.class);
+        /** TAC65-10: sides whose manager has given his own substitute order: the AI leaves the bench to him. */
+        private final java.util.Set<Team> subsManaged = java.util.EnumSet.noneOf(Team.class);
+        private boolean aiSubOrdering;
+        /** TAC65-10: per side, the AI has ordered its booked man off (once a match). */
+        private final boolean[] bookedOrdered = new boolean[2];
+        /** TAC65-10: fouls given against each player ref so far, read from the log up to entry {@code foulsRead}. */
+        private final int[] foulsGiven = new int[32];
+        private int foulsRead;
         /** B-17: the captains' leadership (the best on each sheet at kick-off), by team ordinal. */
         private final double[] captainLead = new double[2];
         private boolean captainOrdering;
@@ -188,6 +198,8 @@ public final class EcsMatchEngine {
             this.halfTicks = (long) input.halfMinutes() * 60L * params.tickHz;
             this.tally = new com.rndmodgames.futtoboru.engine.report.MatchStats.Tally(s.world());
             this.ticksPerMinute = 60L * params.tickHz;
+            s.play().abandonAtTick = input.abandonAtMinute() > 0 ? input.abandonAtMinute() * ticksPerMinute : 0;
+            s.play().abandonWhy = input.abandonAtMinute() > 0 ? input.abandonWhy() : null; // ENG-FOGSTOP: viewer only
             this.trail = new StateTrail(params.tickHz);
             trail.add(s.world().stateHash());
             // SUB-05b: only a match with a bench needs the substitutes' log (none before 1965)
@@ -282,8 +294,12 @@ public final class EcsMatchEngine {
             }
             queued.add(at, c);
             commands.add(c);
-            if (c.kind() == MatchCommand.Kind.INSTRUCTION && !captainOrdering) {
+            if ((c.kind() == MatchCommand.Kind.INSTRUCTION || c.kind() == MatchCommand.Kind.STEP)
+                    && !captainOrdering) {
                 managed.add(c.side()); // B-17: the manager has taken the orders over from his captain
+            }
+            if (c.kind() == MatchCommand.Kind.SUBSTITUTE && !aiSubOrdering) {
+                subsManaged.add(c.side()); // TAC65-10: the manager's own change: the AI leaves his bench alone
             }
         }
 
@@ -306,6 +322,85 @@ public final class EcsMatchEngine {
          */
         public void autoCaptains(Team... sides) {
             autoCaptains.addAll(java.util.Arrays.asList(sides));
+        }
+
+        /**
+         * TAC65-10 (START_1965.md TAC65-10, ERA_RULES 6.4 ANY): these sides' AI takes off a man whose name the referee
+         * took ({@link com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes#NAME_TAKEN_FOULS} fouls given
+         * against him) at a dead ball from the 60th minute, where the day's rule allows any change. Each change is
+         * ordered now (a logged {@code SUBSTITUTE} command, checked by the referee as the manager's), so it replays.
+         * Before the any-reason rule (1965-66: injury only) nothing is read and nothing ordered.
+         */
+        public void autoSubs(Team... sides) {
+            autoSubs.addAll(java.util.Arrays.asList(sides));
+        }
+
+        /** TAC65-10: the AI's booked-man change at the start of a dead ball (reads the log, orders through it). */
+        private void bookedCall() {
+            if (subs == null || s.world().params().rules.substituteReason()
+                    != com.rndmodgames.futtoboru.engine.era.PostwarRules.SubstituteReason.ANY) {
+                return;
+            }
+            readFouls();
+            double minute = com.rndmodgames.futtoboru.match.ecs.ai.Captain.minute(done, halfTicks);
+            if (minute < com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.BOOKED_FROM) {
+                return;
+            }
+            for (Team side : autoSubs) {
+                int t = side.ordinal();
+                if (subsManaged.contains(side) || bookedOrdered[t]) {
+                    continue;
+                }
+                for (int slot = 1; slot < 16; slot++) {
+                    if (foulsGiven[MatchEvent.ref(t, slot)]
+                            < com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.NAME_TAKEN_FOULS) {
+                        continue;
+                    }
+                    int place = subs.benchFor(side, slot);
+                    if (place < 0 || subs.checkOrder(side, slot, place) != null) {
+                        continue;
+                    }
+                    bookedOrdered[t] = true;
+                    aiSubOrdering = true;
+                    try {
+                        command(MatchCommand.substitute(done, side, slot, place));
+                    } finally {
+                        aiSubOrdering = false;
+                    }
+                    break;
+                }
+            }
+        }
+
+        /**
+         * TAC65-10: counts the fouls given since the last read by player ref; a substitute who takes over a slot starts
+         * with a clean name. Reads the log only: no draw, nothing hashed.
+         */
+        private void readFouls() {
+            MatchEventLog log = s.events().log();
+            for (; foulsRead < log.size(); foulsRead++) {
+                MatchEventType type = log.type(foulsRead);
+                if (type != MatchEventType.FOUL && type != MatchEventType.SUBSTITUTION) {
+                    continue;
+                }
+                MatchEvent e = log.get(foulsRead);
+                int ref = e.actor();
+                if (ref < 0 || ref >= foulsGiven.length) {
+                    continue;
+                }
+                if (type == MatchEventType.SUBSTITUTION) {
+                    foulsGiven[ref] = 0;
+                } else if (e.given()) {
+                    foulsGiven[ref]++;
+                }
+            }
+        }
+
+        /** TAC65-10, read only: fouls given against {@code side}'s man of original slot {@code slot} so far. */
+        public int foulsGiven(Team side, int slot) {
+            readFouls();
+            int ref = MatchEvent.ref(side.ordinal(), slot);
+            return ref < 0 ? 0 : foulsGiven[ref];
         }
 
         /** B-17: the captains' calls at the start of a dead ball (reads the state, orders through the log). */
@@ -529,6 +624,14 @@ public final class EcsMatchEngine {
             }
         }
 
+        /**
+         * TAC65-09: the substitutes' system, for read-only questions (the watch screen's Substitute button:
+         * {@link SubstitutionSystem#checkOrder}, its bench and the men on the field); null when the world has none.
+         */
+        public SubstitutionSystem substitutes() {
+            return s.world().engine().getSystem(SubstitutionSystem.class);
+        }
+
         /** Every order given so far, in the order given: what the recorded result keeps. */
         public List<MatchCommand> commands() {
             return java.util.Collections.unmodifiableList(commands);
@@ -560,6 +663,33 @@ public final class EcsMatchEngine {
                 return new OrderState(tc.shape.ordinal(), tc.style.ordinal(), tc.instruction.ordinal(), ps, py, pi);
             }
             return new OrderState(-1, -1, -1, -1, -1, -1);
+        }
+
+        /**
+         * TAC66-14, read only: the catalogue step code ordered in play per setting id for {@code side}, those in force
+         * and those logged for the next tick (empty: none).
+         */
+        public java.util.Map<String, Integer> stepsOrdered(Team side) {
+            TeamTacticsComponent tc = tacticsOf(side);
+            if (tc == null) {
+                return java.util.Map.of();
+            }
+            java.util.Map<String, Integer> out = new java.util.TreeMap<>(tc.stepsInForce());
+            for (MatchCommand c : queued) {
+                if (c.side() == side && c.kind() == MatchCommand.Kind.STEP) {
+                    com.rndmodgames.futtoboru.match.ecs.ai.StepOrders.Entry e = tc.stepOrders().get(c.arg());
+                    if (e != null) {
+                        out.put(e.setting(), c.arg());
+                    }
+                }
+            }
+            return out;
+        }
+
+        /** TAC66-14, read only: the steps {@code side} may be ordered in play. */
+        public com.rndmodgames.futtoboru.match.ecs.ai.StepOrders stepOrders(Team side) {
+            TeamTacticsComponent tc = tacticsOf(side);
+            return tc == null ? com.rndmodgames.futtoboru.match.ecs.ai.StepOrders.NONE : tc.stepOrders();
         }
 
         private void give(MatchCommand c) {
@@ -653,6 +783,9 @@ public final class EcsMatchEngine {
             if (dead && !wasDead && !autoCaptains.isEmpty()) {
                 captainsCall();
             }
+            if (dead && !wasDead && !autoSubs.isEmpty()) {
+                bookedCall(); // TAC65-10
+            }
             if (dead) {
                 deadBallTicks++;
                 if (!wasDead && play.restartType() == com.rndmodgames.futtoboru.match.ecs.pitch.RestartType.THROW_IN) {
@@ -730,7 +863,10 @@ public final class EcsMatchEngine {
                     s.world().stateHash(), halfTimeMass == 0 ? s.ball().massKg : halfTimeMass, s.ball().massKg, play.homeGoals, play.awayGoals, actions,
                     play.offsidesGiven, play.foulsGiven, goals, s.events().log(),
                     // MD-02h: from the stored log alone, so a match nobody watched has the same stats as a watched one
-                    com.rndmodgames.futtoboru.engine.report.MatchStats.fromEvents(s.events().log(), null).encode());
+                    com.rndmodgames.futtoboru.engine.report.MatchStats.fromEvents(s.events().log(), null).encode(),
+                    // ENG-SIGHT-c: how far each side adapted to the murk, for the report's why line
+                    com.rndmodgames.futtoboru.match.ecs.ai.SightAdaptation.encode(tacticsOf(Team.HOME),
+                            tacticsOf(Team.AWAY)));
         }
     }
 
@@ -780,6 +916,12 @@ public final class EcsMatchEngine {
                     .setSlope(input.slopeGrade());
             world.engine().getSystem(ActionSystem.class).setSlope(input.slopeGrade());
         }
+        // ENG-SIGHT-a/b: the day's fog and unlit patches reach perception (noisier beliefs; no draw)
+        com.rndmodgames.futtoboru.match.ecs.ai.PerceptionSystem perceive = world.engine()
+                .getSystem(com.rndmodgames.futtoboru.match.ecs.ai.PerceptionSystem.class);
+        if (perceive != null) {
+            perceive.setSight(input.sight());
+        }
         // TAC-03: a winner who took the kick-off kicks off; the loser chose the ends
         Team kickingOff = call != null && call.choice() == EcsMatchInput.Toss.Choice.KICK_OFF ? tossWinner
                 : tossWinner.other();
@@ -794,8 +936,17 @@ public final class EcsMatchEngine {
         PlayStateComponent play = PlayStateComponent.attach(ballEntity, ends, kickingOff, input.halfMinutes(),
                 params.tickHz);
         AiSetup.install(world, side(input.home()), side(input.away()), ends);
+        // ENG-SIGHT-c: in fog, unlit patches and dusk both sides adapt their game (none on a clear day; no draw)
+        com.rndmodgames.futtoboru.match.ecs.ai.SightAdaptation adapt =
+                com.rndmodgames.futtoboru.match.ecs.ai.SightAdaptation.applies(input.sight())
+                        ? new com.rndmodgames.futtoboru.match.ecs.ai.SightAdaptation(input.sight(), params.ai,
+                                pitch.halfLength(), pitch.halfWidth())
+                        : null;
         for (Entity e : world.engine().getEntitiesFor(Families.all(TeamTacticsComponent.class))) { // TAC-05
             TeamTacticsComponent tc = e.getComponent(TeamTacticsComponent.class);
+            tc.setSight(adapt);
+            tc.setMurkOrder((tc.team == Team.HOME ? input.home() : input.away()).murk()); // ORD-FOG
+            tc.setStepOrders((tc.team == Team.HOME ? input.home() : input.away()).steps()); // TAC66-14
             CaptainBook book = (tc.team == Team.HOME ? input.home() : input.away()).book();
             for (int slot = CaptainBook.CHASING; slot < CaptainBook.SLOTS; slot++) {
                 CaptainBook.Plan plan = book.plan(slot);
@@ -872,6 +1023,6 @@ public final class EcsMatchEngine {
         for (int k = 0; k < order.length; k++) {
             order[k] = s.penaltyOrder().get(k);
         }
-        return new AiSetup.Side(s.sheet().shape(), s.style(), order, s.sheet().lineup(), s.tactics());
+        return new AiSetup.Side(s.sheet().shape(), s.style(), order, s.sheet().lineup(), s.tactics(), s.takers());
     }
 }

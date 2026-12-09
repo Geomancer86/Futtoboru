@@ -34,6 +34,25 @@
     "notes": "1901-02: no staged money row; every field inherited (see provenance)."
   },
   {
+    "standing": "other",
+    "country": "scotland",
+    "professionalShare": 0.85,
+    "seasonWageMin": 20,
+    "seasonWageMax": "none",
+    "summerWageMin": 10,
+    "summerWageMax": "none",
+    "summerPayShare": 0.5,
+    "amateurExpenses": 2,
+    "minimumSquad": 16,
+    "squadSize": 20,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scottish_Football_League",
+      "https://en.wikipedia.org/wiki/Scotch_Professors"
+    ],
+    "notes": "WAGE-NOCAP-SCO: the Scottish League's own wage band: no maximum wage (\"none\": the game reads the top of the club's own wage band, recruitment/wages.json); minimum, shares and squad sizes as the League band of this season (placeholder, D30). Source for no maximum: Chester Report 1968 para 185 (the Scottish League 'has never had a maximum wage'). Read only by clubs of a Scottish league (ContractManager.bandOf); Scottish clubs outside the League and English non-League clubs keep the `other` band. No such row before 1893: the SFA legalised professionalism that year, so earlier Scottish clubs were nominally amateur and keep `other`."
+  },
+  {
     "standing": "amateur",
     "clubs": [
       "old-carthusians",

@@ -56,9 +56,15 @@ class OfficialsHistoryLayoutTest extends ScreenHarness {
                 screen.updateDynamicComponents();
                 place(stage, size, screen);
                 String where = where("history officials", size);
+                // FIX-HISTORY: the first season with a detail may be a calendar-year one (Argentina 1891) with no
+                // officials on the record: View a season that has them
+                HistoryEntry withOfficials = screen.entries().stream().filter(e -> !e.table.isEmpty() || !e.ties.isEmpty())
+                        .filter(e -> !OfficialsHistory.of(data, e.season).isEmpty()).findFirst().get();
+                screen.select(withOfficials);
+                settle(stage);
                 assertFits(stage, screen, where);
                 String shown = text(screen);
-                String season = entries.stream().filter(e -> !e.table.isEmpty() || !e.ties.isEmpty()).findFirst().get().season;
+                String season = withOfficials.season;
                 assertFalse(OfficialsHistory.of(data, season).isEmpty(), where + ": officials of the selected season " + season);
                 assertTrue(shown.contains(LanguageModLoader.format("off_title", season)), where + ": the heading");
                 assertTrue(shown.contains(LanguageModLoader.getValue("off_note")), where + ": the floor note");

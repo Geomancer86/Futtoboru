@@ -194,4 +194,52 @@ class HistoryProviderTests {
         c.setGoalsConceded(ga);
         c.setPoints(pts);
     }
+
+    // ---- FIX-HISTORY: country, level, filters, grouping
+
+    private static HistoryEntry entry(String season, int year, boolean cup, String country, String countryName, int tier) {
+        return new HistoryEntry(season, year, cup ? "Cup" : "League " + tier, cup, HistoryEntry.Source.REFERENCE, "A", "B",
+                new ArrayList<>(), new ArrayList<>(), country, countryName, tier);
+    }
+
+    private static List<HistoryEntry> mixed() {
+        return List.of(entry("1893-94", 1893, false, "scotland", "Scotland", 1), entry("1893-94", 1893, true, "england", "England", 0),
+                entry("1892-93", 1892, false, "england", "England", 2), entry("1892-93", 1892, false, "england", "England", 1),
+                entry("1892-93", 1892, true, null, null, 0));
+    }
+
+    @Test
+    void realEntriesCarryTheirCountryAndLevel() {
+        List<HistoryEntry> all = HistoryProvider.build(data, START_1889, null, null, names::get);
+        HistoryEntry league = all.stream().filter(e -> !e.cup).findFirst().orElseThrow();
+        HistoryEntry cup = all.stream().filter(e -> e.cup).findFirst().orElseThrow();
+        assertEquals("england", league.country);
+        assertEquals(1, league.tier);
+        assertEquals("england", cup.country);
+        assertEquals(0, cup.tier);
+        assertTrue(league.countryName != null && !league.countryName.isEmpty());
+    }
+
+    @Test
+    void filtersNarrowByCountryKindAndLevel() {
+        List<HistoryEntry> all = mixed();
+        assertEquals(5, HistoryProvider.filter(all, null, HistoryProvider.Kind.ALL, 0).size());
+        assertEquals(3, HistoryProvider.filter(all, "england", HistoryProvider.Kind.ALL, 0).size());
+        assertEquals(2, HistoryProvider.filter(all, null, HistoryProvider.Kind.CUP, 0).size());
+        assertEquals(1, HistoryProvider.filter(all, "england", HistoryProvider.Kind.CUP, 0).size());
+        assertEquals(1, HistoryProvider.filter(all, "england", HistoryProvider.Kind.LEAGUE, 2).size());
+        assertEquals(2, HistoryProvider.filter(all, null, HistoryProvider.Kind.ALL, 1).size(), "a level is a league's");
+        assertEquals(List.of(1, 2), HistoryProvider.tiers(all));
+    }
+
+    @Test
+    void entriesAreGroupedUnderTheirCountryTheCareersFirstNewestSeasonFirst() {
+        List<HistoryEntry> all = mixed();
+        assertEquals(List.of("england", "scotland"), HistoryProvider.countries(all, null));
+        assertEquals(List.of("scotland", "england"), HistoryProvider.countries(all, "scotland"));
+        var groups = HistoryProvider.grouped(all, "scotland");
+        assertEquals(List.of("scotland", "england", ""), List.copyOf(groups.keySet()), "no country last");
+        assertEquals("1893-94", groups.get("england").get(0).season, "newest first within a country");
+        assertEquals(3, groups.get("england").size());
+    }
 }

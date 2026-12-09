@@ -153,6 +153,26 @@ public final class StatesByDate {
         return out;
     }
 
+    /**
+     * POL-04: the country a state-bound record (a national body) reads as on the day: its own id while that state
+     * exists; once it has ended ({@code until} passed) its only successor, followed on (west-germany reads as germany
+     * from 3 Oct 1990). Unknown ids, a null day, a state still standing and an ambiguous or missing successor change
+     * nothing, so every read before the end date is the stored id.
+     *
+     * @param lookup country by data id (null result = unknown)
+     */
+    public static String countryIdOn(String countryId, LocalDate day, java.util.function.Function<String, Country> lookup) {
+        String id = countryId;
+        for (int hops = 0; id != null && day != null && lookup != null && hops < 5; hops++) {
+            Country c = lookup.apply(id);
+            if (c == null || c.existsOn(day) || c.getSuccessors().size() != 1) {
+                break;
+            }
+            id = c.getSuccessors().get(0);
+        }
+        return id;
+    }
+
     /** @return true when a career starting on the day offers the country */
     public static boolean isOffered(Country country, List<Country> countries, LocalDate day) {
         return offered(countries, day).contains(country);

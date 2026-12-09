@@ -1,6 +1,7 @@
 [
   {
     "id": "northern-football-gazette",
+    "country": "england",
     "name": "The Northern Football Gazette",
     "tagline": "A weekly record of the game in the North",
     "regions": [],
@@ -25,6 +26,7 @@
   },
   {
     "id": "mill-towns-pioneer",
+    "country": "england",
     "name": "The Mill Towns Pioneer",
     "tagline": "Champion of the Cotton Towns' eleven",
     "regions": ["lancashire"],
@@ -49,6 +51,7 @@
   },
   {
     "id": "mersey-sporting-herald",
+    "country": "england",
     "name": "The Mersey Sporting Herald",
     "tagline": "All the sport of the river and the docks",
     "regions": ["liverpool"],
@@ -73,6 +76,7 @@
   },
   {
     "id": "midland-football-argus",
+    "country": "england",
     "name": "The Midland Football Argus",
     "tagline": "Watching every Midland ground",
     "regions": ["birmingham", "derby-nottingham", "stoke", "sheffield"],
@@ -97,6 +101,7 @@
   },
   {
     "id": "metropolitan-football-review",
+    "country": "england",
     "name": "The Metropolitan Football Review",
     "tagline": "The game as the capital sees it",
     "regions": ["london"],

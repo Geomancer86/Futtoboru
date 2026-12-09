@@ -63,6 +63,13 @@ public class CupBracketManager {
             return null;
         }
         
+        // CONT-09: a continental tie is settled by its competition's own rules and draw (ContinentalCups)
+        if (ContinentalCups.isContinentalTie(currentGame, completedMatch)) {
+            ContinentalCups.afterMatch(currentGame, completedMatch,
+                    com.rndmodgames.futtoboru.game.Futtoboru.randomOf(gameInstance));
+            return null;
+        }
+
         // Determine winner
         Club winner = determineWinner(completedMatch);
         
@@ -83,7 +90,19 @@ public class CupBracketManager {
         // C2-10: a save on dated tie rules whose competition has a block goes through the generic resolver
         TieRules tieRules = tieRulesFor(completedMatch);
         Long tieRootId = null;
-        if (!tieRules.legacy()) {
+        if (completedMatch.getWalkoverClubId() != null) {
+            // FIX-LINDEBT3: a scratched tie goes to the club left in it, whatever its leg or replay
+            winner = currentGame.getClubById(completedMatch.getWalkoverClubId());
+            if (!tieRules.legacy()) {
+                Match root = tieChain(completedMatch).get(0);
+                tieRootId = root.getId();
+                bracketMatch = root;
+                originalRound = root.getRound();
+                isFinal = isBracketFinal(root);
+            }
+            Log.info(Log.ENGINE_CUP, "CupBracketManager", "Tie " + completedMatch.getBracketPath() + ": walkover to "
+                    + (winner != null ? winner.getName() : completedMatch.getWalkoverClubId()));
+        } else if (!tieRules.legacy()) {
             List<Match> chain = tieChain(completedMatch);
             Match root = chain.get(0);
             TieResolver.Decision d = TieResolver.resolve(tieRules, played(chain), null, seasonYearOf(root),
@@ -95,6 +114,10 @@ public class CupBracketManager {
                 return null;
             case EXTRA_TIME:
                 playExtraTime(completedMatch);
+                return advanceWinner(completedMatch);
+            case SHOOTOUT: // ER66-09: kicks from the penalty mark, both sides' takers from their sheets
+                PenaltyShootout.record(completedMatch, PenaltyShootout.playAfter(currentGame, completedMatch,
+                        com.rndmodgames.futtoboru.game.Futtoboru.randomOf(gameInstance)));
                 return advanceWinner(completedMatch);
             case REPLAY:
                 scheduleFollowUp(completedMatch, d.venue == TieRules.Venue.SWAP, "R",
@@ -470,11 +493,7 @@ public class CupBracketManager {
         Long a = chain.get(0).getHomeClubId();
         List<TieResolver.Played> out = new java.util.ArrayList<>();
         for (Match m : chain) {
-            boolean aHome = a != null && a.equals(m.getHomeClubId());
-            int home = m.getHomeGoals() != null ? m.getHomeGoals() : 0;
-            int away = m.getAwayGoals() != null ? m.getAwayGoals() : 0;
-            out.add(new TieResolver.Played(m.getId() != null ? m.getId() : 0L, aHome, aHome ? home : away,
-                    aHome ? away : home, Boolean.TRUE.equals(m.getExtraTime())));
+            out.add(TieResolver.Played.of(m, a)); // ER66-09: its shoot-out too
         }
         return out;
     }
@@ -585,8 +604,9 @@ public class CupBracketManager {
         java.time.LocalDateTime currentDate = currentGame.getGameDate();
         java.time.LocalDateTime tieDate = originalMatch.getMatchDateTime() != null
                 ? originalMatch.getMatchDateTime() : currentDate;
-        java.time.LocalDateTime nextRound = NationalCups.calendarOfMatch(currentGame, originalMatch,
-                tieDate.toLocalDate()).nextCupDateAfter(tieDate.toLocalDate()); // SCO-CUP: the cup's own calendar
+        com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar cupCalendar = NationalCups.calendarOfMatch(
+                currentGame, originalMatch, tieDate.toLocalDate()); // SCO-CUP: the cup's own calendar
+        java.time.LocalDateTime nextRound = cupCalendar.nextCupDateAfter(tieDate.toLocalDate());
         java.time.LocalDate before = nextRound != null ? nextRound.toLocalDate() : null;
         // the edition's own next round, when its dates are not the era calendar's (a replay on that day left the next
         // round's tie unplayed on its day, waiting for the replay's winner)
@@ -599,8 +619,12 @@ public class CupBracketManager {
                 }
             }
         }
-        java.time.LocalDateTime replayDate = com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar.replayDate(
-                currentGame, originalMatch, currentDate.toLocalDate(), before);
+        // START65-11: a second leg is on its round's own day (the League Cup's semi-final and final legs)
+        java.time.LocalDate secondLeg = "L2".equals(suffix) ? cupCalendar.secondLegOf(tieDate.toLocalDate()) : null;
+        java.time.LocalDateTime replayDate = secondLeg != null
+                ? secondLeg.atTime(com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar.KICK_OFF)
+                : com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar.replayDate(currentGame, originalMatch,
+                        currentDate.toLocalDate(), before, cupCalendar.midweekRound(tieDate.toLocalDate()));
         
         replayMatch.setMatchDateTime(replayDate);
         if (neutral && !NeutralVenues.isNeutral(replayMatch)) {

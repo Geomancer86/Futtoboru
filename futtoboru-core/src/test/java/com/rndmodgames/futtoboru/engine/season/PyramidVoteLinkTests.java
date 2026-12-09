@@ -119,7 +119,7 @@ class PyramidVoteLinkTests {
 
     @Test
     void englandsDataHoldsThe1892MeetingAsVotes() {
-        PyramidSeason.Formation f = Pyramids.formation(SecondDivision.DATA_ID);
+        PyramidSeason.Formation f = Pyramids.formation("football-league-second");
         assertNotNull(f, "pyramids.json: the Second Division is formedBy vote");
         assertTrue(f.byVote());
         assertEquals(8, SecondDivision.minimumClubs());

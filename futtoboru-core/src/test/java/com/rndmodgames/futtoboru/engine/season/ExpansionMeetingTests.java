@@ -44,7 +44,7 @@ class ExpansionMeetingTests extends BaseTest {
     private void build(long seed) {
         world = new EngineTestWorld(new Futtoboru(seed), MEMBERS + OUTSIDERS);
         world.league.setName("Football League");
-        world.league.setDataId(Leagues.FOOTBALL_LEAGUE);
+        world.league.setDataId("football-league");
         world.league.getLeagueClubs().removeAll(world.clubs.subList(MEMBERS, MEMBERS + OUTSIDERS));
         rm().setRules(l -> new ReElectionRule(4, 1888, 1900, 7));
         rm().setSizes((l, d) -> 16);

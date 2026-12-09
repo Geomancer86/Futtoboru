@@ -92,6 +92,11 @@ public class Match implements Serializable {
      * substitute already gone on for a hurt man, or refused), both sides. Optional; null = none, as every old save.
      */
     private java.util.List<Substitution> subOrdersDropped;
+    /**
+     * ENG-SIGHT-c: how far each side adapted its game to fog, unlit patches and dusk ({@code SightAdaptation.encode},
+     * the ECS engine's). Optional; null = neither did (every instant result, every old save).
+     */
+    private String sightShift;
 
     /** MD-01d: the word each secretary said to his men before kick-off ({@code DressingRoomWord}); null: none. */
     private String homeWord;
@@ -104,6 +109,8 @@ public class Match implements Serializable {
     private Integer guaranteePence;
     /** TRAVEL-01: minutes the away side came in late (0: on time); null until the journey was made */
     private Integer awayLateMinutes;
+    /** FIX-LINDEBT3: the club given the tie when the other scratched (CupScratch); null for a match played. */
+    private Long walkoverClubId;
     /** MATCH-02: the word each captain carried into the second half ({@link IntervalWord} name); null: none. */
     private String homeIntervalWord;
     private String awayIntervalWord;
@@ -161,6 +168,14 @@ public class Match implements Serializable {
     private Boolean extraTime;
 
     /**
+     * ER66-09: the shoot-out after this match (the kicks scored by each side; null when none, and in older saves) and
+     * its kicks, {@code H|A:personId:SCORED|SAVED|MISSED} joined by {@code ;} in the order taken.
+     */
+    private Integer shootoutHome;
+    private Integer shootoutAway;
+    private String shootoutKicks;
+
+    /**
      * F-06: the players' ratings and the man of the match, compact (see {@code engine.report.MatchRatings}); null for
      * an unplayed match or an older save.
      */
@@ -168,6 +183,12 @@ public class Match implements Serializable {
 
     /** F-12b: the team stats counted live, compact (see {@code engine.report.MatchStats}); null for older matches. */
     private String stats;
+
+    /**
+     * CONT-07: {@code CONTINENTAL} for a tie of a cross-border club competition (European Cup, Libertadores), so the
+     * screens tell it from a domestic cup tie; null for every domestic match and in older saves (read as domestic).
+     */
+    private String competitionKind;
 
     /**
      * ECS-SAVE: every man's event counts of an ECS match, compact ({@code engine.report.MatchManCounts}), stored when
@@ -241,11 +262,38 @@ public class Match implements Serializable {
     /** E-06: "gala" or "ground-opening" for an occasion fixture; null otherwise. */
     private String occasion;
 
+    /** GALA-01: the gala kind (occasions.json) of a daytime gala; null for none and older saves. */
+    private String galaKind;
+
+    /** GALA-01: shillings the gala cost, booked once at acceptance; null before and for no gala. */
+    private Integer galaCostShillings;
+
+    /** GALA-01: pounds of the played gate that the gala's bonus brought, set once the match is played; else null. */
+    private java.math.BigDecimal galaBonusTaken;
+
     /** E-05: the kick-off hour when it is not the default 15:00 (an exhibition's 19:30 is 19 and 30 min in the date); null: default. */
     private Integer kickOffHour;
 
     /** E-05 (S10): the minute the referee abandoned the match (a total lamp failure); null: played out. */
     private Integer abandonedAtMinute;
+
+    /** ENG-DARKSTOP: why the referee stopped it ("darkness": the light failed); null: played out or a lamp failure. */
+    private String abandonedWhy;
+
+    /** ENG-DARKSTOP: how many earlier meetings of this fixture were stopped for bad light and did not count; null: none. */
+    private Integer darkVoids;
+
+    /** ENG-DARKSTOP: the minute the last void meeting was stopped for bad light; null: none. */
+    private Integer darkVoidMinute;
+
+    /** ENG-DARKSTOP: the score ("2-1", home first) when the last void meeting was stopped; null: none. */
+    private String darkVoidScore;
+
+    /** ENG-FOGSTOP: why the last void meeting was stopped ("darkness" or "fog"); null: none, or darkness (older saves). */
+    private String darkVoidWhy;
+
+    /** POL-DARKGATE: the stopped meeting's gate and the home club's choice about it; null: none. */
+    private DarkGate darkGate;
 
     /**
      * POST-01: the day the fixture was first fixed for, when a frozen or flooded ground postponed it (the match date
@@ -484,6 +532,14 @@ public class Match implements Serializable {
         this.awayLateMinutes = awayLateMinutes;
     }
 
+    public Long getWalkoverClubId() {
+        return walkoverClubId;
+    }
+
+    public void setWalkoverClubId(Long walkoverClubId) {
+        this.walkoverClubId = walkoverClubId;
+    }
+
     public String getAwayWord() {
         return awayWord;
     }
@@ -617,6 +673,11 @@ public class Match implements Serializable {
                 : java.util.Collections.emptyList();
     }
 
+    /** SUB-INSTANT-STOP: forgets the substitutions (a match applied again from its stage, the interval or a stop). */
+    public void clearSubstitutions() {
+        substitutions = null;
+    }
+
     /** SUB-01: records a substitution (the list is created on the first, so a match with none saves nothing new). */
     public void addSubstitution(Substitution substitution) {
         if (substitution == null) {
@@ -637,6 +698,16 @@ public class Match implements Serializable {
     /** FIX-UI65: records the refused men (null or empty stores nothing, so a match with none saves nothing new). */
     public void setSubsRefused(java.util.List<Long> refused) {
         this.subsRefused = refused == null || refused.isEmpty() ? null : new java.util.ArrayList<>(refused);
+    }
+
+    /** ENG-SIGHT-c: how far each side adapted its game to the murk, or null when neither did. */
+    public String getSightShift() {
+        return sightShift;
+    }
+
+    /** ENG-SIGHT-c: records how far each side adapted to the murk (null: neither did, nothing new saved). */
+    public void setSightShift(String shift) {
+        this.sightShift = shift;
     }
 
     /** FIX-SUBORDER: the tactical orders given at the interval and not carried out, a read-only view; never null. */
@@ -830,6 +901,28 @@ public class Match implements Serializable {
         this.extraTime = extraTime;
     }
 
+    public Integer getShootoutHome() {
+        return shootoutHome;
+    }
+
+    public Integer getShootoutAway() {
+        return shootoutAway;
+    }
+
+    /** ER66-09: the kicks scored in the shoot-out that settled the tie after this match (null: none). */
+    public void setShootout(Integer home, Integer away) {
+        this.shootoutHome = home;
+        this.shootoutAway = away;
+    }
+
+    public String getShootoutKicks() {
+        return shootoutKicks;
+    }
+
+    public void setShootoutKicks(String shootoutKicks) {
+        this.shootoutKicks = shootoutKicks;
+    }
+
     public void setTestMatch(Boolean testMatch) {
         this.testMatch = testMatch;
     }
@@ -850,6 +943,21 @@ public class Match implements Serializable {
 
     public void setRatings(String ratings) {
         this.ratings = ratings;
+    }
+
+    /** CONT-07: the match's competition kind; {@link CompetitionKind#DOMESTIC} when unset (older saves). */
+    public CompetitionKind getCompetitionKind() {
+        return CompetitionKind.of(competitionKind);
+    }
+
+    /** CONT-07: sets the competition kind (domestic is stored as null, so a domestic match saves as before). */
+    public void setCompetitionKind(CompetitionKind kind) {
+        this.competitionKind = kind == null ? null : kind.saved();
+    }
+
+    /** CONT-07: true for a tie of a continental club competition. */
+    public boolean isContinental() {
+        return getCompetitionKind() == CompetitionKind.CONTINENTAL;
     }
 
     public String getStats() {
@@ -937,6 +1045,30 @@ public class Match implements Serializable {
         this.occasion = occasion;
     }
 
+    public String getGalaKind() {
+        return galaKind;
+    }
+
+    public void setGalaKind(String galaKind) {
+        this.galaKind = galaKind;
+    }
+
+    public Integer getGalaCostShillings() {
+        return galaCostShillings;
+    }
+
+    public void setGalaCostShillings(Integer galaCostShillings) {
+        this.galaCostShillings = galaCostShillings;
+    }
+
+    public java.math.BigDecimal getGalaBonusTaken() {
+        return galaBonusTaken;
+    }
+
+    public void setGalaBonusTaken(java.math.BigDecimal galaBonusTaken) {
+        this.galaBonusTaken = galaBonusTaken;
+    }
+
     /** E-05: the kick-off hour set from an exhibition plan; null = the friendly default. */
     public Integer getKickOffHour() {
         return kickOffHour;
@@ -953,6 +1085,54 @@ public class Match implements Serializable {
 
     public void setAbandonedAtMinute(Integer abandonedAtMinute) {
         this.abandonedAtMinute = abandonedAtMinute;
+    }
+
+    public String getAbandonedWhy() {
+        return abandonedWhy;
+    }
+
+    public void setAbandonedWhy(String abandonedWhy) {
+        this.abandonedWhy = abandonedWhy;
+    }
+
+    public Integer getDarkVoids() {
+        return darkVoids;
+    }
+
+    public void setDarkVoids(Integer darkVoids) {
+        this.darkVoids = darkVoids;
+    }
+
+    public Integer getDarkVoidMinute() {
+        return darkVoidMinute;
+    }
+
+    public void setDarkVoidMinute(Integer darkVoidMinute) {
+        this.darkVoidMinute = darkVoidMinute;
+    }
+
+    public String getDarkVoidScore() {
+        return darkVoidScore;
+    }
+
+    public void setDarkVoidScore(String darkVoidScore) {
+        this.darkVoidScore = darkVoidScore;
+    }
+
+    public String getDarkVoidWhy() {
+        return darkVoidWhy;
+    }
+
+    public void setDarkVoidWhy(String darkVoidWhy) {
+        this.darkVoidWhy = darkVoidWhy;
+    }
+
+    public DarkGate getDarkGate() {
+        return darkGate;
+    }
+
+    public void setDarkGate(DarkGate darkGate) {
+        this.darkGate = darkGate;
     }
 
     public LocalDateTime getPostponedFrom() {

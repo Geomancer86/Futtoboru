@@ -94,8 +94,13 @@ public final class GameInvariants {
             Long id = Long.valueOf(k[0]);
             Match m = played.get(id);
             if (m == null) {
-                if (scheduledById(game).containsKey(id)) {
-                    fail(where, "match " + id + " of " + day + " was not played on its day");
+                Match left = scheduledById(game).get(id);
+                if (left != null && voidedForDarkness(left, day)) {
+                    continue; // ENG-DARKSTOP: played, stopped for bad light, voided and rearranged by the League's rule
+                }
+                if (left != null) {
+                    fail(where, "match " + id + " of " + day + " was not played on its day: " + describe(game, left)
+                            + ", postponed from " + left.getPostponedFrom() + " (" + left.getPostponedWhy() + ")");
                 }
                 continue; // cancelled (a friendly that clashed), no longer anywhere
             }
@@ -134,6 +139,18 @@ public final class GameInvariants {
         for (Map.Entry<Long, Integer> e : seen.entrySet()) {
             check(e.getValue() == 2, where, "match " + e.getKey() + " is in " + e.getValue() + " played lists, not 2");
         }
+    }
+
+    /**
+     * FIX-UNPLAYED90: a fixture played on {@code day}, stopped by the referee for bad light before its score could
+     * stand and voided (DarkStops.voidAndReplay): it is back in the scheduled lists, unplayed, on a later day with the
+     * why "darkness" (ENG-FOGSTOP: or "fog"). Not a match left unplayed.
+     */
+    static boolean voidedForDarkness(Match m, LocalDate day) {
+        return com.rndmodgames.futtoboru.engine.simulation.DarkStops.voids(m) > 0
+                && com.rndmodgames.futtoboru.engine.simulation.DarkStops.isStopWhy(m.getPostponedWhy())
+                && m.getDarkVoidMinute() != null && !Boolean.TRUE.equals(m.getIsPlayed())
+                && m.getMatchDateTime() != null && m.getMatchDateTime().toLocalDate().isAfter(day);
     }
 
     /** A match in words: id, kind, clubs, date, competition, round, score, played flag. */
@@ -193,7 +210,30 @@ public final class GameInvariants {
                 off += com.rndmodgames.futtoboru.engine.recruitment.AmateurismoMarron.POINTS_OFF;
             }
         }
+        // FIX-LINDEBT3: a bribery scandal (Hazards, W-10) takes its points off too: "<day> bribery-scandal <club>"
+        // with ";points=n" in the hazard log, on a day of this edition
+        String suffix = " " + com.rndmodgames.futtoboru.engine.era.Hazards.SCANDAL + " " + club.getId();
+        for (Map.Entry<String, String> e : game.getHazardLog().entrySet()) {
+            if (club.getId() == null || !e.getKey().endsWith(suffix)) {
+                continue;
+            }
+            java.time.LocalDate day = java.time.LocalDate.parse(e.getKey().substring(0, e.getKey().indexOf(' ')));
+            java.util.regex.Matcher m = java.util.regex.Pattern.compile("(?:^|;)points=(\\d+)").matcher(e.getValue());
+            if (m.find() && (edition.getStartDate() == null || !day.isBefore(edition.getStartDate().toLocalDate()))) {
+                off += Integer.parseInt(m.group(1));
+            }
+        }
         return off;
+    }
+
+    private static String hazardsOf(SaveGame game, Club club) {
+        StringBuilder b = new StringBuilder();
+        for (Map.Entry<String, String> e : game.getHazardLog().entrySet()) {
+            if (e.getKey().endsWith(" " + club.getId())) {
+                b.append('[').append(e.getKey()).append(": ").append(e.getValue()).append(']');
+            }
+        }
+        return b.length() == 0 ? "none" : b.toString();
     }
 
     public static void tables(String where, SaveGame game) {
@@ -238,7 +278,10 @@ public final class GameInvariants {
                 int off = sanctionedPoints(game, c, edition);
                 int points = nz(c.getPoints());
                 check(points == earned || points >= 0 && points < earned && earned - points <= off, w,
-                        "points do not follow the rules");
+                        "points do not follow the rules (" + points + " pts, the matches earn " + earned + " at "
+                                + rules.getPointsForWin() + "/" + rules.getPointsForDraw() + "/"
+                                + rules.getPointsForLoss() + ", sanctions " + off + ", hazards "
+                                + hazardsOf(game, c) + ")");
                 check(p <= 2 * (n - 1), w, "played " + p + " of " + 2 * (n - 1));
                 int[] r = fromMatches.getOrDefault(c.getId(), new int[5]);
                 String rec = p + "p " + nz(c.getMatchesWon()) + "w " + nz(c.getMatchesDrawn()) + "d "
@@ -250,6 +293,18 @@ public final class GameInvariants {
             }
             check(gf == ga, where + " " + league.getName(), "goals for " + gf + " != goals against " + ga);
         }
+    }
+
+    /** the club's under-the-table cases with a verdict, for a failure's message */
+    private static String verdictsOf(SaveGame game, Club c) {
+        StringBuilder out = new StringBuilder();
+        for (com.rndmodgames.futtoboru.data.recruitment.UnderTheTable u : game.getUnderTheTable()) {
+            if (u != null && c.getId() != null && c.getId().equals(u.getClub()) && u.getVerdict() != null) {
+                out.append('[').append(u.getVerdict()).append(" made ").append(u.getMade()).append(" inquiry ")
+                        .append(u.getInquiry()).append(" due ").append(u.getDue()).append(']');
+            }
+        }
+        return out.toString();
     }
 
     static boolean inEdition(Match m, CompetitionEdition edition) {
@@ -633,6 +688,19 @@ public final class GameInvariants {
                                 .compareTo(e.getOtherExpenses()) == 0) {
                     return true;
                 }
+                // FIX-UNPLAYED90: the journey to a match stopped for bad light and voided was made and paid on its
+                // first day; the void clears the match's travel (DarkStops.clearPlay), the replay books its own
+                // FIX-PINS41: a voided match may have been put off before it was stopped (postponedFrom keeps the
+                // first day, not the voided one): its fare is tied to it by the record's tag (Travel.tagOf)
+                if (c.getId().equals(m.getAwayClubId()) && m.getDarkVoids() != null && m.getDarkVoids() > 0
+                        && com.rndmodgames.futtoboru.engine.travel.Travel.tagOf(m).equals(e.getTag())) {
+                    return true;
+                }
+                if (c.getId().equals(m.getAwayClubId()) && m.getDarkVoids() != null && m.getDarkVoids() > 0
+                        && m.getPostponedFrom() != null
+                        && m.getPostponedFrom().toLocalDate().equals(e.getPeriodStart().toLocalDate())) {
+                    return true;
+                }
                 if (c.getId().equals(m.getHomeClubId()) && m.getMatchType() != null
                         && m.getMatchType() == Match.FRIENDLY_MATCH && e.getPeriodStart().equals(m.getProposeDateTime())) {
                     return true;
@@ -687,10 +755,15 @@ public final class GameInvariants {
                 }
             }
             // ... or, SAVE-03, inside the month's rolled-up one-off record once a save has folded old one-offs
+            // FIX-REG-GAP: a month whose one-offs all fell on one instant (the day's tick) rolls up into a record that
+            // starts and ends on that instant, so it reads single; past the rollup cut every record counts as folded
+            java.time.LocalDateTime rolledBefore = today != null
+                    ? today.minusDays(com.rndmodgames.futtoboru.system.save.SavePruning.BOOKS_DETAIL_DAYS) : null;
             for (Map.Entry<java.time.YearMonth, BigDecimal> m : unpaid.entrySet()) {
                 BigDecimal folded = BigDecimal.ZERO;
                 for (com.rndmodgames.futtoboru.data.ClubExpenses e : oneOffs) {
-                    if (!used.contains(e) && !single(e) && java.time.YearMonth.from(e.getPeriodStart()).equals(m.getKey())) {
+                    boolean rolled = !single(e) || (rolledBefore != null && e.getPeriodStart().isBefore(rolledBefore));
+                    if (!used.contains(e) && rolled && java.time.YearMonth.from(e.getPeriodStart()).equals(m.getKey())) {
                         folded = folded.add(e.getOtherExpenses());
                         used.add(e);
                     }
@@ -812,9 +885,23 @@ public final class GameInvariants {
                 check(new HashSet<>(eds.get(i).getParticipantClubsIds()).size() == now,
                         where + " " + league.getName(), eds.get(i).getName() + " lists a club twice");
             }
-            check(league.getLeagueClubs().size() == eds.get(eds.size() - 1).getParticipantClubsIds().size(),
-                    where + " " + league.getName(), "the league has " + league.getLeagueClubs().size()
-                            + " clubs, its edition " + eds.get(eds.size() - 1).getParticipantClubsIds().size());
+            CompetitionEdition last = eds.get(eds.size() - 1);
+            // FIX-ALLIANCE-GAP (D31): between a finished season and its own annual meeting (the Alliance meets the day
+            // after the League, ALL-01c), a club the League has just elected has left: the league lists fewer clubs
+            // than its last season, never one it did not play; its meeting fills the chairs for the next season
+            boolean meetingDue = !last.getFinalStandings().isEmpty() && last.getReElection() != null
+                    && !last.getReElection().isHeld();
+            if (meetingDue) {
+                for (com.rndmodgames.futtoboru.data.Club c : league.getLeagueClubs()) {
+                    check(c != null && last.getParticipantClubsIds().contains(c.getId()), where + " " + league.getName(),
+                            (c != null ? c.getName() : "a null club") + " listed before its meeting but not in "
+                                    + last.getName());
+                }
+            } else {
+                check(league.getLeagueClubs().size() == last.getParticipantClubsIds().size(),
+                        where + " " + league.getName(), "the league has " + league.getLeagueClubs().size()
+                                + " clubs, its edition " + last.getParticipantClubsIds().size());
+            }
         }
     }
 

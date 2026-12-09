@@ -94,7 +94,8 @@ public final class LightPass extends EntitySystem implements DrawPass {
             double fade = ViewLights.lampFade(darkness);
             ExhibitionPlan plan = view.exhibitionPlan();
             if (plan == null) {
-                lights.addLamps(pitch.halfLength(), pitch.halfWidth(), LAMPS, fade);
+                StreetLamps.Look look = SkylineLamps.look(view.kickOff());
+                lights.addLamps(pitch.halfLength(), pitch.halfWidth(), LAMPS, fade, look.rgb(), look.brightness());
             } else if (fade > 0) { // C-05: the lamps of the hired kind, dimmed by the plan's failure
                 lamps.set(plan, pitch.halfLength(), pitch.halfWidth());
                 ExhibitionLamps.Spec spec = lamps.spec();
@@ -103,6 +104,15 @@ public final class LightPass extends EntitySystem implements DrawPass {
                     lights.add(lamps.x(i), lamps.y(i), spec.reach(), spec.rgb(),
                             spec.intensity() * fade * ExhibitionLamps.level(plan, i, seconds), spec.flicker());
                 }
+            }
+        }
+        if (pitch != null && view.floodlit()) { // VIEW-NIGHT: a pool of light on the pitch under each pylon
+            double fade = NightLight.at(view.kickOff(), view.tick() * view.tickSeconds(), view.latitude(),
+                    view.longitude(), true).lampFade();
+            for (int i = 0; i < 4; i++) {
+                lights.add(NightLight.pylonX(i, pitch.halfLength()) * 0.55,
+                        NightLight.pylonY(i, pitch.halfWidth()) * 0.55, NightLight.POOL_REACH_M, NightLight.LAMP_RGB,
+                        NightLight.POOL_INTENSITY * fade, 0.03);
             }
         }
         if (particles != null) {

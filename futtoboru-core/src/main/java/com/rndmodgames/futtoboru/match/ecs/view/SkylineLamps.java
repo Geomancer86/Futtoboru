@@ -9,8 +9,9 @@ import java.time.LocalDateTime;
  * the dusk of {@link LightGrade} (so of the kick-off and the match clock) and of fixed per-lamp numbers; no random
  * source, no match state.
  *
- * <p>Era and place are data later (E-04 option B, electric lamps in later decades; per-ground lamp points from maps);
- * until then the lamps are gas, evenly strewn along the strip, and every number here is {@code placeholder} (D30).
+ * <p>VIEW-LAMPS-ERA: the kind of lamp follows the date ({@link StreetLamps}: gas, electric, sodium, from
+ * {@code era/street_lamps.json}) and a ground may list its own lamp points ({@link GroundLamps}); a ground with none keeps
+ * the generated layout, evenly strewn along the strip. Every number here is {@code placeholder} (D30).
  */
 public final class SkylineLamps {
 
@@ -22,13 +23,16 @@ public final class SkylineLamps {
     public static final double LAST_DUSK = 0.85;
     /** Dusk span over which one lamp fades up, so the round is a ripple and no lamp pops. placeholder (D30) */
     public static final double FADE = 0.12;
-    /** Gas lamp colour. */
-    public static final int GAS_RGB = 0xFFC060;
     /** Rows above the strip's foot (street level) of the lamp heads, lowest and highest. placeholder (D30) */
     static final int HEIGHT_MIN = 5;
     static final int HEIGHT_MAX = 9;
 
     private SkylineLamps() {
+    }
+
+    /** The lamp look of the match day: gas for a scene with no date. */
+    public static StreetLamps.Look look(LocalDateTime kickOff) {
+        return StreetLamps.shared().at(kickOff == null ? null : kickOff.toLocalDate());
     }
 
     /** Dusk 0..1 (0 daylight, 1 fully dark) of the match moment; 0 for a scene with no date. */
@@ -44,6 +48,16 @@ public final class SkylineLamps {
         double gap = (double) width / MAX_LAMPS;
         double jitter = unit(VfxEvents.mix(0x1A4B5L + i)) - 0.5;
         return Math.floorMod((int) Math.round((i + 0.5 + jitter * 0.66) * gap), width);
+    }
+
+    /** As {@link #column(int, int)}, or the ground's own point when {@code points} is not null. */
+    public static int column(int i, int width, GroundLamps.Points points) {
+        return points == null ? column(i, width) : points.column(i, width);
+    }
+
+    /** As {@link #height(int)}, or the ground's own point when {@code points} is not null. */
+    public static int height(int i, GroundLamps.Points points) {
+        return points == null ? height(i) : points.height()[i];
     }
 
     /** Height (rows above the strip's foot) of lamp {@code i}'s head. */

@@ -26,6 +26,10 @@ public class AiSquadMan implements Serializable {
      * on a downgrade (tied to the player); null at Squads. Optional.
      */
     private Long liveId;
+    /** RG-6 (REGENS.md §4.6): the profile id a generated regen takes after, null for any other man. Optional. */
+    private String regenOf;
+    /** RG-6: a regen's hidden ceiling (0-1 R scale), carried to his live record; null for any other man. Optional. */
+    private Double ceiling;
 
     public AiSquadMan() {
     }
@@ -79,6 +83,22 @@ public class AiSquadMan implements Serializable {
 
     public void setLiveId(Long liveId) {
         this.liveId = liveId;
+    }
+
+    public String getRegenOf() {
+        return regenOf;
+    }
+
+    public void setRegenOf(String regenOf) {
+        this.regenOf = regenOf;
+    }
+
+    public Double getCeiling() {
+        return ceiling;
+    }
+
+    public void setCeiling(Double ceiling) {
+        this.ceiling = ceiling;
     }
 
     @Override

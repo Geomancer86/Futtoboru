@@ -44,6 +44,7 @@ import com.rndmodgames.futtoboru.system.newgame.NewCareerBuilder.SeasonOption;
 import com.rndmodgames.futtoboru.system.newgame.NewCareerChoices;
 import com.rndmodgames.futtoboru.system.newgame.Backgrounds;
 import com.rndmodgames.futtoboru.system.newgame.NewManagerForm;
+import com.rndmodgames.futtoboru.system.newgame.HonestyShare;
 import com.rndmodgames.futtoboru.system.newgame.ResearchDepth;
 import com.rndmodgames.futtoboru.tables.recruitment.StarRating;
 import com.rndmodgames.futtoboru.system.newgame.Inflation;
@@ -56,12 +57,15 @@ import com.rndmodgames.futtoboru.system.newgame.RpgPicks;
 import com.rndmodgames.futtoboru.system.newgame.Detail;
 import com.rndmodgames.futtoboru.system.newgame.LeagueDetailPlan;
 import com.rndmodgames.futtoboru.system.newgame.LeagueDetailWords;
+import com.rndmodgames.futtoboru.system.newgame.RegenShare;
 import com.rndmodgames.futtoboru.system.newgame.WorldMode;
 import com.rndmodgames.futtoboru.system.newgame.StartDate;
+import com.rndmodgames.futtoboru.system.newgame.StartProgress;
 import com.rndmodgames.futtoboru.system.newgame.WorldOptions;
 import com.rndmodgames.futtoboru.engine.simulation.MatchEngine;
 import com.rndmodgames.futtoboru.engine.simulation.MatchEngines;
 import com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar;
+import com.rndmodgames.futtoboru.ui.LoadingOverlay;
 import com.rndmodgames.futtoboru.ui.UiDialogs;
 import com.rndmodgames.futtoboru.ui.UiScale;
 import com.rndmodgames.futtoboru.ui.UiTheme;
@@ -140,6 +144,16 @@ public class NewCareerScreen implements Screen {
     // W-01: the world setting dial and its why line
     private ShellChoice worldModeChoice;
     private Label worldModeWhy;
+    // RG-7: the regen controls
+    private ShellChoice regensChoice;
+    private ShellChoice regenShareChoice;
+    private Label regenWhy;
+    /** RG-11: the archive boxes of the World step, by archive id */
+    private final java.util.Map<String, VisCheckBox> regenArchiveBoxes = new java.util.LinkedHashMap<>();
+    private ShellChoice youthChoice; // RG-19
+    private Label youthWhy;
+    private ShellChoice hypeChoice; // RG-7b
+    private Label hypeWhy;
     /** W-11: the Sandbox rule book panel, filled only while the world setting is Sandbox */
     private VisTable ruleBook;
     // DIFF-01: the difficulty dial, its why line and the live table of modifier rows
@@ -236,6 +250,29 @@ public class NewCareerScreen implements Screen {
 
     // ------------------------------------------------------------------ choices
 
+    /** FIX-LOADING: the tests' frames: runs a loading overlay on the stage (a season card's rebuild) to its end */
+    void finishLoading() {
+        for (int guard = 0; guard < 10_000 && stage.getRoot().findActor(LoadingOverlay.NAME) != null; guard++) {
+            stage.act(1 / 60f);
+        }
+    }
+
+    /**
+     * FIX-LOADING: {@link #pickSeason} for a click: a season the database is not built for shows "Building the world..."
+     * first and rebuilds in steps (a freeze with no feedback before); {@code after} runs once the season is picked.
+     */
+    private void pickSeasonLoading(Season season, Runnable after) {
+        if (!builder.needsRebuild(season)) {
+            pickSeason(season);
+            after.run();
+            return;
+        }
+        LoadingOverlay.run(stage, skin, "load_building_world", builder.useSeasonSteps(season), () -> {
+            pickSeason(season);
+            after.run();
+        });
+    }
+
     /** a season: its countries with clubs are all selected (as the old countries screen ticked them) */
     private void pickSeason(Season season) {
         // START-89: a start season the database is not built for builds its world now (its clubs for the next steps)
@@ -280,6 +317,10 @@ public class NewCareerScreen implements Screen {
             choices.startingCountry(starting.get(0));
         }
         fitClub();
+        // FIX-OWNER-AGE: the birth years follow the season chosen (null while the constructor picks the first)
+        if (birthDate != null) {
+            birthDate.setCareerStartYear(careerStartYear());
+        }
     }
 
     /** W65-02: the country's name on the start day (Northern Ireland in 1965, Ireland in 1888) */
@@ -416,81 +457,208 @@ public class NewCareerScreen implements Screen {
         return new WrapLabel(text(key), skin.smallAccentStyle);
     }
 
-    // step 1: a card per season
+    // step 1: a card per calendar year, a row per country start inside it (FIX-SEASON-YEARS)
     private void buildSeason(Table content) {
         intro(content, "newcareer_intro_season");
         // PT1-02: as many columns as the step's width gives, more rows when narrow
         FlowGrid grid = new FlowGrid(UiTheme.size("newcareer.season.w"), UiTheme.size("newcareer.season.h"),
                 UiTheme.space("md"));
         grid.setName("card-grid");
-        for (SeasonOption option : seasons) {
-            Button card = card(option.season(), () -> {
-                if (option.season() != choices.season()) {
-                    pickSeason(option.season()); // a new season: its countries again
+        for (NewCareerBuilder.SeasonGroup group : NewCareerBuilder.groupByYear(seasons)) {
+            final SeasonOption first = group.options().get(0);
+            Button card = card(group, () -> {
+                if (!isChosen(group)) {
+                    pickSeasonLoading(first.season(), this::refresh); // the card picks its first row (FIX-LOADING: behind the overlay)
                 }
-                refresh();
             });
             card.top().left();
-            card.setName("season:" + option.season().getDataId()); // START-1892: tests pick a season by its card
+            card.setName("year:" + group.year());
             VisTable head = new VisTable();
-            head.add(new WrapLabel(option.name(), skin.headingTextStyle)).left().expandX();
+            head.add(new WrapLabel(Integer.toString(group.year()), skin.headingTextStyle)).left().expandX();
             Label selected = new WrapLabel(text("newcareer_selected"), skin.smallAccentStyle);
             selected.setName("selected-mark");
             head.add(selected).right();
             card.add(head).growX().row();
-            String about = description(option);
-            if (about != null) {
-                Label description = new WrapLabel(about, skin.dimStyle);
-                description.setName("season-description");
-                description.setWrap(true);
-                card.add(description).growX().left().padTop(UiTheme.space("xs")).row();
-            }
-            // NG-WORLD (DIV-03): how well the season is researched, a word + stars and one "why" line
-            if (option.research() != null) {
-                ResearchDepth.Counts research = option.research();
-                VisTable depth = new VisTable();
-                depth.setName("research-depth");
-                Label word = new WrapLabel(text(research.wordKey()), skin.smallTextStyle);
-                word.setName("research-word");
-                depth.add(word).left().padRight(UiTheme.space("sm"));
-                if (research.stars() > 0) {
-                    depth.add(new StarRating(research.rating())).left();
+            for (SeasonOption option : group.options()) {
+                final SeasonOption row = option;
+                Button line = card(option.season(), true, () -> {
+                    if (row.season() != choices.season()) {
+                        pickSeasonLoading(row.season(), this::refresh); // a new season: its countries again (FIX-LOADING)
+                    } else {
+                        refresh();
+                    }
+                });
+                line.top().left();
+                line.setName("season:" + option.season().getDataId()); // START-1892: tests pick a season by its row
+                ownClick(line);
+                String where = startCountriesLine(option);
+                if (!where.isEmpty()) {
+                    Label country = new WrapLabel(where, skin.smallAccentStyle);
+                    country.setName("season-country");
+                    country.setWrap(true);
+                    line.add(country).growX().left().minWidth(WrapLabel.narrowest()).row();
                 }
-                card.add(depth).left().padTop(UiTheme.space("sm")).row();
-                if (research.clubs() > 0) {
-                    Label why = new WrapLabel(LanguageModLoader.format("research_depth_why",
-                            Integer.toString(research.squadsNamed()), Integer.toString(research.clubs()),
-                            Integer.toString(research.sourcedPercent()), Integer.toString(research.birthsPercent())),
-                            skin.smallDimStyle);
-                    why.setName("research-why");
-                    why.setWrap(true);
-                    card.add(why).growX().left().padTop(UiTheme.space("xxs")).row();
-                }
+                Label name = new WrapLabel(option.name(), skin.textStyle);
+                name.setName("season-name");
+                name.setWrap(true);
+                line.add(name).growX().left().minWidth(WrapLabel.narrowest()).row();
+                Label sub = new WrapLabel(rowLine(option), skin.smallDimStyle);
+                sub.setName("season-row-line");
+                sub.setWrap(true); // the League / Starts line wraps inside its card
+                line.add(sub).growX().left().minWidth(WrapLabel.narrowest()).row();
+                card.add(line).growX().minWidth(UiTheme.space("none")).padTop(UiTheme.space("xs")).row();
             }
-            // START-1892: what the League looks like when the career begins (divisions and clubs, from the data)
-            int[] shape = builder.leagueShape(option.season());
-            if (shape[0] > 0) {
-                Label league = new WrapLabel(LanguageModLoader.format("newcareer_season_league",
-                        Integer.toString(shape[0]), Integer.toString(shape[1])), skin.smallTextStyle);
-                league.setName("season-league");
-                league.setWrap(true);
-                card.add(league).growX().left().padTop(UiTheme.space("xxs")).row();
-            }
-            StringBuilder line = new StringBuilder();
-            if (option.startDate() != null) {
-                line.append(LanguageModLoader.format("newcareer_season_starts", GameFormat.longDate(option.startDate())));
-            }
-            if (option.urlSource() != null && !option.urlSource().isEmpty()) {
-                line.append(line.length() > 0 ? " · " : "")
-                        .append(LanguageModLoader.format("newcareer_season_sources", text("newgame_source_wikipedia")));
-            }
-            card.add().expandY().row();
-            card.add(new WrapLabel(line.toString(), skin.smallDimStyle)).left().padTop(UiTheme.space("sm")).row();
-            carryOnChoice(card, option);
             grid.addActor(card);
         }
-        content.add(grid).growX().left();
+        content.add(grid).growX().left().row();
+        seasonDetails = new VisTable();
+        seasonDetails.setName("season-details");
+        seasonDetails.top().left();
+        content.add(seasonDetails).growX().left().minWidth(WrapLabel.narrowest()).padTop(UiTheme.space("md"));
+        fillSeasonDetails();
     }
+
+    /** FIX-SEASON-YEARS: the countries that start on this row (the start countries, else the season's first one) */
+    private String startCountriesLine(SeasonOption option) {
+        List<String> names = new ArrayList<>();
+        List<Country> only = builder.startCountries(option.season());
+        if (only.isEmpty() && option.season().getCountries() != null && !option.season().getCountries().isEmpty()) {
+            only = List.of(option.season().getCountries().get(0));
+        }
+        for (Country c : only) {
+            names.add(nameOf(c));
+        }
+        return String.join(", ", names);
+    }
+
+    /** FIX-SEASON-YEARS: the row's one short line, league shape and start date */
+    private String rowLine(SeasonOption option) {
+        List<String> parts = new ArrayList<>();
+        int[] shape = builder.leagueShape(option.season());
+        if (shape[0] > 0) {
+            parts.add(LanguageModLoader.format("newcareer_season_league", Integer.toString(shape[0]),
+                    Integer.toString(shape[1])));
+        }
+        if (option.startDate() != null) {
+            parts.add(LanguageModLoader.format("newcareer_season_starts", GameFormat.longDate(option.startDate())));
+        }
+        return String.join(" · ", parts);
+    }
+
+    /** FIX-SEASON-YEARS: the picked row's details under the cards, so the year card stays short */
+    private void fillSeasonDetails() {
+        if (seasonDetails == null) {
+            return;
+        }
+        seasonDetails.clearChildren();
+        Season chosen = choices.season();
+        SeasonOption option = null;
+        for (SeasonOption o : seasons) {
+            if (chosen != null && o.season().getDataId() != null && o.season().getDataId().equals(chosen.getDataId())) {
+                option = o;
+            }
+        }
+        if (option == null) {
+            return;
+        }
+        Table into = seasonDetails;
+        into.add(new WrapLabel(LanguageModLoader.format("newcareer_season_picked", option.name()),
+                skin.smallAccentStyle)).growX().left().minWidth(WrapLabel.narrowest()).row();
+        String about = description(option);
+        if (about != null) {
+            Label description = new WrapLabel(about, skin.dimStyle);
+            description.setName("season-description");
+            description.setWrap(true);
+            into.add(description).growX().left().minWidth(WrapLabel.narrowest()).padTop(UiTheme.space("xs")).row();
+        }
+        // NG-WORLD (DIV-03): how well the season is researched, a word + stars and one "why" line
+        if (option.research() != null) {
+            ResearchDepth.Counts research = option.research();
+            VisTable depth = new VisTable();
+            depth.setName("research-depth");
+            Label word = new WrapLabel(text(research.wordKey()), skin.smallTextStyle);
+            word.setName("research-word");
+            depth.add(word).left().padRight(UiTheme.space("sm"));
+            if (research.stars() > 0) {
+                depth.add(new StarRating(research.rating())).left();
+            }
+            into.add(depth).left().padTop(UiTheme.space("sm")).row();
+            if (research.clubs() > 0) {
+                Label why = new WrapLabel(LanguageModLoader.format("research_depth_why",
+                        Integer.toString(research.squadsNamed()), Integer.toString(research.clubs()),
+                        Integer.toString(research.sourcedPercent()), Integer.toString(research.birthsPercent())),
+                        skin.smallDimStyle);
+                why.setName("research-why");
+                why.setWrap(true);
+                into.add(why).growX().left().minWidth(WrapLabel.narrowest()).padTop(UiTheme.space("xxs")).row();
+                // FIX-NAMED-COUNT: the top division apart, so the background lower divisions don't hide it
+                for (ResearchDepth.Top top : research.tops()) {
+                    Label topLine = new WrapLabel(LanguageModLoader.format("research_depth_top", top.name(),
+                            Integer.toString(top.squadsNamed()), Integer.toString(top.clubs())),
+                            skin.smallDimStyle);
+                    topLine.setName("research-top");
+                    topLine.setWrap(true);
+                    into.add(topLine).growX().left().minWidth(WrapLabel.narrowest()).padTop(UiTheme.space("xxs")).row();
+                }
+            }
+        }
+        // HON-c: how much of this world is history, always shown (it informs the pick; the in-game estimate switch does not apply)
+        honestyCard(into, HonestyShare.of(game.getSession().database().getGameData(), option.season().getDataId()),
+                "honesty-card");
+        // START-1892: what the League looks like when the career begins (divisions and clubs, from the data)
+        int[] shape = builder.leagueShape(option.season());
+        if (shape[0] > 0) {
+            Label league = new WrapLabel(LanguageModLoader.format("newcareer_season_league",
+                    Integer.toString(shape[0]), Integer.toString(shape[1])), skin.smallTextStyle);
+            league.setName("season-league");
+            league.setWrap(true);
+            into.add(league).growX().left().minWidth(WrapLabel.narrowest()).padTop(UiTheme.space("xxs")).row();
+        }
+        // START65-13: the laws of the season, from EraRules (nothing for an era without substitutes: 1888)
+        Label laws = lawsLine(option);
+        if (laws != null) {
+            into.add(laws).growX().left().minWidth(WrapLabel.narrowest()).padTop(UiTheme.space("xxs")).row();
+        }
+        StringBuilder line = new StringBuilder();
+        if (option.startDate() != null) {
+            line.append(LanguageModLoader.format("newcareer_season_starts", GameFormat.longDate(option.startDate())));
+        }
+        if (option.urlSource() != null && !option.urlSource().isEmpty()) {
+            line.append(line.length() > 0 ? " · " : "")
+                    .append(LanguageModLoader.format("newcareer_season_sources", text("newgame_source_wikipedia")));
+        }
+        into.add(new WrapLabel(line.toString(), skin.smallDimStyle)).growX().left().minWidth(WrapLabel.narrowest())
+                .padTop(UiTheme.space("sm")).row();
+        carryOnChoice(into, option);
+    }
+
+    /** HON-c: a word + stars of how much is history, the shares of men as a second line, the rule as a tooltip */
+    private void honestyCard(Table into, HonestyShare.Counts honesty, String name) {
+        VisTable card = new VisTable();
+        card.setName(name);
+        card.defaults().left();
+        Label word = new WrapLabel(text(honesty.wordKey()), skin.smallTextStyle);
+        word.setName("honesty-word");
+        VisTable head = new VisTable();
+        head.add(word).left().padRight(UiTheme.space("sm"));
+        if (honesty.stars() > 0) {
+            head.add(new StarRating(honesty.rating())).left();
+        }
+        card.add(head).left().row();
+        com.rndmodgames.futtoboru.ui.UiTooltips.tip(card, "honesty_why");
+        if (honesty.men() > 0) {
+            int[] pct = honesty.percents();
+            Label line = new WrapLabel(LanguageModLoader.format("honesty_men", Integer.toString(pct[0]),
+                    Integer.toString(pct[1]), Integer.toString(pct[2])), skin.smallDimStyle);
+            line.setName("honesty-men");
+            line.setWrap(true);
+            card.add(line).growX().left().minWidth(WrapLabel.narrowest()).padTop(UiTheme.space("xxs")).row();
+        }
+        into.add(card).growX().left().minWidth(WrapLabel.narrowest()).padTop(UiTheme.space("xs")).row();
+    }
+
+    /** FIX-SEASON-YEARS: the season step's details area (null on the other steps) */
+    private VisTable seasonDetails;
 
     // step 2: saved managers on the left, the form on the right
     private void buildManager(Table content) {
@@ -636,10 +804,21 @@ public class NewCareerScreen implements Screen {
         return cell.prefWidth(width).maxWidth(width).minWidth(UiTheme.space("none")).fillX();
     }
 
-    /** the year the chosen season starts (1888 before one is chosen) */
+    /** the year the chosen season starts (before one is chosen: the newest start card's year, from the data) */
     private int careerStartYear() {
         Season season = choices.season();
-        return season != null && season.getStartDate() != null ? season.getStartDate().getYear() : 1888;
+        if (season != null && season.getStartDate() != null) {
+            return season.getStartDate().getYear();
+        }
+        java.time.LocalDateTime newest = null;
+        if (seasons != null) {
+            for (SeasonOption o : seasons) {
+                if (o.startDate() != null && (newest == null || o.startDate().isAfter(newest))) {
+                    newest = o.startDate();
+                }
+            }
+        }
+        return newest != null ? newest.getYear() : java.time.LocalDate.now().getYear();
     }
 
     // step 3: a card per country, with what it adds
@@ -647,11 +826,22 @@ public class NewCareerScreen implements Screen {
         intro(content, "newcareer_intro_world");
         FlowGrid grid = new FlowGrid(UiTheme.size("newcareer.country.w"), UiTheme.space("none"), UiTheme.space("sm"));
         grid.setName("card-grid");
+        boolean abroadShown = false;
         for (CountryOption option : countries) {
+            if (option.background() && !abroadShown) {
+                // WORLD-AIONLY: the AI-only background leagues, their own group below the tickable countries
+                abroadShown = true;
+                content.add(grid).growX().left().row();
+                content.add(caption("newcareer_abroad")).left().padTop(UiTheme.space("md"))
+                        .padBottom(UiTheme.space("xs")).row();
+                grid = new FlowGrid(UiTheme.size("newcareer.country.w"), UiTheme.space("none"), UiTheme.space("sm"));
+                grid.setName("abroad-grid");
+            }
             Button card = card(option.country(), () -> {
                 toggleCountry(option.country());
                 refresh();
             });
+            card.setName(option.background() ? "abroad-" + option.country().getDataId() : card.getName());
             card.setDisabled(!option.available());
             VisCheckBox tick = new VisCheckBox("");
             tick.setName("tick");
@@ -663,7 +853,11 @@ public class NewCareerScreen implements Screen {
             words.add(new WrapLabel(nameOf(option.country()), skin.textStyle)).row();
             Label adds = new WrapLabel(countryLine(option), skin.smallDimStyle);
             adds.setWrap(true);
-            words.add(adds).growX();
+            words.add(adds).growX().row();
+            if (option.available() && choices.season() != null) {
+                honestyCard(words, HonestyShare.of(game.getSession().database().getGameData(),
+                        choices.season().getDataId(), option.country().getDataId()), "honesty-" + option.country().getDataId());
+            }
             card.add(words).growX().left();
             grid.addActor(card);
         }
@@ -762,6 +956,75 @@ public class NewCareerScreen implements Screen {
         anachronismHint.setName("anachronism-hint");
         anachronismHint.setWrap(true);
         shareWidth(content.add(anachronismHint), UiTheme.size("newcareer.content.w")).padTop(UiTheme.space("xs")).row();
+        // RG-7 (REGENS section 7): regens on or off, how many of the newcomers they are, and how far back templates reach
+        content.add(caption("regen_title")).left().padTop(UiTheme.space("md")).padBottom(UiTheme.space("xs")).row();
+        regensChoice = skin.segmented(new String[] { text("regen_on"), text("regen_off") }, choices.regens() ? 0 : 1,
+                index -> pickRegens(index == 0));
+        regensChoice.setName("regens-choice");
+        content.add(regensChoice).left().row();
+        RegenShare[] shares = RegenShare.values();
+        String[] shareLabels = new String[shares.length];
+        for (int i = 0; i < shares.length; i++) {
+            shareLabels[i] = text(shares[i].labelKey());
+        }
+        content.add(caption("regen_share")).left().padTop(UiTheme.space("sm")).padBottom(UiTheme.space("xs")).row();
+        regenShareChoice = skin.segmented(shareLabels, choices.regenShare().ordinal(),
+                index -> pickRegenShare(RegenShare.values()[index]));
+        regenShareChoice.setName("regen-share-dial");
+        content.add(regenShareChoice).left().row();
+        regenWhy = new WrapLabel(regenWhyText(), skin.smallDimStyle);
+        regenWhy.setName("regen-why");
+        regenWhy.setWrap(true);
+        shareWidth(content.add(regenWhy), UiTheme.size("newcareer.content.w")).padTop(UiTheme.space("xs")).row();
+        // RG-11 (REGENS Q3): the archives of the mod folder, each opt-in for this career (shown only when installed)
+        regenArchiveBoxes.clear();
+        java.util.List<com.rndmodgames.futtoboru.engine.regen.RegenArchives.Archive> archives =
+                com.rndmodgames.futtoboru.engine.regen.RegenArchives.installed();
+        if (!archives.isEmpty()) {
+            content.add(caption("regen_archives")).left().padTop(UiTheme.space("sm")).padBottom(UiTheme.space("xs"))
+                    .row();
+            for (com.rndmodgames.futtoboru.engine.regen.RegenArchives.Archive a : archives) {
+                final String id = a.id();
+                final VisCheckBox box = new VisCheckBox(com.rndmodgames.localization.LanguageModLoader
+                        .format("regen_archive_item", a.title(), a.profiles().size()));
+                box.setName("regen-archive-" + id);
+                box.setProgrammaticChangeEvents(false);
+                box.setChecked(choices.regenArchives().contains(id));
+                box.setUserObject(a.profiles().isEmpty()); // an archive that loaded no profile stays greyed
+                box.setDisabled(!choices.regens() || a.profiles().isEmpty());
+                box.addListener(changed(() -> pickRegenArchive(id, box.isChecked())));
+                regenArchiveBoxes.put(id, box);
+                box.getLabel().setWrap(true); // a long modder's title wraps inside the column
+                box.getLabelCell().growX();
+                shareWidth(content.add(box), UiTheme.size("newcareer.content.w")).left().row();
+            }
+            Label archivesHint = new WrapLabel(text("regen_archives_hint"), skin.smallDimStyle);
+            archivesHint.setName("regen-archives-hint");
+            archivesHint.setWrap(true);
+            shareWidth(content.add(archivesHint), UiTheme.size("newcareer.content.w")).padTop(UiTheme.space("xs"))
+                    .row();
+        }
+        // RG-19 (REGENS section 12): the youth dates, placeholder dates by default (Q-P5-5)
+        content.add(caption("rg19_youth_title")).left().padTop(UiTheme.space("sm")).padBottom(UiTheme.space("xs")).row();
+        youthChoice = skin.segmented(new String[] { text("rg19_youth_placeholder"), text("rg19_youth_sourced") },
+                choices.youthSourcedOnly() ? 1 : 0, index -> pickYouthDates(index == 1));
+        youthChoice.setName("youth-dates-choice");
+        youthChoice.setDisabled(!choices.regens());
+        content.add(youthChoice).left().row();
+        youthWhy = new WrapLabel(text("rg19_youth_why"), skin.smallDimStyle);
+        youthWhy.setName("youth-dates-why");
+        youthWhy.setWrap(true);
+        shareWidth(content.add(youthWhy), UiTheme.size("newcareer.content.w")).padTop(UiTheme.space("xs")).row();
+        // RG-7b (REGENS section 7): press hype, On by default
+        content.add(caption("hype_title")).left().padTop(UiTheme.space("sm")).padBottom(UiTheme.space("xs")).row();
+        hypeChoice = skin.segmented(new String[] { text("regen_on"), text("regen_off") }, choices.hype() ? 0 : 1,
+                index -> pickHype(index == 0));
+        hypeChoice.setName("hype-choice");
+        content.add(hypeChoice).left().row();
+        hypeWhy = new WrapLabel(text("hype_why"), skin.smallDimStyle);
+        hypeWhy.setName("hype-why");
+        hypeWhy.setWrap(true);
+        shareWidth(content.add(hypeWhy), UiTheme.size("newcareer.content.w")).padTop(UiTheme.space("xs")).row();
         // NG-WORLD (DIV-02): the world seed, drawn by default, rolled by the dice or typed to replay a world
         content.add(caption("newcareer_seed")).left().padTop(UiTheme.space("md")).padBottom(UiTheme.space("xs")).row();
         VisTable seedRow = new VisTable();
@@ -1198,6 +1461,9 @@ public class NewCareerScreen implements Screen {
         if (worldModeChoice != null) {
             worldModeChoice.select(choices.worldMode().ordinal());
         }
+        if (regenWhy != null) {
+            regenWhy.setText(regenWhyText()); // RG-7: the window follows the world setting
+        }
         fillRuleBook();
         if (worldModeWhy != null) {
             worldModeWhy.setText(worldModeWhyText());
@@ -1217,10 +1483,43 @@ public class NewCareerScreen implements Screen {
             String key = SEASON_DESC_KEY + id;
             String worded = LanguageModLoader.getValue(key);
             if (worded != null && !worded.isEmpty() && !worded.equals(key)) {
-                return worded;
+                return worded + books(id);
             }
         }
         return option.description();
+    }
+
+    /** ARG65-08: a start whose books are kept in its own money says so on its card (the second line, when the language has it) */
+    private static String books(String seasonId) {
+        String key = SEASON_BOOKS_KEY + seasonId;
+        String line = LanguageModLoader.getValue(key);
+        return line == null || line.isEmpty() || line.equals(key) ? "" : "\n" + line;
+    }
+
+    /** the bundle key of a start season's books line ({@code newcareer_season_books_1965}) */
+    static final String SEASON_BOOKS_KEY = "newcareer_season_books_";
+
+    /** START65-13: the "laws of the day" line of a season card, or null when the era lists none. */
+    Label lawsLine(SeasonOption option) {
+        if (option.startDate() == null) {
+            return null;
+        }
+        // ARG65-09: the laws of the card's own country (Argentina 1965 plays the AFA's rules, not England's)
+        String country = com.rndmodgames.futtoboru.engine.country.CountryContext.LEGACY_COUNTRY; // a card of no country
+        if (option.season() != null && option.season().getCountries() != null
+                && !option.season().getCountries().isEmpty() && option.season().getCountries().get(0) != null) {
+            country = option.season().getCountries().get(0).getDataId();
+        }
+        java.util.List<String> rules = com.rndmodgames.futtoboru.engine.era.SeasonLaws.lines(
+                option.startDate().toLocalDate(), country);
+        if (rules.isEmpty()) {
+            return null;
+        }
+        Label laws = new WrapLabel(LanguageModLoader.format("newcareer_season_laws", String.join(" ", rules)),
+                skin.smallDimStyle);
+        laws.setName("season-laws");
+        laws.setWrap(true);
+        return laws;
     }
 
     /** START-89: the season cards in order (what the season step shows) */
@@ -1232,7 +1531,7 @@ public class NewCareerScreen implements Screen {
     void pickSeasonAt(int index) {
         SeasonOption option = seasons.get(index);
         if (option.season() != choices.season()) {
-            pickSeason(option.season());
+            pickSeason(option.season()); // at once: the tests' hook (the cards show the loading overlay)
         }
     }
 
@@ -1242,7 +1541,7 @@ public class NewCareerScreen implements Screen {
      * CARRY-89b: a season that follows another start season offers two starts on its card, "Fresh start" (the season
      * as New Game builds it) and "Carry on my 1888-89 career" (the save picker), and says what a carry-on keeps.
      */
-    private void carryOnChoice(Button card, SeasonOption option) {
+    private void carryOnChoice(Table card, SeasonOption option) {
         SeasonOption from = NewCareerBuilder.carryFrom(seasons, option);
         // SCOT-PLAY-1: a career is carried on in its own country; a card for another country's start offers none
         if (from == null || !builder.startCountries(option.season()).isEmpty()) {
@@ -1281,9 +1580,16 @@ public class NewCareerScreen implements Screen {
 
     /** CARRY-89b: "Fresh start" on a season card: the season picked (its world built), then the next step */
     void freshStartAt(int index) {
-        pickSeasonAt(index);
-        refresh();
-        next();
+        SeasonOption option = seasons.get(index);
+        Runnable go = () -> {
+            refresh();
+            next();
+        };
+        if (option.season() != choices.season()) {
+            pickSeasonLoading(option.season(), go);
+        } else {
+            go.run();
+        }
     }
 
     /** CARRY-89b: "Carry on my career" on a season card: the save picker for the season before opens */
@@ -1304,9 +1610,24 @@ public class NewCareerScreen implements Screen {
                 : new CarryOverSavePicker(game, on, option.season(), fromYear);
     }
 
-    /** DESK-PRESET: a desk preset picked on the dial (its why line follows) */
+    /** POL-18: the preset the dial shows: the picked one, else the one the start rung will really use */
+    static DeskPreset shownDesk(NewCareerChoices choices, com.rndmodgames.futtoboru.engine.club.StartPost.Card post) {
+        return choices.deskPresetFor(post != null ? post.rung() : null);
+    }
+
+    private DeskPreset shownDesk() {
+        return shownDesk(choices, builder.startPost(choices));
+    }
+
+    /** FIX-DEV7: the presets the dial offers for the start rung (the manager's desk only on the manager rung) */
+    List<DeskPreset> offeredDesks() {
+        com.rndmodgames.futtoboru.engine.club.StartPost.Card post = builder.startPost(choices);
+        return DeskPreset.offered(post != null ? post.rung() : null);
+    }
+
+    /** DESK-PRESET: a desk preset picked on the dial, by its place among {@link #offeredDesks()} (its why line follows) */
     void pickDesk(int index) {
-        choices.deskPreset(DeskPreset.values()[index]);
+        choices.deskPreset(offeredDesks().get(index));
         if (deskWhy != null) {
             deskWhy.setText(text(choices.deskPreset().whyKey()));
         }
@@ -1314,7 +1635,8 @@ public class NewCareerScreen implements Screen {
 
     /** START-AUG (D57 Q-G6): the start picked (1 April or August), its why line follows */
     void pickStart(int index) {
-        choices.startDate(StartDate.values()[index]);
+        startPicked = true;
+        choices.startDate(startOptions().get(index));
         if (startWhy != null) {
             startWhy.setText(text(choices.startDate().whyKey()));
         }
@@ -1339,6 +1661,86 @@ public class NewCareerScreen implements Screen {
     }
 
     /** TAC-13: the anachronism option ticked or cleared (tactic steps outside their era; fixed once the career begins) */
+    /** RG-7: regens on or off for the new world; the share dial and the why line follow */
+    void pickRegens(boolean on) {
+        choices.regens(on);
+        showRegens();
+    }
+
+    /** RG-7: the regen share picked (a share is kept even while regens are off) */
+    void pickRegenShare(RegenShare share) {
+        choices.regenShare(share);
+        showRegens();
+    }
+
+    /** RG-19: only sourced youth dates (true) or placeholder dates too (false, the default) */
+    void pickYouthDates(boolean sourcedOnly) {
+        choices.youthSourcedOnly(sourcedOnly);
+        if (youthChoice != null) {
+            youthChoice.select(sourcedOnly ? 1 : 0);
+        }
+    }
+
+    /** RG-7b: press hype on or off for the new world */
+    void pickHype(boolean on) {
+        choices.hype(on);
+        if (hypeChoice != null) {
+            hypeChoice.select(on ? 0 : 1);
+        }
+        if (hypeWhy != null) {
+            if (on) {
+                hypeWhy.setText(text("hype_why"));
+            } else {
+                hypeWhy.setText(text("hype_why_off"));
+            }
+        }
+        if (summary != null) {
+            refresh();
+        }
+    }
+
+    /** RG-11: an archive of the mod folder opted into (or out of) for the new career */
+    void pickRegenArchive(String id, boolean on) {
+        choices.regenArchive(id, on);
+        showRegens();
+    }
+
+    private void showRegens() {
+        if (regensChoice != null) {
+            regensChoice.select(choices.regens() ? 0 : 1);
+        }
+        java.util.List<String> chosen = choices.regenArchives();
+        for (java.util.Map.Entry<String, VisCheckBox> e : regenArchiveBoxes.entrySet()) {
+            e.getValue().setChecked(chosen.contains(e.getKey()));
+            e.getValue().setDisabled(!choices.regens() || Boolean.TRUE.equals(e.getValue().getUserObject()));
+        }
+        if (regenShareChoice != null) {
+            regenShareChoice.select(choices.regenShare().ordinal());
+        }
+        if (youthChoice != null) {
+            youthChoice.setDisabled(!choices.regens()); // RG-19: greyed while regens are off
+        }
+        if (regenWhy != null) {
+            regenWhy.setText(regenWhyText());
+        }
+        if (summary != null) {
+            refresh();
+        }
+    }
+
+    /** RG-7: the one-line help, and the template window the world setting gives ("up to 40 years back, same country") */
+    private String regenWhyText() {
+        if (!choices.regens()) {
+            return text("regen_why_off");
+        }
+        WorldMode mode = choices.worldMode();
+        int years = com.rndmodgames.futtoboru.engine.regen.Regens.windowYears(mode);
+        String window = years == 0 ? ""
+                : " " + com.rndmodgames.localization.LanguageModLoader.format("regen_window_years", years);
+        return text("regen_why") + " " + text(mode == WorldMode.SANDBOX ? "regen_window_sandbox"
+                : mode == WorldMode.LIVING_HISTORY ? "regen_window_living" : "regen_window_historical") + window;
+    }
+
     void pickAnachronism(boolean on) {
         choices.anachronism(on);
         if (summary != null) {
@@ -1461,15 +1863,16 @@ public class NewCareerScreen implements Screen {
 
         // DESK-PRESET (D57 Q-G2): who answers which desk from the first day; any desk can be taken back later
         content.add(caption("newcareer_desk")).padBottom(UiTheme.space("xs")).row();
-        DeskPreset[] desks = DeskPreset.values();
-        String[] deskLabels = new String[desks.length];
-        for (int i = 0; i < desks.length; i++) {
-            deskLabels[i] = text(desks[i].labelKey());
+        List<DeskPreset> desks = offeredDesks(); // FIX-DEV7: the manager's desk only on the manager rung
+        String[] deskLabels = new String[desks.size()];
+        for (int i = 0; i < deskLabels.length; i++) {
+            deskLabels[i] = text(desks.get(i).labelKey());
         }
-        ShellChoice deskChoice = skin.segmented(deskLabels, choices.deskPreset().ordinal(), this::pickDesk);
+        DeskPreset shown = shownDesk();
+        ShellChoice deskChoice = skin.segmented(deskLabels, Math.max(0, desks.indexOf(shown)), this::pickDesk);
         deskChoice.setName("desk-dial");
         content.add(deskChoice).left().row();
-        deskWhy = new WrapLabel(text(choices.deskPreset().whyKey()), skin.smallDimStyle);
+        deskWhy = new WrapLabel(text(shown.whyKey()), skin.smallDimStyle);
         deskWhy.setName("desk-why");
         deskWhy.setWrap(true);
         shareWidth(content.add(deskWhy), UiTheme.size("newcareer.content.w")).padTop(UiTheme.space("xs"))
@@ -1477,12 +1880,17 @@ public class NewCareerScreen implements Screen {
 
         // START-AUG (D57 Q-G6): start on 1 April (the whole close season) or in August (the committee did it)
         content.add(caption("newcareer_start_when")).padBottom(UiTheme.space("xs")).row();
-        StartDate[] starts = StartDate.values();
-        String[] startLabels = new String[starts.length];
-        for (int i = 0; i < starts.length; i++) {
-            startLabels[i] = text(starts[i].labelKey());
+        List<StartDate> starts = startOptions();
+        if (!startPicked) { // POL-14: a season's data may make the opening day the default start
+            choices.startDate(builder.defaultStart(choices.season()));
+        } else if (!starts.contains(choices.startDate())) {
+            choices.startDate(StartDate.DEFAULT);
         }
-        ShellChoice startChoice = skin.segmented(startLabels, choices.startDate().ordinal(), this::pickStart);
+        String[] startLabels = new String[starts.size()];
+        for (int i = 0; i < startLabels.length; i++) {
+            startLabels[i] = text(starts.get(i).labelKey());
+        }
+        ShellChoice startChoice = skin.segmented(startLabels, starts.indexOf(choices.startDate()), this::pickStart);
         startChoice.setName("start-dial");
         content.add(startChoice).left().row();
         startWhy = new WrapLabel(text(choices.startDate().whyKey()), skin.smallDimStyle);
@@ -1608,7 +2016,15 @@ public class NewCareerScreen implements Screen {
 
     /** a selectable card: {@code onPick} on a click (the checks follow the choices afterwards) */
     private Button card(Object item, Runnable onPick) {
-        Button card = new Button(skin.cardStyle);
+        return card(item, false, onPick);
+    }
+
+    /**
+     * A card whose lines wrap: {@code shrinkable} makes its minimum width the cells' own minimums, not its preferred
+     * width (libGDX's Button reports the preferred width as its minimum, which pinned a season row wider than its card).
+     */
+    private Button card(Object item, boolean shrinkable, Runnable onPick) {
+        Button card = shrinkable ? new ShrinkableButton(skin.cardStyle) : new Button(skin.cardStyle);
         card.setProgrammaticChangeEvents(false);
         card.addListener(new ChangeListener() {
             @Override
@@ -1622,6 +2038,27 @@ public class NewCareerScreen implements Screen {
         cards.add(card);
         cardItems.add(item);
         return card;
+    }
+
+    /** a button whose minimum width is what its cells ask for at the least (their minWidth values), not its preferred width */
+    private static final class ShrinkableButton extends Button {
+        ShrinkableButton(Button.ButtonStyle style) {
+            super(style);
+        }
+
+        @Override
+        public float getMinWidth() {
+            float w = 0f;
+            for (com.badlogic.gdx.scenes.scene2d.ui.Cell<?> cell : getCells()) {
+                Actor a = cell.getActor();
+                if (a == null) {
+                    continue;
+                }
+                float min = cell.getMinWidthValue().get(a);
+                w = Math.max(w, min + cell.getPadLeftValue().get(a) + cell.getPadRightValue().get(a));
+            }
+            return w + getPadLeft() + getPadRight();
+        }
     }
 
     /** every card checked as the choices say (a click toggled the one clicked) */
@@ -1645,6 +2082,15 @@ public class NewCareerScreen implements Screen {
     private boolean isChosen(Object item) {
         if (item instanceof Season) {
             return item == choices.season();
+        }
+        if (item instanceof NewCareerBuilder.SeasonGroup) {
+            for (SeasonOption o : ((NewCareerBuilder.SeasonGroup) item).options()) {
+                if (choices.season() != null && o.season().getDataId() != null
+                        && o.season().getDataId().equals(choices.season().getDataId())) {
+                    return true;
+                }
+            }
+            return false;
         }
         if (item instanceof SavedManager) {
             return !creatingManager && item == selectedManager;
@@ -1808,6 +2254,7 @@ public class NewCareerScreen implements Screen {
 
     /** builds this step now with the new-manager form open (the headless layout test; no posted rebuild) */
     void buildStepNow(int index, boolean newManager) {
+        finishLoading();
         step = index;
         reached = Math.max(reached, index);
         creatingManager = newManager;
@@ -1872,6 +2319,11 @@ public class NewCareerScreen implements Screen {
 
     /** Back: the step before; the main menu from the first */
     void back() {
+        if (starting) {
+            startCancelled = true; // FIX-START-HOLIDAY: Back/Esc while the start runs: the career begins on the day reached
+            footerError.setText(text("newcareer_start_cancelling"));
+            return;
+        }
         if (step == SEASON) {
             leave(Futtoboru.MENU_SCREEN);
         } else {
@@ -1927,8 +2379,17 @@ public class NewCareerScreen implements Screen {
         if (!NewCareerBuilder.hasClub(choices.profession()) || unattached) {
             choices.club(null);
         }
+        if (!startGuard.tryBegin()) {
+            return; // FIX-START-REENTRY: a build is running; a second press must not start another
+        }
         Log.info(Log.UI_MENU, "NewCareerScreen", "=== START CAREER ===");
-        if (choices.startDate() == StartDate.AUGUST) {
+        if (!startPicked) {
+            choices.startDate(builder.defaultStart(choices.season()));
+        }
+        if (choices.startDate() == StartDate.OPENING && !builder.opensAtOpening(choices.season())) {
+            choices.startDate(StartDate.APRIL); // POL-14: a season picked after the dial was left alone
+        }
+        if (choices.startDate() != StartDate.APRIL) {
             startInAugust();
             return;
         }
@@ -1937,6 +2398,7 @@ public class NewCareerScreen implements Screen {
         } catch (RuntimeException e) {
             // the window stays open; the log has the details
             Log.error(Log.UI_MENU, "NewCareerScreen", "CRITICAL ERROR during game startup!", e);
+            startGuard.finish();
             footerError.setText(text("newcareer_start_failed"));
             return;
         }
@@ -1945,15 +2407,45 @@ public class NewCareerScreen implements Screen {
         game.changeScreen(Futtoboru.GAME_SCREEN);
     }
 
+    /** FIX-START-REENTRY: one start at a time; released on failure (a success leaves the screen) */
+    private final StartGuard startGuard = new StartGuard();
+
     /** START-AUG: the committee's close season takes some seconds: played off the render thread, the screen says so */
     private boolean starting = false;
+
+    /** POL-14: true once the player touched the start dial (until then the season's own default start holds) */
+    private boolean startPicked = false;
+
+    /** POL-14: the starts the dial offers for the picked season, the default first */
+    List<StartDate> startOptions() {
+        return builder.startOptions(choices.season());
+    }
 
     private void startInAugust() {
         if (starting) {
             return;
         }
         starting = true;
-        footerError.setText(text("newcareer_start_working"));
+        startCancelled = false;
+        String working = workingLine(choices.startDate(),
+                choices.club() != null ? choices.club().getName() : null, workingTarget());
+        footerError.setText(working);
+        choices.progress(new StartProgress() { // FIX-START-HOLIDAY: "Day 31 of 107: 31 Jan 1965" as the days run
+            @Override
+            public void day(int done, int total, java.time.LocalDate date) {
+                String line = progressLine(working, done, total, date);
+                Gdx.app.postRunnable(() -> {
+                    if (starting && !startCancelled) {
+                        footerError.setText(line);
+                    }
+                });
+            }
+
+            @Override
+            public boolean cancelled() {
+                return startCancelled;
+            }
+        });
         Thread worker = new Thread(() -> {
             RuntimeException failure = null;
             try {
@@ -1966,6 +2458,7 @@ public class NewCareerScreen implements Screen {
                 starting = false;
                 if (failed != null) {
                     Log.error(Log.UI_MENU, "NewCareerScreen", "CRITICAL ERROR during game startup!", failed);
+                    startGuard.finish();
                     footerError.setText(text("newcareer_start_failed"));
                     return;
                 }
@@ -1976,6 +2469,35 @@ public class NewCareerScreen implements Screen {
         }, "august-start");
         worker.setDaemon(true);
         worker.start();
+    }
+
+    /** FIX-START-HOLIDAY: set by Back/Esc while the start runs (read by the worker before each day) */
+    private volatile boolean startCancelled = false;
+
+    /** FIX-START-HOLIDAY: the status line with the day count ("... Day 31 of 107: 31 Jan 1965") */
+    static String progressLine(String working, int done, int total, java.time.LocalDate date) {
+        return working + " " + LanguageModLoader.format("newcareer_start_progress", done, total,
+                date != null ? GameFormat.mediumDate(date) : "");
+    }
+
+    /** FIX-START-REENTRY: the day the running start takes the club to, from the country's calendar data */
+    private java.time.LocalDate workingTarget() {
+        if (choices.season() == null || choices.season().getStartDate() == null) {
+            return null;
+        }
+        java.time.LocalDateTime day = choices.startDate().target(choices.season().getStartDate(),
+                choices.startingCountry() != null ? choices.startingCountry().getDataId() : null);
+        return day != null ? day.toLocalDate() : null;
+    }
+
+    /** FIX-START-REENTRY: the status line while the start runs: what is running, for which club, up to which day */
+    static String workingLine(StartDate start, String club, java.time.LocalDate target) {
+        String date = target != null ? GameFormat.mediumDate(target) : "";
+        String base = start == StartDate.OPENING ? "newcareer_start_run_opening" : "newcareer_start_run_desk";
+        if (club == null || club.isEmpty()) {
+            return LanguageModLoader.format(base + "_world", date);
+        }
+        return LanguageModLoader.format(base, club, date);
     }
 
     private void leave(final int screen) {
@@ -1993,6 +2515,9 @@ public class NewCareerScreen implements Screen {
             detailPlan = builder.leagueDetailPlan(choices, this::nameOf);
             fillLeagueDetail();
         }
+        if (seasonDetails != null && seasonDetails.getStage() != null) { // FIX-SEASON-YEARS
+            fillSeasonDetails();
+        }
         fillSummary();
     }
 
@@ -2008,6 +2533,9 @@ public class NewCareerScreen implements Screen {
     // ------------------------------------------------------------------ helpers
 
     private String countryLine(CountryOption option) {
+        if (option.background()) {
+            return text("newcareer_abroad_why");
+        }
         if (!option.available()) {
             return text("newcareer_no_data");
         }

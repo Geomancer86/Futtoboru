@@ -115,7 +115,7 @@ class DeskArtLayoutTest {
         Club mine = game.getCurrentClub();
         Club other = game.getAllClubs().stream().filter(c -> c != mine && c.getStadium() != null).findFirst()
                 .orElse(mine);
-        com.rndmodgames.futtoboru.data.League league = com.rndmodgames.futtoboru.engine.season.Leagues.topOf(game, com.rndmodgames.futtoboru.engine.season.Leagues.ENGLAND_FL);
+        com.rndmodgames.futtoboru.data.League league = com.rndmodgames.futtoboru.engine.season.Leagues.topOf(game, "england-fl");
         assertNotNull(league, "the save has the Football League");
         int clubs = league.getLeagueClubs().size();
         List<String> findings = new ArrayList<>();

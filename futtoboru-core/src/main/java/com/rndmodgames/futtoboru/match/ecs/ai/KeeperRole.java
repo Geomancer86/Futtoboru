@@ -166,6 +166,7 @@ final class KeeperRole {
         if (longRush && !ourBall && toward > p.keeperLongBallMps && depth < hl) {
             rushM = Math.max(rushM, AiGeometry.lerp(p.keeperLongRushMinM, p.keeperLongRushMaxM, c.skill[i].rushingOut));
         }
+        rushM *= 1 - keeperHome(i); // ENG-SIGHT-c: in fog and dusk he comes out less far
         double tKeeper = loose && depth < rushM && Math.abs(by) < 22 ? r.quickTime(pc, b.x, b.y, c.sprint(i)) : AiGeometry.INF;
         if (loose && depth < rushM && Math.abs(by) < 22 && c.tMateBest + 0.3 > tKeeper
                 && tKeeper < c.tOppBest - AiGeometry.lerp(p.rushMarginWorstS, p.rushMarginBestS, c.skill[i].rushingOut)) {
@@ -233,6 +234,16 @@ final class KeeperRole {
     }
 
     /** On the line from the goal centre to the ball, a few metres out. */
+    /**
+     * ENG-SIGHT-c: the share of his ground the keeper gives up (the sight adaptation's {@code keeperHome}); 0 for any
+     * tactic without it, so he plays as before.
+     */
+    private double keeperHome(int i) {
+        TacticKnobs tk = c.tacticOf(c.side[i]);
+        return tk.neutral() ? 0
+                : AiGeometry.clamp01(tk.of(TacticKnobs.Knob.KEEPER_HOME, com.rndmodgames.futtoboru.data.Position.GOALKEEPER));
+    }
+
     void keeperPosition(int i) {
         BodyComponent b = c.body[i];
         PerceptionComponent pc = c.perception[i];
@@ -243,6 +254,7 @@ final class KeeperRole {
         double n = Math.sqrt(ux * ux + uy * uy) + 1e-9;
         double out = AiGeometry.clamp(0.12 * n * (1 + p.areaPositioningGain * (c.skill[i].areaPositioning - 0.5)),
                 0.8, 5); // B-14: area positioning narrows the angle
+        out *= 1 - keeperHome(i); // ENG-SIGHT-c: nearer his line when he cannot see the play well
         double tx = gx + ux / n * out;
         double ty = AiGeometry.clamp(uy / n * out, -c.postY, c.postY);
         c.go(i, tx, ty, Math.min(c.athlete[i].topSpeed * 0.7, 0.5 + 2 * AiGeometry.dist(b.x, b.y, tx, ty)));

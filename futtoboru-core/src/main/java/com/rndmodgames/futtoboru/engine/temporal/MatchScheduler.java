@@ -283,6 +283,8 @@ public class MatchScheduler {
                 
                 // WEATHER-01: a ground the secretary chose to play on while frozen or sodden keeps some of the crowd away
                 attendanceMultiplier *= GroundCalls.crowdFactor(scheduled);
+                // POL-KICKOFF-LIGHT: an earlier friendly kick-off beats the dusk but the works are not out
+                attendanceMultiplier *= com.rndmodgames.futtoboru.engine.grounds.KickOffLight.crowdFactor(scheduled);
 
                 int maxPerDay = (int)(baseMaxPerDay * attendanceMultiplier);
                 
@@ -327,13 +329,15 @@ public class MatchScheduler {
                  *          were open and the limits aren set in stone (standing people)
                  */
                 // GATE-02: the season-ticket holders would have bought on these days; they come free on the day
-                int holders = com.rndmodgames.futtoboru.engine.finances.SeasonTickets.holdersAt(club, scheduled);
+                // POL-DARKGATE: the stopped meeting's crowd come back to its replay on their pass-out checks, free
+                int holders = com.rndmodgames.futtoboru.engine.finances.SeasonTickets.holdersAt(club, scheduled)
+                        + com.rndmodgames.futtoboru.engine.finances.DarkGates.checksAt(club, scheduled);
                 if (holders > 0) {
                     randomTickets = com.rndmodgames.futtoboru.engine.finances.SeasonTickets.payingToday(randomTickets,
                             holders, daysUntilMatch);
                     if (daysUntilMatch == 0) {
-                        scheduled.setAttendance(Math.min(ground.getCapacity(), scheduled.getAttendance() + holders));
-                        randomTickets = Math.max(0, Math.min(randomTickets, ground.getCapacity() - scheduled.getAttendance()));
+                        scheduled.setAttendance(Math.min(capacity, scheduled.getAttendance() + holders));
+                        randomTickets = Math.max(0, Math.min(randomTickets, capacity - scheduled.getAttendance()));
                     }
                 }
                 scheduled.setAttendance(scheduled.getAttendance() + randomTickets);
@@ -355,6 +359,12 @@ public class MatchScheduler {
                 // CHARITY-01: the takings of a charity cup tie go to its charity: no club books them
                 if (com.rndmodgames.futtoboru.engine.cup.CharityCups.takeGate(game.getCurrentGame(), scheduled, dayCash)) {
                     Log.info(Log.ENGINE_SCHEDULING, "GATE TO THE CHARITY: " + Money.format(dayCash));
+                } else if (scheduled.isContinental()) {
+                    // CONT-14: a continental tie: home gate kept, neutral split and organiser levy, shares in each
+                    // club's money at the dated rate (every club alike, D31)
+                    BigDecimal kept = com.rndmodgames.futtoboru.engine.cup.ContinentalGate.book(game.getCurrentGame(),
+                            scheduled, club, awayClub, randomTickets, dayCash, currentDate.toLocalDate());
+                    com.rndmodgames.futtoboru.engine.grounds.GroundWorks.repayFromGate(club, kept, currentDate); // GRD-01b
                 } else
                 // P2-14: who books the day's gate (home ground: the home club; neutral ground: the season's rule)
                 switch (gateRule) {
@@ -408,11 +418,17 @@ public class MatchScheduler {
      * @return what the home club keeps (the whole gate when no rule applies)
      */
     BigDecimal bookGateShares(Match match, Club home, Club away, BigDecimal gate) {
-        if (match.getMatchType() == null || match.getMatchType() != Match.LEAGUE_MATCH || away == null) {
+        boolean league = match.getMatchType() != null && match.getMatchType() == Match.LEAGUE_MATCH;
+        boolean cup = match.getMatchType() != null && match.getMatchType() == Match.CUP_MATCH;
+        if (!(league || cup) || away == null) {
             return gate;
         }
         com.rndmodgames.futtoboru.engine.finances.AdmissionTables.Share rule =
                 com.rndmodgames.futtoboru.engine.finances.AdmissionTables.shareOn(home, matchDay(match));
+        if (rule != null && cup) {
+            // GATE65-01: a cup tie at the home ground: the gate split between the clubs after expenses (cup columns)
+            rule = rule.hasCupRule() ? rule.forCup() : null;
+        }
         if (rule == null) {
             return gate;
         }

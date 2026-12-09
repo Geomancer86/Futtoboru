@@ -101,6 +101,22 @@ public final class GroundHistory {
         return of(ground).capacityFor(seasonStartYear, ground.integer("capacity"));
     }
 
+    /**
+     * FU-FLOODLIT: the day the ground's floodlights were switched on, from the optional {@code floodlights} object
+     * ({@code date} is {@code yyyy[-mm[-dd]]}; a missing month or day reads as the first), or null when the record
+     * names none.
+     */
+    public static java.time.LocalDate floodlitFrom(DataRecord ground) {
+        JsonValue f = ground == null ? null : ground.raw("floodlights");
+        String d = f != null && f.isObject() ? f.getString("date", null) : null;
+        if (d == null || !d.matches("\\d{4}(-\\d{2}(-\\d{2})?)?")) {
+            return null;
+        }
+        String[] p = d.split("-");
+        return java.time.LocalDate.of(Integer.parseInt(p[0]), p.length > 1 ? Integer.parseInt(p[1]) : 1,
+                p.length > 2 ? Integer.parseInt(p[2]) : 1);
+    }
+
     /** @return true when the ground is closed (or the club moved out) on or before the year; false with no closure */
     public boolean closedBy(int year) {
         return closure != null && closure.date() != null && closure.date().length() >= 4
@@ -121,6 +137,20 @@ public final class GroundHistory {
 
     public RecordGate recordGate() {
         return recordGate;
+    }
+
+    /**
+     * H03-DATA (D31): the record gate as known on {@code day}: null when the record is dated after it (a 1952 crowd
+     * is no fact yet in an 1893 career on the shared ground record); a null day or an undated record reads as is.
+     */
+    public RecordGate recordGateBy(java.time.LocalDate day) {
+        if (recordGate == null || day == null || recordGate.date() == null || recordGate.date().length() < 4
+                || !recordGate.date().substring(0, 4).matches("\\d{4}")) {
+            return recordGate;
+        }
+        String d = recordGate.date();
+        String today = day.toString(); // yyyy-mm-dd: a shorter yyyy or yyyy-mm date compares by its own length
+        return d.compareTo(today.substring(0, Math.min(d.length(), today.length()))) > 0 ? null : recordGate;
     }
 
     public Closure closure() {

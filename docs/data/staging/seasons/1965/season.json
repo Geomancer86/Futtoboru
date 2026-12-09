@@ -72,10 +72,13 @@
           "source": "https://www.rsssf.org/tablesa/arg65.html",
           "notes": "Last match printed within 1965: 1965-12-19. Weekday is the calendar day of that date, not a printed rule."
         },
+        "breakFrom": "07-19",
+        "breakTo": "09-04",
         "sources": [
-          "https://www.rsssf.org/tablesa/arg65.html"
+          "https://www.rsssf.org/tablesa/arg65.html",
+          "docs/data/staging/proposed/calendar_anchors_RP-37.json"
         ],
-        "notes": "Matches mostly on Sundays; no no-match day is printed."
+        "notes": "Matches mostly on Sundays; no no-match day is printed. ARG65-06 (RP-37, primera_winter_break, medium): no Primera match is printed from 19 July to 4 September 1965 (last 18 July, next 5 September); the generator takes that observed gap as the winter break (`breakFrom`/`breakTo`, placeholder: no cause or rule is printed). 18 clubs play 34, B 23 clubs 44, C 18 clubs 34, D 21 clubs 40 (placeholder dates, Sundays then midweek days; the staged results are never read to schedule, D17)."
       },
       "notes": "Calendar-year season: label 1965, every month in the start year (inverted). W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced).",
       "rollover": "01-01"

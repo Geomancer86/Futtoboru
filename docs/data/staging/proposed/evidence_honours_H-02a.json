@@ -1,0 +1,744 @@
+[
+  {
+    "person": "george-best-1946",
+    "season": "1965-66",
+    "capsTo": 6,
+    "capsAsOf": "1964-12-31",
+    "honours": [
+      {
+        "kind": "champion",
+        "competition": "football-league-first-division",
+        "season": "1964-65"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/George_Best"
+    ],
+    "confidence": "medium",
+    "note": "H-02a: caps to 31 Dec 1964 = the printed by-year Northern Ireland table row 1964 (6 caps, debut 15 Apr 1964 v Wales), as RP-41 counts; First Division 1964-65 as printed in the Manchester United honours. FA Youth Cup 1964 left out (youth)."
+  },
+  {
+    "person": "luis-artime-1938",
+    "season": "1965",
+    "capsTo": null,
+    "capsAsOf": null,
+    "honours": [
+      {
+        "kind": "international-trophy",
+        "competition": "taca-das-nacoes",
+        "season": "1964"
+      },
+      {
+        "kind": "top-scorer",
+        "competition": "primera-division-argentina",
+        "season": "1962"
+      },
+      {
+        "kind": "top-scorer",
+        "competition": "primera-division-argentina",
+        "season": "1963"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Luis_Artime"
+    ],
+    "confidence": "medium",
+    "note": "H-02a: River Plate 1961-65 per the infobox; Argentina 1961-67, 25 caps in all but no by-year table, so capsTo null (never estimated). Honours as printed: Taca das Nacoes 1964 (Argentina); Primera top scorer 1962 (25) and 1963 (24). No club honour before 1965."
+  },
+  {
+    "person": "john-fallon-1940",
+    "season": "1965-66",
+    "capsTo": null,
+    "capsAsOf": null,
+    "honours": [
+      {
+        "kind": "cup-winner",
+        "competition": "scottish-cup",
+        "season": "1964-65"
+      },
+      {
+        "kind": "cup-finalist",
+        "competition": "scottish-league-cup",
+        "season": "1964-65"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/1964_Scottish_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1965_Scottish_Cup_final"
+    ],
+    "confidence": "medium",
+    "note": "H-02a: honours from the printed final line-ups (Celtic XI, 1965 Scottish Cup final (3-2 Dunfermline, 24 Apr 1965); Celtic XI, 1964 Scottish League Cup final); tied to the staged man of the same club only. Caps not researched here (null, never 0)."
+  },
+  {
+    "person": "ian-young-1943",
+    "season": "1965-66",
+    "capsTo": null,
+    "capsAsOf": null,
+    "honours": [
+      {
+        "kind": "cup-winner",
+        "competition": "scottish-cup",
+        "season": "1964-65"
+      },
+      {
+        "kind": "cup-finalist",
+        "competition": "scottish-league-cup",
+        "season": "1964-65"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/1964_Scottish_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1965_Scottish_Cup_final"
+    ],
+    "confidence": "medium",
+    "note": "H-02a: honours from the printed final line-ups (Celtic XI, 1965 Scottish Cup final (3-2 Dunfermline, 24 Apr 1965); Celtic XI, 1964 Scottish League Cup final); tied to the staged man of the same club only. Caps not researched here (null, never 0)."
+  },
+  {
+    "person": "tommy-gemmell-1943",
+    "season": "1965-66",
+    "capsTo": null,
+    "capsAsOf": null,
+    "honours": [
+      {
+        "kind": "cup-winner",
+        "competition": "scottish-cup",
+        "season": "1964-65"
+      },
+      {
+        "kind": "cup-finalist",
+        "competition": "scottish-league-cup",
+        "season": "1964-65"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/1964_Scottish_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1965_Scottish_Cup_final"
+    ],
+    "confidence": "medium",
+    "note": "H-02a: honours from the printed final line-ups (Celtic XI, 1965 Scottish Cup final (3-2 Dunfermline, 24 Apr 1965); Celtic XI, 1964 Scottish League Cup final); tied to the staged man of the same club only. Caps not researched here (null, never 0)."
+  },
+  {
+    "person": "bobby-murdoch-1944",
+    "season": "1965-66",
+    "capsTo": null,
+    "capsAsOf": null,
+    "honours": [
+      {
+        "kind": "cup-finalist",
+        "competition": "scottish-league-cup",
+        "season": "1964-65"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/1964_Scottish_League_Cup_final"
+    ],
+    "confidence": "medium",
+    "note": "H-02a: honours from the printed final line-ups (Celtic XI, 1964 Scottish League Cup final); tied to the staged man of the same club only. Caps not researched here (null, never 0)."
+  },
+  {
+    "person": "john-clark-1941",
+    "season": "1965-66",
+    "capsTo": null,
+    "capsAsOf": null,
+    "honours": [
+      {
+        "kind": "cup-winner",
+        "competition": "scottish-cup",
+        "season": "1964-65"
+      },
+      {
+        "kind": "cup-finalist",
+        "competition": "scottish-league-cup",
+        "season": "1964-65"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/1964_Scottish_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1965_Scottish_Cup_final"
+    ],
+    "confidence": "medium",
+    "note": "H-02a: honours from the printed final line-ups (Celtic XI, 1965 Scottish Cup final (3-2 Dunfermline, 24 Apr 1965); Celtic XI, 1964 Scottish League Cup final); tied to the staged man of the same club only. Caps not researched here (null, never 0)."
+  },
+  {
+    "person": "stevie-chalmers-1935",
+    "season": "1965-66",
+    "capsTo": null,
+    "capsAsOf": null,
+    "honours": [
+      {
+        "kind": "cup-winner",
+        "competition": "scottish-cup",
+        "season": "1964-65"
+      },
+      {
+        "kind": "cup-finalist",
+        "competition": "scottish-league-cup",
+        "season": "1964-65"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/1964_Scottish_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1965_Scottish_Cup_final"
+    ],
+    "confidence": "medium",
+    "note": "H-02a: honours from the printed final line-ups (Celtic XI, 1965 Scottish Cup final (3-2 Dunfermline, 24 Apr 1965); Celtic XI, 1964 Scottish League Cup final); tied to the staged man of the same club only. Caps not researched here (null, never 0)."
+  },
+  {
+    "person": "charlie-gallagher-1940",
+    "season": "1965-66",
+    "capsTo": null,
+    "capsAsOf": null,
+    "honours": [
+      {
+        "kind": "cup-winner",
+        "competition": "scottish-cup",
+        "season": "1964-65"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/1965_Scottish_Cup_final"
+    ],
+    "confidence": "medium",
+    "note": "H-02a: honours from the printed final line-ups (Celtic XI, 1965 Scottish Cup final (3-2 Dunfermline, 24 Apr 1965)); tied to the staged man of the same club only. Caps not researched here (null, never 0)."
+  },
+  {
+    "person": "john-hughes-1943",
+    "season": "1965-66",
+    "capsTo": null,
+    "capsAsOf": null,
+    "honours": [
+      {
+        "kind": "cup-winner",
+        "competition": "scottish-cup",
+        "season": "1964-65"
+      },
+      {
+        "kind": "cup-finalist",
+        "competition": "scottish-league-cup",
+        "season": "1964-65"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/1964_Scottish_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1965_Scottish_Cup_final"
+    ],
+    "confidence": "medium",
+    "note": "H-02a: honours from the printed final line-ups (Celtic XI, 1965 Scottish Cup final (3-2 Dunfermline, 24 Apr 1965); Celtic XI, 1964 Scottish League Cup final); tied to the staged man of the same club only. Caps not researched here (null, never 0)."
+  },
+  {
+    "person": "bobby-lennox-1943",
+    "season": "1965-66",
+    "capsTo": null,
+    "capsAsOf": null,
+    "honours": [
+      {
+        "kind": "cup-winner",
+        "competition": "scottish-cup",
+        "season": "1964-65"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/1965_Scottish_Cup_final"
+    ],
+    "confidence": "medium",
+    "note": "H-02a: honours from the printed final line-ups (Celtic XI, 1965 Scottish Cup final (3-2 Dunfermline, 24 Apr 1965)); tied to the staged man of the same club only. Caps not researched here (null, never 0)."
+  },
+  {
+    "person": "bertie-auld-1938",
+    "season": "1965-66",
+    "capsTo": null,
+    "capsAsOf": null,
+    "honours": [
+      {
+        "kind": "cup-winner",
+        "competition": "scottish-cup",
+        "season": "1964-65"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/1965_Scottish_Cup_final"
+    ],
+    "confidence": "medium",
+    "note": "H-02a: honours from the printed final line-ups (Celtic XI, 1965 Scottish Cup final (3-2 Dunfermline, 24 Apr 1965)); tied to the staged man of the same club only. Caps not researched here (null, never 0)."
+  },
+  {
+    "person": "john-cushley-1943",
+    "season": "1965-66",
+    "capsTo": null,
+    "capsAsOf": null,
+    "honours": [
+      {
+        "kind": "cup-finalist",
+        "competition": "scottish-league-cup",
+        "season": "1964-65"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/1964_Scottish_League_Cup_final"
+    ],
+    "confidence": "medium",
+    "note": "H-02a: honours from the printed final line-ups (Celtic XI, 1964 Scottish League Cup final); tied to the staged man of the same club only. Caps not researched here (null, never 0)."
+  },
+  {
+    "person": "jimmy-johnstone-1944",
+    "season": "1965-66",
+    "capsTo": null,
+    "capsAsOf": null,
+    "honours": [
+      {
+        "kind": "cup-finalist",
+        "competition": "scottish-league-cup",
+        "season": "1964-65"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/1964_Scottish_League_Cup_final"
+    ],
+    "confidence": "medium",
+    "note": "H-02a: honours from the printed final line-ups (Celtic XI, 1964 Scottish League Cup final); tied to the staged man of the same club only. Caps not researched here (null, never 0)."
+  },
+  {
+    "person": "willie-callaghan-1943",
+    "season": "1965-66",
+    "capsTo": null,
+    "capsAsOf": null,
+    "honours": [
+      {
+        "kind": "cup-finalist",
+        "competition": "scottish-cup",
+        "season": "1964-65"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/1965_Scottish_Cup_final"
+    ],
+    "confidence": "medium",
+    "note": "H-02a: honours from the printed final line-ups (Dunfermline XI, 1965 Scottish Cup final); tied to the staged man of the same club only. Caps not researched here (null, never 0)."
+  },
+  {
+    "person": "tommy-callaghan-1945",
+    "season": "1965-66",
+    "capsTo": null,
+    "capsAsOf": null,
+    "honours": [
+      {
+        "kind": "cup-finalist",
+        "competition": "scottish-cup",
+        "season": "1964-65"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/1965_Scottish_Cup_final"
+    ],
+    "confidence": "medium",
+    "note": "H-02a: honours from the printed final line-ups (Dunfermline XI, 1965 Scottish Cup final); tied to the staged man of the same club only. Caps not researched here (null, never 0)."
+  },
+  {
+    "person": "alex-edwards-1946",
+    "season": "1965-66",
+    "capsTo": null,
+    "capsAsOf": null,
+    "honours": [
+      {
+        "kind": "cup-finalist",
+        "competition": "scottish-cup",
+        "season": "1964-65"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/1965_Scottish_Cup_final"
+    ],
+    "confidence": "medium",
+    "note": "H-02a: honours from the printed final line-ups (Dunfermline XI, 1965 Scottish Cup final); tied to the staged man of the same club only. Caps not researched here (null, never 0)."
+  },
+  {
+    "person": "alex-smith-1940",
+    "season": "1965-66",
+    "capsTo": null,
+    "capsAsOf": null,
+    "honours": [
+      {
+        "kind": "cup-finalist",
+        "competition": "scottish-cup",
+        "season": "1964-65"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/1965_Scottish_Cup_final"
+    ],
+    "confidence": "medium",
+    "note": "H-02a: honours from the printed final line-ups (Dunfermline XI, 1965 Scottish Cup final); tied to the staged man of the same club only. Caps not researched here (null, never 0)."
+  },
+  {
+    "person": "billy-ritchie-1936",
+    "season": "1965-66",
+    "capsTo": null,
+    "capsAsOf": null,
+    "honours": [
+      {
+        "kind": "cup-winner",
+        "competition": "scottish-league-cup",
+        "season": "1964-65"
+      },
+      {
+        "kind": "cup-winner",
+        "competition": "scottish-cup",
+        "season": "1963-64"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/1964_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1964_Scottish_League_Cup_final"
+    ],
+    "confidence": "medium",
+    "note": "H-02a: honours from the printed final line-ups (Rangers XI, 1964 Scottish League Cup final (2-1 Celtic, 24 Oct 1964); Rangers XI, 1964 Scottish Cup final (3-1 Dundee, 25 Apr 1964)); tied to the staged man of the same club only. Caps not researched here (null, never 0)."
+  },
+  {
+    "person": "david-provan-1941",
+    "season": "1965-66",
+    "capsTo": null,
+    "capsAsOf": null,
+    "honours": [
+      {
+        "kind": "cup-winner",
+        "competition": "scottish-league-cup",
+        "season": "1964-65"
+      },
+      {
+        "kind": "cup-winner",
+        "competition": "scottish-cup",
+        "season": "1963-64"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/1964_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1964_Scottish_League_Cup_final"
+    ],
+    "confidence": "medium",
+    "note": "H-02a: honours from the printed final line-ups (Rangers XI, 1964 Scottish League Cup final (2-1 Celtic, 24 Oct 1964); Rangers XI, 1964 Scottish Cup final (3-1 Dundee, 25 Apr 1964)); tied to the staged man of the same club only. Caps not researched here (null, never 0)."
+  },
+  {
+    "person": "eric-caldow-1934",
+    "season": "1965-66",
+    "capsTo": null,
+    "capsAsOf": null,
+    "honours": [
+      {
+        "kind": "cup-winner",
+        "competition": "scottish-league-cup",
+        "season": "1964-65"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/1964_Scottish_League_Cup_final"
+    ],
+    "confidence": "medium",
+    "note": "H-02a: honours from the printed final line-ups (Rangers XI, 1964 Scottish League Cup final (2-1 Celtic, 24 Oct 1964)); tied to the staged man of the same club only. Caps not researched here (null, never 0)."
+  },
+  {
+    "person": "john-greig-1942",
+    "season": "1965-66",
+    "capsTo": null,
+    "capsAsOf": null,
+    "honours": [
+      {
+        "kind": "cup-winner",
+        "competition": "scottish-league-cup",
+        "season": "1964-65"
+      },
+      {
+        "kind": "cup-winner",
+        "competition": "scottish-cup",
+        "season": "1963-64"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/1964_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1964_Scottish_League_Cup_final"
+    ],
+    "confidence": "medium",
+    "note": "H-02a: honours from the printed final line-ups (Rangers XI, 1964 Scottish League Cup final (2-1 Celtic, 24 Oct 1964); Rangers XI, 1964 Scottish Cup final (3-1 Dundee, 25 Apr 1964)); tied to the staged man of the same club only. Caps not researched here (null, never 0)."
+  },
+  {
+    "person": "ronnie-mckinnon-1940",
+    "season": "1965-66",
+    "capsTo": null,
+    "capsAsOf": null,
+    "honours": [
+      {
+        "kind": "cup-winner",
+        "competition": "scottish-league-cup",
+        "season": "1964-65"
+      },
+      {
+        "kind": "cup-winner",
+        "competition": "scottish-cup",
+        "season": "1963-64"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/1964_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1964_Scottish_League_Cup_final"
+    ],
+    "confidence": "medium",
+    "note": "H-02a: honours from the printed final line-ups (Rangers XI, 1964 Scottish League Cup final (2-1 Celtic, 24 Oct 1964); Rangers XI, 1964 Scottish Cup final (3-1 Dundee, 25 Apr 1964)); tied to the staged man of the same club only. Caps not researched here (null, never 0)."
+  },
+  {
+    "person": "wilson-wood-1943",
+    "season": "1965-66",
+    "capsTo": null,
+    "capsAsOf": null,
+    "honours": [
+      {
+        "kind": "cup-winner",
+        "competition": "scottish-league-cup",
+        "season": "1964-65"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/1964_Scottish_League_Cup_final"
+    ],
+    "confidence": "medium",
+    "note": "H-02a: honours from the printed final line-ups (Rangers XI, 1964 Scottish League Cup final (2-1 Celtic, 24 Oct 1964)); tied to the staged man of the same club only. Caps not researched here (null, never 0)."
+  },
+  {
+    "person": "jimmy-millar-1934",
+    "season": "1965-66",
+    "capsTo": null,
+    "capsAsOf": null,
+    "honours": [
+      {
+        "kind": "cup-winner",
+        "competition": "scottish-league-cup",
+        "season": "1964-65"
+      },
+      {
+        "kind": "cup-winner",
+        "competition": "scottish-cup",
+        "season": "1963-64"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/1964_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1964_Scottish_League_Cup_final"
+    ],
+    "confidence": "medium",
+    "note": "H-02a: honours from the printed final line-ups (Rangers XI, 1964 Scottish League Cup final (2-1 Celtic, 24 Oct 1964); Rangers XI, 1964 Scottish Cup final (3-1 Dundee, 25 Apr 1964)); tied to the staged man of the same club only. Caps not researched here (null, never 0)."
+  },
+  {
+    "person": "jim-forrest-1944",
+    "season": "1965-66",
+    "capsTo": null,
+    "capsAsOf": null,
+    "honours": [
+      {
+        "kind": "cup-winner",
+        "competition": "scottish-league-cup",
+        "season": "1964-65"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/1964_Scottish_League_Cup_final"
+    ],
+    "confidence": "medium",
+    "note": "H-02a: honours from the printed final line-ups (Rangers XI, 1964 Scottish League Cup final (2-1 Celtic, 24 Oct 1964)); tied to the staged man of the same club only. Caps not researched here (null, never 0)."
+  },
+  {
+    "person": "willie-johnston-1946",
+    "season": "1965-66",
+    "capsTo": null,
+    "capsAsOf": null,
+    "honours": [
+      {
+        "kind": "cup-winner",
+        "competition": "scottish-league-cup",
+        "season": "1964-65"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/1964_Scottish_League_Cup_final"
+    ],
+    "confidence": "medium",
+    "note": "H-02a: honours from the printed final line-ups (Rangers XI, 1964 Scottish League Cup final (2-1 Celtic, 24 Oct 1964)); tied to the staged man of the same club only. Caps not researched here (null, never 0)."
+  },
+  {
+    "person": "willie-henderson-1944",
+    "season": "1965-66",
+    "capsTo": null,
+    "capsAsOf": null,
+    "honours": [
+      {
+        "kind": "cup-winner",
+        "competition": "scottish-cup",
+        "season": "1963-64"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/1964_Scottish_Cup_final"
+    ],
+    "confidence": "medium",
+    "note": "H-02a: honours from the printed final line-ups (Rangers XI, 1964 Scottish Cup final (3-1 Dundee, 25 Apr 1964)); tied to the staged man of the same club only. Caps not researched here (null, never 0)."
+  },
+  {
+    "person": "george-mclean-1943",
+    "season": "1965-66",
+    "capsTo": null,
+    "capsAsOf": null,
+    "honours": [
+      {
+        "kind": "cup-winner",
+        "competition": "scottish-cup",
+        "season": "1963-64"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/1964_Scottish_Cup_final"
+    ],
+    "confidence": "medium",
+    "note": "H-02a: honours from the printed final line-ups (Rangers XI, 1964 Scottish Cup final (3-1 Dundee, 25 Apr 1964)); tied to the staged man of the same club only. Caps not researched here (null, never 0)."
+  },
+  {
+    "person": "davie-wilson-1937",
+    "season": "1965-66",
+    "capsTo": null,
+    "capsAsOf": null,
+    "honours": [
+      {
+        "kind": "cup-winner",
+        "competition": "scottish-cup",
+        "season": "1963-64"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/1964_Scottish_Cup_final"
+    ],
+    "confidence": "medium",
+    "note": "H-02a: honours from the printed final line-ups (Rangers XI, 1964 Scottish Cup final (3-1 Dundee, 25 Apr 1964)); tied to the staged man of the same club only. Caps not researched here (null, never 0)."
+  },
+  {
+    "person": "alex-hamilton-1936",
+    "season": "1965-66",
+    "capsTo": null,
+    "capsAsOf": null,
+    "honours": [
+      {
+        "kind": "cup-finalist",
+        "competition": "scottish-cup",
+        "season": "1963-64"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/1964_Scottish_Cup_final"
+    ],
+    "confidence": "medium",
+    "note": "H-02a: honours from the printed final line-ups (Dundee XI, 1964 Scottish Cup final); tied to the staged man of the same club only. Caps not researched here (null, never 0)."
+  },
+  {
+    "person": "bobby-cox-1934",
+    "season": "1965-66",
+    "capsTo": null,
+    "capsAsOf": null,
+    "honours": [
+      {
+        "kind": "cup-finalist",
+        "competition": "scottish-cup",
+        "season": "1963-64"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/1964_Scottish_Cup_final"
+    ],
+    "confidence": "medium",
+    "note": "H-02a: honours from the printed final line-ups (Dundee XI, 1964 Scottish Cup final); tied to the staged man of the same club only. Caps not researched here (null, never 0)."
+  },
+  {
+    "person": "george-ryden-1940",
+    "season": "1965-66",
+    "capsTo": null,
+    "capsAsOf": null,
+    "honours": [
+      {
+        "kind": "cup-finalist",
+        "competition": "scottish-cup",
+        "season": "1963-64"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/1964_Scottish_Cup_final"
+    ],
+    "confidence": "medium",
+    "note": "H-02a: honours from the printed final line-ups (Dundee XI, 1964 Scottish Cup final); tied to the staged man of the same club only. Caps not researched here (null, never 0)."
+  },
+  {
+    "person": "alex-stuart-1940",
+    "season": "1965-66",
+    "capsTo": null,
+    "capsAsOf": null,
+    "honours": [
+      {
+        "kind": "cup-finalist",
+        "competition": "scottish-cup",
+        "season": "1963-64"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/1964_Scottish_Cup_final"
+    ],
+    "confidence": "medium",
+    "note": "H-02a: honours from the printed final line-ups (Dundee XI, 1964 Scottish Cup final); tied to the staged man of the same club only. Caps not researched here (null, never 0)."
+  },
+  {
+    "person": "andy-penman-1943",
+    "season": "1965-66",
+    "capsTo": null,
+    "capsAsOf": null,
+    "honours": [
+      {
+        "kind": "cup-finalist",
+        "competition": "scottish-cup",
+        "season": "1963-64"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/1964_Scottish_Cup_final"
+    ],
+    "confidence": "medium",
+    "note": "H-02a: honours from the printed final line-ups (Dundee XI, 1964 Scottish Cup final); tied to the staged man of the same club only. Caps not researched here (null, never 0)."
+  },
+  {
+    "person": "alan-cousin-1938",
+    "season": "1965-66",
+    "capsTo": null,
+    "capsAsOf": null,
+    "honours": [
+      {
+        "kind": "cup-finalist",
+        "competition": "scottish-cup",
+        "season": "1963-64"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/1964_Scottish_Cup_final"
+    ],
+    "confidence": "medium",
+    "note": "H-02a: honours from the printed final line-ups (Dundee XI, 1964 Scottish Cup final); tied to the staged man of the same club only. Caps not researched here (null, never 0)."
+  },
+  {
+    "person": "kenny-cameron-1943-2",
+    "season": "1965-66",
+    "capsTo": null,
+    "capsAsOf": null,
+    "honours": [
+      {
+        "kind": "cup-finalist",
+        "competition": "scottish-cup",
+        "season": "1963-64"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/1964_Scottish_Cup_final"
+    ],
+    "confidence": "medium",
+    "note": "H-02a: honours from the printed final line-ups (Dundee XI, 1964 Scottish Cup final); tied to the staged man of the same club only. Caps not researched here (null, never 0)."
+  }
+]

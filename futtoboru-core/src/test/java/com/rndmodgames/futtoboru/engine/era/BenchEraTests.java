@@ -98,7 +98,10 @@ class BenchEraTests {
             assertEquals(0, Bench.size(match(1, LocalDateTime.of(year, 10, 1, 15, 0)), null), "" + year);
         }
         for (int year : new int[] { 1965, 1966 }) {
-            assertEquals(1, Bench.size(match(1, LocalDateTime.of(year, 10, 1, 15, 0)), null), "" + year);
+            // POL-01: the League's rule; a friendly (no competition, as match() builds) takes the era default of none
+            assertEquals(1, com.rndmodgames.futtoboru.engine.era.PostwarRules.substitutesNamed(EraRules.at(
+                    java.time.LocalDate.of(year, 10, 1), "football-league")), "" + year);
+            assertEquals(0, Bench.size(match(1, LocalDateTime.of(year, 10, 1, 15, 0)), null), "friendly " + year);
         }
     }
 

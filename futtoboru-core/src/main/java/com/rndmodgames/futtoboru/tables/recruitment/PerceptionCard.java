@@ -17,6 +17,7 @@ import com.rndmodgames.futtoboru.engine.recruitment.Perception.Group;
 import com.rndmodgames.futtoboru.engine.recruitment.Perception.Range;
 import com.rndmodgames.futtoboru.game.GameSession;
 import com.rndmodgames.futtoboru.tables.player.Cards;
+import com.rndmodgames.futtoboru.ui.SideBySide;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.futtoboru.ui.UiTooltips;
 import com.rndmodgames.localization.LanguageModLoader;
@@ -104,15 +105,18 @@ public final class PerceptionCard {
         club.setWrap(true);
         card.add(club).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).colspan(2).row();
 
-        VisTable groups = new VisTable(true);
+        // FIX-PLAYERPAGE-960: the groups wrap (pairs side by side, a pair under a pair) instead of asking for 840-1120 px
         boolean keeper = p.getPosition() == Position.GOALKEEPER;
-        groups.add(group(report.consensus(), Group.PHYSICAL, "player_physical_attributes", numbers)).top().left();
-        groups.add(group(report.consensus(), Group.MENTAL, "player_mental_attributes", numbers)).top().left();
-        groups.add(group(report.consensus(), Group.TECHNICAL, "player_technical_attributes", numbers)).top().left();
-        if (keeper) {
-            groups.add(group(report.consensus(), Group.KEEPER, "player_goalkeeper_attributes", numbers)).top().left();
-        }
-        card.add(groups).left().colspan(2).row();
+        com.badlogic.gdx.scenes.scene2d.Actor groups = new SideBySide(
+                new SideBySide(group(report.consensus(), Group.PHYSICAL, "player_physical_attributes", numbers),
+                        group(report.consensus(), Group.MENTAL, "player_mental_attributes", numbers),
+                        UiTheme.space("xs"), 0f, false),
+                keeper ? new SideBySide(group(report.consensus(), Group.TECHNICAL, "player_technical_attributes", numbers),
+                        group(report.consensus(), Group.KEEPER, "player_goalkeeper_attributes", numbers),
+                        UiTheme.space("xs"), 0f, false)
+                        : group(report.consensus(), Group.TECHNICAL, "player_technical_attributes", numbers),
+                UiTheme.space("xs"), 0f, false);
+        card.add(groups).left().colspan(2).growX().row();
 
         VisLabel who = com.rndmodgames.futtoboru.tables.player.Cards.titleLabel(text("perceive_observers"));
         card.add(who).left().colspan(2).padTop(UiTheme.space("xs")).row();
@@ -124,7 +128,8 @@ public final class PerceptionCard {
             VisLabel name = new WrapLabel(LanguageModLoader.format("perceive_observer_name",
                     text(roleKey(v.observer().role())), v.observer().name()));
             name.setColor(UiTheme.color("text.secondary"));
-            card.add(name).left().top().width(UiTheme.size("col.xwide"));
+            name.setWrap(true); // FIX-PLAYERPAGE-960: the observer's name wraps in a narrower column
+            card.add(name).left().top().width(UiTheme.size("col.wide")).minWidth(WrapLabel.narrowest());
             String seen = v.minutes() <= 0 ? text("perceive_not_seen")
                     : LanguageModLoader.format("perceive_observer_line", Math.round(v.minutes()),
                             summary(v.ranges(), p, numbers));
@@ -134,7 +139,7 @@ public final class PerceptionCard {
                 line.setColor(UiTheme.color("text.muted"));
             }
             VisTable said = new VisTable();
-            said.add(line).left().width(UiTheme.size("text.wrap.narrow")).minWidth(WrapLabel.narrowest()).row();
+            said.add(line).left().width(UiTheme.size("col.wide") * 2).minWidth(WrapLabel.narrowest()).row();
             if (v.minutes() > 0) {
                 // PT1-04: his word and stars per area, as precise as he is
                 said.add(areas(v.ranges(), keeper, true)).left().padTop(UiTheme.space("xxs")).row();

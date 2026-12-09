@@ -9,7 +9,8 @@ club, season, seed and staging give the same men.
 
 The men are `confidence: placeholder` with `generated: true` and a note, so PH-01 lists them and research can
 replace them one by one. Season packs promote sourced men only (Q-6 A): use this for a club entering the 1888 world.
-Names come from the game's own pool (`gamedata/core/names.json`, the club's country); birth years give ages 18-32 on
+Names come from the game's own pool (RG-1b: `gamedata/core/names/<country>.json` for the man's birth decade, England's
+when the country has none, sourced men's full names re-drawn, tools/data/name_pool.py); birth years give ages 18-32 on
 1 September of the season's first year; positions complete a 2-3-5 with cover by the rule the game uses for a squad
 position it lacks (`PositionAssigner.fillMissing`: the line, then the slot, the squad is shortest of); ability is a
 `ratings` tier 2 or 3, the band the game gives an unrated man of a League squad (`RatingProfile.applyPlaceholder`).
@@ -19,9 +20,12 @@ import argparse
 import json
 import random
 import sys
+import unicodedata
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+import name_pool as names  # noqa: E402
 REPO = HERE.parents[1]
 STAGING = REPO / "docs" / "data" / "staging"
 CORE = REPO / "futtoboru-core" / "src" / "main" / "resources" / "gamedata" / "core"
@@ -46,6 +50,9 @@ def load(path: Path):
 
 
 def slug(s: str) -> str:
+    """Lower-case ascii id part; accents fold (FIX-BUILD-STABLE: `García` -> `garcia`; the Argentine pool's accented
+    names gave ids validate refuses)."""
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode("ascii")
     return "".join(c for c in s.lower().replace(" ", "-") if c.isalnum() or c == "-")
 
 
@@ -68,17 +75,11 @@ def line_n(count: dict, ln: str) -> int:
     return sum(count[s] for s in ORDER if SLOT_LINE[s] == ln)
 
 
-# ARG-PLAY-6: the 1891-93 Argentine league was British-run (English, Scottish, Welsh, Irish members; RSSSF arg1891), so its
-# clubs draw on the English pool until research stages a sourced Anglo-Argentine one.
-POOL_ALIAS = {"argentina": "england"}
-
-
-def name_pool(country: str):
-    country = POOL_ALIAS.get(country, country)
-    for r in load(CORE / "names.json") or []:
-        if r.get("country") == country:
-            return r["firstNames"], r["lastNames"]
-    raise SystemExit(f"no name pool for country `{country}` in gamedata/core/names.json")
+def name_pool(country: str, season_year: int = 1888):
+    """RG-1b: (firsts, lasts) of the country's core/names pool (England's when it has none) for a man of a typical
+    age in `season_year`, each name repeated by its weight (rng.choice = the weighted draw), for the older fillers.
+    The 1891-93 Argentine pool is itself mostly British names (its packs' men), so no alias is needed (ARG-PLAY-6)."""
+    return names.flat_lists(country, season_year - names.TYPICAL_AGE)
 
 
 def person_ids(staging: Path, core: Path) -> set:
@@ -90,8 +91,10 @@ def person_ids(staging: Path, core: Path) -> set:
 
 
 def fill(club: str, season: str, to: int, seed: int, staging: Path = STAGING, core: Path = CORE, known=None,
-         exclude=()) -> dict:
-    """The batch as {'people': [...], 'squad': {...}, 'id': ...}; writes nothing."""
+         exclude=(), held_names=()) -> dict:
+    """The batch as {'people': [...], 'squad': {...}, 'id': ...}; writes nothing. `held_names`: [(first, last)] of the squad's
+    men this call cannot see in staging (the builder's kept and added men); a filler never takes a name the squad holds
+    (FIX-GEN-ALIAS: staging's squad row, `held_names` and the batch so far)."""
     known = known or {}
     squads = load(staging / "seasons" / season / "squads.json") or []
     row = next((r for r in squads if r.get("club") == club), None) or {"club": club, "players": []}
@@ -103,8 +106,8 @@ def fill(club: str, season: str, to: int, seed: int, staging: Path = STAGING, co
     crec = next((c for c in clubs if c["id"] == club), None)
     if crec is None:
         raise SystemExit(f"unknown club `{club}`")
-    country = crec.get("country", "england")
-    firsts, lasts = name_pool(country)
+    country = crec.get("namePool") or crec.get("country", "england")   # ARG-PLAY-8b: a British club abroad draws its founders' pool
+    pool = names.load(country)
     year = int(season[:4])
     rng = random.Random(f"fill_squad|{club}|{season}|{seed}")
 
@@ -123,10 +126,14 @@ def fill(club: str, season: str, to: int, seed: int, staging: Path = STAGING, co
     taken = person_ids(staging, core)
     new_positions, new_ratings, people, ids = {}, {}, [], []
     src = next((u for u in crec.get("sources", []) if u.startswith("http")), None)
+    in_squad = set(have)
+    squad_held = list(held_names) + [(r["firstName"], r["lastName"]) for r in (load(staging / "people.json") or [])
+                                     if r.get("id") in in_squad and r.get("firstName") and r.get("lastName")]
     for _ in range(to - len(counted)):
         while True:
-            first, last = rng.choice(firsts), rng.choice(lasts)
             age = rng.choice(range(MIN_AGE, MAX_AGE + 1)) if rng.random() < 0.3 else rng.choice(range(20, 29))
+            held = squad_held + [(p["firstName"], p["lastName"]) for p in people]
+            first, last = names.draw_clear(pool, year - age, rng, held, f"{club}|{season}|{seed}")  # RG-1b: his birth decade's names; FIX-GEN-ALIAS: clear of the squad
             pid = f"{slug(first)}-{slug(last)}-{year - age}"
             if pid not in taken and (first, last) not in {(p["firstName"], p["lastName"]) for p in people}:
                 break

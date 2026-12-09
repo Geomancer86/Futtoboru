@@ -51,6 +51,9 @@ public final class CrowdMoments {
     static final double LEAVE_PACE_M_PER_MIN = 3.0;
     /** After the whistle the last leavers walk on at this pace (view clock), metres per second. */
     static final double LEAVE_AFTER_WHISTLE_M_PER_S = 0.5;
+    /** VIEW-DARKSTOP: share of the whole crowd that drifts away after a stop for bad light; their pace after the whistle. */
+    public static final double STOP_LEAVE_SHARE = 0.7;
+    static final double STOP_LEAVE_M_PER_S = 1.0;
     /** Share of the winning side's figures that run on at a cup climax. */
     public static final double INVADE_SHARE = 0.6;
     /** Invaders set off within this many seconds of the whistle. */
@@ -131,6 +134,8 @@ public final class CrowdMoments {
         public int homeGoals;
         public int awayGoals;
         public boolean fullTime;
+        /** VIEW-DARKSTOP: the match was stopped for bad light; after the whistle the crowd drifts away. */
+        public boolean darkStop;
         /** Seconds since the final whistle (view clock); NaN before it. */
         public double sinceWhistle = Double.NaN;
         /** A cup final or semi-final. */
@@ -160,6 +165,21 @@ public final class CrowdMoments {
                 double k = d <= 1e-9 ? 1 : Math.min(1, t * INVADE_SPEED / d);
                 out.x = x0 + dx * k;
                 out.y = y0 + dy * k;
+                out.moved = true;
+            }
+            return;
+        }
+        // VIEW-DARKSTOP: stopped for bad light, most of the crowd walks home after the whistle
+        if (s.darkStop && s.fullTime && !Double.isNaN(s.sinceWhistle)
+                && unit(s.seed, stand, index, 12) < STOP_LEAVE_SHARE) {
+            double walked = (s.sinceWhistle - unit(s.seed, stand, index, 13) * INVADE_SPREAD_S) * STOP_LEAVE_M_PER_S;
+            if (walked > 0) {
+                out.walked = walked;
+                if (walked >= LEAVE_M) {
+                    out.gone = true;
+                    return;
+                }
+                away(stand, x0, walked, out);
                 out.moved = true;
             }
             return;

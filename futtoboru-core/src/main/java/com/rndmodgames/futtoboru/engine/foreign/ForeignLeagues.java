@@ -16,6 +16,7 @@ import java.util.TreeMap;
 import java.util.concurrent.ConcurrentHashMap;
 
 import com.rndmodgames.futtoboru.data.League;
+import com.rndmodgames.futtoboru.engine.cup.Qualification;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.season.Leagues;
 import com.rndmodgames.futtoboru.system.Log;
@@ -200,6 +201,15 @@ public final class ForeignLeagues {
                 return false;
             }
         }
+        // ARG65-05: a career that builds the league itself (its competition is in the game, its founding script
+        // not yet run on day one) is not shown the digest of the same league: one source per league
+        if (game.getAllLeagues() != null) {
+            for (com.rndmodgames.futtoboru.data.Competition c : game.getAllLeagues()) {
+                if (c != null && league.equals(c.getDataId())) {
+                    return false;
+                }
+            }
+        }
         return LeagueDepth.of(league, seasonOn(league, game.getGameDate().toLocalDate())) == LeagueDepth.DIGEST;
     }
 
@@ -375,13 +385,23 @@ public final class ForeignLeagues {
             List<String> rows = new ArrayList<>();
             // W65-08: a match belongs to its season (an AM/SJ season's spring matches fall in the year after its key)
             for (int y : yearsOn(id, to, seed)) {
-                Season s = season(id, seed, y);
-                for (Result r : s.matches()) {
-                    if (rows.size() >= PAPER_LINES || r.date().isBefore(from) || !r.date().isBefore(to)) {
-                        continue;
+                for (Edition ed : editions(id, seed, y)) { // ER66-06: a split year's both tournaments
+                    Season s = ed.season();
+                    for (Result r : s.matches()) {
+                        if (rows.size() >= PAPER_LINES || r.date().isBefore(from) || !r.date().isBefore(to)) {
+                            continue;
+                        }
+                        rows.add(fill(text.apply("paper_abroad_row"), league, clubName(id, r.home(), y), r.homeGoals(),
+                                r.awayGoals(), clubName(id, r.away(), y)) + (s.generated() ? fill(text.apply("paper_abroad_sim")) : ""));
                     }
-                    rows.add(fill(text.apply("paper_abroad_row"), league, clubName(id, r.home(), y), r.homeGoals(),
-                            r.awayGoals(), clubName(id, r.away(), y)) + (s.generated() ? fill(text.apply("paper_abroad_sim")) : ""));
+                    if (ed.competition().equals(id) || ed.season() == season(id, seed, y)) {
+                        continue; // the year's main season: its champions come from endedBetween below
+                    }
+                    if (!s.matches().isEmpty() && s.champion() != null && !s.closing().isBefore(from)
+                            && s.closing().isBefore(to)) {
+                        champions.add(fill(text.apply("paper_abroad_champions"), clubName(id, s.champion(), y),
+                                league, entry(id).seasonLabel(y)) + (s.generated() ? fill(text.apply("paper_abroad_sim")) : ""));
+                    }
                 }
             }
             results.add(rows);
@@ -640,6 +660,12 @@ public final class ForeignLeagues {
                 int m = ring.size();
                 // W65-08: the opening and round day from the manifest (CY default: the Sunday on or after 23 April)
                 LocalDate day = rules.opening(year);
+                // ER66-06: a split year's first tournament opens in March and plays twice a week (Sunday, Wednesday)
+                Split split = split(entry.id(), year);
+                if (split != null) {
+                    day = split.firstOpening(year);
+                }
+                int roundNo = 0;
                 for (int leg = 0; leg < 2; leg++) {
                     for (int round = 0; round < m - 1; round++) {
                         for (int i = 0; i < m / 2; i++) {
@@ -656,7 +682,8 @@ public final class ForeignLeagues {
                             results.add(new Result(day, home, away,
                                     goals(rng, 1.5 * (1.0 + (sh - sa)) * 1.15), goals(rng, 1.5 * (1.0 + (sa - sh)))));
                         }
-                        day = day.plusWeeks(1);
+                        day = split == null ? day.plusWeeks(1) : day.plusDays(roundNo % 2 == 0 ? 3 : 4);
+                        roundNo++;
                         ring.add(1, ring.remove(m - 1));
                     }
                 }
@@ -664,6 +691,396 @@ public final class ForeignLeagues {
             List<Row> rows = table(clubs, results, LocalDate.MAX, rules);
             return new Season(year, true, clubs, Collections.unmodifiableList(results), List.of(), rows);
         }
+
+        /**
+         * ER66-06: the second tournament of a split year (the Nacional): the first tournament's top
+         * {@link Split#secondClubs()} play one round, all against all, on Sundays from its opening. Strength from the
+         * first tournament's table; its own stream ({@code foreign:<league>:<year>:<competition>}).
+         */
+        Season second(long seed, int year) {
+            Split split = split(entry.id(), year);
+            if (split == null) {
+                return null;
+            }
+            String key = seed + ":" + year + ":" + split.second();
+            Season made = cache.get(key); // not computeIfAbsent: making it reads the first tournament (same map)
+            if (made == null) {
+                made = makeSecond(seed, year, split);
+                cache.put(key, made);
+            }
+            return made;
+        }
+
+        /**
+         * ARG67-06: the second tournament's clubs as the qualification rule names them from the first tournament's
+         * table (cut into its zones, as the places of a table are dealt to zones) and the rule's invited clubs by data
+         * id; an invited club the digest world does not hold enters as a name (no squad).
+         */
+        private List<String> entrants(Qualification.Rule rule, Split split, int year, List<Row> firstRows) {
+            List<String> ids = new ArrayList<>();
+            for (Row r : firstRows) {
+                ids.add(r.club());
+            }
+            int zones = Math.max(1, split.firstZones(year));
+            Qualification.Outcomes world = new Qualification.Outcomes() {
+                @Override
+                public Long holder(String competition, LocalDate by) {
+                    return null;
+                }
+
+                @Override
+                public List<Long> finalists(String competition, LocalDate by) {
+                    return List.of();
+                }
+
+                @Override
+                public List<Long> table(String competition, LocalDate by) {
+                    List<Long> out = new ArrayList<>();
+                    if (split.first().equals(competition)) {
+                        for (int i = 0; i < firstRows.size(); i++) {
+                            out.add((long) i);
+                        }
+                    }
+                    return out;
+                }
+
+                @Override
+                public List<Long> table(String pyramid, int level, LocalDate by) {
+                    return List.of();
+                }
+
+                @Override
+                public List<List<Long>> sections(String competition, LocalDate by) {
+                    List<List<Long>> out = new ArrayList<>();
+                    if (split.first().equals(competition)) {
+                        for (int z = 0; z < zones; z++) {
+                            List<Long> zone = new ArrayList<>();
+                            for (int i = z; i < firstRows.size(); i += zones) {
+                                zone.add((long) i);
+                            }
+                            out.add(zone);
+                        }
+                    }
+                    return out;
+                }
+
+                @Override
+                public List<Long> reached(String competition, String stage, LocalDate by) {
+                    // ARG67-05a: the digest plays no Torneo Regional: each group of its entry row (INVITATION edges, the
+                    // group in `stage`) is won by its first listed club, group A first (placeholder, D30)
+                    if (!Qualification.GROUP_WINNERS.equals(stage)) {
+                        return List.of();
+                    }
+                    Qualification.Rule regional = Qualification.at(competition, year);
+                    if (regional == null) {
+                        return List.of();
+                    }
+                    java.util.TreeMap<String, String> winners = new java.util.TreeMap<>();
+                    for (Qualification.Edge e : regional.edges(Qualification.INVITATION)) {
+                        if (e.stage() != null && e.clubs() != null && !e.clubs().isEmpty()) {
+                            winners.putIfAbsent(e.stage(), e.clubs().get(0));
+                        }
+                    }
+                    List<Long> out = new ArrayList<>();
+                    for (String d : winners.values()) {
+                        out.add(club(d));
+                    }
+                    return out;
+                }
+
+                @Override
+                public java.util.Set<Long> entrants(String competition) {
+                    return java.util.Set.of();
+                }
+
+                @Override
+                public Long club(String dataId) {
+                    int at = ids.indexOf(dataId);
+                    if (at < 0) {
+                        ids.add(dataId);
+                        at = ids.size() - 1;
+                    }
+                    return (long) at;
+                }
+
+                @Override
+                public String town(Long club) {
+                    return null;
+                }
+            };
+            List<String> out = new ArrayList<>();
+            for (Long c : Qualification.resolve(rule, world, year, id -> true, 0).clubs()) {
+                String id = ids.get(c.intValue());
+                out.add(id);
+                if (c >= firstRows.size()) {
+                    interiorName(id);
+                }
+            }
+            return out;
+        }
+
+        /** the club's name from the game data when this league's own names lack it */
+        private synchronized void interiorName(String id) {
+            com.rndmodgames.futtoboru.system.DatabaseLoader db = com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance();
+            com.rndmodgames.futtoboru.data.Club data = db != null ? db.getClubByDataId(id) : null;
+            if (data != null && data.getName() != null) {
+                names.putIfAbsent(id, data.getName());
+            }
+        }
+
+        private Season makeSecond(long seed, int year, Split split) {
+            Season first = season(seed, year);
+            ForeignLeagueManifest.Rules rules = entry.rules();
+            List<Row> firstRows = first.finalRows().isEmpty()
+                    ? table(first.clubs(), first.results(), LocalDate.MAX, rules) : first.finalRows();
+            List<String> clubs = new ArrayList<>();
+            Map<String, Double> strength = new LinkedHashMap<>();
+            Map<String, Row> byClub = new LinkedHashMap<>();
+            for (Row r : firstRows) {
+                byClub.put(r.club(), r);
+            }
+            // ARG67-06: the same dated rows as a full-depth career (Qualification of the second competition); a year with
+            // no row keeps the first tournament's top secondClubs
+            Qualification.Rule rule = Qualification.at(split.second(), year);
+            if (rule == null) {
+                rule = Qualification.first(split.second());
+            }
+            if (rule != null) {
+                clubs.addAll(entrants(rule, split, year, firstRows));
+            } else {
+                for (Row r : firstRows) {
+                    if (clubs.size() >= split.secondClubs()) {
+                        break;
+                    }
+                    clubs.add(r.club());
+                }
+            }
+            for (String c : clubs) {
+                Row r = byClub.get(c);
+                if (r == null) { // an interior club not in the digest world: a name, no table behind it (placeholder, D30)
+                    strength.put(c, PROMOTED_STRENGTH);
+                    continue;
+                }
+                double ppg = r.played() == 0 ? 1.0 : r.points() / ((double) rules.pointsWin() * r.played());
+                strength.put(c, 0.25 + 0.5 * Math.min(1.0, ppg));
+            }
+            RandomSource rng = RandomSource.seeded(seed).fork(forkName(entry.id(), year) + ":" + split.second());
+            List<Result> results = new ArrayList<>();
+            if (clubs.size() >= 2) {
+                List<String> ring = new ArrayList<>(clubs);
+                for (int i = ring.size() - 1; i > 0; i--) {
+                    Collections.swap(ring, i, rng.nextInt(i + 1));
+                }
+                if (ring.size() % 2 == 1) {
+                    ring.add(null);
+                }
+                int m = ring.size();
+                for (int round = 0; round < m - 1; round++) {
+                    LocalDate day = split.secondRoundDay(year, round, m - 1);
+                    for (int i = 0; i < m / 2; i++) {
+                        String a = ring.get(i);
+                        String b = ring.get(m - 1 - i);
+                        if (a == null || b == null) {
+                            continue;
+                        }
+                        boolean flip = (round + i) % 2 == 0;
+                        String home = flip ? a : b;
+                        String away = flip ? b : a;
+                        double sh = strength.getOrDefault(home, 0.5);
+                        double sa = strength.getOrDefault(away, 0.5);
+                        results.add(new Result(day, home, away,
+                                goals(rng, 1.5 * (1.0 + (sh - sa)) * 1.15), goals(rng, 1.5 * (1.0 + (sa - sh)))));
+                    }
+                    ring.add(1, ring.remove(m - 1));
+                }
+            }
+            List<Row> rows = table(clubs, results, LocalDate.MAX, rules);
+            return new Season(year, true, Collections.unmodifiableList(clubs), Collections.unmodifiableList(results),
+                    List.of(), rows);
+        }
+    }
+
+    // ------------------------------------------------------------------------------------------------ split years
+
+    /**
+     * ER66-06 (ERA_RULES_1966_1972 5, Q-ER66-7): from {@code from} the league plays two competitions a year, each with
+     * its own id, table and champion: the Argentine Metropolitano (3 March - 6 August 1967, es Wikipedia) and Nacional
+     * (8 September - 17 December 1967, 16 clubs, one round). Openings are the 1967 days (placeholder for later years,
+     * D30); the Metropolitano's zones and final are played as one table. In the AI digest the Nacional's entrants are the
+     * year's {@code qualification.json} rows (ARG67-06: the Metropolitano's places per zone, the table dealt into
+     * {@link #firstZones} zones, plus the interior clubs by name from data); a year with no row takes the table's top
+     * {@link #secondClubs}.
+     */
+    public record Split(int from, String first, String second, int secondClubs, Opening firstOpening,
+            Opening secondOpening, String finalGroundClub, List<StageBlock> firstStages,
+            List<StageBlock> secondStages) {
+        // finalGroundClub = the club data id whose ground hosts the first tournament's final (null: the best
+        // non-finalist's); ARG67-13: firstStages/secondStages = each tournament's dated stage list (the split block's
+        // `stages`), which SplitYear plays in order; a year no block covers plays the default list
+
+        /** the stage kinds a split tournament is played in */
+        public static final String ZONES = "zones";
+        public static final String SEMI_FINALS = "semi-finals";
+        public static final String FINAL = "final";
+        public static final String ROUND_ROBIN = "round-robin";
+        public static final String PLAYOFF = "playoff";
+        /** ARG67-14: one semi-final tie (the second zone's winner v the first zone's runner-up; the first zone's winner goes straight to the final) */
+        public static final String SEMI_FINAL = "semi-final";
+        /** ARG67-14: a small league of the clubs at one place of the table (the 1970 Petit Torneo), its best go on */
+        public static final String MINI_LEAGUE = "mini-league";
+
+        /**
+         * One stage of a tournament (ARG67-13).
+         *
+         * @param kind     {@link #ZONES}, {@link #SEMI_FINALS}, {@link #SEMI_FINAL}, {@link #FINAL}, {@link #ROUND_ROBIN},
+         *                 {@link #MINI_LEAGUE} or {@link #PLAYOFF}
+         * @param zones    zones: how many zones the clubs split into (snake by the year before's table)
+         * @param qualify  zones: how many of each zone go on to the knock-out; mini-league: how many go on
+         * @param clubs    round-robin, zones (the whole tournament's), mini-league: how many clubs play (0: not printed)
+         * @param position playoff: the table position it decides (1: the title, 2: second place); mini-league: the
+         *                 table place of its first club
+         * @param legs     playoff, round-robin: matches between each two clubs (1, or 2 home and away)
+         */
+        public record Stage(String kind, int zones, int qualify, int clubs, int position, int legs) {
+        }
+
+        /** the stages of the years {@code from}..{@code until} */
+        public record StageBlock(int from, int until, List<Stage> stages) {
+        }
+
+        private static List<Stage> in(List<StageBlock> blocks, int year) {
+            for (StageBlock b : blocks) {
+                if (year >= b.from() && year <= b.until()) {
+                    return b.stages();
+                }
+            }
+            return null;
+        }
+
+        /** the first tournament's stages in {@code year}: zones, then the knock-out (the 1967 shape when no block covers it) */
+        public List<Stage> firstStages(int year) {
+            List<Stage> s = in(firstStages, year);
+            return s != null ? s : List.of(new Stage(ZONES, 2, 2, 0, 0, 0),
+                    new Stage(SEMI_FINALS, 0, 0, 0, 0, 0), new Stage(FINAL, 0, 0, 0, 0, 0));
+        }
+
+        /** the second tournament's stages in {@code year}: one round robin of {@link #secondClubs()} unless a block says more */
+        public List<Stage> secondStages(int year) {
+            List<Stage> s = in(secondStages, year);
+            return s != null ? s : List.of(new Stage(ROUND_ROBIN, 0, 0, secondClubs, 0, 0));
+        }
+
+        /** @return the stage of that kind in the first tournament of {@code year}, or null */
+        public Stage first(int year, String kind) {
+            return find(firstStages(year), kind);
+        }
+
+        /** @return the stage of that kind in the second tournament of {@code year}, or null */
+        public Stage second(int year, String kind) {
+            return find(secondStages(year), kind);
+        }
+
+        private static Stage find(List<Stage> list, String kind) {
+            for (Stage s : list) {
+                if (s.kind().equals(kind)) {
+                    return s;
+                }
+            }
+            return null;
+        }
+
+        /** @return the first tournament's zones in {@code year} (1: one table) */
+        public int firstZones(int year) {
+            Stage z = first(year, ZONES);
+            return z != null ? Math.max(1, z.zones()) : 1;
+        }
+
+        /** @return the second tournament's zones in {@code year} (ARG67-14; 0: one table) */
+        public int secondZones(int year) {
+            Stage z = second(year, ZONES);
+            return z != null ? Math.max(1, z.zones()) : 0;
+        }
+
+        /** @return the second tournament's clubs in {@code year} (its round robin's, else {@link #secondClubs()}) */
+        public int secondClubs(int year) {
+            Stage r = second(year, ROUND_ROBIN);
+            if (r == null) {
+                r = second(year, ZONES); // ARG67-14: a zoned Nacional names its whole field on the zones stage
+            }
+            return r != null && r.clubs() > 0 ? r.clubs() : secondClubs;
+        }
+
+        /**
+         * One tournament's printed opening: its default day and the dated days of the years that print one.
+         *
+         * @param month   the default month (a year with no printed day reuses it, placeholder, D30)
+         * @param day     the default day
+         * @param printed year to {month, day}
+         */
+        public record Opening(int month, int day, Map<Integer, int[]> printed) {
+
+            /** @return the opening's {month, day} in {@code year} */
+            int[] of(int year) {
+                return printed.getOrDefault(year, new int[] { month, day });
+            }
+        }
+
+        /** @return the first round day (a Sunday) of the first tournament of {@code year} */
+        public LocalDate firstOpening(int year) {
+            int[] d = firstOpening.of(year);
+            return LocalDate.of(year, d[0], d[1])
+                    .with(java.time.temporal.TemporalAdjusters.nextOrSame(java.time.DayOfWeek.SUNDAY));
+        }
+
+        /** @return the first round day (a Sunday) of the second tournament of {@code year} */
+        public LocalDate secondOpening(int year) {
+            int[] d = secondOpening.of(year);
+            return LocalDate.of(year, d[0], d[1])
+                    .with(java.time.temporal.TemporalAdjusters.nextOrSame(java.time.DayOfWeek.SUNDAY));
+        }
+
+        /**
+         * ER66-06c: the day of round {@code round} (from 0) of the second tournament of {@code year} that plays
+         * {@code rounds} rounds: a Sunday a week, or Sunday and Wednesday when the Sundays would run past 22 December
+         * (the October openings of 1971 and 1972; the year's calendar turns on 1 January: placeholder, D30).
+         */
+        public LocalDate secondRoundDay(int year, int round, int rounds) {
+            LocalDate open = secondOpening(year);
+            if (!open.plusWeeks(Math.max(0, rounds - 1L)).isAfter(LocalDate.of(year, 12, 22))) {
+                return open.plusWeeks(round);
+            }
+            return open.plusWeeks(round / 2).plusDays(round % 2 == 0 ? 0 : 3);
+        }
+    }
+
+    /** One competition's season inside a league's year (a split year has two). */
+    public record Edition(String competition, Season season) {
+
+        /** @return the champion club's data id (top of the edition's final table) */
+        public String champion() {
+            return season.champion();
+        }
+    }
+
+    /** @return the league's split from {@code year} on, or null when the year plays one competition */
+    public static Split split(String league, int year) {
+        ForeignLeagueManifest.Entry e = ForeignLeagueManifest.entry(league);
+        Split s = e == null ? null : e.split();
+        return s != null && year >= s.from() ? s : null;
+    }
+
+    /**
+     * ER66-06: the competitions of {@code league}'s year: one edition (the league's own id) in a single-tournament year;
+     * from a split year, the first (Metropolitano, the year's {@link #season}) and the second (Nacional), each crowned.
+     * A split year inside the real data (research not yet split) keeps its real season as the first.
+     */
+    public static List<Edition> editions(String league, long seed, int year) {
+        Split s = split(league, year);
+        Season first = season(league, seed, year);
+        if (s == null) {
+            return List.of(new Edition(league, first));
+        }
+        return List.of(new Edition(s.first(), first), new Edition(s.second(), data(league).second(seed, year)));
     }
 
     private static Result result(String[] f) {

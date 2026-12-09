@@ -50,7 +50,7 @@ class TransferDeadlineTests extends BaseTest {
         com.rndmodgames.futtoboru.data.League fl = new com.rndmodgames.futtoboru.data.League();
         fl.setId(game.getIdAllocator().nextId());
         fl.setName("Football League");
-        fl.setDataId(Leagues.FOOTBALL_LEAGUE);
+        fl.setDataId("football-league");
         fl.setLevel(1);
         fl.setLeagueClubs(new java.util.ArrayList<>());
         game.getMainAuthority().getLeagues().add(fl);
@@ -60,7 +60,7 @@ class TransferDeadlineTests extends BaseTest {
         Competition record = new Competition();
         record.setId(game.getIdAllocator().nextId());
         record.setName("Football League");
-        record.setDataId(Leagues.FOOTBALL_LEAGUE);
+        record.setDataId("football-league");
         game.getAllLeagues().add(record);
         for (Club c : ContractManager.uniqueClubs(game)) {
             fl.getLeagueClubs().add(c);
@@ -191,7 +191,7 @@ class TransferDeadlineTests extends BaseTest {
         Club ai = null;
         for (Club c : ContractManager.uniqueClubs(game)) {
             if (ai == null && c.getId() != null && !c.getId().equals(club.getId())
-                    && Leagues.lists(Leagues.topOf(game, Leagues.ENGLAND_FL), c)) {
+                    && Leagues.lists(Leagues.topOf(game, "england-fl"), c)) {
                 ai = c;
             }
         }
@@ -227,11 +227,11 @@ class TransferDeadlineTests extends BaseTest {
         Signings.aiOffers(game, after, application.random());
         Poaching.approachesBetweenClubs(game, after.with(java.time.DayOfWeek.MONDAY), application.random());
         long aiLeagueOffers = game.getOffers().stream().skip(offers)
-                .filter(o -> Leagues.lists(Leagues.topOf(game, Leagues.ENGLAND_FL), game.getClubById(o.getClub()))).count();
+                .filter(o -> Leagues.lists(Leagues.topOf(game, "england-fl"), game.getClubById(o.getClub()))).count();
         assertEquals(0, aiLeagueOffers, "no League club makes an offer past the deadline");
         for (var a : game.getApproaches()) {
             assertFalse(a.getMade() != null && !a.getMade().isBefore(after.minusDays(7))
-                    && Leagues.lists(Leagues.topOf(game, Leagues.ENGLAND_FL), game.getClubById(a.getClub())), "no approach past it");
+                    && Leagues.lists(Leagues.topOf(game, "england-fl"), game.getClubById(a.getClub())), "no approach past it");
         }
         assertFalse(LanguageModLoader.getValue("availability_deadline").startsWith("availability"));
     }

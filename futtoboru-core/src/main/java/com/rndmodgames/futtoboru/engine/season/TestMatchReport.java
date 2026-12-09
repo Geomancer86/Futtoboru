@@ -42,7 +42,7 @@ public final class TestMatchReport {
 
     /** @return the latest series the First Division's editions hold, or null when none was ever arranged */
     public static Series latest(SaveGame game) {
-        League fl = Leagues.topOf(game, Leagues.ENGLAND_FL);
+        League fl = Leagues.topOf(game, Leagues.legacyPyramid());
         League second = SecondDivision.of(game);
         if (fl == null || second == null || fl.getEditions() == null) {
             return null;

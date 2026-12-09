@@ -7468,7 +7468,7 @@
   },
   {
     "id": "press-1897-fa-cup-final-villa-everton",
-    "kind": "rule",
+    "kind": "authority",
     "authority": "fa",
     "announced": "1897-04-10",
     "effective": "1897-04-10",
@@ -7523,7 +7523,7 @@
   },
   {
     "id": "press-1898-fa-cup-final-forest-derby",
-    "kind": "rule",
+    "kind": "authority",
     "authority": "fa",
     "announced": "1898-04-16",
     "effective": "1898-04-16",
@@ -9741,7 +9741,7 @@
   },
   {
     "id": "ifab-1896-penalty-forward-and-charging-from-behind",
-    "kind": "rule",
+    "kind": "authority",
     "authority": "ifab",
     "announced": "1896-06-01",
     "effective": "1896-09-01",
@@ -9760,7 +9760,7 @@
   },
   {
     "id": "ifab-1896-no-goal-direct-from-free-kick",
-    "kind": "rule",
+    "kind": "authority",
     "authority": "ifab",
     "announced": "1896-06-01",
     "effective": "1896-09-01",
@@ -9794,7 +9794,7 @@
   },
   {
     "id": "ifab-1897-laws-recodified-pitch-dimensions",
-    "kind": "rule",
+    "kind": "authority",
     "authority": "ifab",
     "announced": "1897-06-01",
     "effective": "1897-09-01",
@@ -9814,7 +9814,7 @@
   },
   {
     "id": "ifab-1897-ninety-minutes-half-time",
-    "kind": "rule",
+    "kind": "authority",
     "authority": "ifab",
     "announced": "1897-06-01",
     "effective": "1897-09-01",
@@ -9831,7 +9831,7 @@
   },
   {
     "id": "ifab-1897-wilful-handling-impeding-defined",
-    "kind": "rule",
+    "kind": "authority",
     "authority": "ifab",
     "announced": "1897-06-01",
     "effective": "1897-09-01",

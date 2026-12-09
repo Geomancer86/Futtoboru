@@ -13,14 +13,13 @@ import com.rndmodgames.futtoboru.data.ContractBand;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.recruitment.Offer;
 import com.rndmodgames.futtoboru.system.SaveGame;
-import com.rndmodgames.futtoboru.system.generators.PositionAssigner;
 
 /**
  * MEANS-01 (playtest 5 Dec, D31 dead end): the ways out of a wage budget that no longer carries a side. The champions
  * Preston of a fresh 1889-90 start had eleven men, means of 21 pounds a week against a bill of 19, and every signing
  * struck. Three rules, the player's club and every AI club alike, all numbers placeholders (D30):
  * <ol>
- * <li>{@link #menShort}: a club under its band's minimum squad, or unable to field a 2-3-5, may always sign up to that
+ * <li>{@link #menShort}: a club under its band's minimum squad, or unable to field its shape (POS-b), may always sign up to that
  * minimum, at most the band's season maximum a man, the wages carried on the bank's overdraft facility; the
  * committee lets it without a vote ({@code Committee.approveSigning}, {@code ContractManager.unaffordable}).</li>
  * <li>{@link #recentHomeGate}: the club's means read its own crowds once it has played {@link #MIN_GATES} home League
@@ -45,7 +44,7 @@ public final class WageRelief {
 
     /**
      * Rule 1: how many men the club may still sign whatever its means: the band's minimum squad less its men and the
-     * offers it has out; at least one while it cannot field a 2-3-5 and has none out. 0 when it is not short.
+     * offers it has out; at least one while it cannot field its shape and has none out. 0 when it is not short.
      */
     public static int menShort(SaveGame g, Club club, ContractBand band) {
         if (club == null || band == null || club.getPlayers() == null) {
@@ -53,7 +52,7 @@ public final class WageRelief {
         }
         int out = openOffers(g, club);
         int shortBy = Math.max(0, band.getMinimumSquad() - club.getPlayers().size() - out);
-        if (shortBy == 0 && out == 0 && !PositionAssigner.canFieldTwoThreeFive(club.getPlayers())) {
+        if (shortBy == 0 && out == 0 && !com.rndmodgames.futtoboru.engine.team.ClubShape.canField(g, club)) {
             shortBy = 1;
         }
         return shortBy;

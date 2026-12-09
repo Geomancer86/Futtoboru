@@ -55,7 +55,7 @@ class TestMatchReportTests extends BaseTest {
     private void build(int pairs) {
         world = new EngineTestWorld(new Futtoboru(7L), FIRST + SECOND);
         world.league.setName("Football League");
-        world.league.setDataId(Leagues.FOOTBALL_LEAGUE);
+        world.league.setDataId("football-league");
         world.league.getLeagueClubs().removeAll(world.clubs.subList(FIRST, FIRST + SECOND));
         for (int i = 0; i < world.clubs.size(); i++) {
             Club c = world.club(i);
@@ -66,7 +66,7 @@ class TestMatchReportTests extends BaseTest {
         second = new League();
         second.setId(world.game.getIdAllocator().nextId());
         second.setName("Football League Second Division");
-        second.setDataId(SecondDivision.DATA_ID);
+        second.setDataId("football-league-second");
         second.setLevel(2);
         second.setRules(CompetitionRules.createHistoricalRules());
         second.setLeagueClubs(new ArrayList<>());
@@ -75,7 +75,7 @@ class TestMatchReportTests extends BaseTest {
             Leagues.join(world.game, second, world.club(i));
         }
         ReElectionManager rm = world.authorityManager.getReElectionManager();
-        rm.setRules(l -> SecondDivision.DATA_ID.equals(l.getDataId()) ? ReElectionRule.of(null, l.getDataId())
+        rm.setRules(l -> "football-league-second".equals(l.getDataId()) ? ReElectionRule.of(null, l.getDataId())
                 : new ReElectionRule(4, 1888, 1900, 7));
         rm.setSizes((l, d) -> null);
         rm.setDivisions((l, d) -> Divisions.NONE);

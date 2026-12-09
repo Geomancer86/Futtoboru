@@ -24,15 +24,42 @@ Game data lives in `futtoboru-core/src/main/resources/gamedata/` (JSON packs, se
 6. **D57 (Council FUT-04, producer 2026-12-03):** no sound until after 15 Dec; lanes WS 4 + 1 fix, B3 2 then 3; one BOARD/log
    commit per merge batch. **D69 (producer 2026-12-05): there is no feature freeze.** The 12/20 Dec freezes and the 9 Dec lever
    wait are void; features, QoL and content keep landing every day, and tags ship whatever develop holds (D68).
+7. **D80 (producer 2026-12-07): a new country is data only.** England is a country like any other; no new country/competition
+   id literal or era year constant in main Java (guard 10); rules read through `CountryContext` and dated, per-country data.
+8. **D82 (Council FUT-05, producer 2026-12-08):** release plan in `futtoboru-private/consejo/FUT-05/index.html`. The scored review
+   copy goes out only when every checklist item (G1-G9, L1-L9) is ticked; Spanish comes after the release; 1965 careers start at
+   the opening Saturday by default; open transfer market; two research lanes on Argentina beside the 4+1 code lanes; full pace
+   until the weekly credit is spent, then stop until the reset.
+9. **D85 (producer 2026-12-08): Argentina's regions and the 1967 Nacional come first** after bugs, in research, design and code:
+   the 1965-72 regional leagues (Córdoba, Tucumán, Mendoza...) as data, the 1967-72 Metropolitano/Nacional exactly as sourced
+   (who qualified and how), and a pickable 1967 Argentina start where interior clubs (Talleres, Belgrano...) play their
+   real route, only where history supports it.
+10. **D86 (producer 2026-12-08):** a second round on 1965-and-later tactics, shapes, orders and positions rides the current
+   lanes below D85. Once it and calibration merge, the **tactics lab** (a seeded headless tactic search) may run long, on
+   Jenkins/Toshiba only, never in lanes; its best tactics go to `<game folder>/tactics/` and `futtoboru-private/tactics/`,
+   and any unbeatable tactic it finds is a balance bug (D31).
+11. **D87 (producer 2026-12-09): the release is delayed, no date.** Keep pushing data, seasons, features, QoL and UI toward
+   VISION as planned, every slot busy on both machines; Argentina 1965+ must be top notch in gameplay (D85 first after bugs).
+   No playtest jars or human sessions until the producer asks. Save size is not a goal (only freezes are bugs).
+12. **D88 (producer 2026-12-09): playable national sides now** (D44's 1.x item pulled forward), after the D85 cards: a dated
+   international calendar as data for every country (qualifiers, continental championships, cups, friendlies, tours, by their
+   period names: the Jules Rimet Cup, the Campeonato Sudamericano), call-ups from all clubs, and a national-team job (squad,
+   scouting, staff, the authority's budget, matches on ECS). No tournament or year in Java (D80).
+13. **D89 (producer 2026-12-09): authority politics** for every authority from dated data (design in
+   `futtoboru-private/argentina/timeline.html` §7, then AUTHORITY_POLITICS.md): elections, blocs and lobbying, a chosen
+   vision with measurable aims, advisors with an alignment, corruption as risky fiction with a clean path that also wins.
+   Modern office-holders are generated; no living person is named or tied to corruption. Argentine research runs
+   chronologically from 1967 (1978 and 1986 starts next).
 If an item is not in the plan, it waits. A lane that finds a bug in its area fixes it in the same branch (D31).
 
 ## Tests: the whole rule (D40; one statement, BUILD.md "The gate" says the same)
 Never run again what already ran on the same commit. Tests check the code you wrote, not the whole game.
-1. **While coding:** write small unit tests for the new logic and run only those by name:
+1. **While coding (D81 lean tests):** one focused unit test per fix or feature and run only those by name:
    `./mvnw -B -q -pl futtoboru-core -Dtest='MyNewTests' -Dsurefire.failIfNoSpecifiedTests=false test`
-   (or `tools/test-changed.ps1`). Pure UI layout with no logic needs no new test.
-2. **Once, before you push:** your tests plus the nine guards in one run (D57):
-   `-Dtest='MyNewTests,UiThemeTest,LanguageBundleKeysTest,LoggingStyleGuardTest,GameFormatGuardTest,DayOrderTest,MenuEntriesTests,BundleDuplicateKeysTest,EcsDeterminismGuardTest,JdkRandomnessGuardTest'`.
+   (or `tools/test-changed.ps1`). A headless screen test only when a screen's layout changes.
+2. **Once, before you push:** your tests plus the ten guards in one run (D57; guard 10 is DC-01, D80):
+   `-Dtest='MyNewTests,UiThemeTest,LanguageBundleKeysTest,LoggingStyleGuardTest,GameFormatGuardTest,DayOrderTest,MenuEntriesTests,BundleDuplicateKeysTest,EcsDeterminismGuardTest,JdkRandomnessGuardTest,HardcodeRatchetGuardTest'`.
+   Guard 10 `HardcodeRatchetGuardTest`: country/competition id literals and era year constants in main Java may only go down (lower `hardcode-baseline.json` with `-Dhardcode.write=true`). `TestlandSeasonTest` (a fictional country, data only, plays a season) runs in the nightly only (D81); `testland-allowlist.txt` (what still needs Java) may only shrink.
    The WORKSTATION PM also runs one background fast tier per merge batch before pushing it (D57). **Red rule (D57):** one owner,
    30 minutes, then `git revert -m 1` the merge (an owner already landing the fix may hold it).
    Data change: also `python tools/data/validate.py` and the `tools/data` pytest files for the data you touched (by name);
@@ -93,7 +120,7 @@ determinism. One lane per item, one worktree per lane; no lane over ~45 minutes:
 - Game data is JSON in `futtoboru-core/src/main/resources/gamedata/` (`docs/DATA_MODEL.md`): stable string ids that never change (renames via `aliases.json` + rename log), a source per record. Run `python tools/data/validate.py` and the touched `tools/data` pytest files on every data change (full suite: PM per batch, D74).
 - A new data record gets its runtime number with `python tools/data/assign_ids.py`; `ids.json` is append-only (never
   edit or delete a number; a removed record goes to `retired`).
-- Match results come from the instant result (`MatchSimulator`); the ECS engine (D20) stays opt-in and frozen (D40).
+- Match results come from the ECS engine (D20), the default since D53; the instant result (`MatchSimulator`, Classic) stays a pickable mode.
   Gameplay lanes never wait for the engine. Unresearched
   gameplay data may be `placeholder` (listed for review) so research never blocks a lane (D30).
 - Real historical results/fixtures (`docs/data/results_*.csv`, later `seasons/*/results.json`) are reference data (D17):

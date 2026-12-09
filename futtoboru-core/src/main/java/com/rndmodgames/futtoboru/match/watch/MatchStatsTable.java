@@ -28,8 +28,11 @@ public final class MatchStatsTable extends VisTable {
     public static final String NO_COUNT = "stats-no-count";
     /** name of the pass "why" line (tests) */
     public static final String PASS_WHY = "stats-pass-why";
-    /** PASS-WHY: the last season of the dribbling game's line (placeholder, D30: combination play spread by 1900) */
-    static final int DRIBBLING_ERA_LAST_YEAR = 1899;
+    /**
+     * PASS-WHY, DC-06w2 (D80): the era event that ends the dribbling game's line ({@code era/events.json}, placeholder
+     * D30: combination play spread by 1900); seasons before its year get the dribbling line.
+     */
+    static final String COMBINATION_EVENT = "press-1900-combination-play";
 
     /** @param ink colour token of the numbers and names, {@code soft} that of the labels */
     public MatchStatsTable(MatchStats stats, String homeName, String awayName, int year, String ink, String soft) {
@@ -102,13 +105,16 @@ public final class MatchStatsTable extends VisTable {
 
     /**
      * PASS-WHY: why the passes found are few, and what counts as one: the dribbling game's line for a season up to
-     * {@link #DRIBBLING_ERA_LAST_YEAR}, the plain count line later (or with no year); null when no pass was counted.
+     * before the year of {@link #COMBINATION_EVENT}, the plain count line later (or with no year, or no such event);
+     * null when no pass was counted.
      */
     public static String passWhyLine(MatchStats stats, int year) {
         if (stats == null || !stats.shown(MatchStats.Row.PASSES)) {
             return null;
         }
-        boolean dribbling = year > 0 && year <= DRIBBLING_ERA_LAST_YEAR;
+        java.time.LocalDate ends = year > 0 ? com.rndmodgames.futtoboru.engine.era.EraRules.eventDate(COMBINATION_EVENT)
+                : null;
+        boolean dribbling = ends != null && year < ends.getYear();
         return LanguageModLoader.getValue(dribbling ? "stats_pass_why_dribbling" : "stats_pass_why");
     }
 

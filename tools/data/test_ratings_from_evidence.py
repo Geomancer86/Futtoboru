@@ -144,7 +144,8 @@ def test_division_pool_gives_each_division_its_own_top_tier():
     off, pool = div_build("off", second=weak), div_build("pool", second=weak)
     top = lambda d, div: max((r for r in d.values() if r["club"][0] == div), key=lambda r: r["R"])
     assert top(off, "s")["tier"] < top(off, "f")["tier"]  # one mixed pool: the second division's best is below the first's
-    assert top(pool, "s")["tier"] == top(pool, "f")["tier"] and top(pool, "s")["P"] == top(pool, "f")["P"] >= 0.9  # tied best men share the mid-rank
+    # H-02a: P is the absolute form score now; each division's best man is a full regular, scored on his own division's output
+    assert top(pool, "s")["tier"] == top(pool, "f")["tier"] and min(top(pool, "s")["P"], top(pool, "f")["P"]) >= 0.75
     assert all("division" not in r for r in off.values())
 
 

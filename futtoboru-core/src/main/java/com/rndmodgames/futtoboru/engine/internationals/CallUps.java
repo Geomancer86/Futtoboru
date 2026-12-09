@@ -104,7 +104,7 @@ public final class CallUps {
     }
 
     /** A country's name from the loaded database (its id when unknown). */
-    static String countryName(String id) {
+    public static String countryName(String id) {
         Country c = DatabaseLoader.getInstance().getCountryByDataId(id);
         return c != null && c.getCommonName() != null ? c.getCommonName() : id;
     }

@@ -16,7 +16,7 @@
       "note": "en Presidents bullet list: 'Juan Bautista Molinari (1962–66)'; neighbours 'Mario Fiore (1954–62)', 'Domingo Deker (1966–70)'. Years only."
     },
     {
-      "club": "club-atletico-banfield",
+      "club": "banfield-athletic-club",
       "season": "1965",
       "role": "presidente",
       "person": null,
@@ -72,7 +72,7 @@
       "note": "es club page Presidentes table: 'Luis Julio Brennan | 1960-1967' (also a 1956-1957 row); before 'Natalio Severino 1958-1960', after 'Arrigo Edgardo Razzeni 1967-1969'."
     },
     {
-      "club": "atlanta",
+      "club": "club-atletico-atlanta",
       "season": "1965",
       "role": "presidente",
       "person": null,
@@ -86,7 +86,7 @@
       "note": "es club page Presidentes bullet list: 'León Kolbowski (1959-1968)'; next 'Amadeo Altamura (1969-1971)'."
     },
     {
-      "club": "huracan",
+      "club": "club-atletico-huracan",
       "season": "1965",
       "role": "presidente",
       "person": null,
@@ -142,7 +142,7 @@
       "note": "es Historia page prints 'Domingo Lucente (1965-1968)'. Both the 1963-65 man and Lucente include 1965; no fetched source gives the handover month. Decide nothing."
     },
     {
-      "club": "river-plate",
+      "club": "river-plate-buenos-aires",
       "season": "1965",
       "role": "presidente",
       "person": null,

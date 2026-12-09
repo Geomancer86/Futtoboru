@@ -3,11 +3,17 @@ package com.rndmodgames.futtoboru.engine.recruitment;
 import java.time.LocalDate;
 
 import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.engine.era.EraRules;
 import com.rndmodgames.futtoboru.data.PersonBar;
+import com.rndmodgames.futtoboru.engine.era.EraRules;
 import com.rndmodgames.futtoboru.data.Player;
+import com.rndmodgames.futtoboru.engine.era.EraRules;
 import com.rndmodgames.futtoboru.engine.contracts.ContractCalendar;
+import com.rndmodgames.futtoboru.engine.era.EraRules;
 import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
+import com.rndmodgames.futtoboru.engine.era.EraRules;
 import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.engine.era.EraRules;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /**
@@ -20,7 +26,7 @@ import com.rndmodgames.localization.LanguageModLoader;
  * who goes is an <b>outlaw</b>: a FIFA bar from the day he moves ({@link #outlaw}, read by {@link TransferGates}'s
  * clearance gate), so no club inside FIFA may engage him. El Dorado clubs also approach more often
  * ({@link #approachScale}).</li>
- * <li><b>The Pact of Lima amnesty</b>: the outlaw bars are lifted on {@link #AMNESTY} ({@link #amnesty}; a bar read on
+ * <li><b>The Pact of Lima amnesty</b>: the outlaw bars are lifted on {@link #amnesty()} ({@link #amnesty}; a bar read on
  * or after that day no longer stands, {@link Bars#standing}).</li>
  * </ul>
  * Every number and day is a placeholder (D30, verify). The same rules for AI clubs and the player's (D31): they sit on
@@ -31,15 +37,21 @@ public final class OutlawLeagues {
     /** the country whose union struck in 1948 */
     static final String STRIKE_COUNTRY = "argentina";
     /** the 1948 strike's first day: placeholder (D30, verify the day; month of the era event) */
-    public static final LocalDate STRIKE_FROM = LocalDate.of(1948, 11, 1);
+    public static LocalDate strikeFrom() {
+        return EraRules.dateParam(null, STRIKE_COUNTRY, "league.strikeFrom");
+    }
     /** the day after the strike ended: placeholder (D30, verify) */
-    public static final LocalDate STRIKE_TO = LocalDate.of(1949, 6, 1);
+    public static LocalDate strikeTo() {
+        return EraRules.dateParam(null, STRIKE_COUNTRY, "league.strikeTo");
+    }
     /** how much more welcome an approach from abroad is while his union is on strike: placeholder (D30) */
     static final double STRIKE_PULL = 1.6;
     /** an El Dorado club looks for men this many times as often: placeholder (D30) */
     static final double EL_DORADO_APPROACHES = 3.0;
     /** the Pact of Lima (1951): the outlaws' bars are lifted on this day; placeholder (D30, verify the day) */
-    public static final LocalDate AMNESTY = LocalDate.of(1954, 10, 15);
+    public static LocalDate amnesty() {
+        return EraRules.dateParam(null, null, "league.outlawAmnestyFrom");
+    }
 
     static final String KEY = "trf14_";
 
@@ -48,7 +60,7 @@ public final class OutlawLeagues {
 
     /** @return true while the 1948 Argentine players' strike runs on {@code day} */
     public static boolean striking(LocalDate day) {
-        return day != null && !day.isBefore(STRIKE_FROM) && day.isBefore(STRIKE_TO);
+        return day != null && !day.isBefore(strikeFrom()) && day.isBefore(strikeTo());
     }
 
     /** @return the pull on a man of {@code own} towards an approach from abroad: {@link #STRIKE_PULL} in the strike, else 1 */
@@ -58,7 +70,7 @@ public final class OutlawLeagues {
 
     /** @return true when the club's body is outside FIFA on {@code day} (and FIFA exists) */
     public static boolean outsideFifa(Club club, LocalDate day) {
-        if (club == null || day == null || day.isBefore(TransferGates.FIFA_FROM)) {
+        if (club == null || day == null || !TransferGates.fifaExists(day)) {
             return false;
         }
         TransferMarkets.Market m = TransferMarkets.of(TransferMarkets.all(), ContractCalendar.countryOf(club), day);
@@ -76,7 +88,7 @@ public final class OutlawLeagues {
 
     /** @return true when the move makes him an outlaw (an El Dorado move before the amnesty) */
     public static boolean laysBar(Club from, Club to, LocalDate day) {
-        return day != null && day.isBefore(AMNESTY) && noFee(from, to, day);
+        return day != null && day.isBefore(amnesty()) && noFee(from, to, day);
     }
 
     /** @return the weekly approach chance of {@code buyer} scaled for an El Dorado club */
@@ -120,13 +132,13 @@ public final class OutlawLeagues {
     }
 
     /**
-     * The Pact of Lima amnesty: on {@link #AMNESTY} every outlaw bar still standing is lifted from that day, for every
+     * The Pact of Lima amnesty: on {@link #amnesty()} every outlaw bar still standing is lifted from that day, for every
      * man of the game (AI clubs' men alike, D31). A day before it changes nothing.
      *
      * @return how many bars were lifted
      */
     public static int amnesty(SaveGame game, LocalDate day) {
-        if (game == null || day == null || day.isBefore(AMNESTY)) {
+        if (game == null || day == null || day.isBefore(amnesty())) {
             return 0;
         }
         int n = 0;
@@ -147,7 +159,7 @@ public final class OutlawLeagues {
 
     /** The day's step: the amnesty on its day (a later read already treats the bars as lifted, {@link Bars#standing}). */
     static void daily(SaveGame game, LocalDate day) {
-        if (AMNESTY.equals(day)) {
+        if (amnesty().equals(day)) {
             amnesty(game, day);
         }
     }
@@ -156,7 +168,7 @@ public final class OutlawLeagues {
         int n = 0;
         for (PersonBar b : Bars.of(p)) {
             if (PersonBar.KIND_OUTLAW.equals(b.getKind()) && b.getUntil() == null) {
-                b.setUntil(AMNESTY);
+                b.setUntil(amnesty());
                 n++;
             }
         }

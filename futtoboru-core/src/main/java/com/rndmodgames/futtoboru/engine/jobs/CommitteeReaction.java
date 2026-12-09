@@ -199,7 +199,7 @@ public final class CommitteeReaction {
 
     private static void letter(SaveGame game, String title, String text) {
         Message message = new Message();
-        message.setId(game.getIdAllocator().nextId());
+        message.setId(game.nextLetterId());
         message.setMessageTime(game.getGameDate());
         message.setCategory(MessageCategory.JOB);
         message.setPriority(MessagePriority.NORMAL);

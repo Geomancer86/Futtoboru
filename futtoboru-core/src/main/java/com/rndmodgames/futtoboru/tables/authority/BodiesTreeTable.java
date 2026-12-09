@@ -191,7 +191,9 @@ public class BodiesTreeTable extends VisTable {
 
     private String kindLine(Body b) {
         String kind = word("gbh_kind_", b.kind());
-        String country = b.country() == null ? null : word("gbh_country_", b.country());
+        // FU-SUCCESSOR: the state today (the DFB reads Germany from 3 Oct 1990)
+        String country = b.country() == null ? null : word("gbh_country_", com.rndmodgames.futtoboru.system.data.StatesByDate
+                .countryIdOn(b.country(), date, id -> com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getCountryByDataId(id)));
         if (kind == null) {
             return country == null ? LanguageModLoader.getValue("gbh_kind_none") : country;
         }

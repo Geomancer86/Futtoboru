@@ -163,6 +163,124 @@ def test_qualification_graph_fields(pack):
     assert "`fill` is a `LEAGUE_PLACE` edge's" in out
 
 
+def test_per_section_league_place_edge(pack):
+    """ARG67-01b: `perSection` (places in each zone) validates on a LEAGUE_PLACE edge; elsewhere, or with `fill`,
+    it is refused."""
+    q = copy.deepcopy(QUALIFICATION)
+    q["edges"] = [{"source": "LEAGUE_PLACE", "pyramid": "england-fl", "level": 1, "places": [1, 2, 3],
+                   "perSection": True}]
+    write(pack, qualification=q)
+    assert errors(pack) == ""
+    q["edges"] = [{"source": "HOLDER", "perSection": True},
+                  {"source": "LEAGUE_PLACE", "pyramid": "england-fl", "level": 1, "places": [1], "fill": True,
+                   "perSection": True}]
+    write(pack, qualification=q)
+    assert errors(pack).count("`perSection` is a `LEAGUE_PLACE` edge's, without `fill`") == 2
+
+
+def test_fixed_and_playoff_edges(pack):
+    """ARG67-12: FIXED and PLAYOFF edges validate; a malformed one is refused."""
+    q = copy.deepcopy(QUALIFICATION)
+    q["edges"] = [{"source": "FIXED", "clubs": ["kilmarnock"]},
+                  {"source": "FIXED", "pyramid": "england-fl", "level": 1, "places": [1]},
+                  {"source": "PLAYOFF", "clubs": ["kilmarnock", "aston-villa"], "tieRule": "EXTRA_TIME",
+                   "venue": "neutral"},
+                  {"source": "PLAYOFF", "pyramid": "england-fl", "level": 2, "places": [3, 4], "tieRule": "GOALS_FOR"}]
+    write(pack, qualification=q)
+    assert errors(pack) == ""
+    q["edges"] = [{"source": "FIXED"}, {"source": "PLAYOFF", "clubs": ["kilmarnock"]},
+                  {"source": "PLAYOFF", "clubs": ["kilmarnock", "aston-villa"], "tieRule": "COIN"},
+                  {"source": "HOLDER", "tieRule": "REPLAY"}]
+    write(pack, qualification=q)
+    out = errors(pack)
+    assert "a `FIXED` edge names `clubs` or one table" in out
+    assert "a `PLAYOFF` edge needs `tieRule`" in out
+    assert "a `PLAYOFF` edge names at least two `clubs`" in out
+    assert "COIN" in out
+    assert "`tieRule` and `venue` are a `PLAYOFF` edge's" in out
+
+
+def test_continental_entry_edges(pack):
+    """CONT-05: CHAMPION / RUNNER_UP / WINNER_OF / WITHDRAWAL edges validate, a continental id is a valid `to` and
+    `excludeIfIn`; each malformed edge is refused."""
+    q = copy.deepcopy(QUALIFICATION)
+    q.update({"to": "cup-winners-cup", "excludeIfIn": ["european-cup"], "closed": True})
+    q["edges"] = [{"source": "CHAMPION", "competition": "football-league"},
+                  {"source": "RUNNER_UP", "pyramid": "england-fl", "level": 1, "fallback": "NEXT_PLACE"},
+                  {"source": "WINNER_OF", "competition": "european-cup"},
+                  {"source": "WITHDRAWAL", "clubs": ["kilmarnock"], "date": "1965-08-01"}]
+    write(pack, qualification=q)
+    assert errors(pack) == ""
+    q["edges"] = [{"source": "CHAMPION"}, {"source": "RUNNER_UP", "pyramid": "england-fl"},
+                  {"source": "WINNER_OF"}, {"source": "WITHDRAWAL"}]
+    q["to"] = "no-such-cup"
+    write(pack, qualification=q)
+    out = errors(pack)
+    assert "a `CHAMPION` edge names exactly one of `competition` / `pyramid`" in out
+    assert "a `RUNNER_UP` edge on a pyramid needs `level`" in out
+    assert "a `WINNER_OF` edge needs `competition`" in out
+    assert "a `WITHDRAWAL` edge names `clubs` or a `competition`" in out
+    assert "unknown competition `no-such-cup`" in out
+
+
+def test_fairs_invitation_and_mitropa_regional_edges(pack):
+    """CONT-06: an INVITATION edge with a city list (one table) and a REGIONAL edge (a country) validate; each
+    malformed one is refused."""
+    q = copy.deepcopy(QUALIFICATION)
+    q.update({"to": "fairs-cup", "excludeIfIn": ["european-cup", "cup-winners-cup"], "closed": True})
+    q["edges"] = [{"source": "INVITATION", "competition": "scottish-league", "count": 2,
+                   "cities": [{"id": "edinburgh", "clubs": ["heart-of-midlothian", "hibernian"]},
+                              {"id": "kilmarnock", "clubs": ["kilmarnock"]}]},
+                  {"source": "REGIONAL", "country": "hungary", "count": 2}]
+    write(pack, qualification=q)
+    assert errors(pack) == ""
+    q["edges"] = [{"source": "INVITATION"},
+                  {"source": "INVITATION", "cities": [{"id": "edinburgh", "clubs": ["hibernian"]}]},
+                  {"source": "INVITATION", "competition": "scottish-league", "cities": [{"id": "x"}]},
+                  {"source": "REGIONAL", "count": 2},
+                  {"source": "REGIONAL", "country": "no-such-land", "competition": "football-league",
+                   "pyramid": "england-fl", "level": 1}]
+    write(pack, qualification=q)
+    out = errors(pack)
+    assert "an `INVITATION` edge names `clubs` or `cities`" in out
+    assert "an `INVITATION` edge with `cities` names exactly one of `competition` / `pyramid`" in out
+    assert "cities[0]: missing field `clubs`" in out  # a city lists its clubs
+    assert "a `REGIONAL` edge needs `country`" in out
+    assert "a `REGIONAL` edge names at most one of `competition` / `pyramid`" in out
+    assert "unknown country `no-such-land`" in out
+
+
+def test_shipped_fairs_and_mitropa_entry_rows():
+    """CONT-06: the 1965-66 Fairs Cup record is last in the UEFA order (excludes EC and CWC entrants), one city list
+    per association; the Mitropa record is regional slots of its members only (no British country)."""
+    _, _, quals = _shipped()
+    fairs = next(q for q in quals if q["to"] == "fairs-cup")
+    assert fairs["from"] == "1965-66" and fairs["closed"]
+    assert fairs["excludeIfIn"] == ["european-cup", "cup-winners-cup"]
+    assert [(e["source"], e["competition"]) for e in fairs["edges"]] == [
+        ("INVITATION", "football-league"), ("INVITATION", "scottish-league")]
+    for e in fairs["edges"]:
+        cities = [c["id"] for c in e["cities"]]
+        assert len(cities) == len(set(cities))
+        clubs = [club for c in e["cities"] for club in c["clubs"]]
+        assert len(clubs) == len(set(clubs)), "a club belongs to one city"
+    mitropa = next(q for q in quals if q["to"] == "mitropa-cup")
+    assert {e["source"] for e in mitropa["edges"]} == {"REGIONAL"}
+    assert not {e["country"] for e in mitropa["edges"]} & {"england", "scotland", "wales", "ireland"}
+
+
+def test_shipped_european_cup_1965_entry_rows():
+    """CONT-05: the 1965-66 European Cup and Cup Winners' Cup records; the CWC excludes EC entrants (one UEFA cup)."""
+    _, _, quals = _shipped()
+    ec = next(q for q in quals if q["to"] == "european-cup")
+    cwc = next(q for q in quals if q["to"] == "cup-winners-cup")
+    assert ec["from"] == cwc["from"] == "1965-66" and ec["closed"] and cwc["closed"]
+    assert [e["source"] for e in ec["edges"]] == ["HOLDER", "CHAMPION", "CHAMPION"]
+    assert {e.get("competition") for e in ec["edges"]} == {None, "football-league", "scottish-league"}
+    assert cwc["excludeIfIn"] == ["european-cup"]
+    assert all(e.get("fallback") == "RUNNER_UP" for e in cwc["edges"] if e["source"] == "CUP_WINNER")
+
+
 def test_shipped_fa_cup_graph_has_the_1927_holder_record():
     _, _, quals = _shipped()
     fa = [q for q in quals if q["to"] == "fa-cup"]
@@ -381,3 +499,17 @@ def test_shipped_foreign_manifest_keeps_argentina_a_digest():
     entries = json.loads((ROOT.parent / "foreign" / "leagues.json").read_text(encoding="utf-8"))
     arg = next(e for e in entries if e["id"] == "argentine-primera-division")
     assert [b["depth"] for b in arg["depth"]] == ["digest"]
+
+
+def test_group_winner_and_group_stage_words(pack):
+    """ARG67-05a: a STAGE edge reads `GW` (the group winners of a groups stage) and an INVITATION edge names its
+    group by `G<letter>`; other stage words stay refused."""
+    q = copy.deepcopy(QUALIFICATION)
+    q["edges"] = [{"source": "STAGE", "stage": "GW", "competition": "football-league", "count": 4},
+                  {"source": "INVITATION", "stage": "GA", "clubs": ["kilmarnock"]}]
+    write(pack, qualification=q)
+    assert errors(pack) == ""
+    q["edges"] = [{"source": "STAGE", "stage": "GWX", "competition": "football-league"},
+                  {"source": "INVITATION", "stage": "Ga", "clubs": ["kilmarnock"]}]
+    write(pack, qualification=q)
+    assert errors(pack).count("is not a stage") == 2

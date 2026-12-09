@@ -6,7 +6,9 @@ import java.util.List;
 /**
  * League v1
  * 
- * NOTE: Country and Parent are marked as transient fields to avoid an infinite serializing cycle 
+ * NOTE: Parent is a transient field to avoid an infinite serializing cycle. DC-02 (D80): the country is saved (by
+ * its data id, as a club's is) and explicit for every league, England's too; read it through
+ * {@code engine.country.CountryContext}.
  * 
  * @author Geomancer86
  */
@@ -36,9 +38,16 @@ public class League implements Serializable {
     private Integer lapsedYear;
     /**
      * SCO-1890 (D58): the country data id of a league that plays on its own country's season calendar
-     * ({@code scotland}); null for England's leagues (England's calendar). Additive save field.
+     * ({@code scotland}); null for a league on England's calendar. Additive save field. This is the calendar
+     * country only: the league's country is {@link #getCountry()} (DC-02, {@code CountryContext.of(League)}).
      */
     private String countryDataId;
+    /**
+     * ARG67-04: the regional body (an {@code authorities.json} id of kind {@code regional}) whose own season calendar
+     * the league plays on, when the data gives that body one; null for every other league (then
+     * {@link #getCountryDataId()} is its calendar). Additive save field.
+     */
+    private String calendarBody;
     private String sourceLink;
     
     private List<Club> leagueClubs;
@@ -55,7 +64,8 @@ public class League implements Serializable {
      */
     private List<CompetitionEdition> editions = new java.util.ArrayList<>();
     
-    private transient Country country;
+    /** DC-02 (D80): the league's country, saved by data id; England for a league of a pre-DC-02 save (v13 step). */
+    private Country country;
     private transient League parent;
     
     //
@@ -67,13 +77,30 @@ public class League implements Serializable {
         return id;
     }
 
-    /** SCO-1890: the country whose season calendar the league plays on, or null (England's). */
+    /** SCO-1890: the country whose season calendar the league plays on, or null (England's calendar). */
     public String getCountryDataId() {
         return countryDataId;
     }
 
     public void setCountryDataId(String countryDataId) {
         this.countryDataId = countryDataId;
+    }
+
+    /** ARG67-04: the regional body whose own calendar the league plays on, or null */
+    public String getCalendarBody() {
+        return calendarBody;
+    }
+
+    public void setCalendarBody(String calendarBody) {
+        this.calendarBody = calendarBody;
+    }
+
+    /**
+     * ARG67-04: the key of the season calendar the league's fixtures, seasons and rollover follow: its regional body's
+     * own calendar when it has one, else its calendar country ({@link #getCountryDataId()}, null = England's).
+     */
+    public String calendarKey() {
+        return calendarBody != null ? calendarBody : countryDataId;
     }
 
     public void setId(Long id) {

@@ -103,7 +103,7 @@ public final class TeamSheets {
     public static TeamSheet standing(Club club) {
         TeamSheet sheet = club.getTeamSheet();
         if (sheet == null) {
-            sheet = TeamSelector.bestSheet(club.getId(), available(club), null);
+            sheet = committeeSheet(club, available(club), null, null);
             club.setTeamSheet(sheet);
             return sheet;
         }
@@ -128,7 +128,7 @@ public final class TeamSheets {
     public static TeamSheet peek(Club club) {
         TeamSheet stored = club.getTeamSheet();
         if (stored == null) {
-            return TeamSelector.bestSheet(club.getId(), available(club), null);
+            return committeeSheet(club, available(club), null, null);
         }
         TeamSheet sheet = stored.copy();
         if (sheet.getClubId() == null) {
@@ -234,6 +234,10 @@ public final class TeamSheets {
             Player taker = com.rndmodgames.futtoboru.engine.simulation.PenaltyKicks.taker(frozen, squadById(club));
             frozen.setPenaltyTakerId(taker != null ? taker.getId() : null);
         }
+        // ORD-FOG: an AI side's secretary gives the murk order by its long game and the forecast (every club by the
+        // same rule, D31); the player's sheet keeps the order he gave on the match preview
+        com.rndmodgames.futtoboru.engine.tactics.MurkOrders.giveAtKickOff(frozen, !playerPicks(club, game, day), root,
+                match, home ? club : game != null ? game.getClubById(match.getHomeClubId()) : null);
         List<Long> outIds = new ArrayList<>(); // MOR-01a: who could not play today (read by Spirits on Monday)
         if (club != null && club.getPlayers() != null) {
             for (Player p : club.getPlayers()) {
@@ -371,6 +375,15 @@ public final class TeamSheets {
         return frozen;
     }
 
+    /** GP-10: the committee's form for the men, with a small preference for those pushing for a place. */
+    static Map<Long, Double> aiForm(Club club, List<Player> fit, RandomSource rng, Match match, SaveGame game) {
+        Map<Long, Double> form = TeamSelector.form(fit, rng);
+        java.time.LocalDateTime when = match != null && match.getMatchDateTime() != null ? match.getMatchDateTime()
+                : game != null ? game.getGameDate() : null;
+        PushingForPlace.prefer(club, form, when != null ? when.toLocalDate() : null);
+        return form;
+    }
+
     /** An AI club's pick for {@code match}: seeded per match and club, independent of the order of play. */
     static TeamSheet aiPick(Match match, Club club, RandomSource root) {
         return aiPick(match, club, null, root);
@@ -384,7 +397,23 @@ public final class TeamSheets {
         }
         List<Player> fit = available(club);
         RandomSource rng = root != null ? root.fork("teamsheet:" + matchKey(match) + ":" + club.getId()) : null;
-        return TeamSelector.bestSheet(club.getId(), fit, TeamSelector.form(fit, rng));
+        return committeeSheet(club, fit, aiForm(club, fit, rng, match, game), match != null && match.getMatchDateTime() != null
+                ? match.getMatchDateTime() : game != null ? game.getGameDate() : null);
+    }
+
+    /**
+     * TAC65-04: the committee's best sheet ({@link TeamSelector#bestSheet(Long, List, Map, int, String)}) for the
+     * season of {@code when} in the club's country: the shapes of the era only (no 2-3-5 on a 1965 sheet; before
+     * 1958 the 1888 rule, unchanged). {@code when} null: the date of the game being played (none: 1888-89).
+     */
+    public static TeamSheet committeeSheet(Club club, List<Player> fit, Map<Long, Double> form, LocalDateTime when) {
+        if (when == null) {
+            SaveGame current = com.rndmodgames.futtoboru.engine.era.EraRules.currentGame();
+            when = current != null ? current.getGameDate() : null;
+        }
+        int season = com.rndmodgames.futtoboru.engine.tactics.TacticContext.seasonOf(when);
+        String country = club.getCountry() != null ? club.getCountry().getDataId() : null;
+        return TeamSelector.bestSheet(club.getId(), fit, form, season, country);
     }
 
     /**
@@ -397,7 +426,7 @@ public final class TeamSheets {
         }
         List<Player> fit = available(club);
         RandomSource rng = root != null ? root.fork("teamsheet:" + matchKey(match) + ":" + club.getId()) : null;
-        return AiTactics.choose(game, match, club, fit, TeamSelector.form(fit, rng), rng);
+        return AiTactics.choose(game, match, club, fit, aiForm(club, fit, rng, match, game), rng);
     }
 
     /** MGR-06: {@link #matchKey} for other packages (the stand-firm stream). */
@@ -558,7 +587,9 @@ public final class TeamSheets {
                 : CommitteeChange.OUT_OF_POSITION.equals(change.getReason())
                 ? "committee_night_reason_out_of_position" : "committee_night_reason_weaker";
         return LanguageModLoader.format("committee_night_line", in != null ? nameOf(in) : "",
-                place != null ? LanguageModLoader.getValue(place.labelKey()) : "",
+                place != null ? com.rndmodgames.futtoboru.engine.positions.PlaceWords.slotNames( // POS-c
+                        sheet.getShape().slots(), com.rndmodgames.futtoboru.engine.country.CountryContext.of(club),
+                        com.rndmodgames.futtoboru.engine.positions.PlaceWords.today()).get(change.getSlot()) : "",
                 LanguageModLoader.format(reasonKey, out != null ? nameOf(out) : "", in != null ? nameOf(in) : ""));
     }
 
@@ -707,7 +738,7 @@ public final class TeamSheets {
      * ({@link TeamSelector#bestSheet}, without the day's form). Nothing is changed until {@link #accept}.
      */
     public static TeamSheet bestSuggestion(Club club) {
-        return TeamSelector.bestSheet(club.getId(), available(club), null);
+        return committeeSheet(club, available(club), null, null);
     }
 
     /** SHEET-01: what {@code suggestion} would change in {@code current} (men of {@code club}'s squad). */

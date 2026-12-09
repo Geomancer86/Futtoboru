@@ -107,6 +107,10 @@
   ],
   "countryCalendars": [
     {
+      "country": "england",
+      "notes": "D80 DC-03a2: England's calendar is this season's `calendar` block (and each later season's), declared explicitly like Scotland's and Argentina's below; a shell entry, so the base block stays the one source."
+    },
+    {
       "country": "scotland",
       "seasonTurns": "06-01",
       "rollover": "06-01",
@@ -173,6 +177,7 @@
   ],
   "calendar": {
     "league": {
+      "founding": "04-17",
       "opens": {
         "onOrAfter": "09-08",
         "weekday": "saturday",

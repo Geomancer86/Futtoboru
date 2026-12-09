@@ -40,7 +40,7 @@ class AuthorityOverviewTest {
         assertFalse(list.isEmpty());
         LocalDate previous = LocalDate.MAX;
         for (AuthorityOverview.Circular c : list) {
-            assertTrue(AuthorityOverview.BODIES.contains(c.event().authority()), "no press items: " + c.event().id());
+            assertTrue(AuthorityOverview.bodies().contains(c.event().authority()), "no press items: " + c.event().id());
             assertFalse(c.event().announced().isBefore(LocalDate.of(1888, 9, 8)), "history before the start is not sent");
             assertFalse(c.event().announced().isAfter(LocalDate.of(1889, 6, 30)));
             assertFalse(c.event().announced().isAfter(previous), "newest first");

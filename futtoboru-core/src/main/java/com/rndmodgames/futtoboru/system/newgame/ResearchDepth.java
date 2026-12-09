@@ -1,6 +1,8 @@
 package com.rndmodgames.futtoboru.system.newgame;
 
+import java.util.ArrayList;
 import java.util.HashMap;
+import java.util.List;
 import java.util.LinkedHashSet;
 import java.util.Map;
 import java.util.Set;
@@ -30,7 +32,13 @@ public final class ResearchDepth {
     static final double[] CUTS = { 0.2, 0.4, 0.6, 0.8 };
 
     /** the counts behind a season's rating */
-    public record Counts(int clubs, int squadsNamed, int players, int playersSourced, int birthsKnown) {
+    public record Counts(int clubs, int squadsNamed, int players, int playersSourced, int birthsKnown,
+            List<Top> tops) {
+
+        /** a counts record without the top-division lines */
+        public Counts(int clubs, int squadsNamed, int players, int playersSourced, int birthsKnown) {
+            this(clubs, squadsNamed, players, playersSourced, birthsKnown, List.of());
+        }
 
         /** @return the weighted share of research, 0..1 */
         public double score() {
@@ -69,6 +77,10 @@ public final class ResearchDepth {
         }
     }
 
+    /** the squads named in full of one top-division edition (the lowest {@code level} of the season's leagues) */
+    public record Top(String name, int clubs, int squadsNamed) {
+    }
+
     private ResearchDepth() {
     }
 
@@ -94,6 +106,7 @@ public final class ResearchDepth {
                 clubs.add(club);
             }
         }
+        Set<String> namedClubs = new LinkedHashSet<>();
         int named = 0;
         int players = 0;
         int sourced = 0;
@@ -107,21 +120,67 @@ public final class ResearchDepth {
             for (String id : squad.refs("players")) {
                 DataRecord person = data.get(GameData.PERSON, id);
                 players++;
-                boolean real = person != null && !"placeholder".equals(person.str("confidence"));
+                // FIX-NAMED-COUNT: named = not generated and has a source, whatever the confidence of his birth
+                boolean real = isNamed(person);
                 if (real) {
                     sourced++;
                 } else {
                     whole = false;
                 }
                 String born = person != null ? person.str("born") : null;
-                if (real && born != null && born.length() >= 10) {
+                if (isNamed(person) && !"placeholder".equals(person.str("confidence")) && born != null
+                        && born.length() >= 10) {
                     births++;
                 }
             }
             if (whole) {
                 named++;
+                namedClubs.add(club);
             }
         }
-        return new Counts(clubs.size(), named, players, sourced, births);
+        return new Counts(clubs.size(), named, players, sourced, births, tops(data, season, namedClubs));
+    }
+
+    /** @return true for a man who is not generated and has a source (his birth may still be a guess) */
+    static boolean isNamed(DataRecord person) {
+        if (person == null || Boolean.TRUE.equals(person.bool("generated", false))) {
+            return false;
+        }
+        return person.strs("sources").stream().anyMatch(s -> s != null && !s.isBlank());
+    }
+
+    /** the league editions of the lowest level (the top division of each country), read from the data */
+    private static List<Top> tops(GameData data, DataRecord season, Set<String> namedClubs) {
+        List<Top> out = new ArrayList<>();
+        if (season == null) {
+            return out;
+        }
+        int best = Integer.MAX_VALUE;
+        for (DataRecord edition : season.children()) {
+            DataRecord c = data.get(GameData.COMPETITION, edition.ref("competition"));
+            if (c != null && "LEAGUE".equalsIgnoreCase(c.str("type"))) {
+                Integer level = c.integer("level");
+                best = Math.min(best, level == null ? Integer.MAX_VALUE : level);
+            }
+        }
+        for (DataRecord edition : season.children()) {
+            DataRecord c = data.get(GameData.COMPETITION, edition.ref("competition"));
+            if (c == null || !"LEAGUE".equalsIgnoreCase(c.str("type"))) {
+                continue;
+            }
+            Integer level = c.integer("level");
+            if ((level == null ? Integer.MAX_VALUE : level) != best) {
+                continue;
+            }
+            List<String> members = edition.refs("participants");
+            int n = 0;
+            for (String club : members) {
+                if (namedClubs.contains(club)) {
+                    n++;
+                }
+            }
+            out.add(new Top(c.str("name"), members.size(), n));
+        }
+        return out;
     }
 }

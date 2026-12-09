@@ -28,8 +28,13 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  */
 public final class PriceIndex {
 
-    /** The country whose series is the UK index (the stand-in for unstaged countries). */
-    public static final String UK = "england";
+    /**
+     * DC-03b (D80): the country whose series is the stand-in for unstaged countries (the UK index): the country of the
+     * default transfer market, the one the data flags.
+     */
+    public static String reference() {
+        return com.rndmodgames.futtoboru.engine.recruitment.TransferMarkets.defaultCountry();
+    }
 
     /** One record: the level {@code index} of {@code country} on {@code day}, counted in {@code currency}. */
     public record Point(String country, String currency, LocalDate day, double index, String confidence) {
@@ -145,12 +150,13 @@ public final class PriceIndex {
 
         /** Q10 A: the UK level on {@code day} carried into {@code unit} (default the country's money) by the rate. */
         private double standIn(String country, LocalDate day, String unit) {
-            if (UK.equals(country) || !has(UK)) {
+            String uk0 = reference();
+            if (uk0 == null || uk0.equals(country) || !has(uk0)) {
                 return Double.NaN;
             }
-            double uk = level(UK, day, null);
+            double uk = level(uk0, day, null);
             String u = unit != null ? unit : currencies.countryCurrency(country, day);
-            String gbp = at(points(UK), day).currency();
+            String gbp = at(points(uk0), day).currency();
             if (u == null || u.equals(gbp)) {
                 return uk;
             }

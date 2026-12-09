@@ -83,9 +83,13 @@ public enum TeamShape {
         this.slots = List.of(slots);
     }
 
-    /** TAC-03: false for a shape no committee of the day picked by itself (the one-back 1-3-6). */
+    /**
+     * TAC-03: true for the shapes an old-era committee picks by itself (2-3-5, 2-2-6, 1-2-7; not the one-back 1-3-6).
+     * TAC65-04: the 1958-70 shapes are not in it; once the era gates offer them, a committee picks among those
+     * instead ({@code TacticEra.committeeShapes}).
+     */
     public boolean usualPick() {
-        // ERA-25: the W-M comes with a tactic, never by itself; the modern shapes wait for TAC65-04/07 (committees)
+        // ERA-25: the W-M comes with a tactic, never by itself
         return this != ONE_THREE_SIX && this != W_M && !modern();
     }
 
@@ -96,6 +100,24 @@ public enum TeamShape {
      */
     public boolean modern() {
         return ordinal() >= FOUR_TWO_FOUR.ordinal();
+    }
+
+    /**
+     * TAC66-07: true for a flat back four: four places in the back line, two of them centre halves, no sweeper behind
+     * (4-2-4, 4-3-3, 4-4-2; not catenaccio, whose libero plays everyone on). The shapes the offside trap's step-up
+     * serves (D84 Q-4).
+     */
+    public boolean backFour() {
+        int centre = 0;
+        for (Position p : slots) {
+            if (p == Position.SWEEPER) {
+                return false;
+            }
+            if (p == Position.CENTRE_HALF) {
+                centre++;
+            }
+        }
+        return centre == 2 && count(Position.Line.BACK) == 4;
     }
 
     /** "2-3-5" (also the label of the ECS engine's shape). */

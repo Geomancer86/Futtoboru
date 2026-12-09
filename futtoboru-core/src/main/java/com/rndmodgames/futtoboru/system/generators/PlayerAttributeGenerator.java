@@ -86,6 +86,8 @@ public class PlayerAttributeGenerator {
         // FUT-03 Football sense: derived the same way, no dice
         player.setFootballIq(deriveFootballIq(player.getPerception(), player.getPositioning(), player.getTeamwork(),
                 player.getConcentration()));
+        // RG-3a: his hidden ceiling, from the "ceiling" fork of his dice (the dice themselves are not drawn again)
+        com.rndmodgames.futtoboru.engine.season.Ceiling.assignGenerated(player, age, currentDate.getYear(), rng);
 
         Log.debug(Log.DATA_GENERATION, "PlayerAttributeGenerator", "Generated attributes for: " + person.getName() + 
                      " (Age: " + age + ", Age Adj: " + ageAdjustment + ")");

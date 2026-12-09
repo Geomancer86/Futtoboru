@@ -30,7 +30,7 @@ class EnglandEra1946Tests {
     private static final Set<String> NEW = Set.of("league-1950-ninety-two-clubs", "fa-1951-white-ball",
             "press-1955-valve-ball", "fa-1955-floodlit-cup-ties", "league-1956-floodlit-matches",
             "ifab-1958-substitutes-permitted", "league-1958-fourth-division", "league-1965-transfer-deadline",
-            "league-1965-one-substitute-injury", "league-1966-substitute-any-reason", "fa-1966-cup-substitute",
+            "league-1965-one-substitute-injury", "league-1966-substitute-any-reason", "fa-1966-cup-substitute", "fa-1967-cup-substitute-any-reason",
             "league-1966-loans");
 
     private static String read(String path) throws IOException {
@@ -96,6 +96,11 @@ class EnglandEra1946Tests {
         assertEquals(0, PostwarRules.substitutesNamed(p.scoped(day, "scotland", "scottish-league", null)));
         assertEquals(1, PostwarRules.substitutesNamed(p.scoped(LocalDate.of(1967, 1, 28), "england", "fa-cup",
                 null)));
+        // ER66-01: the Cup steps with the League: injury only in 1966-67, any reason from 1967-68
+        assertEquals(SubstituteReason.INJURY, PostwarRules.substituteReason(
+                p.scoped(LocalDate.of(1967, 1, 28), "england", "fa-cup", null)));
+        assertEquals(SubstituteReason.ANY, PostwarRules.substituteReason(
+                p.scoped(LocalDate.of(1968, 1, 27), "england", "fa-cup", null)));
     }
 
     @Test

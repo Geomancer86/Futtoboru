@@ -112,10 +112,10 @@ public final class OppositionWatch {
 
     /** @return the fare in pence from the club to the ground of {@code watched}: near, same country, far */
     public static int farePence(SaveGame game, Club club, Match watched) {
-        PoolRegion own = CandidatePools.regionOf(club);
+        PoolRegion own = CandidatePools.regionOf(game, club);
         Club host = watched != null && game != null && watched.getHomeClubId() != null
                 ? game.getClubById(watched.getHomeClubId()) : null;
-        PoolRegion there = host != null ? CandidatePools.regionOf(host) : null;
+        PoolRegion there = host != null ? CandidatePools.regionOf(game, host) : null;
         if (own == null || there == null) {
             return WatchTrips.FARE_COUNTRY;
         }
@@ -266,7 +266,7 @@ public final class OppositionWatch {
     }
 
     /** One watcher's own ranges on a man, from what he has seen (the same named draws as every view). */
-    static Map<Perception.Attr, Perception.Range> view(SaveGame game, Observers.Observer o, Player p,
+    public static Map<Perception.Attr, Perception.Range> view(SaveGame game, Observers.Observer o, Player p,
             RandomSource root) {
         float minutes = Perception.minutes(game, o, p, null);
         Map<Perception.Attr, Perception.Range> ranges = new java.util.LinkedHashMap<>();
@@ -277,7 +277,7 @@ public final class OppositionWatch {
     }
 
     /** The mean estimate over his attributes (a keeper's for a keeper, the outfield ones otherwise). */
-    static double quality(Map<Perception.Attr, Perception.Range> ranges, boolean keeper) {
+    public static double quality(Map<Perception.Attr, Perception.Range> ranges, boolean keeper) {
         double sum = 0;
         int n = 0;
         for (Map.Entry<Perception.Attr, Perception.Range> e : ranges.entrySet()) {
@@ -290,7 +290,7 @@ public final class OppositionWatch {
         return n == 0 ? 0 : sum / n;
     }
 
-    private static boolean isKeeper(Player p) {
+    public static boolean isKeeper(Player p) {
         return p != null && p.getPosition() == Position.GOALKEEPER;
     }
 

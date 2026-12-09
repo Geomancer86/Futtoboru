@@ -78,6 +78,11 @@ class MatchReportTests {
         League league = new League();
         league.setId(game.getIdAllocator().nextId());
         league.setName("Football League");
+        // POL-01: a league match reads the League's laws, a friendly the era default
+        Competition leagueCompetition = new Competition();
+        leagueCompetition.setId(league.getId());
+        leagueCompetition.setDataId("football-league");
+        game.setAllLeagues(new ArrayList<>(List.of(leagueCompetition)));
         league.setLeagueClubs(new ArrayList<>(List.of(preston, burnley)));
         Authority authority = new Authority();
         authority.getLeagues().add(league);
@@ -156,7 +161,9 @@ class MatchReportTests {
     }
 
     private Match league(int[] home, int[] away) {
-        return match(Match.LEAGUE_MATCH, preston, burnley, home, away, true);
+        Match m = match(Match.LEAGUE_MATCH, preston, burnley, home, away, true);
+        m.setCompetitionId(game.getAllLeagues().get(0).getId());
+        return m;
     }
 
     private static int[] mins(int... m) {

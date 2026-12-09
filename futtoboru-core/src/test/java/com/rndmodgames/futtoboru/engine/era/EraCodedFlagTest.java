@@ -54,6 +54,14 @@ class EraCodedFlagTest {
                     unread.add(param);
                 }
             }
+            // ER66-08: a club op (club.dissolved) is an effect too, read by its op name
+            JsonValue ops = e.get("clubOps");
+            for (JsonValue op = ops != null ? ops.child : null; op != null; op = op.next) {
+                any = true;
+                if (!code.contains("\"" + op.getString("op") + "\"")) {
+                    unread.add(op.getString("op"));
+                }
+            }
             boolean coded = any && unread.isEmpty();
             boolean flag = e.getBoolean("coded", false);
             if (coded != flag) {

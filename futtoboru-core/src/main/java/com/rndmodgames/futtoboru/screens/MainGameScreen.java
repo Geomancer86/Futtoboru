@@ -303,6 +303,15 @@ public class MainGameScreen implements Screen {
                     }
                     return menuManager.openMenuEntryAt(keycode - Keys.NUMPAD_0);
 
+                /**
+                 * ENTER - the full-time panel's primary button (POL-27): back to the desk
+                 */
+                case Keys.ENTER:
+                    if (isDialogOpen() || isTyping() || mainGameMenu.isBusy()) {
+                        return false;
+                    }
+                    return menuManager.leaveMatchResult();
+
                 case Keys.ESCAPE:
                     if (isDialogOpen()) {
                         return false;
@@ -403,8 +412,13 @@ public class MainGameScreen implements Screen {
     private void startScenes(com.rndmodgames.futtoboru.engine.recruitment.TrialDays.Session session) {
         com.rndmodgames.futtoboru.data.Club club = ((Futtoboru) game).getCurrentGame() == null ? null
                 : ((Futtoboru) game).getCurrentGame().getClubById(session.day().getClub());
-        scenes = new com.rndmodgames.futtoboru.match.watch.SceneWatchView(session, Futtoboru.randomOf((Futtoboru) game),
-                club != null && club.getDataId() != null ? club.getDataId() : "preston-north-end");
+        com.rndmodgames.futtoboru.engine.random.RandomSource root = Futtoboru.randomOf((Futtoboru) game);
+        var data = com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getGameData();
+        // TS-03: the club's own ground (or a plain hired field) with the day's weather and the era look
+        scenes = new com.rndmodgames.futtoboru.match.watch.SceneWatchView(session, root,
+                club != null && club.getDataId() != null ? club.getDataId() : "preston-north-end",
+                com.rndmodgames.futtoboru.match.watch.TrialGround.of(club, session.day().getDate(), root,
+                        data == null ? null : data.era()));
         Gdx.input.setInputProcessor(scenes.input());
     }
 

@@ -43,7 +43,12 @@ class EcsEraWiringTest {
         EcsMatchEngine e = at(LocalDateTime.of(1891, 10, 3, 15, 0));
         assertTrue(e.params().rules.penalties());
         assertTrue(e.params().rules.refereeOnField());
-        assertTrue(e.pitchParams().nets());
+        // POL-01: the nets are the League's rule (1891-92); a friendly the same day has none
+        assertFalse(e.pitchParams().nets(), "a friendly takes the era default");
+        MatchFixture f = base(LocalDateTime.of(1891, 10, 3, 15, 0));
+        MatchFixture league = new MatchFixture(f.matchKey(), f.home(), f.away(), f.kickOff(), f.weather(), false,
+                f.homeSheet(), f.awaySheet(), java.util.List.of(), java.util.List.of(), null, null, "football-league");
+        assertTrue(adapter.engineFor(league).pitchParams().nets(), "a League match has them");
         assertFalse(e.pitchParams().markings().isEmpty());
         assertEquals(3, e.params().rules.offsideOpponents());
     }

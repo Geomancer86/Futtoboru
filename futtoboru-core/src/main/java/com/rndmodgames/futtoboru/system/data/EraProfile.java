@@ -51,8 +51,44 @@ public final class EraProfile {
             List<String> countries, List<String> competitions, List<Effect> effects, String messageKey,
             List<String> requires, List<String> messageArgs, String priority, boolean mandatory, boolean newsOnly,
             String confidence, List<String> sources, String activation, LocalDate earliest, String pressure,
-            boolean coded, String affordability, String power) {
+            boolean coded, String affordability, String power, List<ClubOp> clubOps, boolean silent) {
+
+        /**
+         * An event that is announced (every event before DC-06w2); {@code silent} (message {@code silent: true}) marks
+         * a row read by the engine only (a placeholder era boundary): never an inbox message.
+         */
+        public Event(String id, String kind, String authority, LocalDate announced, LocalDate effective,
+                List<String> countries, List<String> competitions, List<Effect> effects, String messageKey,
+                List<String> requires, List<String> messageArgs, String priority, boolean mandatory, boolean newsOnly,
+                String confidence, List<String> sources, String activation, LocalDate earliest, String pressure,
+                boolean coded, String affordability, String power, List<ClubOp> clubOps) {
+            this(id, kind, authority, announced, effective, countries, competitions, effects, messageKey, requires,
+                    messageArgs, priority, mandatory, newsOnly, confidence, sources, activation, earliest, pressure,
+                    coded, affordability, power, clubOps, false);
+        }
+
+        /** An event with no club ops (every event before ER66-08). */
+        public Event(String id, String kind, String authority, LocalDate announced, LocalDate effective,
+                List<String> countries, List<String> competitions, List<Effect> effects, String messageKey,
+                List<String> requires, List<String> messageArgs, String priority, boolean mandatory, boolean newsOnly,
+                String confidence, List<String> sources, String activation, LocalDate earliest, String pressure,
+                boolean coded, String affordability, String power) {
+            this(id, kind, authority, announced, effective, countries, competitions, effects, messageKey, requires,
+                    messageArgs, priority, mandatory, newsOnly, confidence, sources, activation, earliest, pressure,
+                    coded, affordability, power, List.of());
+        }
     }
+
+    /**
+     * ER66-08: one change to a club on the event's {@code effective} day (not to a parameter): {@link #DISSOLVED} ends
+     * the club (removed from its league, its men freed). {@code rescueLetter} / {@code rescueCostPounds} (placeholder,
+     * D30): when the player's own club is the one named, a letter on that day offers a rescue costing at least that.
+     */
+    public record ClubOp(String op, String club, LocalDate rescueLetter, double rescueCostPounds) {
+    }
+
+    /** The club op that ends a club on a date (any club id). */
+    public static final String DISSOLVED = "club.dissolved";
 
     /** The activation classes (WORLD_SETTINGS section 2): Q quality of life, V votable, T technology floor, E event, S sandbox. */
     public static final String ACTIVATION_DEFAULT = "E";
@@ -66,7 +102,9 @@ public final class EraProfile {
     public static final Map<String, List<String>> WORDS = Map.of(
             "rules.substituteReason", List.of("NONE", "GOALKEEPER_INJURY", "INJURY", "ANY"),
             "league.titleTie", List.of("TIEBREAK", "PLAYOFF"),
-            "league.relegation", List.of("PLACES", "AVERAGES", "NONE"));
+            "league.relegation", List.of("PLACES", "AVERAGES", "NONE"),
+            "league.reelection", List.of("VOTE", "NONE"),
+            "tie.decider", List.of("REPLAY", "SHOOTOUT")); // ER66-09
 
     /** ER65-02: the word problem of one value, or null (a parameter without a word list is checked by type only). */
     static String wordProblem(String param, Object value) {
@@ -129,6 +167,23 @@ public final class EraProfile {
         /** Every parameter, in baseline order (an unmodifiable copy). */
         public Map<String, Object> asMap() {
             return Collections.unmodifiableMap(values);
+        }
+
+        /**
+         * CONT-12: a copy with {@code overrides} put over the values (a competition's own rule block, which holds
+         * whatever the date's events say) and {@code source} added to the applied ids; this one when nothing is put.
+         */
+        public Resolved with(Map<String, Object> overrides, String source) {
+            if (overrides == null || overrides.isEmpty()) {
+                return this;
+            }
+            Map<String, Object> v = new LinkedHashMap<>(values);
+            v.putAll(overrides);
+            List<String> a = new ArrayList<>(applied);
+            if (source != null) {
+                a.add(source);
+            }
+            return new Resolved(date, v, a);
         }
 
         /** Ids of the events applied (effective by the date), in the order applied. */
@@ -258,7 +313,22 @@ public final class EraProfile {
                 e.getString("confidence", null), strings(e.get("sources")), // FILLER-MARK: the source line
                 activation, earliest, pressure, e.getBoolean("coded", false),
                 e.has("affordability") && !e.get("affordability").isNull() ? e.getString("affordability") : null,
-                e.has("power") && !e.get("power").isNull() ? e.getString("power") : null);
+                e.has("power") && !e.get("power").isNull() ? e.getString("power") : null, clubOps(id, e.get("clubOps")),
+                e.get("message").getBoolean("silent", false));
+    }
+
+    private static List<ClubOp> clubOps(String id, JsonValue list) {
+        List<ClubOp> out = new ArrayList<>();
+        for (JsonValue o = list == null ? null : list.child; o != null; o = o.next) {
+            String op = o.getString("op");
+            if (!DISSOLVED.equals(op)) {
+                throw new IllegalArgumentException("event `" + id + "`: unknown club op `" + op + "`");
+            }
+            JsonValue r = o.get("rescue");
+            out.add(new ClubOp(op, o.getString("club"), r == null ? null : LocalDate.parse(r.getString("letter")),
+                    r == null ? 0 : r.getDouble("cost", 0)));
+        }
+        return Collections.unmodifiableList(out);
     }
 
     private static List<String> strings(JsonValue list) {
@@ -345,6 +415,15 @@ public final class EraProfile {
         return resolve(date, country, competition, family, true, competitionCountry);
     }
 
+    /**
+     * POL-01: the parameters on {@code date} for a friendly (a match in no competition): the era default for
+     * {@code country} (the home club's; null: none). An event scoped to competitions never applies (the League's
+     * substitute rule stays out of a friendly); an event scoped to countries applies when it names {@code country}.
+     */
+    public Resolved friendly(LocalDate date, String country) {
+        return resolve(date, country, null, null, true, null, true);
+    }
+
     private Resolved resolve(LocalDate date, String country, String competition, String family,
             boolean strictCountry) {
         return resolve(date, country, competition, family, strictCountry, null);
@@ -352,11 +431,20 @@ public final class EraProfile {
 
     private Resolved resolve(LocalDate date, String country, String competition, String family,
             boolean strictCountry, java.util.function.Function<String, String> competitionCountry) {
+        return resolve(date, country, competition, family, strictCountry, competitionCountry, false);
+    }
+
+    private Resolved resolve(LocalDate date, String country, String competition, String family,
+            boolean strictCountry, java.util.function.Function<String, String> competitionCountry,
+            boolean friendly) {
         Map<String, Object> values = new LinkedHashMap<>(baseline);
         List<String> applied = new ArrayList<>();
         for (Event e : events) {
             if (e.effective().isAfter(date)) {
                 break; // sorted
+            }
+            if (friendly && !e.competitions().isEmpty()) {
+                continue; // POL-01: a competition's own rule never reaches a friendly
             }
             if (!e.effective().isAfter(baselineDate) || !inScope(e, country, competition, family, strictCountry)
                     || !competitionsInCountry(e, country, competition, competitionCountry)) {
@@ -454,7 +542,7 @@ public final class EraProfile {
         return new Event(e.id(), e.kind(), e.authority(), e.announced().plusDays(shift), effective, e.countries(),
                 e.competitions(), e.effects(), e.messageKey(), e.requires(), e.messageArgs(), e.priority(),
                 e.mandatory(), e.newsOnly(), e.confidence(), e.sources(), e.activation(), e.earliest(), e.pressure(),
-                e.coded(), e.affordability(), e.power());
+                e.coded(), e.affordability(), e.power(), e.clubOps(), e.silent());
     }
 
     /** Events announced after {@code after} (exclusive) and up to {@code upTo} (inclusive), in announcement order. */

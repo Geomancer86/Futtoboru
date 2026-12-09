@@ -139,7 +139,7 @@ class ThirdDivisionFoundingTests extends BaseTest {
         g.setGameDate(LocalDateTime.of(1920, 5, 20, 0, 0));
         assertTrue(LeagueFoundingDay.holdsNextSeason(g, db, second, g.getGameDate()),
                 "the Second's 1920-21 waits: a founder (Grimsby) is listed in it");
-        assertFalse(LeagueFoundingDay.holdsNextSeason(g, db, Leagues.topOf(g, Leagues.ENGLAND_FL), g.getGameDate()));
+        assertFalse(LeagueFoundingDay.holdsNextSeason(g, db, Leagues.topOf(g, "england-fl"), g.getGameDate()));
         assertTrue(LeagueFoundingDay.daily(ctx, LocalDateTime.of(1920, 5, 31, 0, 0)).isEmpty(), "not before its day");
 
         Leagues.leave(second, grimsby); // Grimsby voted out of the Second at the 1920 meeting, as in history

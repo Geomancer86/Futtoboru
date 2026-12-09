@@ -20,7 +20,7 @@ import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.system.Log;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.localization.GameFormat;
-import com.rndmodgames.localization.LanguageModLoader;
+import com.rndmodgames.localization.LanguageModLoader;
 import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
 /**
@@ -49,7 +49,7 @@ public final class AllianceFines {
             return false;
         }
         League league = Leagues.ofMatchCompetition(game, m.getCompetitionId());
-        return league != null && !Leagues.isTopOf(game, league, Leagues.ENGLAND_FL);
+        return league != null && !Leagues.isTopOf(game, league, Leagues.legacyPyramid());
     }
 
     /** @return the club's own Alliance fixture on {@code day} (it is one of its two clubs), or null */

@@ -119,18 +119,26 @@ class SeededGameTests extends BaseTest {
         return results;
     }
 
-    @Test
-    void sameSeedPlaysTheSameMatchesInAnyOrder() {
+    /**
+     * FIX-SEED29: each run starts from the same freshly seeded database. A played match leaves real state on its clubs
+     * (the AI's standing sheet, TAC-11's passing game in force, spirits), so a second run on the same Club objects
+     * would play other clubs, not the same matches in another order.
+     */
+    private static List<String> playFresh(long gameSeed, boolean reversed) {
         DatabaseLoader.load(GameData.loadDefault(), RandomSource.seeded(7));
         List<Club> clubs = clubsWithPlayers();
         assertTrue(clubs.size() >= 4);
+        return playMatches(new Futtoboru(gameSeed), clubs, reversed);
+    }
 
-        List<String> a = playMatches(new Futtoboru(2024L), clubs, false);
-        List<String> b = playMatches(new Futtoboru(2024L), clubs, true);
+    @Test
+    void sameSeedPlaysTheSameMatchesInAnyOrder() {
+        List<String> a = playFresh(2024L, false);
+        List<String> b = playFresh(2024L, true);
         assertEquals(a, b, "a result depends on the seed and the match, not on the order of play");
 
         // another seed: some of the six results (goals, gates, scorers) differ
-        List<String> c = playMatches(new Futtoboru(2025L), clubs, false);
+        List<String> c = playFresh(2025L, false);
         assertNotEquals(a, c);
     }
 

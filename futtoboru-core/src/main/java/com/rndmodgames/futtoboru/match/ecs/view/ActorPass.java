@@ -1,10 +1,13 @@
 package com.rndmodgames.futtoboru.match.ecs.view;
 
 import com.badlogic.ashley.core.ComponentMapper;
+import com.badlogic.ashley.core.Entity;
 import com.badlogic.ashley.core.EntitySystem;
+import com.badlogic.ashley.utils.ImmutableArray;
 import com.badlogic.gdx.graphics.g2d.Batch;
 import com.badlogic.gdx.graphics.g2d.TextureRegion;
 import com.rndmodgames.futtoboru.match.ecs.DrawPass;
+import com.rndmodgames.futtoboru.match.ecs.Families;
 import com.rndmodgames.futtoboru.match.ecs.FrameContext;
 import com.rndmodgames.futtoboru.match.ecs.IdentityComponent;
 import com.rndmodgames.futtoboru.match.ecs.SpawnRole;
@@ -16,6 +19,7 @@ import com.rndmodgames.futtoboru.match.ecs.action.PossessionComponent;
 import com.rndmodgames.futtoboru.match.ecs.ball.BallComponent;
 import com.rndmodgames.futtoboru.ui.shell.AccessOptions;
 import com.rndmodgames.futtoboru.match.ecs.body.AthleteComponent;
+import com.rndmodgames.futtoboru.match.ecs.body.BenchComponent;
 import com.rndmodgames.futtoboru.match.ecs.body.BodyComponent;
 import com.rndmodgames.futtoboru.match.ecs.body.ContactSystem;
 import com.rndmodgames.futtoboru.match.ecs.body.InjuryComponent;
@@ -52,6 +56,10 @@ public final class ActorPass extends EntitySystem implements DrawPass {
     public static final int FLAG = 3;
     /** ANIM-02: a trainer ({@code ref} = team, 0 home, 1 away). */
     public static final int TRAINER = 4;
+    /** VIEW-SUBS: a man on or beside a bench: a walker off or on at a substitution, or a man sitting on the bench. */
+    public static final int SUB = 5;
+    /** VIEW-SUBS: a side's bench: {@code ref} = team * 2 + part (0 the board behind the men, 1 the rail in front). */
+    public static final int BENCH = 6;
 
     /** Placeholder kits: shirt, knickers, socks per role (home, away, official). */
     private static final int[][] KITS = { { ArtMath.RED, ArtMath.WHITE, ArtMath.NAVY },
@@ -128,6 +136,8 @@ public final class ActorPass extends EntitySystem implements DrawPass {
                 case BALL -> ball(batch, art, interpolation.get(refs[e]));
                 case POST -> post(batch, art.white(), refs[e]);
                 case TRAINER -> trainer(batch, art, refs[e]);
+                case SUB -> subMan(batch, art, e);
+                case BENCH -> benchPart(batch, art, refs[e]);
                 default -> flag(batch, art.white(), refs[e], frame.viewSeconds());
             }
         }
@@ -184,6 +194,10 @@ public final class ActorPass extends EntitySystem implements DrawPass {
         }
         for (int e = 0; e < count; e++) {
             hasFrame[e] = false;
+            if (kinds[e] == SUB) {
+                prepareSub(e, art, cam);
+                continue;
+            }
             if (kinds[e] != ACTOR) {
                 continue;
             }
@@ -219,11 +233,21 @@ public final class ActorPass extends EntitySystem implements DrawPass {
         feedRunUp();
         interpolation.placeHelped();
         interpolation.placeRunUp();
+        boolean live = interpolation.replay() == null;
+        feedSubs(live);
         for (int i = 0; i < interpolation.size(); i++) {
             ViewTransform t = interpolation.get(i);
             IdentityComponent id = ids.get(t.entity);
             if (id == null || id.role == SpawnRole.CROWD_SECTION) {
                 continue;
+            }
+            BodyComponent man = live ? bodies.get(t.entity) : null;
+            if (man != null && (id.role == SpawnRole.HOME_PLAYER || id.role == SpawnRole.AWAY_PLAYER)) {
+                // VIEW-SUBS: where he stands now; a substitute still walking on is drawn by his own entry, not here
+                view.subs().note(man.team.ordinal(), man.slot, t.x, t.y);
+                if (view.subs().hides(man.team.ordinal(), man.slot, view.viewSeconds())) {
+                    continue;
+                }
             }
             if (id.role == SpawnRole.BALL && ballView == null) {
                 ballView = t;
@@ -252,7 +276,52 @@ public final class ActorPass extends EntitySystem implements DrawPass {
         for (int team = 0; team < 2; team++) {
             entry(TRAINER, team, 0, -trainerY(team), 300_000 + team);
         }
+        subEntries(live);
         sort.sort();
+    }
+
+    // ---- substitutes (VIEW-SUBS) -------------------------------------------------------------------------------------
+
+    private ImmutableArray<Entity> benchMen;
+    private java.util.List<SubstitutionLife.Figure> subFigures = java.util.List.of();
+
+    /** The sides' benches this frame (from the {@link BenchComponent} entities), and any substitution newly logged. */
+    private void feedSubs(boolean live) {
+        SubstitutionLife subs = view.subs();
+        subs.setPitch(view.pitch().halfLength(), view.pitch().halfWidth());
+        if (benchMen == null && getEngine() != null) {
+            benchMen = getEngine().getEntitiesFor(Families.all(BenchComponent.class, IdentityComponent.class));
+        }
+        subs.clearBench();
+        if (benchMen != null) {
+            for (int i = 0; i < benchMen.size(); i++) {
+                BenchComponent b = benchMen.get(i).getComponent(BenchComponent.class);
+                subs.addBench(b.team.ordinal(), b.benchIndex, benchMen.get(i).getComponent(IdentityComponent.class).index,
+                        b.active);
+            }
+        }
+        if (live) { // a replay shows the men as they were: no walks on the live clock
+            subs.read(view.tick(), view.viewSeconds(), view.names());
+        }
+    }
+
+    /** Sort entries for the benches and the men on them; none before the era allows substitutes. */
+    private void subEntries(boolean live) {
+        SubstitutionLife subs = view.subs();
+        subFigures = live ? subs.figures(view.viewSeconds()) : java.util.List.of();
+        if (!live || !subs.hasBench()) {
+            return;
+        }
+        double hw = view.pitch().halfWidth();
+        for (int team = 0; team < 2; team++) {
+            if (subs.places(team) > 0) {
+                entry(BENCH, team * 2, 0, hw + SubstitutionLife.BOARD_M, 400_000 + team * 2);
+                entry(BENCH, team * 2 + 1, 0, hw + SubstitutionLife.RAIL_M, 400_001 + team * 2);
+            }
+        }
+        for (int k = 0; k < subFigures.size(); k++) {
+            entry(SUB, k, 0, -subFigures.get(k).y, 410_000 + k);
+        }
     }
 
     /** VIEW-NOKEEPER: each side's keeper (original slot, -1 none) this frame, from the sides' tactics. */
@@ -572,6 +641,86 @@ public final class ActorPass extends EntitySystem implements DrawPass {
 
     // ---- drawing --------------------------------------------------------------------------------------------------
 
+    /** VIEW-SUBS: chooses the frame of a man on or beside a bench (the pose of a walker or of a man sitting still). */
+    private void prepareSub(int e, ViewArt art, ViewCamera cam) {
+        SubstitutionLife.Figure f = subFigures.get(refs[e]);
+        ActorSprites.Pose p = pose.clear();
+        p.key = f.key;
+        p.role = f.team == 0 ? SpawnRole.HOME_PLAYER : SpawnRole.AWAY_PLAYER;
+        p.index = f.sitter ? 11 + f.place : f.slot;
+        p.x = f.x;
+        p.y = f.y;
+        p.pixelsPerMetre = cam.scale(f.y);
+        p.magnification = cam.magnification();
+        p.viewPixelsPerMetre = cam.pixelsPerMetre();
+        p.windX = view.windX();
+        p.windY = view.windY();
+        p.vx = f.vx;
+        p.vy = f.vy;
+        boolean walks = f.vx != 0 || f.vy != 0;
+        p.facing = walks ? Math.atan2(f.vy, f.vx) : Math.PI / 2; // sitting men face the pitch
+        p.hasFacing = true;
+        p.facingLocked = !walks;
+        p.stopped = !walks;
+        p.keeper = 0;
+        ActorSprites.Frame chosen = art.sprites().actor(p);
+        if (chosen != null) {
+            if (frames[e] == null) {
+                frames[e] = new ActorSprites.Frame();
+            }
+            frames[e].copyFrom(chosen);
+            hasFrame[e] = true;
+        } else {
+            directions[e] = IndexActorSprites.direction(p);
+        }
+    }
+
+    /** VIEW-SUBS: draws a man on or beside a bench. */
+    private void subMan(Batch batch, ViewArt art, int e) {
+        SubstitutionLife.Figure f = subFigures.get(refs[e]);
+        ViewCamera cam = view.viewCamera();
+        double sx = cam.screenX(f.x, f.y);
+        double sy = cam.screenY(f.y, 0);
+        if (hasFrame[e]) {
+            drawFrame(batch, frames[e], sx, sy, cam.magnification());
+            return;
+        }
+        placeholder(batch, art.white(), f.team == 0 ? SpawnRole.HOME_PLAYER : SpawnRole.AWAY_PLAYER, false,
+                Math.round(sx), Math.round(sy), cam.scale(f.y), directions[e], (int) Math.floor((f.x + f.y) * 2.5));
+    }
+
+    private static final int BENCH_WOOD = 0x6B4E32;
+    private static final int BENCH_EDGE = 0x8A6A44;
+
+    /**
+     * VIEW-SUBS: a side's bench: the low board behind the men (part 0) and the plank front they sit behind (part 1),
+     * on the near touchline; in wood, the length of the places the side names.
+     */
+    private void benchPart(Batch batch, ViewArt art, int ref) {
+        int team = ref / 2;
+        SubstitutionLife subs = view.subs();
+        PitchGeometry pitch = view.pitch();
+        double len = SubstitutionLife.benchLength(subs.places(team));
+        double cx = SubstitutionLife.benchCentre(team, pitch.halfLength());
+        boolean front = ref % 2 == 1;
+        double y = -(pitch.halfWidth() + (front ? SubstitutionLife.RAIL_M : SubstitutionLife.BOARD_M));
+        ViewCamera cam = view.viewCamera();
+        TextureRegion white = art.white();
+        double x0 = cam.screenX(cx - len / 2, y);
+        double x1 = cam.screenX(cx + len / 2, y);
+        double zLow = front ? 0.0 : 0.35;
+        double zHigh = front ? 0.55 : 1.2;
+        float bx = Math.round(x0);
+        float by = Math.round(cam.screenY(y, zLow));
+        float bw = Math.max(1, Math.round(x1 - x0));
+        float bh = Math.max(1, Math.round(cam.screenY(y, zHigh) - by));
+        ViewColors.set(batch, BENCH_WOOD, 1f);
+        batch.draw(white, bx, by, bw, bh);
+        ViewColors.set(batch, BENCH_EDGE, 1f); // the lit top edge
+        batch.draw(white, bx, by + bh - 1, bw, 1);
+        ViewColors.white(batch);
+    }
+
     private void actor(Batch batch, ViewArt art, int e) {
         ViewTransform t = interpolation.get(refs[e]);
         int kit = kits[e];
@@ -585,6 +734,7 @@ public final class ActorPass extends EntitySystem implements DrawPass {
                 sy = cam.screenY(t.y, Math.max(0, t.z) + frames[e].lift); // ANIM-08: the hop; the shadow stays
             }
             drawFrame(batch, frames[e], sx, sy, cam.magnification());
+            eraMarks(batch, art, frames[e], id, kit, sx, sy, cam.magnification());
             return;
         }
         int direction = directions[e];
@@ -593,6 +743,66 @@ public final class ActorPass extends EntitySystem implements DrawPass {
         boolean keeper = body != null ? keeper(body) : kit == 0; // VIEW-NOKEEPER: no body (stand-ins): slot 0
         placeholder(batch, art.white(), id.role, keeper, Math.round(sx), Math.round(sy), scale, direction, step);
     }
+
+    /**
+     * VIEW-65: the era's marks on a player's shirt, drawn over the kit sheet: the collar cut ({@link EraLook.Kit}) and,
+     * where the era rule {@code kit.numbers} holds, the number on his back (slot + 1: the keeper 1; placeholder, D30,
+     * until the team sheet gives the real numbers). Players only; skipped when the figure is too small to hold them.
+     */
+    private void eraMarks(Batch batch, ViewArt art, ActorSprites.Frame f, IdentityComponent id, int slot, double sx,
+            double sy, int magnification) {
+        if (id.role != SpawnRole.HOME_PLAYER && id.role != SpawnRole.AWAY_PLAYER || f.sprite == null) {
+            return;
+        }
+        EraLook look = view.eraLook();
+        float k = f.texel / Math.max(1, magnification);
+        double bodyH = (f.sprite.height - f.sprite.footY) * (double) k;
+        if (bodyH < ERA_MARK_MIN_H) {
+            return;
+        }
+        int shirt = view.sideColour(id.role == SpawnRole.HOME_PLAYER ? 0 : 1);
+        boolean darkShirt = ArtMath.luma(shirt) < 120;
+        int ink = darkShirt ? ArtMath.WHITE : ArtMath.INK;
+        TextureRegion white = art.white();
+        float cx = (float) Math.round(sx);
+        float neck = (float) Math.round(sy + bodyH * 0.80);
+        int dir = f.direction;
+        boolean back = dir >= 3 && dir <= 5;
+        // the collar: laced at the throat in cream, a turned-down collar in white, a V-neck trimmed in contrast
+        switch (look.kit()) {
+            case LACED -> {
+                if (!back) {
+                    ViewColors.set(batch, ArtMath.CREAM, 1f);
+                    batch.draw(white, cx, neck - 2, 1, 3);
+                }
+            }
+            case BUTTON_COLLAR -> {
+                ViewColors.set(batch, ArtMath.WHITE, 1f);
+                batch.draw(white, cx - 2, neck, 4, 1);
+            }
+            case VNECK -> {
+                ViewColors.set(batch, darkShirt ? ArtMath.WHITE : ArtMath.NAVY, 1f);
+                batch.draw(white, cx - 1, neck, 2, 1);
+                if (!back) {
+                    batch.draw(white, cx, neck - 1, 1, 1);
+                }
+            }
+            default -> {
+            }
+        }
+        if (look.shirtNumbers() && back) {
+            String n = Integer.toString(slot + 1);
+            int w = PixelFont.width(n);
+            if (w * 4 <= bodyH) { // the shirt is about a third of the figure wide: a two-digit number needs a big man
+                ViewColors.set(batch, ink, 1f);
+                PixelFont.draw(batch, white, n, cx - w / 2f, (float) Math.round(sy + bodyH * 0.52));
+            }
+        }
+        ViewColors.white(batch);
+    }
+
+    /** VIEW-65: figures shorter than this (art pixels) carry no collar or number. */
+    static final double ERA_MARK_MIN_H = 14;
 
     /** ANIM-03: the man a trainer helps off walks (the walk frames, slowly) instead of lying where the sim left him. */
     private static void helped(ActorSprites.Pose p, double vx, double vy) {
@@ -644,6 +854,9 @@ public final class ActorPass extends EntitySystem implements DrawPass {
             }
             if (view.intro() != null) {
                 view.intro().override(id.index, p);
+            }
+            if (view.shootout() != null) {
+                view.shootout().override(id.index, p); // ER66-09b
             }
             if (view.outro() != null) {
                 view.outro().override(id.index, p);
@@ -716,6 +929,9 @@ public final class ActorPass extends EntitySystem implements DrawPass {
                 view.intro().override(id.index, p);
             }
             view.celebration().override(id.index, p);
+            if (view.shootout() != null) {
+                view.shootout().override(id.index, p); // ER66-09b
+            }
             if (view.outro() != null) {
                 view.outro().override(id.index, p);
             }
@@ -739,6 +955,9 @@ public final class ActorPass extends EntitySystem implements DrawPass {
             }
             if (view.intro() != null) {
                 view.intro().override(id.index, p);
+            }
+            if (view.shootout() != null) {
+                view.shootout().override(id.index, p); // ER66-09b
             }
             if (view.outro() != null) {
                 view.outro().override(id.index, p);
@@ -835,7 +1054,10 @@ public final class ActorPass extends EntitySystem implements DrawPass {
     private void ball(Batch batch, ViewArt art, ViewTransform t) {
         ViewCamera cam = view.viewCamera();
         ActorSprites.Pose p = pose(t, ids.get(t.entity), 0, cam.scale(t.y));
-        ActorSprites.Frame sprite = art.sprites().ball(p);
+        boolean white = view.eraLook().whiteBall(); // VIEW-65: the era rule allows a white ball
+        // FIX-VIEW-BALL-LINES: the white ball draws its repainted sheet too (it fell to the code-drawn piece, a square
+        // at small sizes); the code-drawn piece is the last resort when no sheet is loaded
+        ActorSprites.Frame sprite = white ? art.sprites().whiteBall(p) : art.sprites().ball(p);
         boolean large = AccessOptions.largeBall();
         boolean aids = view.quality().on(ShadowPass.BALL_AIDS_MODULE);
         double squash = aids ? view.ballAids().squash() : 0;
@@ -849,7 +1071,7 @@ public final class ActorPass extends EntitySystem implements DrawPass {
             drawFrame(batch, sprite, sx, sy, p.magnification);
             return;
         }
-        TextureRegion ball = art.ball(drawn);
+        TextureRegion ball = white ? art.whiteBall(drawn) : art.ball(drawn);
         int size = ball.getRegionWidth();
         float w = (float) (size * (1 + squash));
         float h = (float) (size * (1 - squash * 0.6));

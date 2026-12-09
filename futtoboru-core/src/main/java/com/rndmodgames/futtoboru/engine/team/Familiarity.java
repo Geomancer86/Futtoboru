@@ -339,6 +339,15 @@ public final class Familiarity {
                     bookPlan = com.rndmodgames.futtoboru.engine.tactics.CaptainsBooks.planOfSlot(club, sheet, c.arg());
                     instruction = TeamInstruction.NONE;
                 }
+                case STEP -> { // TAC66-14: a step ordered in play changes the tactic in force
+                    com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue cat =
+                            com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue.loadDefault();
+                    plan = com.rndmodgames.futtoboru.engine.tactics.TacticSteps.withSteps(plan, cat, List.of(c.arg()));
+                    if (bookPlan != null) {
+                        bookPlan = com.rndmodgames.futtoboru.engine.tactics.TacticSteps.withSteps(bookPlan, cat,
+                                List.of(c.arg()));
+                    }
+                }
                 default -> {
                 }
             }
@@ -466,7 +475,8 @@ public final class Familiarity {
     /** The compile context of {@code club}'s match kicking off at {@code kickOff}, the familiarity slot filled. */
     public static TacticContext context(SaveGame game, Club club, LocalDateTime kickOff) {
         return TacticContext.of(kickOff).withFamiliarity(hook(game, club))
-                .withAnachronism(com.rndmodgames.futtoboru.system.newgame.WorldOptions.anachronism(game));
+                .withAnachronism(com.rndmodgames.futtoboru.system.newgame.WorldOptions.anachronism(game))
+                .withCountryOf(club); // TAC65-04
     }
 
     /** @return the word for a familiarity 0..100 */

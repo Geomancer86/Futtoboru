@@ -53,7 +53,7 @@ class Rule91LeagueLawsTest {
         game.setAllClubs(new ArrayList<>(List.of(a, b, outside)));
         League league = new League();
         league.setId(10L);
-        league.setDataId(Leagues.FOOTBALL_LEAGUE);
+        league.setDataId("football-league");
         league.setLeagueClubs(new ArrayList<>(List.of(a, b)));
         Authority fa = new Authority();
         fa.setLeagues(new ArrayList<>(List.of(league)));

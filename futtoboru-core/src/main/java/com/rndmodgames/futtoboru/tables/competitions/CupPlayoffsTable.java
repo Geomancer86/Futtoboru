@@ -33,6 +33,9 @@ import com.rndmodgames.localization.LanguageModLoader;
  */
 public class CupPlayoffsTable extends VisTable {
 
+    /** POL-11: the actor name of a tie's aggregate line in its bracket card (tests) */
+    public static final String TIE_LINE_NAME = "bracketTieLine";
+
     private Futtoboru game;
     private SaveGame currentGame;
     private MainMenuManager menuManager;
@@ -124,6 +127,8 @@ public class CupPlayoffsTable extends VisTable {
             });
         }
 
+        TieRows ties = new TieRows(currentGame, allMatches, Futtoboru.randomOf(game)); // POL-11
+
         // Draw rounds as columns
         VisTable columnsTable = new VisTable();
         columnsTable.top().left();
@@ -142,7 +147,7 @@ public class CupPlayoffsTable extends VisTable {
 
             // Matches in this round
             for (Match match : roundMatches) {
-                roundColumn.add(createMatchBox(match)).width(UiTheme.size("col.club")).padBottom(UiTheme.space("xs")).row();
+                roundColumn.add(createMatchBox(match, ties)).width(UiTheme.size("col.club")).padBottom(UiTheme.space("xs")).row();
             }
 
             columnsTable.add(roundColumn).top().padRight(UiTheme.space("lg"));
@@ -153,7 +158,7 @@ public class CupPlayoffsTable extends VisTable {
     }
 
     /** a tie as a thin rimmed card: one line per club with its score, the winner in the winner colour */
-    private VisTable createMatchBox(Match match) {
+    private VisTable createMatchBox(Match match, TieRows ties) {
         VisTable box = new VisTable();
         box.setBackground(CompetitionUi.card());
         box.pad(UiTheme.space("xs"));
@@ -183,10 +188,17 @@ public class CupPlayoffsTable extends VisTable {
 
         boolean played = match.getIsPlayed() != null && match.getIsPlayed()
             && match.getHomeGoals() != null && match.getAwayGoals() != null;
-        Long winner = played ? CupDetailScreenTable.winnerId(match) : null;
+        Long winner = played ? ties.winner(match) : null; // POL-11: a two-legged tie marks its winner on the aggregate
         addSide(box, homeName, home, played ? String.valueOf(match.getHomeGoals()) : "", winner);
         box.add(CompetitionUi.hairline()).colspan(2).growX().height(CompetitionUi.HAIRLINE).padTop(UiTheme.space("xxs")).padBottom(UiTheme.space("xxs")).row();
         addSide(box, awayName, away, played ? String.valueOf(match.getAwayGoals()) : "", winner);
+        String tieLine = ties.line(match); // POL-11: the aggregate and how a level tie was settled
+        if (tieLine != null) {
+            VisLabel tieLabel = CompetitionUi.dim(tieLine);
+            tieLabel.setName(TIE_LINE_NAME);
+            tieLabel.setWrap(true);
+            box.add(tieLabel).colspan(2).growX().padTop(UiTheme.space("xxs")).row();
+        }
 
         return box;
     }

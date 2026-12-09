@@ -52,6 +52,9 @@ public class MatchHistoryScreenTable extends VisTable {
     // Selected match for viewing details
     private Match selectedMatch;
     
+    /** CONT-07: actor name of a continental tie's competition cell (badge and name), for layout tests */
+    public static final String CONTINENTAL_CELL_NAME = "history-continental";
+
     /** date, competition, opponent, ground, score, result, watch again */
     private static final int COLUMNS = 7;
     /** the ground filter's words: any, home, away (also the Ground column's words) */
@@ -184,7 +187,18 @@ public class MatchHistoryScreenTable extends VisTable {
             VisLabel comp = new WrapLabel(r.competition());
             comp.setColor(UiTheme.color("text.secondary"));
             comp.setEllipsis(true);
-            this.add(comp).width(UiTheme.size("col.wide")).left();
+            if (com.rndmodgames.futtoboru.engine.schedule.FixtureTags.isContinental(match)) {
+                // CONT-07: a continental tie carries its badge before the competition's name
+                VisTable cell = new VisTable();
+                cell.add(com.rndmodgames.futtoboru.ui.FixtureTagBadge.badge(
+                        com.rndmodgames.futtoboru.engine.schedule.FixtureTags.Tag.CONTINENTAL))
+                        .left().padRight(UiTheme.space("xs")).minWidth(UiTheme.space("none"));
+                cell.add(comp).left().growX().minWidth(UiTheme.space("none"));
+                cell.setName(CONTINENTAL_CELL_NAME);
+                this.add(cell).width(UiTheme.size("col.wide")).left();
+            } else {
+                this.add(comp).width(UiTheme.size("col.wide")).left();
+            }
 
             // Opponent, score and result open the match result and report (G-03)
             VisLabel opponent = matchLink(r.opponent(), match);

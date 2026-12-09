@@ -7,6 +7,8 @@ import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.CommitteeMember;
 import com.rndmodgames.futtoboru.data.Person;
 import com.rndmodgames.futtoboru.data.Player;
+import com.rndmodgames.futtoboru.data.Profession;
+import com.rndmodgames.futtoboru.engine.jobs.StaffPosts;
 import com.rndmodgames.futtoboru.data.StaffJudgement;
 import com.rndmodgames.futtoboru.data.TeamSheet;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
@@ -23,6 +25,8 @@ public final class Observers {
     public static final String TRAINER = "trainer";
     public static final String COMMITTEE = "committee";
     public static final String CAPTAIN = "captain";
+    /** GP-03a: the chief scout (a staff post; his watching narrows the club's view like any observer's) */
+    public static final String SCOUT = "scout";
 
     /** One observer: key, role, shown name, judgement. */
     public static final class Observer {
@@ -30,6 +34,8 @@ public final class Observers {
         private final String role;
         private final String name;
         private final StaffJudgement judgement;
+        /** RG-17: the club he judges for (set by {@link Observers#of}), null when none */
+        private Long clubId;
 
         public Observer(String key, String role, String name, StaffJudgement judgement) {
             this.key = key;
@@ -53,6 +59,16 @@ public final class Observers {
 
         public StaffJudgement judgement() {
             return judgement;
+        }
+
+        /** @return the club he judges for, or null */
+        public Long clubId() {
+            return clubId;
+        }
+
+        Observer forClub(Club club) {
+            this.clubId = club == null ? null : club.getId();
+            return this;
         }
 
         @Override
@@ -93,12 +109,19 @@ public final class Observers {
         if (trainer != null && trainer.getId() != null && trainer.getJudgement() != null) {
             out.add(new Observer(personKey(trainer), TRAINER, fullName(trainer), trainer.getJudgement()));
         }
+        Person scout = StaffPosts.holderOf(game, club, Profession.CHIEF_SCOUT);
+        if (scout != null && scout.getId() != null && scout.getJudgement() != null) {
+            out.add(new Observer(personKey(scout), SCOUT, fullName(scout), scout.getJudgement()));
+        }
         for (Observer o : committee(club)) {
             out.add(o);
         }
         Observer captain = captain(club, club.getTeamSheet(), root);
         if (captain != null) {
             out.add(captain);
+        }
+        for (Observer o : out) {
+            o.forClub(club);
         }
         return out;
     }
@@ -111,7 +134,7 @@ public final class Observers {
         }
         for (CommitteeMember m : club.getCommittee().getMembers()) {
             if (m != null && m.getJudgement() != null) {
-                out.add(new Observer(committeeKey(club, m), COMMITTEE, m.getFullName(), m.getJudgement()));
+                out.add(new Observer(committeeKey(club, m), COMMITTEE, m.getFullName(), m.getJudgement()).forClub(club));
             }
         }
         return out;
@@ -135,7 +158,7 @@ public final class Observers {
         StaffJudgement j = person.getJudgement() != null ? person.getJudgement()
                 : StaffRoles.judgementFor(StaffRoles.CAPTAIN, StaffRoles.networkOf(club),
                         root.fork("judge:captain:" + person.getId()));
-        return new Observer(personKey(person), CAPTAIN, fullName(person), j);
+        return new Observer(personKey(person), CAPTAIN, fullName(person), j).forClub(club);
     }
 
     private static String fullName(Person p) {

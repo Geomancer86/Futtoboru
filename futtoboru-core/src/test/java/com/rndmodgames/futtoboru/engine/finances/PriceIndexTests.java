@@ -69,7 +69,7 @@ class PriceIndexTests {
         assertTrue(pi.has("argentina"));
         assertTrue(pi.has("france"));
         assertEquals(83, pi.points("argentina").size(), "Argentina yearly 1888-1970");
-        assertEquals(d("2025-01-01"), pi.lastDay(PriceIndex.UK));
+        assertEquals(d("2025-01-01"), pi.lastDay("england"));
     }
 
     @Test
@@ -79,8 +79,8 @@ class PriceIndexTests {
                 new BigDecimal("98765.4321"), new BigDecimal("-250") };
         for (int year = 1870; year <= 2040; year++) {
             assertEquals(oldIndex(year), TodayValue.index(year), 0.0, "index " + year);
-            assertEquals(oldIndex(year), pi.level(PriceIndex.UK, year), 0.0, "loaded data " + year);
-            assertEquals(oldIndex(year), shipped.level(PriceIndex.UK, year), 0.0, "classpath file " + year);
+            assertEquals(oldIndex(year), pi.level("england", year), 0.0, "loaded data " + year);
+            assertEquals(oldIndex(year), shipped.level("england", year), 0.0, "classpath file " + year);
             assertEquals(oldMultiplier(year), TodayValue.multiplier(year), 0.0, "multiplier " + year);
             for (BigDecimal s : sums) {
                 BigDecimal old = s.multiply(BigDecimal.valueOf(oldMultiplier(year))).setScale(0, RoundingMode.HALF_UP);

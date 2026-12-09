@@ -131,6 +131,19 @@ public class MatchResultRecorder {
         if (isRecorded(match, homeClub) && isRecorded(match, awayClub)) {
             return; // already recorded
         }
+        // ENG-DARKSTOP: stopped for bad light before the competition lets the score stand: it does not count, the
+        // fixture is replayed (every club alike; the player's club gets the why letter)
+        if (DarkStops.replayDue(game, match)) {
+            // POL-DARKGATE: the stopped meeting's gate, read before the void clears the crowd; the home club chooses
+            com.rndmodgames.futtoboru.data.DarkGate gate =
+                    com.rndmodgames.futtoboru.engine.finances.DarkGates.snapshot(match, homeClub);
+            java.time.LocalDate stopDay = match.getMatchDateTime().toLocalDate();
+            DarkStops.voidAndReplay(game, match, homeClub, awayClub,
+                    messageManager != null ? messageManager::deliverMessage : null);
+            com.rndmodgames.futtoboru.engine.finances.DarkGates.open(game, match, homeClub, gate, stopDay,
+                    messageManager);
+            return;
+        }
 
         // PT-C02b: why it went so, for both sides, read from the frozen sheets before injuries and condition change
         com.rndmodgames.futtoboru.engine.report.MatchWhy.store(match, homeClub, awayClub);
@@ -141,7 +154,10 @@ public class MatchResultRecorder {
                 && match.getCompetitionEditionId() != null;
         com.rndmodgames.futtoboru.data.CompetitionEdition cupEdition = cup ? cupEdition(game, match) : null;
         Long championBefore = cupEdition != null ? cupEdition.getChampionsId() : null;
-        if (cup) {
+        if (cup && com.rndmodgames.futtoboru.engine.cup.CupGroupStage.isSectionMatch(match)) {
+            // SLC-65: a section match counts in its section's table; no winner to advance, never replayed
+            com.rndmodgames.futtoboru.engine.cup.CupGroupStage.record(game, cupOf(game, cupEdition), cupEdition, match);
+        } else if (cup) {
             Match next = new CupBracketManager(game, gameInstance).advanceWinner(match);
             Log.info(Log.ENGINE_CUP, "MatchResultRecorder",
                 "Cup match " + match.getBracketPath() + " recorded"
@@ -155,6 +171,8 @@ public class MatchResultRecorder {
         com.rndmodgames.futtoboru.engine.report.TacticLedger.afterMatch(game, match,
                 com.rndmodgames.futtoboru.engine.report.TacticLedger.weatherOf(Futtoboru.randomOf(gameInstance), match,
                         homeClub));
+        // GP-05a: results per shape and book, both clubs (data only)
+        com.rndmodgames.futtoboru.engine.report.ShapeRecords.afterMatch(game, match);
         // TAC-07: both sides' men learn each other (data only, no draw: results unchanged)
         com.rndmodgames.futtoboru.engine.team.Cohesion.afterMatch(game, match);
         // TAC-06: both clubs learn the tactics they played, by minutes in force (data only, no draw)
@@ -210,6 +228,9 @@ public class MatchResultRecorder {
             }
         }
 
+        // CONT-15: after an away leg abroad, the home paper's line about the player's club (once per match)
+        com.rndmodgames.futtoboru.engine.cup.ContinentalPress.afterMatch(game, match);
+
         // BUG-02: men of the player's sheet who could not play were replaced at kick-off: a letter names both men
         // (asked before this match's injuries change anyone's availability)
         if (messageManager != null && manager != null) {
@@ -226,6 +247,12 @@ public class MatchResultRecorder {
                     match, homeClub, awayClub);
         }
 
+        // GALA-01: what a gala's bonus brought at the gate stays on the match for the gate book
+        if (match.getGalaKind() != null) {
+            com.rndmodgames.futtoboru.engine.temporal.GalaArranger.afterMatch(
+                    com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getGameData(), match);
+        }
+
         // G-02: the men hurt in the match get their days out (every club), the player's club its injury letter
         com.rndmodgames.futtoboru.engine.injuries.InjuryManager.applyAfterMatch(game, match, messageManager,
                 Futtoboru.randomOf(gameInstance));
@@ -240,6 +267,10 @@ public class MatchResultRecorder {
         boolean awayTie = cup && match.getAwayGoals() > match.getHomeGoals();
         com.rndmodgames.futtoboru.engine.fans.FanMeter.applyAfterMatch(game, match, Futtoboru.randomOf(gameInstance),
                 homeTie, awayTie, homeClub.getId().equals(champion), awayClub.getId().equals(champion));
+        // SUCC-08: a derby won or lost moves the top-post man's standing with his club's fans (every club, D31)
+        com.rndmodgames.futtoboru.engine.career.ManagerStanding.afterMatch(game, match,
+                com.rndmodgames.futtoboru.engine.country.CountryContext.of(homeClub),
+                match.getMatchDateTime() != null ? match.getMatchDateTime().getYear() : 0);
         // G-09: the match costs every man on the sheets some condition
         com.rndmodgames.futtoboru.engine.training.Training.afterMatch(game, match,
                 com.rndmodgames.futtoboru.engine.training.TrainingRules.of(gameInstance.getSession().database()));
@@ -252,6 +283,20 @@ public class MatchResultRecorder {
         Log.info(Log.ENGINE_MATCH, "MatchResultRecorder",
             "Recorded " + homeClub.getName() + " " + match.getHomeGoals() + " - " + match.getAwayGoals()
             + " " + awayClub.getName());
+    }
+
+    /** SLC-65: the cup an edition belongs to, or null */
+    private static com.rndmodgames.futtoboru.data.Competition cupOf(SaveGame game,
+            com.rndmodgames.futtoboru.data.CompetitionEdition edition) {
+        if (edition == null || game.getAllCups() == null) {
+            return null;
+        }
+        for (com.rndmodgames.futtoboru.data.Competition c : game.getAllCups()) {
+            if (c != null && c.getEditions() != null && c.getEditions().contains(edition)) {
+                return c;
+            }
+        }
+        return null;
     }
 
     /** G-10: the cup edition a cup match belongs to (null when not found). */
@@ -270,6 +315,44 @@ public class MatchResultRecorder {
             }
         }
         return null;
+    }
+
+    /**
+     * FIX-LINDEBT3: a cup tie one club scratched ({@code engine.cup.CupScratch}): not played (no sheets, gate, fares,
+     * injuries or result letter), recorded as a walkover to {@code winner}, who goes into the next round. The score
+     * stays 0-0 on the record with {@link Match#getWalkoverClubId()} naming the club that went through.
+     *
+     * @return true when the walkover was recorded
+     */
+    public boolean recordWalkover(Match match, Club winner) {
+        SaveGame game = game();
+        if (game == null || match == null || winner == null || Boolean.TRUE.equals(match.getIsPlayed())) {
+            return false;
+        }
+        Club homeClub = game.getClubById(match.getHomeClubId());
+        Club awayClub = game.getClubById(match.getAwayClubId());
+        if (homeClub == null || awayClub == null
+                || (!winner.getId().equals(homeClub.getId()) && !winner.getId().equals(awayClub.getId()))) {
+            return false;
+        }
+        match.setWalkoverClubId(winner.getId());
+        match.setHomeGoals(0);
+        match.setAwayGoals(0);
+        match.setIsPlayed(Boolean.TRUE);
+        if (match.getCompetitionEditionId() != null) {
+            new CupBracketManager(game, gameInstance).advanceWinner(match);
+        }
+        moveToPlayed(match, homeClub);
+        moveToPlayed(match, awayClub);
+        for (Club other : game.getAllClubs()) {
+            if (other != null && other != homeClub && other != awayClub && other.getScheduledMatches() != null) {
+                other.getScheduledMatches().removeIf(m -> m == match
+                        || (m != null && m.getId() != null && m.getId().equals(match.getId())));
+            }
+        }
+        Log.info(Log.ENGINE_CUP, "MatchResultRecorder", "Walkover: " + homeClub.getName() + " v " + awayClub.getName()
+                + ", " + winner.getName() + " through");
+        return true;
     }
 
     private static boolean isRecorded(Match match, Club club) {

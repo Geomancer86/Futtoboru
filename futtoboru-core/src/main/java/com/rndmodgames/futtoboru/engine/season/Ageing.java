@@ -99,24 +99,104 @@ public final class Ageing {
         return age(g, season, day, p, null);
     }
 
-    /** Ages one man of the club (null: none); MGR-09b: its youth coach makes a young man grow more (same dice) */
+    /** RG-3b placeholder (D30): the most the distance to his ceiling multiplies a young man's yearly growth */
+    static final double MAX_CEILING_SCALE = 2.0;
+    /** RG-3b: steps of the search that pulls a year's rise back under the ceiling (no dice) */
+    private static final int CAP_STEPS = 24;
+
+    /**
+     * RG-3b (D75, REGENS.md §4): how much of the age curve's growth a man gets this year. The curve says how much a
+     * man of his age gains from here on ({@link Ceiling#headroom}); his ceiling says how much he has left to gain
+     * ({@code gap}). The ratio scales this year's growth: a man whose gap equals his age's headroom grows exactly on
+     * the curve, a high ceiling grows faster (up to {@link #MAX_CEILING_SCALE}), a low one slower, and a man at or
+     * past his ceiling not at all. Placeholder shape (D30).
+     *
+     * @param age his age at the rollover
+     * @param gap his ceiling less his present R (0-1 scale), may be negative
+     * @return the multiplier of the curve's growth, 0 to {@link #MAX_CEILING_SCALE}
+     */
+    public static double ceilingScale(int age, double gap) {
+        double head = Ceiling.headroom(age);
+        if (gap <= 0) {
+            return 0;
+        }
+        if (head <= 0) {
+            return 1;
+        }
+        return Math.min(MAX_CEILING_SCALE, gap / head);
+    }
+
+    /**
+     * Ages one man of the club (null: none). MGR-09b: its youth coach makes a young man grow more (same dice). RG-3b:
+     * while the curve still grows or holds, growth is scaled by the distance to his ceiling ({@link #ceilingScale})
+     * and the year never lifts his R past it (nor past where he already stands, if training put him above it); the
+     * decline from 30 is untouched. A man with no ceiling ages on the plain curve. The dice are the same either way.
+     */
     static boolean age(SaveGame g, int season, LocalDate day, Player p, Club club) {
         Random r = randomFor(g, season, p);
         int age = ContractTerms.age(p, day);
         double mean = yearlyChange(age);
+        Double ceiling = p.getCeiling();
+        boolean capped = ceiling != null && mean >= 0;
+        double before = capped ? Ceiling.currentR(p) : 0;
         if (mean > 0 && club != null) {
             mean *= com.rndmodgames.futtoboru.engine.jobs.StaffPosts.youthFactor(g, club, age);
         }
-        for (String name : ATTRIBUTES) {
-            Float v = TrainingDrift.get(p, name);
+        if (mean > 0 && capped) {
+            mean *= ceilingScale(age, ceiling - before);
+        }
+        float[] olds = new float[ATTRIBUTES.length];
+        double[] deltas = new double[ATTRIBUTES.length];
+        boolean[] has = new boolean[ATTRIBUTES.length];
+        for (int i = 0; i < ATTRIBUTES.length; i++) {
+            Float v = TrainingDrift.get(p, ATTRIBUTES[i]);
             if (v == null) {
                 continue;
             }
-            double delta = mean + (r.nextDouble() - 0.5) * 0.4;
-            TrainingDrift.set(p, name, (float) Math.max(MIN, Math.min(MAX, v + delta)));
+            has[i] = true;
+            olds[i] = v;
+            deltas[i] = mean + (r.nextDouble() - 0.5) * 0.4;
+            TrainingDrift.set(p, ATTRIBUTES[i], clampAttr(v + deltas[i]));
+        }
+        if (capped) {
+            holdUnder(p, Math.max(ceiling, before), olds, deltas, has);
         }
         ageSense(p, age);
         return r.nextDouble() < retireChance(age, ContractTerms.ability(p), longInjured(p));
+    }
+
+    /**
+     * RG-3b: if the year's moves lifted his R past {@code cap}, the moves are shrunk by one shared share (searched,
+     * no dice) until it is back under; a share of 0 is where he started, which is under the cap by construction.
+     */
+    private static void holdUnder(Player p, double cap, float[] olds, double[] deltas, boolean[] has) {
+        if (Ceiling.currentR(p) <= cap) {
+            return;
+        }
+        double lo = 0;
+        double hi = 1;
+        for (int step = 0; step < CAP_STEPS; step++) {
+            double mid = (lo + hi) / 2;
+            applyShare(p, mid, olds, deltas, has);
+            if (Ceiling.currentR(p) <= cap) {
+                lo = mid;
+            } else {
+                hi = mid;
+            }
+        }
+        applyShare(p, lo, olds, deltas, has);
+    }
+
+    private static void applyShare(Player p, double share, float[] olds, double[] deltas, boolean[] has) {
+        for (int i = 0; i < ATTRIBUTES.length; i++) {
+            if (has[i]) {
+                TrainingDrift.set(p, ATTRIBUTES[i], clampAttr(olds[i] + share * deltas[i]));
+            }
+        }
+    }
+
+    private static float clampAttr(double v) {
+        return (float) Math.max(MIN, Math.min(MAX, v));
     }
 
     /** FUT-03 IQ-05: appearances that teach one point of Football sense (placeholder, D30) */
@@ -185,6 +265,7 @@ public final class Ageing {
                 }
                 if (first && age(g, season, day, p, club)) {
                     retire(g, club, p, season);
+                    profile(g, p, club, season, day);
                     out.add(new Retirement(p, club, ContractTerms.age(p, day)));
                 }
             }
@@ -192,6 +273,7 @@ public final class Ageing {
         for (Player p : new ArrayList<>(g.getFreeAgents())) {
             if (p != null && p.getPerson() != null && done.add(p) && age(g, season, day, p)) {
                 retire(g, null, p, season);
+                profile(g, p, null, season, day);
                 out.add(new Retirement(p, null, ContractTerms.age(p, day)));
             }
         }
@@ -200,6 +282,7 @@ public final class Ageing {
             if (p != null && p.getPerson() != null && !p.getPerson().isRetired() && done.add(p) && age(g, season, day, p)) {
                 p.getPerson().setRetiredSeason(season);
                 it.remove();
+                profile(g, p, null, season, day);
                 out.add(new Retirement(p, null, ContractTerms.age(p, day)));
             }
         }
@@ -209,6 +292,13 @@ public final class Ageing {
     /** W-10: a player lost for good (a fatal accident): the same exit as retiring, marked in {@code season}. */
     public static void leaveForGood(SaveGame g, Club club, Player p, int season) {
         retire(g, club, p, season);
+        profile(g, p, club, season, g.getGameDate() != null ? g.getGameDate().toLocalDate() : null);
+    }
+
+    /** RG-4: a man who leaves the game for good leaves his profile to the regen pool (source B), every club alike */
+    private static void profile(SaveGame g, Player p, Club club, int season, LocalDate day) {
+        com.rndmodgames.futtoboru.engine.regen.RegenProfiles.capture(g, p, club, season, day,
+                com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getGameData());
     }
 
     /** He leaves his club, its books and the pools for good, marked retired in {@code season}. */

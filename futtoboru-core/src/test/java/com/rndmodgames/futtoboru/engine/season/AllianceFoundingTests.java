@@ -45,7 +45,7 @@ class AllianceFoundingTests extends BaseTest {
     /** 12 League clubs (0-11, data ids "fl-i"), the rest outside (data ids "nl-i"); club 3 voted out this spring. */
     private void build(long seed, int clubs, boolean votedOut) {
         world = new EngineTestWorld(new Futtoboru(seed), clubs);
-        world.league.setDataId(Leagues.FOOTBALL_LEAGUE);
+        world.league.setDataId("football-league");
         world.league.getLeagueClubs().removeAll(world.clubs.subList(12, clubs));
         for (int i = 0; i < clubs; i++) {
             world.club(i).setDataId((i < 12 ? "fl-" : "nl-") + i);

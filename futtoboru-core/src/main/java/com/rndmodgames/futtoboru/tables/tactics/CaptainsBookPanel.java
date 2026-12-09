@@ -273,9 +273,15 @@ public class CaptainsBookPanel extends VisTable {
             case STEP -> {
                 TacticCatalogue.Setting s = catalogue.setting(setting);
                 TacticCatalogue.Step st = catalogue.step(setting, step);
+                // TAC65-11: the book's words of the day (1965: "Midfield: Get forward")
+                boolean modern = com.rndmodgames.futtoboru.engine.tactics.TacticWords.modern(
+                        TacticContext.seasonOf(today), club == null || club.getCountry() == null ? null
+                                : club.getCountry().getDataId());
                 return LanguageModLoader.format(then.labelKey(),
-                        s != null ? LanguageModLoader.getValue(s.labelKey()) : setting,
-                        st != null ? LanguageModLoader.getValue(st.labelKey()) : step);
+                        s != null ? com.rndmodgames.futtoboru.engine.tactics.TacticWords.text(s.labelKey(), modern)
+                                : setting,
+                        st != null ? com.rndmodgames.futtoboru.engine.tactics.TacticWords.text(st.labelKey(), modern)
+                                : step);
             }
             case HURT_CALL -> {
                 return LanguageModLoader.format(then.labelKey(),

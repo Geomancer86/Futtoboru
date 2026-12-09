@@ -32,6 +32,30 @@ public final class ManagerDetailsData {
                 REPUTATION_CUTS);
     }
 
+    /** SUCC-08 (D46): the tier word of the crowd's regard for the man at his club ({@code fan_tier_0..5}) */
+    public static String fanStandingWord(int tier) {
+        return com.rndmodgames.localization.LanguageModLoader.getValue(
+                com.rndmodgames.futtoboru.history.HistoryFacts.tierKey(tier));
+    }
+
+    /** SUCC-08 (D46): the crowd's tier as whole stars everyone sees alike (0 = no opinion) */
+    public static com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.Rating fanStandingStars(int tier) {
+        return com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.whole(tier);
+    }
+
+    /**
+     * SUCC-08: the why line of his standing at a club: his honours, derbies and years there, or null when he has no
+     * record at that club.
+     */
+    public static String fanStandingWhy(Person p, Long clubId) {
+        com.rndmodgames.futtoboru.data.ManagerFans f = p == null ? null : p.managerFansAt(clubId);
+        if (f == null) {
+            return null;
+        }
+        return com.rndmodgames.localization.LanguageModLoader.format("fans_why_manager", f.getHonours(),
+                f.getDerbyWins(), f.getDerbyLosses(), f.getYears());
+    }
+
     /** @return a reputation as exact stars: the football world knows a name the same way */
     public static com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.Rating reputationStars(int reputation) {
         return com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.onScale(reputation, REPUTATION_CUTS);

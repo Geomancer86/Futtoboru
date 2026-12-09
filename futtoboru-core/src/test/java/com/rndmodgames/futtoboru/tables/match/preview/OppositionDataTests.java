@@ -141,6 +141,17 @@ class OppositionDataTests {
     }
 
     @Test
+    void theMenTheLinesNameAreOnTheCardForTheirLinks() { // POL-25
+        Card card = card(preston());
+        List<String> names = new ArrayList<>();
+        for (com.rndmodgames.futtoboru.data.Player p : card.named()) {
+            names.add(com.rndmodgames.futtoboru.engine.team.TeamSheets.nameOf(p));
+        }
+        assertEquals(List.of("John Goodall", "Man No3", "Nick Ross"), names,
+                "the scorer, the crowd's favourite and the man out, each once, in the order of the lines");
+    }
+
+    @Test
     void withoutJudgesNobodyIsSeen() {
         for (OppositionData.Man m : card(preston()).eleven()) {
             assertFalse(m.view().seen());

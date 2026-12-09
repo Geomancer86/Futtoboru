@@ -31,6 +31,33 @@ class AtmosphereEraTest {
     }
 
     @Test
+    void aCountryWithNoRowsReadsTheDefaultRegion() { // DC-06w (D80)
+        String r = row("a", "band", "1892", "null", "\"england\"", "null", "null");
+        AtmosphereEra t = AtmosphereEra.parse(List.of("{\"defaultRegion\":\"england\",\"rows\":[" + r + "]}"));
+        assertEquals("england", t.region("england"));
+        assertEquals("england", t.region("scotland"));
+        assertEquals("england", t.region(null));
+        assertEquals("scotland", table(r).region("scotland"), "no default: the country itself");
+        assertEquals("england", t.region("freedonia"), "a made-up country with no rows reads the default");
+        assertEquals("england", GameData.loadDefault().atmosphere().region("freedonia"), "the shipped table's default");
+    }
+
+    @Test
+    void theFallbackIsPerEffect() { // a country with a row of its own still gets the default's other effects
+        AtmosphereEra t = GameData.loadDefault().atmosphere();
+        LocalDate day = LocalDate.of(1965, 1, 2);
+        assertTrue(t.allow("pipe-haze", day, t.region("argentina"), NONE).allowed(), "pipe-haze from the default");
+        assertTrue(t.allow("goal-toss-paper", day, t.region("argentina"), NONE).allowed(), "its own row");
+        assertFalse(t.allow("goal-toss-paper", day, t.region("england"), NONE).allowed(), "never in England");
+        AtmosphereEra m = AtmosphereEra.parse(List.of("{\"defaultRegion\":\"england\",\"rows\":["
+                + row("a", "band", "1892", "null", "\"england\"", "null", "null") + ","
+                + row("b", "pipe-haze", "1892", "null", "\"england\"", "null", "null") + ","
+                + row("c", "pipe-haze", "1892", "null", "\"freedonia\"", "null", "null") + "]}"));
+        assertTrue(m.allow("band", day, "freedonia", NONE).allowed(), "no own band row: the default's");
+        assertTrue(m.allow("pipe-haze", day, "freedonia", NONE).allowed());
+    }
+
+    @Test
     void noRowMeansDeny() {
         AtmosphereEra t = table(row("pipe-haze", "pipe-haze", "\"1888-04-01\"", "null", "\"england\"", "null", "null"));
         assertFalse(t.allow("goal-toss-paper", LocalDate.of(1890, 1, 1), "england", NONE).allowed());

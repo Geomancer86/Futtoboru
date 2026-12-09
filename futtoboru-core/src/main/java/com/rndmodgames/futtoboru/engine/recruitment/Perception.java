@@ -50,13 +50,23 @@ public final class Perception {
     public static final double BIAS = 1.0;
     /** what a man known in the observer's network regions is worth before anyone has seen him */
     public static final float HEARD_MINUTES = 15f;
+    /** RG-17: what a club that followed him as a boy has seen of him (placeholder, D30) */
+    public static final float FOLLOWED_MINUTES = 180f;
     /** character is slower to read than legs; an outfield man is rarely seen in goal */
     static final double MENTAL_TAU = 2.0;
     static final double KEEPER_TAU_OUTFIELD = 10.0;
     static final double SIGMA_MAX = 20.0;
     public static final float MIN = StaffJudgement.MIN;
     public static final float MAX = StaffJudgement.MAX;
-    public static final String SCOTLAND = "scotland";
+
+    /**
+     * DC-05b (D80): a man of a country whose men another country's professional clubs poach ({@code poachedBy} in
+     * countries.json: the Scots), the men a "Scots" bias overrates.
+     */
+    public static boolean ofPoachedCountry(Person person) {
+        return person != null && person.getCountry() != null
+                && com.rndmodgames.futtoboru.engine.country.CountryFacts.isPoachSource(person.getCountry().getDataId());
+    }
 
     /** The four judging groups of {@link StaffJudgement}. */
     public enum Group {
@@ -492,8 +502,7 @@ public final class Perception {
         List<Observers.Observer> observers = Observers.of(game, mine, root);
         String region = candidate != null ? candidate.getRegion() : regionOfPlayer(game, p);
         Person person = p.getPerson();
-        boolean scot = person != null && person.getCountry() != null
-                && SCOTLAND.equals(person.getCountry().getDataId());
+        boolean scot = ofPoachedCountry(person);
         List<ObserverView> views = new ArrayList<>();
         for (Observers.Observer o : observers) {
             float minutes = minutes(game, o, p, candidate);
@@ -501,7 +510,7 @@ public final class Perception {
             boolean local = region != null && !network.isEmpty() && region.equals(network.get(0));
             Map<Attr, Range> ranges = new LinkedHashMap<>();
             for (Attr a : ATTRIBUTES) {
-                ranges.put(a, perceive(root, o, p, a, minutes, local, scot));
+                ranges.put(a, perceive(root, o, p, a, minutes + focusMinutes(game, o, p, a), local, scot));
             }
             views.add(new ObserverView(o, minutes, ranges));
         }
@@ -525,14 +534,32 @@ public final class Perception {
                 && o.judgement().getNetwork().contains(candidate.getRegion())) {
             m += HEARD_MINUTES;
         }
+        if (candidate != null && candidate.followedBy(o.clubId())) {
+            m += FOLLOWED_MINUTES; // RG-17: a club that followed him as a boy has seen him at school: a smaller sigma
+        }
         return m;
+    }
+
+    /** TS-01: the extra minutes a trial day's drills or game showed this observer of this one attribute */
+    public static float focusMinutes(SaveGame game, Observers.Observer o, Player p, Attr a) {
+        Knowledge k = game != null && p.getId() != null ? game.knowledgeOf(o.key(), p.getId(), false) : null;
+        return k != null ? k.focusMinutes(a.id()) : 0f;
+    }
+
+    /** TS-01: an observer watched a trial day; the attributes it shows get the minutes on top of the general exposure */
+    public static void watchFocus(SaveGame game, String observerKey, Player p, java.util.Collection<String> ids,
+            float minutes) {
+        if (game == null || observerKey == null || p == null || p.getId() == null || minutes <= 0) {
+            return;
+        }
+        game.knowledgeOf(observerKey, p.getId(), true).addFocus(ids, minutes);
     }
 
     public static String regionOfPlayer(SaveGame game, Player p) {
         if (p.getPerson() == null || p.getPerson().getCurrentClubId() == null) {
             return null;
         }
-        PoolRegion r = CandidatePools.regionOf(game.getClubById(p.getPerson().getCurrentClubId()));
+        PoolRegion r = CandidatePools.regionOf(game, game.getClubById(p.getPerson().getCurrentClubId()));
         return r != null ? r.dataId() : null;
     }
 

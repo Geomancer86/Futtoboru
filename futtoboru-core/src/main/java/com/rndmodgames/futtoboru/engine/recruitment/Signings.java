@@ -163,19 +163,19 @@ public final class Signings {
 
     /** 1.0 for a man of the club's region; more for one who must move (and a Scot coming south) */
     static double distance(SaveGame game, Club club, Player p, Wants w) {
-        PoolRegion own = CandidatePools.regionOf(club);
+        PoolRegion own = CandidatePools.regionOf(game, club);
         Candidate c = Perception.candidateOf(game, p);
         String region = c != null ? c.getRegion() : null;
         if (region == null && p.getPerson() != null && p.getPerson().getPreviousClubId() != null) {
             Club late = game.getClubById(p.getPerson().getPreviousClubId());
-            PoolRegion r = late != null ? CandidatePools.regionOf(late) : null;
+            PoolRegion r = late != null ? CandidatePools.regionOf(game, late) : null;
             region = r != null ? r.dataId() : null;
         }
         if (own != null && own.dataId().equals(region)) {
             return 1.0;
         }
         double d = 1.0 + MOVE * w.home();
-        if (Registrations.isScottish(game, p) && (own == null || !"scotland".equals(own.country()))) {
+        if (Registrations.isScottish(game, p) && (own == null || !com.rndmodgames.futtoboru.engine.country.CountryFacts.isPoachSource(own.country()))) {
             d += SCOT_SOUTH;
         }
         return d;
@@ -428,7 +428,8 @@ public final class Signings {
     static boolean gateRefuses(SaveGame game, Club club, Player p, LocalDate day) {
         Long held = Registrations.registeredElsewhere(game, p, club, CandidatePools.poolSeason(game, day));
         Club from = held != null ? game.getClubById(held) : null;
-        return from != null && !TransferGates.allowed(p, from, club, day);
+        return from != null && (!TransferGates.allowed(p, from, club, day)
+                || Pase.blocks(game, from, club, p, day)); // ARG-RULES: his club's pase, sold or released first
     }
 
     // ------------------------------------------------------------------------------------------------ why not (WHYNOT)
@@ -439,6 +440,7 @@ public final class Signings {
     public static final String WHY_TOO_YOUNG = "signing_why_too_young";
     public static final String WHY_WAITING = "signing_why_waiting";
     public static final String WHY_ELSEWHERE = "signing_why_elsewhere";
+    public static final String WHY_PASE = "signing_why_pase";
     public static final String WHY_NO_PROFESSIONALS = "signing_why_no_professionals";
 
     /**
@@ -462,7 +464,11 @@ public final class Signings {
         if (openOffer(game, club.getId(), man.getId()) != null) {
             return WHY_WAITING;
         }
-        if (Registrations.registeredElsewhere(game, man, club, CandidatePools.poolSeason(game, day)) != null) {
+        Long held = Registrations.registeredElsewhere(game, man, club, CandidatePools.poolSeason(game, day));
+        if (held != null && Pase.blocks(game, game.getClubById(held), club, man, day)) {
+            return WHY_PASE; // ARG-RULES: the club owns his pase
+        }
+        if (held != null) {
             return WHY_ELSEWHERE; // another club's registered man this season: an approach, not an offer form
         }
         return null;
@@ -514,6 +520,8 @@ public final class Signings {
             } else {
                 chance = dist <= 1.0 && ContractTerms.age(p, day) < 21 ? AMATEUR_TERMS_ACCEPTED : 0.05;
             }
+            // RG-17: the schoolmaster's letter adds to his picking the club that wrote (the boy turned candidate)
+            chance += com.rndmodgames.futtoboru.engine.regen.BoyPromotion.bonus(Perception.candidateOf(game, p), club);
             if (u < chance * talks) {
                 return new Answer(Offer.ACCEPTED, null, null);
             }
@@ -533,7 +541,8 @@ public final class Signings {
         double extras = o.getSummerPence() / 12.0 * ContractCalendar.SUMMER_WEEKS + jobYear + o.getSigningOnPence() / 12.0;
         double worth = o.getWeeklyPence() / 12.0 * ContractCalendar.SEASON_WEEKS + extras;
         double wanted = want * (double) ContractCalendar.SEASON_WEEKS;
-        double r = worth / wanted * talks;
+        double r = worth / wanted * talks
+                + com.rndmodgames.futtoboru.engine.regen.BoyPromotion.bonus(Perception.candidateOf(game, p), club); // RG-17
         if (r >= 1 - 0.1 * u) {
             // TRF-08: terms that suit him otherwise, but less on signing than he expects: he says so (no term before
             // the club's market names a signing-on limit: nothing changes)
@@ -576,6 +585,40 @@ public final class Signings {
             TurnProfessional.aiDaily(game, now, root); // AMATEUR-PRO (D31): AI clubs put paid terms to their amateurs
             BetterTerms.aiDaily(game, now, root); // AIP-03 (D31): AI clubs reward a deserving regular by the same raise
             OpenToOffers.aiDaily(game, now); // SQD-03 (D31): AI clubs list a surplus man; rivals approach through Poaching
+        }
+        keepEleven(game, now, root); // FIX-SCOTREG (D31): after the day's moves, no club is left under eleven men
+    }
+
+    /** FIX-SCOTREG: the player's club's letter when its committee engaged local men to keep eleven */
+    public static final String MSG_KEPT_ELEVEN = "KEPT_ELEVEN";
+
+    /**
+     * FIX-SCOTREG (D31): every club left under eleven registered men (or without a 2-3-5) by the day's moves engages
+     * local men up to eleven ({@link ContractManager#keepEleven}); the player's club is told by its committee, with
+     * the why line.
+     */
+    static void keepEleven(SaveGame game, LocalDateTime now, RandomSource root) {
+        LocalDate day = now.toLocalDate();
+        for (Club club : ContractManager.uniqueClubs(game)) {
+            int before = club.getPlayers() != null ? club.getPlayers().size() : 0;
+            List<Player> men = ContractManager.keepEleven(game, club, day, root);
+            if (!men.isEmpty()) {
+                com.rndmodgames.futtoboru.system.Log.info(com.rndmodgames.futtoboru.system.Log.ENGINE_GAME, "Signings",
+                        club.getName() + " had " + before + " men on " + day + ": " + men.size() + " local men engaged");
+            }
+            if (men.isEmpty() || !Shortlists.isHuman(game, club)) {
+                continue;
+            }
+            StringBuilder names = new StringBuilder();
+            for (Player p : men) {
+                names.append(names.length() > 0 ? ", " : "").append(CandidateSources.name(p.getPerson()));
+            }
+            Message m = post(game, club, now, MSG_KEPT_ELEVEN,
+                    LanguageModLoader.format("scotreg_kept_eleven_title", club.getName()),
+                    LanguageModLoader.format("scotreg_kept_eleven_body", club.getName(), Integer.toString(before),
+                            Integer.toString(men.size()), names.toString())
+                            + "\n\n" + LanguageModLoader.getValue("scotreg_kept_eleven_why"));
+            m.setActionScreen(GameScreenId.MAIN_SQUAD);
         }
     }
 
@@ -658,7 +701,7 @@ public final class Signings {
         PlayerProfessionAssigner.assignProfession(p, club, c.getContractType(),
                 root.fork("recruit:profession:" + club.getId() + ":" + p.getId()));
         if (p.getPosition() == null) {
-            PositionAssigner.fillMissing(club.getPlayers());
+            PositionAssigner.fillMissing(club.getPlayers(), com.rndmodgames.futtoboru.engine.team.ClubShape.of(game, club));
         }
         // ECO-11: the signing-on present is in the club's own money already
         Shortlists.pay(club, Shortlists.pounds(o.getSigningOnPence()), now,
@@ -743,7 +786,8 @@ public final class Signings {
             int target = Math.min(band.getSquadSize(), band.getMinimumSquad() + AI_OVER_MINIMUM);
             int size = club.getPlayers().size();
             boolean fill = size < target;
-            if (!fill && (size >= band.getSquadSize() + AI_IMPROVE_ROOM || !inCredit(club)
+            // FIX-START-HOLIDAY (D31): before the desk day an AI club only fills its squad; strengthening waits for it
+            if (!fill && (game.isCommitteeInCharge() || size >= band.getSquadSize() + AI_IMPROVE_ROOM || !inCredit(club)
                     || signedThisSeason(game, club, season) >= AI_SIGNINGS_A_SEASON)) {
                 continue;
             }
@@ -752,7 +796,14 @@ public final class Signings {
             }
             ClubJudges judges = ClubJudges.of(game, club, root); // SCT-03: its own judges' estimates, not the truth
             Map<Position.Line, Double> weakest = fill ? null : weakestRegulars(club, judges::ability);
-            List<Player> ranked = ranked(game, club, judges::ability, weakest, now);
+            // RG-10 (D31): the talk it has heard about a man, read through its own judges, lifts its interest in him
+            List<Player> ranked = ranked(game, club,
+                    com.rndmodgames.futtoboru.engine.regen.HypeEffects.withTalk(game, club, judges::ability, root),
+                    weakest, now);
+            // POS-c (D31): in a modern era a club short of a place of its shape (a centre back) looks for one first
+            ranked = com.rndmodgames.futtoboru.engine.positions.PlaceNeeds.gapFirst(ranked, club,
+                    com.rndmodgames.futtoboru.engine.positions.PlaceNeeds.shortPlace(club,
+                            com.rndmodgames.futtoboru.engine.team.ClubShape.of(game, club), day), day);
             if (ranked.isEmpty()) {
                 // AIP-02: nobody worth an offer: the trainer goes to see a man of the list, else an advert for one
                 if (inCredit(club) && (fill || !scout(game, club, judges, now, root))) {
@@ -886,8 +937,10 @@ public final class Signings {
             }
         }
         Map<Position.Line, Double> out = new EnumMap<>(Position.Line.class);
+        com.rndmodgames.futtoboru.data.TeamShape shape = com.rndmodgames.futtoboru.engine.team.ClubShape.of(club);
         for (Map.Entry<Position.Line, List<Double>> e : byLine.entrySet()) {
-            int slots = LINE_SLOTS.getOrDefault(e.getKey(), 1);
+            // POS-c: a modern shape's own lines (a 4-2-4: four backs, two halves); the old shapes keep the 2-3-5 count
+            int slots = shape.modern() ? Math.max(1, shape.count(e.getKey())) : LINE_SLOTS.getOrDefault(e.getKey(), 1);
             List<Double> v = e.getValue();
             if (v.size() >= slots) {
                 v.sort(Comparator.reverseOrder());
@@ -1121,10 +1174,19 @@ public final class Signings {
                 .intValue();
     }
 
+    /** POL-25: as {@link #post}, recording the man and the club the letter is about so the inbox links their names */
+    public static Message postAbout(SaveGame game, Club club, LocalDateTime now, String type, String title, String body,
+            Player man, Club other) {
+        Message m = post(game, club, now, type, title, body);
+        com.rndmodgames.futtoboru.engine.messages.Mentions.club(
+                com.rndmodgames.futtoboru.engine.messages.Mentions.player(m, man), other);
+        return m;
+    }
+
     /** an inbox letter (recruitment) for the player's club, opening the Shortlist */
     public static Message post(SaveGame game, Club club, LocalDateTime now, String type, String title, String body) {
         Message m = new Message();
-        m.setId(game.getIdAllocator().nextId());
+        m.setId(game.nextLetterId());
         m.setCategory(MessageCategory.RECRUITMENT);
         m.setMessageType(type);
         m.setPriority(MessagePriority.NORMAL);

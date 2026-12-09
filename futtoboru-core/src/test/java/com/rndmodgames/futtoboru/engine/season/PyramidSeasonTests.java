@@ -100,12 +100,12 @@ class PyramidSeasonTests {
 
     @Test
     void englandsDataHoldsTheThirdDivisionLink() {
-        PyramidSeason.Link l = PyramidSeason.autoLink(Leagues.ENGLAND_FL, 2, 3, 1921);
+        PyramidSeason.Link l = PyramidSeason.autoLink("england-fl", 2, 3, 1921);
         assertNotNull(l, "pyramids.json links level 2 and 3 from 1920-21");
         assertEquals(Integer.valueOf(1), l.up("auto").perGroup());
         assertEquals("latitude", l.down("assign").by());
-        assertNull(PyramidSeason.autoLink(Leagues.ENGLAND_FL, 2, 3, 1919), "no Third Division before 1920-21");
-        assertNotNull(PyramidSeason.autoLink(Leagues.ENGLAND_FL, 1, 2, 1898));
+        assertNull(PyramidSeason.autoLink("england-fl", 2, 3, 1919), "no Third Division before 1920-21");
+        assertNotNull(PyramidSeason.autoLink("england-fl", 1, 2, 1898));
     }
 
     @Test

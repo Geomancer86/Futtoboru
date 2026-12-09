@@ -66,8 +66,7 @@ public final class PlayerComparison {
             spirits = LanguageModLoader.getValue(SpiritsWords.key(Spirits.of(p)));
         }
         String age = who != null && who.getBirthDate() != null ? PersonDisplay.ageText(who, today) : null;
-        String place = LanguageModLoader.getValue(p.getPosition() != null ? p.getPosition().labelKey()
-                : "position_unknown");
+        String place = com.rndmodgames.futtoboru.engine.positions.PlaceWords.name(p); // POS-c
         return new Side(p, who != null ? CandidateSourcesText.name(who) : "", own, age, place, wage, contract,
                 condition, spirits, words, stars);
     }

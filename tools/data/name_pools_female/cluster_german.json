@@ -1,0 +1,33 @@
+{
+  "_comment": "SUCC-12 (D83 Q-1): placeholder stand-in (D30), one list for every decade 1850-1960, until a national list is found; no national source was read for these countries.",
+  "countries": [
+    "germany",
+    "austria",
+    "switzerland",
+    "czech-republic",
+    "slovakia",
+    "slovenia",
+    "hungary",
+    "poland"
+  ],
+  "source": "placeholder: German-language given names, no national list read",
+  "decades": {
+    "1900": [
+      "Maria",
+      "Anna",
+      "Elisabeth",
+      "Margarete",
+      "Katharina",
+      "Johanna",
+      "Emma",
+      "Frieda",
+      "Martha",
+      "Gertrud",
+      "Helene",
+      "Klara",
+      "Marie",
+      "Elise",
+      "Luise"
+    ]
+  }
+}

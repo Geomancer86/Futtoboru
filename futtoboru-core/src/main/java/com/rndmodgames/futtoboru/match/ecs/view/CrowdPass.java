@@ -213,6 +213,8 @@ public class CrowdPass extends EntitySystem implements DrawPass {
         double ballSx = near && !Double.isNaN(view.ballViewX()) ? cam.screenX(view.ballViewX(), view.ballViewY())
                 : Double.NaN;
         double line = cam.screenY(-cam.halfWidth(), 0);
+        CrowdLook look = CrowdLook.of(view.atmosphere(), view.atmosphereEra());
+        double goalAge = moment.secondsSince(now);
         if (near) {
             collectMen(cam);
         }
@@ -328,6 +330,9 @@ public class CrowdPass extends EntitySystem implements DrawPass {
                 if (near) {
                     ViewColors.white(batch);
                 }
+                if (!near) {
+                    props(batch, art.white(), look, i, frames[f], sx, sy, texel, mag, cheer, goalAge, now, pose.slump);
+                }
             }
         }
         if (batch != null) {
@@ -354,6 +359,7 @@ public class CrowdPass extends EntitySystem implements DrawPass {
         s.homeGoals = view.homeGoals();
         s.awayGoals = view.awayGoals();
         s.fullTime = view.fullTime();
+        s.darkStop = view.darkStop();
         s.sinceWhistle = view.sinceWhistle();
         s.cupClimax = view.cupClimax();
         s.bigGoal = bigGoal(s);
@@ -786,6 +792,93 @@ public class CrowdPass extends EntitySystem implements DrawPass {
         batch.draw(white, x - 2 * k, y, 4 * k, 7 * k);
         ViewColors.set(batch, silhouette ? NEAR_SILHOUETTE : ArtMath.SKIN, alpha);
         batch.draw(white, x - k, y + 7 * k, 2 * k, 2 * k);
+        ViewColors.white(batch);
+    }
+
+    /** VIEW-CROWD65: how long a goal's rattles are waved, view seconds (placeholder, D30). */
+    static final double RATTLE_S = 6;
+    /** VIEW-CROWD65: figures shorter than this (art pixels) carry no props. */
+    static final double PROP_MIN_H = 7;
+    /** Hair tones of a bare head (dark, brown, fair, grey). */
+    private static final int[] HAIR = { 0x2A2018, 0x4A3520, 0x7A5A30, 0x9A9A98 };
+    private static final int RATTLE_WOOD = 0x6B4A2A;
+    private static final int RATTLE_BLADE = 0xD8C9A0;
+
+    /**
+     * VIEW-CROWD65: the era's props on a far-bank figure, drawn over his sprite: a bare head for the share without a
+     * hat (the sheets bake in headwear), a scarf and a rosette in his side's colours, and a rattle waved for
+     * {@link #RATTLE_S} seconds after a goal by the scoring side's people. Who carries what is a hash of the crowd seed
+     * and the figure ({@link CrowdLook#pick}): steady every frame, no random source.
+     */
+    private void props(Batch batch, TextureRegion white, CrowdLook look, int i, ActorSprites.Sprite s, double sx,
+            double sy, float texel, int mag, double cheer, double goalAge, double now, boolean slumped) {
+        float k = texel / Math.max(1, mag);
+        float body = (s.height - s.footY) * k;
+        if (body < PROP_MIN_H) {
+            return;
+        }
+        long seed = view.crowdSeed();
+        float x = SpriteScale.snap(sx, mag);
+        float y = SpriteScale.snap(sy, mag);
+        float top = y + body;
+        boolean hatless = CrowdLook.pick(seed, i, CrowdLook.SALT_HAT) >= look.hatShare();
+        if (look.woman(seed, i, stands[i])) {
+            woman(batch, white, look, i, hatless, x, y, top, body, k);
+        } else if (hatless) {
+            ViewColors.set(batch, HAIR[looks[i] % HAIR.length], 1f);
+            batch.draw(white, x - 1.5f * k, top - 1.5f * k, 3 * k, 2 * k);
+        }
+        boolean scarf = CrowdLook.pick(seed, i, CrowdLook.SALT_SCARF) < look.scarfShare();
+        boolean rosette = CrowdLook.pick(seed, i, CrowdLook.SALT_ROSETTE) < look.rosetteShare();
+        if (scarf || rosette) {
+            double home = CrowdLayout.homeShareAt(xs[i], view.pitch().halfLength(), view.crowdNeutral());
+            int team = CrowdLook.pick(seed, i, CrowdLook.SALT_SIDE) < home ? 0 : 1;
+            int colour = view.sideColour(team);
+            if (scarf) {
+                ViewColors.set(batch, colour, 1f);
+                batch.draw(white, x - 1.5f * k, y + body * 0.62f, 3 * k, k);
+                batch.draw(white, x + 0.5f * k, y + body * 0.62f - 1.5f * k, k, 1.5f * k);
+            }
+            if (rosette) {
+                ViewColors.set(batch, colour, 1f);
+                batch.draw(white, x - 1.5f * k, y + body * 0.45f, 1.5f * k, 1.5f * k);
+                ViewColors.set(batch, ArtMath.WHITE, 1f);
+                batch.draw(white, x - 1.5f * k, y + body * 0.45f + k, 0.75f * k, 0.75f * k);
+            }
+        }
+        if (look.rattles() && cheer > 0 && !slumped && goalAge >= 0 && goalAge <= RATTLE_S
+                && CrowdLook.pick(seed, i, CrowdLook.SALT_RATTLE) < look.rattleShare() * (stands[i] == CrowdMoments.END ? 2 : 1)) {
+            boolean swing = ((int) Math.floor(now * 8 + phases[i] * 4)) % 2 == 0;
+            ViewColors.set(batch, RATTLE_WOOD, 1f);
+            batch.draw(white, x + 2 * k, top - k, k, 3 * k);
+            ViewColors.set(batch, RATTLE_BLADE, 1f);
+            batch.draw(white, x + (swing ? 1 : 2) * k, top + 2 * k, 3 * k, k);
+        }
+        ViewColors.white(batch);
+    }
+
+    /** VIEW-WOMEN: skirt and hat tones (dark wool, plum, bottle green, slate). */
+    private static final int[] SKIRTS = { 0x2E2A30, 0x4A2E3E, 0x2C4034, 0x3C4658 };
+    private static final int[] BONNETS = { 0x2A2018, 0x5A3A4A, 0x6A5A40, 0xC8BCA0 };
+
+    /**
+     * VIEW-WOMEN: a woman on the far bank, drawn over her sheet figure: a long skirt that flares to the ground (it
+     * shortens as the era's hats go), and a hat with a wide brim when the era still wears one, else bare hair.
+     */
+    private void woman(Batch batch, TextureRegion white, CrowdLook look, int i, boolean hatless, float x, float y,
+            float top, float body, float k) {
+        float len = (float) look.skirtLength() * body;
+        ViewColors.set(batch, SKIRTS[looks[i] % SKIRTS.length], 1f);
+        batch.draw(white, x - 2f * k, y, 4 * k, len * 0.5f);
+        batch.draw(white, x - 1.5f * k, y + len * 0.5f, 3 * k, len * 0.5f);
+        if (hatless) {
+            ViewColors.set(batch, HAIR[looks[i] % HAIR.length], 1f);
+            batch.draw(white, x - 1.5f * k, top - 1.5f * k, 3 * k, 2 * k);
+        } else {
+            ViewColors.set(batch, BONNETS[(looks[i] / 2) % BONNETS.length], 1f);
+            batch.draw(white, x - 2.5f * k, top - k, 5 * k, k);
+            batch.draw(white, x - 1.5f * k, top, 3 * k, k);
+        }
         ViewColors.white(batch);
     }
 

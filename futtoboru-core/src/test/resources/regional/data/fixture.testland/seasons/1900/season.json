@@ -1,0 +1,181 @@
+{
+ "id": "1900",
+ "name": "Testland 1900",
+ "description": "DC-01 fictional season: a career may start here.",
+ "start": "1900-01-01T04:00:00",
+ "sources": [
+  "fictional: DC-01 test data"
+ ],
+ "countries": [
+  "testland"
+ ],
+ "editions": [
+  {
+   "id": "testland-league-1900",
+   "competition": "testland-league",
+   "name": "1900 Testland League",
+   "participants": [
+    "testland-ashby",
+    "testland-barlow",
+    "testland-crook",
+    "testland-dixon"
+   ],
+   "sources": [
+    "fictional: DC-01 test data"
+   ],
+   "notes": "fictional"
+  },
+  {
+   "id": "testland-league-two-1900",
+   "competition": "testland-league-two",
+   "name": "1900 Testland League Two",
+   "participants": [
+    "testland-eccles",
+    "testland-fenton",
+    "testland-gill",
+    "testland-hulme"
+   ],
+   "sources": [
+    "fictional: DC-01 test data"
+   ],
+   "notes": "fictional"
+  },
+  {
+   "id": "testland-cup-1900",
+   "competition": "testland-cup",
+   "name": "1900 Testland Cup",
+   "participants": [
+    "testland-ashby",
+    "testland-barlow",
+    "testland-crook",
+    "testland-dixon",
+    "testland-eccles",
+    "testland-fenton",
+    "testland-gill",
+    "testland-hulme"
+   ],
+   "sources": [
+    "fictional: DC-01 test data"
+   ],
+   "notes": "fictional"
+  },
+  {
+   "id": "testland-north-league-1900",
+   "competition": "testland-north-league",
+   "name": "1900 Testland North League",
+   "participants": [
+    "testland-ivy",
+    "testland-jarrow",
+    "testland-kirk",
+    "testland-lowe"
+   ],
+   "sources": [
+    "fictional: ARG67-04 test data"
+   ],
+   "notes": "ARG67-04 fictional: full (every club has a squad)"
+  },
+  {
+   "id": "testland-south-league-1900",
+   "competition": "testland-south-league",
+   "name": "1900 Testland South League",
+   "participants": [
+    "testland-moss",
+    "testland-nash",
+    "testland-orme",
+    "testland-pike"
+   ],
+   "sources": [
+    "fictional: ARG67-04 test data"
+   ],
+   "notes": "ARG67-04 fictional: names only (no club has a squad)"
+  }
+ ],
+ "countryCalendars": [
+  {
+   "country": "testland",
+   "inverted": true,
+   "rollover": "01-01",
+   "league": {
+    "opens": {
+     "onOrAfter": "03-01",
+     "weekday": "saturday",
+     "confidence": "placeholder",
+     "source": "fictional: DC-01 test data",
+     "notes": "fictional"
+    },
+    "closes": {
+     "onOrBefore": "06-30",
+     "weekday": "saturday",
+     "confidence": "placeholder",
+     "source": "fictional: DC-01 test data",
+     "notes": "fictional"
+    },
+    "sources": [
+     "fictional: DC-01 test data"
+    ],
+    "notes": "fictional"
+   },
+   "cups": [
+    {
+     "competition": "testland-cup",
+     "opens": {
+      "onOrAfter": "01-06",
+      "weekday": "saturday",
+      "confidence": "placeholder",
+      "notes": "fictional"
+     },
+     "firstDraw": {
+      "onOrAfter": "01-08",
+      "weekday": "monday",
+      "confidence": "placeholder",
+      "notes": "fictional"
+     },
+     "laterDraws": "open-draw",
+     "drawDaysAfterRound": 2,
+     "final": {
+      "onOrBefore": "02-24",
+      "weekday": "saturday",
+      "confidence": "placeholder",
+      "notes": "fictional"
+     },
+     "properFrom": "01-13",
+     "daysBetweenRounds": 14,
+     "earlyRoundsOn": "wednesday",
+     "maxEarlyRounds": 0,
+     "sources": [
+      "fictional: DC-03a2 test data"
+     ],
+     "notes": "fictional: eight clubs, three rounds and a final before the league opens"
+    }
+   ],
+   "notes": "calendar-year season; the national cup is listed on the country's calendar"
+  },
+  {
+   "country": "testland",
+   "inverted": true,
+   "rollover": "01-01",
+   "league": {
+    "opens": {
+     "onOrAfter": "04-01",
+     "weekday": "saturday",
+     "confidence": "placeholder",
+     "source": "fictional: ARG67-04 test data",
+     "notes": "fictional"
+    },
+    "closes": {
+     "onOrBefore": "06-30",
+     "weekday": "saturday",
+     "confidence": "placeholder",
+     "source": "fictional: ARG67-04 test data",
+     "notes": "fictional"
+    },
+    "sources": [
+     "fictional: ARG67-04 test data"
+    ],
+    "notes": "fictional"
+   },
+   "notes": "ARG67-04 fictional: the North Federation's own calendar (April to June); the country's opens in March",
+   "body": "testland-north-fa"
+  }
+ ]
+}

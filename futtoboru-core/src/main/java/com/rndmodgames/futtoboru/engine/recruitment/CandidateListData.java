@@ -28,14 +28,31 @@ public final class CandidateListData {
      * @param trainerLevel 0 = not seen, else 1..5
      * @param committeeRank 0 amateur, 1 within the band, 2 over it
      * @param since the day he joined the list (epoch day), 0 when unknown
+     * @param placeId POS-c: the id of the place he would play for the club today (Places), null when unknown
      */
     public record Item<T>(T ref, String name, int age, Position position, int trainerLevel, double score,
-            int committeeRank, boolean tipped, String club, long since, boolean favoured) {
+            int committeeRank, boolean tipped, String club, long since, boolean favoured, String placeId) {
+
+        public Item(T ref, String name, int age, Position position, int trainerLevel, double score,
+                int committeeRank, boolean tipped, String club, long since, boolean favoured) {
+            this(ref, name, age, position, trainerLevel, score, committeeRank, tipped, club, since, favoured, null);
+        }
     }
 
-    /** @param line null = every line; favouredOnly keeps only the man the committee favours */
-    public record Filter(Position.Line line, boolean favouredOnly) {
+    /**
+     * @param line null = every line; favouredOnly keeps only the man the committee favours
+     * @param placeId POS-c: one modern place (its id: {@code cb}), null = no place filter
+     */
+    public record Filter(Position.Line line, boolean favouredOnly, Position place, String placeId) {
         public static final Filter NONE = new Filter(null, false);
+
+        public Filter(Position.Line line, boolean favouredOnly) {
+            this(line, favouredOnly, null, null);
+        }
+
+        public Filter(Position.Line line, boolean favouredOnly, Position place) {
+            this(line, favouredOnly, place, null);
+        }
     }
 
     /** The items that pass the filter, in the sort order; a null column keeps the order given. */
@@ -44,6 +61,14 @@ public final class CandidateListData {
         Filter f = filter != null ? filter : Filter.NONE;
         for (Item<T> i : items) {
             if (f.line() != null && (i.position() == null || i.position().getLine() != f.line())) {
+                continue;
+            }
+            // FIX-CB65: one place (centre-half...): a man placed there, or a back of the old sheets who plays it
+            if (f.place() != null && (i.position() == null || !i.position().fits(f.place()))) {
+                continue;
+            }
+            // POS-c: one place of the day's modern set (a centre back), as the club would play him
+            if (f.placeId() != null && !f.placeId().equals(i.placeId())) {
                 continue;
             }
             if (f.favouredOnly() && !i.favoured()) {

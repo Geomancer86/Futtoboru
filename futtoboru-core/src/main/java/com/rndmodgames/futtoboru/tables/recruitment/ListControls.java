@@ -31,15 +31,21 @@ public final class ListControls<C> {
 
     /** the line choices in the box, null = every line */
     private static final Position.Line[] LINES = { null, Position.Line.FORWARD, Position.Line.HALF,
-            Position.Line.BACK, Position.Line.GOAL };
+            Position.Line.BACK, Position.Line.GOAL, null };
     private static final String[] LINE_KEYS = { "candidates_filter_all", "candidates_filter_forward",
-            "candidates_filter_half", "candidates_filter_back", "candidates_filter_goal" };
+            "candidates_filter_half", "candidates_filter_back", "candidates_filter_goal",
+            "candidates_filter_centre_half" };
+    /** FIX-CB65: a choice that filters on one place instead of a line (the last box entry: the centre-halves) */
+    private static final Position[] PLACES = { null, null, null, null, null, Position.CENTRE_HALF };
 
     private final Predicate<C> naturalDescending;
     private final boolean favouredBox;
     private C column;
     private boolean descending;
     private Position.Line line;
+    private Position place;
+    /** POS-c: one place of a modern set, null = every place */
+    private String placeId;
     private boolean favouredOnly;
 
     /**
@@ -68,7 +74,7 @@ public final class ListControls<C> {
     }
 
     CandidateListData.Filter filter() {
-        return new CandidateListData.Filter(line, favouredOnly);
+        return new CandidateListData.Filter(line, favouredOnly, place, placeId);
     }
 
     /** @return the line filtered on, null = every line */
@@ -85,7 +91,7 @@ public final class ListControls<C> {
     }
 
     public boolean filtering() {
-        return line != null || favouredOnly;
+        return line != null || place != null || placeId != null || favouredOnly;
     }
 
     /** A column heading: a click sorts by it, a second click reverses. A null column is a plain heading. */
@@ -109,6 +115,48 @@ public final class ListControls<C> {
         return label;
     }
 
+    /**
+     * POS-c: the places a list filters on in {@code country} on {@code day}: the day's modern set (GK, RB, CB...) in a
+     * modern era, else none (the old line box holds).
+     */
+    public static java.util.List<com.rndmodgames.futtoboru.engine.positions.Place> placeChoices(
+            java.time.LocalDate day, String country) {
+        if (!com.rndmodgames.futtoboru.engine.positions.Places.modernAt(day, country)) {
+            return java.util.List.of();
+        }
+        return com.rndmodgames.futtoboru.engine.positions.Places.placesAt(day, country);
+    }
+
+    /**
+     * POS-c: the filter bar for a club's lists on {@code day}: in a modern era for {@code country} a place box (every
+     * place, then each place of the day's set), else the line box of {@link #filterBar(Runnable)}.
+     */
+    public VisTable filterBar(Runnable refresh, java.time.LocalDate day, String country) {
+        java.util.List<com.rndmodgames.futtoboru.engine.positions.Place> choices = placeChoices(day, country);
+        if (choices.isEmpty()) {
+            placeId = null;
+            return filterBar(refresh);
+        }
+        line = null;
+        place = null;
+        VisTable bar = bar();
+        java.util.List<String> names = new java.util.ArrayList<>();
+        names.add(LanguageModLoader.getValue("candidates_filter_all"));
+        int selected = 0;
+        for (int i = 0; i < choices.size(); i++) {
+            names.add(LanguageModLoader.getValue(choices.get(i).labelKey(day)));
+            if (choices.get(i).id().equals(placeId)) {
+                selected = i + 1;
+            }
+        }
+        choice(bar, "candidates_filter_place", names, selected,
+                i -> placeId = i == 0 ? null : choices.get(i - 1).id(), refresh);
+        if (favouredBox) {
+            check(bar, "candidates_filter_favoured", favouredOnly, on -> favouredOnly = on, refresh);
+        }
+        return bar;
+    }
+
     /** The filter bar: line box and, when asked for, the favoured check box. */
     public VisTable filterBar(Runnable refresh) {
         VisTable bar = bar();
@@ -116,11 +164,14 @@ public final class ListControls<C> {
         int selected = 0;
         for (int i = 0; i < LINES.length; i++) {
             names.add(LanguageModLoader.getValue(LINE_KEYS[i]));
-            if (LINES[i] == line) {
+            if (LINES[i] == line && PLACES[i] == place) {
                 selected = i;
             }
         }
-        choice(bar, "candidates_filter_line", names, selected, i -> line = LINES[i], refresh);
+        choice(bar, "candidates_filter_line", names, selected, i -> {
+            line = LINES[i];
+            place = PLACES[i];
+        }, refresh);
         if (favouredBox) {
             check(bar, "candidates_filter_favoured", favouredOnly, on -> favouredOnly = on, refresh);
         }

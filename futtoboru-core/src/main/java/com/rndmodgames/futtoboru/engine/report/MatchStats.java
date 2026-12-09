@@ -44,7 +44,9 @@ public final class MatchStats {
         CORNERS("stats_corners", 1872), FREE_KICKS("stats_free_kicks", 0),
         FOULS("stats_fouls", 0), FAIR_CHARGES("stats_fair_charges", 0), CHARGES("stats_charges", 0),
         TACKLES("stats_tackles", 0), OFFSIDES("stats_offsides", 0), SAVES("stats_saves", 0),
-        INJURIES("stats_injuries", 0);
+        INJURIES("stats_injuries", 0),
+        /** INST-PAR: the substitutes who came on (from the match's own record, whichever engine played it). */
+        SUBS("stats_subs", 0);
 
         /** @return true when the value is a percent */
         public boolean percent() {
@@ -111,16 +113,26 @@ public final class MatchStats {
     private static final Row[] T3_ROWS = { Row.POSSESSION, Row.GOALS, Row.SHOTS, Row.ON_TARGET, Row.CORNERS,
             Row.FREE_KICKS, Row.FOULS, Row.CHARGES, Row.OFFSIDES, Row.SAVES, Row.INJURIES, Row.PASSES,
             Row.PASSES_FOUND, Row.PASS_PERCENT, Row.FAIR_CHARGES, Row.TACKLES, Row.LONG_BALLS, Row.LONG_FOUND };
+    /**
+     * INST-PAR: the rows of {@code T4:}: those of {@code T3:} then the substitutes used. Both engines save this form
+     * (the instant result its own estimate of shots, corners and possession), so no screen reads which engine played.
+     * Never reorder.
+     */
+    private static final Row[] T4_ROWS = { Row.POSSESSION, Row.GOALS, Row.SHOTS, Row.ON_TARGET, Row.CORNERS,
+            Row.FREE_KICKS, Row.FOULS, Row.CHARGES, Row.OFFSIDES, Row.SAVES, Row.INJURIES, Row.PASSES,
+            Row.PASSES_FOUND, Row.PASS_PERCENT, Row.FAIR_CHARGES, Row.TACKLES, Row.LONG_BALLS, Row.LONG_FOUND,
+            Row.SUBS };
     private static final String T1 = "T1:";
     private static final String T2 = "T2:";
     private static final String T3 = "T3:";
+    private static final String T4 = "T4:";
 
-    /** The saved form: {@code "T3:"} and the home then away values of every row of {@code T3:}, comma separated. */
+    /** The saved form: {@code "T4:"} and the home then away values of every row of {@code T4:}, comma separated. */
     public String encode() {
-        StringBuilder sb = new StringBuilder(T3);
+        StringBuilder sb = new StringBuilder(T4);
         for (int side = 0; side < 2; side++) {
-            for (Row r : T3_ROWS) {
-                sb.append(sb.length() > T3.length() ? "," : "").append(values[side][r.ordinal()]);
+            for (Row r : T4_ROWS) {
+                sb.append(sb.length() > T4.length() ? "," : "").append(values[side][r.ordinal()]);
             }
         }
         return sb.toString();
@@ -134,7 +146,7 @@ public final class MatchStats {
         if (saved == null) {
             return null;
         }
-        Row[] order = saved.startsWith(T3) ? T3_ROWS
+        Row[] order = saved.startsWith(T4) ? T4_ROWS : saved.startsWith(T3) ? T3_ROWS
                 : saved.startsWith(T2) ? T2_ROWS : saved.startsWith(T1) ? T1_ROWS : null;
         if (order == null) {
             return null;
@@ -158,17 +170,56 @@ public final class MatchStats {
     public static MatchStats of(Match match) {
         MatchStats stored = match == null ? null : decode(match.getStats());
         if (stored != null) {
-            return stored;
+            return withSubs(stored, match);
         }
         MatchEventLog log = MatchEvents.of(match);
         if (log != null && log.size() > 0) {
-            return fromEvents(log, null);
+            return withSubs(fromEvents(log, null), match);
         }
         MatchStats s = instant(match == null || match.getHomeGoals() == null ? 0 : match.getHomeGoals(),
                 match == null || match.getAwayGoals() == null ? 0 : match.getAwayGoals());
         if (match != null) { // MD-01i: the instant result records its men hurt too
             s.set(Row.INJURIES, sizeOf(match.getHomeInjuries()), sizeOf(match.getAwayInjuries()));
         }
+        return withSubs(s, match);
+    }
+
+    /**
+     * INST-PAR: {@code s} with the substitutes used read from the match's own record (the substitutions both engines
+     * write), so the row never depends on the engine or on how old the saved form is. A match with none keeps the
+     * stored count (0 from either engine, unknown in an older form).
+     */
+    static MatchStats withSubs(MatchStats s, Match match) {
+        if (s == null || match == null || match.getSubstitutions() == null || match.getSubstitutions().isEmpty()) {
+            return s;
+        }
+        int home = 0;
+        int away = 0;
+        for (com.rndmodgames.futtoboru.data.Substitution sub : match.getSubstitutions()) {
+            if (sub.getClubId() != null && sub.getClubId().equals(match.getHomeClubId())) {
+                home++;
+            } else if (sub.getClubId() != null && sub.getClubId().equals(match.getAwayClubId())) {
+                away++;
+            }
+        }
+        s.set(Row.SUBS, home, away);
+        return s;
+    }
+
+    /**
+     * INST-PAR: the instant result's stats line, the same {@code T4:} fields the ECS engine saves: goals, shots, on
+     * target, corners, possession (home percent), men hurt and substitutes used, each {home, away}; the rows the
+     * instant result cannot tell (passes, fouls, ...) stay unknown.
+     */
+    public static MatchStats summary(int[] goals, int[] shots, int[] onTarget, int[] corners, int homePossession,
+            int[] injuries, int[] subs) {
+        MatchStats s = instant(goals[0], goals[1]);
+        s.set(Row.SHOTS, shots[0], shots[1]);
+        s.set(Row.ON_TARGET, onTarget[0], onTarget[1]);
+        s.set(Row.CORNERS, corners[0], corners[1]);
+        s.set(Row.POSSESSION, homePossession, 100 - homePossession);
+        s.set(Row.INJURIES, injuries[0], injuries[1]);
+        s.set(Row.SUBS, subs[0], subs[1]);
         return s;
     }
 
@@ -184,8 +235,8 @@ public final class MatchStats {
     public List<Row> unknownRows(int year) {
         List<Row> out = new ArrayList<>();
         for (Row r : rows(year)) {
-            if (foldedIntoPasses(r)) {
-                continue;
+            if (foldedIntoPasses(r) || r == Row.SUBS) {
+                continue; // INST-PAR: no substitute is no missing count
             }
             if (value(r, true) == UNKNOWN || value(r, false) == UNKNOWN) {
                 out.add(r);
@@ -202,6 +253,9 @@ public final class MatchStats {
 
     /** @return true when the row has a count of both sides to show */
     public boolean shown(Row r) {
+        if (r == Row.SUBS) { // INST-PAR: shown once a substitute came on (never a 0-0 line in 1888)
+            return value(r, true) >= 0 && value(r, false) >= 0 && value(r, true) + value(r, false) > 0;
+        }
         return !foldedIntoPasses(r) && value(r, true) != UNKNOWN && value(r, false) != UNKNOWN;
     }
 
@@ -221,6 +275,7 @@ public final class MatchStats {
     public static MatchStats fromEvents(MatchEventLog log, Tally tally) {
         int[] goals = new int[2], shots = new int[2], saves = new int[2], fouls = new int[2], charges = new int[2],
                 offsides = new int[2], injuries = new int[2], free = new int[2];
+        int[] subs = new int[2];
         int[] corners = new int[2], freeKicks = new int[2], passes = new int[2], found = new int[2],
                 fair = new int[2], tackles = new int[2], longBalls = new int[2], longFound = new int[2];
         boolean longKept = false; // PASS-WHY: a log written since the split marks its long balls
@@ -311,6 +366,11 @@ public final class MatchStats {
                         freeKicks[side]++;
                     }
                     break;
+                case SUBSTITUTION: // INST-PAR: the substitutes used
+                    if (side >= 0) {
+                        subs[side]++;
+                    }
+                    break;
                 case BALL_CONTROL:
                     counted = true;
                     if (side >= 0) {
@@ -336,6 +396,7 @@ public final class MatchStats {
         s.set(Row.CHARGES, charges[0], charges[1]);
         s.set(Row.OFFSIDES, offsides[0], offsides[1]);
         s.set(Row.INJURIES, injuries[0], injuries[1]);
+        s.set(Row.SUBS, subs[0], subs[1]);
         if (tally != null) {
             s.set(Row.FREE_KICKS, tally.freeKicks[0], tally.freeKicks[1]);
             s.set(Row.CORNERS, tally.corners[0], tally.corners[1]);

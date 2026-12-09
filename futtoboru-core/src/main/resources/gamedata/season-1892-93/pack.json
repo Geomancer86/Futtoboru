@@ -10,8 +10,8 @@
     "1892-93"
   ],
   "files": [
+    "aliases.json",
     "clubs.json",
-    "competitions.json",
     "grounds.json",
     "people.json",
     "seasons/1892-93/contracts.json",

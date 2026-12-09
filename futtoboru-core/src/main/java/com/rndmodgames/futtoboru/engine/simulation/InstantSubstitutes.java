@@ -106,12 +106,18 @@ public final class InstantSubstitutes {
 
     /** The fixture's scoped era read (its date and competition, ER65-01). */
     static Rule rule(MatchFixture fixture) {
-        return rule(fixture.kickOff() != null ? fixture.kickOff().toLocalDate() : null, fixture.competition());
+        return rule(fixture.kickOff() != null ? fixture.kickOff().toLocalDate() : null, fixture.competition(),
+                EraRules.countryOf(fixture.home())); // POL-01: a friendly reads the home club's era default
     }
 
     /** SUB-04: the rule of a day for a competition data id (null: a friendly), the scoped era read (ER65-01). */
     public static Rule rule(java.time.LocalDate date, String competition) {
-        com.rndmodgames.futtoboru.system.data.EraProfile.Resolved r = EraRules.at(date, null, competition);
+        return rule(date, competition, null);
+    }
+
+    /** POL-01: as {@link #rule(java.time.LocalDate, String)}; a friendly takes the era default of {@code homeCountry}. */
+    public static Rule rule(java.time.LocalDate date, String competition, String homeCountry) {
+        com.rndmodgames.futtoboru.system.data.EraProfile.Resolved r = EraRules.matchAt(date, competition, homeCountry);
         return new Rule(PostwarRules.substituteReason(r), PostwarRules.maxSubstitutes(r));
     }
 
@@ -544,6 +550,21 @@ public final class InstantSubstitutes {
     public static final int BEHIND_SPAN = 10;
     public static final int PROTECT_SPAN = 5;
 
+    /**
+     * TAC65-10 placeholder (D30, ERA_RULES 6.4 "a booked-in-the-notebook man after 60'"): the chance the referee took a
+     * man's name in a side's first half, read by the instant result under ANY only (on the side's
+     * {@code "booked:home"} / {@code "booked:away"} stream, forked only then).
+     */
+    public static final double BOOKED_CHANCE = 0.3;
+    /** TAC65-10 placeholder (D30): the booked man is taken off in {@code [BOOKED_FROM, BOOKED_FROM + BOOKED_SPAN)}. */
+    public static final int BOOKED_FROM = 60;
+    public static final int BOOKED_SPAN = 21;
+    /**
+     * TAC65-10 placeholder (D30): in the ECS match the referee takes a man's name at this many fouls given against him
+     * (read from the match's event log; no draw).
+     */
+    public static final int NAME_TAKEN_FOULS = 3;
+
     /** SUB-07 (6.4 ANY): what a side's trainer means to do with the substitute, from the score at the change of ends. */
     public enum Plan {
         /** behind: an extra forward for a back or half-back after 65' */
@@ -601,6 +622,18 @@ public final class InstantSubstitutes {
      */
     static List<Substitution> tactical(MatchFixture fixture, boolean home, List<Substitution> subs, int lead,
             Order order, RandomSource random) {
+        return tactical(fixture, home, subs, lead, order, random, HurtMen.HALF);
+    }
+
+    /** SUB-INSTANT-STOP: the stoppages of the second half the instant result may pause at (60' and 75'). */
+    public static final int[] STOPS = {60, 75};
+
+    /**
+     * SUB-INSTANT-STOP: as {@link #tactical(MatchFixture, boolean, List, int, Order, RandomSource)} with the order
+     * carried out at {@code minute} (45: the change of ends; 60 or 75: a stop the secretary asked for).
+     */
+    static List<Substitution> tactical(MatchFixture fixture, boolean home, List<Substitution> subs, int lead,
+            Order order, RandomSource random, int minute) {
         TeamSheet sheet = home ? fixture.homeSheet() : fixture.awaySheet();
         if (sheet == null || sheet.getBench().isEmpty()) {
             return subs;
@@ -610,14 +643,35 @@ public final class InstantSubstitutes {
             return subs;
         }
         String stream = "tactic-sub:" + (home ? "home" : "away");
+        // TAC65-10: under ANY, the man whose name was taken in the first half (the AI's change, not an order's)
+        RandomSource booked = order == null ? random.fork("booked:" + (home ? "home" : "away")) : null;
         return tactical(rule, sheet, home ? fixture.home() : fixture.away(),
                 home ? fixture.homeInjuries() : fixture.awayInjuries(), subs, lead, order, quota(fixture, home),
-                () -> random.fork(stream));
+                () -> random.fork(stream), booked, minute);
     }
 
     /** SUB-07: {@link #tactical(MatchFixture, boolean, List, int, Order, RandomSource)} for a rule, sheet and club. */
     public static List<Substitution> tactical(Rule rule, TeamSheet sheet, Club club, List<MatchInjury> injuries,
             List<Substitution> subs, int lead, Order order, Quota quota, Supplier<RandomSource> stream) {
+        return tactical(rule, sheet, club, injuries, subs, lead, order, quota, stream, null);
+    }
+
+    /**
+     * TAC65-10: as {@link #tactical(Rule, TeamSheet, Club, List, List, int, Order, Quota, Supplier)}; with no order,
+     * {@code booked} (null: none, the advice's reading) says whether the referee took a man's name in the first half
+     * ({@link #nameTaken}): that man comes off before the trainer's own plan, in
+     * {@code [BOOKED_FROM, BOOKED_FROM + BOOKED_SPAN)}, for a bench man of his line.
+     */
+    public static List<Substitution> tactical(Rule rule, TeamSheet sheet, Club club, List<MatchInjury> injuries,
+            List<Substitution> subs, int lead, Order order, Quota quota, Supplier<RandomSource> stream,
+            RandomSource booked) {
+        return tactical(rule, sheet, club, injuries, subs, lead, order, quota, stream, booked, HurtMen.HALF);
+    }
+
+    /** SUB-INSTANT-STOP: as above with an order's {@code minute} (the plan draws its own minute). */
+    public static List<Substitution> tactical(Rule rule, TeamSheet sheet, Club club, List<MatchInjury> injuries,
+            List<Substitution> subs, int lead, Order order, Quota quota, Supplier<RandomSource> stream,
+            RandomSource booked, int minute) {
         List<Substitution> made = subs != null ? subs : List.of();
         if (rule == null || rule.reason() != SubstituteReason.ANY || sheet == null || club == null
                 || made.size() >= rule.max() || (order != null && order.keep())) {
@@ -649,8 +703,15 @@ public final class InstantSubstitutes {
             }
         }
         List<MatchInjury> hurt = injuries != null ? injuries : List.of();
-        Substitution change = order != null ? ordered(sheet, squad, bench, off, made, order, held, q, club)
-                : planned(sheet, squad, bench, off, hurt, Plan.of(lead), held, q, club, stream);
+        Substitution change;
+        if (order != null) {
+            change = ordered(sheet, squad, bench, off, made, order, held, q, club, minute);
+        } else {
+            change = booked != null ? booked(sheet, squad, bench, off, made, hurt, held, q, club, booked) : null;
+            if (change == null) {
+                change = planned(sheet, squad, bench, off, hurt, Plan.of(lead), held, q, club, stream);
+            }
+        }
         if (change == null) {
             return made;
         }
@@ -666,21 +727,26 @@ public final class InstantSubstitutes {
      * He comes on at the change of ends.
      */
     private static Substitution ordered(TeamSheet sheet, Map<Long, Player> squad, List<Player> bench, List<Long> off,
-            List<Substitution> made, Order order, int held, Quota q, Club club) {
+            List<Substitution> made, Order order, int held, Quota q, Club club, int minute) {
         Player on = squad.get(order.onId());
         Player man = squad.get(order.offId());
-        if (on == null || man == null || !bench.contains(on) || !onFieldAtHalf(sheet, made, order.offId())
+        if (on == null || man == null || !bench.contains(on) || !onFieldAt(sheet, made, order.offId(), minute)
                 || off.contains(order.offId()) || !q.allows(on, man, held)) {
             return null;
         }
-        return new Substitution(club.getId(), HurtMen.HALF, man.getId(), on.getId(), Substitution.Reason.TACTICAL);
+        return new Substitution(club.getId(), minute, man.getId(), on.getId(), Substitution.Reason.TACTICAL);
     }
 
     /** SUB-07: true when the man (player id) is in the eleven at the change of ends ({@code made} by then applied). */
     private static boolean onFieldAtHalf(TeamSheet sheet, List<Substitution> made, Long playerId) {
+        return onFieldAt(sheet, made, playerId, HurtMen.HALF);
+    }
+
+    /** SUB-INSTANT-STOP: true when the man is in the eleven at {@code minute} (the substitutions up to it applied). */
+    private static boolean onFieldAt(TeamSheet sheet, List<Substitution> made, Long playerId, int minute) {
         TeamSheet now = sheet;
         for (Substitution s : made) {
-            if (s.getMinute() <= HurtMen.HALF) {
+            if (s.getMinute() <= minute) {
                 List<TeamSheet> after = sheetsAfter(now, List.of(s));
                 now = after.get(after.size() - 1);
             }
@@ -719,6 +785,45 @@ public final class InstantSubstitutes {
             return null;
         }
         int minute = from + stream.get().nextInt(span);
+        return new Substitution(club.getId(), minute, man.getId(), on.getId(), Substitution.Reason.TACTICAL);
+    }
+
+    /**
+     * TAC65-10 (6.4 ANY, placeholders D30): the player id of the outfield man on the field at the change of ends whose
+     * name the referee took in the first half, null when he took nobody's: one draw against {@link #BOOKED_CHANCE},
+     * then one among the fit outfield men of the sheet still on (not off, not hurt). Draws only on {@code rng}.
+     */
+    public static Long nameTaken(TeamSheet sheet, Map<Long, Player> squad, List<Long> off, List<Substitution> made,
+            List<MatchInjury> hurt, RandomSource rng) {
+        if (rng.nextDouble() >= BOOKED_CHANCE) {
+            return null;
+        }
+        List<Long> men = new ArrayList<>();
+        for (int s = 1; s < TeamShape.SLOTS; s++) {
+            Long id = sheet.getPlayerId(s);
+            Player p = id != null ? squad.get(id) : null;
+            if (p != null && !off.contains(id) && !isHurt(p, hurt) && onFieldAtHalf(sheet, made, id)) {
+                men.add(id);
+            }
+        }
+        return men.isEmpty() ? null : men.get(rng.nextInt(men.size()));
+    }
+
+    /** TAC65-10: the booked man's change ({@link #nameTaken}), a bench man of his line, else null. */
+    private static Substitution booked(TeamSheet sheet, Map<Long, Player> squad, List<Player> bench, List<Long> off,
+            List<Substitution> made, List<MatchInjury> hurt, int held, Quota q, Club club, RandomSource rng) {
+        Long id = nameTaken(sheet, squad, off, made, hurt, rng);
+        if (id == null) {
+            return null;
+        }
+        Player man = squad.get(id);
+        Position at = sheet.position(sheet.slotOf(id));
+        Position.Line line = at != null ? at.getLine() : Position.Line.HALF;
+        Player on = pickLine(allowed(bench, man, held, q), line);
+        if (on == null) {
+            return null;
+        }
+        int minute = BOOKED_FROM + rng.nextInt(BOOKED_SPAN);
         return new Substitution(club.getId(), minute, man.getId(), on.getId(), Substitution.Reason.TACTICAL);
     }
 
@@ -858,6 +963,65 @@ public final class InstantSubstitutes {
         int left = Math.max(0, Math.min(rule.max() - made.size(), bench.size()));
         Advice advice = left > 0 ? advice(rule, sheet, club, firstHalf, made, lead, quota) : Advice.NONE;
         return new TacticalAt(rule, left, List.copyOf(field), List.copyOf(bench), advice);
+    }
+
+    /**
+     * SUB-INSTANT-STOP: one side's tactical choice at a stop of the second half ({@code minute} 60 or 75): {@code
+     * made} are the side's substitutions (the hurt men's, the orders given at earlier stops, the trainer's plan);
+     * those before {@code minute} stand, the rest is the trainer's plan, which an order replaces. {@link
+     * TacticalAt#NONE} without a bench or before the rule; {@code left} counts the substitutes still allowed.
+     * The trainer's advice is not read.
+     */
+    public static TacticalAt tacticalAtStop(MatchFixture fixture, boolean home, List<Substitution> made, int minute) {
+        TeamSheet sheet = fixture == null ? null : home ? fixture.homeSheet() : fixture.awaySheet();
+        if (sheet == null || sheet.getBench().isEmpty()) {
+            return TacticalAt.NONE;
+        }
+        Rule rule = rule(fixture);
+        if (rule.reason() != SubstituteReason.ANY) {
+            return TacticalAt.NONE;
+        }
+        Club club = home ? fixture.home() : fixture.away();
+        List<Substitution> before = new ArrayList<>();
+        for (Substitution s : made != null ? made : List.<Substitution>of()) {
+            if (s.getMinute() < minute) {
+                before.add(s);
+            }
+        }
+        Map<Long, Player> squad = TeamSheets.squadById(club);
+        Set<Long> cameOn = new LinkedHashSet<>();
+        for (Substitution s : before) {
+            cameOn.add(s.getOnId());
+        }
+        List<Long> bench = new ArrayList<>();
+        for (Long id : sheet.getBench()) {
+            if (squad.get(id) != null && !sheet.isSelected(id) && !cameOn.contains(id)) {
+                bench.add(id);
+            }
+        }
+        List<Long> field = new ArrayList<>();
+        for (int s = 0; s < TeamShape.SLOTS; s++) {
+            Long id = sheet.getPlayerId(s);
+            if (id != null && squad.get(id) != null && onFieldAt(sheet, before, id, minute - 1)) {
+                field.add(id);
+            }
+        }
+        for (Substitution s : before) {
+            if (!field.contains(s.getOnId()) && !wentOff(before, s.getOnId())) {
+                field.add(s.getOnId());
+            }
+        }
+        int left = Math.max(0, Math.min(rule.max() - before.size(), bench.size()));
+        return new TacticalAt(rule, left, List.copyOf(field), List.copyOf(bench), Advice.NONE);
+    }
+
+    private static boolean wentOff(List<Substitution> made, Long id) {
+        for (Substitution s : made) {
+            if (id.equals(s.getOffId())) {
+                return true;
+            }
+        }
+        return false;
     }
 
     /** SUB-07: what the trainer would do (no draw); {@link Advice#NONE} when the rule is not ANY or nobody is left. */

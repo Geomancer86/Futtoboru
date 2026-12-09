@@ -117,7 +117,9 @@ public final class ScenePlaylist {
 
     private void reveal() {
         List<String> report = session.day().getReport();
-        if (index < report.size()) {
+        if (session.day().isGame()) {
+            shown.addAll(report); // FU-PRACTICEWATCH: one scene, the whole game's report
+        } else if (index < report.size()) {
             shown.add(report.get(index));
         }
     }

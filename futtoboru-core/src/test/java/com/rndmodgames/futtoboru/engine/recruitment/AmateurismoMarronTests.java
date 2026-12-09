@@ -226,6 +226,39 @@ class AmateurismoMarronTests extends BaseTest {
         assertEquals(Set.of(UnderTheTable.FINE, UnderTheTable.POINTS, UnderTheTable.BAN), verdicts);
     }
 
+    /**
+     * FIX-CAMBUSLANG (D31): an AI club's points verdict stays on record while the table it docked runs (to the end of
+     * its season); a fine of the same age is pruned after PRUNE_DAYS as before.
+     */
+    @Test
+    void aPointsVerdictStaysOnRecordToTheEndOfItsSeason() {
+        Club human = club(1, "scotland", 14, 10f);
+        Club cambuslang = club(2, "scotland", 14, 12f);
+        Club renton = club(3, "scotland", 14, 12f);
+        SaveGame g = game(human, cambuslang, renton);
+        LocalDateTime ruled = LocalDateTime.of(1890, 9, 6, 0, 0); // 1890-91
+        UnderTheTable points = new UnderTheTable(cambuslang.getId(), renton.getId(), 301L, UnderTheTable.LURE,
+                UnderTheTable.MONEY, 100, ruled.minusDays(20));
+        points.setStatus(UnderTheTable.JOINED);
+        points.setInquiry(ruled);
+        points.setVerdict(UnderTheTable.POINTS);
+        UnderTheTable fine = new UnderTheTable(renton.getId(), cambuslang.getId(), 201L, UnderTheTable.LURE,
+                UnderTheTable.MONEY, 100, ruled.minusDays(20));
+        fine.setStatus(UnderTheTable.JOINED);
+        fine.setInquiry(ruled);
+        fine.setVerdict(UnderTheTable.FINE);
+        g.getUnderTheTable().add(points);
+        g.getUnderTheTable().add(fine);
+        RandomSource root = RandomSource.seeded(1L);
+        AmateurismoMarron.daily(g, LocalDateTime.of(1891, 3, 10, 4, 0), root); // a Tuesday, past PRUNE_DAYS
+        assertTrue(g.getUnderTheTable().contains(points), "the points off stand in the 1890-91 table");
+        assertFalse(g.getUnderTheTable().contains(fine), "an old fine is pruned");
+        AmateurismoMarron.daily(g, LocalDateTime.of(1891, 5, 5, 4, 0), root); // the Scottish table runs into May
+        assertTrue(g.getUnderTheTable().contains(points), "kept past the 1 May rollover while the table may run");
+        AmateurismoMarron.daily(g, LocalDateTime.of(1891, 10, 14, 4, 0), root); // 1891-92 under way
+        assertFalse(g.getUnderTheTable().contains(points), "pruned once its season is surely over");
+    }
+
     @Test
     void aHumanClubIsWarnedAndMayKeepItsMan() {
         Club lomas = club(1, "argentina", 14, 10f);
@@ -299,6 +332,12 @@ class AmateurismoMarronTests extends BaseTest {
         Player p = own.getPlayers().get(0);
         Integer english = Poaching.fee(g, rival, own, p, 600, nov1894, root);
         assertNotNull(english, "England 1894: a fee for his registration");
-        assertEquals(english, Poaching.fee(rival, p, 600, nov1894, root), "the same draw as before");
+        // FIX-DEV2: since GP-01b (ec78351ba, merged with ws/GP-06 in 5b0125d80) an AI club's fee with the game and both
+        // clubs known is read from the seller's asking price (fee_models.json; these league-less test clubs price at
+        // the 5-pound floor, 1,200 engine pence), not the opening-fee draw of some 24 weeks' wage (60 pounds, 14,400),
+        // which still serves a call without a game; the amateur gate leaves both figures as they are
+        assertEquals(OpenBid.aiFee(g, rival, own, p, nov1894, root), english, "England's fee is the GP-01b figure");
+        assertEquals(1200, english, "England 1894: the asking-price fee, unchanged");
+        assertEquals(14400, Poaching.fee(rival, p, 600, nov1894, root), "the opening-fee draw without a game, unchanged");
     }
 }

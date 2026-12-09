@@ -169,6 +169,10 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
         }
         long tick = c.world.tickCount();
         c.injuries();
+        // ENG-SIGHT-c: each side reads the murk of the minute (fog, unlit patches, dusk) and adapts its game; no draw
+        double minute = tick * c.world.tickSeconds() / 60.0;
+        tactics[0].sightAt(minute);
+        tactics[1].sightAt(minute);
         c.profiles(); // S1-07: brain profile by the slot line he plays now and the club style
         unit.duties(); // B-08: marking duties (rebuilt only when shapes or men change)
         for (int t = 0; t < 2; t++) {
@@ -182,7 +186,7 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
                     // B-17: the captain (the best leader on the field) shifts the side's stance at a dead ball, at
                     // the think rate (stateless and cheap: a stoppage lasts longer than one think)
                     c.phases[t].stance = Captain.stance(play.goals(tactics[t].team) - play.goals(other),
-                            Captain.minute(tick, play.halfTicks), c.bestLeadership(t));
+                            Captain.minute(tick, play.halfTicks), c.bestLeadership(t), c.p.levelAttackMinute);
                 }
                 if (play.half == 2) { // F-16: the half-time talk
                     TeamTalk.Effect talk = tactics[t].applyTalk(play.goals(tactics[t].team) - play.goals(other));
@@ -321,7 +325,13 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
             boolean pressWanted = fwd > 0 && (tc.instruction == TeamInstruction.PRESS
                     || tc.talkEffect.extraChasers() > 0 || ph.stance == TeamPhaseComponent.STANCE_ATTACK
                     || !tk.neutral() && (tk.extraChasers() > 0 || tk.value(TacticKnobs.Knob.SCREEN_RUNS) > 0));
-            ph.step(tick, stopped, setPiece, play.restartTeam == t, fwd, pressWanted, c.phaseLimits);
+            TeamPhase before = ph.phase();
+            TeamPhase now = ph.step(tick, stopped, setPiece, play.restartTeam == t, fwd, pressWanted, c.phaseLimits);
+            // TAC66-05: a counter-attacking side notes the tick it won the ball in open play (its window starts)
+            if (!tk.neutral() && tk.value(TacticKnobs.Knob.COUNTER_S) > 0 && before.defending()
+                    && (now == TeamPhase.BUILD_UP || now == TeamPhase.FINAL_THIRD)) {
+                ph.wonSince = tick;
+            }
         }
     }
 
@@ -410,6 +420,24 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
         }
     }
 
+    /** TAC66-11 (placeholder D30): the ball-winner closes down a carrier within this many metres per unit of chaser. */
+    static final double CHASER_ZONE_M = 18;
+
+    /**
+     * TAC66-11: the ball-winner's role ({@code chaser} on his slot): he closes down the man on the ball when the ball is
+     * in his zone ({@link #CHASER_ZONE_M} of him as he sees it), whatever his rank among the chasers. False for every
+     * man without the role, so a sheet without roles plays as before.
+     */
+    private boolean ballWinner(int i, int slot, TeamTacticsComponent tc) {
+        double chaser = tc.slotRole(TacticKnobs.Knob.CHASER, slot);
+        if (chaser <= 0) {
+            return false;
+        }
+        PerceptionComponent pc = c.perception[i];
+        BodyComponent b = c.body[i];
+        return AiGeometry.dist(b.x, b.y, pc.ballX, pc.ballY) < CHASER_ZONE_M * chaser;
+    }
+
     /** IQ-10: the defending duties a man reviews at his own pace (shape, marking, recovering). */
     private static boolean duty(Role r) {
         return r == Role.MARK || r == Role.SHAPE || r == Role.RECOVER;
@@ -429,8 +457,9 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
         AiParams p = c.p;
         int chasers = (tc.style == TeamStyle.DRIBBLING ? p.chasersDribbling : p.chasersCombination)
                 + tc.instruction.extraChasers() + tc.talkEffect.extraChasers()
-                + c.chasersOf(i); // S1-03: the phase's chasers; B-19 V8: as the relay told him; TAC-03 the tactic's
-        if (!ourBall && c.rank < chasers && !passenger) {
+                + c.chasersOf(i) // S1-03: the phase's chasers; B-19 V8: as the relay told him; TAC-03 the tactic's
+                + c.pressZoneOf(i); // TAC66-06: the press zone (0 without one)
+        if (!ourBall && !passenger && (c.rank < chasers || ballWinner(i, slot, tc))) {
             return Role.COVER.ordinal();
         }
         if (ourBall) {

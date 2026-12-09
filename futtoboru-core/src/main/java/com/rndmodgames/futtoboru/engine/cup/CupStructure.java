@@ -95,6 +95,10 @@ public final class CupStructure {
     private final List<Integer> optInLevels;
     private final int decline;
     private final boolean optIn;
+    /** START65-12: the clubs (data ids) that stayed out in the season the block starts; AI clubs follow it then */
+    private List<String> declined = List.of();
+    /** START65-12: the first season of the block (the season its {@code declined} list is sourced for) */
+    private int fromYear = Integer.MIN_VALUE;
     /** C2-13: the season this structure was read for (its qualification record), or {@code Integer.MIN_VALUE}. */
     private int startYear = Integer.MIN_VALUE;
 
@@ -129,6 +133,21 @@ public final class CupStructure {
         return optIn;
     }
 
+    /** START65-12: the sourced decliners of the block's first season (club data ids), empty when none are listed */
+    public List<String> declined() {
+        return declined;
+    }
+
+    /** START65-12: true when the club (a level of the listed ones) is asked whether it enters */
+    public boolean asks(Integer level) {
+        return optIn && (optInLevels.isEmpty() || (level != null && optInLevels.contains(level)));
+    }
+
+    /** START65-12: true when {@code declined} is the sourced answer for this structure's season (historical mode) */
+    public boolean sourcedSeason() {
+        return !declined.isEmpty() && startYear == fromYear;
+    }
+
     // ------------------------------------------------------------------------------------------------ reading
 
     /**
@@ -144,10 +163,12 @@ public final class CupStructure {
 
     /**
      * As {@link #of(SaveGame, Competition, int)} for an edition (its start date's season on the cup's calendar); null
-     * for an edition from the data (the start season's list is drawn as the data has it).
+     * for an edition from the data (the start season's list is drawn as the data has it), unless the data dates its
+     * qualifying rounds (FA-QUAL65: they are played, each club entering at its round).
      */
     public static CupStructure of(SaveGame game, Competition cup, CompetitionEdition edition) {
-        if (edition == null || edition.getStartDate() == null || edition.getDataId() != null) {
+        if (edition == null || edition.getStartDate() == null
+                || (edition.getDataId() != null && !edition.hasSourcedQualifying())) {
             return null;
         }
         return of(game, cup, NationalCups.seasonOf(cup, edition.getStartDate().toLocalDate()));
@@ -175,6 +196,7 @@ public final class CupStructure {
         }
         CupStructure s = parse(found);
         s.startYear = startYear;
+        s.fromYear = foundFrom;
         return s;
     }
 
@@ -200,8 +222,16 @@ public final class CupStructure {
             }
             decline = opt.getInt("decline", 0);
         }
-        return new CupStructure(b.getInt("qualifyingRounds", 0), b.getString("pyramid", null), stages, exempt, optIn,
-                levels, decline);
+        CupStructure out = new CupStructure(b.getInt("qualifyingRounds", 0), b.getString("pyramid", null), stages,
+                exempt, optIn, levels, decline);
+        List<String> declinedIds = new ArrayList<>();
+        if (opt != null && opt.isObject()) {
+            for (JsonValue d = child(opt, "declined"); d != null; d = d.next) {
+                declinedIds.add(d.asString());
+            }
+        }
+        out.declined = Collections.unmodifiableList(declinedIds);
+        return out;
     }
 
     /** One stage from its data block (C2-12: a {@code groups} stage with its section fields). */
@@ -317,6 +347,16 @@ public final class CupStructure {
      */
     public List<Long> decliners(List<Club> eligible, Long playerClubId, Function<Club, Integer> level) {
         List<Club> candidates = new ArrayList<>();
+        if (sourcedSeason()) { // START65-12: historical mode, the sourced decliners decline, every other club accepts
+            List<Long> out = new ArrayList<>();
+            for (Club c : eligible) {
+                if (c != null && c.getId() != null && !c.getId().equals(playerClubId) && c.getDataId() != null
+                        && declined.contains(c.getDataId())) {
+                    out.add(c.getId());
+                }
+            }
+            return out;
+        }
         if (!optIn || decline <= 0) {
             return new ArrayList<>();
         }
@@ -433,6 +473,14 @@ public final class CupStructure {
             String token = c == null ? null
                     : entryToken(levelOf(game, c), leagueIdOf(game, c), id.equals(holder));
             rounds.put(id, bracketRound(token, qualifying));
+        }
+        // FA-QUAL65: a data edition's late entrants (the start season's qualifying field) come in at their round
+        List<Long> late = edition.getLateEntryIds();
+        List<String> lateRounds = edition.getLateEntryRounds();
+        for (int i = 0; i < late.size() && i < lateRounds.size(); i++) {
+            if (rounds.containsKey(late.get(i))) {
+                rounds.put(late.get(i), bracketRound(lateRounds.get(i), qualifying));
+            }
         }
         return rounds;
     }

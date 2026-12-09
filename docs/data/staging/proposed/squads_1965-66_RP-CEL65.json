@@ -18,7 +18,8 @@
           "overlapPack": [],
           "overlapStaging": [
             "john-fallon-1940"
-          ]
+          ],
+          "basis": "own-article Celtic span"
         },
         {
           "printed": "Willie O'Neill",
@@ -32,7 +33,8 @@
           "overlapPack": [],
           "overlapStaging": [
             "willie-oneill-1940"
-          ]
+          ],
+          "basis": "own-article Celtic span"
         },
         {
           "printed": "John Divers",
@@ -44,7 +46,8 @@
           "position": "inside left",
           "positionSource": "https://en.wikipedia.org/wiki/John_Divers_(footballer,_born_1940) body text (infobox: inside forward)",
           "overlapPack": [],
-          "overlapStaging": []
+          "overlapStaging": [],
+          "skip": "CEL65-DATA: his own article (fetched 2026-12-08) prints no destination club for Sept 1965 (next named club Partick Thistle, joined early 1966-67): not placed at Celtic, no anchor"
         }
       ]
     }

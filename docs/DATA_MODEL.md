@@ -111,7 +111,8 @@ the list above. A pack that would outgrow 10 000 numbers needs a new rule (a sec
   below `next`; an entry without a record must be retired or an old (aliased) id. `assign_ids.py --check` fails when
   a record has no number. Numbers 900 000-999 999 are for objects built at load (copies, random contracts): the start
   world takes 900 000-949 999, the later clubs (founding-day entrants, their grounds and men) 950 000+ so a new
-  start-world record never shifts them (PARITY-IDS); 1 000 000+ for play.
+  start-world record never shifts them (PARITY-IDS); 1 000 000+ for play; inbox letters count on their own from
+  1 000 000 000 000 (POL-03), so writing a letter never shifts a match id.
 
 ## Quality: confidence and sources
 Every person has `confidence`: `unverified` (typed by hand from the cited pages, may have errors; the default),
@@ -229,7 +230,8 @@ Two optional objects on a **squad entry** (`seasons/<id>/squads.json`), keyed by
 One record per club **standing**: `league` (a club of a league that season), `other`, `amateur` (only this band lists
 `clubs`; 1888-89: the three old boys' clubs). Money in **shillings a week**, as the sources give it (the game keeps
 pounds, 20s = GBP 1): `seasonWageMin/Max` (the playing season, Sep-Apr), `summerWageMin/Max` (close season, May-Aug),
-`amateurExpenses` (an amateur takes no wage); shares 0-1: `professionalShare`, `summerPayShare`; squads:
+`seasonWageMax` / `summerWageMax` may be the word `"none"` (WAGE-NOCAP: no maximum wage at all, e.g. the Football League after 18 Jan 1961): the game then reads the top of the club's own wage band (`recruitment/wages.json`, leading / middling / small) instead,
+`amateurExpenses` (an amateur takes no wage); optional `country` (WAGE-NOCAP-SCO, `scotland`): a band with it is read only by the clubs of a league on that country's calendar (the Scottish League: no maximum wage ever, Chester Report 1968 para 185), before the band of the club's standing, which every other club keeps; one band per standing and country; Scottish bands start in 1893 (professionalism legal), earlier seasons have none; shares 0-1: `professionalShare`, `summerPayShare`; squads:
 `minimumSquad` (a club signs free agents below it at the 1 May rollover), `squadSize` (the most a committee retains);
 `confidence`, `sources`, `notes`. Sourced (docs/data/history/RECRUITMENT_1888-1900.md 4.1-4.5): one-season articles,
 20-50s in the season and 20s summer pay for a good 1888 man, amateurs unpaid. Everything else is `placeholder`
@@ -357,6 +359,10 @@ plays exactly as before (`LivingHistoryData.Body`, test `BodySchemaV2Tests`). D4
 
 ## Grounds through time (GRD-01, D61 F4)
 
+HON-a: a ground record may list `"estimates": ["capacity", "value", "landValue", "annualRent"]`, the figures that are game
+estimates; the ground card shows a quiet "estimated" beside them ("Show estimate marks"). A capacity step with a
+`placeholder` confidence and a record gate of that confidence read the same.
+
 A `grounds.json` record may carry its history; every field below is optional and a record without them loads and plays
 exactly as before. D42: no historical values go into `gamedata/core` before 16 Dec (research goes to staging first).
 
@@ -364,8 +370,14 @@ exactly as before. D42: no historical values go into `gamedata/core` before 16 D
     "works":           [ { "date": "1892-05", "kind": "stand", "name": "Town End", "places": 4000,
                            "confidence": "...", "sources": [...] }, ... ],
     "recordGate":      { "date": "1888-10-06", "attendance": 14000, "confidence": "...", "sources": [...] },
-    "closed":          { "date": "1920-05-01", "successor": "<ground id>", "confidence": "...", "sources": [...] }
+    "closed":          { "date": "1920-05-01", "successor": "<ground id>", "confidence": "...", "sources": [...] },
+    "floodlights":     { "date": "1957-10-01", "confidence": "...", "sources": [...] }
 
+- `floodlights` (FU-FLOODLIT): the day the ground's lights were switched on. At the start of a game (and when a club
+  arrives with a later pack) a ground whose date is on or before the day has `GroundWorks.FLOODLIGHTS` already built
+  (`Floodlights.fitFromData`, AI and player alike), but only where the country's era rule allows lights that day
+  (`league.floodlitMatches`; Argentina from the placeholder event `afa-1950-floodlit-matches`). The generated 1965
+  Argentine grounds carry a placeholder date of 1960-01-01 where their notes say "floodlights yes".
 - `capacityHistory`: from the season starting in `from` (a start year) the ground holds `capacity`. The game reads the
   latest entry on or before the save's start season; with no entry that early, or no history, the record's single
   `capacity` (`GroundHistory.capacityFor`, called by `DatabaseLoader` where it builds a ground, so gates, attendance,
@@ -378,7 +390,7 @@ exactly as before. D42: no historical values go into `gamedata/core` before 16 D
 - Every entry needs `sources` (links) or `"confidence": "placeholder"` (D30); `confidence` is required and uses the
   data confidence scale (`high`, `medium`, `low`, `estimate`, `placeholder`).
 - Checked by `tools/data/validate.py` and `GameData` alike (specs `ground_capacity`, `ground_work`, `ground_record`,
-  `ground_closed`; rules `check_ground_fact`, `check_ground_history`).
+  `ground_closed`, `ground_floodlights`; rules `check_ground_fact`, `check_ground_history`).
 
 ## Places (PLACE-01, D61 F7)
 
@@ -426,6 +438,16 @@ editions[fa-cup-1888-89].neutralVenues: { "rounds": [ {"round": "semi-final", "g
   later round is drawn once the round before is decided, `drawDaysAfterRound` days after its date at the earliest
   (`bracket` = paired by the first draw); round dates as P2-11 (fortnightly Saturdays back from `final`, from
   `properFrom`; extra rounds on `earlyRoundsOn`).
+- **ARG65-06 (optional):** league `breakFrom`/`breakTo` (month-days, inclusive): a winter break on which the league plays no day.
+- **START65-10 (optional):** league `extraDays` (month-days every division plays on, whatever the weekly rhythm:
+  holiday and Easter fixtures, a midweek opening; the other match days spread over the rest) and cup `roundDays`
+  (the proper rounds' own month-days, earliest first, instead of fortnightly Saturdays back from `final`).
+- **START65-11 (optional):** cup `groupDays` (a groups stage's match days), `legPairs` (first leg, second leg, first
+  leg, second leg...: the days of the two-legged rounds' second legs). A `roundDays` date that is not a Saturday is a
+  midweek round: the League keeps only that day free, its replay goes to the next free midweek, and a tie whose club
+  has a League fixture that day moves to the next free midweek (`CupClashes`; the League fixture never moves).
+  **LC65-SF:** `tieDays` = extra first-leg days of a round's ties (a day that is not a `roundDays` entry belongs to the latest round
+  day before it; the round's ties take [round day, extra days...] in bracket order), with its own `legPairs` pair.
 - **Neutral grounds:** the cup rounds (`final`, `semi-final`, `quarter-final`, counted back from the final) played
   at a neutral ground, with the candidate grounds; the game draws one per tie when its clubs are known
   (`fork("venue:<match>")`), never a club's own nor one another tie uses that day; a replay stays there. `gate`:
@@ -462,6 +484,13 @@ staging pack first, D42). The code keeps its own defaults (`codeDefaults()`) and
 season; a test pins the shipped values to those defaults. Validators: known group, id form, eras without overlap or
 gap from 1888 to 1891 (`VicesTuning`, `validate.py` `check_vice_tuning`).
 
+`health/treatments.json` (FIX-TREAT65, spec `treatment_option`, no runtime ids): the treatments of an injury letter by date:
+`option` (`REST`, `DOCTOR`, `PLAY`, `CORTISONE`, `OPERATION`; the saved choice names, never renamed), `from`..`to` (dates,
+no `to` = from then on), the words (`nameKey`, `whyKey`, `doneKey`, `doneWrongKey`, `whyRestKey`), optional numbers
+(`daysShare`, `wrongChance`, `wrongShare`, `feeKnock|Passenger|CarriedOff` in pence, `riskKnock|...`; absent = the tuned
+code default) and the injury filter (`kinds`, `kneeOnly`, `minBaseDays`). `Treatments.options(treatment)` is the filtered
+list the letter, the committee and the AI clubs use. All `placeholder` (D30). Validator: `check_treatment_options`.
+
 `training/tuning.json` (TR-1, spec `training_tuning`, no runtime ids): the same shape as `health/tuning.json` for the
 numbers of training: `group` (`venues`, `arrivals`, `methods`, `regime`, `fatigue`, `session-lead`, `profiles`), `key`,
 `value`, an optional `text` (a district id, where the value is only a marker), era `from`..`to`, `id` =
@@ -473,6 +502,17 @@ and uses them when no entry covers the season; a test pins the shipped values to
 Home Championship match 1888-89 to 1891-92: `date`, `home`/`away` (country ids), `venue`, `competition`. All
 `placeholder`: copied from the staged R-11 records until the staging is promoted (after 15 Dec); no result is kept
 (D17). Saves: `Player.callUpDate`, `callUpMatch`, `callUpActive` are optional fields (no saveVersion bump).
+
+NAT-01 (NATIONAL_SIDES §6, no runtime ids; data only, `NationalData.of(data)` loads them, NAT-02/03 read them): the
+`international_match` spec gains optional `kickOff`, `stage`, `group`, `assemble`/`release` (days), `neutral`, `score`
+(history only, D17); a record without them is the one-day call-up of today. Three new files, all `placeholder` (D30)
+with the design and a Wikipedia page as sources until B-NAT-1 sources them: `internationals/competitions.json`
+(`international_competition`: `kind` round-robin/tournament/knockout, `from`/`until` years, `sides`, `groups`,
+`pointsForWin`, `tieBreaks`), `internationals/selection.json` (`national_selection`: `country`, dated `from`/`until`
+with no overlap per country, `mode` committee/committee-manager/manager/technical-commission, optional `person`,
+`clubMustRelease`, `leagueStops`, `picksAbroad`) and `internationals/sides.json` (`national_side`: one per `country`,
+`tier` 1-4, `strength` 0-1, `colours`, `homeGrounds`, `standingSquad` person ids for T4). Validator: `check_international_competitions`,
+`check_national_selection`, `check_national_sides`; tests `NationalDataTests`, `tools/data/test_internationals.py`.
 
 ## Training (G-09)
 `training/` (pack level; ids 1036-1061), from RECRUITMENT_1888-1900.md 6.3/6.6; numbers `estimate`/`placeholder`:
@@ -538,7 +578,7 @@ on the League divisions; `football-league-second` moved into core (number kept v
 - `pyramid` (`pyramids.json`; kind `pyramid`): `id`, `name`, `body` (an authorities.json id: one pyramid per body,
   D73 Q1), `country`, `levels` (`from`, `until`, `level` 1 = top, `divisions` = competition ids; several = regional
   groups), `links` (`from`, `until`, `upper`, `lower`, `up`/`down`/`exit` = ordered move lists, `eraKey`), `feeders`
-  (names), `sources`, `confidence`. A link's levels must be in `levels`; `up`/`down` need `upper`. A move has `kind`
+  (names), `belowLevel` (optional int: a regional pyramid ranks below this national level, default its country's pyramid depth; ARG67-04b), `sources`, `confidence`. A link's levels must be in `levels`; `up`/`down` need `upper`. A move has `kind`
   (`auto` count|perGroup, `testMatches` pairs, `playoff` places, `promocion` upperPlaces+lowerPlaces, `round`
   groupSize+count, `reElection` count+body, `election` body, `averages` seasons, `assign` by, `closed`, `expand`
   targetSize) plus `pairing`, `legs`, `venue`, `tie`, `format`, `qualify`, `minSeasons`, `chairs`, `fillFrom`, `eraKey`.
@@ -558,6 +598,20 @@ on the League divisions; `football-league-second` moved into core (number kept v
   name; a pack format's exempt count wins) and `closed` (only the named clubs enter: a continental cup); edge `stage`
   `L16`/`QF`/`SF`/`F`, `fill` (a table edge walks down to the cap), `round` (the round its clubs enter), `fallback` and
   `qualificationDay` of its own. Edges in order, one entry per club; a taken club passes its place on by the fallback.
+  ARG67-03 (schema only, ARG67-04 plays it): an `authorities.json` body may carry `kind` (international, national, league,
+  county, regional, federation) and a dated `nameHistory` [{from, until?, name}] (oldest first, inside `founded`..`dissolved`);
+  a `regional` body has its own pyramid (one pyramid per body, the body's country, levels dated inside its life); a
+  `LEAGUE_PLACE` edge may carry `season` (`current` | `previous`: which season of the league feeds the entry).
+  ARG67-04 (`engine/season/RegionalLeagues`): a regional division is **full** in a season when its season-pack
+  edition lists only clubs with squads (a league of the world, AI matches on the instant result unless its `depth`
+  says otherwise), else **names only** (no league, a seeded table of the edition's club names); it runs only where its
+  country has a national league in the career. A `countryCalendars` entry may carry `body` (a regional authority id
+  of that country): the body's divisions play on that calendar. An older save gains the full divisions on load.
+
+- ER66-04: a `continental/<id>.json` competition may carry `names` (`from` season key, `name`, optional `organiser` body,
+  `confidence`, `sources`): the same id under a dated name and organiser (`fairs-cup` is the "UEFA Cup" run by `uefa`
+  from 1971-72; read by `ContinentalCompetitions.Competition.at(key)`), and `trophyPlayoffs` (one-off history matches
+  outside any edition). A rename keeps the id, so no `aliases.json` row.
 
 ## Currencies (ECO-01, D73)
 `core/currencies.json`, kind `currency` (read by `engine/finances/Currencies`; the engine still counts in pounds until
@@ -579,6 +633,18 @@ today's-value hover reads the `england` series): `id`, `country`, `currency` (th
 years; the first holds before, the last after; redenominations are rebased by the `Currencies` ratio. A country with no
 records uses the `england` level through the dated exchange rate (placeholder stand-in, ECONOMY_1965 Q10 A).
 
+`core/finances/admission.json` (ECO-12, spec `admission_price`, read by `AdmissionTables`): `id`, `country`, `currency`, `date`, `price` (the League's minimum adult admission from that day), optional `monthly`. ADM-REGION, optional scope: `region` (a pool region id of `recruitment/pools.json`, the club's own region in the game's season) and/or `clubs` (club ids), with `date` as from and optional `until`. A club reads the most specific row in force: club list > region > country (a scoped row sets the price for those clubs only; AI clubs the same). Scoped rows are their own series: dates in order within one scope, `clubs` never empty. `sources`, `confidence`.
+
+`core/finances/gate_shares.json` (ECO-12, GATE65-01), spec `gate_share`, no runtime ids (read by `engine/finances/AdmissionTables`): `id`, `country`, `date`, `visitorsShare` (the visitors' share of a League gate after the levy) and `levy` (share of the gross gate to the league's pool), both 0-0.5; optional `cupVisitorsShare` and `cupLevy`, also 0-0.5: the same two for a cup tie at a home ground (`cupLevy` = the competition's expenses, no club books it; the visitors take `cupVisitorsShare` of the rest). Without them a country has no cup rule and the home club keeps a cup gate. `sources`, `confidence`; all `placeholder` until researched (D30).
+
+## Staff anchors (STAFF-ANCHOR)
+`<pack>/staff/anchors.json`, spec `staff_anchor`, no runtime ids (read by `engine/jobs/StaffAnchors`, hooked in `Registrations.daily`
+beside the TRF-16 `transfer_anchor`s; Historical careers only, Living and Sandbox ignore it): a dated real change in a club's staff
+post. `club`, `outgoing` (optional) and `incoming` are data ids (a man or club absent from the save leaves the anchor skipped),
+`role` a profession id (`secretary` is the manager's top post, `trainer`), `incomingName` the name as printed. On the day an AI
+club's outgoing man leaves and the incoming man takes the post (a vacant or runtime-generated post is filled too); at the
+player's own top post nothing happens, at another post of his club he gets a letter, never forced.
+
 ## Transfer markets (TRF-02, D73)
 `core/transfers/markets.json`, spec `transfer_market` (read by `engine/recruitment/TransferMarkets`): one row per
 country and `from` day, holding until the country's next row; a country without a row (or a day before its first)
@@ -591,6 +657,10 @@ TRF-08: `signingOnMax` (pounds; absent = offers carry no signing-on term, 0 = no
 man's share of a transfer fee, paid by the buyer), read by `TransferTerms`.
 TRF-15: `defectorBarMonths` (only with `exitAllowed` `NONE`/`AGE`; absent = 18, placeholder): how long a man who
 leaves the body without its leave may not play, read by `StateFootball`.
+
+H-10a (Q-9): dated moves are `transfer_anchor` rows (TRF-16), in `core/transfers/anchors.json` or a season pack's own
+`transfers/anchors.json` (`person`, `from`, `to`, `date`, optional `fee`+`currency`+`feeText` in the seller's money, `sources`);
+Historical only: AI-AI moves happen on their day, a move naming the player's club comes as an approach or a letter.
 
 ## Role ladder (MGR-01, D73)
 `roles/ladder.json` ([MANAGER_CAREER.md](design/MANAGER_CAREER.md) §2-§5), spec `role_ladder`, no id table; read by
@@ -624,6 +694,60 @@ Who founded or carried a club. Two kinds, files `institutions.json` and `club_li
   `until` not before `from`), `channels` (ground, members, money, standing, jobs), `strength` 0-3 (a placeholder until
   tuned), `endReason` (lapsed, quarrel, unknown), `confidence`, `sources` (non-empty), `notes`. Refs must resolve.
 
+## Regen archives (RG-11, D75)
+Profiles a regen may take after (REGENS.md §3 source C), never men placed in the world and never in `gamedata/`. One
+file `archive.json` in `<game folder>/mods/data/<archive id>/` (a folder of its own needs no `pack.json`; beside a mod
+pack's files it needs no `files` entry). The folder name is the archive id (lower-case, `author.slug`). Read by
+`engine/regen/RegenArchives`; a career opts in per archive on the New Game World step (world option `regenArchives`),
+and the chosen archives' profiles join the career's pool once at start (saved with it, ids `C:<archive>:<profile id>`).
+- top level: `format` (1; a newer number is refused), `title` (shown on New Game), `source` (free text), `profiles`.
+- profile: `id` (lower-case, unique in the file), `label` (the name the press compares to), `era` (season first year,
+  1850-2100), `country` (country data id), `peakR` (0-1), `shape` (at least 3 attributes, name → value less his mean,
+  within ±20; names as `RegenProfiles.SHAPE_ATTRIBUTES`); optional `birthArea`, `position` (enum name or data id, e.g.
+  `full-back`), `roles` (strings), `peakAge` (15-45), `arc` (early, prime, late; else from `peakAge`), `temperament`,
+  `constitution`, `fame` (0-100), `dataId` (a sourced person: shares his cooldown and is skipped while he plays or when
+  the world holds his own profile). A bad profile is skipped with a warning; the rest load.
+- RG-12: Settings → World "Export this world's archive" writes this schema from a career's retired men
+  (`engine/regen/RegenArchiveExport`, folder `world-<club>-<season>-<seed>`).
+- RG-13: `python tools/data/export_archive.py packs|csv ... --id <archive id>` writes this schema from data packs (a
+  folder or an older release jar) or from another database's CSV table.
+
+## Engine scoring level (CAL-DATA, FUT-05): `era/scoring.json`
+Dated per-country rows that scale both engines (`engine/simulation/EraScoring`, read by the instant result and the ECS
+adapter). `rows`, each: `id`, `from` (yyyy-mm-dd), `country` (country data id; absent = the default row), `goals` (goal
+factor), `homeAdvantage` (home multiplier), `strengthExponent`, `ecs` (optional: PhysicsParams tuning path → number,
+laid over `engine/ticks.json`), `confidence`, `sources`, `note`. Before every row (or with no day) the engines play
+their own CAL-00 numbers (factor 1); a country's rows replace the default rows at its clubs; the latest `from` of the
+chosen set wins. Mods add or replace rows by id; two rows of one country on one day are an error.
+
+## Club money events (MONEY-EVENTS, FUT-05 G6): `economy/money_events.json`
+A pack file (list it in `pack.json` `files`; `[]` when empty) of dated real club money: grants, loans, one-off sums.
+Spec `club_money_event`, no runtime number. Each record: `id`, `club` (club id, e.g. `newton-heath`), `date`
+(yyyy-mm-dd), `amount` (signed, in the club's own book money on that day, as `economy.json` money; a loan's amount is
+the cash received), `kind` (`grant` | `loan` | `other`), optional loan terms `principal` (owed back, default the amount),
+`repaymentPerSeason` (default principal / `years`), `years` (default 1), `reason` (short English words for the
+secretary's letter, "towards the World Cup works at Goodison"), `confidence`, `sources`, `notes`. On `date` the club's
+balance moves (AI and player clubs alike; a grant or other receipt is also season/month income, a loan is debt); a
+loan repays its per-season sum on each anniversary of `date` until clear. The player's club gets a letter and the
+Finances ledger shows "Grants and one-off money"; the debts show the loan owed. Engine: `MoneyEvents`, ledger
+`Club.getMoneyEvents()`.
+
+## Letter help (GP-16): `help/letter_help.json`
+A pack file (list it in `pack.json` `files`) of the one-time help line of a letter kind. Spec `letter_help`, no runtime
+number. Each record: `id`, `letter` (the letter's message type, a constant of the main Java, one record per kind),
+`text` (a key in `mods/language/fragments/en_uk/GP-16.properties`: two sentences at most, what the letter is, then
+"If you do nothing: ..." as the game really behaves), `confidence`, `sources`, `notes` (where the default is coded).
+The first time the secretary opens a letter of a kind in a career, the inbox shows the line on that letter ("A word
+from the desk: ..."); the kind is then saved as seen (`SaveGame.seenLetterKinds`, optional, no save version bump) and
+shows no help again. A kind with no record shows none. `validate.py` checks the kind is a known message type, the key
+exists, and the line says "If you do nothing:". Engine: `LetterHelp`.
+**Prefix form (QOL-B3a):** a kind whose type is built at runtime (`PRESEASON_` + item id; a seat's `<prefix>_INVITE` /
+`_QUESTION`) has a row with `kindPrefix` (UPPER_CASE, ends in `_`) and optional `kindSuffix` (starts with `_`) in place
+of `letter`; exactly one of the two forms per row. The row covers every type that starts with the prefix and ends with the
+suffix; an exact `letter` row wins over a prefix row. `validate.py` checks the prefix is a literal of the main Java
+(`"PRESEASON_"`, or its lower-case stem `"council"`, the seat's bundle prefix the engine upper-cases) and the suffix is one too.
+Keys for these rows are in `fragments/en_uk/QOL-B3a.properties`.
+
 ## Rename log
 | Date | Kind | Old id | New id | Why | Approved by |
 |---|---|---|---|---|---|
@@ -643,3 +767,56 @@ Who founded or carried a club. Two kinds, files `institutions.json` and `club_li
 | 2026-12-05 | person | jimmy-turner-1865 | jimmy-turner-1865-2 | Same person (James Turner, b. 1866-10-06), Bolton 1888-94. [source](https://en.wikipedia.org/wiki/Jimmy_Turner_(English_footballer)) | PM, PROMO-PEOPLE (R-726 dedupe) |
 | 2026-12-05 | person | bob-ramsay-1863 | bob-ramsay-1865 | Same person (Daniel Robertson Ramsay, b. 1864), Stoke 1888-90, Northwich 1892-93, Port Vale 1893-94. [source](https://en.wikipedia.org/wiki/Bob_Ramsay_(footballer)) | PM, PROMO-PEOPLE (R-726 dedupe) |
 | 2026-12-05 | person | bob-kelso-1863 | bob-kelso-1865 | Same person (Robert Robison Kelso, b. 1865-10-02, Cardross), Everton 1888-89 and 1891-96, Preston 1889-91; the 1893-94 Everton squad held both ids. [source](https://en.wikipedia.org/wiki/Bob_Kelso_(footballer)) | PM, PROMO-PEOPLE (R-726 dedupe) |
+| 2026-12-07 | person | 166 ids `<stem>-1865` (163 in season-1965-66, 3 in season-1965; batch) | `<stem>-<sourced birth year>` or `<stem>-u` | Staging 1865 placeholder birth: the year in the id was the staging stand-in, not a source (FOLD65; the sourced year where staging has one, else `-u`, promote_season rule; born re-generated, placeholder). Full old -> new list: [2026-12-07-staging-1865-placeholder.tsv](data/renames/2026-12-07-staging-1865-placeholder.tsv); each pair is also in the pack `aliases.json`; regenerate with `tools/data/export_renames.py`. | WS PM, FOLD65 |
+| 2026-12-08 | person | arthur-worrall-1865-2 | arthur-worrall-1869 | Same person: staging dedupe.json merged the numbered id into the kept id (PM scan / R-726 rows, same birth); the rebuild of season-1889-90 writes the alias instead of refusing a sourced man who left (FIX-OLDPACKS). The kept man is loaded (moved into season-1889-90 from a later pack where his squads need him, PACK-98). | WS PM, FIX-OLDPACKS |
+| 2026-12-08 | person | harry-hammond-1865 | harry-hammond-1868 | Same person: staging dedupe.json merged the numbered id into the kept id (PM scan / R-726 rows, same birth); the rebuild of season-1889-90 writes the alias instead of refusing a sourced man who left (FIX-OLDPACKS). The kept man is loaded (moved into season-1889-90 from a later pack where his squads need him, PACK-98). | WS PM, FIX-OLDPACKS |
+| 2026-12-08 | person | peter-mccracken-1865 | peter-mccracken-1869 | Same person: staging dedupe.json merged the numbered id into the kept id (PM scan / R-726 rows, same birth); the rebuild of season-1889-90 writes the alias instead of refusing a sourced man who left (FIX-OLDPACKS). The kept man is loaded (moved into season-1889-90 from a later pack where his squads need him, PACK-98). | WS PM, FIX-OLDPACKS |
+| 2026-12-08 | person | bob-smellie-1865 | robert-smellie-1867 | Same person: staging dedupe.json merged the numbered id into the kept id (PM scan / R-726 rows, same birth); the rebuild of season-1889-90 writes the alias instead of refusing a sourced man who left (FIX-OLDPACKS). The kept man is loaded (moved into season-1889-90 from a later pack where his squads need him, PACK-98). | WS PM, FIX-OLDPACKS |
+| 2026-12-08 | person | john-waterston-1865-2 | john-waterston-1865 | Same person: staging dedupe.json merged the numbered id into the kept id (PM scan / R-726 rows, same birth); the rebuild of season-1889-90 writes the alias instead of refusing a sourced man who left (FIX-OLDPACKS). The kept man is loaded (moved into season-1889-90 from a later pack where his squads need him, PACK-98). | WS PM, FIX-OLDPACKS |
+| 2026-12-08 | person | thomas-lamb-1865-2 | thomas-lamb-1865 | Same person: staging dedupe.json merged the numbered id into the kept id (PM scan / R-726 rows, same birth); the rebuild of season-1889-90 writes the alias instead of refusing a sourced man who left (FIX-OLDPACKS). The kept man is loaded (moved into season-1889-90 from a later pack where his squads need him, PACK-98). | WS PM, FIX-OLDPACKS |
+| 2026-12-08 | person | tom-waddell-1865 | thomas-waddell-1870 | Same person: staging dedupe.json merged the numbered id into the kept id (PM scan / R-726 rows, same birth); the rebuild of season-1892-93 writes the alias instead of refusing a sourced man who left (FIX-OLDPACKS). The kept man is loaded (moved into season-1892-93 from a later pack where his squads need him, PACK-98). | WS PM, FIX-OLDPACKS |
+| 2026-12-08 | person | alex-robertson-1865-4 | alex-robertson-1865 | Same person: staging dedupe.json merged the numbered id into the kept id (PM scan / R-726 rows, same birth); the rebuild of season-1905-06 writes the alias instead of refusing a sourced man who left (FIX-OLDPACKS). The kept man is loaded (moved into season-1905-06 from a later pack where his squads need him, PACK-98). | WS PM, FIX-OLDPACKS |
+| 2026-12-08 | person | 670 ids `<stem>-1865` in season-1925-26 (batch) | `<stem>-<sourced birth year>` or `<stem>-u` | FOLD65's rule (PLACEHOLDER_ERA 1925) on the first rebuild of season-1925-26 since FOLD65: the 1865 in the id was the staging stand-in (a man born 1865 is 60 in 1925-26); sourced year where staging has one, else `-u`, born re-generated (placeholder). Full list: [2026-12-08-1925-26-staging-1865-placeholder.tsv](data/renames/2026-12-08-1925-26-staging-1865-placeholder.tsv); each pair is in the pack `aliases.json`. | WS PM, FIX-OLDPACKS |
+| 2026-12-08 | person | 49 ids `<stem>-u` in season-1965-66 (batch) | `<stem>-<sourced birth year>` (`-2` where another man holds it) or the older kept record | ENG65D1: 47 line-up records upgraded to the man of his own article (RP-ENG65D1: birth, sources, position; same name, same 1965-66 club, one candidate) and the two movers Joe Baker (born 17 Aug 1940 on his own article, not the Wikidata 17 Jul) and Martin Britt merged into the older record that stood at the club they joined later; they start at Arsenal and West Ham. The old ids keep their numbers (aliases). Full list: [2026-12-08-eng65d1-upgrades.tsv](data/renames/2026-12-08-eng65d1-upgrades.tsv). | WS PM, ENG65D1-DATA |
+| 2026-12-08 | person | aristobulo-deambrossi-1911 | aristobulo-deambrossi-1917 | Aristóbulo Luis Deambrossi, b. 1917-06-19: placeholder birth year in the id corrected from his own es.wikipedia article, which lists him as Boca's coach 1963-65. | WS PM, VERIFY-STAFF65 |
+| 2026-12-08 | person | jose-damico-1911 | jose-damico-1914 | José D'Amico, b. 1914-03-11: placeholder year corrected from his es.wikipedia article (Rosario Central coach 1964-65). | WS PM, VERIFY-STAFF65 |
+| 2026-12-08 | person | victor-hugo-bagnulo-1919 | victor-hugo-bagnulo-1915 | Víctor Hugo Bagnulo Fernández (Montevideo): the 1919 had no basis; his es.wikipedia page prints 23 July 1915 in the text but category 1916, so no date is set and 1915 stays a placeholder year. | WS PM, VERIFY-STAFF65 |
+| 2026-12-08 | person | nestor-rossi-1916 | nestor-rossi-1925 | Néstor Raúl Rossi, b. 1925-05-10: the Boca coach of 1965-66 is the River Plate player already staged as nestor-rossi-1925 (same full date); nestor-rossi-1911 (retired by MGR65-DATA) aliases there too. | WS PM, VERIFY-STAFF65 |
+| 2026-12-08 | person | luis-artime-1938-2 | luis-artime-1938 | Same person: Luis Artime, b. 1938-12-02 on both records (the 1966 World Cup squads page and his es.wikipedia article); River Plate 1962-65, Independiente from 1966. The ARG65-SQ-DATA record merged into the older one (dedupe.json row, aliased by the season-1965 build; the number stays with the alias). | WS PM, ARG65-SQ-LINK |
+| 2026-12-08 | person | raul-decaria-1865 (pack id `raul-decaria-u`) | raul-decaria-1939 | Raúl Decaria, b. 1939-05-22 on his own es.wikipedia article (Independiente 1960-1965): the R-177 Copa Libertadores 1965 man at Independiente is that man (same printed name, same club, one full date); the placeholder birth is replaced and the id year with it (BIRTH65-ID). Keeps number 211333. | WS PM, BIRTH65-ID |
+| 2026-12-08 | person | luis-suarez-1865 (pack id `luis-suarez-u`) | luis-suarez-1938-2 | Luis Eduardo Suárez, b. 1938-07-15 on his es.wikipedia article (Independiente 1961-1966; the RP-ARG65S overlap list ties the R-177 record to him); `-2` as luis-suarez-1938 is another man (a generated Arsenal de Sarandí filler) (BIRTH65-ID). | WS PM, BIRTH65-ID |
+| 2026-12-08 | person | alex-hamilton-1936-2 | alex-hamilton-1936 | Same person (Alex Hamilton, b. 1936-04-05 (Wikidata Q4717128 and his own article); Dundee): same name, the SAME full birth date as the squad man's own sourced article (the old record's Wikidata birth is legacy provenance only), the older staged record had no squad, staff or other club (DEDUPE65 rule, tools/data/dedupe_same_man.py); merged into the older record, applied row of dedupe.json; the dropped id keeps its number. | WS PM, DEDUPE65 |
+| 2026-12-08 | person | bobby-cox-1934-2 | bobby-cox-1934 | Same person (Bobby Cox, b. 1934-01-24 (Wikidata Q2556901 and his own article); Dundee): same name, the SAME full birth date as the squad man's own sourced article (the old record's Wikidata birth is legacy provenance only), the older staged record had no squad, staff or other club (DEDUPE65 rule, tools/data/dedupe_same_man.py); merged into the older record, applied row of dedupe.json; the dropped id keeps its number. | WS PM, DEDUPE65 |
+| 2026-12-08 | person | dave-clements-1945 | david-clements-1945 | Same person (Dave/David Clements, b. 1945-09-15 (Wikidata Q5228545 and his own article); Coventry City): same name, the SAME full birth date as the squad man's own sourced article (the old record's Wikidata birth is legacy provenance only), the older staged record had no squad, staff or other club (DEDUPE65 rule, tools/data/dedupe_same_man.py); merged into the older record, applied row of dedupe.json; the dropped id keeps its number. | WS PM, DEDUPE65 |
+| 2026-12-08 | person | george-ryden-1940-2 | george-ryden-1940 | Same person (George Ryden, b. 1940-07-14 (Wikidata Q20713992 and his own article); Dundee): same name, the SAME full birth date as the squad man's own sourced article (the old record's Wikidata birth is legacy provenance only), the older staged record had no squad, staff or other club (DEDUPE65 rule, tools/data/dedupe_same_man.py); merged into the older record, applied row of dedupe.json; the dropped id keeps its number. | WS PM, DEDUPE65 |
+| 2026-12-08 | person | jocky-scott-1948-2 | jocky-scott-1948 | Same person (Jocky Scott, b. 1948-01-14 (Wikidata Q3246378 and his own article); Dundee): same name, the SAME full birth date as the squad man's own sourced article (the old record's Wikidata birth is legacy provenance only), the older staged record had no squad, staff or other club (DEDUPE65 rule, tools/data/dedupe_same_man.py); merged into the older record, applied row of dedupe.json; the dropped id keeps its number. | WS PM, DEDUPE65 |
+| 2026-12-08 | person | malcolm-page-small-heath-1865 | malcolm-page-1947 | Same person (Malcolm Page, b. 1947-02-05 (Wikidata Q6742541 and his own article); Birmingham City (small-heath)): same name, the SAME full birth date as the squad man's own sourced article (the old record's Wikidata birth is legacy provenance only), the older staged record had no squad, staff or other club (DEDUPE65 rule, tools/data/dedupe_same_man.py); merged into the older record, applied row of dedupe.json; the dropped id keeps its number. | WS PM, DEDUPE65 |
+| 2026-12-08 | person | manuel-giudice-1919 | manuel-giudice-1917 | born 1917-12-10 on his own es.wikipedia article: Manuel Giúdice, b. 1917-12-10 Córdoba; the es article lists him as Independiente's coach 1963-1966 (photo 'entrenador de Independiente en 1965'). | WS PM, VERIFY-STAFF65b |
+| 2026-12-08 | person | angel-tulio-zof-1923 | angel-tulio-zof-1928 | born 1928-07-08 on his own es.wikipedia article: Ángel Tulio Zof, b. 1928-07-08 Rosario; the es article lists Newell's Old Boys (1965-67), debut 13 June 1965 (reached from the Newell's Anexo). | WS PM, VERIFY-STAFF65b |
+| 2026-12-08 | person | juan-jose-pizzuti-1918 | juan-jose-pizzuti-1927 | same man as the staged record: the SAME es article as the staged record (b. 1927-05-09): Chacarita 1964-65 ('a mediados de 1965 renunció'), Racing from September 1965; merged, the dropped id keeps its number. | WS PM, VERIFY-STAFF65b |
+| 2026-12-08 | person | juan-carlos-lorenzo-1916 | juan-carlos-lorenzo-1922 | same man as the staged record: his es article (b. 1922-10-27) has the 1965 San Lorenzo row (20 matches) and FC Nancy 1952-54 as player; the staged record is the Nancy Coupe de France 1953 man, birth year 1922; merged, the dropped id keeps its number. | WS PM, VERIFY-STAFF65b |
+| 2026-12-08 | person | jose-manuel-garcia-perez-1909 | jose-garcia-perez-1921 | same man as the staged record: es 'José García Pérez (futbolista)' (linked from the Racing Anexo for 1965; Racing player 1938-58, b. 1921-12-03) is the staged Racing man of the 1956 squad, same full date; merged, the dropped id keeps its number. | WS PM, VERIFY-STAFF65b |
+| 2026-12-08 | person | alejandro-galan-1907 | alejandro-galan-u | identity not confirmed (no linked article reached for Gimnasia (La Plata)'s 1965 coach): the seeded birth year was no source, it stays a placeholder and the id drops it. | WS PM, VERIFY-STAFF65b |
+| 2026-12-08 | person | antonio-faldutti-1926 | antonio-faldutti-u | identity not confirmed (the es Independiente Anexo prints a Faldutti for 1966-67 as a red link: no article): the seeded birth year was no source, it stays a placeholder and the id drops it. | WS PM, VERIFY-STAFF65b |
+| 2026-12-08 | person | antonio-mario-imbelloni-1908 | antonio-mario-imbelloni-u | identity not confirmed (not on the es Independiente Anexo, no article reached): the seeded birth year was no source, it stays a placeholder and the id drops it. | WS PM, VERIFY-STAFF65b |
+| 2026-12-08 | person | benicio-jose-acosta-1914 | benicio-jose-acosta-u | identity not confirmed (the es 'Benicio Acosta' article lists Banfield 1960-62 and 1964, Chacarita 1963, Tigre in 1965: not Banfield or Chacarita in 1965, so not tied): the seeded birth year was no source, it stays a placeholder and the id drops it. | WS PM, VERIFY-STAFF65b |
+| 2026-12-08 | person | emilio-baldonedo-1908 | emilio-baldonedo-u | identity not confirmed (es 'Emilio Baldonedo' (b. 1916-06-23) names Huracán only for youth divisions, no 1965 spell: not tied): the seeded birth year was no source, it stays a placeholder and the id drops it. | WS PM, VERIFY-STAFF65b |
+| 2026-12-08 | person | ernesto-bernardo-cucchiaroni-1915 | ernesto-bernardo-cucchiaroni-u | identity not confirmed (es 'Ernesto Cucchiaroni' (b. 1927-11-16) lists no coaching spell or year: not tied (the staged footballer ernesto-cucchiaroni-1927 stays apart)): the seeded birth year was no source, it stays a placeholder and the id drops it. | WS PM, VERIFY-STAFF65b |
+| 2026-12-08 | person | geronimo-diaz-1924 | geronimo-diaz-u | identity not confirmed (red link on the es Newell's Anexo: no article): the seeded birth year was no source, it stays a placeholder and the id drops it. | WS PM, VERIFY-STAFF65b |
+| 2026-12-08 | person | horacio-amable-torres-1917 | horacio-amable-torres-u | identity not confirmed (no linked article reached for Gimnasia (La Plata)'s 1965 coach): the seeded birth year was no source, it stays a placeholder and the id drops it. | WS PM, VERIFY-STAFF65b |
+| 2026-12-08 | person | jose-antonio-morales-1927 | jose-antonio-morales-u | identity not confirmed (no linked article reached for Argentinos Juniors' 1965 coach): the seeded birth year was no source, it stays a placeholder and the id drops it. | WS PM, VERIFY-STAFF65b |
+| 2026-12-08 | person | jose-damico-1919 | jose-damico-u | identity not confirmed (es 'José D'Amico' (b. 1914-03-11) lists Rosario Central 1964 (to mid-1965) and Banfield in 1966, not Banfield in 1965: not tied to jose-damico-1914): the seeded birth year was no source, it stays a placeholder and the id drops it. | WS PM, VERIFY-STAFF65b |
+| 2026-12-08 | person | juan-carlos-gimenez-1912 | juan-carlos-gimenez-u | identity not confirmed (red link on the es Racing Anexo: no article): the seeded birth year was no source, it stays a placeholder and the id drops it. | WS PM, VERIFY-STAFF65b |
+| 2026-12-08 | person | luis-raul-cardoso-1919 | luis-raul-cardoso-u | identity not confirmed (no linked article reached for Atlanta's 1965 coach): the seeded birth year was no source, it stays a placeholder and the id drops it. | WS PM, VERIFY-STAFF65b |
+| 2026-12-08 | person | nicolas-palma-1912 | nicolas-palma-u | identity not confirmed (the es Anexo link 'Nicolás Palma' is another (Chilean) man, per RESEARCH_RP_ARG65M2): the seeded birth year was no source, it stays a placeholder and the id drops it. | WS PM, VERIFY-STAFF65b |
+| 2026-12-08 | person | roberto-resquin-1919 | roberto-resquin-u | identity not confirmed (red link ('Roberto Resquin') on the es San Lorenzo Anexo: no article): the seeded birth year was no source, it stays a placeholder and the id drops it. | WS PM, VERIFY-STAFF65b |
+| 2026-12-08 | person | vicente-de-la-mata-1914 | vicente-de-la-mata-u | identity not confirmed (es 'Vicente de la Mata' (b. 1918-01-15, staged as vicente-de-la-mata-1918) lists Independiente staff roles without years and no 1965 coaching: not tied): the seeded birth year was no source, it stays a placeholder and the id drops it. | WS PM, VERIFY-STAFF65b |
+| 2026-12-08 | person | victor-hugo-bagnulo-1915 | victor-hugo-bagnulo-u | Víctor Hugo Bagnulo: his es article prints 23 July 1915 in the text but category 1916, no date is set, so the year in the id was one placeholder reading; the id drops it (alias chain victor-hugo-bagnulo-1919 -> -u; numbers stay). | WS PM, ARG-IDS65 |
+| 2026-12-08 | person | jose-maria-casullo-1911 | jose-maria-casullo-u | José María Casullo: his es article prints no birth date (infobox 'siglo XX'), 1911 was an estimate; the id drops the year. | WS PM, ARG-IDS65 |
+| 2026-12-08 | person | alejandro-galan-u | alejandro-galan-1912 | Alejandro Galán 'Jim Lopes/López', b. 1912-07-06 on his own es.wikipedia article (Jim Lopes, reached from the es category of Gimnasia y Esgrima La Plata coaches), which lists Gimnasia 1964-1965; the AFA prints him rounds 1-9 of 1965. Alias alejandro-galan-1907 follows. | WS PM, ARG-IDS65 |
+| 2026-12-08 | person | roberto-resquin-u | roberto-resquin-1929 | Roberto Resquín, b. 1929-01-01 on his own es.wikipedia article (reached from the es category of San Lorenzo coaches), which lists San Lorenzo '(65, 77 y 78)'; the AFA prints him rounds 5-14 of 1965. Alias roberto-resquin-1919 follows. | WS PM, ARG-IDS65 |
+| 2026-12-08 | person | bertie-auld-1938-2 | bertie-auld-1938 | Same person (Bertie Auld, b. 1938-03-23), Celtic: the 1965 squad man's own article agrees with the older record's birth date, same club within 10 years, no other club in an overlapping season (dedupe_same_man.py rule 2). The old id keeps its number. [source](https://en.wikipedia.org/wiki/Bertie_Auld) | WS, DEDUPE-XSEASON |
+| 2026-12-08 | person | jim-craig-1943-2 | jim-craig-1943 | Same person (Jim Craig, b. 1943-04-30), Celtic: the 1965 squad man's own article agrees with the older record's birth date, same club within 10 years, no other club in an overlapping season (dedupe_same_man.py rule 2). The old id keeps its number. [source](https://en.wikipedia.org/wiki/Jim_Craig_(Scottish_footballer)) | WS, DEDUPE-XSEASON |
+| 2026-12-08 | person | john-fallon-1940-2 | john-fallon-1940 | Same person (John Fallon, b. 1940-08-16), Celtic: the 1965 squad man's own article agrees with the older record's birth date, same club within 10 years, no other club in an overlapping season (dedupe_same_man.py rule 2). The old id keeps its number. [source](https://en.wikipedia.org/wiki/John_Fallon_(footballer)) | WS, DEDUPE-XSEASON |
+| 2026-12-08 | person | willie-oneill-1940-2 | willie-oneill-1940 | Same person (Willie O'Neill, b. 1940-12-30), Celtic: the 1965 squad man's own article agrees with the older record's birth date, same club within 10 years, no other club in an overlapping season (dedupe_same_man.py rule 2). The old id keeps its number. [source](https://en.wikipedia.org/wiki/Willie_O'Neill_(footballer,_born_1940)) | WS, DEDUPE-XSEASON |
+| 2026-12-08 | person | jim-gabriel-1865 (+ jimmy-gabriel-1865, pack ids `jim-gabriel-1940`, `jimmy-gabriel-u`) | jimmy-gabriel-1940 | Same person: Everton's wing-half Jimmy Gabriel (b. 1940-10-10, Dundee, his own en.wikipedia article and Wikidata Q676161) stood twice in the 1965-66 squad (R-171 Wikidata record and the R-809 squad-table record); one record, both old ids alias it, numbers kept; the freed slot is refilled by a generated filler (FIX-GABRIEL). [source](https://en.wikipedia.org/wiki/Jimmy_Gabriel) | WS PM, FIX-GABRIEL |

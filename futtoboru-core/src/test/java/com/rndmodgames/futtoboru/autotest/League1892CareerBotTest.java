@@ -67,7 +67,7 @@ class League1892CareerBotTest extends BaseTest {
         ReElectionManager rm = am.getReElectionManager();
         rm.setSizes((l, d) -> {
             SaveGame g = bot.app.getCurrentGame();
-            if (d == null || !Leagues.isTopOf(g, l, Leagues.ENGLAND_FL)) {
+            if (d == null || !Leagues.isTopOf(g, l, "england-fl")) {
                 return null;
             }
             if (!d.isBefore(ERA_1892)) {
@@ -77,7 +77,7 @@ class League1892CareerBotTest extends BaseTest {
             return era.has(ReElectionManager.TOP_DIVISION_CLUBS) ? era.getInt(ReElectionManager.TOP_DIVISION_CLUBS) : null;
         });
         rm.setDivisions((l, d) -> {
-            if (d == null || d.isBefore(ERA_1892) || !Leagues.isTopOf(bot.app.getCurrentGame(), l, Leagues.ENGLAND_FL)) {
+            if (d == null || d.isBefore(ERA_1892) || !Leagues.isTopOf(bot.app.getCurrentGame(), l, "england-fl")) {
                 return Divisions.NONE;
             }
             return new Divisions(12, d.getYear() == 1892);
@@ -95,6 +95,8 @@ class League1892CareerBotTest extends BaseTest {
     static GameplayRun career(long seed, LocalDate until, String[] probe) {
         GameplayRun.Plan p = GameplayRun.Plan.of(seed);
         p.strategy.clubDataId = "nottingham-forest";
+        // FIX-REG-GAP (D80): the British game, Scotland and Ireland ticked (DC-03c made the default England-only)
+        p.strategy.alsoCountries = java.util.List.of("scotland", "ireland");
         p.until = until;
         // 27 League clubs from 1892 (was 12-14), and the 1893 rollover waits for the Second Division's meeting
         // (test-match replays: 12 May), so the clubs' May annual meetings fall inside 1892-93; seed 1888: 6
@@ -122,7 +124,7 @@ class League1892CareerBotTest extends BaseTest {
             for (String line : r.seasonLines) {
                 sb.append(line).append('\n');
             }
-            League fl = Leagues.topOf(r.bot.game(), Leagues.ENGLAND_FL);
+            League fl = Leagues.topOf(r.bot.game(), "england-fl");
             if (fl != null) {
                 sb.append(elections(r.bot.game(), fl)).append(membership(r.bot.game())).append('\n');
             }
@@ -151,15 +153,15 @@ class League1892CareerBotTest extends BaseTest {
             calProbe.scan(g);
             calProbe.write(engine());
         }
-        if (Leagues.topOf(g, Leagues.ENGLAND_FL) != null) {
-            write(elections(g, Leagues.topOf(g, Leagues.ENGLAND_FL))); // FIX-APPLICANTS: the meetings, even when a check fails
+        if (Leagues.topOf(g, "england-fl") != null) {
+            write(elections(g, Leagues.topOf(g, "england-fl"))); // FIX-APPLICANTS: the meetings, even when a check fails
         }
         assertEquals(STOP, run.bot.today());
         SaveSizeProbe.assertMay1893Within(SaveSizeProbe.LIMIT_BYTES); // SAVE-93: info line only (no save-size gate)
         GameInvariants.reElectionFillsPlaces("end", g);
         assertTrue(Leagues.inTwoLeagues(g).isEmpty(), "a club in two leagues: " + Leagues.inTwoLeagues(g));
 
-        League fl = Leagues.topOf(g, Leagues.ENGLAND_FL);
+        League fl = Leagues.topOf(g, "england-fl");
         League second = SecondDivision.of(g);
         assertNotNull(fl);
         assertNotNull(second, "the Second Division was formed at the 1892 meeting");

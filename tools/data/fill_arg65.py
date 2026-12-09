@@ -6,7 +6,8 @@ Reads `proposed/club_strength_1965.json` (the club's world percentile bands each
 1965 editions of `seasons/1965/season.json`. A club's sourced men come first: its row of `seasons/1965/squads.json` only
 (a man sourced for 1966 is no evidence for 1965, so 1966 rows are never read). Generated men are
 `generated: true`, `confidence: placeholder`, with a position (`placeholder` source, the 2-3-5 rule of fill_squad) and a
-banded rating (`generated START65-02 ...`). Names come from `name_pools/argentina_1960s.json`. Deterministic; existing
+banded rating (`generated START65-02 ...`). Names come from the game's pool, `gamedata/core/names/argentina.json`, by
+birth decade, sourced men's full names re-drawn (RG-1b, tools/data/name_pool.py; name_pools/argentina_1960s.json is folded into it). Deterministic; existing
 men are never touched or replaced; a second run adds nothing. Writes seasons/1965/squads.json and people.json (staging).
 """
 from __future__ import annotations
@@ -22,12 +23,13 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import fill_squad  # noqa: E402
 import gen_fill  # noqa: E402
+import name_pool as names  # noqa: E402
 import staging as st  # noqa: E402
 
 SEASON = "1965"
 TO = 20
 SEED = 1965
-POOL = HERE / "name_pools" / "argentina_1960s.json"
+COUNTRY = "argentina"  # RG-1b: names from the game's pool, gamedata/core/names/argentina.json (by birth decade)
 STRENGTH = fill_squad.STAGING / "proposed" / "club_strength_1965.json"
 SOURCE = "https://www.rsssf.org/tablesa/arg65.html"
 
@@ -49,26 +51,71 @@ def argentine_clubs(season_doc: dict) -> list:
     return out
 
 
+def entrants(staging: Path, season_doc: dict | None = None) -> list:
+    """ARG65-07b: the clubs the next calendar year's Argentine editions (staged `seasons/<year+1>`) list that no edition of
+    the start season does (Primera D 1966: club-atletico-defensores-unidos, pilar-1965, two new affiliates). They are in the
+    pack's world from the start, in no league, and the 1966 rollover (PyramidRollCall) takes them into their level."""
+    sdoc = season_doc or _read(staging / "seasons" / SEASON / "season.json")
+    path = staging / "seasons" / str(int(SEASON) + 1) / "season.json"
+    if not path.exists():
+        return []
+    have = set(argentine_clubs(sdoc))
+    out = []
+    for c in argentine_clubs(_read(path)):
+        if c not in have and c not in out:
+            out.append(c)
+    return out
+
+
 def fill(staging: Path = fill_squad.STAGING, strength: Path = STRENGTH, to: int = TO, seed: int = SEED, write: bool = True) -> dict:
     """Returns {club: (sourced men kept, generated added)}."""
     sdoc = _read(staging / "seasons" / SEASON / "season.json")
     clubs = argentine_clubs(sdoc)
+    new = entrants(staging, sdoc)
+    clubs = clubs + new
     pct = gen_fill.load_strength(strength)
-    pool = _read(POOL)
-    firsts, lasts = pool["firstNames"], pool["lastNames"]
+    pool = names.load(COUNTRY)
+    firsts = {n for d in pool["decades"] for n in d["firstNames"]}
+    lasts = {n for d in pool["decades"] for n in d["lastNames"]}
     people = _read(staging / "people.json")
     taken = {p["id"] for p in people}
+    people_by = {p["id"]: p for p in people}
     core_people = fill_squad.CORE / "people.json"
     if core_people.exists():
         taken |= {p["id"] for p in _read(core_people)}
     sq_path = staging / "seasons" / SEASON / "squads.json"
     squads = _read(sq_path)
     rows = {r["club"]: r for r in squads}
+    # FIX-REUSE-POOL: an earlier run's filler whose first or last name the game's pool no longer holds (a rebuilt pool bars a
+    # sourced man's names) is dropped, so his slot is redrawn below from the current pool; everyone else stays untouched
+    off = {p["id"] for p in people if gen_fill.is_generated(p) and p.get("country") == COUNTRY and "ARG65-02" in p.get("notes", "")
+           and not (p.get("firstName") in firsts and p.get("lastName") in lasts)}
+    for r in squads:  # FIX-GEN-ALIAS: a filler who shares a name with an earlier man of his squad is dropped (the second man), redrawn below
+        seen = []
+        for m in r["players"]:
+            rec = people_by.get(m)
+            if rec is None or m in off:
+                continue
+            nm = (rec["firstName"], rec["lastName"])
+            if gen_fill.is_generated(rec) and "ARG65-02" in rec.get("notes", "") and any(names.same_name(nm, h) for h in seen):
+                off.add(m)
+            else:
+                seen.append(nm)
+    if off:
+        people[:] = [p for p in people if p["id"] not in off]
+        for r in squads:
+            r["players"] = [m for m in r["players"] if m not in off]
+            for k in ("positions", "ratings"):
+                for m in off & set(r.get(k) or {}):
+                    del r[k][m]
+        taken -= off
     out = {}
     for club in clubs:
         row = rows.get(club)
         if row is None:
-            row = {"club": club, "players": [], "notes": f"ARG65-02: Calendar-year season {SEASON}; no sourced 1965 squad staged."}
+            row = {"club": club, "players": [], "notes": (f"ARG65-07b: a 1966 Primera D entrant (new affiliate), in the world from the {SEASON} start in no "
+                                                  f"league; generated squad (placeholder)." if club in new else
+                                                  f"ARG65-02: Calendar-year season {SEASON}; no sourced 1965 squad staged.")}
             squads.append(row)
             rows[club] = row
         kept = len(row["players"])
@@ -92,8 +139,9 @@ def fill(staging: Path = fill_squad.STAGING, strength: Path = STRENGTH, to: int 
         year = int(SEASON)
         for _ in range(need):
             while True:
-                first, last = rng.choice(firsts), rng.choice(lasts)
                 age = rng.randint(gen_fill.MIN_AGE, gen_fill.MAX_AGE)
+                held = [(people_by[m]["firstName"], people_by[m]["lastName"]) for m in row["players"] if m in people_by]
+                first, last = names.draw_clear(pool, year - age, rng, held, f"{club}|{SEASON}|{seed}")  # FIX-GEN-ALIAS
                 pid = f"{slug(first)}-{slug(last)}-{year - age}"
                 if pid not in taken:
                     break
@@ -101,10 +149,11 @@ def fill(staging: Path = fill_squad.STAGING, strength: Path = STRENGTH, to: int 
             rec = {"id": pid, "firstName": first, "lastName": last, "born": str(year - age), "country": "argentina",
                    "confidence": "placeholder", "generated": True, "sources": [SOURCE],
                    "notes": f"Generated filler for {club} {SEASON} (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; "
-                            f"name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's "
+                            f"name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's "
                             f"strength percentile {p * 100:.1f} (START65-02)."}
             rec["born"] = gen_fill.birth_for(rec, SEASON) or rec["born"]
             people.append(rec)
+            people_by[pid] = rec
             row["players"].append(pid)
             slot = fill_squad.shortest_slot(count)
             count[slot] += 1
@@ -112,7 +161,7 @@ def fill(staging: Path = fill_squad.STAGING, strength: Path = STRENGTH, to: int 
             ratings[pid] = gen_fill.rating_for(pid, SEASON, p)
         out[club] = (kept, need)
     if write:
-        st.write(staging / "people.json", people)
+        st.write_people(staging / "people.json", people)
         st.write(sq_path, squads)
     return out
 
@@ -123,6 +172,9 @@ def main(argv=None) -> int:
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args(argv)
     res = fill(to=a.to, write=not a.dry_run)
+    import dedupe_same_man  # noqa: E402  ARG-DEDUPE65: a re-fill keeps the same-man links
+    dd = dedupe_same_man.apply(dedupe_same_man.STAGING, write=not a.dry_run)
+    print(f"ARG-DEDUPE65: {len(dd['linked'])} same-man links")
     print(f"{len(res)} clubs, {sum(n for _k, n in res.values())} men generated, "
           f"{sum(1 for _k, n in res.values() if n)} clubs topped up")
     return 0

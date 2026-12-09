@@ -99,6 +99,8 @@ class CandidateSourcesTests extends BaseTest {
         person.setPreviousClubId(lateClub);
         p.setPerson(person);
         p.setPosition(Position.values()[0]);
+        // RG-3a: a current game's man has his hidden ceiling (without one the load derives it: FIX-REDDEV)
+        com.rndmodgames.futtoboru.engine.season.Ceiling.assignDerived(p, null);
         g.getFreeAgents().add(p);
         return p;
     }

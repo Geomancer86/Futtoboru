@@ -15,6 +15,7 @@ import com.kotcrab.vis.ui.widget.VisTable;
 import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.rndmodgames.components.DayPicker;
 import com.rndmodgames.futtoboru.engine.holiday.CommitteeHoliday;
+import com.rndmodgames.futtoboru.engine.holiday.Milestones;
 import com.rndmodgames.futtoboru.ui.UiDialogs;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.futtoboru.ui.WrapLabel;
@@ -36,13 +37,25 @@ public final class CommitteeHolidayDialog extends VisDialog {
     public static final String ERROR = "holiday-error";
 
     private final LocalDate today;
+    private final Milestones.Milestone milestone;
     private final Map<CommitteeHoliday.Until, VisRadioButton> choices = new EnumMap<>(CommitteeHoliday.Until.class);
     private final DayPicker dateField;
     private final VisLabel error = new WrapLabel("");
 
     public CommitteeHolidayDialog(LocalDate today, BiConsumer<CommitteeHoliday.Until, LocalDate> onStart) {
+        this(today, null, onStart);
+    }
+
+    /**
+     * ARG-PLAY-8 (D71 Q5): with a milestone, a fourth choice "Jump ahead to the next milestone" (the founding of a
+     * league, the club's first League match) is offered and ticked first; without one the dialog is as before.
+     */
+    public CommitteeHolidayDialog(LocalDate today, Milestones.Milestone milestone,
+            BiConsumer<CommitteeHoliday.Until, LocalDate> onStart) {
         super(LanguageModLoader.getValue("holiday_title"));
         this.today = today;
+        this.milestone = milestone != null && milestone.day() != null && milestone.day().isAfter(today) ? milestone
+                : null;
         // QOL2-U5: a day is picked, never typed; the years cover the two seasons the holiday may last
         dateField = new DayPicker(GameFormat.locale(), today.getYear(), 3, today.plusDays(28));
         setModal(true);
@@ -54,7 +67,11 @@ public final class CommitteeHolidayDialog extends VisDialog {
 
         ButtonGroup<VisRadioButton> group = new ButtonGroup<>();
         for (CommitteeHoliday.Until u : CommitteeHoliday.Until.values()) {
-            String text = u == CommitteeHoliday.Until.DATE ? LanguageModLoader.getValue("holiday_until_date")
+            if (u == CommitteeHoliday.Until.MILESTONE && this.milestone == null) {
+                continue;
+            }
+            String text = u == CommitteeHoliday.Until.MILESTONE ? milestoneText(this.milestone)
+                    : u == CommitteeHoliday.Until.DATE ? LanguageModLoader.getValue("holiday_until_date")
                     : LanguageModLoader.format(u == CommitteeHoliday.Until.SEASON_END ? "holiday_until_season_end"
                             : "holiday_until_league_opening",
                             GameFormat.mediumDate(CommitteeHoliday.dateFor(today, u, null)));
@@ -64,7 +81,8 @@ public final class CommitteeHolidayDialog extends VisDialog {
             choices.put(u, b);
             body.add(b).left().row();
         }
-        choices.get(CommitteeHoliday.Until.LEAGUE_OPENING).setChecked(true);
+        choices.get(this.milestone != null ? CommitteeHoliday.Until.MILESTONE : CommitteeHoliday.Until.LEAGUE_OPENING)
+                .setChecked(true);
 
         dateField.setName(DATE_FIELD);
         VisTable dateRow = new VisTable(true);
@@ -98,7 +116,8 @@ public final class CommitteeHolidayDialog extends VisDialog {
             @Override
             public void changed(ChangeEvent event, Actor actor) {
                 CommitteeHoliday.Until u = chosen();
-                LocalDate picked = u == CommitteeHoliday.Until.DATE ? pickedDate() : null;
+                LocalDate picked = u == CommitteeHoliday.Until.DATE ? pickedDate()
+                        : u == CommitteeHoliday.Until.MILESTONE ? CommitteeHolidayDialog.this.milestone.day() : null;
                 if (u == CommitteeHoliday.Until.DATE && picked == null) {
                     error.setText(LanguageModLoader.getValue("holiday_date_bad"));
                     return;
@@ -118,6 +137,13 @@ public final class CommitteeHolidayDialog extends VisDialog {
         getButtonsTable().pad(UiTheme.space("sm"));
         UiDialogs.closeOnEscape(this, this::close);
         pack();
+    }
+
+    /** ARG-PLAY-8: the milestone's line ("Jump ahead to the next milestone: the ... is founded (7 Mar 1891)") */
+    static String milestoneText(Milestones.Milestone m) {
+        String name = m.name() != null ? m.name() : "";
+        return LanguageModLoader.format(m.kind() == Milestones.Kind.LEAGUE_FOUNDED ? "holiday_until_milestone_founded"
+                : "holiday_until_milestone_match", GameFormat.mediumDate(m.day()), name);
     }
 
     /** The choice ticked. */

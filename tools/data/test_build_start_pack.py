@@ -1,6 +1,8 @@
 """START-89: the start-season pack builder (tools/data/build_start_pack.py) and the shipped season-1889-90 pack."""
 import datetime
 import json
+
+import pytest
 import sys
 from pathlib import Path
 
@@ -82,12 +84,12 @@ def test_the_1892_and_1893_packs_start_with_two_divisions_of_elevens():
 
 
 def test_the_1898_pack_starts_with_two_divisions_of_eighteen_and_1894_98_as_history():
-    """PACK-98: season-1898-99 holds 18 + 18 League clubs that each field eleven, and 1896-97..1897-98 as history (1894-95 and 1895-96 are follow-on packs since PACK-94/95)
+    """PACK-98: season-1898-99 holds 18 + 18 League clubs that each field eleven (1894-95..1897-98 are follow-on packs since PACK-94/95/96/97)
     (season, history, real results with every played match dated)."""
     pack = validate.DEFAULT_ROOT / "season-1898-99"
     manifest = json.loads((pack / "pack.json").read_text(encoding="utf-8"))
     assert manifest["startSeasons"] == ["1898-99"]
-    assert manifest["seasons"] == ["1896-97", "1897-98", "1898-99"]
+    assert manifest["seasons"] == ["1898-99"]
     rec = json.loads((pack / "seasons/1898-99/season.json").read_text(encoding="utf-8"))
     sizes = {e["competition"]: len(e["participants"]) for e in rec["editions"]}
     assert sizes["football-league"] == 18 and sizes["football-league-second"] == 18
@@ -101,12 +103,12 @@ def test_the_1898_pack_starts_with_two_divisions_of_eighteen_and_1894_98_as_hist
 
 
 def test_the_1905_pack_starts_with_two_divisions_of_twenty_and_1899_1905_as_history():
-    """PACK-05: season-1905-06 holds 20 + 20 League clubs that each field eleven, and 1899-1900..1904-05 as history
+    """PACK-05: season-1905-06 holds 20 + 20 League clubs that each field eleven, and 1900-01..1904-05 as history
     (season, history, real results with every played match dated)."""
     pack = validate.DEFAULT_ROOT / "season-1905-06"
     manifest = json.loads((pack / "pack.json").read_text(encoding="utf-8"))
     assert manifest["startSeasons"] == ["1905-06"]
-    assert manifest["seasons"] == ["1899-1900", "1900-01", "1901-02", "1902-03", "1903-04", "1904-05", "1905-06"]
+    assert manifest["seasons"] == ["1900-01", "1901-02", "1902-03", "1903-04", "1904-05", "1905-06"]
     rec = json.loads((pack / "seasons/1905-06/season.json").read_text(encoding="utf-8"))
     sizes = {e["competition"]: len(e["participants"]) for e in rec["editions"]}
     assert sizes["football-league"] == 20 and sizes["football-league-second"] == 20
@@ -279,7 +281,7 @@ def test_a_start_pack_takes_a_free_block_never_the_mods_one():
     for p in validate.DEFAULT_ROOT.iterdir():
         reg = json.loads((p / "ids.json").read_text(encoding="utf-8")) if (p / "ids.json").exists() else None
         if reg:
-            taken[p.name] = tuple(reg["range"])
+            taken[p.name] = validate.ranges_of(reg)[0]
     assert taken["season-1893"] == (90_000, 99_999) and taken["core"] == core
     shipped = taken
     assert not any(a <= 199_999 and 100_000 <= b for a, b in shipped.values()), "the mods' block stays free"
@@ -448,5 +450,560 @@ def test_the_shipped_1965_pack_carries_the_setup_in_pesos():
     manifest = json.loads((pack / "pack.json").read_text(encoding="utf-8"))
     assert manifest["startSeasons"] == ["1965"] and manifest["squadTarget"] == 20 and manifest["level"] == "L1"
     squads = json.loads((pack / "seasons/1965/squads.json").read_text(encoding="utf-8"))
-    assert len(squads) == 80 and all(len(s["players"]) >= 20 for s in squads)
+    # ARG65-07b: 80 + the 2 Primera D 1966 entrants; ER66-06c: + the 12 interior clubs of the 1967-72 Nacional
+    assert len(squads) == 102 and all(len(s["players"]) >= 20 for s in squads)
+    interior = {r["club"] for r in json.loads((validate.DEFAULT_ROOT.parents[4] / "docs/data/staging/proposed/"
+                                               "club_setup_ER66-06c.json").read_text(encoding="utf-8"))}
+    assert len(interior) == 20 and interior <= {s["club"] for s in squads}
+    assert "1966" in manifest["seasons"] and (pack / "seasons/1966/season.json").exists()
     assert all(s["currency"] == "ars-mn" and s["balance"] > 0 and s["manager"] and s["president"] for s in squads)
+
+
+# ---- FIX-BUILD-ATOMIC: a failed build leaves the data root as it was ----
+
+def _snapshot(root):
+    return {p.relative_to(root).as_posix(): p.read_bytes() for p in sorted(root.rglob("*")) if p.is_file()}
+
+
+def _tiny_root(tmp_path):
+    root = tmp_path / "gd"
+    (root / "season-x").mkdir(parents=True)
+    (root / "season-x" / "pack.json").write_text("{}", encoding="utf-8")
+    (root / "season-x" / "ids.json").write_text(json.dumps(
+        {"range": [1, 9], "next": 3, "ids": {"person": {"a": 1, "b": 2}}, "retired": {}}), encoding="utf-8")
+    (root / "index.txt").write_text("season-x\n", encoding="utf-8")
+    return root
+
+
+def _ok_validate(_root):
+    return type("R", (), {"errors": [], "warnings": []})()
+
+
+def test_a_build_naming_a_missing_person_fails_and_leaves_the_root_byte_identical(tmp_path, monkeypatch):
+    import shutil
+    root = _tiny_root(tmp_path)
+    before = _snapshot(root)
+
+    def fake_build(season, pack, work, staging, **kw):  # wipes like the real one, then hits the missing-person check
+        shutil.rmtree(work / pack)
+        raise SystemExit("1 records needed by the season but in neither a pack nor staging: person `ghost`")
+    monkeypatch.setattr(bsp, "build", fake_build)
+    try:
+        bsp.build_atomic("1889-90", "season-x", root, tmp_path / "staging")
+        assert False, "must fail"
+    except SystemExit as e:
+        assert "ghost" in str(e)
+    assert _snapshot(root) == before
+    assert not (tmp_path / ".gd.building").exists()
+
+
+def test_an_ids_json_that_drops_a_number_fails_and_leaves_the_root_untouched(tmp_path, monkeypatch):
+    root = _tiny_root(tmp_path)
+    before = _snapshot(root)
+
+    def fake_build(season, pack, work, staging, **kw):
+        (work / pack / "ids.json").write_text(json.dumps(
+            {"range": [1, 9], "next": 3, "ids": {"person": {"a": 1}}, "retired": {}}), encoding="utf-8")
+        return {}
+    monkeypatch.setattr(bsp, "build", fake_build)
+    monkeypatch.setattr(bsp.validate, "validate", _ok_validate)
+    try:
+        bsp.build_atomic("1889-90", "season-x", root, tmp_path / "staging")
+        assert False, "must fail"
+    except SystemExit as e:
+        assert "append-only" in str(e) and "`b`" in str(e)
+    assert _snapshot(root) == before
+    assert not (tmp_path / ".gd.building").exists() and not (tmp_path / ".gd.old").exists()
+
+
+def test_a_normal_atomic_build_swaps_the_changed_pack_in(tmp_path, monkeypatch):
+    root = _tiny_root(tmp_path)
+
+    def fake_build(season, pack, work, staging, **kw):
+        (work / pack / "new.json").write_text("[]", encoding="utf-8")
+        (work / pack / "ids.json").write_text(json.dumps(
+            {"range": [1, 9], "next": 4, "ids": {"person": {"a": 1, "b": 2, "c": 3}}, "retired": {}}), encoding="utf-8")
+        return {"clubs": 0}
+    monkeypatch.setattr(bsp, "build", fake_build)
+    monkeypatch.setattr(bsp.validate, "validate", _ok_validate)
+    assert bsp.build_atomic("1889-90", "season-x", root, tmp_path / "staging") == {"clubs": 0}
+    assert (root / "season-x" / "new.json").exists()
+    assert json.loads((root / "season-x" / "ids.json").read_text(encoding="utf-8"))["ids"]["person"]["c"] == 3
+    assert (root / "index.txt").read_text(encoding="utf-8") == "season-x\n"
+    assert not (tmp_path / ".gd.building").exists() and not (tmp_path / ".gd.old").exists()
+
+
+def test_a_split_season_has_no_next_calendar_year(tmp_path):
+    """REBUILD65: the England + Scotland rebuild (`--country england,scotland` on 1965-66) no longer parses '1965-66'."""
+    assert bsp.next_calendar_season("1965-66", tmp_path, ["england", "scotland"], {}) is None
+
+
+def _retire_setup(tmp_path, monkeypatch, staged_people):
+    import types
+    root, staging = tmp_path / "gd", tmp_path / "staging"
+    (root / "season-x").mkdir(parents=True)
+    staging.mkdir()
+    reg = {"range": [1, 9], "next": 5, "ids": {"person": {"kept": 1, "filler": 2, "old-gen": 3, "real": 4}},
+           "retired": {"person": ["gone"]}}
+    (root / "season-x" / "ids.json").write_text(json.dumps(reg), encoding="utf-8")
+    (staging / "people.json").write_text(json.dumps(staged_people), encoding="utf-8")
+    ids = {k: set() for k in bsp.validate.KINDS}
+    ids["person"] = {"kept"}
+    scan = types.SimpleNamespace(ids=ids, aliases={k: {} for k in bsp.validate.KINDS},
+                                 registries={"season-x": (reg, "season-x/ids.json")})
+    monkeypatch.setattr(bsp.validate, "scan", lambda r, *a: scan)
+    return root, staging
+
+
+def test_fillers_that_left_the_squads_are_retired_with_their_numbers(tmp_path, monkeypatch):
+    """REBUILD65: staged fillers and the pack's own last-build fillers keep their numbers and go to `retired`."""
+    root, staging = _retire_setup(tmp_path, monkeypatch, [{"id": "filler", "generated": True},
+                                                          {"id": "real", "generated": True}])
+    out = bsp.retire_left_fillers(root, "season-x", staging, {"old-gen"})
+    assert sorted(r for _k, r in out) == ["filler", "old-gen", "real"]
+    reg = json.loads((root / "season-x" / "ids.json").read_text(encoding="utf-8"))
+    assert reg["ids"]["person"] == {"kept": 1, "filler": 2, "old-gen": 3, "real": 4}  # numbers never move
+    assert reg["retired"]["person"] == ["filler", "gone", "old-gen", "real"]
+
+
+def test_a_sourced_man_who_left_the_pack_fails_the_build(tmp_path, monkeypatch):
+    root, staging = _retire_setup(tmp_path, monkeypatch, [{"id": "filler", "generated": True}, {"id": "real"}])
+    try:
+        bsp.retire_left_fillers(root, "season-x", staging, {"old-gen"})
+        assert False, "must fail"
+    except SystemExit as e:
+        assert "`real`" in str(e) and "filler" not in str(e)
+
+
+def test_a_rebuild_carries_over_hand_added_pack_files(tmp_path):
+    """FOLD65: a file the pack.json lists but the builder does not make (CONT-16a qualification.json) survives a rebuild."""
+    out = tmp_path / "season-x"
+    bsp._write(out / "pack.json", {"files": ["clubs.json", "qualification.json", "seasons/1965/squads.json",
+                                             "seasons/1965/extra/notes.json", "missing.json", "ids.json"]})
+    bsp._write(out / "qualification.json", {"slots": 2})
+    bsp._write(out / "seasons" / "1965" / "extra" / "notes.json", {"a": 1})
+    bsp._write(out / "clubs.json", [])
+    bsp._write(out / "seasons" / "1965" / "squads.json", [])
+    got = bsp.carried_files(out)
+    assert sorted(got) == ["qualification.json", "seasons/1965/extra/notes.json"]
+    assert json.loads(got["qualification.json"]) == {"slots": 2}
+    for rel in ("clubs.json", "people.json", "ids.json", "text/en/history.json", "seasons/1966/season.json",
+                "seasons/1965/economy.json", "era/events.json"):
+        assert bsp.BUILT_FILE.match(rel)
+    assert not bsp.BUILT_FILE.match("qualification.json")
+
+
+def _gen(pid):
+    return {"id": pid, "firstName": pid.split("-")[0], "lastName": "x", "generated": True}
+
+
+@pytest.fixture
+def open_pool(monkeypatch):
+    """The synthetic men of the tests below are not in any real pool: every name counts as pooled."""
+    monkeypatch.setattr(bsp, "in_pool", lambda person, pool_of=None: True)
+
+
+def test_reuse_generated_redraws_a_man_the_pool_no_longer_holds():
+    """FIX-REUSE-POOL: a reused man whose first or last name the current pool lacks is not reused (his slot is
+    redrawn, he is retired); the others keep their slots."""
+    pool = {"decades": [{"decade": 1930, "people": 99, "firstNames": {"Ann": 1, "Bob": 1}, "lastNames": {"Roe": 1, "Poe": 1}}]}
+    men = {"ann-roe-1940": ("Ann", "Roe"), "bob-art-1941": ("Bob", "Artime"), "zed-poe-1942": ("Zed", "Poe"),
+           "bob-poe-1943": ("Bob", "Poe")}
+    prev_people = {i: {"id": i, "firstName": f, "lastName": l, "generated": True, "country": "england"} for i, (f, l) in men.items()}
+    prev_squads = [{"club": "c", "players": list(men)}]
+    got = bsp.reuse_generated("c", 4, {"club": "c", "players": []}, prev_squads, prev_people, set(men), set(), set(),
+                              pool_of=lambda _c: pool)
+    assert got["players"] == ["ann-roe-1940", "bob-poe-1943"], "off-pool last name (Artime) and first name (Zed) are dropped"
+    assert bsp.in_pool(prev_people["ann-roe-1940"], lambda _c: pool)
+    assert not bsp.in_pool(prev_people["bob-art-1941"], lambda _c: pool)
+
+
+def test_reuse_generated_keeps_last_builds_men_in_order_and_only_new_slots_are_drawn(open_pool):
+    """FIX-BUILD-CHURN: a rebuild after a name-pool change keeps the club's generated men (no retire, no new number)."""
+    prev_people = {i: _gen(i) for i in ("ann-1940", "bob-1941", "cy-1942")}
+    prev_people["real-1930"] = {"id": "real-1930", "firstName": "real"}  # sourced
+    prev_squads = [{"club": "c", "players": ["real-1930", "ann-1940", "bob-1941", "cy-1942"],
+                    "positions": {"ann-1940": {"position": "GK"}, "bob-1941": {"position": "DF"}},
+                    "ratings": {"cy-1942": {"tier": 2}}}, {"club": "d", "players": ["zed-1900"]}]
+    gen = {"ann-1940", "bob-1941", "cy-1942"}
+    sq = {"club": "c", "players": ["real-1930"]}
+    same = bsp.reuse_generated("c", 3, sq, prev_squads, prev_people, gen, {"real-1930"}, set())
+    assert same["players"] == ["ann-1940", "bob-1941", "cy-1942"], "same staged squad: the same men, in order"
+    assert same["positions"] == {"ann-1940": {"position": "GK"}, "bob-1941": {"position": "DF"}}
+    assert same["ratings"] == {"cy-1942": {"tier": 2}}
+    smaller = bsp.reuse_generated("c", 2, sq, prev_squads, prev_people, gen, {"real-1930"}, set())
+    assert smaller["players"] == ["ann-1940", "bob-1941"], "a slot that is gone drops the last man (he is retired)"
+    bigger = bsp.reuse_generated("c", 5, sq, prev_squads, prev_people, gen, {"real-1930"}, set())
+    assert len(bigger["players"]) == 3, "the caller draws only the 2 new slots"
+    # research put the man into the staged squad or people: he is sourced now, not reused
+    changed = {"club": "c", "players": ["real-1930", "bob-1941"]}
+    got = bsp.reuse_generated("c", 3, changed, prev_squads, prev_people, gen, {"real-1930", "bob-1941"}, set())
+    assert got["players"] == ["ann-1940", "cy-1942"]
+    staged = bsp.reuse_generated("c", 3, sq, prev_squads, prev_people, gen, {"real-1930"}, {"cy-1942"})
+    assert staged["players"] == ["ann-1940", "bob-1941"]
+    new = bsp.reuse_generated("new", 3, {"club": "new", "players": []}, prev_squads, prev_people, gen, set(), set())
+    assert new["people"] == []
+
+
+def test_free_agents_keep_last_builds_men_whatever_the_name_pools_say(tmp_path, open_pool):
+    root, staging = tmp_path / "gd", tmp_path / "st"
+    (root / "core" / "recruitment").mkdir(parents=True)
+    (root / "core" / "recruitment" / "pools.json").write_text("[]", encoding="utf-8")
+    staging.mkdir()
+    n = bsp.FREE_PER_REGION + min(1, bsp.FREE_EXTRA)  # one League club
+    prev = [{"id": f"m{i}-1940", "firstName": f"m{i}", "lastName": "y", "generated": True} for i in range(n)]
+    got = bsp.free_agents("1965-66", {"a"}, set(), root, staging, prev)
+    assert [r["id"] for r in got] == [r["id"] for r in prev]
+
+
+def test_a_name_pool_change_between_builds_keeps_generated_men_and_new_slots_draw_new(tmp_path, monkeypatch, open_pool):
+    """FIX-BUILD-CHURN: the builder's own fill step (reuse_generated + _fill, as build() runs it) on a tiny staging:
+    build 1 draws 6 men; the name pool then changes; build 2 keeps all 6 (same ids and names, so nothing is retired);
+    a club needing 9 keeps the 6 and draws only 3; a shorter squad keeps the first men and the last slots are gone."""
+    import copy
+    staging = tmp_path / "staging"
+    (staging / "seasons" / "1965-66").mkdir(parents=True)
+    (staging / "clubs.json").write_text(json.dumps([{"id": "tiny-fc", "country": "england"}]), encoding="utf-8")
+    (staging / "people.json").write_text("[]", encoding="utf-8")
+    (staging / "seasons" / "1965-66" / "squads.json").write_text("[]", encoding="utf-8")
+    real = bsp.fill_squad.names.load("england")
+
+    def pool_a(_country, *a, **k):
+        return real
+
+    def pool_b(_country, *a, **k):  # the rebuilt pool: 20 surnames gone from every decade, 20 new ones
+        p = copy.deepcopy(real)
+        for dec in p["decades"] if isinstance(p, dict) else p[0]["decades"]:
+            ln = dec["lastNames"]
+            for k_ in list(ln)[:20]:
+                del ln[k_]
+            for i in range(20):
+                ln[f"Scratchname{i}"] = 5
+        return p
+
+    def build(pool, need, prev_squads, prev_people):
+        monkeypatch.setattr(bsp.fill_squad.names, "load", pool)
+        sq = {"club": "tiny-fc", "players": []}
+        kept = bsp.reuse_generated("tiny-fc", need, sq, prev_squads, prev_people, set(prev_people), set(), set())
+        men, squad = list(kept["people"]), {"club": "tiny-fc", "players": list(kept["players"]),
+                                           "positions": dict(kept["positions"]), "ratings": dict(kept["ratings"])}
+        if need > len(men):
+            row = {"club": "tiny-fc", "players": list(kept["players"]), "positions": dict(kept["positions"])}
+            batch = bsp._fill(row, "1965-66", len(row["players"]) + need - len(men), staging, {r["id"] for r in men})
+            men += batch["people"]
+            squad["players"] += batch["squad"]["players"]
+            squad["positions"].update(batch["squad"]["positions"])
+            squad["ratings"].update(batch["squad"]["ratings"])
+        return men, squad
+
+    men1, squad1 = build(pool_a, 6, [], {})
+    assert len(men1) == 6
+    prev_people = {r["id"].lower(): r for r in men1}
+    men2, squad2 = build(pool_b, 6, [squad1], prev_people)
+    assert [(r["id"], r["firstName"], r["lastName"]) for r in men2] == [(r["id"], r["firstName"], r["lastName"]) for r in men1]
+    assert squad2 == squad1, "same men, positions and ratings: nothing retired, nothing to number"
+    men3, squad3 = build(pool_b, 9, [squad1], prev_people)
+    assert squad3["players"][:6] == squad1["players"] and len(squad3["players"]) == 9
+    assert len({r["id"] for r in men3}) == 9, "only the 3 new slots are drawn"
+    men4, squad4 = build(pool_b, 4, [squad1], prev_people)
+    assert squad4["players"] == squad1["players"][:4], "the slots that are gone drop the last men (retired by the build)"
+    # without the reuse (the old behaviour) the new pool gives other men
+    redrawn, _ = build(pool_b, 6, [], {})
+    assert {r["id"] for r in redrawn} != {r["id"] for r in men1}
+
+
+def test_a_british_founded_club_keeps_only_men_of_its_name_pool_and_other_clubs_do_not_churn(open_pool):
+    """ARG-PLAY-8b: a staged `namePool` (St. Andrew's, Old Caledonians: Scots in Argentina) redraws men of another pool
+    (they retire); a club without one keeps its men exactly as FIX-BUILD-CHURN says."""
+    prev_people = {i: {**_gen(i), "country": "argentina"} for i in ("ann-1940", "bob-1941")}
+    prev_squads = [{"club": "c", "players": ["ann-1940", "bob-1941"]}]
+    gen = set(prev_people)
+    sq = {"club": "c", "players": []}
+    assert bsp.reuse_generated("c", 2, sq, prev_squads, prev_people, gen, set(), set())["players"] == ["ann-1940", "bob-1941"]
+    assert bsp.reuse_generated("c", 2, sq, prev_squads, prev_people, gen, set(), set(), name_pool="argentina")["players"] == ["ann-1940", "bob-1941"]
+    assert bsp.reuse_generated("c", 2, sq, prev_squads, prev_people, gen, set(), set(), name_pool="scotland")["players"] == []
+
+
+def test_fillers_of_a_club_with_a_name_pool_draw_that_countrys_names(tmp_path):
+    staging = tmp_path / "staging"
+    (staging / "seasons" / "1890").mkdir(parents=True)
+    (staging / "clubs.json").write_text(json.dumps([{"id": "kirk-fc", "country": "argentina", "namePool": "scotland"},
+                                                    {"id": "plain-fc", "country": "argentina"}]), encoding="utf-8")
+    (staging / "people.json").write_text("[]", encoding="utf-8")
+    (staging / "seasons" / "1890" / "squads.json").write_text("[]", encoding="utf-8")
+    kirk = bsp._fill({"club": "kirk-fc", "players": []}, "1890", 6, staging, set())["people"]
+    plain = bsp._fill({"club": "plain-fc", "players": []}, "1890", 6, staging, set())["people"]
+    assert {p["country"] for p in kirk} == {"scotland"} and {p["country"] for p in plain} == {"argentina"}
+
+
+def test_a_rebuild_honours_the_pack_squad_target_and_never_shrinks_a_squad():
+    """FIX-SQUADTARGET: pack.json `squadTarget` is a floor of the build; a pack that sets none adds none."""
+    assert bsp.pack_squad_floor({"squadTarget": 16}) == 16
+    assert bsp.pack_squad_floor({}) == 0 and bsp.pack_squad_floor(None) == 0
+    assert bsp.pack_squad_floor({"squadTarget": 0}) == 0
+    root = Path(__file__).resolve().parents[2] / "futtoboru-core/src/main/resources/gamedata"
+    m = json.loads((root / "season-1893/pack.json").read_text(encoding="utf-8"))
+    assert bsp.pack_squad_floor(m) == 16
+
+
+def test_a_rebuild_keeps_hand_added_fields_of_grounds_and_the_season_record(tmp_path):
+    """FIX-BUILD-HANDFIELDS (D31): keys the builder does not produce survive; the builder's values win on overlap."""
+    pack = tmp_path / "season-x"
+    (pack / "seasons" / "x").mkdir(parents=True)
+    (pack / "grounds.json").write_text(json.dumps([{"id": "g1", "name": "Old", "handFlag": 7},
+                                                   {"id": "g2", "name": "Gone", "hand": 1}]), encoding="utf-8")
+    (pack / "seasons" / "x" / "season.json").write_text(json.dumps(
+        {"id": "x", "name": "Old", "companions": ["y"], "rollover": "06-01",
+         "calendar": {"league": {"founding": "04-17", "opens": "08-21"}, "cups": [{"id": "c", "note": "kept"}]}}), encoding="utf-8")
+    (pack / "people.json").write_text("[]", encoding="utf-8")
+    hand = bsp.hand_fields(pack)
+    assert set(hand) == {"grounds.json", "seasons/x/season.json"}, "only the files people edit by hand"
+    grounds = bsp.keep_hand_fields([{"id": "g1", "name": "New"}, {"id": "g3", "name": "Fresh"}], hand["grounds.json"])
+    assert grounds == [{"id": "g1", "name": "New", "handFlag": 7}, {"id": "g3", "name": "Fresh"}]
+    season = bsp.keep_hand_fields({"id": "x", "name": "New", "calendar": {"league": {"opens": "08-28"}, "cups": [{"id": "c"}]}},
+                                  hand["seasons/x/season.json"])
+    assert season["companions"] == ["y"] and season["rollover"] == "06-01"
+    assert season["name"] == "New" and season["calendar"]["league"] == {"founding": "04-17", "opens": "08-28"}
+    assert season["calendar"]["cups"] == [{"id": "c", "note": "kept"}]
+
+
+def test_a_squad_top_up_never_draws_a_last_build_free_man_or_filler(tmp_path):
+    """FIX-BUILD-STABLE (bug 1, 1898-99 churned 37 men a rebuild): the ids of the last build's free men and generated men
+    are reserved, so the second build's draws (same seeds) cannot take one and the second build is a no-op."""
+    prev_people = {"ann-roe-1870": {"id": "Ann-Roe-1870", "generated": True}, "real-1860": {"id": "real-1860"}}
+    got = bsp.reserved_ids(["Free-Man-1871"], prev_people, {"ann-roe-1870"})
+    assert {"Free-Man-1871", "free-man-1871", "Ann-Roe-1870", "ann-roe-1870"} <= got and "real-1860" not in got
+    staging = tmp_path / "staging"
+    (staging / "seasons" / "1898-99").mkdir(parents=True)
+    (staging / "clubs.json").write_text(json.dumps([{"id": "tiny-fc", "country": "england"}]), encoding="utf-8")
+    (staging / "people.json").write_text("[]", encoding="utf-8")
+    first = bsp._fill({"club": "tiny-fc", "players": []}, "1898-99", 5, staging, set())["people"]
+    again = bsp._fill({"club": "tiny-fc", "players": []}, "1898-99", 5, staging, set())["people"]
+    assert [p["id"] for p in again] == [p["id"] for p in first], "same seed, same draw: why the ids must be reserved"
+    prev = {p["id"].lower(): p for p in first}
+    later = bsp._fill({"club": "tiny-fc", "players": []}, "1898-99", 5, staging,
+                      bsp.reserved_ids([], prev, set(prev)))["people"]
+    assert not {p["id"] for p in later} & {p["id"] for p in first}
+
+
+def test_a_start_pack_keeps_its_numbered_records_its_season_does_not_name():
+    """FIX-BUILD-STABLE (bug 2): season-1893 holds the 1965 Argentine B/C/D, Metropolitano and Nacional competitions
+    (C2-18c, numbered there); its rebuild keeps them (the guard refused it: '5 numbered sourced records left the pack').
+    A record another pack holds, an unnumbered one and a person are not kept by this rule."""
+    held = {"competition": {"argentine-primera-b": {}, "argentine-nacional": {}, "loose": {}, "elsewhere-cup": {}},
+            "club": {"st-andrews": {}}, "person": {"gen-1870": {}}}
+    ids = {"ids": {"competition": {"argentine-primera-b": 1, "argentine-nacional": 2, "elsewhere-cup": 3},
+                   "club": {"st-andrews": 4}, "person": {"gen-1870": 5}}}
+    got = bsp.held_to_keep(held, ids, {"competition": {"elsewhere-cup"}, "club": set()})
+    assert sorted(got) == [("club", "st-andrews"), ("competition", "argentine-nacional"),
+                           ("competition", "argentine-primera-b")]
+    shipped = validate.DEFAULT_ROOT / "season-1893"
+    comps = {c["id"] for c in json.loads((shipped / "competitions.json").read_text(encoding="utf-8"))}
+    assert {"argentine-primera-b", "argentine-primera-c", "argentine-primera-d", "argentine-metropolitano",
+            "argentine-nacional"} <= comps
+
+
+def test_a_staged_next_year_calendar_note_and_rollover_reach_the_pack(tmp_path):
+    """FIX-BUILD-STABLE (bug 3): ER66-06b's note (and the 1 January rollover) live in staging seasons/1966, so the
+    season-1965 rebuild writes them instead of overwriting the hand edit."""
+    (tmp_path / "seasons" / "1966").mkdir(parents=True)
+    (tmp_path / "seasons" / "1966" / "season.json").write_text(json.dumps(
+        {"id": "1966", "countryCalendars": [{"country": "argentina", "notes": "ER66-06b: 1 January", "rollover": "01-01"},
+                                            {"country": "chile", "notes": "other"}], "editions": []}), encoding="utf-8")
+    rec = bsp.next_calendar_season("1965", tmp_path, ["argentina"], {})
+    assert rec["countryCalendars"] == [{"country": "argentina", "notes": "ER66-06b: 1 January", "rollover": "01-01"}]
+    staged = json.loads((bsp.DEFAULT_STAGING / "seasons" / "1966" / "season.json").read_text(encoding="utf-8"))
+    arg = next(c for c in staged["countryCalendars"] if c["country"] == "argentina")
+    assert "ER66-06b" in arg["notes"] and arg["rollover"] == "01-01"
+    shipped = json.loads((validate.DEFAULT_ROOT / "season-1965" / "seasons" / "1966" / "season.json").read_text(encoding="utf-8"))
+    assert shipped["countryCalendars"][0]["notes"] == arg["notes"]
+
+
+def test_in_pool_accepts_a_man_drawn_from_englands_fallback_pool():
+    """FIX-BUILD-STABLE: the 1893 Argentine fillers were drawn from England's pool before Argentina had one; they stay."""
+    pools = {"argentina": {"decades": [{"firstNames": {"Juan": 1}, "lastNames": {"Perez": 1}}]},
+             "england": {"decades": [{"firstNames": {"William": 1}, "lastNames": {"Thompson": 1}}]}}
+    assert bsp.in_pool({"firstName": "William", "lastName": "Thompson", "country": "argentina"}, pools.get)
+    assert bsp.in_pool({"firstName": "Juan", "lastName": "Perez", "country": "argentina"}, pools.get)
+    assert not bsp.in_pool({"firstName": "Zed", "lastName": "Thompson", "country": "argentina"}, pools.get)
+    assert bsp.fill_squad.slug("Felipe García") == "felipe-garcia"
+
+
+def test_a_numbered_man_staging_merged_into_another_id_becomes_an_alias(tmp_path):
+    """FIX-OLDPACKS root 1 (1889-90, 1892-93, 1905-06 refused: arthur-worrall-1865-2, tom-waddell-1865,
+    alex-robertson-1865-4 'left the pack'): dedupe.json merged the numbered id into a kept id (chains followed); the old id
+    becomes an alias of the loaded kept man (it keeps its number), not a refusal. A merge whose kept man is loaded
+    nowhere, a remove-squad-entries-only row and a still-live id give no alias; the pack's earlier aliases stay."""
+    (tmp_path / "proposed").mkdir()
+    (tmp_path / "proposed" / "dedupe.json").write_text(json.dumps([
+        {"keep": "arthur-worrall-1865-2", "drop": "arthur-worrall-1865"},
+        {"keep": "arthur-worrall-1869", "drop": "arthur-worrall-1865-2"},
+        {"keep": "tom-waddell-1870", "drop": "tom-waddell-1865"},
+        {"keep": "nobody-1870", "drop": "ghost-1865"},
+        {"keep": "x-1870", "drop": "only-entries-1865", "mode": "remove-squad-entries-only"},
+        {"keep": "live-1870", "drop": "live-1865"}]), encoding="utf-8")
+    ids = {"ids": {"person": {"arthur-worrall-1865-2": 1, "tom-waddell-1865": 2, "ghost-1865": 3,
+                              "only-entries-1865": 4, "live-1865": 5, "old-1865": 6}}}
+    loaded = {"arthur-worrall-1869", "tom-waddell-1870", "x-1870", "live-1870", "live-1865"}
+    got = bsp.dedupe_aliases(tmp_path, ids, loaded, {"old-1865": "old-1866"})
+    assert got == {"arthur-worrall-1865-2": "arthur-worrall-1869", "tom-waddell-1865": "tom-waddell-1870",
+                   "old-1865": "old-1866"}
+    shipped = json.loads((validate.DEFAULT_ROOT / "season-1889-90" / "aliases.json").read_text(encoding="utf-8"))
+    assert shipped["person"]["arthur-worrall-1865-2"] == "arthur-worrall-1869"
+
+
+def test_a_follow_on_pack_rebuilds_as_one_and_a_carried_edition_brings_no_new_squads(tmp_path):
+    """FIX-OLDPACKS root 2 (1890-91 refused: scottish-cup-1890-91 'left the pack'): season-1890-91 was built --follow-on
+    (PACK-90) and later made a Scottish start by hand; a plain rebuild ran it as a start pack (no carried Scottish Cup).
+    A pack whose manifest says follow-on rebuilds as one; the hand-carried edition is reported, and it pulls in no
+    staged squad the pack did not hold (R-38's Moffat row names a Hearts man: two squads, no moves)."""
+    (tmp_path / "pack.json").write_text(json.dumps({"name": "Season 1890-91 (follow-on season; a Scottish start season)",
+                                                    "startSeasons": ["1890-91"]}), encoding="utf-8")
+    assert bsp.was_follow_on(tmp_path)
+    (tmp_path / "pack.json").write_text(json.dumps({"name": "Season 1892-93 (start season)"}), encoding="utf-8")
+    assert not bsp.was_follow_on(tmp_path) and not bsp.was_follow_on(tmp_path / "missing")
+    rec = {"editions": [{"id": "fl-1890-91", "competition": "fl", "participants": ["a"]}]}
+    prev = {"editions": [{"id": "fl-1890-91", "competition": "fl", "participants": ["a"]},
+                         {"id": "scottish-cup-1890-91", "competition": "scottish-cup", "participants": ["hearts", "moffat"]}]}
+    assert bsp.carry_unowned(rec, prev) == {"scottish-cup-1890-91"}
+    assert [e["id"] for e in rec["editions"]] == ["fl-1890-91", "scottish-cup-1890-91"]
+    assert bsp.carry_unowned({"editions": []}, None) == set()
+    shipped = json.loads((validate.DEFAULT_ROOT / "season-1890-91" / "pack.json").read_text(encoding="utf-8"))
+    assert shipped["startSeasons"] == ["1890-91"] and "follow-on" in shipped["name"]
+    season = json.loads((validate.DEFAULT_ROOT / "season-1890-91" / "seasons" / "1890-91" / "season.json")
+                        .read_text(encoding="utf-8"))
+    assert "scottish-cup-1890-91" in {e["id"] for e in season["editions"]}
+
+
+def test_a_default_rebuild_keeps_the_packs_countries(tmp_path):
+    """FIX-OLDPACKS root 3 (1905-06, 1919-20, 1925-26 pulled in thousands of lines): R-834's folded Mexico league joined the
+    staged England seasons; a default rebuild keeps the pack's countries (Mexico only by --country): its editions,
+    calendars, edition-only sources and clubs stay out. The competition names no country: its clubs' country counts."""
+    comps = {"fl": {"country": "england"}, "liga-mx": {}}
+    clubs = {"a": {"country": "england"}, "mx-1": {"country": "mexico"}, "mx-2": {"country": "mexico"}}
+    rec = {"countries": ["england", "mexico"], "sources": ["fl-src", "mx-src"],
+           "editions": [{"id": "fl-1905-06", "competition": "fl", "participants": ["a"], "sources": ["fl-src"]},
+                        {"id": "liga-mx-1905-06", "competition": "liga-mx", "participants": ["mx-1", "mx-2"],
+                         "sources": ["mx-src"]}],
+           "countryCalendars": [{"country": "mexico"}]}
+    left = bsp.keep_held_countries(rec, ["england"], comps, clubs)
+    assert left == {"mx-1", "mx-2"}
+    assert rec == {"countries": ["england"], "sources": ["fl-src"],
+                   "editions": [{"id": "fl-1905-06", "competition": "fl", "participants": ["a"], "sources": ["fl-src"]}]}
+    same = {"countries": ["england", "scotland"], "editions": [{"competition": "sl"}]}
+    assert bsp.keep_held_countries(same, ["england", "scotland"], {}, {}) == set() and len(same["editions"]) == 1
+    assert bsp.keep_held_countries(dict(same), None, {}, {}) == set()
+    for pack, season in (("season-1905-06", "1905-06"), ("season-1919-20", "1919-20"), ("season-1925-26", "1925-26")):
+        shipped = json.loads((validate.DEFAULT_ROOT / pack / "seasons" / season / "season.json").read_text(encoding="utf-8"))
+        assert shipped["countries"] == ["england"]
+        assert not any("mexic" in e["competition"] for e in shipped["editions"])
+
+
+def test_a_rebuild_keeps_the_held_placeholder_ground_capacity():
+    """FIX-OLDPACKS root 4 (1890-91: Hyde Road 10,000 -> 3,000): a ground with no sourced capacity keeps the placeholder
+    the pack's last build gave it (a moved-in 1892-93 League copy); only a ground new to the pack draws one."""
+    assert bsp.placeholder_capacity({"capacity": 10000}, "1890-91", False) == 10000
+    assert bsp.placeholder_capacity(None, "1890-91", False) == bsp.OTHER_CAPACITY
+    assert bsp.placeholder_capacity({}, "1890-91", True) == bsp.LEAGUE_CAPACITY
+
+
+def test_a_follow_on_needs_the_clubs_of_its_carried_editions(tmp_path):
+    """FIX-FALKIRK (D31): season-1891-92 --follow-on failed (62 validate errors, unknown club `falkirk`): the needs of a
+    follow-on rebuild came from the staged season.json, which lacks the hand-carried Scottish Cup, so Falkirk (held by
+    the pack, a Scottish Cup club with no squad row) was needed by nothing and left the pack. The needs now come from the
+    season as the pack ships it: carried editions in, editions the pack does not ship out."""
+    sdir = tmp_path / "staged"
+    sdir.mkdir()
+    (sdir / "season.json").write_text(json.dumps({"editions": [
+        {"id": "fl-1891-92", "competition": "fl", "participants": ["a"]},
+        {"id": "mx-1891-92", "competition": "mx", "participants": ["mex"]}]}), encoding="utf-8")
+    (sdir / "history.json").write_text(json.dumps([{"clubs": ["h"]}]), encoding="utf-8")
+    rec = {"countries": ["england", "scotland"],
+           "editions": [{"id": "fl-1891-92", "competition": "fl", "participants": ["a"]}]}
+    prev = {"editions": [{"id": "scottish-cup-1891-92", "competition": "scottish-cup", "participants": ["a", "falkirk"]}]}
+    assert bsp.carry_unowned(rec, prev) == {"scottish-cup-1891-92"}
+    need = bsp.follow_on_needs([{"club": "b", "players": ["p-1870"]}], rec, sdir)
+    assert need["club"] == {"a", "b", "falkirk", "h"}, "carried edition clubs are needed; the staged-only `mex` is not"
+    assert need["competition"] == {"fl", "scottish-cup"} and need["person"] == {"p-1870"}
+    held = json.loads((validate.DEFAULT_ROOT / "season-1891-92" / "clubs.json").read_text(encoding="utf-8"))
+    assert "falkirk" in {c["id"] for c in held}, "the shipped 1891-92 pack holds Falkirk (its Scottish Cup names it)"
+
+
+def test_carry_positions_takes_the_nearest_other_season_row_and_never_invents(tmp_path):
+    """POS-99: a man with no row for the season takes the sourced row of the nearest other season; none = no row."""
+    import carry_positions as cp
+    prop = tmp_path / "proposed"
+    prop.mkdir()
+    sdir = tmp_path / "seasons" / "1899-1900"
+    sdir.mkdir(parents=True)
+    u1, u2 = "https://en.wikipedia.org/wiki/A1", "https://en.wikipedia.org/wiki/A2"
+    (prop / "positions_X.json").write_text(json.dumps({"rows": [
+        {"person": "a", "club": "c1", "season": "1892-93", "position": "forward", "source": u1},
+        {"person": "a", "club": "c1", "season": "1898-99", "position": "half-back", "source": u2},
+        {"person": "b", "club": "c1", "season": "1899-1900", "position": "goalkeeper", "source": u1},
+        {"person": "b", "club": "c1", "season": "1898-99", "position": "forward", "source": u1},
+        {"person": "d", "club": "c1", "season": "1898-99", "position": "forward", "source": "placeholder"}]}),
+        encoding="utf-8")
+    (sdir / "squads.json").write_text(json.dumps([{"club": "c1", "players": ["a", "b", "d", "e"]}]), encoding="utf-8")
+    rows = cp.carry_rows("1899-1900", tmp_path)
+    assert [(r["person"], r["position"], r["source"]) for r in rows] == [("a", "half-back", u2)]
+
+
+def test_carry_positions_three_season_limit_and_no_overwrite(tmp_path):
+    """POS-CARRY: a row more than 3 seasons away is not carried; a this-season row (any sidecar, any club) or a sourced
+    staged-squad position is never overwritten."""
+    import carry_positions as cp
+    prop = tmp_path / "proposed"
+    prop.mkdir()
+    sdir = tmp_path / "seasons" / "1899-1900"
+    sdir.mkdir(parents=True)
+    u = "https://en.wikipedia.org/wiki/X"
+    rows = [{"person": "near", "club": "c1", "season": "1896-97", "position": "forward", "source": u},
+            {"person": "far", "club": "c1", "season": "1895-96", "position": "forward", "source": u},
+            {"person": "after", "club": "c1", "season": "1902-03", "position": "half-back", "source": u},
+            {"person": "has", "club": "c2", "season": "1898-99", "position": "forward", "source": u},
+            {"person": "has", "club": "c2", "season": "1899-1900", "position": "goalkeeper", "source": u},
+            {"person": "sq", "club": "c1", "season": "1898-99", "position": "forward", "source": u},
+            {"person": "club", "club": "c1", "season": "1898-99", "position": "forward",
+             "source": "https://en.wikipedia.org/wiki/1898–99_Sunderland_A.F.C._season"}]
+    (prop / "positions_X.json").write_text(json.dumps({"rows": rows}), encoding="utf-8")
+    (sdir / "squads.json").write_text(json.dumps([{"club": "c1", "players": ["near", "far", "after", "sq", "club"],
+        "positions": {"sq": {"position": "goalkeeper", "source": u}}}, {"club": "c2", "players": ["has"]}]), encoding="utf-8")
+    got = cp.carry_rows("1899-1900", tmp_path)
+    assert [(r["person"], r["position"]) for r in got] == [("after", "half-back"), ("near", "forward")]
+    assert all(r["confidence"] == "low" and "carried from" in r["note"] for r in got)
+
+def test_a_start_mode_rebuild_of_a_follow_on_pack_is_refused(tmp_path):
+    """RAT90-DATA guard: build() without follow_on on a pack whose manifest says follow-on stops, naming the flag."""
+    (tmp_path / "season-1894-95").mkdir()
+    (tmp_path / "season-1894-95" / "pack.json").write_text(json.dumps({"name": "Season 1894-95 (follow-on season)"}),
+                                                           encoding="utf-8")
+    with pytest.raises(SystemExit) as e:
+        bsp.build("1894-95", "season-1894-95", tmp_path, bsp.DEFAULT_STAGING, follow_on=False)
+    assert "--follow-on" in str(e.value) and "season-1894-95" in str(e.value)
+
+
+def test_rename_log_aliases_read_the_pack_rows_only_and_chains_collapse(tmp_path):
+    """FIX-GEN-ALIAS: aliases.json is built from inputs (rename logs, dedupe rows), never from the pack's old file."""
+    d = tmp_path / "renames"
+    d.mkdir()
+    def tsv(*rows):
+        return "\n".join(["\t".join(("pack", "old id", "new id"))] + ["\t".join(r) for r in rows]) + "\n"
+
+    (d / "a.tsv").write_text(tsv(("season-x", "a-1865", "a-u"), ("season-y", "b-1865", "b-1940")), encoding="utf-8")
+    (d / "b.tsv").write_text(tsv(("season-x", "a-u", "a-1941")), encoding="utf-8")
+    log = bsp.rename_log_aliases(d, "season-x")
+    assert log == {"a-1865": "a-u", "a-u": "a-1941"}
+    assert bsp.collapse_chains(log, {"a-1941"}) == {"a-1865": "a-1941", "a-u": "a-1941"}
+    assert bsp.collapse_chains({"gone-1": "gone-2"}, {"a-1941"}) == {}  # target not loaded: stale, dropped
+    assert bsp.rename_log_aliases(tmp_path / "none", "season-x") == {}
+
+
+def test_reuse_generated_drops_the_second_namesake(tmp_path):
+    ppl = {"jim-kemp-1944": {"id": "jim-kemp-1944", "firstName": "Jim", "lastName": "Kemp", "country": "england"},
+           "jimmy-kemp-1942": {"id": "jimmy-kemp-1942", "firstName": "Jimmy", "lastName": "Kemp", "country": "england"},
+           "ron-pye-1943": {"id": "ron-pye-1943", "firstName": "Ron", "lastName": "Pye", "country": "england"}}
+    prev = [{"club": "c", "players": list(ppl)}]
+    out = bsp.reuse_generated("c", 3, {"players": []}, prev, ppl, set(ppl), set(), set(), pool_of=lambda c: {"decades": [
+        {"firstNames": {"Jim": 1, "Jimmy": 1, "Ron": 1}, "lastNames": {"Kemp": 1, "Pye": 1}}]})
+    assert out["players"] == ["jim-kemp-1944", "ron-pye-1943"]

@@ -31,7 +31,8 @@ public final class AtmosphereEra {
             "match-flares", "breath-vapour", "chimney-smoke", "train-steam", "fog", "town-lamps", "pitch-lamps",
             "lamp-moths", "whitewashed-ball", "fireworks-display", "fireworks-squibs", "umpires-with-flags",
             "referee-linesmen", "reporter-pigeon", "wall-watchers", "women-in-crowd", "band", "goal-handshake",
-            "darkness-cue", "goal-toss-paper", "flares-smoke-bombs", "glowing-insects");
+            "darkness-cue", "goal-toss-paper", "flares-smoke-bombs", "glowing-insects", "crowd-hats", "crowd-scarves",
+            "crowd-rosettes", "bunting", "flags", "gala-track", "press-photographers", "adverts", "adverts-boards", "tv-gantry", "hawkers", "hawkers-cards", "hawkers-programmes", "hawkers-short-jackets", "press-bulb");
 
     /** The event kinds of a fixture (1.3). */
     public static final Set<String> EVENTS = Set.of("league", "cup", "friendly", "cup-tie-big", "exhibition",
@@ -60,12 +61,30 @@ public final class AtmosphereEra {
     }
 
     /** No rows: every look is off. */
-    public static final AtmosphereEra EMPTY = new AtmosphereEra(Collections.emptyList());
+    public static final AtmosphereEra EMPTY = new AtmosphereEra(Collections.emptyList(), null);
 
     private final List<Row> rows;
+    /** DC-06w (D80): the file's {@code defaultRegion}: the region a country with no row of its own reads (null: none) */
+    private final String defaultRegion;
 
-    private AtmosphereEra(List<Row> rows) {
+    private AtmosphereEra(List<Row> rows, String defaultRegion) {
         this.rows = Collections.unmodifiableList(rows);
+        this.defaultRegion = defaultRegion;
+    }
+
+    /**
+     * DC-06w (D80: a new country is data only): the region a match in {@code country} (a data id) reads: the country
+     * itself when a row names it, else the table's {@code defaultRegion} (a later pack's wins), else the country.
+     */
+    public String region(String country) {
+        if (country != null) {
+            for (Row r : rows) {
+                if (r.region().contains(country)) {
+                    return country;
+                }
+            }
+        }
+        return defaultRegion != null ? defaultRegion : country;
     }
 
     public List<Row> rows() {
@@ -78,8 +97,9 @@ public final class AtmosphereEra {
      */
     public Verdict allow(String effect, LocalDate day, String region, Set<String> eventKinds) {
         Row best = null;
+        String reg = regionFor(effect, region);
         for (Row r : rows) {
-            if (!r.active() || !r.effect().equals(effect) || !r.covers(day) || !r.inRegion(region)) {
+            if (!r.active() || !r.effect().equals(effect) || !r.covers(day) || !r.inRegion(reg)) {
                 continue;
             }
             if (r.event() != null && (eventKinds == null || !eventKinds.contains(r.event()))) {
@@ -93,6 +113,26 @@ public final class AtmosphereEra {
             return Verdict.DENY;
         }
         return new Verdict(true, curve(best.share(), day), best.rarity(), best.id());
+    }
+
+    /**
+     * The region an effect is read in: {@code region} when any row of that effect covers it (by name or {@code *}),
+     * else the table's {@code defaultRegion} (per effect: a country with a row of its own for one effect still gets
+     * the default's rows of every other effect).
+     */
+    private String regionFor(String effect, String region) {
+        if (defaultRegion == null || defaultRegion.equals(region)) {
+            return region;
+        }
+        boolean named = false;
+        for (Row r : rows) {
+            if (r.effect().equals(effect) && r.inRegion(region)) {
+                return region;
+            }
+            named |= r.region().contains(region);
+        }
+        // a region no row names at all is left as it is (region() maps such a country to the default itself)
+        return named ? defaultRegion : region;
     }
 
     /** The share of the matching row (its curve value on that day, or 1.0); 0 when denied. */
@@ -126,8 +166,10 @@ public final class AtmosphereEra {
      */
     public static AtmosphereEra parse(List<String> filesJson) {
         Map<String, Row> byId = new LinkedHashMap<>();
+        String defaultRegion = null;
         for (String text : filesJson) {
             JsonValue root = new JsonReader().parse(text);
+            defaultRegion = root.getString("defaultRegion", defaultRegion);
             JsonValue list = root.get("rows");
             if (list == null) {
                 throw new IllegalArgumentException("atmosphere file has no `rows`");
@@ -139,7 +181,7 @@ public final class AtmosphereEra {
         }
         List<Row> rows = new ArrayList<>(byId.values());
         checkOverlap(rows);
-        return new AtmosphereEra(rows);
+        return new AtmosphereEra(rows, defaultRegion);
     }
 
     private static Row readRow(JsonValue j) {
@@ -208,7 +250,7 @@ public final class AtmosphereEra {
     }
 
     /** A year int, or yyyy / yyyy-mm / yyyy-mm-dd; {@code last}: the last day of the span (a `to`). Null when absent. */
-    private static LocalDate bound(String id, JsonValue v, boolean last) {
+    static LocalDate bound(String id, JsonValue v, boolean last) {
         if (v == null || v.isNull()) {
             return null;
         }

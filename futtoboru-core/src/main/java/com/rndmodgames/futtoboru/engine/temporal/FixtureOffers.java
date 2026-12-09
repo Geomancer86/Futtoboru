@@ -56,8 +56,13 @@ public final class FixtureOffers {
 
     /** The terms the visitors ask on {@code day}: their economy's figures, moved by a seeded factor. */
     public static FriendlyTerms termsFor(SaveGame game, Club visitor, LocalDate day, RandomSource random) {
+        return termsFor(game, visitor, null, day, random);
+    }
+
+    /** ECO65-PH3: as above at the ground of {@code home} (null = the visitors' figure alone) */
+    public static FriendlyTerms termsFor(SaveGame game, Club visitor, Club home, LocalDate day, RandomSource random) {
         var economy = ClubEconomies.of(game, visitor, day);
-        int guarantee = (int) Math.round(economy.getFriendlyGuarantee() * (JITTER_LOW + JITTER_SPAN * random.nextDouble()));
+        int guarantee = (int) Math.round(economy.guaranteeAt(home, visitor) * (JITTER_LOW + JITTER_SPAN * random.nextDouble()));
         int share = (int) Math.round(economy.getFriendlyGateShare() * 100
                 * (JITTER_LOW + JITTER_SPAN * random.nextDouble()));
         return new FriendlyTerms(Math.max(0, guarantee), Math.max(0, share));
@@ -69,15 +74,17 @@ public final class FixtureOffers {
      */
     public static Match send(SaveGame game, RandomSource root, Club from, Club to, LocalDate day, boolean fromHome) {
         Club visitor = fromHome ? to : from;
-        FriendlyTerms terms = termsFor(game, visitor, day, root.fork(streamName(from, day)));
+        FriendlyTerms terms = termsFor(game, visitor, fromHome ? from : to, day, root.fork(streamName(from, day)));
         Match match = new Match();
         match.setId(game.getIdAllocator().nextId());
         match.setMatchType(Match.FRIENDLY_MATCH);
         match.setHomeClubId(fromHome ? from.getId() : to.getId());
         match.setAwayClubId(fromHome ? to.getId() : from.getId());
         match.setProposeDateTime(game.getGameDate());
-        match.setMatchDateTime(com.rndmodgames.futtoboru.engine.grounds.Floodlights.kickOff(fromHome ? from : to,
-                day)); // ECO-14: AI offers light a weekday friendly the same way
+        // ECO-14: AI offers light a weekday friendly the same way; POL-KICKOFF-LIGHT (D31): an afternoon one is set
+        // at the time with the best gate whose light should hold
+        match.setMatchDateTime(com.rndmodgames.futtoboru.engine.grounds.KickOffLight.aiKickOff(atmosphere(),
+                fromHome ? from : to, day));
         match.setIsProposed(true);
         match.setIsAccepted(false);
         match.setFriendlyTerms(terms);
@@ -95,6 +102,12 @@ public final class FixtureOffers {
         Log.info(Log.ENGINE_SCHEDULING, "FixtureOffers", from.getName() + " offer " + to.getName() + " a friendly on "
                 + day + (fromHome ? " at their ground" : " at yours") + ", " + describe(terms));
         return match;
+    }
+
+    /** POL-KICKOFF-LIGHT: the darkness law's table of the loaded data; null without a database (no law known). */
+    static com.rndmodgames.futtoboru.match.ecs.view.AtmosphereEra atmosphere() {
+        com.rndmodgames.futtoboru.system.DatabaseLoader db = com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance();
+        return db != null && db.getGameData() != null ? db.getGameData().atmosphere() : null;
     }
 
     /**
@@ -212,8 +225,13 @@ public final class FixtureOffers {
 
     /** The visiting club's own figures, the yardstick of a fair counter. */
     static FriendlyTerms figureOf(SaveGame game, Club visitor, LocalDate day) {
+        return figureOf(game, visitor, null, day);
+    }
+
+    /** ECO65-PH3: the figure at the ground of {@code home} (null = the visitors' own) */
+    static FriendlyTerms figureOf(SaveGame game, Club visitor, Club home, LocalDate day) {
         var economy = ClubEconomies.of(game, visitor, day);
-        return new FriendlyTerms((int) Math.round(economy.getFriendlyGuarantee()),
+        return new FriendlyTerms((int) Math.round(economy.guaranteeAt(home, visitor)),
                 (int) Math.round(economy.getFriendlyGateShare() * 100));
     }
 
@@ -239,13 +257,13 @@ public final class FixtureOffers {
             if (refusal == null) {
                 match.setHomeClubId(asker.getId());
                 match.setAwayClubId(sender.getId());
-                match.setFriendlyTerms(termsFor(game, sender, day,
+                match.setFriendlyTerms(termsFor(game, sender, asker, day,
                         root.fork("fixture-counter:" + match.getId() + ":terms")));
                 o.setTerms(match.getFriendlyTerms());
             }
         } else {
             boolean visitor = isVisitor(match, asker);
-            refusal = termsVerdict(figureOf(game, visitor ? asker : sender, day), o.getCounterTerms(), visitor);
+            refusal = termsVerdict(figureOf(game, visitor ? asker : sender, visitor ? sender : asker, day), o.getCounterTerms(), visitor);
             if (refusal == null) {
                 match.setFriendlyTerms(o.getCounterTerms());
                 o.setTerms(o.getCounterTerms());
@@ -272,7 +290,8 @@ public final class FixtureOffers {
         LocalDate day = match.getMatchDateTime().toLocalDate();
         boolean visitor = isVisitor(match, to);
         FriendlyTerms offered = match.getFriendlyTerms();
-        FriendlyTerms figure = figureOf(game, visitor ? to : game.getClubById(o.getFromClubId()), day);
+        FriendlyTerms figure = figureOf(game, visitor ? to : game.getClubById(o.getFromClubId()),
+                visitor ? game.getClubById(o.getFromClubId()) : to, day);
         boolean poor = visitor ? offered.getGuaranteeShillings() < figure.getGuaranteeShillings() * AI_PICKY
                 : offered.getGuaranteeShillings() > figure.getGuaranteeShillings() / AI_PICKY;
         if (!poor) {

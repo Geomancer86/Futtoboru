@@ -63,12 +63,28 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
      */
     public int[] penaltyOrder = new int[0];
     /**
+     * TAC66-12: the corner, free-kick and long-throw men and the named man-marker the sheet names (original slots);
+     * {@link NamedTakers#NONE}: the best by attribute, as before. Fixed before kick-off; hashed only when set.
+     */
+    public NamedTakers takers = NamedTakers.NONE;
+    /** TAC66-12: original slots a substitute has taken over (bit per slot): the man named there has gone. */
+    public int replacedMask;
+    /**
      * TAC-03: the side's tactic as the engine plays it, by {@link TeamInstruction} ordinal: entry 0 is the tactic
      * picked before the match; entry k the same tactic with order k's setting handed to the order (the order sets
      * that setting's step and plays it through its own B-17 numbers), so an order changes the active step. Fixed
      * before kick-off (an input); the one in force is hashed through {@link #knobs()} when not neutral.
      */
     private TacticKnobs[] tacticByOrder = NEUTRAL_ORDERS;
+    /** TAC66-14: the steps the side may be ordered in play, fixed before kick-off (an input, not hashed). */
+    private StepOrders stepOrders = StepOrders.NONE;
+    /** TAC66-14: the step code ordered per setting id, in id order; their summed deltas (null: none ordered). */
+    private final java.util.TreeMap<String, Integer> stepsInForce = new java.util.TreeMap<>();
+    private double[] stepSum;
+    private int stepVersion;
+    /** TAC66-14: the tactic in force with the steps added, built once per base and change (never hashed itself). */
+    private TacticKnobs stepBase, stepBuilt;
+    private int stepBuiltVersion = -1;
     /**
      * TAC-05: the captain's book plans by order, by book slot ({@link CaptainBook#PLAN} = {@link #tacticByOrder});
      * null entries: no such plan (a switch to it keeps the tactic). Fixed before kick-off.
@@ -90,6 +106,29 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
     public long confusedFrom = Long.MIN_VALUE;
     /** TAC-08: the confusion spells so far. */
     public int spells;
+    /** TAC66-07: the tick the back four's current step-up (offside trap) was called; hashed once one was called. */
+    public long trapFrom = Long.MIN_VALUE;
+    /** TAC66-07: the back four holds the stepped-up line until this tick. */
+    public long trapUntil = Long.MIN_VALUE;
+
+    /** ENG-SIGHT-c: how the side adapts to the day's murk (null: a clear day, it never does). Fixed before kick-off. */
+    private SightAdaptation sight;
+    /** ENG-SIGHT-c: the murk level now (0 .. steps) and the match minute it was read at. */
+    private int sightLevel;
+    private double sightMinute;
+    /** ENG-SIGHT-c: the last adapted tactic and what it was built from (rebuilt only when one of them changes). */
+    private TacticKnobs sightBase;
+    private TacticKnobs sightBuilt;
+    private TeamInstruction sightOrder;
+    private TeamStyle sightStyle;
+    private int sightBuiltLevel = -1;
+    /** ENG-SIGHT-c (read only, the report): the largest shift the side made, its cause, and whether an order held it. */
+    private double sightPeak;
+    private SightAdaptation.Cause sightPeakCause;
+    private boolean sightPeakHeld;
+    /** ORD-FOG: the secretary's order for a murky day (fixed before kick-off), and the one in force at the peak. */
+    private com.rndmodgames.futtoboru.data.MurkOrder murkOrder = com.rndmodgames.futtoboru.data.MurkOrder.CAPTAIN;
+    private com.rndmodgames.futtoboru.data.MurkOrder sightPeakOrder;
 
     private static final TacticKnobs[] NEUTRAL_ORDERS = neutralOrders();
 
@@ -129,6 +168,116 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
     /** ENG-NVN: the place of shape slot {@code s} now (position, kick-off spot). */
     public Shape.Slot slot(int s) {
         return lineup.slot(s);
+    }
+
+    /**
+     * TAC65-05: the spots per phase and duties of the shape played now; null for a small side (its own places) and for
+     * the shapes without anchors. TAC66-01: the full backs play the duty the tactic in force orders
+     * ({@code fullBacks} stay / push / overlap); its neutral {@code asShape} step keeps the shape's own.
+     */
+    public Shape.Anchors anchors() {
+        if (small != null) {
+            return null;
+        }
+        TacticKnobs ordered = orderedKnobs();
+        Shape.Anchors base = shape.anchors(Shape.Duty.fullBack(ordered.fullBackDuty()));
+        if (base == null || !ordered.hasSlotRoles() || ordered.rolesShape() != shape) {
+            return base;
+        }
+        // TAC66-10: the roles of the tactic's slots (a duty and a width each), on top of the full backs' setting
+        if (rolesFor != ordered || rolesBase != base) {
+            Shape.Duty[] duties = new Shape.Duty[TacticKnobs.SLOTS];
+            double[] widths = new double[TacticKnobs.SLOTS];
+            for (int s = 0; s < TacticKnobs.SLOTS; s++) {
+                duties[s] = Shape.Duty.ofCode(ordered.slotDuty(s));
+                widths[s] = ordered.slotWidth(s);
+            }
+            rolesFor = ordered;
+            rolesBase = base;
+            rolesBuilt = base.withRoles(duties, widths);
+        }
+        return rolesBuilt;
+    }
+
+    /**
+     * TAC66-11: the value a role of the tactic in force sets for knob {@code k} on shape slot {@code slot} (0: none).
+     * 0 for a small side, for a tactic without roles and when another shape than the roles' is played, so every
+     * reader is exact for a sheet without roles.
+     */
+    public double slotRole(TacticKnobs.Knob k, int slot) {
+        if (small != null) {
+            return 0;
+        }
+        TacticKnobs t = knobs();
+        return t.hasSlotRoles() && t.rolesShape() == shape ? t.ofSlot(k, slot) : 0;
+    }
+
+    /** TAC66-11: true when the tactic in force gives some slot of the shape played a role. */
+    public boolean hasSlotRoles() {
+        if (small != null) {
+            return false;
+        }
+        TacticKnobs t = knobs();
+        return t.hasSlotRoles() && t.rolesShape() == shape;
+    }
+
+    /** TAC66-10: the anchors last built with the slot roles, and what from (derived, not hashed). */
+    private TacticKnobs rolesFor;
+    private Shape.Anchors rolesBase;
+    private Shape.Anchors rolesBuilt;
+
+    /**
+     * TAC66-01: the tactic in force before the murk adaptation (which never touches the full backs' duty). TAC66-14:
+     * with the steps ordered in play added ({@link #stepsInForce}); the same object while nothing changes.
+     */
+    private TacticKnobs orderedKnobs() {
+        TacticKnobs[] plan = bookSlot == CaptainBook.PLAN ? null : bookTactics[bookSlot];
+        TacticKnobs base = (plan != null ? plan : tacticByOrder)[instruction.ordinal()];
+        if (stepSum == null) {
+            return base;
+        }
+        if (base != stepBase || stepBuiltVersion != stepVersion) {
+            stepBase = base;
+            stepBuilt = base.plus(stepSum, null);
+            stepBuiltVersion = stepVersion;
+        }
+        return stepBuilt;
+    }
+
+    /** TAC66-14: the steps this side may be ordered in play (by code). Before kick-off only. */
+    public void setStepOrders(StepOrders orders) {
+        stepOrders = orders != null ? orders : StepOrders.NONE;
+    }
+
+    /** TAC66-14: the steps this side may be ordered in play ({@link StepOrders#NONE} when none). */
+    public StepOrders stepOrders() {
+        return stepOrders;
+    }
+
+    /** TAC66-14, read only: the step code ordered in play per setting id (empty: none ordered). */
+    public java.util.Map<String, Integer> stepsInForce() {
+        return java.util.Collections.unmodifiableMap(stepsInForce);
+    }
+
+    /**
+     * TAC66-14: puts step {@code code} in force now (the tick the order is given at): it replaces any step ordered
+     * before in the same setting. A code the side was not offered changes nothing.
+     */
+    private void applyStep(int code) {
+        StepOrders.Entry e = stepOrders.get(code);
+        if (e == null) {
+            return;
+        }
+        stepsInForce.put(e.setting(), code);
+        double[] sum = new double[TacticKnobs.Knob.values().length];
+        for (Integer c : stepsInForce.values()) {
+            StepOrders.Entry in = stepOrders.get(c);
+            for (int k = 0; k < sum.length; k++) {
+                sum[k] += in.delta(k);
+            }
+        }
+        stepSum = sum;
+        stepVersion++;
     }
 
     /** ENG-NVN: the slot of the man who kicks off. */
@@ -222,10 +371,75 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
         return pendingBookSlot;
     }
 
-    /** TAC-03: the tactic in force now (the picked one with the order in force; TAC-05: the book plan in force). */
+    /**
+     * TAC-03: the tactic in force now (the picked one with the order in force; TAC-05: the book plan in force).
+     * ENG-SIGHT-c: as the side adapts it to the day's murk ({@link SightAdaptation}); the tactic itself on a clear day.
+     */
     public TacticKnobs knobs() {
-        TacticKnobs[] plan = bookSlot == CaptainBook.PLAN ? null : bookTactics[bookSlot];
-        return (plan != null ? plan : tacticByOrder)[instruction.ordinal()];
+        TacticKnobs base = orderedKnobs();
+        if (sight == null || sightLevel == 0) {
+            return base;
+        }
+        if (base != sightBase || instruction != sightOrder || style != sightStyle || sightLevel != sightBuiltLevel) {
+            sightBase = base;
+            sightOrder = instruction;
+            sightStyle = style;
+            sightBuiltLevel = sightLevel;
+            sightBuilt = sight.adapt(base, style, instruction, murkOrder, sightLevel);
+            double size = sight.size((double) sightLevel / sight.steps(), sight.longGame(base, style));
+            if (size > sightPeak) {
+                sightPeak = size;
+                sightPeakCause = sight.cause(sightMinute);
+                sightPeakHeld = SightAdaptation.holdsLoft(instruction, murkOrder);
+                sightPeakOrder = murkOrder;
+            }
+        }
+        return sightBuilt;
+    }
+
+    /** ENG-SIGHT-c: sets how the side adapts to the day's murk (null: never). Before kick-off only. */
+    public void setSight(SightAdaptation s) {
+        sight = s;
+        sightLevel = 0;
+    }
+
+    /** ORD-FOG: sets the secretary's order for a murky day (null: left to the captain). Before kick-off only. */
+    public void setMurkOrder(com.rndmodgames.futtoboru.data.MurkOrder order) {
+        murkOrder = com.rndmodgames.futtoboru.data.MurkOrder.orCaptain(order);
+        sightBuiltLevel = -1;
+    }
+
+    /** ORD-FOG: the secretary's order for a murky day ({@code CAPTAIN}: left to the captain). */
+    public com.rndmodgames.futtoboru.data.MurkOrder murkOrder() {
+        return murkOrder;
+    }
+
+    /** ORD-FOG: the murk order in force when the shift was largest, null when it never shifted. */
+    public com.rndmodgames.futtoboru.data.MurkOrder sightPeakOrder() {
+        return sightPeakOrder;
+    }
+
+    /** ENG-SIGHT-c: reads the murk at match minute {@code minute} (the decision tick, before the men think). */
+    public void sightAt(double minute) {
+        if (sight != null) {
+            sightMinute = minute;
+            sightLevel = sight.level(minute);
+        }
+    }
+
+    /** ENG-SIGHT-c: the largest shift the side made for the murk (0: none; up to 1 + the long-game gain). */
+    public double sightPeak() {
+        return sightPeak;
+    }
+
+    /** ENG-SIGHT-c: what made the murk when the shift was largest, null when it never shifted. */
+    public SightAdaptation.Cause sightPeakCause() {
+        return sightPeakCause;
+    }
+
+    /** ENG-SIGHT-c: true when "long kicks to the forwards" held the lower game back when the shift was largest. */
+    public boolean sightPeakHeld() {
+        return sightPeakHeld;
     }
 
     /** TAC-03: the tactic picked before the match (no order). */
@@ -265,6 +479,7 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
             case TALK -> pendingTalk = TeamTalk.values()[c.arg()];
             case TACTIC -> pendingBookSlot = c.arg();
             case SUBSTITUTE -> { } // TAC65-08: the SubstitutionSystem's, not the tactics'
+            case STEP -> applyStep(c.arg()); // TAC66-14: from the next tick, no dead ball needed
         }
     }
 
@@ -377,6 +592,7 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
      */
     public void substituted(int k, int keeperPick) {
         int bit = 1 << k;
+        replacedMask |= bit; // TAC66-12: a named taker of this slot has left the field
         if (keeperPick >= 0 && keeperPick != k && keeperPick < size && (offMask & (1 << keeperPick)) == 0
                 && keeperSlot(k)) {
             gloves = keeperPick;
@@ -510,7 +726,7 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
 
     static boolean isForward(Position p) {
         return p == Position.RIGHT_WING || p == Position.INSIDE_RIGHT || p == Position.CENTRE_FORWARD
-                || p == Position.INSIDE_LEFT || p == Position.LEFT_WING;
+                || p == Position.INSIDE_LEFT || p == Position.LEFT_WING || p == Position.STRIKER; // TAC65-05
     }
 
     static boolean isWing(Position p) {
@@ -547,12 +763,20 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
             h.mix("und.confusedUntil", confusedUntil);
             h.mix("und.confusedFrom", confusedFrom);
         }
+        if (!takers.none()) { // TAC66-12: a side naming nobody hashes as before
+            takers.hashInto(h);
+            h.mix("take.replaced", replacedMask);
+        }
         TacticKnobs tk = knobs();
         if (!tk.neutral()) { // TAC-03: the default tactic hashes as before
             tk.hashInto(h);
             if (styleOrdered) {
                 h.mix("tac.styleOrdered", 1);
             }
+        }
+        if (trapFrom != Long.MIN_VALUE) { // TAC66-07: a side that never sprang the trap hashes as before
+            h.mix("tac.trapFrom", trapFrom);
+            h.mix("tac.trapUntil", trapUntil);
         }
     }
 }

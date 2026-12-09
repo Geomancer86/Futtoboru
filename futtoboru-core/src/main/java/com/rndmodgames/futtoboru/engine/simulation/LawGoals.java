@@ -24,10 +24,15 @@ public final class LawGoals {
 
     /** The goal factor under the laws on {@code date} (1 for a null date: 1888-89). */
     public static double factor(LocalDate date, String competition) {
+        return factor(date, competition, null);
+    }
+
+    /** POL-01: as {@link #factor(LocalDate, String)}; a friendly takes the era default of {@code homeCountry}. */
+    public static double factor(LocalDate date, String competition, String homeCountry) {
         if (date == null) {
             return 1.0;
         }
-        return factor(EraRules.at(date, competition));
+        return factor(EraRules.matchAt(date, competition, homeCountry));
     }
 
     /** As {@link #factor(LocalDate, String)} for one resolved day of the era data. */
@@ -44,7 +49,8 @@ public final class LawGoals {
 
     /** As {@link #factor(LocalDate, String)} for the fixture's day. */
     public static double factor(MatchFixture fixture) {
-        return factor(fixture.kickOff() != null ? fixture.kickOff().toLocalDate() : null, fixture.competition());
+        return factor(fixture.kickOff() != null ? fixture.kickOff().toLocalDate() : null, fixture.competition(),
+                EraRules.countryOf(fixture.home()));
     }
 
     private static boolean on(EraProfile.Resolved r, String param) {

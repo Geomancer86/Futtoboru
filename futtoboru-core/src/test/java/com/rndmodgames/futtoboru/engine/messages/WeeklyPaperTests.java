@@ -298,6 +298,32 @@ class WeeklyPaperTests {
         assertTrue(es.getPlainTextMessage().contains("Los Resultados de la Semana"), es.getPlainTextMessage());
     }
 
+    /** GAPS-1: a move between two AI clubs is a line of the week's transfers section, the fee in the seller's money */
+    @Test
+    void anAiToAiMoveIsPrintedInTheTransfersSection() {
+        play(LocalDate.of(1888, 10, 6), week());
+        Club blackpool = club("Blackpool", "Ball");
+        Club everton = club("Everton", "Dick");
+        Player ball = blackpool.getPlayers().get(0);
+        Registration r = new Registration(ball.getId(), everton.getId(), 1888, LocalDateTime.of(1888, 10, 3, 11, 0));
+        r.setFromClub(blackpool.getId());
+        r.setStatus(Registration.APPROVED);
+        r.setApproval(LocalDateTime.of(1888, 10, 3, 11, 0));
+        game.getRegistrations().add(r);
+        com.rndmodgames.futtoboru.data.recruitment.Approach a = new com.rndmodgames.futtoboru.data.recruitment.Approach(
+                everton.getId(), blackpool.getId(), ball.getId(), 1000, r.getSigned(), r.getSigned());
+        a.setFeePence(26_400_000);
+        game.getApproaches().add(a);
+
+        String body = WeeklyPaper.build(game, MONDAY, text("BaseBundle_en_uk")).getPlainTextMessage();
+
+        assertTrue(body.contains(WeeklyPaper.HEADING + "Transfers"), body);
+        assertTrue(body.contains("Ball (Blackpool) to Everton, £110,000"), body);
+        r.setApproval(LocalDateTime.of(1888, 9, 20, 11, 0)); // old news
+        assertFalse(WeeklyPaper.build(game, MONDAY, text("BaseBundle_en_uk")).getPlainTextMessage()
+                .contains("Transfers"));
+    }
+
     @Test
     void theWeekPrintsGatesCommitteeMoodAndOneLineAboutAnotherClub() {
         Match m = play(LocalDate.of(1888, 10, 6), week());

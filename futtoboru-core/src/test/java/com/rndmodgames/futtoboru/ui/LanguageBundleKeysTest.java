@@ -42,7 +42,6 @@ public class LanguageBundleKeysTest {
     /** UI sources (relative to src/main/java) the hard-coded-text guard walks. */
     static final List<String> UI = List.of(
             "com/rndmodgames/components",
-            "com/rndmodgames/darkblade/screens",
             "com/rndmodgames/futtoboru/dialogs",
             "com/rndmodgames/futtoboru/menu",
             "com/rndmodgames/futtoboru/screens",

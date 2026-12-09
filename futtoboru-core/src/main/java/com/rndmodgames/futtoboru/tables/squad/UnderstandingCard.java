@@ -72,7 +72,7 @@ public class UnderstandingCard extends VisTable {
     }
 
     private void line(String label, double value, String name) {
-        add(new WrapLabel(label)).left().width(UiTheme.size("col.long"));
+        add(WrapLabel.wrapped(label)).left().width(UiTheme.size("col.long")); // POL-23: wraps, not cut
         VisLabel word = new WrapLabel(LanguageModLoader.getValue(Cohesion.word(value).key()));
         word.setName(name);
         VisTable cell = new VisTable();

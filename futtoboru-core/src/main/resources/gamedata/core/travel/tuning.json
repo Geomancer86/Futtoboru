@@ -708,5 +708,145 @@
   "confidence": "placeholder",
   "sources": [],
   "notes": "SEA-LEG-01 (D30): chance the tour's paper mentions a man the hosts admired (news only, no signing); estimate"
+ },
+ {
+  "id": "travel-air-from-season-1888",
+  "group": "travel",
+  "key": "air-from-season",
+  "value": 1950,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "CONT-13 (D30): first season (start year) a continental away leg is flown; estimate"
+ },
+ {
+  "id": "travel-air-kmh-1888",
+  "group": "travel",
+  "key": "air-kmh",
+  "value": 400,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "CONT-13 (D30): a 1950s-60s airliner's speed, ground to ground in the air; estimate"
+ },
+ {
+  "id": "travel-air-airport-hours-1888",
+  "group": "travel",
+  "key": "air-airport-hours",
+  "value": 2,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "CONT-13 (D30): hours at the two airports and the roads to the grounds; estimate"
+ },
+ {
+  "id": "travel-air-unknown-km-1888",
+  "group": "travel",
+  "key": "air-unknown-km",
+  "value": 1500,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "CONT-13 (D30): km flown when a ground has no known place; estimate"
+ },
+ {
+  "id": "travel-air-party-1888",
+  "group": "travel",
+  "key": "air-party",
+  "value": 18,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "CONT-13 (D30): men in the travelling party (players, trainer, directors); estimate"
+ },
+ {
+  "id": "travel-air-fare-pounds-per-man-1888",
+  "group": "travel",
+  "key": "air-fare-pounds-per-man",
+  "value": 30,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "CONT-13 (D30): one man's charter fare one way, pounds; estimate"
+ },
+ {
+  "id": "travel-air-hotel-pounds-per-man-night-1888",
+  "group": "travel",
+  "key": "air-hotel-pounds-per-man-night",
+  "value": 8,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "CONT-13 (D30): one man's hotel night abroad with meals, pounds; estimate"
+ },
+ {
+  "id": "travel-air-fatigue-base-1888",
+  "group": "travel",
+  "key": "air-fatigue-base",
+  "value": 5,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "CONT-13 (D30): fatigue of a flight before the hours count; estimate"
+ },
+ {
+  "id": "travel-air-fatigue-per-hour-1888",
+  "group": "travel",
+  "key": "air-fatigue-per-hour",
+  "value": 1.5,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "CONT-13 (D30): fatigue per hour of the journey by air; estimate"
+ },
+ {
+  "id": "travel-air-fatigue-max-1888",
+  "group": "travel",
+  "key": "air-fatigue-max",
+  "value": 16,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "CONT-13 (D30): most fatigue a flight adds; estimate"
+ },
+ {
+  "id": "travel-air-keep-day-before-1888",
+  "group": "travel",
+  "key": "air-keep-day-before",
+  "value": 0.5,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "CONT-13 (D30): share of the flight's fatigue left when the party flies the day before; estimate"
+ },
+ {
+  "id": "travel-air-keep-two-days-1888",
+  "group": "travel",
+  "key": "air-keep-two-days",
+  "value": 0.2,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "CONT-13 (D30): share of the flight's fatigue left when the party flies two days before; estimate"
+ },
+ {
+  "id": "travel-air-letter-days-1888",
+  "group": "travel",
+  "key": "air-letter-days",
+  "value": 5,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "CONT-13 (D30): days before the away leg the travel-choice letter arrives; estimate"
+ },
+ {
+  "id": "travel-air-ai-early-pounds-1888",
+  "group": "travel",
+  "key": "air-ai-early-pounds",
+  "value": 5000,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "CONT-13 (D30): an AI club flies two days before when its balance holds this, pounds; estimate"
  }
 ]

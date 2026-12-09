@@ -307,12 +307,13 @@
           "GOAL_AVERAGE",
           "GOALS_SCORED"
         ],
+        "eraKey": "league.tieBreak",
         "sources": [
           "https://en.wikipedia.org/wiki/1964%E2%80%9365_Scottish_Division_One",
           "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Division_One"
         ],
         "confidence": "medium",
-        "notes": "C2-18b: 2 points a win, 1 a draw; equal points by goal average (the 1964-65 title went to Kilmarnock on goal average, rules_RP-18; the 1965-66 page prints no tie-break text, so goal average is kept), then goals scored (placeholder, D30)."
+        "notes": "C2-18b: 2 points a win, 1 a draw; equal points by goal average (the 1964-65 title went to Kilmarnock on goal average, rules_RP-18; the 1965-66 page prints no tie-break text, so goal average is kept), then goals scored (placeholder, D30). ER66-06: era-led (eraKey league.tieBreak): goal average through at least 1975-76, goal difference from 1976-77 (placeholder date, RP-SCO72/RP-SCO72b; event sfl-1971-goal-difference)."
       }
     ]
   },
@@ -547,6 +548,7 @@
     "longName": "The Football League, Second Division",
     "type": "LEAGUE",
     "country": "england",
+    "authority": "football-league",
     "family": "football-league",
     "sources": [
       "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League",
@@ -766,7 +768,18 @@
             1
           ],
           "decline": 9,
-          "notes": "1965-66: Arsenal, Chelsea, Everton, Liverpool, Manchester United, Nottingham Forest, Sheffield Wednesday, Tottenham Hotspur and Wolverhampton Wanderers stayed out (RP-18); the game lets the nine First Division AI clubs of highest stature decline (placeholder, D30)."
+          "declined": [
+            "royal-arsenal",
+            "chelsea",
+            "everton",
+            "liverpool",
+            "newton-heath",
+            "nottingham-forest",
+            "sheffield-wednesday",
+            "tottenham-hotspur",
+            "wolverhampton-wanderers"
+          ],
+          "notes": "START65-12: `declined` is the sourced list of 1965-66 (historical mode: these AI clubs decline, every other club accepts); `decline` is the placeholder count of later seasons. 1965-66: Arsenal, Chelsea, Everton, Liverpool, Manchester United, Nottingham Forest, Sheffield Wednesday, Tottenham Hotspur and Wolverhampton Wanderers stayed out (RP-18); the game lets the nine First Division AI clubs of highest stature decline (placeholder, D30)."
         },
         "sources": [
           "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Cup"
@@ -863,12 +876,13 @@
           "GOAL_AVERAGE",
           "GOALS_SCORED"
         ],
+        "eraKey": "league.tieBreak",
         "sources": [
           "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Division_Two",
           "https://en.wikipedia.org/wiki/1964%E2%80%9365_Scottish_Division_One"
         ],
         "confidence": "medium",
-        "notes": "C2-18b: as the First Division (2-1-0, goal average, then goals scored; placeholder, D30)."
+        "notes": "C2-18b: as the First Division (2-1-0, goal average, then goals scored; placeholder, D30). ER66-06: era-led (eraKey league.tieBreak): goal average through at least 1975-76, goal difference from 1976-77 (placeholder date, RP-SCO72/RP-SCO72b; event sfl-1971-goal-difference)."
       }
     ]
   },

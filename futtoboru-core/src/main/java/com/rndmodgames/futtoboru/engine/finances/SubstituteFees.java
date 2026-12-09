@@ -17,7 +17,9 @@ import com.rndmodgames.futtoboru.system.Log;
  * The fee is his contract's {@code unusedSubstituteFee} when it names one (contract terms are in the club's book money,
  * ECO-11), else the rule money {@link #RULE_FEE_POUNDS} (engine pounds, nominal, not indexed) turned into the club's
  * book money ({@link BookMoney#toBooks}). An amateur takes no fee. Every match before 1965 names no bench, so nothing
- * is paid and no older game moves.
+ * is paid and no older game moves. A friendly has no sourced bench rule, so it pays none (FIX-SUBFEE-MN). The log
+ * writes the sum in the club's own money ({@link BookMoney#text}): {@code Money.format} would read book money as pounds
+ * and show an Argentine club's m$n 1,444.80 as m$n 695,815.68.
  */
 public final class SubstituteFees {
 
@@ -36,8 +38,8 @@ public final class SubstituteFees {
      * @return what the two clubs paid, each in its own book money, added (zero when nobody was left on the bench)
      */
     public static BigDecimal book(Match match, Club home, Club away) {
-        if (match == null) {
-            return BigDecimal.ZERO;
+        if (match == null || Integer.valueOf(Match.FRIENDLY_MATCH).equals(match.getMatchType())) {
+            return BigDecimal.ZERO; // no sourced bench rule binds a friendly: nobody is paid for sitting out (D30)
         }
         return pay(match, home, true).add(pay(match, away, false));
     }
@@ -64,7 +66,7 @@ public final class SubstituteFees {
             total = total.add(fee);
         }
         if (total.signum() > 0) {
-            Log.info(Log.ENGINE_MATCH, "SubstituteFees", club.getName() + " pay " + Money.format(total)
+            Log.info(Log.ENGINE_MATCH, "SubstituteFees", club.getName() + " pay " + BookMoney.text(club, total)
                     + " to the unused substitute(s) of match " + match.getId());
         }
         return total;

@@ -14,7 +14,9 @@ import com.rndmodgames.components.FlowGrid;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Person;
 import com.rndmodgames.futtoboru.engine.career.CareerLanguages;
+import com.rndmodgames.futtoboru.engine.career.CareerLevels;
 import com.rndmodgames.futtoboru.engine.career.CraftLearning;
+import com.rndmodgames.futtoboru.ui.XpBar;
 import com.rndmodgames.futtoboru.engine.committee.Committee;
 import com.rndmodgames.futtoboru.engine.inbox.WhyLine;
 import com.rndmodgames.futtoboru.engine.finances.Money;
@@ -57,6 +59,10 @@ public class PersonDetailsScreenTable extends VisTable {
 
     private final Game game;
     private MainMenuManager menuManager;
+    /** SUCC-13: the next rebuild shows the family screen (read once) */
+    private boolean familyOpen;
+    /** SUCC-09: the dynasty page replaces the page until "Back" */
+    private boolean dynastyOpen;
 
     private final DateTimeFormatter dateFormatter = GameFormat.formatter(GameFormat.MEDIUM); // U-12: the game language
 
@@ -79,6 +85,27 @@ public class PersonDetailsScreenTable extends VisTable {
         return UiTheme.size("col.xwide");
     }
 
+    /** FIX-LANG-SELECT: the actor name of the evening classes list (tests find it by name) */
+    public static final String CLASSES_SELECT = "lang-classes-select";
+
+    /** FIX-LANG-SELECT (root fix): a lever on the page rebuilds it in place; the scroll pane above keeps its position */
+    public void rebuildKeepingScroll(Person person) {
+        com.badlogic.gdx.scenes.scene2d.ui.ScrollPane pane = null;
+        for (com.badlogic.gdx.scenes.scene2d.Group g = getParent(); g != null; g = g.getParent()) {
+            if (g instanceof com.badlogic.gdx.scenes.scene2d.ui.ScrollPane) {
+                pane = (com.badlogic.gdx.scenes.scene2d.ui.ScrollPane) g;
+                break;
+            }
+        }
+        float y = pane == null ? 0f : pane.getScrollY();
+        updateDynamicPersonComponents(person);
+        if (pane != null) {
+            pane.layout();
+            pane.setScrollY(y);
+            pane.updateVisualScroll();
+        }
+    }
+
     /** rebuilds the page from the save: it is shown each time a person is opened (the owner, or a link to anyone) */
     public void updateDynamicPersonComponents(Person person) {
         clearChildren();
@@ -91,6 +118,18 @@ public class PersonDetailsScreenTable extends VisTable {
         Club club = person.getCurrentClubId() == null || save == null ? null : save.getClubById(person.getCurrentClubId());
         LocalDateTime today = save == null ? null : save.getGameDate();
         owner = save == null ? null : save.getOwner();
+        boolean family = familyOpen && save != null && person == owner;
+        familyOpen = false;
+        boolean dynasty = dynastyOpen && save != null && person == owner;
+        dynastyOpen = false;
+        if (dynasty) { // SUCC-09: "Your line"
+            add(DynastyPage.of(save, "dynasty_back", () -> rebuildKeepingScroll(person))).left().top().grow();
+            return;
+        }
+        if (family) { // SUCC-13: the family screen replaces the page until "Back"
+            add(FamilyPage.of(save, person, () -> rebuildKeepingScroll(person))).left().top().grow();
+            return;
+        }
         ManagerDetailsData data = ManagerDetailsData.of(save, person, club, today);
 
         if (person == owner) {
@@ -103,7 +142,7 @@ public class PersonDetailsScreenTable extends VisTable {
     /** LINK-02: the player's own full manager page (the committee, the record, the career, the links he uses). */
     private void buildManagerPage(ManagerDetailsData data, SaveGame save, Person person) {
         float gap = UiTheme.space("sm");
-        add(identityCard(data)).top().left().growX().uniformX().padRight(gap).padBottom(gap);
+        add(identityCard(data, save)).top().left().growX().uniformX().padRight(gap).padBottom(gap);
         add(postCard(data, save)).top().left().growX().uniformX().padBottom(gap);
         row();
         add(recordCard(data)).top().left().growX().uniformX().padRight(gap).padBottom(gap);
@@ -115,12 +154,47 @@ public class PersonDetailsScreenTable extends VisTable {
         // CAREER-12: retire, or the committee's men to follow him; the men before him
         if (save != null && game instanceof Futtoboru) {
             VisTable succession = SuccessionCard.of(save, person, ((Futtoboru) game).random(),
-                    () -> updateDynamicPersonComponents(save.getOwner()));
+                    () -> rebuildKeepingScroll(save.getOwner()),
+                    () -> {
+                        if (menuManager != null && menuManager.getTopMenu() != null) {
+                            menuManager.getTopMenu().openSuccessionChoice();
+                        }
+                    });
             if (succession != null) {
                 add(succession).colspan(2).left().top().growX().padBottom(gap);
                 row();
             }
         }
+        // SUCC-13: the family screen
+        VisTable familyCard = Cards.card("family_open");
+        familyCard.add(Cards.dim(LanguageModLoader.getValue("family_open_hint"))).left().growX().row();
+        VisTextButton familyButton = new VisTextButton(LanguageModLoader.getValue("family_open"));
+        familyButton.setName(FamilyPage.OPEN_NAME);
+        familyButton.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
+                familyOpen = true;
+                rebuildKeepingScroll(person);
+            }
+        });
+        familyCard.add(familyButton).left();
+        add(familyCard).colspan(2).left().top().growX().padBottom(gap);
+        row();
+        // SUCC-09: "Your line", the men of this career in order
+        VisTable lineCard = Cards.card("dynasty_title");
+        lineCard.add(Cards.dim(LanguageModLoader.getValue("dynasty_open_hint"))).left().growX().row();
+        VisTextButton lineButton = new VisTextButton(LanguageModLoader.getValue("dynasty_open"));
+        lineButton.setName(DynastyPage.OPEN_NAME);
+        lineButton.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
+                dynastyOpen = true;
+                rebuildKeepingScroll(person);
+            }
+        });
+        lineCard.add(lineButton).left();
+        add(lineCard).colspan(2).left().top().growX().padBottom(gap);
+        row();
         // CAREER-08: his background, the five audiences and his spells in posts
         add(SecretaryProfileCard.of(save, person, owner, data.club)).colspan(2).left().top().growX().padBottom(gap);
         row();
@@ -132,13 +206,14 @@ public class PersonDetailsScreenTable extends VisTable {
         // DELEG-01: what this man answers for the club (his standing policies), assign/revoke, his judging stars
         if (save != null && game instanceof Futtoboru) {
             VisTable responsibilities = ResponsibilitiesCard.of(save, person, ((Futtoboru) game).random(),
-                    () -> updateDynamicPersonComponents(person));
+                    () -> rebuildKeepingScroll(person));
             if (responsibilities != null) {
                 add(responsibilities).colspan(2).left().top().growX();
                 row();
             }
         }
         add().grow();
+        com.rndmodgames.futtoboru.ui.UiFit.fit(this); // POL-23: the cards' fixed columns give up a few pixels beside the scroll bar
     }
 
     /**
@@ -147,7 +222,7 @@ public class PersonDetailsScreenTable extends VisTable {
      */
     private void buildGenericPage(ManagerDetailsData data, SaveGame save) {
         float gap = UiTheme.space("sm");
-        add(identityCard(data)).top().left().growX().uniformX().padRight(gap).padBottom(gap);
+        add(identityCard(data, save)).top().left().growX().uniformX().padRight(gap).padBottom(gap);
         add(roleCard(data, save)).top().left().growX().uniformX().padBottom(gap);
         row();
         // CAREER-08: any secretary's profile: his skills, background, five audiences and spells
@@ -200,7 +275,7 @@ public class PersonDetailsScreenTable extends VisTable {
         return card;
     }
 
-    private VisTable identityCard(ManagerDetailsData d) {
+    private VisTable identityCard(ManagerDetailsData d, SaveGame save) {
         Person p = d.person;
         VisTable card = Cards.card("personal_details");
         pair(card, "name", text(joinName(p)));
@@ -217,6 +292,30 @@ public class PersonDetailsScreenTable extends VisTable {
                 ManagerDetailsData.reputationStars(d.reputation,
                         p == owner ? ManagerDetailsData.SELF_SPREAD : ManagerDetailsData.OTHER_SPREAD),
                 GameFormat.integer(d.reputation), false));
+        // SUCC-08 (D46): what the crowd at his club thinks of him, in words and stars, with why
+        Club postClub = save != null && p.getCurrentClubId() != null ? save.getClubById(p.getCurrentClubId()) : null;
+        if (postClub != null && save.getGameDate() != null) {
+            com.rndmodgames.futtoboru.engine.career.ManagerStanding.live(p, postClub.getId(),
+                    com.rndmodgames.futtoboru.engine.country.CountryContext.of(postClub), save.getGameDate().getYear());
+        }
+        String fansWhy = ManagerDetailsData.fanStandingWhy(p, p.getCurrentClubId());
+        if (fansWhy != null) {
+            int fanTier = com.rndmodgames.futtoboru.engine.career.ManagerStanding.tierAt(p, p.getCurrentClubId());
+            Cards.pair(card, LanguageModLoader.getValue("fans_standing"),
+                    com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.verdict(
+                            ManagerDetailsData.fanStandingWord(fanTier), ManagerDetailsData.fanStandingStars(fanTier),
+                            GameFormat.integer((int) Math.round(
+                                    com.rndmodgames.futtoboru.engine.career.ManagerStanding.pointsAt(p, p.getCurrentClubId()))),
+                            false));
+            Cards.paragraph(card, fansWhy, paragraph()).colspan(2);
+            card.row();
+        }
+        // SUCC-11: the old man on the committee backs him (or weighs on him), with why
+        String backing = save != null ? com.rndmodgames.futtoboru.engine.jobs.SuccessionCare.backingWhy(p, save.getGameDate()) : null;
+        if (backing != null) {
+            Cards.paragraph(card, backing, paragraph()).colspan(2);
+            card.row();
+        }
         // CAREER-02: why it moved, the last three lines (words only)
         for (com.rndmodgames.futtoboru.engine.jobs.FameLog.Entry e : ManagerDetailsData.fameWhy(p, FAME_LINES)) {
             Cards.paragraph(card, ManagerDetailsData.fameWhyLine(e), paragraph()).colspan(2);
@@ -296,7 +395,7 @@ public class PersonDetailsScreenTable extends VisTable {
         for (ManagerDetailsData.Season s : d.seasons) {
             String line = LanguageModLoader.getValue("pd_season_line")
                     .replace("{0}", String.valueOf(s.position())).replace("{1}", String.valueOf(s.points()));
-            VisLabel value = new WrapLabel(s.champion() ? line + "  " + LanguageModLoader.getValue("pd_champions") : line);
+            VisLabel value = WrapLabel.wrapped(s.champion() ? line + "  " + LanguageModLoader.getValue("pd_champions") : line);
             if (s.champion()) {
                 value.setColor(UiTheme.color("state.positive"));
             }
@@ -325,6 +424,9 @@ public class PersonDetailsScreenTable extends VisTable {
                     PerceptionStars.around(level, CRAFT_CUTS, ManagerDetailsData.SELF_SPREAD),
                     GameFormat.integer(level), false));
         }
+        if (owner != null && p == owner) { // SUCC-18 (D83 Q-11): his own XP and levels; other men keep words + stars
+            xpBlock(card, p);
+        }
         java.util.List<String> why = CraftLearning.whyLines(p, CRAFT_LINES);
         if (why.isEmpty()) {
             Cards.paragraph(card, LanguageModLoader.getValue("craft_why_none"), paragraph()).colspan(2);
@@ -335,6 +437,44 @@ public class PersonDetailsScreenTable extends VisTable {
             card.row();
         }
         return card;
+    }
+
+    /** SUCC-18: the manager XP bar and a level with a small bar per skill, for the player's own man only. */
+    private void xpBlock(VisTable card, Person p) {
+        java.util.Map<String, CareerLevels.SkillLevel> levels = CareerLevels.levels(p);
+        if (levels.isEmpty()) {
+            return;
+        }
+        card.add(Cards.titleLabel(LanguageModLoader.getValue("xp_title"))).left().colspan(2).padTop(UiTheme.space("sm"));
+        card.row();
+        int total = 0;
+        int cap = 0;
+        int nearest = Integer.MAX_VALUE;
+        for (CareerLevels.SkillLevel s : levels.values()) {
+            total += s.xp();
+            cap += CareerLevels.xpOf(com.rndmodgames.futtoboru.data.StaffJudgement.MAX, 0);
+            if (!s.top()) {
+                nearest = Math.min(nearest, s.toNext());
+            }
+        }
+        VisTable manager = new VisTable(true);
+        manager.add(new XpBar(cap <= 0 ? 0 : total / (double) cap)).left().growX();
+        manager.row();
+        manager.add(Cards.dim(nearest == Integer.MAX_VALUE ? LanguageModLoader.getValue("xp_manager_top")
+                : LanguageModLoader.format("xp_manager_text", GameFormat.integer(total), GameFormat.integer(nearest))))
+                .left().growX();
+        Cards.pair(card, LanguageModLoader.getValue("xp_manager"), manager);
+        for (CareerLevels.SkillLevel s : levels.values()) {
+            VisTable row = new VisTable(true);
+            row.add(Cards.dim(LanguageModLoader.format("xp_level", "" + s.level()))).left().growX();
+            row.row();
+            row.add(new XpBar(s.fraction())).left().growX();
+            row.row();
+            row.add(Cards.dim(s.top() ? LanguageModLoader.getValue("xp_progress_top")
+                    : LanguageModLoader.format("xp_progress", GameFormat.integer(s.into()),
+                            GameFormat.integer(s.nextXp() - s.levelXp()), "" + (s.level() + 1)))).left().growX();
+            Cards.pair(card, LanguageModLoader.getValue(CraftLearning.skillKey(s.skill())), row);
+        }
     }
 
     /** CAREER-11: his languages (words and stars, D46) and the evening classes lever (a weekly fee, off by default) */
@@ -358,16 +498,24 @@ public class PersonDetailsScreenTable extends VisTable {
         String learning = p.getCraft() == null ? null : p.getCraft().getClassesLanguage();
         java.util.List<String> choices = CareerLanguages.classChoices(p);
         String classesKey = learning == null ? CLASSES_OFF : CLASSES_ON;
-        VisTextButton classes = new VisTextButton(LanguageModLoader.format(classesKey, learning == null ? ""
-                : com.rndmodgames.futtoboru.tables.player.PlayerDetailScreenTable.languageName(learning),
-                com.rndmodgames.futtoboru.engine.recruitment.Signings.money(CareerLanguages.classesFee())));
+        // FIX-LANG-SELECT (producer 1965 sheet bug 8): pick the language from a list; the old cycling button rebuilt the page
+        // on each click and the scroll jumped to the top
+        java.util.List<String> labels = new java.util.ArrayList<>();
+        labels.add(LanguageModLoader.getValue(CLASSES_OFF));
+        for (String c : choices) {
+            labels.add(LanguageModLoader.format(CLASSES_ON, com.rndmodgames.futtoboru.tables.player.PlayerDetailScreenTable.languageName(c),
+                    com.rndmodgames.futtoboru.engine.recruitment.Signings.money(CareerLanguages.classesFee())));
+        }
+        com.kotcrab.vis.ui.widget.VisSelectBox<String> classes = new com.kotcrab.vis.ui.widget.VisSelectBox<>();
+        classes.setName(CLASSES_SELECT);
+        classes.setItems(labels.toArray(new String[0]));
+        classes.setSelectedIndex(learning == null || !choices.contains(learning) ? 0 : choices.indexOf(learning) + 1);
         classes.addListener(new ChangeListener() {
             @Override
             public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
-                String now = p.getCraft() == null ? null : p.getCraft().getClassesLanguage();
-                int next = now == null ? 0 : choices.indexOf(now) + 1;
-                CareerLanguages.setClasses(p, next < choices.size() ? choices.get(next) : null);
-                updateDynamicPersonComponents(p);
+                int at = classes.getSelectedIndex();
+                CareerLanguages.setClasses(p, at <= 0 ? null : choices.get(at - 1));
+                rebuildKeepingScroll(p);
             }
         });
         classes.setDisabled(choices.isEmpty());
@@ -425,7 +573,7 @@ public class PersonDetailsScreenTable extends VisTable {
 
     /** a dim label (bundle key) and its value text */
     private static void pair(VisTable card, String labelKey, String value) {
-        Cards.pair(card, LanguageModLoader.getValue(labelKey), new WrapLabel(value));
+        Cards.pair(card, LanguageModLoader.getValue(labelKey), WrapLabel.wrapped(value)); // POL-23: a long post name wraps
     }
 
     /** LINK-04: a club value that opens the club's page (plain text without a live menu). */

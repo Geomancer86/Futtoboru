@@ -37,7 +37,7 @@ public final class EngineSwitch {
         m.setPriority(MessagePriority.NORMAL);
         m.setTitle(LanguageModLoader.getValue("engine_switch_title"));
         m.setPlainTextMessage(LanguageModLoader.getValue("engine_switch_body"));
-        m.setId(game.getIdAllocator().nextId());
+        m.setId(game.nextLetterId());
         m.setMessageTime(game.getGameDate());
         m.setIsRead(false);
         m.setIsDeleted(false);

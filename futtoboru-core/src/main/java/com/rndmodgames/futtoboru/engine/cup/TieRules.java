@@ -104,12 +104,32 @@ public final class TieRules {
     private final List<Rule> steps;
     private final int awayGoalsFrom;
     private final boolean legacy;
+    /** ER66-09: true when the era settles a lot, coin or penalties step by a real shoot-out ({@code tie.decider}). */
+    private final boolean shootout;
 
     public TieRules(int legs, List<Rule> steps, int awayGoalsFrom, boolean legacy) {
+        this(legs, steps, awayGoalsFrom, legacy, false);
+    }
+
+    private TieRules(int legs, List<Rule> steps, int awayGoalsFrom, boolean legacy, boolean shootout) {
         this.legs = legs == 2 ? 2 : 1;
         this.steps = Collections.unmodifiableList(new ArrayList<>(steps));
         this.awayGoalsFrom = awayGoalsFrom;
         this.legacy = legacy;
+        this.shootout = shootout;
+    }
+
+    /**
+     * ER66-09: these rules with a lot, coin or penalties step played as kicks from the penalty mark when
+     * {@code shootout} (the era's {@code tie.decider} is {@code SHOOTOUT}); this one when nothing changes.
+     */
+    public TieRules withShootout(boolean shootout) {
+        return shootout == this.shootout ? this : new TieRules(legs, steps, awayGoalsFrom, legacy, shootout);
+    }
+
+    /** ER66-09: true when a lot, coin or penalties step is a shoot-out. */
+    public boolean shootout() {
+        return shootout;
     }
 
     /** Rules from words ({@code "REPLAY:SWAP"}, {@code "EXTRA_TIME"}); unknown words are skipped. */
@@ -189,13 +209,28 @@ public final class TieRules {
             return null;
         }
         String country = EraRules.competitionScope(competition)[0];
-        int season = date != null ? SeasonCalendar.startYearOf(date, country) : Integer.MIN_VALUE;
+        TieRules t = fromBlocks(blocks, date != null ? SeasonCalendar.startYearOf(date, country) : null, round);
+        // ER66-09: the era's decider (a shoot-out from 1970-71 where the cup took it up)
+        return t != null ? t.withShootout(PenaltyShootout.inForce(date, competition)) : null;
+    }
+
+    /**
+     * CONT-09: the block of {@code blocks} (a dated {@code ties} list, the shape above) for the season starting in
+     * {@code season} (null: the first block) and the round {@code round}, or null. A continental competition keeps its
+     * blocks in its own file ({@code continental/<id>.json}), not in {@code competitions.json}.
+     */
+    public static TieRules fromBlocks(JsonValue blocks, Integer seasonYear, String round) {
+        if (blocks == null || !blocks.isArray() || blocks.child == null) {
+            return null;
+        }
+        boolean undated = seasonYear == null;
+        int season = undated ? Integer.MIN_VALUE : seasonYear;
         JsonValue found = null;
         for (JsonValue b = blocks.child; b != null; b = b.next) {
             int start = seasonYear(b.getString("from", null));
             String untilKey = b.getString("until", null);
             int until = untilKey != null ? seasonYear(untilKey) : Integer.MAX_VALUE;
-            boolean covers = date == null ? found == null : start <= season && season <= until;
+            boolean covers = undated ? found == null : start <= season && season <= until;
             String rounds = b.getString("rounds", null);
             if (rounds != null && !roundIn(round, rounds)) {
                 continue;
@@ -308,7 +343,7 @@ public final class TieRules {
 
     @Override
     public String toString() {
-        return (legacy ? "legacy " : "") + legs + " leg(s) " + steps;
+        return (legacy ? "legacy " : "") + legs + " leg(s) " + steps + (shootout ? " shoot-out" : "");
     }
 
     // ------------------------------------------------------------------------------------------------ data
@@ -317,7 +352,7 @@ public final class TieRules {
     static volatile Map<String, JsonValue> testBlocks;
 
     /** Test hook: sets the {@code ties} blocks of one competition from JSON text (null clears every hook). */
-    static void testBlocks(String competition, String json) {
+    public static void testBlocks(String competition, String json) {
         if (json == null) {
             testBlocks = null;
             return;

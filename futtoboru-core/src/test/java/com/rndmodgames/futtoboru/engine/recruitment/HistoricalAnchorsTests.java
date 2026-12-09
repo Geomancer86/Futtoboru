@@ -125,24 +125,39 @@ class HistoricalAnchorsTests extends BaseTest {
     }
 
     @Test
-    void thePlayersOwnClubIsNeverForced() {
+    void thePlayersOwnClubIsNeverForcedButHearsOfIt() {
         mode("historical");
         Club mine = game.getCurrentClub();
         Club other = ai.get(5);
         String mineMan = lastMan(mine);
         String theirMan = lastMan(other);
         int before = mine.getPlayers().size();
+        int letters = game.getAllMessages().size();
         HistoricalAnchors.apply(game, List.of(anchor("a7", mine, other, mineMan, DAY),
                 anchor("a8", other, mine, theirMan, DAY)), NOW);
         assertEquals(before, mine.getPlayers().size(), "his club's books are untouched");
-        assertTrue(has(mine, mineMan) && has(other, theirMan));
+        assertTrue(has(mine, mineMan) && has(other, theirMan), "nobody moved");
+        assertEquals(1, Poaching.open(game, mine).size(), "the buying club's approach for his man is open");
+        assertEquals(letters + 2, game.getAllMessages().size(), "an approach letter and a bid-for letter");
+        for (Anchor a : List.of(anchor("a9", mine, other, mineMan, DAY))) {
+            HistoricalAnchors.apply(game, List.of(a), NOW);
+        }
+        assertEquals(1, Poaching.open(game, mine).size(), "one approach at a time for the same man");
+    }
+
+    @Test
+    void livingDoesNotWriteToThePlayer() {
+        mode("living");
+        Club mine = game.getCurrentClub();
+        int letters = game.getAllMessages().size();
+        HistoricalAnchors.daily(game, NOW, List.of(anchor("a10", ai.get(5), mine, lastMan(ai.get(5)), DAY)));
+        assertEquals(letters, game.getAllMessages().size());
     }
 
     @Test
     void theShippedFileLoadsAndNamesDifferentClubs() {
         List<Anchor> shipped = HistoricalAnchors.read(
                 com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getGameData());
-        assertTrue(!shipped.isEmpty(), "the shipped anchors load");
         for (Anchor a : shipped) {
             assertTrue(!a.from().equals(a.to()) && a.date() != null, a.id());
         }

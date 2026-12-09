@@ -274,18 +274,6 @@
     "notes": "Born Belfast; birth date from his own Wikipedia page. Seen in: distillery 1890-91, distillery 1891-92. | R-11: Ireland caps in the 1888-92 Home Championship (1): 9 Mar 1889 v Scotland (0-7, Glasgow). First Ireland cap of the 1888-92 matches read here: 9 Mar 1889 (earlier caps not checked)."
   },
   {
-    "id": "billy-reynolds-port-vale-1865",
-    "firstName": "Billy",
-    "lastName": "Reynolds",
-    "born": "1865",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://footballfacts.co.uk/clubs/england/port-vale/port-vale.php"
-    ],
-    "notes": "R-509: named in the All-time Goalscorers table of the footballfacts.co.uk Port Vale page with the printed span 1882-92. No birth year found, 1865 is a placeholder (Burnley precedent). Nationality unsourced: club country used. Kept apart from men with another first name."
-  },
-  {
     "id": "bob-herrod-1866",
     "firstName": "Bob",
     "lastName": "Herrod",
@@ -584,18 +572,6 @@
       "https://leicestershirefootballarchive.com/wp-content/uploads/2025/04/1891-92-FA-Cup.pdf"
     ],
     "notes": "Played for Mill Hill House in 1889-90, 'later star for the Fosse'; scored for Fosse v Small Heath in the FA Cup, 3 October 1891 (named 'Nuttall'). No birth year found; 1865 placeholder."
-  },
-  {
-    "id": "frank-mcginnes-port-vale-1865",
-    "firstName": "Frank",
-    "lastName": "McGinnes",
-    "born": "1865",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://footballfacts.co.uk/clubs/england/port-vale/port-vale.php"
-    ],
-    "notes": "R-509: named in the All-time Goalscorers table of the footballfacts.co.uk Port Vale page with the printed span 1889-92. No birth year found, 1865 is a placeholder (Burnley precedent). Nationality unsourced: club country used. Kept apart from men with another first name."
   },
   {
     "id": "gavin-crawford-1865",
@@ -1417,19 +1393,6 @@
       "https://www.national-football-teams.com/club/694/1890/Nottingham_Forest.html"
     ],
     "notes": "national-football-teams.com club-season page (birth date, land of origin)."
-  },
-  {
-    "id": "peter-mccracken-1869",
-    "firstName": "Peter",
-    "lastName": "McCracken",
-    "born": "1869-10-14",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Peter_McCracken_(footballer,_born_1869)",
-      "https://londonhearts.com/scores/games/188911231.html"
-    ],
-    "notes": "R-508: Wikipedia infobox span covering 1899-1900; birth from the article. Nationality from the article (born in Scotland). Merged duplicate peter-mccracken-1865. R-26: named in a Hearts match page line-up (third-lanark, 1889-90); full name as printed, no birth source found (1865 placeholder)."
   },
   {
     "id": "rab-howell-1865",

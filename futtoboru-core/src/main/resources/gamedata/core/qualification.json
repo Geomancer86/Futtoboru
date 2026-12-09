@@ -199,5 +199,235 @@
     ],
     "confidence": "medium",
     "notes": "C2-18b: Scottish League clubs only (closed), every club of both divisions (37 in 1965-66)."
+  },
+  {
+    "to": "european-cup",
+    "from": "1965-66",
+    "closed": true,
+    "edges": [
+      {
+        "source": "HOLDER",
+        "notes": "the holders (1964-65: Internazionale), entered on top of their country's champion slot"
+      },
+      {
+        "source": "CHAMPION",
+        "competition": "football-league",
+        "fallback": "NONE",
+        "notes": "the First Division champions of the feeding season (1964-65: Manchester United); a champion already in as holders leaves the slot empty, it is not passed down the table"
+      },
+      {
+        "source": "CHAMPION",
+        "competition": "scottish-league",
+        "fallback": "NONE",
+        "notes": "the Scottish Division One champions (1964-65: Kilmarnock)"
+      }
+    ],
+    "constraints": [
+      "notAlreadyIn"
+    ],
+    "fallback": "NONE",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup",
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_Football_League",
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_Scottish_Division_One"
+    ],
+    "confidence": "medium",
+    "notes": "CONT-05 (CONTINENTAL_CUPS 3.1): the holders and one champion per association, read in the feeding season (ContinentalSeasonKeys: England and Scotland 1964-65 into UEFA 1965-66). Only the leagues the game holds as competitions are listed; the other UEFA champions join with their leagues (WORLD_1965 / CONT-02). Highest UEFA cup: a club here is out of the Cup Winners' Cup and the Fairs Cup (their excludeIfIn)."
+  },
+  {
+    "to": "cup-winners-cup",
+    "from": "1965-66",
+    "closed": true,
+    "edges": [
+      {
+        "source": "HOLDER",
+        "notes": "the holders (1964-65: West Ham United)"
+      },
+      {
+        "source": "CUP_WINNER",
+        "competition": "fa-cup",
+        "fallback": "RUNNER_UP",
+        "notes": "the FA Cup winners (1965: Liverpool); a winner already in the European Cup (a double) or in as holders passes the slot to the beaten finalist"
+      },
+      {
+        "source": "CUP_WINNER",
+        "competition": "scottish-cup",
+        "fallback": "RUNNER_UP",
+        "notes": "the Scottish Cup winners (1965: Celtic), same fallback"
+      }
+    ],
+    "constraints": [
+      "notAlreadyIn"
+    ],
+    "excludeIfIn": [
+      "european-cup"
+    ],
+    "fallback": "NONE",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup",
+      "https://en.wikipedia.org/wiki/1965_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/1965_Scottish_Cup_final"
+    ],
+    "confidence": "medium",
+    "notes": "CONT-05 (CONTINENTAL_CUPS 3.1): the holders and each association's cup winner; the one-UEFA-cup rule (EC > CWC > Fairs) is `excludeIfIn` (ContinentalEntry resolves the European Cup first). The runner-up fallback when the winner did the double is the design's reading (verify the 1965-66 regulation, CONT-R1). The Fairs Cup's invitation edges come with CONT-06."
+  },
+  {
+    "to": "fairs-cup",
+    "from": "1965-66",
+    "closed": true,
+    "edges": [
+      {
+        "source": "INVITATION",
+        "competition": "football-league",
+        "count": 3,
+        "cities": [
+          {"id": "london", "name": "London", "clubs": ["chelsea", "tottenham-hotspur", "west-ham-united", "royal-arsenal", "fulham"]},
+          {"id": "leeds", "name": "Leeds", "clubs": ["leeds-united"]},
+          {"id": "liverpool", "name": "Liverpool", "clubs": ["everton", "liverpool"]},
+          {"id": "manchester", "name": "Manchester", "clubs": ["newton-heath", "ardwick"]},
+          {"id": "birmingham", "name": "Birmingham", "clubs": ["small-heath", "aston-villa"]},
+          {"id": "sheffield", "name": "Sheffield", "clubs": ["sheffield-wednesday", "sheffield-united"]},
+          {"id": "newcastle", "name": "Newcastle", "clubs": ["newcastle-united"]}
+        ],
+        "notes": "England's Fairs cities, one club each: the best-placed First Division club of the feeding season (1964-65) not in the European Cup or the Cup Winners' Cup. From the staged 1964-65 table: Leeds United, Chelsea, Everton (Manchester United are in the European Cup, Liverpool in the Cup Winners' Cup)"
+      },
+      {
+        "source": "INVITATION",
+        "competition": "scottish-league",
+        "count": 3,
+        "cities": [
+          {"id": "edinburgh", "name": "Edinburgh", "clubs": ["heart-of-midlothian", "hibernian"]},
+          {"id": "glasgow", "name": "Glasgow", "clubs": ["rangers", "celtic", "partick-thistle", "clyde", "third-lanark"]},
+          {"id": "dundee", "name": "Dundee", "clubs": ["dundee", "dundee-united"]},
+          {"id": "aberdeen", "name": "Aberdeen", "clubs": ["aberdeen"]},
+          {"id": "dunfermline", "name": "Dunfermline", "clubs": ["dunfermline-athletic"]}
+        ],
+        "notes": "Scotland's Fairs cities, same rule. From the staged 1964-65 table: Hearts, Dunfermline Athletic, Rangers (Kilmarnock are in the European Cup, Celtic in the Cup Winners' Cup; Hibernian are Edinburgh's second club)"
+      }
+    ],
+    "constraints": [
+      "notAlreadyIn"
+    ],
+    "excludeIfIn": [
+      "european-cup",
+      "cup-winners-cup"
+    ],
+    "fallback": "NONE",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup",
+      "https://en.wikipedia.org/wiki/Inter-Cities_Fairs_Cup"
+    ],
+    "confidence": "placeholder",
+    "notes": "CONT-06 (CONTINENTAL_CUPS 3.1, Q6): the Fairs Cup's entry is by invitation to trade-fair cities, one club per city; in a game world the city's best-placed league club takes it, after the European Cup and Cup Winners' Cup entrants (last in the excludeIfIn order EC > CWC > Fairs). The city lists, their clubs and the three places per association are placeholders (D30): the printed 1965-66 British entrants are not staged yet (R-180 skipped the British ties) and may not follow the strict one-club-per-city reading; verify against CONT-R1. Clubs carry no town yet (places.json), so each city lists its clubs."
+  },
+  {
+    "to": "fairs-cup",
+    "from": "1967-68",
+    "closed": true,
+    "edges": [
+      {
+        "source": "CUP_WINNER",
+        "competition": "football-league-cup",
+        "league": "football-league",
+        "notes": "ER66-03 (Q-ER66-1): the League Cup winner of the feeding season (1966-67 into 1967-68). The place is for a Division 1 club: a winner from a lower division (QPR, Third Division, 1967) or already in the European Cup or Cup Winners' Cup passes it to the best-placed other free Division 1 club, and the entry letter says so. Placeholder: the Fairs Cup's rule for a lower-division winner is not sourced (verify)."
+      },
+      {
+        "source": "INVITATION",
+        "competition": "football-league",
+        "count": 3,
+        "cities": [
+          {"id": "london", "name": "London", "clubs": ["chelsea", "tottenham-hotspur", "west-ham-united", "royal-arsenal", "fulham"]},
+          {"id": "leeds", "name": "Leeds", "clubs": ["leeds-united"]},
+          {"id": "liverpool", "name": "Liverpool", "clubs": ["everton", "liverpool"]},
+          {"id": "manchester", "name": "Manchester", "clubs": ["newton-heath", "ardwick"]},
+          {"id": "birmingham", "name": "Birmingham", "clubs": ["small-heath", "aston-villa"]},
+          {"id": "sheffield", "name": "Sheffield", "clubs": ["sheffield-wednesday", "sheffield-united"]},
+          {"id": "newcastle", "name": "Newcastle", "clubs": ["newcastle-united"]}
+        ],
+        "notes": "England's Fairs cities, one club each: the best-placed First Division club of the feeding season (1964-65) not in the European Cup or the Cup Winners' Cup. From the staged 1964-65 table: Leeds United, Chelsea, Everton (Manchester United are in the European Cup, Liverpool in the Cup Winners' Cup)"
+      },
+      {
+        "source": "INVITATION",
+        "competition": "scottish-league",
+        "count": 3,
+        "cities": [
+          {"id": "edinburgh", "name": "Edinburgh", "clubs": ["heart-of-midlothian", "hibernian"]},
+          {"id": "glasgow", "name": "Glasgow", "clubs": ["rangers", "celtic", "partick-thistle", "clyde", "third-lanark"]},
+          {"id": "dundee", "name": "Dundee", "clubs": ["dundee", "dundee-united"]},
+          {"id": "aberdeen", "name": "Aberdeen", "clubs": ["aberdeen"]},
+          {"id": "dunfermline", "name": "Dunfermline", "clubs": ["dunfermline-athletic"]}
+        ],
+        "notes": "Scotland's Fairs cities, same rule. From the staged 1964-65 table: Hearts, Dunfermline Athletic, Rangers (Kilmarnock are in the European Cup, Celtic in the Cup Winners' Cup; Hibernian are Edinburgh's second club)"
+      }
+    ],
+    "constraints": [
+      "notAlreadyIn"
+    ],
+    "excludeIfIn": [
+      "european-cup",
+      "cup-winners-cup"
+    ],
+    "fallback": "NONE",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup",
+      "https://en.wikipedia.org/wiki/Inter-Cities_Fairs_Cup"
+    ],
+    "confidence": "placeholder",
+    "notes": "ER66-03: the 1965-66 record plus the League Cup winner's place from the 1967-68 edition (the first winner, 1966-67, feeds it). The city lists and the three places per association stay the placeholders of the 1965-66 record (D30)."
+  },
+  {
+    "to": "fairs-cup",
+    "from": "1971-72",
+    "closed": true,
+    "edges": [
+      {
+        "source": "LEAGUE_PLACE",
+        "competition": "football-league",
+        "places": [1, 2, 3, 4],
+        "fallback": "NEXT_PLACE",
+        "notes": "ER66-04: England had four places by league position (1971-72: Leeds United 2nd, Tottenham Hotspur 3rd, Wolverhampton Wanderers 4th, Southampton 7th). Arsenal (champions, European Cup), Liverpool and Chelsea (Cup Winners' Cup) were in an earlier cup, so each taken place passes to the next club down the table (excludeIfIn, EC > CWC > UEFA Cup). No League Cup place: the winner (Tottenham) was already in on league place."
+      },
+      {
+        "source": "LEAGUE_PLACE",
+        "competition": "scottish-league",
+        "places": [1, 2, 3],
+        "fallback": "NEXT_PLACE",
+        "notes": "ER66-04: Scotland had three places by league position (1971-72: Aberdeen 2nd, St Johnstone 3rd, Dundee 5th); Celtic (champions, European Cup) and Rangers (Cup Winners' Cup) were taken, so their places pass down the table."
+      }
+    ],
+    "constraints": [
+      "notAlreadyIn"
+    ],
+    "excludeIfIn": [
+      "european-cup",
+      "cup-winners-cup"
+    ],
+    "fallback": "NONE",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971%E2%80%9372_UEFA_Cup",
+      "https://en.wikipedia.org/wiki/Inter-Cities_Fairs_Cup"
+    ],
+    "confidence": "medium",
+    "notes": "ER66-04 (docs/design/ERA_RULES_1966_1972.md `uefa-1971-uefa-cup`): the competition is the Fairs Cup record (`fairs-cup`) under its dated name `UEFA Cup`; from 1971-72 entry is by league place, not city invitation (the INVITATION edges and the League Cup place of the 1967-68 record end here). Wikipedia (1971-72 UEFA Cup): England four places, Scotland three, qualified by league position; no association entered through a League Cup. Place counts per association are as printed for 1971-72 only; other associations' places are not in the game's graph yet. 1971-72 Cup Winners' Cup holders (Chelsea) and the EC/CWC overlap rule are read from the graph's excludeIfIn."
+  },
+  {
+    "to": "mitropa-cup",
+    "from": "1955",
+    "closed": true,
+    "edges": [
+      {"source": "REGIONAL", "country": "austria", "count": 2},
+      {"source": "REGIONAL", "country": "hungary", "count": 2},
+      {"source": "REGIONAL", "country": "czechoslovakia", "count": 2},
+      {"source": "REGIONAL", "country": "yugoslavia", "count": 2}
+    ],
+    "constraints": [
+      "notAlreadyIn"
+    ],
+    "fallback": "NONE",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mitropa_Cup"
+    ],
+    "confidence": "placeholder",
+    "notes": "CONT-06 (CONTINENTAL_CUPS 3.1, 5): the Mitropa Cup's member countries enter fixed national slots, the top clubs of each country's top flight (an AI-only cup: no British country is a member). Slots and members are placeholders (D30) until the post-war editions are researched (Italy's later return, the slot counts per year)."
   }
 ]

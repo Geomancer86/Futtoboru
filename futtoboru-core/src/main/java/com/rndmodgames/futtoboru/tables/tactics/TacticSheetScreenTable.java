@@ -28,6 +28,7 @@ import com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue.Setting;
 import com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue.Step;
 import com.rndmodgames.futtoboru.engine.tactics.TacticContext;
 import com.rndmodgames.futtoboru.engine.tactics.TacticEra;
+import com.rndmodgames.futtoboru.engine.tactics.TacticWords;
 import com.rndmodgames.futtoboru.engine.tactics.TacticFiles;
 import com.rndmodgames.futtoboru.engine.tactics.TacticLibrary;
 import com.rndmodgames.futtoboru.engine.tactics.TacticPresets;
@@ -152,6 +153,16 @@ public class TacticSheetScreenTable extends VisTable {
         return TacticContext.seasonOf(today());
     }
 
+    /** TAC65-11: the club's country data id (the era gates and the book's words), null when unknown */
+    private String country() {
+        return club == null || club.getCountry() == null ? null : club.getCountry().getDataId();
+    }
+
+    /** TAC65-11: true when the book reads in the modern words (from the modern sheet, 1958 placeholder) */
+    private boolean modern() {
+        return TacticWords.modern(season(), country());
+    }
+
     private File dir() {
         return filesDir != null ? filesDir : TacticFiles.folder();
     }
@@ -216,6 +227,11 @@ public class TacticSheetScreenTable extends VisTable {
         book.setBackground(CompetitionUi.card());
         book.pad(UiTheme.space("xs"));
         add(book).left().colspan(2).padTop(UiTheme.space("xs")).row();
+        // GP-05a: results per shape and book, and since the last change
+        VisTable records = new ShapeRecordsPanel(save, club, sheet());
+        records.setBackground(CompetitionUi.card());
+        records.pad(UiTheme.space("xs"));
+        add(records).left().colspan(2).padTop(UiTheme.space("xs")).row();
         VisLabel line = new WrapLabel(status);
         line.setName(STATUS);
         line.setWrap(true);
@@ -372,16 +388,22 @@ public class TacticSheetScreenTable extends VisTable {
         VisTable col = new VisTable(true);
         col.setName(SETTINGS);
         int season = season();
+        boolean modern = modern();
+        boolean anachronism = TacticEra.anachronism(save);
         float maxRow = UiTheme.size("tactics.notches.w");
         for (TacticCatalogue.Group g : catalogue.groups()) {
-            VisLabel head = new WrapLabel(LanguageModLoader.getValue(g.labelKey()));
+            VisLabel head = new WrapLabel(TacticWords.text(g.labelKey(), modern));
             head.setColor(UiTheme.color("text.heading"));
             col.add(head).left().colspan(2).padTop(UiTheme.space("xs")).row();
             for (Setting s : catalogue.settings()) {
                 if (!s.group().equals(g.id())) {
                     continue;
                 }
-                VisLabel label = new WrapLabel(LanguageModLoader.getValue(s.labelKey()));
+                String held = t.getStep(s.id());
+                if (!TacticWords.shown(s, season, anachronism, held != null && !held.equals(s.defaultId()))) {
+                    continue; // TAC65-11: the full-backs' setting from 1958
+                }
+                VisLabel label = new WrapLabel(TacticWords.text(s.labelKey(), modern));
                 label.setWrap(true);
                 col.add(label).left().top().width(UiTheme.size("tactics.label.w"));
                 col.add(notches(t, s, season, maxRow)).left().row();
@@ -397,10 +419,17 @@ public class TacticSheetScreenTable extends VisTable {
         float width = 0;
         Step current = TacticSheetView.stepOf(t, s, catalogue);
         float gap = UiTheme.space("xs");
+        boolean modern = modern();
+        String country = country();
+        boolean anachronism = TacticEra.anachronism(save);
         for (Step step : s.steps()) {
+            // TAC65-11: a step of the other era's book is not shown (no greyed catenaccio in 1888)
+            if (!TacticWords.shown(step, modern, country, anachronism, step == current)) {
+                continue;
+            }
             // TAC-13: the era's verdict; an anachronism (the world option) is playable and labelled
-            TacticEra.Check era = TacticEra.checkStep(s, step.id(), step, season, TacticEra.anachronism(save));
-            String label = LanguageModLoader.getValue(step.labelKey());
+            TacticEra.Check era = TacticEra.checkStep(s, step.id(), step, season, country, anachronism);
+            String label = TacticWords.text(step.labelKey(), modern);
             if (era.anachronism()) {
                 label = LanguageModLoader.format("tac_sheet_anachronism_step", label,
                         LanguageModLoader.getValue("tac_anachronism_tag"));
@@ -412,8 +441,8 @@ public class TacticSheetScreenTable extends VisTable {
                 b.setDisabled(true);
                 UiTooltips.tipText(b, era.reasonText());
             } else {
-                UiTooltips.tipText(b, LanguageModLoader.format("tip_tac_step", LanguageModLoader.getValue(
-                        step.doesKey()), LanguageModLoader.getValue(step.counterKey())));
+                UiTooltips.tipText(b, LanguageModLoader.format("tip_tac_step", TacticWords.text(step.doesKey(),
+                        modern), TacticWords.text(step.counterKey(), modern)));
             }
             b.addListener(new ClickListener() {
                 @Override
@@ -461,11 +490,12 @@ public class TacticSheetScreenTable extends VisTable {
         if (step == null) {
             return;
         }
-        detailTitle.setText(LanguageModLoader.getValue(catalogue.setting(step.setting()).labelKey()) + ": "
-                + LanguageModLoader.getValue(step.labelKey()));
-        detailDoes.setText(LanguageModLoader.getValue(step.doesKey()));
+        boolean modern = modern();
+        detailTitle.setText(TacticWords.text(catalogue.setting(step.setting()).labelKey(), modern) + ": "
+                + TacticWords.text(step.labelKey(), modern));
+        detailDoes.setText(TacticWords.text(step.doesKey(), modern));
         detailCounter.setText(LanguageModLoader.format("tac_sheet_beaten_by",
-                LanguageModLoader.getValue(step.counterKey())));
+                TacticWords.text(step.counterKey(), modern)));
         detailSource.setText(step.source() != null ? LanguageModLoader.format("tac_sheet_source", step.source().tag(),
                 step.source().ref()) : "");
     }
@@ -527,11 +557,13 @@ public class TacticSheetScreenTable extends VisTable {
             if (note == null) {
                 continue;
             }
+            boolean modern = modern(); // TAC65-11: the place and the note in the day's words
+            java.time.LocalDate day = today() != null ? today().toLocalDate() : null;
             VisLabel l = new WrapLabel(LanguageModLoader.format("tac_sheet_note_line",
-                    LanguageModLoader.getValue(p.labelKey()), LanguageModLoader.getValue(note.labelKey())));
+                    LanguageModLoader.getValue(p.labelKey(day)), TacticWords.text(note.labelKey(), modern)));
             l.setName(NOTE_LINE + i++);
             l.setWrap(true);
-            UiTooltips.tip(l, note.doesKey());
+            UiTooltips.tipText(l, TacticWords.text(note.doesKey(), modern));
             col.add(l).left().width(w).row();
         }
         if (i == 0) {
@@ -576,7 +608,10 @@ public class TacticSheetScreenTable extends VisTable {
     }
 
     private VisTextButton placeButton(Tactic t, Position p, int slot) {
-        String abbr = LanguageModLoader.getValue(abbreviationKey(p));
+        java.time.LocalDate day = today() != null ? today().toLocalDate() : null; // POS-c: the slot's place of the day
+        com.rndmodgames.futtoboru.engine.positions.Place place = com.rndmodgames.futtoboru.engine.positions.PlaceWords
+                .slots(t.getShape().slots(), com.rndmodgames.futtoboru.engine.country.CountryContext.of(club), day).get(slot);
+        String abbr = LanguageModLoader.getValue(place.abbreviationKey());
         boolean noted = t.getNote(p) != null;
         VisTextButton b = new VisTextButton(noted ? LanguageModLoader.format("tac_sheet_place_noted", abbr) : abbr,
                 UiTheme.style("button.toggle"));
@@ -588,7 +623,8 @@ public class TacticSheetScreenTable extends VisTable {
             UiTooltips.tip(b, "tip_tac_sheet_place_none");
             return b;
         }
-        UiTooltips.tipText(b, LanguageModLoader.format("tip_tac_sheet_place", LanguageModLoader.getValue(p.labelKey())));
+        UiTooltips.tipText(b, LanguageModLoader.format("tip_tac_sheet_place", LanguageModLoader.getValue(
+                place.labelKey(day))));
         b.addListener(new ChangeListener() {
             @Override
             public void changed(ChangeEvent event, Actor actor) {
@@ -596,11 +632,6 @@ public class TacticSheetScreenTable extends VisTable {
             }
         });
         return b;
-    }
-
-    /** {@code position_abbr_centre_forward} */
-    private static String abbreviationKey(Position p) {
-        return "position_abbr_" + p.name().toLowerCase(Locale.ROOT);
     }
 
     private List<TacticCatalogue.PlaceNote> notesFor(Position p) {

@@ -621,6 +621,9 @@ class MatchResultTickerLayoutTest extends BaseTest {
                 assertNotNull(screen.findActor(MatchStatsTable.PASS_WHY), where + ": the pass why line");
                 String t = text(panel);
                 for (MatchStats.Row row : MatchStats.rows(1888)) {
+                    if (row == MatchStats.Row.SUBS) {
+                        continue; // INST-PAR: the substitutes line shows only once one came on
+                    }
                     assertTrue(t.contains(LanguageModLoader.getValue(row.labelKey())), where + ": " + row);
                 }
                 assertTrue(t.contains("55%") && t.contains("45%"), where + ": possession " + t);

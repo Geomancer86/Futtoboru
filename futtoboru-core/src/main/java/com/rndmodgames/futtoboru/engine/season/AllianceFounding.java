@@ -140,7 +140,7 @@ public final class AllianceFounding {
      *         (the founders could not meet before the season opens)
      */
     LocalDate opensOn(LocalDate today) {
-        League fl = Leagues.topOf(save(), Leagues.ENGLAND_FL);
+        League fl = Leagues.topOf(save(), Leagues.legacyPyramid());
         if (fl == null || votes.isPending(fl)) {
             return null;
         }
@@ -197,7 +197,7 @@ public final class AllianceFounding {
     /** The League members that lost their place at this spring's annual meeting. */
     List<Long> votedOut(LocalDate today) {
         List<Long> out = new ArrayList<>();
-        CompetitionEdition ended = endedLeagueSeason(Leagues.topOf(save(), Leagues.ENGLAND_FL), today.getYear());
+        CompetitionEdition ended = endedLeagueSeason(Leagues.topOf(save(), Leagues.legacyPyramid()), today.getYear());
         ReElection vote = ended != null ? ended.getReElection() : null;
         if (vote != null && vote.isHeld()) {
             for (Long id : vote.getRetiringIds()) {
@@ -210,7 +210,7 @@ public final class AllianceFounding {
     }
 
     private double standing(Club club, LocalDateTime now) {
-        League fl = Leagues.topOf(save(), Leagues.ENGLAND_FL);
+        League fl = Leagues.topOf(save(), Leagues.legacyPyramid());
         CompetitionEdition ended = endedLeagueSeason(fl, now.getYear());
         CompetitionEdition season = ended != null ? ended : new CompetitionEdition();
         return votes.standing(club, fl != null ? fl : new League(), season, now, false);
@@ -277,7 +277,7 @@ public final class AllianceFounding {
                             f.getYear()),
                     LanguageModLoader.format(invitedOwn ? "alliance_invite_text" : "alliance_stand_text", own.getName(),
                             rule.name(), meeting, invited));
-            letter.setId(save.getIdAllocator().nextId());
+            letter.setId(save.nextLetterId());
             letter.setActionData(own.getId());
             ReplyMarks.mark(letter, f.getMeeting().toLocalDate().minusDays(1));
             f.setLetterId(letter.getId());
@@ -396,7 +396,7 @@ public final class AllianceFounding {
     /** true when the club is of the Football League's country (or the League has no country yet) */
     boolean ofLeagueCountry(Club club) {
         String country = null;
-        League fl = Leagues.topOf(save(), Leagues.ENGLAND_FL);
+        League fl = Leagues.topOf(save(), Leagues.legacyPyramid());
         if (fl != null && fl.getLeagueClubs() != null) {
             for (Club c : fl.getLeagueClubs()) {
                 if (countryKey(c) != null) {
@@ -478,7 +478,7 @@ public final class AllianceFounding {
     /** The league, its competition record, its first season and fixtures; the members join it. */
     League found(List<Long> members, LocalDateTime now) {
         SaveGame save = save();
-        League fl = Leagues.topOf(save, Leagues.ENGLAND_FL);
+        League fl = Leagues.topOf(save, Leagues.legacyPyramid());
         League league = new League();
         league.setId(save.getIdAllocator().nextId());
         league.setName(rule.name());
@@ -487,15 +487,17 @@ public final class AllianceFounding {
         league.setLevel(rule.level());
         league.setRules(CompetitionRules.createHistoricalRules());
         league.setLeagueClubs(new ArrayList<>());
-        if (fl != null) {
-            league.setCountry(fl.getCountry());
-        }
+        // DC-02: the league and its record carry their country explicitly (the League's, else its data's)
+        league.setCountry(fl != null && fl.getCountry() != null ? fl.getCountry()
+                : com.rndmodgames.futtoboru.engine.country.CountryContext.country(
+                        com.rndmodgames.futtoboru.engine.country.CountryContext.of(league)));
         if (Leagues.competitionOf(save, league) == null) {
             Competition record = new Competition();
             record.setId(save.getIdAllocator().nextId());
             record.setName(rule.name());
             record.setDataId(rule.dataId());
             record.setCompetitionType(Competition.COMPETITION_LEAGUE);
+            record.setCountryId(league.getCountry() != null ? league.getCountry().getId() : null);
             save.getAllLeagues().add(record);
         }
         int year = now.getYear();

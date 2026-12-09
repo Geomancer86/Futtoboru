@@ -149,8 +149,34 @@ public final class CandidateOpinions {
         return r >= REPUTATION_HIGH ? 1 : r <= REPUTATION_LOW ? -1 : 0;
     }
 
+    /** attribute points in one unit of the 0-1 ability scale (the span {@code ClubJudges.ability} divides by) */
+    static final double ABILITY_SPAN = 20.0;
+
+    /**
+     * RG-10b (D31): what the talk about the man adds to the player's ranking: the very same
+     * {@code HypeEffects.interest} an AI club adds to its estimate, scaled from the 0-1 ability scale to the
+     * attribute scale this score runs on. 0 with hype off or nothing heard.
+     */
+    public static double talk(com.rndmodgames.futtoboru.system.SaveGame game, com.rndmodgames.futtoboru.data.Club club,
+            com.rndmodgames.futtoboru.data.Player man, com.rndmodgames.futtoboru.engine.random.RandomSource root) {
+        return talk(game, club, man, null, root);
+    }
+
+    /** RG-17: as {@link #talk}, with the following the club holds on a boy turned candidate ({@code c}) on top */
+    public static double talk(com.rndmodgames.futtoboru.system.SaveGame game, com.rndmodgames.futtoboru.data.Club club,
+            com.rndmodgames.futtoboru.data.Player man, com.rndmodgames.futtoboru.data.recruitment.Candidate c,
+            com.rndmodgames.futtoboru.engine.random.RandomSource root) {
+        return (com.rndmodgames.futtoboru.engine.regen.HypeEffects.interest(game, club, man, root)
+                + com.rndmodgames.futtoboru.engine.regen.BoyPromotion.interest(c, club)) * ABILITY_SPAN;
+    }
+
     /** The ordering score: his estimated ability, then the committee's and the staff's leanings. */
     public static double score(Opinion trainer, Favour committee, boolean tipped) {
+        return score(trainer, committee, tipped, 0);
+    }
+
+    /** the score with the talk he has heard (RG-10b, {@link #talk}) on top */
+    public static double score(Opinion trainer, Favour committee, boolean tipped, double talk) {
         double s = trainer.ability() != null ? trainer.ability() : UNSEEN_ABILITY;
         if ("perceive_conf_hearsay".equals(trainer.confidenceKey())) {
             s -= 0.5;
@@ -159,7 +185,7 @@ public final class CandidateOpinions {
         s += committee.reputationBand() * 0.5;
         s += committee.wage() == Wage.OVER ? -2 : committee.wage() == Wage.WITHIN ? 0.5 : 0;
         s += tipped ? 1 : 0;
-        return s;
+        return s + talk;
     }
 
     /**

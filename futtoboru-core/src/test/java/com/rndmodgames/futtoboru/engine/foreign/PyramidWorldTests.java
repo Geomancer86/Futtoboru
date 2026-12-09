@@ -55,15 +55,18 @@ class PyramidWorldTests {
     @Test
     void the1966YearEndStartsTheGeneratedSeasonsFromTheLinks() {
         Map<Integer, List<String>> next = PyramidWorld.rollover(AFA, SEED, 1966);
-        assertEquals(21, next.get(1).size()); // Union (B champions) joins, no relegation
+        assertEquals(22, next.get(1).size()); // Union (B champions) and B's second join, no relegation (ER66-06c)
         assertTrue(next.get(1).contains("club-atletico-union-santa-fe"));
         ForeignLeagues.Season first = ForeignLeagues.season("argentine-primera-division", SEED, 1967);
         assertTrue(first.generated());
         assertEquals(new HashSet<>(next.get(1)), new HashSet<>(first.clubs()));
         assertEquals(new HashSet<>(next.get(2)), clubs("argentine-primera-b", 1967));
         assertFalse(clubs("argentine-primera-b", 1967).contains("club-atletico-union-santa-fe"));
-        // no link holds after 1966: the 1968 season keeps the members
-        assertEquals(clubs("argentine-primera-division", 1967), clubs("argentine-primera-division", 1968));
+        // ER66-06c: after 1967 two go down and two come up (es Wikipedia, Metropolitano 1967): still 22, two new
+        Set<String> y67 = clubs("argentine-primera-division", 1967);
+        Set<String> y68 = clubs("argentine-primera-division", 1968);
+        assertEquals(22, y68.size());
+        assertEquals(20, y67.stream().filter(y68::contains).count());
     }
 
     @Test

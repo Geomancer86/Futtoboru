@@ -87,6 +87,7 @@ public final class ClubKits {
         case "quarters":
             return PortraitArt.QUARTERS;
         case "hoops":
+        case "band":
             return PortraitArt.HOOPS;
         case "stripes":
             return PortraitArt.STRIPES;

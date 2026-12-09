@@ -268,19 +268,21 @@ public final class StatPanels {
         List<MatchStats.Row> shown = MatchStats.rows(year);
         boolean any = false;
         for (MatchStats.Row row : rowsOf(p)) {
-            if (!shown.contains(row) || stats.value(row, true) == MatchStats.UNKNOWN) {
+            if (!shown.contains(row) || stats.value(row, true) == MatchStats.UNKNOWN
+                    || stats.value(row, false) == MatchStats.UNKNOWN) {
                 continue;
             }
             any = true;
             int h = stats.value(row, true);
             int a = stats.value(row, false);
-            body.add(value(h, row.percent(), h > a)).right().padRight(UiTheme.space("xs"));
+            boolean thin = row == MatchStats.Row.POSSESSION && StatsStrip.tooFewTouches(stats); // MATCH-UX-6
+            body.add(thin ? dash() : value(h, row.percent(), h > a)).right().padRight(UiTheme.space("xs"));
             VisLabel label = new WrapLabel(LanguageModLoader.getValue(row.labelKey()));
             label.setColor(UiTheme.color("ticker.ink.soft"));
             label.setEllipsis(true);
             label.setAlignment(Align.center);
             body.add(label).width(UiTheme.size("col.label") * 0.6f);
-            body.add(value(a, row.percent(), a > h)).left().padLeft(UiTheme.space("xs")).row();
+            body.add(thin ? dash() : value(a, row.percent(), a > h)).left().padLeft(UiTheme.space("xs")).row();
         }
         if (!any) {
             VisLabel none = new WrapLabel(LanguageModLoader.getValue("watch_panel_no_count"));
@@ -290,8 +292,19 @@ public final class StatPanels {
         }
     }
 
+    /** MATCH-UX-9: a stat as the panel prints it; a percentage is clamped to 0-100, never "-1%" */
+    static String valueText(int v, boolean percent) {
+        return percent ? Math.max(0, Math.min(100, v)) + "%" : String.valueOf(v);
+    }
+
+    private static VisLabel dash() {
+        VisLabel l = new WrapLabel(LanguageModLoader.getValue("watch_strip_unknown"));
+        l.setColor(UiTheme.color("ticker.ink.soft"));
+        return l;
+    }
+
     private static VisLabel value(int v, boolean percent, boolean leads) {
-        VisLabel l = new WrapLabel(percent ? v + "%" : String.valueOf(v));
+        VisLabel l = new WrapLabel(valueText(v, percent));
         l.setColor(UiTheme.color(leads ? "ticker.ink" : "ticker.ink.soft"));
         return l;
     }

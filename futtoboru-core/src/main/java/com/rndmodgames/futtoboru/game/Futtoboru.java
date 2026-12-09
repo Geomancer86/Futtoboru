@@ -39,6 +39,7 @@ import com.rndmodgames.futtoboru.ui.UiScale;
 import com.rndmodgames.localization.LanguageModLoader;
 import com.rndmodgames.futtoboru.system.CrashGuard;
 import com.rndmodgames.futtoboru.system.CrashReport;
+import com.rndmodgames.futtoboru.system.LoadProgress;
 import com.rndmodgames.futtoboru.system.Log;
 
 /**
@@ -67,6 +68,7 @@ public class Futtoboru extends Game {
     public static final int MATCH_ENGINE_DEBUG_SCREEN    = 4; // retired (E-21m): number reserved, opens Home
     public static final int MATCH_ENGINE_SCREEN          = 5; // retired (E-21m): number reserved, opens Home
     public static final int CREDITS_SCREEN               = 6;
+    public static final int HALL_SCREEN                  = 7; // SUCC-16: the Hall of the game
     
     // New career (U-20f: one wizard screen)
     public static final int NEW_GAME_SCREEN             = 10;
@@ -285,6 +287,8 @@ public class Futtoboru extends Game {
 
         // U-13: the saved match engine (the -Dfuttoboru.match.engine flag still wins)
         com.rndmodgames.futtoboru.engine.simulation.MatchEngines.applyPreference(preferences.getMatchEngine());
+        // SND-10: the game's mixer starts at the saved sound settings (mute, master, buses, mute when unfocused)
+        com.rndmodgames.futtoboru.audio.GameAudio.start(preferences.getSoundLevels());
         // PT-C02c: words by default, figures beside them when "Show figures" is on (R-FUT-D19)
 
         // The desktop launcher already opened the window from the same preferences; this only changes the mode
@@ -312,16 +316,28 @@ public class Futtoboru extends Game {
          * Preload the Database
          */
         DatabaseLoader.setRandom(random.fork("database"));
-        DatabaseLoader.getInstance();
 
         // Script Manager, Person Generator, Authority Manager and Game Engine
-        createEngine();
-
         // U-20b: the splash (wordmark fade, skippable) then the main menu
-        // NOTE: this fails during unit tests because "com.badlogic.gdx.Gdx.gl" is null
+        // FIX-LOADING: with a window the splash comes first and builds the database in steps, a time budget per frame,
+        // with a progress bar; NOTE: without one ("com.badlogic.gdx.Gdx.gl" is null: unit tests) it loads at once
         if (com.badlogic.gdx.Gdx.gl != null) {
+            startupLoad = DatabaseLoader.loadSteps().add("load_step_engine", this::createEngine);
             changeScreen(SPLASH_SCREEN);
+        } else {
+            DatabaseLoader.getInstance();
+            createEngine();
         }
+    }
+
+    /** FIX-LOADING: what the splash still has to load (the database, the engine managers); null when nothing. */
+    private LoadProgress startupLoad;
+
+    /** FIX-LOADING: the splash's load steps, handed over once (null = already loaded or no window) */
+    public LoadProgress takeStartupLoad() {
+        LoadProgress steps = startupLoad;
+        startupLoad = null;
+        return steps;
     }
     
     /** The engine managers of a game: none of them keeps anything of a previous game. */
@@ -343,8 +359,35 @@ public class Futtoboru extends Game {
      * game gets a fresh seed unless one is forced ({@link #reseedForNewGame()}).
      */
     public void prepareNewGame() {
-        DatabaseLoader.chooseStartSeason(null); // START-89: New Game opens on the default start season
-        prepareNewGame(null);
+        newGameSteps(null, true, null).runAll();
+    }
+
+    /**
+     * FIX-LOADING: {@link #prepareNewGame} as steps (the new world, the database, the engine managers) that a loading
+     * overlay runs a time budget per frame. {@code chooseSeason}: also pick {@code startSeason} (null = the default).
+     */
+    public LoadProgress newGameSteps(Long worldSeed, boolean chooseSeason, String startSeason) {
+        LoadProgress steps = new LoadProgress();
+        steps.add("load_step_world", () -> {
+            if (chooseSeason) {
+                DatabaseLoader.chooseStartSeason(startSeason); // START-89: New Game opens on the default start season
+            }
+            Log.info(Log.SYSTEM_INIT, "Futtoboru", "New game: rebuilding the database from game data");
+            awaitAutosave();
+            session.setGame(null);
+            com.rndmodgames.futtoboru.engine.era.EraRules.useGame(null);
+            if (worldSeed != null) {
+                setSeed(worldSeed);
+                Log.info(Log.SYSTEM_INIT, "Futtoboru", "New game seed " + worldSeed + " (chosen)");
+            } else {
+                reseedForNewGame();
+            }
+            DatabaseLoader.setRandom(random.fork("database"));
+        });
+        // the loader's steps read the season and the random source when they run, not now
+        steps.addAll(DatabaseLoader.loadSteps());
+        steps.add("load_step_engine", this::createEngine);
+        return steps;
     }
 
     /**
@@ -352,8 +395,7 @@ public class Futtoboru extends Game {
      * {@code startSeasons} id; null = the default), as New Game's season step picks it.
      */
     public void prepareNewGame(Long worldSeed, String startSeason) {
-        DatabaseLoader.chooseStartSeason(startSeason);
-        prepareNewGame(worldSeed);
+        newGameSteps(worldSeed, true, startSeason).runAll();
     }
 
     /**
@@ -362,19 +404,7 @@ public class Futtoboru extends Game {
      * make the same world.
      */
     public void prepareNewGame(Long worldSeed) {
-        Log.info(Log.SYSTEM_INIT, "Futtoboru", "New game: rebuilding the database from game data");
-        awaitAutosave();
-        session.setGame(null);
-        com.rndmodgames.futtoboru.engine.era.EraRules.useGame(null);
-        if (worldSeed != null) {
-            setSeed(worldSeed);
-            Log.info(Log.SYSTEM_INIT, "Futtoboru", "New game seed " + worldSeed + " (chosen)");
-        } else {
-            reseedForNewGame();
-        }
-        DatabaseLoader.setRandom(random.fork("database"));
-        DatabaseLoader.rebuild();
-        createEngine();
+        newGameSteps(worldSeed, false, null).runAll();
     }
 
     /**
@@ -394,6 +424,10 @@ public class Futtoboru extends Game {
 
         case CREDITS_SCREEN:
             this.setScreen(new CreditsScreen(this));
+            break;
+
+        case HALL_SCREEN:
+            this.setScreen(new com.rndmodgames.futtoboru.screens.HallScreen(this));
             break;
 
         case MENU_SCREEN:
@@ -445,7 +479,7 @@ public class Futtoboru extends Game {
     /** True for the ids {@link #changeScreen(int)} builds a screen for; every other id opens the main menu. */
     public static boolean isLiveScreen(int screen) {
         switch (screen) {
-        case SPLASH_SCREEN: case CREDITS_SCREEN: case MENU_SCREEN: case NEW_GAME_SCREEN:
+        case SPLASH_SCREEN: case CREDITS_SCREEN: case HALL_SCREEN: case MENU_SCREEN: case NEW_GAME_SCREEN:
         case GAME_ADD_PLAYER_SCREEN: case GAME_SCREEN: case SETTINGS_SCREEN:
             return true;
         default:
@@ -638,6 +672,7 @@ public class Futtoboru extends Game {
 
         // window close and Quit to desktop (Gdx.app.exit) both end here: never exit mid-autosave (U-06)
         awaitAutosave();
+        com.rndmodgames.futtoboru.audio.GameAudio.stop(); // SND-10
         groundArt.dispose();
         if (fadeShape != null) {
             fadeShape.dispose();
@@ -652,7 +687,11 @@ public class Futtoboru extends Game {
      * @return false when the write was still running after the wait
      */
     public boolean awaitAutosave() {
-        return gameEngine == null || SaveSlots.awaitAutosave(gameEngine.getAutosave(), SaveSlots.QUIT_WAIT_MILLIS);
+        // FIX-SAVE-HANG-a: a save on the save worker (named or autosave) is finished first, never cut off half way
+        boolean idle = com.rndmodgames.futtoboru.system.save.SaveJob
+                .awaitIdle(com.rndmodgames.futtoboru.system.save.SaveJob.DAY_WAIT_MILLIS);
+        return idle && (gameEngine == null
+                || SaveSlots.awaitAutosave(gameEngine.getAutosave(), SaveSlots.QUIT_WAIT_MILLIS));
     }
 
     /**
@@ -662,12 +701,31 @@ public class Futtoboru extends Game {
         return session.getGame();
     }
 
+    private SaveGame countryGame;
+    private Long countryClubId;
+    private String countryOf;
+
+    /** GP-15: the data id of the country of the club the player holds now (cached by game and club id) */
+    private String careerCountry() {
+        SaveGame game = session.getGame();
+        Long clubId = game == null || game.getOwner() == null ? null : game.getOwner().getCurrentClubId();
+        if (game != countryGame || !java.util.Objects.equals(clubId, countryClubId)) {
+            countryGame = game;
+            countryClubId = clubId;
+            com.rndmodgames.futtoboru.data.Club club = clubId == null ? null : game.getClubById(clubId);
+            countryOf = com.rndmodgames.futtoboru.engine.country.CountryContext.of(club);
+        }
+        return countryOf;
+    }
+
     public void setCurrentGame(SaveGame currentGame) {
         session.setGame(currentGame);
         // W-03: the era rules follow this game's own schedule (none in Historical)
         com.rndmodgames.futtoboru.engine.era.EraRules.useGame(currentGame);
         // ARG-PLAY-4: money shows in the career country's own currency (pesos m$n in Argentina)
         com.rndmodgames.futtoboru.engine.finances.CareerCurrency.useGame(currentGame);
+        // GP-15: the career country's own words (key@country overrides), read from the club he holds now
+        com.rndmodgames.localization.LanguageModLoader.useCountrySource(this::careerCountry);
         // the game keeps the seed its database and play are drawn from, so a save can restore it (P2-5)
         if (currentGame != null && currentGame.getSeed() == null) {
             currentGame.setSeed(getSeed());
@@ -693,6 +751,9 @@ public class Futtoboru extends Game {
         // D60 P6: an older save's clubs get the stature their standing signals give today (null in the save)
         com.rndmodgames.futtoboru.engine.club.ClubStature.ensureAll(loaded,
                 DatabaseLoader.getInstance().getGameData());
+        // GP-09a: an older save's clubs get a chairman and an AI manager trait
+        com.rndmodgames.futtoboru.engine.club.BoardTraits.ensureAll(loaded,
+                DatabaseLoader.getInstance().getGameData(), randomOf(this));
         this.jobManager = null;
         this.clubStaffManager = null;
         initializeJobSystem();

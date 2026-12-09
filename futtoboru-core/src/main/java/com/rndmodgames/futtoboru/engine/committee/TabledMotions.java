@@ -304,6 +304,19 @@ public final class TabledMotions {
         return m;
     }
 
+    /**
+     * FIX-AUG-TRAINER (D31): a committee that sacks its trainer by a carried motion advertises the post the same day,
+     * as TRN-02's AI review does (dismiss, then advertise): an AI club, or the player's club while the committee runs
+     * it (an August start's close season: no current club then). The secretary at his own desk places the advert
+     * himself (Training screen). Without it the post sat unadvertised until the search lapsed, and a club could start
+     * the season with no trainer.
+     */
+    static void advertiseForCommittee(SaveGame game, Club club, LocalDateTime now) {
+        if (!TeamSheets.isManaged(club, game)) {
+            TrainerHiring.advertise(game, club, now);
+        }
+    }
+
     /** A carried motion changes the club. @return false when it could not be done after all (it falls) */
     static boolean carryOut(SaveGame game, Club club, String kind, boolean amended, LocalDateTime now) {
         ClubCommittee c = club.getCommittee();
@@ -319,7 +332,14 @@ public final class TabledMotions {
         case GroundWorks.STAND:
             return GroundWorks.start(club, votedKind(kind, amended), now);
         case CommitteeMotion.SACK_TRAINER:
-            return amended || TrainerHiring.dismiss(game, club, now) != null; // amended: a warning, he stays
+            if (amended) {
+                return true; // amended: a warning, he stays
+            }
+            if (TrainerHiring.dismiss(game, club, now) == null) {
+                return false;
+            }
+            advertiseForCommittee(game, club, now);
+            return true;
         case CommitteeMotion.FRIENDLY_ABROAD:
             Shortlists.book(club, costOf(kind, amended), now);
             s.setMood(clampMood(s.getMood() + (amended ? ABROAD_MOOD / 2 : ABROAD_MOOD)));

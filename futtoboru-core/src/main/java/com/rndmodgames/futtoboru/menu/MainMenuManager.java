@@ -142,6 +142,9 @@ public class MainMenuManager {
     private com.rndmodgames.futtoboru.data.Person selectedPerson = null;
     private com.rndmodgames.futtoboru.data.Country selectedCountry = null;
     private com.rndmodgames.futtoboru.tables.country.CountryScreenTable countryScreenTable = null;
+    private com.rndmodgames.futtoboru.tables.laws.LawsScreenTable lawsScreenTable = null; // POL-06
+    private com.rndmodgames.futtoboru.tables.club.StaffScreenTable staffScreenTable = null; // POL-10
+    private com.rndmodgames.futtoboru.tables.competitions.WorldCupScreenTable worldCupScreenTable = null; // H-14c
     // MC-05: the governing body a link opened (null = the tree of all of them)
     private com.rndmodgames.futtoboru.data.Authority selectedAuthority = null;
     private com.rndmodgames.futtoboru.tables.authority.AuthoritiesScreenTable authoritiesScreenTable = null;
@@ -173,6 +176,9 @@ public class MainMenuManager {
         // UI-LINKS-A (LINK-03): the read-only country page, reached from any nationality link
         countryScreenTable = new com.rndmodgames.futtoboru.tables.country.CountryScreenTable(game);
         countryScreenTable.setMenuManager(this);
+        lawsScreenTable = new com.rndmodgames.futtoboru.tables.laws.LawsScreenTable(game); // POL-06
+        staffScreenTable = new com.rndmodgames.futtoboru.tables.club.StaffScreenTable(game); // POL-10
+        worldCupScreenTable = new com.rndmodgames.futtoboru.tables.competitions.WorldCupScreenTable(game); // H-14c
         authoritiesScreenTable = new com.rndmodgames.futtoboru.tables.authority.AuthoritiesScreenTable(game);
         authoritiesScreenTable.setMenuManager(this);
         authorityScreenTable = new AuthorityScreenTable(game);
@@ -836,6 +842,28 @@ public class MainMenuManager {
             parentTable.add(authoritiesScreenTable).grow();
             break;
 
+        // H-14c: the World Cup
+        case WORLD_CUP:
+            worldCupScreenTable.updateDynamicComponents();
+            parentTable.add(worldCupScreenTable).grow();
+            break;
+
+        // POL-10: the club's staff posts
+        case STAFF:
+            if (currentClub == null) {
+                redirectTo(GameScreenId.HOME);
+                return;
+            }
+            staffScreenTable.updateDynamicComponents();
+            parentTable.add(staffScreenTable).grow();
+            break;
+
+        // POL-06: the laws of the season
+        case LAWS:
+            lawsScreenTable.updateDynamicComponents();
+            parentTable.add(lawsScreenTable).grow();
+            break;
+
         // UI-LINKS-A (LINK-03): the read-only country page (a nationality link set the country)
         case COUNTRY:
             if (selectedCountry == null) {
@@ -1397,6 +1425,18 @@ public class MainMenuManager {
             authoritiesScreenTable.updateDynamicComponents(selectedAuthority);
             break;
 
+        case WORLD_CUP:
+            worldCupScreenTable.updateDynamicComponents(); // H-14c: a new day moves the tournament on
+            break;
+
+        case STAFF:
+            staffScreenTable.updateDynamicComponents(); // POL-10: a hire or a new day shows at once
+            break;
+
+        case LAWS:
+            lawsScreenTable.updateDynamicComponents(); // POL-06: a rule changing on the day shows at once
+            break;
+
         case COUNTRY:
             // UI-LINKS-A (LINK-03): keep the country page in step with the day (clubs promoted, renamed, etc.)
             if (selectedCountry != null) {
@@ -1642,6 +1682,19 @@ public class MainMenuManager {
         return false;
     }
 
+    /**
+     * POL-27: the full-time panel's one primary click and Enter: back to the desk, the screen the match was opened from.
+     *
+     * @return true when the result screen was showing and has been left
+     */
+    public boolean leaveMatchResult() {
+        if (navigation.current() != GameScreenId.MATCH_RESULT || matchResultScreenTable.tickerRunning()) {
+            return false;
+        }
+        GameScreenId back = navigation.beforeMatch();
+        setActiveMainScreen(back == GameScreenId.NONE || back == GameScreenId.MATCH_RESULT ? GameScreenId.HOME : back);
+        return true;
+    }
     /** KEYS: Space skips the result's minute ticker; @return true when a ticker was running */
     public boolean skipMatchTicker() {
         if (navigation.current() == GameScreenId.MATCH_RESULT && matchResultScreenTable.tickerRunning()) {

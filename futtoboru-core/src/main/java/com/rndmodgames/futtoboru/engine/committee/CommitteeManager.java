@@ -16,6 +16,7 @@ import com.rndmodgames.futtoboru.data.CommitteeMember;
 import com.rndmodgames.futtoboru.data.CommitteeMover;
 import com.rndmodgames.futtoboru.data.CompetitionEdition;
 import com.rndmodgames.futtoboru.data.Country;
+import com.rndmodgames.futtoboru.engine.country.CountryContext;
 import com.rndmodgames.futtoboru.data.League;
 import com.rndmodgames.futtoboru.data.LeagueStandingRow;
 import com.rndmodgames.futtoboru.data.Match;
@@ -28,7 +29,6 @@ import com.rndmodgames.futtoboru.system.newgame.Backgrounds;
 import com.rndmodgames.futtoboru.data.Season;
 import com.rndmodgames.futtoboru.data.recruitment.WageRecord;
 import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
-import com.rndmodgames.futtoboru.engine.finances.Money;
 import com.rndmodgames.futtoboru.engine.jobs.ClubStaffManager;
 import com.rndmodgames.futtoboru.engine.career.Honours;
 import com.rndmodgames.futtoboru.engine.jobs.SecretaryFame;
@@ -122,10 +122,11 @@ public final class CommitteeManager {
             return;
         }
         SecretaryFame.monthly(game); // CAREER-02: out of work, a name slowly fades
-        com.rndmodgames.futtoboru.engine.jobs.Succession.monthly(game, root, staff); // CAREER-12: retirements, succession
+        com.rndmodgames.futtoboru.engine.jobs.Succession.monthly(game, root, staff, messages); // CAREER-12: retirements, succession
         Map<Long, List<Club>> tables = new HashMap<>();
         for (Club club : new ArrayList<>(game.getAllClubs())) {
-            if (club != null && club.getId() != null) {
+            if (club != null && club.getId() != null
+                    && !com.rndmodgames.futtoboru.engine.era.ClubDissolution.dissolved(game, club)) {
                 day(game, club, root, staff, messages, tables);
             }
         }
@@ -221,6 +222,11 @@ public final class CommitteeManager {
                 m -> com.rndmodgames.futtoboru.engine.fans.Derbies.isDerby(game, m));
         // RET-02g: a man let go against the advice who has done well elsewhere is held against the secretary
         delta -= com.rndmodgames.futtoboru.engine.contracts.RetainedMemory.weekly(game, club, c, today, movers);
+        // SUCC-11: the old man on the committee backs (or, disgraced, weighs on) the player's man for his first seasons
+        Person judged = game.getOwner();
+        if (judged != null && judged.getId() != null && judged.getId().equals(holder)) {
+            delta += com.rndmodgames.futtoboru.engine.jobs.SuccessionCare.backingWeekly(judged, today, movers);
+        }
         c.addMovers(byWeight(movers)); // WHY-01a: what moved them, kept for the Committee screen
         int mood = root.fork("committee-week:" + key(club) + ":" + today.toLocalDate()).nextInt(3) - 1;
         // a quiet week: the committee drifts back towards an even temper
@@ -329,7 +335,7 @@ public final class CommitteeManager {
         Country country = club.getCountry();
         if (country == null || DatabaseLoader.getInstance().getFirstNames(country).size() < 2
                 || DatabaseLoader.getInstance().getLastNames(country).size() < 2) {
-            country = DatabaseLoader.getInstance().getCountryByDataId("england");
+            country = DatabaseLoader.getInstance().getCountryByDataId(CountryContext.economyDefault());
         }
         int thisYear = game != null && game.getGameDate() != null ? game.getGameDate().getYear()
                 : 1888; // a bare club with no game (a forecast): the first season's year
@@ -389,10 +395,10 @@ public final class CommitteeManager {
             int base = last != null ? (int) Math.round((sizeRank + last) / 2.0) : sizeRank;
             c.setTargetPosition(target(game, club, league, n, base, sizeRank));
             c.setLeagueSize(n);
-            c.setStanding(standing(sizeRank, n));
+            c.setStanding(standingIn(game, league, club));
             c.setCupTiesExpected("leading".equals(c.getStanding()) ? 1 : 0);
         }
-        // ECO-11: the club's country's own bands (in its money) first, else England's
+        // ECO-11: the club's country's own bands (in its money) first, else the default country's (data)
         WageRecord band = DatabaseLoader.getInstance().getRecruitmentData() != null
                 ? DatabaseLoader.getInstance().getRecruitmentData().band(c.getStanding(), today.toLocalDate(),
                         club.getCountry() != null ? club.getCountry().getDataId() : null) : null;
@@ -498,7 +504,16 @@ public final class CommitteeManager {
 
     /** ALL-01e: true for a league below the Football League (the Alliance) */
     static boolean isAllianceLeague(SaveGame game, League league) {
-        return league != null && !com.rndmodgames.futtoboru.engine.season.Leagues.isTopOf(game, league, com.rndmodgames.futtoboru.engine.season.Leagues.ENGLAND_FL);
+        if (league == null) {
+            return false;
+        }
+        // L6-AUDIT: another country's divisions are no Alliance (a pyramid of their own); only the legacy pyramid and
+        // the leagues outside every pyramid are measured against the League
+        String pyramid = com.rndmodgames.futtoboru.engine.season.Leagues.pyramidOf(game, league);
+        if (pyramid != null && !pyramid.equals(com.rndmodgames.futtoboru.engine.season.Leagues.legacyPyramid())) {
+            return false;
+        }
+        return !com.rndmodgames.futtoboru.engine.season.Leagues.isTopOf(game, league, com.rndmodgames.futtoboru.engine.season.Leagues.legacyPyramid());
     }
 
     /** @return 1 for the biggest club of {@code members} by {@link #size}, and so on */
@@ -533,7 +548,46 @@ public final class CommitteeManager {
         if (league == null || league.getLeagueClubs() == null || league.getLeagueClubs().isEmpty()) {
             return "small";
         }
-        return standing(sizeRank(club, league.getLeagueClubs()), league.getLeagueClubs().size());
+        return standingIn(game, league, club);
+    }
+
+    /**
+     * FIX-STANDING65 (D31): the club's standing by its size among every club of its country's pyramid (all divisions),
+     * not only its own division: a Division One club that is small for Division One is still no small club. A league
+     * outside every pyramid (the Alliance) ranks among its own members, as before; a pyramid of one division reads
+     * the same as that division's own thirds.
+     */
+    static String standingIn(SaveGame game, League league, Club club) {
+        List<Club> members = new java.util.ArrayList<>();
+        java.util.Set<Club> seen = java.util.Collections.newSetFromMap(new java.util.IdentityHashMap<>());
+        String pyramid = com.rndmodgames.futtoboru.engine.season.Leagues.pyramidOf(game, league);
+        for (League l : pyramid == null ? List.of(league) : com.rndmodgames.futtoboru.engine.season.Leagues.all(game)) {
+            if (l != null && l.getLeagueClubs() != null && (pyramid == null
+                    || pyramid.equals(com.rndmodgames.futtoboru.engine.season.Leagues.pyramidOf(game, l)))) {
+                for (Club m : l.getLeagueClubs()) {
+                    if (m != null && m.getId() != null && seen.add(m)) {
+                        members.add(m);
+                    }
+                }
+            }
+        }
+        if (members.isEmpty()) {
+            members = league.getLeagueClubs();
+        }
+        return standing(sizeRank(club, members), members.size());
+    }
+
+    /**
+     * WAGE-NOCAP: the club's standing by its size in its League today ("leading", "middling" or "small"), not the one
+     * its committee stored (a committee made before the League's season is drawn up stored "small" for every club); the
+     * stored one only for a club with no League.
+     */
+    public static String standingNow(SaveGame game, Club club) {
+        League league = club == null || club.getId() == null ? null : leagueOf(game, club);
+        if (league == null || league.getLeagueClubs() == null || league.getLeagueClubs().isEmpty()) {
+            return standingOf(game, club);
+        }
+        return standingIn(game, league, club);
     }
 
     /** The club's size for its expectations: its ground and its balance (placeholder weights, D30). */
@@ -713,9 +767,18 @@ public final class CommitteeManager {
      * (before the League's opening Saturday) a club has no gates and runs into the red as every club did then: only a
      * debt over the bank's limit (level 3) counts.
      */
-    static int balanceWeight(Club club, ClubCommittee c, LocalDateTime today) {
+    /**
+     * FIX-APRIL-WINDOW: the League's opening Saturday of the season being played on a day: an April day is still the
+     * closing season's (forDate named the next season, so April counted as close season and the committee went easy).
+     */
+    public static java.time.LocalDate openingOfPlayedSeason(LocalDateTime day) {
+        return SeasonCalendar.forSeason(SeasonCalendar.playedSeasonOf(day.toLocalDate()), SeasonCalendar.activeCountry())
+                .leagueOpening();
+    }
+
+    static int balanceWeight(Club club,ClubCommittee c, LocalDateTime today) {
         int weight = debtWeight(club);
-        if (today != null && today.toLocalDate().isBefore(SeasonCalendar.forDate(today).leagueOpening())) {
+        if (today != null && today.toLocalDate().isBefore(openingOfPlayedSeason(today))) {
             return weight >= 2 ? weight : 0;
         }
         int broken = c.isKeepBalancePositive() && balance(club).signum() < 0 ? 1 : 0;
@@ -806,6 +869,28 @@ public final class CommitteeManager {
     }
 
     /**
+     * ER66-08: the player's club is gone (or he would not save it): his tenure ends exactly as a dismissal does (posts
+     * vacated, a job seeker, the sacking on his record); no committee letter, the caller sends its own.
+     */
+    public static void endTenure(SaveGame game, Club club, LocalDateTime today, ClubStaffManager staff) {
+        ClubCommittee c = club.getCommittee();
+        Person me = game.getOwner();
+        if (me != null && c != null && me.getId() != null && me.getId().equals(c.getSecretaryId())) {
+            dismiss(game, club, c, today, true, staff, me, null);
+            return;
+        }
+        if (me == null || !club.getId().equals(me.getCurrentClubId())) {
+            return;
+        }
+        // no committee book names him (an early save): the same exit, by his own post
+        com.rndmodgames.futtoboru.engine.records.Career.dismissed(game, club);
+        if (staff != null) {
+            staff.vacatePostsOf(club, me);
+        }
+        me.setCurrentClubId(null);
+    }
+
+    /**
      * The secretary leaves the club: every post he holds there is vacant and he is out of work, a candidate for other
      * clubs (the player a job seeker). An AI club's secretary post is filled again the next day ({@code StaffRoles}); a
      * vacant job-market post (an old save's manager) goes to the job market.
@@ -827,6 +912,9 @@ public final class CommitteeManager {
                 }
             }
         }
+        if (ours) {
+            com.rndmodgames.futtoboru.engine.records.Career.dismissed(game, club); // AN-02 (before he leaves: the record asks whose club it is)
+        }
         if (secretary != null && club.getId().equals(secretary.getCurrentClubId())) {
             secretary.setCurrentClubId(null);
         }
@@ -834,9 +922,6 @@ public final class CommitteeManager {
             c.getDismissedIds().add(c.getSecretaryId());
         }
         SecretaryFame.dismissed(secretary, seasonOf(game, today)); // CAREER-01/02
-        if (ours) {
-            com.rndmodgames.futtoboru.engine.records.Career.dismissed(game, club); // AN-02
-        }
         Log.info(Log.ENGINE_JOBS, "CommitteeManager", "The committee of " + club.getName() + " dismissed "
                 + (secretary != null ? fullName(secretary) : c.getSecretaryId()) + " (confidence "
                 + c.getConfidence() + ")");
@@ -1008,7 +1093,7 @@ public final class CommitteeManager {
             lines.add(LanguageModLoader.getValue("committee_exp_apply_league"));
         }
         lines.add(LanguageModLoader.format("committee_exp_wage_band",
-                Money.format(Committee.bandWeekly(club))));
+                com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, Committee.bandWeekly(club)))); // FIX-WAGEBAND65: club money, not pounds
         if (ours(game, club) && c.getTargetPosition() != null) {
             String why = DifficultyDial.why(game, DifficultyDial.TARGET); // DIFF-02
             if (!why.isEmpty()) {

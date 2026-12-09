@@ -38,13 +38,13 @@ class GameDataTests {
 
         assertEquals("", data.getReport().errorsText());
         // CONT-01/03: the continental files load as history and their organisers resolve to confederation bodies
-        assertEquals(List.of("copa-libertadores", "european-cup"),
+        assertEquals(List.of("copa-libertadores", "cup-winners-cup", "european-cup", "fairs-cup", "mitropa-cup"), // CONT-05/06
                 data.continental().all().stream().map(ContinentalCompetitions.Competition::id).toList());
         assertEquals(10, data.continental().get("european-cup").editions().size());
         assertEquals("uefa", data.continentalOrganiser("european-cup").id());
         assertEquals("conmebol", data.continentalOrganiser("copa-libertadores").id());
-        assertEquals(List.of("core", "season-1889-90", "season-1890-91", "season-1891-92", "season-1892-93", "season-1893-94", "season-1894-95", "season-1895-96", "season-1898-99", "season-1905-06", "season-1919-20", "season-1925-26", "season-1965-66", "season-1893", "season-1891", "season-1965"),
-                data.getPacks()); // START-89, PACK-90, PACK-91 (follow-on), PACK-92, PACK-98, PACK-05, PACK-19, C2-18a
+        assertEquals(List.of("core", "season-1889-90", "season-1890-91", "season-1891-92", "season-1892-93", "season-1893-94", "season-1894-95", "season-1895-96", "season-1896-97", "season-1897-98", "season-1898-99", "season-1899-1900", "season-1905-06", "season-1919-20", "season-1925-26", "season-1965-66", "season-1893", "season-1891", "season-1965", "season-1890"),
+                data.getPacks()); // START-89, PACK-90, PACK-91 (follow-on), PACK-92, PACK-98, PACK-05, PACK-19, C2-18a, PACK-96, PACK-97, ARG-PLAY-8
         // the 35 clubs of the 1888-89 world + SCO-1890's 11 Scottish League founders (they enter on 30 April 1890)
         // + PACK-89: the 19 league-less Scottish clubs of 1890-91 (11 moved in from the season packs, numbers kept)
         assertEquals(65, data.all(GameData.CLUB).stream().filter(r -> "core".equals(r.pack)).count()); // START-89: core only
@@ -61,7 +61,7 @@ class GameDataTests {
         // + SCO-1890's staged Scots and generated fillers (206)
         // + PACK-89: 24 staged Scots, 38 men moved in from the season packs, 148 generated fillers (964)
         assertEquals(964, data.all(GameData.PERSON).stream().filter(r -> "core".equals(r.pack)).count()); // START-89: core only
-        assertEquals(15, data.all(GameData.POOL_REGION).size()); // 13 core + ARG-POOL's buenos-aires, rosario (season-1893)
+        assertEquals(36, data.all(GameData.POOL_REGION).size()); // 13 core + ARG-POOL buenos-aires, rosario (season-1893) + FIX-ARG65-POOLS 5 (season-1965) + ENG65-POOLS 16 (season-1965-66)
         assertEquals(65, data.records("squad", "1888-89").size()); // PACK-89: + the 19 league-less Scottish squads
         assertEquals(2, data.get(GameData.SEASON, "1888-89").children().size());
         // the same warnings validate.py gives (copied rosters, short squad, placeholders...)

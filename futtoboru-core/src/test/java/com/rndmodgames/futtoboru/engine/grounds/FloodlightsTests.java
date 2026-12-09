@@ -60,6 +60,17 @@ class FloodlightsTests extends BaseTest {
         }
     }
 
+    /** FU-FLOODLIT: an 1888 start has no flagged ground, so no club is lit and fitting the data builds nothing. */
+    @Test
+    void anEightyEightStartHasNoLitGround() {
+        for (Club c : ContractManager.uniqueClubs(game)) {
+            assertFalse(Floodlights.lit(c), c.getName());
+        }
+        assertEquals(0, Floodlights.fitAll(game, com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getGameData(),
+                game.getGameDate().toLocalDate()));
+        assertFalse(Floodlights.lit(club));
+    }
+
     private void lightsUp(Club c) {
         c.getCommittee().getGroundBuilt().add(new GroundWork(GroundWorks.FLOODLIGHTS, MAY_1957,
                 MAY_1957.plusWeeks(12), GroundWorks.of(GroundWorks.FLOODLIGHTS).costPence(), 0));

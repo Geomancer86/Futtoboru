@@ -31,6 +31,9 @@ import com.rndmodgames.futtoboru.ui.UiTheme;
  */
 public class EntityLink extends WrapLabel {
 
+    /** a name longer than this gets its whole text as a tooltip (POL-23) */
+    private static final int LONG_NAME = 18;
+
     private final Runnable open;
     private boolean hover;
     private boolean focused;
@@ -49,6 +52,12 @@ public class EntityLink extends WrapLabel {
         this.token = colourToken;
         setColor(UiTheme.color(colourToken));
         setTouchable(Touchable.enabled);
+        // POL-23: in a fixed-width cell a long name ("Alcides Vicente Silveira Montero") ends in an ellipsis and says
+        // the whole name on hover, instead of running into the next column
+        setEllipsis(true);
+        if (text != null && text.length() > LONG_NAME) {
+            new com.kotcrab.vis.ui.widget.Tooltip.Builder(text).target(this).build();
+        }
         addListener(new ClickListener() {
             @Override
             public void clicked(InputEvent event, float x, float y) {

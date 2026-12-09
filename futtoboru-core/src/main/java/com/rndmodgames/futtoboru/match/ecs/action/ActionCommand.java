@@ -44,6 +44,12 @@ public final class ActionCommand implements Component, HashedComponent {
      * shares in its accuracy. Set by the AI after {@link #set} (which clears it).
      */
     public int setPiece = -1;
+    /**
+     * TAC65-06: the AI chose this pass as a through ball (into the path of a man running in behind). A stat only
+     * ({@link PossessionComponent#throughBalls}): not hashed, never read by play. Set by the AI after {@link #set}
+     * (which clears it).
+     */
+    public boolean through;
 
     /** Arms an action for {@code armTicks} ticks (use {@code ActionParams.armTicks} for the default). */
     public ActionCommand set(ActionIntent intent, double targetX, double targetY, double targetZ, double power,
@@ -61,6 +67,7 @@ public final class ActionCommand implements Component, HashedComponent {
         this.result = intent == ActionIntent.NONE ? RESULT_NONE : RESULT_PENDING;
         this.handChecked = false;
         this.setPiece = -1;
+        this.through = false;
         return this;
     }
 

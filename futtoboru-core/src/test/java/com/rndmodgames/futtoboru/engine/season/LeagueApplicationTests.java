@@ -46,7 +46,7 @@ class LeagueApplicationTests extends BaseTest {
     private void build(long seed, int outsiders) {
         int n = 24 + outsiders;
         world = new EngineTestWorld(new Futtoboru(seed), n);
-        world.league.setDataId(Leagues.FOOTBALL_LEAGUE);
+        world.league.setDataId("football-league");
         world.league.setName("Football League");
         world.league.getLeagueClubs().removeAll(world.clubs.subList(12, n));
         rm().setRules(l -> FoundingRule.ALLIANCE.equals(l.getDataId())
@@ -227,7 +227,7 @@ class LeagueApplicationTests extends BaseTest {
         assertTrue(vote.isHeld());
         assertFalse(vote.candidates().contains(own.getId()), "did not apply");
         assertTrue(messages(ReElectionManager.MSG_NOTICE).isEmpty());
-        assertFalse(Leagues.lists(Leagues.topOf(world.game, Leagues.ENGLAND_FL), own));
+        assertFalse(Leagues.lists(Leagues.topOf(world.game, "england-fl"), own));
     }
 
     @Test
@@ -272,7 +272,7 @@ class LeagueApplicationTests extends BaseTest {
             while (!flVote.isHeld()) {
                 nextDay();
             }
-            assertFalse(Leagues.lists(Leagues.topOf(world.game, Leagues.ENGLAND_FL), own));
+            assertFalse(Leagues.lists(Leagues.topOf(world.game, "england-fl"), own));
             Message result = messages(ReElectionManager.MSG_RESULT).get(0);
             assertTrue(result.getPlainTextMessage().contains("Shall we seek a place"), result.getPlainTextMessage());
             assertEquals(aVote, ReElectionManager.voteOfLetter(world.game, result), "the offer is the Alliance's vote");
@@ -295,7 +295,7 @@ class LeagueApplicationTests extends BaseTest {
         ReElectionManager.answer(world.game, leagueLetter(), ReElection.DECLINE);
         LoadResult loaded = SaveCodec.decode(SaveCodec.encode(world.game, "all01d", LAST_DAY));
         assertTrue(loaded.isLoaded(), loaded.toString());
-        ReElection back = Leagues.topOf(loaded.getGame(), Leagues.ENGLAND_FL).getEditions().get(0).getReElection();
+        ReElection back = Leagues.topOf(loaded.getGame(), "england-fl").getEditions().get(0).getReElection();
         assertEquals(ReElection.DECLINE, back.getOwnAnswer());
         assertEquals(flSeason.getReElection().getOwnLetterId(), back.getOwnLetterId());
         ReElection old = new ReElection();

@@ -157,8 +157,7 @@ public final class ClubJudges {
         String region = candidate != null ? candidate.getRegion()
                 : game != null ? Perception.regionOfPlayer(game, p) : null;
         Person person = p.getPerson();
-        boolean scot = person != null && person.getCountry() != null
-                && Perception.SCOTLAND.equals(person.getCountry().getDataId());
+        boolean scot = Perception.ofPoachedCountry(person);
         List<Map<Attr, Range>> views = new ArrayList<>();
         List<Float> minutes = new ArrayList<>();
         for (Observers.Observer o : observers) {
@@ -167,7 +166,7 @@ public final class ClubJudges {
             boolean local = region != null && !network.isEmpty() && region.equals(network.get(0));
             Map<Attr, Range> ranges = new LinkedHashMap<>();
             for (Attr a : Perception.ATTRIBUTES) {
-                ranges.put(a, Perception.perceive(root, o, p, a, m, local, scot));
+                ranges.put(a, Perception.perceive(root, o, p, a, m + Perception.focusMinutes(game, o, p, a), local, scot));
             }
             if (trainerFirst && Observers.TRAINER.equals(o.role()) && m > 0) {
                 return ranges;

@@ -53,7 +53,40 @@ class ScottishSeasonBotTest extends BaseTest {
     // SCOT-PLAY-2 sync re-pin (was 27d3f122a5b955d0/1387): plain develop 4c7ab8ec5 alone already gives
     // 98c22c79860e94d8/1393 (run in a detached develop worktree): the WS money merges (ECO-06/08/11, FIX-ECORATE) moved
     // England's run before May 1890; SCOT-PLAY-2 leaves it bit-identical (the same digest on this branch)
-    static final String ENGLAND_TO_FOUNDING = "98c22c79860e94d8/1393";
+    // FIX-SCOTREG re-pin (was 98c22c79860e94d8/1393): develop drift first: b47b1705d (TRF-13, FIX-LINDEBT part 1,
+    // ECO-15, FIX-DUES in) gives 90574f6fa5f35f1a/1394 and plain develop 3ea828f49 (FIX-LINDEBT2 in) d166c55e1a4541b8/1397
+    // (run in a detached develop worktree); then FIX-SCOTREG on purpose: every club left under eleven men or without a
+    // 2-3-5 engages local men at once (Signings.keepEleven), which English and Irish clubs short of a keeper or a line do
+    // before May 1890 (Newcastle West End June 1889, Forest August 1889, Oldpark, Glentoran, Milford spring 1890)
+    // FIX-LINDEBT3 re-pin (was 6fa0e2e83243fabe/1391; measured on develop with PACK-CHAIN), on purpose: an AI club on bare books scratches an away cup tie
+    // whose fare it cannot meet (CupScratch, walkover from the FA Cup of Feb 1889), a man engaged by keepEleven leaves
+    // every shortlist at once, and a points verdict stays on record a year: the run before May 1890 moves
+    // FIX-L1892 re-pin (was d9079ae8e862fb9e/1397): moved by tonight's merges (START-LEAGUES/COMPANION/D80); DC-03c founds only the
+    // ticked countries' leagues, so this run now ticks Scotland and Ireland (England-only it lost both leagues: 264 fixtures)
+    // FIX-SCOTCUP-DAY re-pin (was b1d6ea629040697d/1420): moved by FIX-SECTION-VOTE (RS-01 sections, the next season waits for a vote above that may take its clubs, the one Leagues.leave path) and FIX-REG-GAP (no man registered elsewhere this season is signed; famous-friendly guarantee refunds), merged with FIX-L1892 + FIX-SCOTCUP-DAY
+    // FIX-SCOT88 re-pin (was fac9b9c8a07f7d60/1430): develop drift (GAPS-1's youth-minded AiOffers and AI-to-AI moves
+    // move England's 1888 run, see ScotlandStartEnglandUnchangedTest) plus FIX-SCOT88 on purpose: an AI side that had
+    // lost in every shape of the day (GP-05a) took the field with no men (Halliwell v Old Carthusians, 14 Sep 1889, 0-9)
+    // and now fields its eleven
+    // FIX-DOUBLEREG re-pin (was 1f9dc767272d56b3/1435): batch 30/31 drift (INT-B rebuilt the 1889-90 pack's people and
+    // squads, England's 1889-90 men move); FIX-DOUBLEREG acts on the Scottish founding day only (30 April 1890), after
+    // this digest's last day
+    // FIX-UNPLAYED90 re-pin (was 52eb8200f37aa6b9/1430): batch 33 data drift (PACK-POS-CARRY rebuilt the 1889-90 pack's
+    // positions from --evidence, and the england/scotland name pools were rebuilt), so England's AI sides pick other
+    // elevens before May 1890; the run also reaches a League match stopped for bad light (Grimsby Town v Newcastle West
+    // End, 29 Nov 1890, voided and replayed 1 Dec) that GameInvariants now reads as rearranged, not left unplayed
+    // batch 33 develop merge re-pin (was 14b02f65e055f696/1433): B3's POL-KICKOFF-LIGHT (AI kick-off times from sunset and bad-light
+    // risk) and POL-DARKGATE (gate of a stopped match) change when matches kick off and which stop for darkness
+    // FIX-START-HOLIDAY re-pin (was 04b8f3a2b4fe90ef/1435): close-season days before the desk day are lighter (instant results, no
+    // open-market AiOffers.weekly bids, no regen hype, AI squads filled not strengthened)
+    // FIX-PINS41 re-pin (was e2dcb74cf14d5392/1440): batch 40's FIX-REQUESTS-FLOOD (f8c4ffeac, bisected): low spirits
+    // alone raise no request (real cause, two a month, no new or just-picked man), so AI squads and play move;
+    // FIX-PINS41 also ties a voided match's fare to it (Travel.tagOf), which the Oxford University invariant needed
+    // STAFF-HIRE-2 (8 Dec): every short list now holds a man within the committee band, so AI clubs engage staff sooner and AI play moves
+    // batch 42 (8 Dec), attributed by FIX-PINS42 (bisect): the whole move is POS-b (merged via POS-c, 545a675d4): ContractManager, Poaching, TrialMatches and PositionAssigner read each club's own shape, so 1888 2-2-6/1-2-7 AI clubs sign for it; intended. SUCC-05/08/13/17, H-02b, H03-DATA, SUCC-02/03 and H16-DATA moved nothing here (pin is identical at 545a675d4 and at the tip)
+    // batch 43 re-pin (was 98da6826114a5d9d/1446): D83 succession day steps (AI successors SUCC-10, family/kids SUCC-14R)
+    // FIX-PINS44 (bisect): ENG-FOGSTOP (B3, develop b77a0cca9, merged in with batch 43 at ab623d0ed untested) moves it: the referee stops a Nov-Jan match for fog from the 1889 law and it is replayed; intended (pin is identical at ab623d0ed with FogStops.decide off); batch 44 moves nothing before the founding
+    static final String ENGLAND_TO_FOUNDING = "63c3be2f927b227b/1439";
     /** {@link EnglandDigest#leagueFixtures} 1 Aug 1890 to 31 May 1891, same run. */
     // SCO-CUP re-pin (was fb350ad15cb33c32/320): develop a9b868f21 alone gives e4279acf781f85a3/320 too (same run as
     // above); SCO-CUP leaves it bit-identical (England's calendar and the FA Cup's dates are untouched)
@@ -61,7 +94,25 @@ class ScottishSeasonBotTest extends BaseTest {
     // money merges); on top of it SCOT-PLAY-2 gives 0b7831521354db92/320, on purpose: from 30 April 1890 the Scots are
     // amateur and English AI clubs go north at the amateur rate, paying journeys and Scots' wages, so English clubs'
     // means and squads before the 1890 elections and fixture draw differ (still 320 fixtures)
-    static final String ENGLAND_FIXTURES_1890 = "0b7831521354db92/320";
+    // FIX-SCOTREG re-pin (was 0b7831521354db92/320): plain develop 3ea828f49 gives 807ecd977ff825ee/320 (drift, as
+    // above); FIX-SCOTREG moves it on purpose with England's run before the 1890 elections (same cause)
+    // FIX-LINDEBT3 re-pin (was 7e6ceeab2d7cc537/320): the same cause (see ENGLAND_TO_FOUNDING)
+    // FIX-L1892 re-pin (was c475319045276185/320): moved by tonight's merges (START-LEAGUES/COMPANION/D80); DC-03c founds only the
+    // ticked countries' leagues, so this run now ticks Scotland and Ireland (England-only it lost both leagues: 264 fixtures)
+    // FIX-SCOTCUP-DAY re-pin (was 5a51fef7e34ae051/320): the same cause (see ENGLAND_TO_FOUNDING)
+    // FIX-SCOT88 re-pin (was 1125a86c76855ac9/320): the same cause (see ENGLAND_TO_FOUNDING)
+    // FIX-DOUBLEREG re-pin (was 14de49d4b34f7363/320): the same drift (see ENGLAND_TO_FOUNDING), and on the founding
+    // day Hearts no longer bring John Waterston and one more man St Bernard's registered at its 1889 arrival
+    // FIX-UNPLAYED90 re-pin (was 3ca5aeee22d0f4f5/320): the same batch 33 drift (see ENGLAND_TO_FOUNDING)
+    // batch 33 develop merge re-pin (was c37e62eefd8b45c8/320): B3's POL-KICKOFF-LIGHT (AI kick-off times from sunset and bad-light
+    // risk) and POL-DARKGATE (gate of a stopped match) change when matches kick off and which stop for darkness
+    // FIX-START-HOLIDAY re-pin (was 853c22c81bf53350/320): close-season days before the desk day are lighter (instant results, no
+    // open-market AiOffers.weekly bids, no regen hype, AI squads filled not strengthened)
+    // FIX-PINS41 re-pin (was 82a0da993e08cf83/320): the same FIX-REQUESTS-FLOOD drift (see ENGLAND_TO_FOUNDING)
+    // STAFF-HIRE-2 (8 Dec): every short list now holds a man within the committee band, so AI clubs engage staff sooner and AI play moves
+    // batch 42 (8 Dec), attributed by FIX-PINS42 (bisect): the whole move is POS-b (merged via POS-c, 545a675d4): ContractManager, Poaching, TrialMatches and PositionAssigner read each club's own shape, so 1888 2-2-6/1-2-7 AI clubs sign for it; intended. SUCC-05/08/13/17, H-02b, H03-DATA, SUCC-02/03 and H16-DATA moved nothing here (pin is identical at 545a675d4 and at the tip)
+    // FIX-PINS44 (bisect): ENG-FOGSTOP (B3, develop b77a0cca9, merged in with batch 43 at ab623d0ed untested) moves it: the referee stops a Nov-Jan match for fog from the 1889 law and it is replayed; intended (pin is identical at ab623d0ed with FogStops.decide off): fogbound replays move 1890-91 dates and the 1890 votes read a different run; batch 44 moves nothing here
+    static final String ENGLAND_FIXTURES_1890 = "6b0bf50937f1021b/320";
     /** {@link EnglandDigest#played} to 30 April 1891, same run (reported, not asserted: see the class note). */
     // SCO-CUP re-pin (reported only; develop a9b868f21: 5abb987a7ed45cf8/2357): the Scottish Cup's ties (from 15 Nov
     // 1890) keep Scottish clubs off friendly dates and draw from the shared id and random streams, so England's
@@ -71,14 +122,59 @@ class ScottishSeasonBotTest extends BaseTest {
     // under-the-table lever and its verdicts, and England goes north at the amateur rate: shared streams after the
     // founding move. England to the founding and its 1890-91 fixtures stay bit-identical (asserted above)
     // SCOT-PLAY-2 sync (reported only): 5ed0bfc4f33d7662/2378 after the WS money merges (develop alone: a060c78f0dc1abc8/2390)
-    static final String ENGLAND_TO_1891 = "5ed0bfc4f33d7662/2378";
+    // FIX-SCOTREG (reported only): edce86c55cf31e9c/2390 (plain develop 3ea828f49: 07c7f717c67a8fd3/2385)
+    // FIX-LINDEBT3 (reported only): 420d4ff05859bd1d/2386 (cup scratches, see ENGLAND_TO_FOUNDING)
+    // FIX-L1892 re-pin (was 420d4ff05859bd1d/2386): moved by tonight's merges (START-LEAGUES/COMPANION/D80); DC-03c founds only the
+    // ticked countries' leagues, so this run now ticks Scotland and Ireland (England-only it lost both leagues: 264 fixtures)
+    // FIX-SCOTCUP-DAY (reported only; was 46877037d7a199b6/2448): the same cause (see ENGLAND_TO_FOUNDING)
+    // FIX-SCOT88 (reported only; was f5ddd04812eaefd1/2452): the same cause (see ENGLAND_TO_FOUNDING)
+    // FIX-DOUBLEREG (reported only; was 389177a331feb360/2453): the same causes (see ENGLAND_FIXTURES_1890)
+    // FIX-UNPLAYED90 (reported only; was ea7cf4bfc8c4d998/2448): the same batch 33 drift
+    // batch 33 develop merge re-pin (was 4db3c0185e4c05a0/2455): B3's POL-KICKOFF-LIGHT (AI kick-off times from sunset and bad-light
+    // risk) and POL-DARKGATE (gate of a stopped match) change when matches kick off and which stop for darkness
+    // FIX-START-HOLIDAY re-pin (was d73c6359493d1dc3/2458): close-season days before the desk day are lighter (instant results, no
+    // open-market AiOffers.weekly bids, no regen hype, AI squads filled not strengthened)
+    // FIX-PINS41 re-pin (was 86e8879d0128ca78/2451): the same FIX-REQUESTS-FLOOD drift (see ENGLAND_TO_FOUNDING)
+    // STAFF-HIRE-2 (8 Dec): every short list now holds a man within the committee band, so AI clubs engage staff sooner and AI play moves
+    // batch 42 (8 Dec), attributed by FIX-PINS42 (bisect): the whole move is POS-b (merged via POS-c, 545a675d4): ContractManager, Poaching, TrialMatches and PositionAssigner read each club's own shape, so 1888 2-2-6/1-2-7 AI clubs sign for it; intended. SUCC-05/08/13/17, H-02b, H03-DATA, SUCC-02/03 and H16-DATA moved nothing here (pin is identical at 545a675d4 and at the tip)
+    // batch 43 re-pin (was 44f49ca02e7c80cc/2466): D83 succession day steps; FIX-PINS44: ENG-FOGSTOP gives 2e1957ead7c91fbc/2451,
+    // then SUCC-15 (AI succession picks by the data's kind weights, heirs from a lazily drawn family) gives this; intended
+    static final String ENGLAND_TO_1891 = "1509a07d28766906/2446";
     /** SCO-CUP: the played ties of the 1890-91 Scottish Cup in this run (seeded, AI only). */
     // SCOT-PLAY-2 re-pin (was d67460c1f2bbc741/36): the same cause, on purpose: amateur Scottish sides (their men's
     // spirits follow the expenses policy and reach the instant result; men lured south or kept by a job) play other
     // ties (33 played, fewer replays)
     // SCOT-PLAY-2 sync re-pin (was cbc0d79509064df8/33): the WS money merges moved the whole run before the founding
     // (see ENGLAND_TO_FOUNDING), so every stream after it draws differently; 36 ties
-    static final String SCOTTISH_CUP_1891 = "ab8081e6d68ae857/36";
+    // FIX-SCOTREG re-pin (was ab8081e6d68ae857/36): the whole run moved before the founding (develop drift plus this
+    // fix, see ENGLAND_TO_FOUNDING; plain develop 3ea828f49 stops at the England asserts, its cup digest not reached),
+    // and Scottish clubs short of a line now engage a local man (Greenock Morton July 1890, Linthouse, Raith Rovers):
+    // 31 ties, 2 replays
+    // FIX-LINDEBT3 re-pin (was 78c6af985972d1aa/31): the whole run moved before the founding (cup scratches, see
+    // ENGLAND_TO_FOUNDING), so every stream after it draws differently; 34 ties
+    // FIX-L1892 re-pin (was 85f8c86b0672ec21/34): the run moved before the founding (see ENGLAND_TO_FOUNDING): 36 ties
+    // FIX-SCOTCUP-DAY re-pin (was e227761ed2c9bf33/36, measured on the tree before develop 71689fd20 was merged in):
+    // on the merged tree the Scottish run drew other ties (f9d5abd9fd8a8bb1/39, Cowlairs; that final, fixed for 7 Feb
+    // 1891, was put off by a flooded ground, POST-01, to Monday 9 Feb); then FIX-SECTION-VOTE and FIX-REG-GAP moved
+    // the whole run (see ENGLAND_TO_FOUNDING): 34 ties, 3 replays, Mossend Swifts win
+    // FIX-SCOT88 re-pin (was 955d045a8f8b9bd3/34): the whole run moved before the founding (see ENGLAND_TO_FOUNDING):
+    // 35 ties, 4 replays, Heart of Midlothian win
+    // FIX-DOUBLEREG re-pin (was ef134a2d6688e85e/35): the whole run moved (batch 30/31 drift, and Hearts enter on the
+    // founding day without the two men St Bernard's already held, see ENGLAND_FIXTURES_1890): 34 ties, 3 replays,
+    // Dykebar win
+    // FIX-UNPLAYED90 re-pin (was 1c5e2941ffe2320c/34): the whole run moved (batch 33 data drift, see
+    // ENGLAND_TO_FOUNDING; 1890-91's Scottish squads also took PACK-POS-CARRY's sourced positions and RAT-E1 ratings):
+    // 36 ties, 5 replays, Hurlford win
+    // batch 33 develop merge re-pin (was 0229e2df244d3c04/36): B3's POL-KICKOFF-LIGHT / POL-DARKGATE (see above)
+    // FIX-START-HOLIDAY re-pin (was ead4084bbeb2d5b9/38): lighter close-season days (see ENGLAND_TO_FOUNDING)
+    // FIX-PINS41 re-pin (was ba326f60f208328b/37): the whole run moved (FIX-REQUESTS-FLOOD, see ENGLAND_TO_FOUNDING): 35 ties
+    // STAFF-HIRE-2 (8 Dec): every short list now holds a man within the committee band, so AI clubs engage staff sooner and AI play moves
+    // batch 42 (8 Dec), FIX-PINS42: all of it is POS-b (see ENGLAND_TO_FOUNDING); the later SUCC merges move nothing
+    // SUCC-15 re-pin (was 94192076e6b18c8b/36): an AI club's succession now draws the old man's family and picks its kind by
+    // the data's weights (heirs among them) instead of the first card, so the Scottish clubs' new managers differ: 34 ties
+    // FIX-PINS44 re-pin (was a581ef3d72102930/34, measured on SUCC-15's own base): the whole run moved before the founding
+    // (ENG-FOGSTOP, see ENGLAND_TO_FOUNDING; 4e48e61a71b636c0/33 without SUCC-15), then SUCC-15 as above; intended: 33 ties
+    static final String SCOTTISH_CUP_1891 = "adb2fab90cfeb7d1/33";
 
     @AfterAll
     static void finish() {
@@ -89,6 +185,8 @@ class ScottishSeasonBotTest extends BaseTest {
     void theScottishLeaguePlaysItsFirstSeasonAndEnglandIsUnchanged() {
         GameplayRun.Plan p = GameplayRun.Plan.of(1888L);
         p.strategy.clubDataId = "nottingham-forest";
+        // FIX-L1892: DC-03c founds only the ticked countries' leagues; this run plays the British game it had before
+        p.strategy.alsoCountries = java.util.List.of("scotland", "ireland");
         p.until = LocalDate.of(1891, 6, 5);
         LocalDate[] founded = new LocalDate[1];
         LocalDate[] nextSeason = new LocalDate[1];
@@ -212,17 +310,25 @@ class ScottishSeasonBotTest extends BaseTest {
                 assertTrue(replayed, "a drawn tie is replayed: " + m.getBracketPath());
             }
         }
+        // FIX-SCOTCUP-DAY: the calendar names the day the final is fixed for; the weather may still put it off (POST-01,
+        // every match alike: in this run Cowlairs' ground flooded on 7 Feb 1891 and the final was played on Monday
+        // 9 Feb), so the check reads the day it was fixed for and allows only a frost or flood call-off after it
         LocalDate finalDay = null;
         for (Match m : ties.values()) {
             if (m.getRound() == finalRound && !(m.getBracketPath() != null && m.getBracketPath().endsWith("R"))) {
-                finalDay = m.getMatchDateTime().toLocalDate();
+                java.time.LocalDateTime fixed = m.getPostponedFrom() != null ? m.getPostponedFrom() : m.getMatchDateTime();
+                finalDay = fixed.toLocalDate();
+                if (m.getPostponedFrom() != null) {
+                    assertTrue("frost".equals(m.getPostponedWhy()) || "flood".equals(m.getPostponedWhy()),
+                            "the final was put off only by the weather: " + m.getPostponedWhy());
+                }
             }
         }
-        assertEquals(LocalDate.of(1891, 2, 7), finalDay, "the final on Scotland's calendar day");
+        assertEquals(LocalDate.of(1891, 2, 7), finalDay, "the final fixed for Scotland's calendar day");
         String scottishCup = EnglandDigest.sha(scottishCupLines(g, ties.values()));
         Log.info(Log.ENGINE_GAME, "SCO-CUP 1890-91: " + ties.size() + " ties, " + replays + " replays, won by "
                 + g.getClubById(sc90.getChampionsId()).getName() + "; digest " + scottishCup);
-        CompetitionEdition fl90 = edition(Leagues.topOf(g, Leagues.ENGLAND_FL), "1890-91");
+        CompetitionEdition fl90 = edition(Leagues.topOf(g, "england-fl"), "1890-91");
         assertNotNull(fl90);
         assertFalse(fl90.getFinalStandings().isEmpty(), "England's 1890-91 completed too");
 

@@ -67,24 +67,30 @@ public final class PenaltyKicks {
     static final double MIN_SCORED = 0.45;
     static final double MAX_SCORED = 0.92;
     /** placeholder (D30): of the kicks not scored, the share put wide or over (the rest the keeper saves). */
-    static final double MISSED_SHARE = 0.4;
+    public static final double MISSED_SHARE = 0.4;
     /** a keeper's skill when nobody keeps goal */
-    static final double NO_KEEPER = 3.0;
+    public static final double NO_KEEPER = 3.0;
 
     private PenaltyKicks() {
     }
 
     /** True when the laws of the game on {@code date} have the penalty kick (false for a null date: 1888-89). */
     public static boolean inForce(LocalDate date, String competition) {
+        return inForce(date, competition, null);
+    }
+
+    /** POL-01: as {@link #inForce(LocalDate, String)}; a friendly takes the era default of {@code homeCountry}. */
+    public static boolean inForce(LocalDate date, String competition, String homeCountry) {
         if (date == null) {
             return false;
         }
-        return EraRules.at(date, competition).getBoolean("rules.penaltyKick");
+        return EraRules.matchAt(date, competition, homeCountry).getBoolean("rules.penaltyKick");
     }
 
     /** True when the fixture is played under laws with the penalty kick. */
     public static boolean inForce(MatchFixture fixture) {
-        return fixture.kickOff() != null && inForce(fixture.kickOff().toLocalDate(), fixture.competition());
+        return fixture.kickOff() != null
+                && inForce(fixture.kickOff().toLocalDate(), fixture.competition(), EraRules.countryOf(fixture.home()));
     }
 
     /**
@@ -93,10 +99,15 @@ public final class PenaltyKicks {
      * nothing here: a kick is one draw with no rebound, which is already the 1892 law.
      */
     public static double awardPerHalf(LocalDate date, String competition) {
+        return awardPerHalf(date, competition, null);
+    }
+
+    /** POL-01: as {@link #awardPerHalf(LocalDate, String)}; a friendly takes the era default of {@code homeCountry}. */
+    public static double awardPerHalf(LocalDate date, String competition, String homeCountry) {
         if (date == null) {
             return AWARD_PER_HALF;
         }
-        return awardPerHalf(EraRules.at(date, competition));
+        return awardPerHalf(EraRules.matchAt(date, competition, homeCountry));
     }
 
     /** As {@link #awardPerHalf(LocalDate, String)} for one resolved day of the era data. */
@@ -108,7 +119,7 @@ public final class PenaltyKicks {
     /** As {@link #awardPerHalf(LocalDate, String)} for the fixture's day. */
     public static double awardPerHalf(MatchFixture fixture) {
         return awardPerHalf(fixture.kickOff() != null ? fixture.kickOff().toLocalDate() : null,
-                fixture.competition());
+                fixture.competition(), EraRules.countryOf(fixture.home()));
     }
 
     /** A man's skill from the spot: penalty kicks first, his nerve (concentration) a little. */
@@ -145,7 +156,7 @@ public final class PenaltyKicks {
     }
 
     /** The keeper's skill against a kick: his keeping line, or {@link #NO_KEEPER} with nobody in goal. */
-    static double keeper(TeamSheet sheet, Map<Long, Player> squad) {
+    public static double keeper(TeamSheet sheet, Map<Long, Player> squad) {
         for (int s = 0; s < TeamShape.SLOTS; s++) {
             if (sheet.position(s) == Position.GOALKEEPER && sheet.getPlayerId(s) != null) {
                 Player k = squad.get(sheet.getPlayerId(s));
@@ -158,7 +169,7 @@ public final class PenaltyKicks {
     }
 
     /** The scored share for a taker of {@code skill} against a keeper of {@code keeper}. */
-    static double scoredShare(double skill, double keeper) {
+    public static double scoredShare(double skill, double keeper) {
         return Math.max(MIN_SCORED, Math.min(MAX_SCORED, BASE_SCORED + SKILL_STEP * (skill - keeper)));
     }
 

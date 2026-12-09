@@ -24,7 +24,7 @@ public final class FillerMark {
 
     /** @return true when {@code person} is a made-up man of {@code data} */
     public static boolean shows(GameData data, Person person) {
-        return person != null && Provenance.madeUp(data, person.getDataId());
+        return RecordMarks.enabled() && person != null && Provenance.madeUp(data, person.getDataId());
     }
 
     /** @return the mark with its tooltip */

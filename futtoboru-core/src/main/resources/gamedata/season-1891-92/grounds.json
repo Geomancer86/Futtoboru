@@ -10,6 +10,15 @@
     "capacity": 3000
   },
   {
+    "id": "broxburn-shamrock-ground",
+    "name": "Broxburn Shamrock ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Broxburn_Shamrock_F.C."
+    ],
+    "notes": "START-89: generated ground for broxburn-shamrock 1891-92 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
     "id": "gigg-lane",
     "name": "Gigg Lane",
     "description": "Bury's ground, leased from the Earl of Derby's estate before 1885-86; first match 12 September 1885 (4-3 v Wigan).",
@@ -17,7 +26,35 @@
       "https://en.wikipedia.org/wiki/Bury_F.C."
     ],
     "notes": "Capacity about 35,000 before the 1990s rebuild, not for 1888-92. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 3000
+    "capacity": 3000,
+    "capacityHistory": [
+      {
+        "from": 1960,
+        "capacity": 35000,
+        "confidence": "medium",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Gigg_Lane"
+        ],
+        "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): \"This raised the capacity to 35,000 (January 1960)\""
+      },
+      {
+        "from": 1965,
+        "capacity": 35000,
+        "confidence": "estimate",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Gigg_Lane"
+        ]
+      }
+    ],
+    "recordGate": {
+      "date": "1960-01-09",
+      "attendance": 35000,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gigg_Lane"
+      ],
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Bury v Bolton Wanderers, FA Cup 3rd round. Quote: \"This raised the capacity to 35,000 and, as expected, the ground was full for the cup tie;\"."
+    }
   },
   {
     "id": "paradise-ground-middlesbrough",

@@ -41,7 +41,7 @@ import com.rndmodgames.futtoboru.system.newgame.StartSeasonFixture;
 class StartSeasonPickerLayoutTest extends BaseTest {
 
     private static final float EPS = 0.5f;
-    private static final int[][] SIZES = { { 1280, 720 }, { 2560, 1440 } };
+    private static final int[][] SIZES = { { 960, 540 }, { 1280, 720 }, { 2560, 1440 } };
 
     private static boolean loadedVisUi;
 
@@ -107,21 +107,22 @@ class StartSeasonPickerLayoutTest extends BaseTest {
                 String where = size[0] + "x" + size[1];
                 screen.buildStepNow(NewCareerScreen.SEASON, false);
                 fits(screen.stage(), size, where);
-                Group old = card(screen, "1888-89", where);
-                Group later = card(screen, StartSeasonFixture.SEASON, where);
+                Group old = card(screen, "1888-89", where).getParent(); // FIX-SEASON-YEARS: the year card holds the row
+                Group later = card(screen, StartSeasonFixture.SEASON, where).getParent();
                 assertTrue(old.findActor("selected-mark").isVisible(), where);
                 assertFalse(later.findActor("selected-mark").isVisible(), where);
-                Label line = later.findActor("season-league");
+                Label line = later.findActor("season-row-line");
                 assertNotNull(line, where + ": the 1892-93 League line");
                 assertTrue(line.getText().toString().contains("2"), where + ": " + line.getText());
-                assertNotNull(old.findActor("season-league"), where + ": the 1888-89 League line");
+                assertNotNull(old.findActor("season-row-line"), where + ": the 1888-89 League line");
 
                 later.fire(new ChangeListener.ChangeEvent());
+                screen.finishLoading(); // FIX-LOADING: the rebuild runs behind an overlay
                 assertEquals(StartSeasonFixture.SEASON, screen.choices().season().getDataId(), where);
                 assertEquals(LocalDate.of(1892, 4, 1), screen.choices().season().getStartDate().toLocalDate());
                 screen.buildStepNow(NewCareerScreen.SEASON, false);
                 fits(screen.stage(), size, where + " 1892-93 picked");
-                assertTrue(card(screen, StartSeasonFixture.SEASON, where).findActor("selected-mark").isVisible());
+                assertTrue(card(screen, StartSeasonFixture.SEASON, where).getParent().findActor("selected-mark").isVisible());
 
                 screen.buildStepNow(NewCareerScreen.START, false);
                 fits(screen.stage(), size, where + " club step");
@@ -130,6 +131,7 @@ class StartSeasonPickerLayoutTest extends BaseTest {
 
                 screen.buildStepNow(NewCareerScreen.SEASON, false);
                 card(screen, "1888-89", where).fire(new ChangeListener.ChangeEvent());
+                screen.finishLoading(); // FIX-LOADING: the rebuild runs behind an overlay
                 assertEquals("1888-89", screen.choices().season().getDataId(), where + ": back to 1888-89");
                 assertEquals(LocalDate.of(1888, 4, 1), screen.choices().season().getStartDate().toLocalDate());
             }
@@ -165,10 +167,20 @@ class StartSeasonPickerLayoutTest extends BaseTest {
         float columnLeft = left(scroll);
         float columnRight = columnLeft + scroll.getWidth();
         for (Actor card : grid.getChildren()) {
+            insideCard(card, where);
             float cardLeft = left(card);
             assertTrue(card.getWidth() > 0f, where + ": card without width");
             assertTrue(cardLeft >= columnLeft - EPS && cardLeft + card.getWidth() <= columnRight + EPS,
                     where + ": card outside the step column");
+        }
+    }
+
+    /** FIX-UI-OVERFLOW65: the season row lines (League, Starts) lie inside their card */
+    private static void insideCard(Actor card, String where) {
+        Actor line = card instanceof Group g ? g.findActor("season-row-line") : null;
+        if (line != null) {
+            float right = left(line) + line.getWidth();
+            assertTrue(right <= left(card) + card.getWidth() + EPS, where + ": the League line overflows its card");
         }
     }
 

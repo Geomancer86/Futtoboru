@@ -2,37 +2,57 @@
   {
     "standing": "league",
     "professionalShare": 0.85,
-    "seasonWageMin": 20,
-    "seasonWageMax": 50,
+    "seasonWageMin": 25,
+    "seasonWageMax": 3067,
     "summerWageMin": 10,
-    "summerWageMax": 20,
+    "summerWageMax": 1227,
+    "summerPayShare": 0.5,
+    "amateurExpenses": 2.5,
+    "minimumSquad": 16,
+    "squadSize": 20,
+    "confidence": "placeholder",
+    "sources": [
+      "docs/data/staging/proposed/economy_1965_RP-MON65.json (Revista Panorama, Oct 1965, magicasruinas.com.ar: unverified)",
+      "docs/data/staging/proposed/club_setup_ARG65-03.json: the pack's placeholder wage bills (D30)"
+    ],
+    "notes": "ARG65-WAGE (anchors RP-MON65, Revista Panorama Oct 1965 as reproduced on magicasruinas.com.ar, unverified): the Primera A band's FLOOR is the standard agreement, m$n 2,600 a month = 600 m$n a week = 25 s at 24.08 m$n a shilling (481.6 m$n a pound, the dated rate; 2,600 x 12 / 52); its TOP is the stars, 'over 320,000 m$n a month' (20 players) = 73,846 a week = 3,067 s. Shillings a week in engine pounds (contracts.json wages are shillings a week, converted at the dated rate). A club's own scale (pack wage bill per paid man / this band's middle, PackBooks.bandScale) multiplies the band, so the floor and the top hold at a club whose scale is 1 (the richest clubs: their pack wage bill per man is now at most about 36,700 m$n a week, the band's middle 37,200; band-1 bills were cut from 45m to 35m a year in club_setup_ARG65-03 so no club's top passes 74,000), a poorer club's band is smaller in proportion (a scaled floor below 600 at a club that cannot pay more: the rule is Java, not changed here). NOT in the model: the River/Boca win bonus of about 40,000 m$n a match (a band has no bonus field; contracts carry per-man goal and signing bonuses, none read from this file) and the State stadium-loan debts (Velez 5,192,374, Racing 12,551,651, Independiente 15,162,793 m$n: GroundLoan is a runtime committee loan, the pack has no liabilities field): both are notes only. Every other figure is a PLACEHOLDER scaled from the floor (D30). league: min 25 s, max 3,067 s; summer 0.4 x season (the old shape). 'other': min x0.25, max x0.5 of the league row (the old ratios), summer 0.4 x season. amateurExpenses 38 s -> 2.5 s (x25/380, the floor's factor)."
+  },
+  {
+    "standing": "other",
+    "professionalShare": 0.5,
+    "seasonWageMin": 6,
+    "seasonWageMax": 1534,
+    "summerWageMin": 2.5,
+    "summerWageMax": 614,
+    "summerPayShare": 0.25,
+    "amateurExpenses": 2.5,
+    "minimumSquad": 12,
+    "squadSize": 16,
+    "confidence": "placeholder",
+    "sources": [
+      "docs/data/staging/proposed/economy_1965_RP-MON65.json (Revista Panorama, Oct 1965, magicasruinas.com.ar: unverified)",
+      "docs/data/staging/proposed/club_setup_ARG65-03.json: the pack's placeholder wage bills (D30)"
+    ],
+    "notes": "ARG65-WAGE (anchors RP-MON65, Revista Panorama Oct 1965 as reproduced on magicasruinas.com.ar, unverified): the Primera A band's FLOOR is the standard agreement, m$n 2,600 a month = 600 m$n a week = 25 s at 24.08 m$n a shilling (481.6 m$n a pound, the dated rate; 2,600 x 12 / 52); its TOP is the stars, 'over 320,000 m$n a month' (20 players) = 73,846 a week = 3,067 s. Shillings a week in engine pounds (contracts.json wages are shillings a week, converted at the dated rate). A club's own scale (pack wage bill per paid man / this band's middle, PackBooks.bandScale) multiplies the band, so the floor and the top hold at a club whose scale is 1 (the richest clubs: their pack wage bill per man is now at most about 36,700 m$n a week, the band's middle 37,200; band-1 bills were cut from 45m to 35m a year in club_setup_ARG65-03 so no club's top passes 74,000), a poorer club's band is smaller in proportion (a scaled floor below 600 at a club that cannot pay more: the rule is Java, not changed here). NOT in the model: the River/Boca win bonus of about 40,000 m$n a match (a band has no bonus field; contracts carry per-man goal and signing bonuses, none read from this file) and the State stadium-loan debts (Velez 5,192,374, Racing 12,551,651, Independiente 15,162,793 m$n: GroundLoan is a runtime committee loan, the pack has no liabilities field): both are notes only. Every other figure is a PLACEHOLDER scaled from the floor (D30). league: min 25 s, max 3,067 s; summer 0.4 x season (the old shape). 'other': min x0.25, max x0.5 of the league row (the old ratios), summer 0.4 x season. amateurExpenses 38 s -> 2.5 s (x25/380, the floor's factor)."
+  },
+  {
+    "standing": "other",
+    "country": "scotland",
+    "professionalShare": 0.85,
+    "seasonWageMin": 20,
+    "seasonWageMax": "none",
+    "summerWageMin": 10,
+    "summerWageMax": "none",
     "summerPayShare": 0.5,
     "amateurExpenses": 2,
     "minimumSquad": 16,
     "squadSize": 20,
     "confidence": "placeholder",
     "sources": [
-      "https://bluecorrespondent.co.uk/1888-89/august1888.html",
-      "https://bluecorrespondent.co.uk/1888-89/september1888.html"
+      "https://en.wikipedia.org/wiki/Scottish_Football_League",
+      "https://en.wikipedia.org/wiki/Scotch_Professors"
     ],
-    "notes": "START-89: no 1965 figure staged; 1888-89's values carried over (D30). generated D65 (R-812): Shillings a week. Season wage 20-50s and summer pay 20s for a good man are sourced (docs/data/history/RECRUITMENT_1888-1900.md 4.2: Everton offered Holt 45s a week in the season and 20s in the summer, Aug 1888; Ross's retaining fee implies about 50s). Amateurs take no wage (4.5); their weekly expenses, the summer lower bound, the shares and the squad sizes are placeholders (D30 A3)."
-  },
-  {
-    "standing": "other",
-    "professionalShare": 0.5,
-    "seasonWageMin": 5,
-    "seasonWageMax": 25,
-    "summerWageMin": 2,
-    "summerWageMax": 10,
-    "summerPayShare": 0.25,
-    "amateurExpenses": 2,
-    "minimumSquad": 12,
-    "squadSize": 16,
-    "confidence": "placeholder",
-    "sources": [
-      "https://bluecorrespondent.co.uk/1888-89/august1888.html"
-    ],
-    "notes": "START-89: no 1965 figure staged; 1888-89's values carried over (D30). generated D65 (R-812): Clubs outside the Football League (FA Cup entrants): lower wages than a League club. Every figure is a placeholder (D30 A3); G-12a: the season wage follows R-02 band-small in recruitment/wages.json (5s-25s, a few shillings a match plus a job found; South Shore paid half-a-crown a match, docs/data/history/clubs/south-shore.md), summer pay below it."
+    "notes": "WAGE-NOCAP-SCO: the Scottish League's own wage band: no maximum wage (\"none\": the game reads the top of the club's own wage band, recruitment/wages.json); minimum, shares and squad sizes as the League band of this season (placeholder, D30). Source for no maximum: Chester Report 1968 para 185 (the Scottish League 'has never had a maximum wage'). Read only by clubs of a Scottish league (ContractManager.bandOf); Scottish clubs outside the League and English non-League clubs keep the `other` band. No such row before 1893: the SFA legalised professionalism that year, so earlier Scottish clubs were nominally amateur and keep `other`."
   },
   {
     "standing": "amateur",
@@ -51,19 +71,14 @@
     "summerWageMin": 0,
     "summerWageMax": 0,
     "summerPayShare": 0,
-    "amateurExpenses": 2,
+    "amateurExpenses": 2.5,
     "minimumSquad": 12,
     "squadSize": 16,
     "confidence": "placeholder",
     "sources": [
-      "https://en.wikipedia.org/wiki/Old_Carthusians_F.C.",
-      "https://en.wikipedia.org/wiki/Old_Westminsters_F.C.",
-      "https://en.wikipedia.org/wiki/Old_Brightonians_F.C.",
-      "https://en.wikipedia.org/wiki/Swifts_F.C.",
-      "https://en.wikipedia.org/wiki/Chatham_Town_F.C.",
-      "https://en.wikipedia.org/wiki/Heeley_F.C.",
-      "https://en.wikipedia.org/wiki/Derby_Junction_F.C."
+      "docs/data/staging/proposed/economy_1965_RP-MON65.json (Revista Panorama, Oct 1965, magicasruinas.com.ar: unverified)",
+      "docs/data/staging/proposed/club_setup_ARG65-03.json: the pack's placeholder wage bills (D30)"
     ],
-    "notes": "START-89: no 1965 figure staged; 1888-89's values carried over (D30). Public-school old boys' clubs and the amateur clubs of the club histories (Swifts, Chatham, Heeley, Derby Junction: docs/data/history/clubs/): amateurs only, no professional forms; they do not apply to the professional League (FIX-APPLICANTS). Expenses and squad sizes are placeholders."
+    "notes": "ARG65-WAGE (anchors RP-MON65, Revista Panorama Oct 1965 as reproduced on magicasruinas.com.ar, unverified): the Primera A band's FLOOR is the standard agreement, m$n 2,600 a month = 600 m$n a week = 25 s at 24.08 m$n a shilling (481.6 m$n a pound, the dated rate; 2,600 x 12 / 52); its TOP is the stars, 'over 320,000 m$n a month' (20 players) = 73,846 a week = 3,067 s. Shillings a week in engine pounds (contracts.json wages are shillings a week, converted at the dated rate). A club's own scale (pack wage bill per paid man / this band's middle, PackBooks.bandScale) multiplies the band, so the floor and the top hold at a club whose scale is 1 (the richest clubs: their pack wage bill per man is now at most about 36,700 m$n a week, the band's middle 37,200; band-1 bills were cut from 45m to 35m a year in club_setup_ARG65-03 so no club's top passes 74,000), a poorer club's band is smaller in proportion (a scaled floor below 600 at a club that cannot pay more: the rule is Java, not changed here). NOT in the model: the River/Boca win bonus of about 40,000 m$n a match (a band has no bonus field; contracts carry per-man goal and signing bonuses, none read from this file) and the State stadium-loan debts (Velez 5,192,374, Racing 12,551,651, Independiente 15,162,793 m$n: GroundLoan is a runtime committee loan, the pack has no liabilities field): both are notes only. Every other figure is a PLACEHOLDER scaled from the floor (D30). league: min 25 s, max 3,067 s; summer 0.4 x season (the old shape). 'other': min x0.25, max x0.5 of the league row (the old ratios), summer 0.4 x season. amateurExpenses 38 s -> 2.5 s (x25/380, the floor's factor)."
   }
 ]

@@ -1,0 +1,38 @@
+{
+  "_comment": "SUCC-12 (D83 Q-1): placeholder stand-in (D30), one list for every decade 1850-1960, until a national list is found; no national source was read for these countries.",
+  "countries": [
+    "spain",
+    "mexico",
+    "chile",
+    "colombia",
+    "peru",
+    "bolivia",
+    "ecuador",
+    "paraguay",
+    "uruguay",
+    "costa-rica",
+    "el-salvador",
+    "honduras",
+    "panama"
+  ],
+  "source": "placeholder: Spanish-language given names, no national list read",
+  "decades": {
+    "1900": [
+      "María",
+      "Ana",
+      "Carmen",
+      "Rosa",
+      "Josefa",
+      "Teresa",
+      "Dolores",
+      "Isabel",
+      "Francisca",
+      "Antonia",
+      "Manuela",
+      "Luisa",
+      "Juana",
+      "Elena",
+      "Margarita"
+    ]
+  }
+}

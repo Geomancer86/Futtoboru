@@ -94,6 +94,12 @@ public final class ExhibitionArranger {
      * kinds in range, the month and weekday, notice, the club's one a season, the league-wide cap, the purse (no
      * overdraft shortcut: the balance must cover the hire).
      */
+    /** D80 DC-03a2: the country whose era rows say whether the pitch lamps are lit: the host club's, else the game's home */
+    static String lampsCountry(SaveGame g, Club host) {
+        String country = com.rndmodgames.futtoboru.engine.country.CountryContext.of(host);
+        return country != null ? country : com.rndmodgames.futtoboru.engine.country.CountryContext.home(g);
+    }
+
     public static Refusal check(SaveGame g, GameData data, Club host, Club visitor, LocalDate date, Kind kind,
             boolean hostAtHome) {
         ExhibitionKinds ex = data.exhibitions();
@@ -105,7 +111,7 @@ public final class ExhibitionArranger {
             return Refusal.NOT_HOST;
         }
         AtmosphereEra era = data.atmosphere();
-        if (!era.allow("pitch-lamps", date, "england", Set.of("friendly", "exhibition")).allowed()
+        if (!era.allow("pitch-lamps", date, lampsCountry(g, host), Set.of("friendly", "exhibition")).allowed()
                 || ex.availableOn(date).stream().noneMatch(k -> k.id().equals(kind.id()))) {
             return Refusal.NOT_OFFERED;
         }

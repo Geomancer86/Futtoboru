@@ -155,6 +155,29 @@ class ArgentinaProfessionalEraTests extends BaseTest {
     }
 
     @Test
+    void argentina1965HasNoForeignSigningBlockButASourcedCapStillBlocks() {
+        LocalDate day = LocalDate.of(1965, 8, 1);
+        Club[] w = argentineWorld();
+        Club lanus = w[1];
+        Club penarol = club("Penarol", "uruguay");
+        Player uruguayan = man(penarol, "uruguay");
+        assertEquals("OPEN", TransferMarkets.at("argentina", day).foreignImport());
+        for (int i = 0; i < 8; i++) { // a 4th and an 8th foreigner: the gate AI offers and the player share
+            assertTrue(TransferGates.allowed(uruguayan, penarol, lanus, day), "foreigner no. " + (i + 1));
+            man(lanus, "paraguay");
+        }
+        Club inter = club("Inter", "italy");
+        Club ifk = club("IFK", "sweden");
+        Player swede = man(ifk, "sweden");
+        LocalDate it = LocalDate.of(1965, 9, 1);
+        assertEquals("QUOTA", TransferMarkets.at("italy", it).foreignImport());
+        for (int i = 0; i < TransferMarkets.at("italy", it).foreignQuota(); i++) {
+            man(inter, "sweden");
+        }
+        assertFalse(TransferGates.allowed(swede, ifk, inter, it), "a sourced-cap country still blocks");
+    }
+
+    @Test
     void englandAndTheScotsOfAnEnglishStartAreUnchanged() {
         Club villa = club("Aston Villa", "england");
         Club queens = club("Queen's Park", "scotland");

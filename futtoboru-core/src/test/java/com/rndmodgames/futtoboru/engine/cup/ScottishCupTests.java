@@ -50,6 +50,7 @@ class ScottishCupTests extends BaseTest {
 
     private static PlayerBot newGame() {
         PlayerBot.Strategy s = new PlayerBot.Strategy();
+        s.alsoCountries = java.util.List.of("scotland", "ireland"); // DC-03c: the career ticks them
         s.clubDataId = "nottingham-forest";
         return PlayerBot.newGame(1888L, s);
     }
@@ -153,7 +154,8 @@ class ScottishCupTests extends BaseTest {
         Club rangers = g.getAllClubs().stream().filter(c -> "rangers".equals(c.getDataId())).findFirst()
                 .orElseThrow();
         assertTrue(NationalCups.member(sc, rangers));
-        assertTrue(NationalCups.member(fa, rangers), "the FA Cup's own rule decides there");
+        // FIX-CUP-MEMBER (D31, re-pinned): a Scot whose own cup is in the game is no FA member (was: open to all)
+        assertFalse(NationalCups.member(g, fa, rangers), "a Scot enters the Scottish Cup, never the FA Cup");
     }
 
     @Test

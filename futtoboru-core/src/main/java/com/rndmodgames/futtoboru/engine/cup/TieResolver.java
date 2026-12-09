@@ -32,12 +32,36 @@ public final class TieResolver {
         /** True when extra time was played in this match (its goals included above). */
         public final boolean extraTime;
 
+        /** ER66-09: the kicks each side scored in the shoot-out after this match; null when none was played. */
+        public final Integer shootoutA;
+        public final Integer shootoutB;
+
         public Played(long matchId, boolean aHome, int goalsA, int goalsB, boolean extraTime) {
+            this(matchId, aHome, goalsA, goalsB, extraTime, null, null);
+        }
+
+        public Played(long matchId, boolean aHome, int goalsA, int goalsB, boolean extraTime, Integer shootoutA,
+                Integer shootoutB) {
             this.matchId = matchId;
             this.aHome = aHome;
             this.goalsA = goalsA;
             this.goalsB = goalsB;
             this.extraTime = extraTime;
+            this.shootoutA = shootoutA;
+            this.shootoutB = shootoutB;
+        }
+
+        /** ER66-09: a played match of the tie whose side A is {@code sideA}, its shoot-out (if any) included. */
+        public static Played of(com.rndmodgames.futtoboru.data.Match m, Long sideA) {
+            boolean aHome = sideA != null && sideA.equals(m.getHomeClubId());
+            int home = m.getHomeGoals() != null ? m.getHomeGoals() : 0;
+            int away = m.getAwayGoals() != null ? m.getAwayGoals() : 0;
+            Integer sh = m.getShootoutHome();
+            Integer sa = m.getShootoutAway();
+            boolean shot = sh != null && sa != null;
+            return new Played(m.getId() != null ? m.getId() : 0L, aHome, aHome ? home : away, aHome ? away : home,
+                    Boolean.TRUE.equals(m.getExtraTime()), shot ? (aHome ? sh : sa) : null,
+                    shot ? (aHome ? sa : sh) : null);
         }
     }
 
@@ -52,7 +76,12 @@ public final class TieResolver {
         /** Play extra time in the match just played. */
         EXTRA_TIME,
         /** Play one more match at {@link Decision#venue}. */
-        REPLAY
+        REPLAY,
+        /**
+         * ER66-09: take kicks from the penalty mark after the match just played ({@link PenaltyShootout}), record them
+         * on it ({@code Match#setShootout}) and ask again: the tie is then decided by {@code PENALTIES}.
+         */
+        SHOOTOUT
     }
 
     /** The answer. */
@@ -188,8 +217,15 @@ public final class TieResolver {
                     break;
                 case COIN_TOSS:
                 case LOTS:
-                case PENALTIES: // C2-11: placeholder (D30), a seeded lot until a shoot-out is played
-                    next = lots(tail, random, r.step.name());
+                case PENALTIES: // C2-11: a seeded lot unless the era plays a shoot-out (ER66-09, tie.decider)
+                    if (rules.shootout()) {
+                        next = tail.shootoutA != null && tail.shootoutB != null
+                                && !tail.shootoutA.equals(tail.shootoutB)
+                                        ? Decision.decided(tail.shootoutA > tail.shootoutB, "PENALTIES")
+                                        : Decision.of(Kind.SHOOTOUT);
+                    } else {
+                        next = lots(tail, random, r.step.name());
+                    }
                     break;
                 case UPPER_STAYS:
                     next = Decision.decided(upperIsA == null || upperIsA, "UPPER_STAYS");

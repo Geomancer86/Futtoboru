@@ -38,9 +38,18 @@ public final class PositionAssigner {
      * @return how many players got a position
      */
     public static int fillMissing(List<Player> squad) {
+        return fillMissing(squad, null);
+    }
+
+    /**
+     * POS-b (D31): {@link #fillMissing(List)} against the club's shape (a 4-2-4 asks 1 / 4 / 2 / 4 of its lines and
+     * its own places: two full backs, two centre-halves...); null: the 2-3-5.
+     */
+    public static int fillMissing(List<Player> squad, com.rndmodgames.futtoboru.data.TeamShape shape) {
         if (squad == null) {
             return 0;
         }
+        Map<Position, Integer> target = targets(shape);
         Map<Position, Integer> count = counts(squad);
         int assigned = 0;
         for (Player player : squad) {
@@ -51,14 +60,15 @@ public final class PositionAssigner {
             // cross-multiplied, whole numbers; ties to the earlier one)
             Position.Line line = null;
             for (Position.Line l : Position.Line.values()) {
-                if (line == null || lineCount(count, l) * lineTarget(line) < lineCount(count, line) * lineTarget(l)) {
+                if (line == null || lineCount(count, l) * lineTarget(target, line)
+                        < lineCount(count, line) * lineTarget(target, l)) {
                     line = l;
                 }
             }
             Position shortest = null;
             for (Position p : Position.values()) {
-                if (p.getLine() == line && TWO_THREE_FIVE.get(p) > 0 && (shortest == null
-                        || count.get(p) * TWO_THREE_FIVE.get(shortest) < count.get(shortest) * TWO_THREE_FIVE.get(p))) {
+                if (p.getLine() == line && target.get(p) > 0 && (shortest == null
+                        || count.get(p) * target.get(shortest) < count.get(shortest) * target.get(p))) {
                     shortest = p;
                 }
             }
@@ -89,18 +99,13 @@ public final class PositionAssigner {
         return total;
     }
 
-    /** @return true when the squad has a goalkeeper, two full backs, three half backs and five forwards */
+    /**
+     * @return true when the squad has a goalkeeper, two full backs, three half backs and five forwards (the 2-3-5;
+     *         game rules read the club's own shape, {@code ClubShape.canField}, POS-b)
+     */
     public static boolean canFieldTwoThreeFive(List<Player> squad) {
-        int[] line = new int[Position.Line.values().length];
-        if (squad != null) {
-            for (Player p : squad) {
-                if (p != null && p.getPosition() != null) {
-                    line[p.getPosition().getLine().ordinal()]++;
-                }
-            }
-        }
-        return line[Position.Line.GOAL.ordinal()] >= 1 && line[Position.Line.BACK.ordinal()] >= 2
-                && line[Position.Line.HALF.ordinal()] >= 3 && line[Position.Line.FORWARD.ordinal()] >= 5;
+        return com.rndmodgames.futtoboru.engine.team.ClubShape.canField(
+                com.rndmodgames.futtoboru.data.TeamShape.TWO_THREE_FIVE, squad);
     }
 
     /**
@@ -138,6 +143,48 @@ public final class PositionAssigner {
         return right ? Position.INSIDE_RIGHT : Position.INSIDE_LEFT;
     }
 
+    /**
+     * FIX-CB65: {@link #forGenerated(Player)} for a modern sheet (the era's gates offer a back four, see
+     * {@code TacticEra.modernSheet}): a back whose heading, strength and marking beat his tackling, speed and
+     * endurance is a centre-half, the others stay full backs. Before that the old places only.
+     */
+    public static Position forGenerated(Player p, boolean modernSheet) {
+        Position base = forGenerated(p);
+        return modernSheet && base == Position.FULL_BACK ? modernBack(p) : base;
+    }
+
+    /** FIX-CB65: a full back's modern place: centre-half when his central skills lead, else full-back. */
+    public static Position modernBack(Player p) {
+        int central = w(p.getHeading()) + w(p.getStrength()) + w(p.getMarking());
+        int wide = w(p.getTackling()) + w(p.getSpeed()) + w(p.getEndurance());
+        return central >= wide ? Position.CENTRE_HALF : Position.FULL_BACK;
+    }
+
+    /**
+     * FIX-CB65 (placeholder, D30): on a modern sheet, a back whose position the data only fills in (source
+     * {@code placeholder}, see {@code GameData.placeholderPositions}) is a centre-half when his own attributes say so
+     * ({@link #modernBack}). A sourced position is never touched. At least two full backs stay in the squad; the men
+     * are taken in squad order.
+     *
+     * @param squad    the club's men, attributes generated, positions set
+     * @param unsourced the men whose position is a placeholder (by identity)
+     */
+    public static void modernBacks(List<Player> squad, java.util.Set<Player> unsourced) {
+        int fullBacks = 0;
+        for (Player p : squad) {
+            fullBacks += p.getPosition() == Position.FULL_BACK ? 1 : 0;
+        }
+        for (Player p : squad) {
+            if (fullBacks <= 2) {
+                return;
+            }
+            if (p.getPosition() == Position.FULL_BACK && unsourced.contains(p) && modernBack(p) == Position.CENTRE_HALF) {
+                p.setPosition(Position.CENTRE_HALF);
+                fullBacks--;
+            }
+        }
+    }
+
     private static Map<Position, Integer> counts(List<Player> squad) {
         Map<Position, Integer> count = new EnumMap<>(Position.class);
         for (Position p : Position.values()) {
@@ -159,12 +206,27 @@ public final class PositionAssigner {
         return n;
     }
 
-    private static int lineTarget(Position.Line line) {
+    private static int lineTarget(Map<Position, Integer> target, Position.Line line) {
         int n = 0;
         for (Position p : Position.values()) {
-            n += p.getLine() == line ? TWO_THREE_FIVE.get(p) : 0;
+            n += p.getLine() == line ? target.get(p) : 0;
         }
         return n;
+    }
+
+    /** POS-b: players per place of {@code shape} (null or the 2-3-5: the 1888 table) */
+    private static Map<Position, Integer> targets(com.rndmodgames.futtoboru.data.TeamShape shape) {
+        if (shape == null || shape == com.rndmodgames.futtoboru.data.TeamShape.TWO_THREE_FIVE) {
+            return TWO_THREE_FIVE;
+        }
+        Map<Position, Integer> t = new EnumMap<>(Position.class);
+        for (Position p : Position.values()) {
+            t.put(p, 0);
+        }
+        for (Position p : shape.slots()) {
+            t.merge(p, 1, Integer::sum);
+        }
+        return t;
     }
 
     private static int w(Float v) {

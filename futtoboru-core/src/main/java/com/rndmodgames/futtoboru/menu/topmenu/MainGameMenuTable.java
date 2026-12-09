@@ -13,6 +13,7 @@ import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
 import com.badlogic.gdx.scenes.scene2d.utils.ClickListener;
 import com.badlogic.gdx.utils.Timer;
 import com.kotcrab.vis.ui.widget.BusyBar;
+import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisSelectBox;
 import com.kotcrab.vis.ui.widget.VisTable;
 import com.kotcrab.vis.ui.widget.VisTextButton;
@@ -77,6 +78,8 @@ public class MainGameMenuTable extends VisTable {
     /** DESK-01d: match day in one press: the match is played, the day goes on and the result is told by the ticker */
     VisTextButton playAndContinueButton = new VisTextButton(LanguageModLoader.getValue("play_match_and_continue"));
     VisTextButton drawButton = new VisTextButton(LanguageModLoader.getValue("mandatory_draw"));  // Mandatory draw button
+    /** FIX-SUCCESSION-CHOICE: opens the full-screen succession choice (or the career summary) */
+    VisTextButton successionButton = new VisTextButton(LanguageModLoader.getValue("succession_topbar_button"));
     /** UX-01: returns to the page Back left (Alt+Right, the mouse's forward button) */
     VisTextButton forwardButton = new VisTextButton(LanguageModLoader.getValue("nav_forward"));
     VisTextButton backButton = new VisTextButton(LanguageModLoader.getValue("back"));  // U-04b: Back on drill-down screens (also Esc)
@@ -335,6 +338,22 @@ public class MainGameMenuTable extends VisTable {
         //
         add(rightMenu).expandX().right();
 
+        // POL-26: why Continue stopped, one line under the bar's right half; a click opens its item
+        row();
+        stopLine.setAlignment(com.badlogic.gdx.utils.Align.right);
+        stopLine.setEllipsis(true);
+        stopLine.setColor(UiTheme.color("state.warning"));
+        stopLine.setName("stop-line");
+        stopLine.addListener(new ClickListener() {
+            @Override
+            public void clicked(InputEvent event, float x, float y) {
+                openStopItem();
+            }
+        });
+        stopCell = add(stopLine).colspan(2).growX().minWidth(com.badlogic.gdx.scenes.scene2d.ui.Value.zero).right()
+                .height(com.badlogic.gdx.scenes.scene2d.ui.Value.zero);
+        stopLine.setVisible(false);
+
         // U-20h: the ranks of the bar's buttons (the walker gives every other widget the theme)
         dateTimeWidget.dress(skin);
         skin.quiet(backButton);
@@ -499,7 +518,7 @@ public class MainGameMenuTable extends VisTable {
 
     /** U-20h: true while a day is processed (the screen is not rebuilt meanwhile) */
     public boolean isBusy() {
-        return busy.busy() || autoAdvancing;
+        return busy.busy() || autoAdvancing || com.rndmodgames.futtoboru.system.save.SaveJob.worldFrozen();
     }
     
     /** Options select box entries, in the order they are listed (U-04d). */
@@ -568,7 +587,12 @@ public class MainGameMenuTable extends VisTable {
         if (busy.busy() || autoAdvancing || save == null || save.getCurrentClub() == null || save.getGameDate() == null) {
             return;
         }
-        UiDialogs.show(stage, new CommitteeHolidayDialog(save.getGameDate().toLocalDate(), (until, picked) -> {
+        // ARG-PLAY-8 (D71 Q5): the jump ahead to the next milestone (a league's founding, the first League match)
+        com.rndmodgames.futtoboru.system.DatabaseLoader db = futtoboru.getSession().database();
+        com.rndmodgames.futtoboru.engine.holiday.Milestones.Milestone milestone = db == null ? null
+                : com.rndmodgames.futtoboru.engine.holiday.Milestones.next(save, db.getFoundedLeagues(),
+                        db::getCompetitionByDataId, save.getGameDate().toLocalDate());
+        UiDialogs.show(stage, new CommitteeHolidayDialog(save.getGameDate().toLocalDate(), milestone, (until, picked) -> {
             if (busy.busy() || !beginBusy()) {
                 return;
             }
@@ -659,6 +683,7 @@ public class MainGameMenuTable extends VisTable {
         // get next action from game engine
         refreshFacts(); // DESK-02: a day, a match or a draw may change the balance or the next fixture
         refreshOwnerLine(); // MGR-03: a day may bring his club to a new rung
+        refreshStopLine(); // POL-26
         int nextGameAction = ((Futtoboru)(game)).getGameEngine().getNextGameAction();
         
         Log.info(Log.UI_MENU, "SETTING NEXT GAME ACTION BUTTON: " + nextGameAction);
@@ -718,10 +743,49 @@ public class MainGameMenuTable extends VisTable {
             
             break;
             
+        case FuttoboruGameEngine.SUCCESSION_ACTION:
+            // FIX-SUCCESSION-CHOICE: the player's man is going; nothing moves on until he chooses
+            if (successionButton.getListeners().size <= 1) {
+                successionButton.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
+                    @Override
+                    public void changed(ChangeEvent event, Actor actor) {
+                        openSuccessionChoice();
+                    }
+                });
+            }
+            setActions(successionButton, successionButton);
+            openSuccessionChoice();
+            break;
+
         default:
             Log.warn(Log.UI_MENU, "GAME ACTION " + nextGameAction + " NOT IMPLEMENTED!");
             rebuildActions();
         }
+    }
+
+    /**
+     * FIX-SUCCESSION-CHOICE: the full-screen choice over the whole stage (once): carry on as one of the committee's
+     * men, or end the career on its summary. Opened by itself when the engine waits on it.
+     */
+    public void openSuccessionChoice() {
+        Stage stage = getStage();
+        if (stage == null || stage.getRoot().findActor(
+                com.rndmodgames.futtoboru.tables.person.SuccessionChoiceScreen.NAME) != null) {
+            return;
+        }
+        Futtoboru futtoboru = (Futtoboru) game;
+        com.rndmodgames.futtoboru.system.SaveGame save = futtoboru.getSession().getGame();
+        if (save == null || save.getSuccession() == null) {
+            return;
+        }
+        stage.addActor(new com.rndmodgames.futtoboru.tables.person.SuccessionChoiceScreen(save, futtoboru.random(),
+                futtoboru.getGameEngine().getMessageManager(), () -> {
+                    if (mainMenuManager != null) {
+                        mainMenuManager.openDesk();
+                    }
+                    setMainContainerButton();
+                }, () -> confirmUnsavedProgress(stage,
+                        () -> Gdx.app.postRunnable(() -> futtoboru.changeScreen(Futtoboru.MENU_SCREEN)))));
     }
 
     /** Q-01 / PT1-08: "Make the draw" (the bar's one main button, or Space): opens the draw, or makes it there. */
@@ -981,7 +1045,7 @@ public class MainGameMenuTable extends VisTable {
         }
         if (!match.slow()) {
             if (toInterval) {
-                engine.playToInterval(match);
+                engine.playToInterval(match, GameOptions.askAtStops()); // SUB-INSTANT-STOP
             } else {
                 engine.finishMatchResult(match, match.compute());
             }
@@ -1086,7 +1150,7 @@ public class MainGameMenuTable extends VisTable {
      * @return true when an action was started
      */
     public boolean pressPrimary() {
-        if (busy.busy() || autoAdvancing) {
+        if (isBusy()) {
             return false;
         }
         if (contains(continueGameButton)) {
@@ -1106,6 +1170,10 @@ public class MainGameMenuTable extends VisTable {
         }
         if (contains(drawButton)) {
             openMandatoryDraw();
+            return true;
+        }
+        if (contains(successionButton)) {
+            openSuccessionChoice();
             return true;
         }
         return false;
@@ -1264,9 +1332,22 @@ public class MainGameMenuTable extends VisTable {
         if (!beginBusy()) {
             return;
         }
+        clearStopLine();
         continueGameButton.setDisabled(true);
         startFailsafeTimer();
-        continueGame();
+        // POL-26: a single day that brings something new says so too (a letter to answer, the match day), no toast
+        final java.util.Set<Object> before = ((Futtoboru) game).getGameEngine().attentionSnapshot();
+        continueGame(() -> {
+            try {
+                AutoAdvanceStop stop = ((Futtoboru) game).getGameEngine().autoAdvanceStopReason(before);
+                if (stop != null) {
+                    setStopLine(stop);
+                }
+            } catch (RuntimeException e) {
+                Log.warn(Log.UI_MENU, "MainGameMenuTable", "stop line: " + e.getMessage());
+            }
+            return false;
+        });
     }
 
     /**
@@ -1299,6 +1380,12 @@ public class MainGameMenuTable extends VisTable {
         Timer.schedule(new Timer.Task() {
             @Override
             public void run() {
+                if (com.rndmodgames.futtoboru.system.save.SaveJob.worldFrozen()) {
+                    // FIX-SAVE-HANG-a: an autosave of the day before is still being written; the day waits for it
+                    // while the window draws the save's progress (the engine would block the render thread)
+                    continueGame(player, afterDay);
+                    return;
+                }
                 FuttoboruGameEngine engine = ((Futtoboru) game).getGameEngine();
                 FuttoboruGameEngine.DayAdvance day;
                 try {
@@ -1352,6 +1439,9 @@ public class MainGameMenuTable extends VisTable {
 
     /** PT1-13: accepts the press and raises the input shield; false while a press is already being processed. */
     private boolean beginBusy() {
+        if (com.rndmodgames.futtoboru.system.save.SaveJob.worldFrozen()) {
+            return false; // FIX-SAVE-HANG-a: nothing changes the game while a save is written
+        }
         if (!busy.begin(com.badlogic.gdx.utils.TimeUtils.millis())) {
             return false;
         }
@@ -1370,6 +1460,8 @@ public class MainGameMenuTable extends VisTable {
     public void act(float delta) {
         super.act(delta);
         busy.poll();
+        // FIX-SAVE-HANG-a: an autosave the day started shows its progress while the world waits for it
+        com.rndmodgames.futtoboru.ui.SaveProgressOverlay.showRunning(getStage());
         boolean show = busy.indicatorShown(com.badlogic.gdx.utils.TimeUtils.millis());
         if (processingBusyBar.isVisible() != show) {
             processingBusyBar.setVisible(show);
@@ -1391,6 +1483,7 @@ public class MainGameMenuTable extends VisTable {
         autoAdvancing = true;
         autoStopRequested = false;
         autoDays = 0;
+        clearStopLine();
         autoBaseline = ((Futtoboru) game).getGameEngine().attentionSnapshot();
         com.rndmodgames.futtoboru.system.SaveGame save = ((Futtoboru) game).getSession().getGame();
         awayStart = save != null && save.getGameDate() != null ? AwaySummary.start(save) : null; // DESK-01c
@@ -1452,17 +1545,111 @@ public class MainGameMenuTable extends VisTable {
         } else if (toaster != null) {
             toaster.accept(stop.text());
         }
-        if (stop.kind() == AutoAdvanceStop.Kind.REPLY_NEEDED && stop.letter() != null && mainMenuManager != null) {
-            mainMenuManager.setActiveMainScreen(GameScreenId.INBOX);
-            Timer.schedule(new Timer.Task() { // after the inbox has been shown, as the draw letter does
-                @Override
-                public void run() {
-                    com.rndmodgames.futtoboru.tables.inbox.InboxScreenTable inbox = mainMenuManager.getInboxScreenTable();
-                    if (inbox != null) {
-                        inbox.selectMessage(stop.letter());
-                    }
+        setStopLine(stop); // POL-26: the reason stays on the bar, one click from its item
+        if (stop.kind() == AutoAdvanceStop.Kind.REPLY_NEEDED && stop.letter() != null) {
+            openLetter(stop.letter());
+        }
+    }
+
+    /** the inbox with {@code letter} selected */
+    private void openLetter(com.rndmodgames.futtoboru.data.Message letter) {
+        if (mainMenuManager == null) {
+            return;
+        }
+        mainMenuManager.setActiveMainScreen(GameScreenId.INBOX);
+        Timer.schedule(new Timer.Task() { // after the inbox has been shown, as the draw letter does
+            @Override
+            public void run() {
+                com.rndmodgames.futtoboru.tables.inbox.InboxScreenTable inbox = mainMenuManager.getInboxScreenTable();
+                if (inbox != null) {
+                    inbox.selectMessage(letter);
                 }
-            }, 0.1f);
+            }
+        }, 0.1f);
+    }
+
+    // ---------------------------------------------------------------------------- POL-26: the stop line
+
+    /** the line under the bar's buttons: why Continue stopped; a click opens the item (hidden when empty) */
+    private final VisLabel stopLine = new WrapLabel();
+    private com.badlogic.gdx.scenes.scene2d.ui.Cell<VisLabel> stopCell;
+    private AutoAdvanceStop shownStop;
+
+    /** POL-26: shows why Continue stopped, in the stop's words, as a line that opens its item. */
+    public void setStopLine(AutoAdvanceStop stop) {
+        if (stop == null || stop.kind() == AutoAdvanceStop.Kind.PLAYER || stop.kind() == AutoAdvanceStop.Kind.DAY_CAP) {
+            clearStopLine();
+            return;
+        }
+        shownStop = stop;
+        stopLine.setText(stop.text());
+        stopLine.setVisible(true);
+        stopCell.height(com.badlogic.gdx.scenes.scene2d.ui.Value.prefHeight);
+        invalidateHierarchy();
+    }
+
+    /** POL-26: the stop line goes (a new run starts, or the item was dealt with). */
+    public void clearStopLine() {
+        shownStop = null;
+        stopLine.setText("");
+        stopLine.setVisible(false);
+        if (stopCell != null) {
+            stopCell.height(com.badlogic.gdx.scenes.scene2d.ui.Value.zero);
+        }
+        invalidateHierarchy();
+    }
+
+    /** the stop line's words, or null when none shows (tests) */
+    public String stopLineText() {
+        return shownStop == null ? null : stopLine.getText().toString();
+    }
+
+    /** the stop line actor (tests) */
+    public Actor stopLineActor() {
+        return stopLine;
+    }
+
+    /** POL-26: a click on the stop line: the letter in the inbox, the match preview, the draw. */
+    public void openStopItem() {
+        AutoAdvanceStop stop = shownStop;
+        if (stop == null || busy.busy() || autoAdvancing || mainMenuManager == null) {
+            return;
+        }
+        if (stop.letter() != null) {
+            openLetter(stop.letter());
+        } else if (stop.kind() == AutoAdvanceStop.Kind.MATCH_DAY) {
+            matchPreview();
+        } else if (stop.kind() == AutoAdvanceStop.Kind.SHEET_UNPICKED) {
+            mainMenuManager.openTeamSheet(); // POL-26b
+        } else if (stop.kind() == AutoAdvanceStop.Kind.DRAW || stop.kind() == AutoAdvanceStop.Kind.SUCCESSION) {
+            pressPrimary();
+        }
+    }
+
+    /** the line goes once what it names is dealt with: an answered or read letter, a draw seen, a match played */
+    private void refreshStopLine() {
+        if (shownStop == null) {
+            return;
+        }
+        com.rndmodgames.futtoboru.system.SaveGame save = ((Futtoboru) game).getSession().getGame();
+        com.rndmodgames.futtoboru.data.Message letter = shownStop.letter();
+        boolean over;
+        if (save == null) {
+            over = true;
+        } else if (letter != null) {
+            over = Boolean.TRUE.equals(letter.getIsDeleted()) || (shownStop.kind() == AutoAdvanceStop.Kind.REPLY_NEEDED
+                    ? save.getGameDate() == null || !com.rndmodgames.futtoboru.engine.messages.ReplyMarks.awaiting(save,
+                            letter, save.getGameDate().toLocalDate())
+                    : Boolean.TRUE.equals(letter.getIsRead()));
+        } else {
+            int next = ((Futtoboru) game).getGameEngine().getNextGameAction();
+            over = shownStop.kind() == AutoAdvanceStop.Kind.DRAW ? next != FuttoboruGameEngine.DRAW_ACTION
+                    : shownStop.kind() == AutoAdvanceStop.Kind.SUCCESSION ? next != FuttoboruGameEngine.SUCCESSION_ACTION
+                    : shownStop.kind() == AutoAdvanceStop.Kind.SHEET_UNPICKED ? next != FuttoboruGameEngine.CONTINUE_GAME_ACTION
+                    : shownStop.kind() == AutoAdvanceStop.Kind.MATCH_DAY && next == FuttoboruGameEngine.CONTINUE_GAME_ACTION;
+        }
+        if (over) {
+            clearStopLine();
         }
     }
 
@@ -1477,8 +1664,9 @@ public class MainGameMenuTable extends VisTable {
         failsafeTask = new Timer.Task() {
             @Override
             public void run() {
-                if (busy.working()) {
-                    startFailsafeTimer(); // PT1-13: the worker is still playing the matches; the window is alive
+                if (busy.working() || com.rndmodgames.futtoboru.system.save.SaveJob.worldFrozen()) {
+                    // PT1-13: the worker is still playing the matches (or writing a save); the window is alive
+                    startFailsafeTimer();
                 } else if (busy.busy()) {
                     Log.error(Log.UI_MENU, "MainGameMenuTable", "FAIL-SAFE TRIGGERED: Processing took too long (" + PROCESSING_FAILSAFE_TIMEOUT_MS + "ms). Resetting state.");
                     Gdx.app.postRunnable(() -> resetProcessingState("Fail-safe timeout"));

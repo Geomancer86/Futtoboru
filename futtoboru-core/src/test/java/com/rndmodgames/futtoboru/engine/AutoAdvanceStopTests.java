@@ -79,7 +79,7 @@ class AutoAdvanceStopTests extends BaseTest {
         assertEquals(AutoAdvanceStop.Kind.REPLY_NEEDED, stop.kind());
         assertSame(letter, stop.letter());
         assertEquals(replyBy, stop.replyBy());
-        assertEquals(LanguageModLoader.format("continue_stop_reply_by", GameFormat.mediumDate(replyBy)), stop.text());
+        assertEquals(LanguageModLoader.format(stop.key(), GameFormat.mediumDate(replyBy), "", stop.from()), stop.text());
         assertTrue(stop.text().contains(GameFormat.mediumDate(replyBy)), stop.text());
     }
 

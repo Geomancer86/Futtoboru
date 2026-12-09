@@ -125,12 +125,69 @@ public final class EraRules {
      * the competition's own ({@code competitions.json}); still null (a friendly, an unknown id), no country-scoped
      * event applies. An event scoped to competitions reaches {@code competition} and the competitions of its
      * {@code family} ({@code football-league} reaches the Third Divisions); a null competition is not filtered.
+     * CONT-12: a competition with its own rule block ({@link CompetitionRules}) has it put over the read.
      */
     public static EraProfile.Resolved at(LocalDate date, String country, String competition) {
         EraProfile p = profile();
         String[] scope = competitionScope(competition);
-        return p.scoped(date == null ? p.baselineDate() : date, country != null ? country : scope[0], competition,
-                scope[1], id -> competitionScope(id)[0]);
+        LocalDate day = date == null ? p.baselineDate() : date;
+        // CONT-12: the competition's own rule block (a continental file's `rules`) holds over the date's events
+        return CompetitionRules.apply(p.scoped(day, country != null ? country : scope[0], competition, scope[1],
+                id -> competitionScope(id)[0]), competition, day);
+    }
+
+    /**
+     * POL-01: every parameter on {@code date} for one match. A match of a competition reads that competition's own
+     * scope ({@link #at(LocalDate, String)}); a friendly (null competition) reads the era default of
+     * {@code homeCountry}, the home club's country (null: none), never a competition-only rule such as the League's
+     * substitute rule. Both engines read matches through this scope.
+     */
+    public static EraProfile.Resolved matchAt(LocalDate date, String competition, String homeCountry) {
+        if (competition != null) {
+            return at(date, competition);
+        }
+        EraProfile p = profile();
+        return p.friendly(date == null ? p.baselineDate() : date, homeCountry);
+    }
+
+    /** DC-04b: the last {@link #on} read, so a loop over one day does not resolve every event again. */
+    private record OnRead(EraProfile profile, LocalDate day, String country, EraProfile.Resolved resolved) {
+    }
+
+    private static volatile OnRead lastOn;
+
+    /**
+     * DC-04b (D80): every parameter on {@code date} for {@code country} (a country data id; null: none), the era
+     * default with every competition-only rule left out. A null date is the baseline. Game code reads its dated
+     * per-country constants here ({@code league.strikeFrom}...) instead of a hard-coded year.
+     */
+    public static EraProfile.Resolved on(LocalDate date, String country) {
+        EraProfile p = profile();
+        LocalDate day = date == null ? p.baselineDate() : date;
+        OnRead last = lastOn;
+        if (last != null && last.profile == p && last.day.equals(day) && Objects.equals(last.country, country)) {
+            return last.resolved;
+        }
+        EraProfile.Resolved r = p.friendly(day, country);
+        lastOn = new OnRead(p, day, country, r);
+        return r;
+    }
+
+    /** DC-04b: a date parameter (yyyy-mm-dd text) as read by {@link #on}; null when it is empty. */
+    public static LocalDate dateParam(LocalDate date, String country, String param) {
+        String v = on(date, country).getString(param);
+        return v.isEmpty() ? null : LocalDate.parse(v);
+    }
+
+    /** POL-01: the club's country data id for a friendly's scope (null when unknown). */
+    public static String countryOf(com.rndmodgames.futtoboru.data.Club club) {
+        return com.rndmodgames.futtoboru.engine.country.CountryContext.of(club); // DC-02
+    }
+
+    /** POL-01: the country data id of {@code match}'s home club in {@code save} (null when unknown). */
+    public static String homeCountryOf(SaveGame save, com.rndmodgames.futtoboru.data.Match match) {
+        Long id = match != null ? match.getHomeClubId() : null;
+        return id == null || save == null ? null : countryOf(save.getClubById(id));
     }
 
     /** ER65-01: the competition's {@code country} and {@code family} from the loaded data, else the shipped core. */
@@ -146,7 +203,14 @@ public final class EraRules {
             }
         }
         String[] shippedScope = shippedCompetitions().get(competition);
-        return shippedScope != null ? shippedScope.clone() : new String[2];
+        if (shippedScope != null) {
+            return shippedScope.clone();
+        }
+        // ENG-PITCH65: a league made in play with no record in the data (the Football Alliance) takes its country
+        com.rndmodgames.futtoboru.data.League league = com.rndmodgames.futtoboru.engine.season.Leagues
+                .byDataId(game, competition);
+        String country = league == null || league.getCountry() == null ? null : league.getCountry().getDataId();
+        return new String[] { country, null };
     }
 
     private static volatile Map<String, String[]> shippedCompetitions;
@@ -213,6 +277,17 @@ public final class EraRules {
         return at(date, competition).getBoolean("rules.goalNets");
     }
 
+    /** POL-01: as {@link #goalNets(LocalDate, String)}; a friendly takes the era default of {@code homeCountry}. */
+    public static boolean goalNets(LocalDate date, String competition, String homeCountry) {
+        return matchAt(date, competition, homeCountry).getBoolean("rules.goalNets");
+    }
+
+    /** POL-01: as {@link #refereeOnField(LocalDate, String)}; a friendly takes the era default of {@code homeCountry}. */
+    public static boolean refereeOnField(LocalDate date, String competition, String homeCountry) {
+        return date != null
+                && !"UMPIRES_AND_REFEREE".equals(matchAt(date, competition, homeCountry).getString("rules.officials"));
+    }
+
     /**
      * ERA-1891-VIEW: true when the referee is on the field and the umpires are linesmen on {@code date} ({@code
      * rules.officials} not {@code UMPIRES_AND_REFEREE}; IFAB June 1891, from 1891-92). A null date is 1888-89: false.
@@ -246,6 +321,45 @@ public final class EraRules {
                 if (c != null && id.equals(c.getId())) {
                     return c.getDataId();
                 }
+            }
+        }
+        return null;
+    }
+
+    // ---------------------------------------------------------------------------------- DC-04a: dated per-country rows
+
+    /**
+     * DC-04a (D80): true when the flag era parameter {@code param} holds on {@code date} for {@code country} (data id;
+     * null: only rows with no country scope apply). The dated rows live in core/era/events.json, not in code.
+     */
+    public static boolean on(LocalDate date, String country, String param) {
+        if (date == null) {
+            return false;
+        }
+        EraProfile.Resolved r = profile().scoped(date, country, null, null);
+        return r.has(param) && r.getBoolean(param);
+    }
+
+    /** DC-04a: {@link #on(LocalDate, String, String)} for a competition's country (a data id; null: no country). */
+    public static boolean onFor(LocalDate date, String competition, String param) {
+        return on(date, competitionScope(competition)[0], param);
+    }
+
+    /** DC-04a: the {@code effective} day of the era event {@code id}, or null when no such row is loaded. */
+    public static LocalDate eventDate(String id) {
+        for (EraProfile.Event e : loadedProfile().events()) {
+            if (e.id().equals(id)) {
+                return e.effective();
+            }
+        }
+        return null;
+    }
+
+    /** DC-04a: the {@code announced} day of the era event {@code id}, or null when no such row is loaded. */
+    public static LocalDate eventAnnounced(String id) {
+        for (EraProfile.Event e : loadedProfile().events()) {
+            if (e.id().equals(id)) {
+                return e.announced();
             }
         }
         return null;

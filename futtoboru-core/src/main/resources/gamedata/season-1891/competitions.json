@@ -10,6 +10,14 @@
       "https://www.rsssf.org/tablesa/arg1891.html",
       "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
     ],
-    "notes": "ARG-PLAY-7 (D71 Q1). The 1891 championship, the first Argentine league season, run by Alexander Lamont's Argentine Association Football League, which lapsed after it (no 1892 season). A competition of its own, not the 1893 league's (argentine-primera-division, a different body of the same name founded 21 February 1893); the AFA counts 1891 as the first Primera Division season."
+    "notes": "ARG-PLAY-7 (D71 Q1). The 1891 championship, the first Argentine league season, run by Alexander Lamont's Argentine Association Football League, which lapsed after it (no 1892 season). A competition of its own, not the 1893 league's (argentine-primera-division, a different body of the same name founded 21 February 1893); the AFA counts 1891 as the first Primera Division season. ARG-PLAY-8: founded 7 March 1891 at Buenos Aires (R-16, staged 1891 history: president F. L. Wooley, Alec Lamont on its board) by the five members of its only season: a career that starts before then (Argentina 1890) sees it founded on its day (LeagueFoundingDay); an 1891 start opens it by its edition; its body is dissolved in 1892, so no later start founds it.",
+    "founded": "1891-03-07T00:00:00",
+    "founders": [
+      "st-andrews-athletic-ar",
+      "old-caledonians",
+      "buenos-aires-and-rosario-railway",
+      "buenos-aires-football-club",
+      "belgrano-football-club"
+    ]
   }
 ]

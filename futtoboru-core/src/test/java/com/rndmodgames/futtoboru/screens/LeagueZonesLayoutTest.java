@@ -76,7 +76,7 @@ class LeagueZonesLayoutTest extends SaveScreenHarness {
 
     @Test
     void theFootballLeagueTableMarksTheAutomaticRelegationPlaces() {
-        League first = Leagues.topOf(game, Leagues.ENGLAND_FL);
+        League first = Leagues.topOf(game, "england-fl");
         first.getEditions().add(edition("Football League 1898-99", 1898));
         for (int[] size : ZONE_SIZES) {
             openScreen(size[0], size[1]);

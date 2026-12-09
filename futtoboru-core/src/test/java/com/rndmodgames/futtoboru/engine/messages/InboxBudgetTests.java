@@ -210,4 +210,30 @@ class InboxBudgetTests extends BaseTest {
         LocalDateTime t = ofType(InboxBudget.MSG_DIGEST).get(0).getMessageTime();
         assertEquals(MONDAY, t.toLocalDate());
     }
+
+    /** POL-18: a rival's trainer change (a JOB letter) folds into the digest as one line. */
+    @Test
+    void rivalTrainerNewsFoldIntoOneLine() {
+        for (int i = 0; i < 12; i++) {
+            Message m = notice("Rival " + i, MONDAY, 8);
+            m.setCategory(MessageCategory.JOB);
+            m.setMessageType(com.rndmodgames.futtoboru.engine.jobs.TrainerHiring.MSG_RIVAL);
+            m.setPriority(MessagePriority.LOW);
+        }
+        assertEquals(12 - InboxBudget.WEEKLY_CAP, InboxBudget.applyCap(world.game, MONDAY.plusDays(1)));
+        String body = ofType(InboxBudget.MSG_DIGEST).get(0).getPlainTextMessage();
+        assertFalse(body.contains("Rival"), body);
+        assertTrue(body.contains(LanguageModLoader.format("inbox_digest_rivals", 8)), body);
+    }
+
+    /** POL-18: the desk preset follows the club's rung: manager rung, the manager's desk; else the secretary's. */
+    @Test
+    void theDeskPresetFollowsTheRung() {
+        assertEquals(com.rndmodgames.futtoboru.engine.inbox.DeskPreset.MANAGER,
+                com.rndmodgames.futtoboru.engine.inbox.DeskPreset.forRung(com.rndmodgames.futtoboru.engine.club.ClubRoles.MANAGER));
+        assertEquals(com.rndmodgames.futtoboru.engine.inbox.DeskPreset.SECRETARY,
+                com.rndmodgames.futtoboru.engine.inbox.DeskPreset.forRung("secretary"));
+        assertEquals(com.rndmodgames.futtoboru.engine.inbox.DeskPreset.SECRETARY,
+                com.rndmodgames.futtoboru.engine.inbox.DeskPreset.forRung(null));
+    }
 }

@@ -68,6 +68,19 @@ class ModPackLoadTests {
         assertTrue(data.getReport().getWarnings().stream().anyMatch(w -> w.contains("no pack.json")));
     }
 
+    /** RG-11: a regen archive is no data: alone in a folder it is no "no pack.json" warning, beside a pack no error */
+    @Test
+    void aRegenArchiveIsNotReadAsData() throws IOException {
+        Files.createDirectories(mods.resolve("old.lancs"));
+        Files.writeString(mods.resolve("old.lancs").resolve(GameData.ARCHIVE_FILE), "{\"profiles\":[]}");
+        Path pack = ModPacks.copyPack(mods, ModPacks.PACK);
+        Files.writeString(pack.resolve(GameData.ARCHIVE_FILE), "{\"profiles\":[]}");
+        GameData data = load();
+        assertEquals(List.of("core", ModPacks.PACK), data.getPacks());
+        assertEquals(List.of(), data.getReport().getErrors(), data.getReport().errorsText());
+        assertFalse(data.getReport().getWarnings().stream().anyMatch(w -> w.contains("no pack.json")));
+    }
+
     @Test
     void aPackListingAMissingFileIsSkipped() throws IOException {
         Path pack = ModPacks.copyPack(mods, "fixture.broken");

@@ -39,7 +39,18 @@ public final class ScreenNavigation {
         current = screen;
     }
 
+    /**
+     * Where the player came from before the match day's screens. The Team Sheet (Squad) and the preview itself are
+     * stops on the way (preview, Team sheet, Back to the preview), never the place to return to: they keep the earlier
+     * origin, or Home when there is none (FIX-POSTMATCH-SND-KITS).
+     */
     void setBeforeMatch(GameScreenId screen) {
-        beforeMatch = screen;
+        boolean stop = screen == GameScreenId.MAIN_SQUAD || screen == GameScreenId.MATCH_PREVIEW
+                || screen == GameScreenId.MATCH_RESULT || screen == GameScreenId.NONE;
+        if (!stop) {
+            beforeMatch = screen;
+        } else if (beforeMatch == GameScreenId.NONE) {
+            beforeMatch = GameScreenId.HOME;
+        }
     }
 }

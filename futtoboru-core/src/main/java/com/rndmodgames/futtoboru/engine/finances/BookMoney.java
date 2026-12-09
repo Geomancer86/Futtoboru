@@ -24,8 +24,8 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * the pivot; a pound figure becomes book money where it reaches a club's ledger ({@link #toBooks(Club, BigDecimal)},
  * at the day's rate, to the centavo) and book money goes back to pounds where it meets pound
  * figures ({@link #toPounds}). FIX-ECORATE: the rate is the dated one ({@link FxRates}, pounds to the book money on the
- * game's day, {@link #useDay}) once the money's exchange table has started; before it (Argentina's m$n table starts in
- * 1930) the country's era {@code currencyPerPound} holds, so a 1891/1893 career is what it was. Stored balances are
+ * game's day, {@link #useDay}) once the money's exchange table has started (Argentina's m$n table starts in 1881, FX-ARG);
+ * before it the country's era {@code currencyPerPound} holds. Stored balances are
  * never rescaled when the rate moves: they are already in the club's money. A £ club (and a club of a country with no era rate) has no rate: its books are pounds
  * and nothing it does is touched, so an English game is byte for byte what it was.
  * <p>
@@ -51,7 +51,8 @@ public final class BookMoney {
             "financialHistory", Set.of("balance", "income", "expenditure", "matchDayIncome", "ticketSales",
                     "otherIncome", "playerWages", "staffWages", "facilityCosts", "otherExpenditure"),
             "matchIncomes", Set.of("ticketRevenue", "hospitalityRevenue", "merchandiseRevenue", "guarantee",
-                    "leagueLevy", "visitorsShare"),
+                    "leagueLevy", "visitorsShare", "organiserLevy"), // CONT-14: organiserLevy (gateAmount is
+                    // in the ground's money, not the club's: never converted)
             "expensesHistory", Set.of("playerWages", "staffWages", "secretaryWage", "stadiumMaintenance",
                     "pitchMaintenance", "materialsEquipment", "travelExpenses", "matchdayExpenses",
                     "administrativeExpenses", "stadiumRent", "otherExpenses", "interestExpenses", "totalExpenses",
@@ -238,7 +239,34 @@ public final class BookMoney {
     /** ECO-11: {@code band} (engine pounds) in the club's book money; the same band for a club without a rate */
     public static com.rndmodgames.futtoboru.data.ContractBand termsBand(Club club,
             com.rndmodgames.futtoboru.data.ContractBand band) {
-        return band == null ? null : band.inMoney(rate(club));
+        if (band == null) {
+            return null;
+        }
+        // FIX-ARG-WAGES: a start pack's club (1965 Argentina) prices its band as its opening contracts were set: the
+        // book money times the pack's wage scale (PackBooks); no scale, the plain rate (every other club unchanged)
+        BigDecimal rate = rate(club);
+        BigDecimal scale = club != null ? club.getWageScale() : null;
+        if (scale != null && scale.signum() > 0) {
+            rate = (rate != null ? rate : BigDecimal.ONE).multiply(scale);
+        }
+        return band.inMoney(rate);
+    }
+
+    /**
+     * FIX-ARG-WAGES: the club's units per pound from the dated exchange table on {@code day}, once its money's table
+     * has started (Argentina's m$n from 1881 (FX-ARG)); null before it, for a £ club or without a day (the era rate governs then)
+     */
+    public static BigDecimal tableRate(Club club, LocalDate day) {
+        if (day == null || rate(club, day) == null) {
+            return null;
+        }
+        FxRates.Table table = FxRates.table();
+        java.util.List<FxRates.Rate> own = table == null ? java.util.List.of() : table.records(club.getBookCurrency());
+        if (own.isEmpty() || day.isBefore(own.get(0).day())) {
+            return null;
+        }
+        BigDecimal r = table.rate(Amount.GBP, club.getBookCurrency(), day);
+        return r == null || r.signum() <= 0 ? null : r;
     }
 
     /**
@@ -344,6 +372,9 @@ public final class BookMoney {
         for (Object o : club.getPlayerContracts()) { // ECO-11: the terms too, as the v8 step does
             scaleObject(o, LIST_FIELDS.get(CONTRACTS), rate, false);
         }
+        for (Object o : club.getMoneyEvents()) { // MONEY-EVENTS: grants, loans, repayments
+            scaleObject(o, MONEY_EVENT_FIELDS, rate, false);
+        }
         if (club.getMembership() != null) { // ECO-15: dues, directors' loans, dividend (never in a v8 save)
             scaleObject(club.getMembership(), MEMBERSHIP_FIELDS, rate, false);
             for (Object o : club.getMembership().getDues()) {
@@ -352,9 +383,18 @@ public final class BookMoney {
         }
     }
 
+    /** ARG65-08: the club's contract money fields times {@code factor}, exactly (a pack's wage bill set over the opening terms) */
+    static void scaleContracts(Club club, BigDecimal factor) {
+        for (Object o : club.getPlayerContracts()) {
+            scaleObject(o, LIST_FIELDS.get(CONTRACTS), factor, false);
+        }
+    }
+
     /** ECO-15: the money fields of a club's membership books and of each month's dues */
     static final Set<String> MEMBERSHIP_FIELDS = Set.of("directorsLoans", "dividendBase", "lastDividend");
     static final Set<String> DUES_FIELDS = Set.of("amount");
+    /** MONEY-EVENTS: the money fields of each line of a club's money-event ledger */
+    static final Set<String> MONEY_EVENT_FIELDS = Set.of("amount", "owed", "perSeason");
 
     /** multiplies each named BigDecimal field of {@code o} (and its superclasses) by {@code rate}: exactly, or to the centavo */
     private static void scaleObject(Object o, Set<String> fields, BigDecimal rate, boolean centavos) {

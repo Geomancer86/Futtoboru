@@ -56,6 +56,7 @@ public final class ViewFrame implements FrameContext {
     private Surface surface = Surface.DRY;
     private double tickSeconds = 1.0 / 30;
     private LocalDateTime kickOff;
+    private boolean floodlit;
     private double latitude = Double.NaN;
     private double longitude = Double.NaN;
     private String place;
@@ -72,11 +73,16 @@ public final class ViewFrame implements FrameContext {
     private int homeGoals;
     private int awayGoals;
     private boolean fullTime;
+    private boolean abandoned;
+    /** ENG-FOGSTOP: why the referee stops it ("darkness", "fog"), null: a lamp failure, played out or unknown. */
+    private String abandonWhy;
     private double whistleAt = Double.NaN;
     private boolean cupClimax;
     private final double[] tossEra = { 1, 0, 0 };
     private AtmosphereContext atmosphere;
     private AtmosphereEra atmosphereEra = AtmosphereEra.EMPTY;
+    private String groundCountry;
+    private EraLook eraLook = EraLook.VICTORIAN;
     /** FUT-03 D-15: goal nets fitted (from the era table), drawn behind the frames. */
     private boolean nets;
     private final GoalMoment moment = new GoalMoment();
@@ -86,9 +92,11 @@ public final class ViewFrame implements FrameContext {
     private final SetPieceRunUp runUp = new SetPieceRunUp();
     private final BallAids ballAids = new BallAids();
     private final TrainerLife trainers = new TrainerLife();
+    private final SubstitutionLife subs = new SubstitutionLife();
     private final CameraShake shake = new CameraShake(DEFAULT_COSMETIC_SEED);
     private final ViewJuice juice = new ViewJuice();
     private final VfxEvents vfx = new VfxEvents();
+    private final SoundCues soundCues = new SoundCues();
     private long vfxSeed = DEFAULT_COSMETIC_SEED;
     private ActorLabels.Names names;
     private LabelPass.Mode labelMode = LabelPass.Mode.BALL;
@@ -97,6 +105,7 @@ public final class ViewFrame implements FrameContext {
     static final int FALLBACK_AWAY = 0x963430;
     private PreMatchScene intro;
     private PostMatchScene outro;
+    private ShootoutScene shootout;
     private HalfTimeScene halfTime;
     private final GoalCelebration celebration;
     private boolean exhibition;
@@ -171,6 +180,15 @@ public final class ViewFrame implements FrameContext {
 
     void setOutro(PostMatchScene outro) {
         this.outro = outro;
+    }
+
+    /** ER66-09b: the shoot-out scene being drawn, or null. */
+    public ShootoutScene shootout() {
+        return shootout;
+    }
+
+    void setShootout(ShootoutScene shootout) {
+        this.shootout = shootout;
     }
 
     /** ANIM-05: the half-time scene being drawn, or null. */
@@ -265,6 +283,15 @@ public final class ViewFrame implements FrameContext {
         this.kickOff = kickOff;
         this.latitude = latitude;
         this.longitude = longitude;
+    }
+
+    /** VIEW-NIGHT: the ground has floodlight pylons (the flag); false keeps the plain daylight view. */
+    public boolean floodlit() {
+        return floodlit;
+    }
+
+    public void setFloodlit(boolean floodlit) {
+        this.floodlit = floodlit;
     }
 
     /** C-11 / E-07: the home club's data id, the key of the town's smoke level ({@link FogClimate}); null when unknown. */
@@ -398,6 +425,41 @@ public final class ViewFrame implements FrameContext {
         return fullTime;
     }
 
+    /** VIEW-DARKSTOP: the simulation abandons this match at a set minute (set once by the viewer from the sim). */
+    public void setAbandoned(boolean abandoned) {
+        this.abandoned = abandoned;
+    }
+
+    public boolean abandoned() {
+        return abandoned;
+    }
+
+    /** ENG-FOGSTOP: why the simulation abandons this match (set once by the viewer from the sim; null: unknown). */
+    public void setAbandonWhy(String why) {
+        this.abandonWhy = why;
+    }
+
+    /** ENG-FOGSTOP: the referee stops this match for fog (a {@link #darkStop()} whose why is fog). */
+    public boolean fogStop() {
+        return darkStop() && "fog".equals(abandonWhy);
+    }
+
+    /**
+     * ENG-FOGSTOP: the bundle key of the caption and scoreboard line of a referee's stop: "Stopped for fog" for a fog
+     * stop, else "Stopped for bad light" ({@link DarknessCue#STOP_CAPTION_KEY}).
+     */
+    public String stopCaptionKey() {
+        return fogStop() ? DarknessCue.FOG_STOP_CAPTION_KEY : DarknessCue.STOP_CAPTION_KEY;
+    }
+
+    /**
+     * VIEW-DARKSTOP: the referee stops this match for bad light: it is abandoned and there is no lamp plan (a lamp
+     * failure is an exhibition's, and keeps its own wording).
+     */
+    public boolean darkStop() {
+        return abandoned && !exhibition;
+    }
+
     /** View seconds since the final whistle; NaN before it. */
     public double sinceWhistle() {
         return Double.isNaN(whistleAt) ? Double.NaN : viewSeconds - whistleAt;
@@ -435,8 +497,30 @@ public final class ViewFrame implements FrameContext {
         return atmosphere;
     }
 
+    /** VIEW-65: the look of the match's day (white ball, numbers, kit cut, stands); the 1888 look until set. */
+    public EraLook eraLook() {
+        return eraLook;
+    }
+
+    public void setEraLook(EraLook look) {
+        this.eraLook = look == null ? EraLook.VICTORIAN : look;
+    }
+
     public AtmosphereEra atmosphereEra() {
         return atmosphereEra;
+    }
+
+    /**
+     * VIEW-PAPELITOS: the home ground's country id ("argentina"), or null when unknown (the context's region then
+     * stands). The watch screen still feeds "england" as the context region for the older looks, so a look that needs
+     * the real country asks here.
+     */
+    public String groundCountry() {
+        return groundCountry;
+    }
+
+    public void setGroundCountry(String country) {
+        this.groundCountry = country;
     }
 
     public void setAtmosphere(AtmosphereContext atmosphere, AtmosphereEra era) {
@@ -486,6 +570,18 @@ public final class ViewFrame implements FrameContext {
         return runUp;
     }
 
+    /** VIEW-DARKCUE: the "light is going" cue of this view; null until the atmosphere emitters exist. */
+    public DarknessCue darknessCue() {
+        return darknessCue;
+    }
+
+    /** VIEW-DARKCUE: set by the atmosphere emitters, which own the cue. */
+    public void setDarknessCue(DarknessCue cue) {
+        this.darknessCue = cue;
+    }
+
+    private DarknessCue darknessCue;
+
     /** Action poses (kick, header, throw-in, keeper dive ...): view state fed from the tick's records (F-20). */
     public PoseCues cues() {
         return cues;
@@ -506,6 +602,11 @@ public final class ViewFrame implements FrameContext {
         return vfx;
     }
 
+    /** SND-04a: the sound cues waiting for the match screen's player (pure data; nothing plays here). */
+    public SoundCues soundCues() {
+        return soundCues;
+    }
+
     /**
      * VFX-01: seed of the match's particles, fixed per match (the watch screen sets it from the match key) so the same
      * match always throws up the same mud and breath; separate from {@link #cosmetic()} and {@link #crowdSeed()}.
@@ -516,6 +617,11 @@ public final class ViewFrame implements FrameContext {
 
     public void setVfxSeed(long seed) {
         this.vfxSeed = seed;
+    }
+
+    /** VIEW-SUBS: the benches, the walks on and off at a substitution and their caption (view state). */
+    public SubstitutionLife subs() {
+        return subs;
     }
 
     /** ANIM-02: the two trainers (view state; walk on to a man who is down and help him off). */
@@ -591,6 +697,18 @@ public final class ViewFrame implements FrameContext {
     public void setBallView(double x, double y) {
         this.ballViewX = x;
         this.ballViewY = y;
+    }
+
+    /** SND-07: the sign of x the home side attacks now (+1 or -1; 0 until a pass has read it). View only. */
+    private int homeAttackSign;
+
+    public int homeAttackSign() {
+        return homeAttackSign;
+    }
+
+    /** SND-07: set by {@link SoundCuePass} each frame from the home side's tactics (the crowd's danger reads it). */
+    public void setHomeAttackSign(int sign) {
+        this.homeAttackSign = Integer.signum(sign);
     }
 
     /** MD-02b: which surname labels show (the ball carrier by default). */

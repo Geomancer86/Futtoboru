@@ -60,6 +60,11 @@ public interface ActorSprites {
     /** The picture of the ball this frame, or null for the code-drawn ball. */
     Frame ball(Pose pose);
 
+    /** VIEW-65 / FIX-VIEW-BALL-LINES: the white ball of the era rule this frame, or null for the code-drawn one. */
+    default Frame whiteBall(Pose pose) {
+        return null;
+    }
+
     /**
      * A named piece of a non-kit sheet, or null.
      *

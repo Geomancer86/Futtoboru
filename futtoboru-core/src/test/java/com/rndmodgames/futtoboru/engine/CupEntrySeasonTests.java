@@ -93,7 +93,7 @@ class CupEntrySeasonTests extends BaseTest {
             }
         }
         assertEquals(entrants.size(), eligible, "only clubs with an XI and a ground");
-        for (Club c : Leagues.topOf(run.save, Leagues.ENGLAND_FL).getLeagueClubs()) {
+        for (Club c : Leagues.topOf(run.save, "england-fl").getLeagueClubs()) {
             if (CupEntry.eligible(c)) {
                 assertTrue(entrants.contains(c.getId()), c.getName() + " (League) entered");
             }
@@ -123,12 +123,12 @@ class CupEntrySeasonTests extends BaseTest {
         // The run's last sixteen are all exempt; the places the run cannot fill go to League clubs by last table.
         assertTrue(next.getExemptClubsIds().containsAll(lastSixteen), "this save's last sixteen are exempt");
         Set<Long> league = new HashSet<>();
-        for (Club c : Leagues.topOf(run.save, Leagues.ENGLAND_FL).getLeagueClubs()) {
+        for (Club c : Leagues.topOf(run.save, "england-fl").getLeagueClubs()) {
             league.add(c.getId());
         }
         // the top-up reads the League's last final table (1888-89): a club voted out at the 1889 re-election is
         // still in it (the seeded vote may elect another club in its place)
-        for (CompetitionEdition e : Leagues.topOf(run.save, Leagues.ENGLAND_FL).getEditions()) {
+        for (CompetitionEdition e : Leagues.topOf(run.save, "england-fl").getEditions()) {
             for (com.rndmodgames.futtoboru.data.LeagueStandingRow row : e.getFinalStandings()) {
                 league.add(row.getClubId());
             }

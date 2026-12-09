@@ -427,4 +427,32 @@ class NewCareerWorldStepTest extends BaseTest {
             }
         }
     }
+
+    /** WORLD-AIONLY: the Abroad group is on the World step of the England 1965-66 start, not tickable, and fits */
+    @Test
+    void theAbroadGroupFitsAndIsNotTickable() {
+        NewCareerScreen screen = new NewCareerScreen(application, stage());
+        try {
+            int index = -1;
+            for (int i = 0; i < screen.seasonOptions().size(); i++) {
+                if ("1965-66".equals(screen.seasonOptions().get(i).season().getDataId())) {
+                    index = i;
+                }
+            }
+            assertTrue(index >= 0, "the 1965-66 card");
+            screen.pickSeasonAt(index);
+            for (int[] size : new int[][] { { 1280, 720 }, { 960, 540 } }) {
+                screen.buildStepNow(NewCareerScreen.WORLD, false);
+                layout(screen.stage(), size[0], size[1]);
+                Actor card = screen.stage().getRoot().findActor("abroad-argentina");
+                assertNotNull(card, "Argentina in the Abroad group");
+                assertTrue(((com.badlogic.gdx.scenes.scene2d.ui.Button) card).isDisabled());
+                float right = card.localToStageCoordinates(new Vector2(card.getWidth(), 0)).x;
+                assertTrue(right <= size[0] + EPS, size[0] + ": the card ends at " + right);
+            }
+            assertFalse(screen.choices().countries().stream().anyMatch(c -> "argentina".equals(c.getDataId())));
+        } finally {
+            screen.dispose();
+        }
+    }
 }

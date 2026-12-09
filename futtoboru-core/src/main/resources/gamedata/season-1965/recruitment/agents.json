@@ -1,0 +1,74 @@
+[
+  {
+    "id": "agent-buenos-aires-bianchi",
+    "name": "Sr. R. Bianchi",
+    "place": "Buenos Aires",
+    "region": "arg-capital-gba",
+    "feePence": 2400,
+    "names": 3,
+    "inflate": 2,
+    "from": 1931,
+    "clubCountries": [
+      "argentina"
+    ],
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Representante_de_futbolistas"
+    ],
+    "notes": "FIX-ARG65-POOLS: a fictional representante (players' agent) who offers men of his region to Argentine clubs; name, fee per man (engine pence, booked in the club's m$n), men offered and how far he talks them up are placeholders (D30)."
+  },
+  {
+    "id": "agent-avellaneda-dominguez",
+    "name": "Sr. H. Domínguez",
+    "place": "Avellaneda",
+    "region": "arg-capital-gba",
+    "feePence": 1800,
+    "names": 2,
+    "inflate": 1,
+    "from": 1931,
+    "clubCountries": [
+      "argentina"
+    ],
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Representante_de_futbolistas"
+    ],
+    "notes": "FIX-ARG65-POOLS: a fictional representante (players' agent) who offers men of his region to Argentine clubs; name, fee per man (engine pence, booked in the club's m$n), men offered and how far he talks them up are placeholders (D30)."
+  },
+  {
+    "id": "agent-rosario-ferreyra",
+    "name": "Sr. O. Ferreyra",
+    "place": "Rosario",
+    "region": "arg-rosario-santa-fe",
+    "feePence": 2000,
+    "names": 2,
+    "inflate": 2,
+    "from": 1931,
+    "clubCountries": [
+      "argentina"
+    ],
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Representante_de_futbolistas"
+    ],
+    "notes": "FIX-ARG65-POOLS: a fictional representante (players' agent) who offers men of his region to Argentine clubs; name, fee per man (engine pence, booked in the club's m$n), men offered and how far he talks them up are placeholders (D30)."
+  },
+  {
+    "id": "agent-la-plata-lopez",
+    "name": "Sr. E. López",
+    "place": "La Plata",
+    "region": "arg-la-plata",
+    "feePence": 1500,
+    "names": 2,
+    "inflate": 1,
+    "from": 1931,
+    "clubCountries": [
+      "argentina"
+    ],
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Representante_de_futbolistas"
+    ],
+    "notes": "FIX-ARG65-POOLS: a fictional representante (players' agent) who offers men of his region to Argentine clubs; name, fee per man (engine pence, booked in the club's m$n), men offered and how far he talks them up are placeholders (D30)."
+  }
+]

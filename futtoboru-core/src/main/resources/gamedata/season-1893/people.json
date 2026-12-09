@@ -541,10 +541,62 @@
     "notes": "Born year unknown (1865 placeholder, Burnley precedent). Quilmes Club XI 23 Apr 1893."
   },
   {
-    "id": "william-thompson-1861",
-    "firstName": "William",
-    "lastName": "Thompson",
-    "born": "1861",
+    "id": "maximiliano-brown-1872",
+    "firstName": "Maximiliano",
+    "lastName": "Brown",
+    "born": "1872-01-23",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lomas_Athletic_Club"
+    ],
+    "notes": "Generated filler for lomas-athletic 1893 (D65, ARG-PLAY-6, tools/data/fill_pack_squads.py): not a real man; name from the game's argentina pool, birth year estimated."
+  },
+  {
+    "id": "jose-campbell-1866",
+    "firstName": "José",
+    "lastName": "Campbell",
+    "born": "1866-05-03",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lomas_Athletic_Club"
+    ],
+    "notes": "Generated filler for lomas-athletic 1893 (D65, ARG-PLAY-6, tools/data/fill_pack_squads.py): not a real man; name from the game's argentina pool, birth year estimated."
+  },
+  {
+    "id": "colin-forrester-1866",
+    "firstName": "Colin",
+    "lastName": "Forrester",
+    "born": "1866-01-19",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lomas_Athletic_Club"
+    ],
+    "notes": "Generated filler for lomas-athletic 1893 (D65, ARG-PLAY-6, tools/data/fill_pack_squads.py): not a real man; name from the game's argentina pool, birth year estimated."
+  },
+  {
+    "id": "carlos-chiappe-1869",
+    "firstName": "Carlos",
+    "lastName": "Chiappe",
+    "born": "1869-08-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lomas_Athletic_Club"
+    ],
+    "notes": "Generated filler for lomas-athletic 1893 (D65, ARG-PLAY-6, tools/data/fill_pack_squads.py): not a real man; name from the game's argentina pool, birth year estimated."
+  },
+  {
+    "id": "arturo-chiappe-1873",
+    "firstName": "Arturo",
+    "lastName": "Chiappe",
+    "born": "1873",
     "country": "argentina",
     "confidence": "placeholder",
     "generated": true,
@@ -554,61 +606,61 @@
     "notes": "Generated man for quilmes-club 1893 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "sam-wilson-1873",
-    "firstName": "Sam",
+    "id": "colin-diaz-1867",
+    "firstName": "Colin",
+    "lastName": "Diaz",
+    "born": "1867-03-24",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://cihf.com.ar/wp-content/uploads/2025/06/boletin41.pdf"
+    ],
+    "notes": "Generated filler for quilmes-club 1893 (D65, ARG-PLAY-6, tools/data/fill_pack_squads.py): not a real man; name from the game's argentina pool, birth year estimated."
+  },
+  {
+    "id": "maximiliano-brown-1870",
+    "firstName": "Maximiliano",
+    "lastName": "Brown",
+    "born": "1870-06-23",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://cihf.com.ar/wp-content/uploads/2025/06/boletin41.pdf"
+    ],
+    "notes": "Generated filler for quilmes-club 1893 (D65, ARG-PLAY-6, tools/data/fill_pack_squads.py): not a real man; name from the game's argentina pool, birth year estimated."
+  },
+  {
+    "id": "charles-campbell-1866",
+    "firstName": "Charles",
+    "lastName": "Campbell",
+    "born": "1866-01-18",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://cihf.com.ar/wp-content/uploads/2025/06/boletin41.pdf"
+    ],
+    "notes": "Generated filler for quilmes-club 1893 (D65, ARG-PLAY-6, tools/data/fill_pack_squads.py): not a real man; name from the game's argentina pool, birth year estimated."
+  },
+  {
+    "id": "alejandro-forrester-1866",
+    "firstName": "Alejandro",
+    "lastName": "Forrester",
+    "born": "1866-07-07",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://cihf.com.ar/wp-content/uploads/2025/06/boletin41.pdf"
+    ],
+    "notes": "Generated filler for quilmes-club 1893 (D65, ARG-PLAY-6, tools/data/fill_pack_squads.py): not a real man; name from the game's argentina pool, birth year estimated."
+  },
+  {
+    "id": "juan-wilson-1872",
+    "firstName": "Juan",
     "lastName": "Wilson",
-    "born": "1873",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Alumni_Athletic_Club"
-    ],
-    "notes": "Generated man for buenos-aires-english-high-school 1893 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "jeremiah-robinson-1869",
-    "firstName": "Jeremiah",
-    "lastName": "Robinson",
-    "born": "1869",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Alumni_Athletic_Club"
-    ],
-    "notes": "Generated man for buenos-aires-english-high-school 1893 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "jonathan-hall-1873",
-    "firstName": "Jonathan",
-    "lastName": "Hall",
-    "born": "1873",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Alumni_Athletic_Club"
-    ],
-    "notes": "Generated man for buenos-aires-english-high-school 1893 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "emanuel-johnson-1869",
-    "firstName": "Emanuel",
-    "lastName": "Johnson",
-    "born": "1869",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Alumni_Athletic_Club"
-    ],
-    "notes": "Generated man for buenos-aires-english-high-school 1893 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "rowland-carter-1872",
-    "firstName": "Rowland",
-    "lastName": "Carter",
     "born": "1872",
     "country": "argentina",
     "confidence": "placeholder",
@@ -619,61 +671,9 @@
     "notes": "Generated man for buenos-aires-english-high-school 1893 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "wilson-robinson-1870",
-    "firstName": "Wilson",
-    "lastName": "Robinson",
-    "born": "1870",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Alumni_Athletic_Club"
-    ],
-    "notes": "Generated man for buenos-aires-english-high-school 1893 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "francis-johnson-1871",
-    "firstName": "Francis",
-    "lastName": "Johnson",
-    "born": "1871",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Alumni_Athletic_Club"
-    ],
-    "notes": "Generated man for buenos-aires-english-high-school 1893 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "paul-james-1873",
-    "firstName": "Paul",
-    "lastName": "James",
-    "born": "1873",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Alumni_Athletic_Club"
-    ],
-    "notes": "Generated man for buenos-aires-english-high-school 1893 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "ephraim-ward-1874",
-    "firstName": "Ephraim",
-    "lastName": "Ward",
-    "born": "1874",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Alumni_Athletic_Club"
-    ],
-    "notes": "Generated man for buenos-aires-english-high-school 1893 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "frank-allen-1869",
-    "firstName": "Frank",
-    "lastName": "Allen",
+    "id": "pablo-laforia-1869",
+    "firstName": "Pablo",
+    "lastName": "Laforia",
     "born": "1869",
     "country": "argentina",
     "confidence": "placeholder",
@@ -684,10 +684,10 @@
     "notes": "Generated man for buenos-aires-english-high-school 1893 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "luke-evans-1870",
-    "firstName": "Luke",
-    "lastName": "Evans",
-    "born": "1870",
+    "id": "carlos-frers-1871",
+    "firstName": "Carlos",
+    "lastName": "Frers",
+    "born": "1871",
     "country": "argentina",
     "confidence": "placeholder",
     "generated": true,
@@ -697,17 +697,160 @@
     "notes": "Generated man for buenos-aires-english-high-school 1893 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "george-james-1870",
-    "firstName": "George",
-    "lastName": "James",
-    "born": "1870",
+    "id": "jose-firpo-1872",
+    "firstName": "José",
+    "lastName": "Firpo",
+    "born": "1872",
     "country": "argentina",
     "confidence": "placeholder",
     "generated": true,
     "sources": [
-      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+      "https://en.wikipedia.org/wiki/Alumni_Athletic_Club"
     ],
-    "notes": "Generated man for buenos-aires-and-rosario-railway 1893 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for buenos-aires-english-high-school 1893 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "pablo-stocks-1866",
+    "firstName": "Pablo",
+    "lastName": "Stocks",
+    "born": "1866",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alumni_Athletic_Club"
+    ],
+    "notes": "Generated man for buenos-aires-english-high-school 1893 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "charles-firpo-1863",
+    "firstName": "Charles",
+    "lastName": "Firpo",
+    "born": "1863",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alumni_Athletic_Club"
+    ],
+    "notes": "Generated man for buenos-aires-english-high-school 1893 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "zenon-ohaco-1868",
+    "firstName": "Zenon",
+    "lastName": "Ohaco",
+    "born": "1868",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alumni_Athletic_Club"
+    ],
+    "notes": "Generated man for buenos-aires-english-high-school 1893 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "eliseo-susan-1865",
+    "firstName": "Eliseo",
+    "lastName": "Susan",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alumni_Athletic_Club"
+    ],
+    "notes": "Generated man for buenos-aires-english-high-school 1893 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "emilio-brown-1875",
+    "firstName": "Emilio",
+    "lastName": "Brown",
+    "born": "1875",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alumni_Athletic_Club"
+    ],
+    "notes": "Generated man for buenos-aires-english-high-school 1893 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "alejandro-campbell-1868",
+    "firstName": "Alejandro",
+    "lastName": "Campbell",
+    "born": "1868",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alumni_Athletic_Club"
+    ],
+    "notes": "Generated man for buenos-aires-english-high-school 1893 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "alfredo-stocks-1872",
+    "firstName": "Alfredo",
+    "lastName": "Stocks",
+    "born": "1872",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alumni_Athletic_Club"
+    ],
+    "notes": "Generated man for buenos-aires-english-high-school 1893 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "zenon-diaz-1868",
+    "firstName": "Zenon",
+    "lastName": "Diaz",
+    "born": "1868-02-23",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alumni_Athletic_Club"
+    ],
+    "notes": "Generated filler for buenos-aires-english-high-school 1893 (D65, ARG-PLAY-6, tools/data/fill_pack_squads.py): not a real man; name from the game's argentina pool, birth year estimated."
+  },
+  {
+    "id": "maximiliano-susan-1867",
+    "firstName": "Maximiliano",
+    "lastName": "Susan",
+    "born": "1867-10-03",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alumni_Athletic_Club"
+    ],
+    "notes": "Generated filler for buenos-aires-english-high-school 1893 (D65, ARG-PLAY-6, tools/data/fill_pack_squads.py): not a real man; name from the game's argentina pool, birth year estimated."
+  },
+  {
+    "id": "colin-brown-1865",
+    "firstName": "Colin",
+    "lastName": "Brown",
+    "born": "1871-09-25",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alumni_Athletic_Club"
+    ],
+    "notes": "Generated filler for buenos-aires-english-high-school 1893 (D65, ARG-PLAY-6, tools/data/fill_pack_squads.py): not a real man; name from the game's argentina pool, birth year estimated."
+  },
+  {
+    "id": "jose-stocks-1871",
+    "firstName": "José",
+    "lastName": "Stocks",
+    "born": "1871-12-17",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alumni_Athletic_Club"
+    ],
+    "notes": "Generated filler for buenos-aires-english-high-school 1893 (D65, ARG-PLAY-6, tools/data/fill_pack_squads.py): not a real man; name from the game's argentina pool, birth year estimated."
   },
   {
     "id": "emanuel-watson-1865",
@@ -723,10 +866,10 @@
     "notes": "Generated man for buenos-aires-and-rosario-railway 1893 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "abel-clarke-1867",
-    "firstName": "Abel",
-    "lastName": "Clarke",
-    "born": "1867",
+    "id": "alberto-brown-1870",
+    "firstName": "Alberto",
+    "lastName": "Brown",
+    "born": "1870",
     "country": "argentina",
     "confidence": "placeholder",
     "generated": true,
@@ -736,9 +879,9 @@
     "notes": "Generated man for buenos-aires-and-rosario-railway 1893 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "frank-white-1871",
-    "firstName": "Frank",
-    "lastName": "White",
+    "id": "maximiliano-ohaco-1871",
+    "firstName": "Maximiliano",
+    "lastName": "Ohaco",
     "born": "1871",
     "country": "argentina",
     "confidence": "placeholder",
@@ -749,9 +892,9 @@
     "notes": "Generated man for buenos-aires-and-rosario-railway 1893 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "albert-hill-1865",
-    "firstName": "Albert",
-    "lastName": "Hill",
+    "id": "carlos-watson-hutton-1865",
+    "firstName": "Carlos",
+    "lastName": "Watson Hutton",
     "born": "1865",
     "country": "argentina",
     "confidence": "placeholder",
@@ -762,9 +905,22 @@
     "notes": "Generated man for buenos-aires-and-rosario-railway 1893 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "frank-cook-1872",
-    "firstName": "Frank",
-    "lastName": "Cook",
+    "id": "tomas-forrester-1870",
+    "firstName": "Tomas",
+    "lastName": "Forrester",
+    "born": "1870",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for buenos-aires-and-rosario-railway 1893 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "colin-dickinson-1872",
+    "firstName": "Colin",
+    "lastName": "Dickinson",
     "born": "1872",
     "country": "argentina",
     "confidence": "placeholder",
@@ -775,22 +931,9 @@
     "notes": "Generated man for buenos-aires-and-rosario-railway 1893 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "frank-clark-1867",
-    "firstName": "Frank",
-    "lastName": "Clark",
-    "born": "1867",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
-    ],
-    "notes": "Generated man for buenos-aires-and-rosario-railway 1893 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "squire-hall-1873",
-    "firstName": "Squire",
-    "lastName": "Hall",
+    "id": "jose-diaz-1873",
+    "firstName": "José",
+    "lastName": "Diaz",
     "born": "1873",
     "country": "argentina",
     "confidence": "placeholder",
@@ -801,10 +944,62 @@
     "notes": "Generated man for buenos-aires-and-rosario-railway 1893 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "amos-brown-1865",
-    "firstName": "Amos",
+    "id": "gottlob-frers-1870",
+    "firstName": "Gottlob",
+    "lastName": "Frers",
+    "born": "1870",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for buenos-aires-and-rosario-railway 1893 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "alejandro-firpo-1868",
+    "firstName": "Alejandro",
+    "lastName": "Firpo",
+    "born": "1868",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for buenos-aires-and-rosario-railway 1893 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "pablo-ohaco-1875",
+    "firstName": "Pablo",
+    "lastName": "Ohaco",
+    "born": "1875",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for buenos-aires-and-rosario-railway 1893 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "maximiliano-campbell-1873",
+    "firstName": "Maximiliano",
+    "lastName": "Campbell",
+    "born": "1873",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for buenos-aires-and-rosario-railway 1893 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "gottlob-brown-1871",
+    "firstName": "Gottlob",
     "lastName": "Brown",
-    "born": "1865",
+    "born": "1871",
     "country": "argentina",
     "confidence": "placeholder",
     "generated": true,
@@ -814,205 +1009,10 @@
     "notes": "Generated man for buenos-aires-and-rosario-railway 1893 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "leonard-harris-1869",
-    "firstName": "Leonard",
-    "lastName": "Harris",
-    "born": "1869",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
-    ],
-    "notes": "Generated man for buenos-aires-and-rosario-railway 1893 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "paul-jones-1867",
-    "firstName": "Paul",
-    "lastName": "Jones",
-    "born": "1867",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
-    ],
-    "notes": "Generated man for buenos-aires-and-rosario-railway 1893 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "james-james-1872",
-    "firstName": "James",
-    "lastName": "James",
-    "born": "1872",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
-    ],
-    "notes": "Generated man for buenos-aires-and-rosario-railway 1893 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "lawrence-shaw-1872",
-    "firstName": "Lawrence",
-    "lastName": "Shaw",
-    "born": "1872-11-09",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Lomas_Athletic_Club"
-    ],
-    "notes": "Generated filler for lomas-athletic 1893 (D65, ARG-PLAY-6, tools/data/fill_pack_squads.py): not a real man; name from the game's argentina pool, birth year estimated."
-  },
-  {
-    "id": "nathaniel-clark-1865",
-    "firstName": "Nathaniel",
-    "lastName": "Clark",
-    "born": "1871-09-27",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Lomas_Athletic_Club"
-    ],
-    "notes": "Generated filler for lomas-athletic 1893 (D65, ARG-PLAY-6, tools/data/fill_pack_squads.py): not a real man; name from the game's argentina pool, birth year estimated."
-  },
-  {
-    "id": "herbert-morris-1869",
-    "firstName": "Herbert",
-    "lastName": "Morris",
-    "born": "1869-10-27",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Lomas_Athletic_Club"
-    ],
-    "notes": "Generated filler for lomas-athletic 1893 (D65, ARG-PLAY-6, tools/data/fill_pack_squads.py): not a real man; name from the game's argentina pool, birth year estimated."
-  },
-  {
-    "id": "owen-ward-1866",
-    "firstName": "Owen",
-    "lastName": "Ward",
-    "born": "1866-06-22",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Lomas_Athletic_Club"
-    ],
-    "notes": "Generated filler for lomas-athletic 1893 (D65, ARG-PLAY-6, tools/data/fill_pack_squads.py): not a real man; name from the game's argentina pool, birth year estimated."
-  },
-  {
-    "id": "arthur-clarke-1870",
-    "firstName": "Arthur",
-    "lastName": "Clarke",
-    "born": "1870-09-09",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://cihf.com.ar/wp-content/uploads/2025/06/boletin41.pdf"
-    ],
-    "notes": "Generated filler for quilmes-club 1893 (D65, ARG-PLAY-6, tools/data/fill_pack_squads.py): not a real man; name from the game's argentina pool, birth year estimated."
-  },
-  {
-    "id": "christopher-hughes-1867",
-    "firstName": "Christopher",
-    "lastName": "Hughes",
-    "born": "1867-01-06",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://cihf.com.ar/wp-content/uploads/2025/06/boletin41.pdf"
-    ],
-    "notes": "Generated filler for quilmes-club 1893 (D65, ARG-PLAY-6, tools/data/fill_pack_squads.py): not a real man; name from the game's argentina pool, birth year estimated."
-  },
-  {
-    "id": "israel-smith-1870",
-    "firstName": "Israel",
-    "lastName": "Smith",
-    "born": "1870-04-16",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://cihf.com.ar/wp-content/uploads/2025/06/boletin41.pdf"
-    ],
-    "notes": "Generated filler for quilmes-club 1893 (D65, ARG-PLAY-6, tools/data/fill_pack_squads.py): not a real man; name from the game's argentina pool, birth year estimated."
-  },
-  {
-    "id": "harry-harrison-1870",
-    "firstName": "Harry",
-    "lastName": "Harrison",
-    "born": "1870-01-28",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://cihf.com.ar/wp-content/uploads/2025/06/boletin41.pdf"
-    ],
-    "notes": "Generated filler for quilmes-club 1893 (D65, ARG-PLAY-6, tools/data/fill_pack_squads.py): not a real man; name from the game's argentina pool, birth year estimated."
-  },
-  {
-    "id": "rees-hill-1868",
-    "firstName": "Rees",
-    "lastName": "Hill",
-    "born": "1868-02-19",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Alumni_Athletic_Club"
-    ],
-    "notes": "Generated filler for buenos-aires-english-high-school 1893 (D65, ARG-PLAY-6, tools/data/fill_pack_squads.py): not a real man; name from the game's argentina pool, birth year estimated."
-  },
-  {
-    "id": "nathaniel-thomas-1867",
-    "firstName": "Nathaniel",
-    "lastName": "Thomas",
-    "born": "1867-10-01",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Alumni_Athletic_Club"
-    ],
-    "notes": "Generated filler for buenos-aires-english-high-school 1893 (D65, ARG-PLAY-6, tools/data/fill_pack_squads.py): not a real man; name from the game's argentina pool, birth year estimated."
-  },
-  {
-    "id": "andrew-cook-1865",
-    "firstName": "Andrew",
-    "lastName": "Cook",
-    "born": "1869-07-21",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Alumni_Athletic_Club"
-    ],
-    "notes": "Generated filler for buenos-aires-english-high-school 1893 (D65, ARG-PLAY-6, tools/data/fill_pack_squads.py): not a real man; name from the game's argentina pool, birth year estimated."
-  },
-  {
-    "id": "jonah-phillips-1871",
-    "firstName": "Jonah",
-    "lastName": "Phillips",
-    "born": "1871-05-17",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Alumni_Athletic_Club"
-    ],
-    "notes": "Generated filler for buenos-aires-english-high-school 1893 (D65, ARG-PLAY-6, tools/data/fill_pack_squads.py): not a real man; name from the game's argentina pool, birth year estimated."
-  },
-  {
-    "id": "frank-clark-1866",
-    "firstName": "Frank",
-    "lastName": "Clark",
-    "born": "1866-02-25",
+    "id": "arnoldo-brown-1866",
+    "firstName": "Arnoldo",
+    "lastName": "Brown",
+    "born": "1866-09-01",
     "country": "argentina",
     "confidence": "placeholder",
     "generated": true,
@@ -1022,10 +1022,10 @@
     "notes": "Generated filler for buenos-aires-and-rosario-railway 1893 (D65, ARG-PLAY-6, tools/data/fill_pack_squads.py): not a real man; name from the game's argentina pool, birth year estimated."
   },
   {
-    "id": "noah-turner-1869",
-    "firstName": "Noah",
-    "lastName": "Turner",
-    "born": "1869-02-24",
+    "id": "pablo-watson-hutton-1869",
+    "firstName": "Pablo",
+    "lastName": "Watson Hutton",
+    "born": "1869-07-11",
     "country": "argentina",
     "confidence": "placeholder",
     "generated": true,
@@ -1035,10 +1035,10 @@
     "notes": "Generated filler for buenos-aires-and-rosario-railway 1893 (D65, ARG-PLAY-6, tools/data/fill_pack_squads.py): not a real man; name from the game's argentina pool, birth year estimated."
   },
   {
-    "id": "arthur-thompson-1871",
-    "firstName": "Arthur",
-    "lastName": "Thompson",
-    "born": "1871-10-15",
+    "id": "alberto-watson-hutton-1871",
+    "firstName": "Alberto",
+    "lastName": "Watson Hutton",
+    "born": "1871-11-17",
     "country": "argentina",
     "confidence": "placeholder",
     "generated": true,
@@ -1048,10 +1048,10 @@
     "notes": "Generated filler for buenos-aires-and-rosario-railway 1893 (D65, ARG-PLAY-6, tools/data/fill_pack_squads.py): not a real man; name from the game's argentina pool, birth year estimated."
   },
   {
-    "id": "horace-baker-1866",
-    "firstName": "Horace",
-    "lastName": "Baker",
-    "born": "1866-06-23",
+    "id": "carlos-laforia-1869",
+    "firstName": "Carlos",
+    "lastName": "Laforia",
+    "born": "1869-12-21",
     "country": "argentina",
     "confidence": "placeholder",
     "generated": true,

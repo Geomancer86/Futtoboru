@@ -107,10 +107,26 @@ public class CandidatesScreenTable extends VisTable {
             this.add(new WrapLabel(text("finances_no_club"))).pad(UiTheme.space("lg"));
             return;
         }
-        // TRF-07: once the club's league allows loans (1966-67 on) the screen has two tabs, Candidates and Loans
+        // TRF-07: once the club's league allows loans (1966-67 on) the screen has a Loans tab; RG-16: with regens on,
+        // a "Boys worth watching" tab. Candidates is always the first.
         LocalDate onDay = save.getGameDate() != null ? save.getGameDate().toLocalDate() : null;
-        if (onDay != null && com.rndmodgames.futtoboru.engine.recruitment.Loans.cap(save, currentClub, onDay) > 0) {
-            this.add(tabs()).left().padBottom(UiTheme.space("sm")).row();
+        boolean loansOn = onDay != null
+                && com.rndmodgames.futtoboru.engine.recruitment.Loans.cap(save, currentClub, onDay) > 0;
+        boolean boysOn = com.rndmodgames.futtoboru.engine.regen.Regens.Door.of(save) != null;
+        if (!loansOn) {
+            loansTab = false;
+        }
+        if (!boysOn) {
+            boysTab = false;
+        }
+        if (loansOn || boysOn) {
+            this.add(tabs(loansOn, boysOn)).left().padBottom(UiTheme.space("sm")).row();
+            if (boysTab) {
+                this.add(BoysCard.card(save, currentClub, Futtoboru.randomOf(game), this::updateDynamicComponents))
+                        .grow().left().top().row();
+                this.align(Align.top);
+                return;
+            }
             if (loansTab) {
                 VisLabel heading = new WrapLabel(LanguageModLoader.format("trf07_title", currentClub.getName()));
                 heading.setFontScale(UiTheme.fontScale("heading"));
@@ -120,8 +136,6 @@ public class CandidatesScreenTable extends VisTable {
                 this.align(Align.top);
                 return;
             }
-        } else {
-            loansTab = false;
         }
         // BUG-07a: the screen only reads; the posts and pools are set up when the career is built (JobManager)
         // ARG-POOL: the regions this career builds (the Argentine ones only with Argentina)
@@ -224,13 +238,18 @@ public class CandidatesScreenTable extends VisTable {
         });
         actions.add(order).left().padLeft(UiTheme.space("lg"));
         this.add(new com.rndmodgames.futtoboru.ui.SideBySide(top, actions, UiTheme.space("lg"), 0, false)).left().row();
-        VisTable filters = controls.filterBar(this::updateDynamicComponents);
+        VisTable filters = controls.filterBar(this::updateDynamicComponents, placeDay(save), // POS-c
+                com.rndmodgames.futtoboru.engine.country.CountryContext.of(currentClub));
         // TRF-11: the Abroad filter swaps the pool for the men of clubs in other countries we may approach
         ListControls.check(filters, ABROAD_KEY, abroad, on -> abroad = on, this::updateDynamicComponents);
+        if (abroad) { // POL-08: off by default, kept with the other filters
+            ListControls.check(filters, WILLING_ONLY_KEY, willingOnly, on -> willingOnly = on,
+                    this::updateDynamicComponents);
+        }
         this.add(filters).left().row();
         if (abroad) {
             VisTable card = AbroadCard.card(save, currentClub, save.getGameDate(), Futtoboru.randomOf(game),
-                    this::updateDynamicComponents);
+                    willingOnly, this::updateDynamicComponents);
             VisScrollPane pane = UiScroll.vertical(card);
             UiFit.open(pane);
             this.add(pane).grow().left().top().row();
@@ -254,7 +273,7 @@ public class CandidatesScreenTable extends VisTable {
             this.add(marron).left().padBottom(UiTheme.space("sm")).row();
         }
         // SCOT-PRO: with a Scottish region, an English club may lure a man of a Scottish club south (before 1893)
-        if ("scotland".equals(region.country())) {
+        if (com.rndmodgames.futtoboru.engine.country.CountryFacts.isPoachSource(region.country())) { // DC-05b: a poached country
             VisTable scots = ScotchProfessorsCard.card(save, currentClub, save.getGameDate(),
                     Futtoboru.randomOf(game), this::updateDynamicComponents);
             if (scots != null) {
@@ -264,7 +283,7 @@ public class CandidatesScreenTable extends VisTable {
             // SCOT-PRO2: elsewhere, a one-line pointer north (English club, before 1893) with a button to Scotland
             String north = null;
             for (PoolRegion r : regions) {
-                if (north == null && "scotland".equals(r.country())) {
+                if (north == null && com.rndmodgames.futtoboru.engine.country.CountryFacts.isPoachSource(r.country())) {
                     north = r.dataId();
                 }
             }
@@ -334,6 +353,11 @@ public class CandidatesScreenTable extends VisTable {
     /** TRF-11: the Abroad filter is on */
     private boolean abroad;
 
+    /** POL-08: the "willing only" filter's key (its check box is named "filter-" + this) */
+    public static final String WILLING_ONLY_KEY = "pol08_filter_willing_only";
+    /** POL-08: the Abroad list leaves out the men whose club would not sell */
+    private boolean willingOnly;
+
     /** TRF-11: turn the Abroad filter on or off (as its check box would) */
     public void showAbroad(boolean on) {
         this.abroad = on;
@@ -349,24 +373,46 @@ public class CandidatesScreenTable extends VisTable {
     /** TRF-07: open the Loans tab (true) or the candidate pools (false). */
     public void showLoans(boolean loans) {
         this.loansTab = loans;
+        if (loans) {
+            this.boysTab = false;
+        }
     }
 
-    private VisTable tabs() {
+    /** RG-16: the Boys worth watching tab is open (only with regens on) */
+    private boolean boysTab;
+
+    public static final String TAB_BOYS = "rg16-tab-boys";
+
+    /** RG-16: open the Boys worth watching tab (true) or the candidate pools (false). */
+    public void showBoys(boolean boys) {
+        this.boysTab = boys;
+        if (boys) {
+            this.loansTab = false;
+        }
+    }
+
+    private VisTable tabs(boolean loans, boolean boys) {
         VisTable bar = new VisTable(true);
-        bar.add(tab(TAB_CANDIDATES, "trf07_tab_candidates", false)).left();
-        bar.add(tab(TAB_LOANS, "trf07_tab_loans", true)).left();
+        bar.add(tab(TAB_CANDIDATES, "trf07_tab_candidates", false, false)).left();
+        if (boys) {
+            bar.add(tab(TAB_BOYS, "rg16_tab_boys", false, true)).left();
+        }
+        if (loans) {
+            bar.add(tab(TAB_LOANS, "trf07_tab_loans", true, false)).left();
+        }
         return bar;
     }
 
-    private VisTextButton tab(String name, String key, boolean loans) {
+    private VisTextButton tab(String name, String key, boolean loans, boolean boys) {
         VisTextButton b = new VisTextButton(text(key));
         b.setName(name);
-        b.setDisabled(loansTab == loans); // the open tab is the one that cannot be pressed
+        b.setDisabled(loansTab == loans && boysTab == boys); // the open tab is the one that cannot be pressed
         b.addListener(new ChangeListener() {
             @Override
             public void changed(ChangeEvent event, Actor actor) {
                 if (!b.isDisabled()) {
                     loansTab = loans;
+                    boysTab = boys;
                     updateDynamicComponents();
                 }
             }
@@ -398,6 +444,18 @@ public class CandidatesScreenTable extends VisTable {
         return l;
     }
 
+    /** POS-c: the id of the place {@code p} would play for {@code club} on {@code day} (null: no position) */
+    static String placeId(Player p, Club club, java.time.LocalDate day) {
+        com.rndmodgames.futtoboru.engine.positions.Place place = com.rndmodgames.futtoboru.engine.positions.Places.of(p,
+                com.rndmodgames.futtoboru.engine.country.CountryContext.of(club), day);
+        return place != null ? place.id() : null;
+    }
+
+    /** POS-c: the game day the lists read places on (null: none) */
+    private static java.time.LocalDate placeDay(SaveGame save) {
+        return save != null && save.getGameDate() != null ? save.getGameDate().toLocalDate() : null;
+    }
+
     /** QOL2-U8: a click on a (non-button) cell of a row opens that man in the panel */
     private void clickToOpen(Actor cell, Player p) {
         cell.setTouchable(com.badlogic.gdx.scenes.scene2d.Touchable.enabled);
@@ -420,6 +478,9 @@ public class CandidatesScreenTable extends VisTable {
 
     /** @return the men in the order shown; the rows (one line each) are in {@link #rows} */
     private List<Row> buildRows(SaveGame save, List<Candidate> men, LocalDateTime today) {
+        // POS-c: each man's place as this club would play him today (its country's set)
+        String country = com.rndmodgames.futtoboru.engine.country.CountryContext.of(currentClub);
+        java.time.LocalDate day = today != null ? today.toLocalDate() : null;
         rows.clear();
         rows.setName("cand-rows");
         verdictRows = new ArrayList<>();
@@ -450,7 +511,8 @@ public class CandidatesScreenTable extends VisTable {
             items.add(new CandidateListData.Item<>(r, who.getName() + " " + who.getLastname(),
                     who.getBirthDate() != null ? CandidatePools.age(who, today) : 0, r.c().getPlayer().getPosition(),
                     r.v().trainer().level(), r.v().score(), r.v().committee().wage().ordinal(),
-                    r.v().tipped(), r.c().getPlaysFor(), 0, r.favoured()));
+                    r.v().tipped(), r.c().getPlaysFor(), 0, r.favoured(),
+                    placeId(r.c().getPlayer(), currentClub, day))); // POS-c
         }
         for (CandidateListData.Item<Row> i : CandidateListData.apply(items, controls.column(),
                 controls.descending(), controls.filter())) {
@@ -481,10 +543,10 @@ public class CandidatesScreenTable extends VisTable {
             VisLabel age = oneLine(person.getBirthDate() != null ? String.valueOf(CandidatePools.age(person, today)) : "-");
             clickToOpen(age, p);
             put(age, 2);
-            VisLabel pos = oneLine(p.getPosition() != null ? text(com.rndmodgames.futtoboru.tables.squad.TeamSheetEditor
-                    .abbreviationKey(p.getPosition())) : "-");
-            com.rndmodgames.futtoboru.ui.UiTooltips.tipText(pos, p.getPosition() != null
-                    ? text(p.getPosition().labelKey()) : text("position_unknown"));
+            VisLabel pos = oneLine(p.getPosition() != null // POS-c: the place he would play for us today
+                    ? com.rndmodgames.futtoboru.engine.positions.PlaceWords.abbreviation(p, country, day) : "-");
+            com.rndmodgames.futtoboru.ui.UiTooltips.tipText(pos,
+                    com.rndmodgames.futtoboru.engine.positions.PlaceWords.name(p, country, day));
             clickToOpen(pos, p);
             put(pos, 3);
             // PT-C04: the trainer's word and its stars (D46: as sure as his own view)
@@ -620,6 +682,8 @@ public class CandidatesScreenTable extends VisTable {
             said.setWrap(true);
             t.add(said).left().width(inner).minWidth(WrapLabel.narrowest()).row();
         }
+        RG10bTalkHint.add(t, save, currentClub, p, game.random(), inner);
+        FollowedLine.add(t, c, currentClub, inner); // RG-17
         // the committee
         t.add(panelHead("candidates_col_committee")).left().padTop(UiTheme.space("sm")).row();
         VisLabel committee = new WrapLabel(CandidateSourcesText.committeeLine(v.committee())
@@ -687,7 +751,7 @@ public class CandidatesScreenTable extends VisTable {
         ContractBand band = ContractManager.bandOf(save, currentClub, season);
         int bandMax = band != null && band.getSeasonWageMax() != null ? ContractBand.shillings(band.getSeasonWageMax())
                 : 0;
-        PoolRegion own = CandidatePools.regionOf(currentClub);
+        PoolRegion own = CandidatePools.regionOf(save, currentClub);
         List<Row> out = new ArrayList<>();
         for (Candidate c : men) {
             Player p = c.getPlayer();
@@ -704,7 +768,8 @@ public class CandidatesScreenTable extends VisTable {
             ShortlistEntry entry = Shortlists.entry(save, currentClub.getId(), p.getId());
             boolean tipped = entry != null && entry.getSuggestedBy() != null;
             out.add(new Row(c, report, new CandidateOpinions.Verdict(trainer, favour, tipped,
-                    CandidateOpinions.score(trainer, favour, tipped), false), entry,
+                    CandidateOpinions.score(trainer, favour, tipped,
+                            CandidateOpinions.talk(save, currentClub, p, c, game.random())), false), entry,
                     CandidateOpinions.judges(report, keeper), false));
         }
         double[] scores = new double[out.size()];

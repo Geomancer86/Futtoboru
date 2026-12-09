@@ -119,7 +119,7 @@ public final class TestMatches {
         }
         // C2-08: the pyramid's testMatches link gives the pairs (its eraKey read from the era when the era has it)
         PyramidSeason.Mechanism m = mechanism(TEST_MATCHES, day.getYear() - 1);
-        return PyramidSeason.size(m, eraInt(profile.at(day, null, Leagues.FOOTBALL_LEAGUE), m, PAIRS), DEFAULT_PAIRS);
+        return PyramidSeason.size(m, eraInt(profile.at(day, null, Leagues.legacyTop()), m, PAIRS), DEFAULT_PAIRS);
     }
 
     /** C2-08: England's level 1/2 link kinds, as the era's {@code league.promotion} names them. */
@@ -138,7 +138,7 @@ public final class TestMatches {
 
     /** The level 1/2 link of {@code kind} for the season starting in {@code year} (data), or null. */
     static PyramidSeason.Link link(String kind, int year) {
-        return PyramidSeason.moveLink(Leagues.ENGLAND_FL, UPPER, LOWER, year, kind);
+        return PyramidSeason.moveLink(Leagues.legacyPyramid(), UPPER, LOWER, year, kind);
     }
 
     /** The first mechanism of {@code kind} on that link, or null. */
@@ -171,12 +171,12 @@ public final class TestMatches {
         }
         // C2-08: the pyramid's auto link gives the places (its eraKey read from the era when the era has it)
         PyramidSeason.Mechanism m = mechanism(AUTO, year);
-        return PyramidSeason.size(m, eraInt(profile.at(played, null, Leagues.FOOTBALL_LEAGUE), m, AUTOMATIC_PLACES),
+        return PyramidSeason.size(m, eraInt(profile.at(played, null, Leagues.legacyTop()), m, AUTOMATIC_PLACES),
                 DEFAULT_AUTOMATIC_PLACES);
     }
 
     private static EraRules.Promotion promotionOf(EraProfile profile, LocalDate day) {
-        return EraRules.promotion(profile.at(day, null, Leagues.FOOTBALL_LEAGUE));
+        return EraRules.promotion(profile.at(day, null, Leagues.legacyTop()));
     }
 
     private SaveGame save() {
@@ -191,7 +191,7 @@ public final class TestMatches {
      */
     public int pairsAfter(int year) {
         SaveGame game = save();
-        League fl = Leagues.topOf(game, Leagues.ENGLAND_FL);
+        League fl = Leagues.topOf(game, Leagues.legacyPyramid());
         League second = SecondDivision.of(game);
         if (fl == null || second == null || second.isLapsed()) {
             return 0;
@@ -219,7 +219,7 @@ public final class TestMatches {
      */
     public int automaticAfter(int year) {
         SaveGame game = save();
-        League fl = Leagues.topOf(game, Leagues.ENGLAND_FL);
+        League fl = Leagues.topOf(game, Leagues.legacyPyramid());
         League second = SecondDivision.of(game);
         if (fl == null || second == null || second.isLapsed()) {
             return 0;
@@ -247,7 +247,7 @@ public final class TestMatches {
      * that opens on {@code nextOpening} (its bottom clubs then do not seek re-election); 0 for any other league.
      */
     public int placesFor(League league, LocalDate nextOpening) {
-        if (league == null || nextOpening == null || !Leagues.isTopOf(save(), league, Leagues.ENGLAND_FL)) {
+        if (league == null || nextOpening == null || !Leagues.isTopOf(save(), league, Leagues.legacyPyramid())) {
             return 0;
         }
         return movesAfter(nextOpening.getYear() - 1);
@@ -262,7 +262,7 @@ public final class TestMatches {
         if (league == null || game == null) {
             return false;
         }
-        League fl = Leagues.topOf(game, Leagues.ENGLAND_FL);
+        League fl = Leagues.topOf(game, Leagues.legacyPyramid());
         League second = SecondDivision.of(game);
         if (league != fl && league != second) {
             return false;
@@ -282,7 +282,7 @@ public final class TestMatches {
 
     /** @return the series after the season starting in {@code year}, or null */
     public TestMatchSeries seriesOf(int year) {
-        League fl = Leagues.topOf(save(), Leagues.ENGLAND_FL);
+        League fl = Leagues.topOf(save(), Leagues.legacyPyramid());
         CompetitionEdition e = edition(fl, year);
         return e != null ? e.getTestMatches() : null;
     }
@@ -298,7 +298,7 @@ public final class TestMatches {
         if (game == null || now == null) {
             return;
         }
-        League fl = Leagues.topOf(game, Leagues.ENGLAND_FL);
+        League fl = Leagues.topOf(game, Leagues.legacyPyramid());
         League second = SecondDivision.of(game);
         int year = finishedYear(fl, second);
         if (year < 0) {
@@ -560,8 +560,18 @@ public final class TestMatches {
                     LanguageModLoader.format(promoted ? "promotion_automatic_own_up_title"
                             : "promotion_automatic_own_down_title", own.getName(), season(series)),
                     LanguageModLoader.format(promoted ? "promotion_automatic_own_up_text"
-                            : "promotion_automatic_own_down_text", own.getName(), fl.getName(), second.getName())));
+                            : "promotion_automatic_own_down_text", own.getName(), fl.getName(), second.getName())
+                            + "\n\n" + whyOwn(series, mine, promoted, fl, second)));
         }
+    }
+
+    /** FIX-SQUADTARGET: the why line of the player's own move: the rule (the bottom n down / the top n up) and the place. */
+    private static String whyOwn(TestMatchSeries series, TestMatchTie mine, boolean promoted, League fl, League second) {
+        int n = series.getTies().size();
+        int size = Math.max(1, (promoted ? second : fl).getLeagueClubs().size());
+        int place = Math.max(1, promoted ? mine.getSecondPlace() : mine.getFirstPlace());
+        String rule = (promoted ? "move_why_up" : "move_why_down") + (n == 1 ? "_one" : "");
+        return MoveWhy.line(rule, n == 1 ? 0 : n, place, size);
     }
 
     /** A pending meeting of either division due on or before the last tie's day moves to the day after it. */

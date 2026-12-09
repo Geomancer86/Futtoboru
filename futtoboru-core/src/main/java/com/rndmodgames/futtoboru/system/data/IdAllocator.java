@@ -12,6 +12,8 @@ import java.io.Serializable;
  *   <li>Every object made during play (generated people, the manager, matches, editions, messages, jobs...) gets
  *       its id from the game's allocator, which lives in the {@code SaveGame}, starts at {@link #GAME_START} and is
  *       saved with the game, so an id is never handed out twice.</li>
+ *   <li>Inbox letters get theirs from a second allocator of the {@code SaveGame}, from {@link #LETTER_START}
+ *       (POL-03), so the letters written never move another object's id.</li>
  * </ul>
  */
 public class IdAllocator implements Serializable {
@@ -52,6 +54,15 @@ public class IdAllocator implements Serializable {
 
     /** First runtime id of an object created during play; every data id is below it. */
     public static final long GAME_START = 1_000_000L;
+
+    /**
+     * POL-03: first id of an inbox letter ({@code Message}, the press items and digests too). Letters draw from their
+     * own allocator ({@code SaveGame.getLetterIdAllocator}) so writing one more or one fewer letter never shifts a
+     * match's, a man's or any other game id (it did: an early news letter moved every later match id and reseeded
+     * the goldens). The game allocator would need a million million objects to reach this band, so a letter id and
+     * a game id never meet; letters of an older save keep their (game-band) ids.
+     */
+    public static final long LETTER_START = 1_000_000_000_000L;
 
     /** The next id to hand out (the only state, so it serializes as one number). */
     private long next = GAME_START;

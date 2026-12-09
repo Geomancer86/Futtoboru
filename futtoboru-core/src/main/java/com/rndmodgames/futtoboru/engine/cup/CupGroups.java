@@ -121,26 +121,44 @@ public final class CupGroups {
      * home and away swapped).
      */
     public static List<long[]> fixtures(CupSection section) {
+        List<long[]> out = new ArrayList<>();
+        for (List<long[]> day : matchdays(section)) {
+            out.addAll(day);
+        }
+        return out;
+    }
+
+    /**
+     * SLC-65: a section's matches grouped by matchday, in playing order (the first leg's days, then the second leg's
+     * with home and away swapped); a club with a rest day is simply absent from that day.
+     */
+    public static List<List<long[]>> matchdays(CupSection section) {
         List<Long> clubs = new ArrayList<>(section.getClubIds());
         if (clubs.size() % 2 == 1) {
             clubs.add(null); // a rest day
         }
         int m = clubs.size();
-        List<long[]> first = new ArrayList<>();
+        List<List<long[]>> first = new ArrayList<>();
         for (int day = 0; day < m - 1; day++) {
+            List<long[]> today = new ArrayList<>();
             for (int i = 0; i < m / 2; i++) {
                 Long x = clubs.get(i);
                 Long y = clubs.get(m - 1 - i);
                 if (x != null && y != null) {
-                    first.add(day % 2 == 0 ? new long[] { x, y } : new long[] { y, x });
+                    today.add(day % 2 == 0 ? new long[] { x, y } : new long[] { y, x });
                 }
             }
+            first.add(today);
             clubs.add(1, clubs.remove(m - 1));
         }
-        List<long[]> out = new ArrayList<>(first);
+        List<List<long[]>> out = new ArrayList<>(first);
         if (section.getLegs() == 2) {
-            for (long[] f : first) {
-                out.add(new long[] { f[1], f[0] });
+            for (List<long[]> day : first) {
+                List<long[]> back = new ArrayList<>();
+                for (long[] f : day) {
+                    back.add(new long[] { f[1], f[0] });
+                }
+                out.add(back);
             }
         }
         return out;
@@ -229,14 +247,14 @@ public final class CupGroups {
     }
 
     /** The table rules of the stage: its own points and order, else the cup's {@code table} block, else 2-1-0, GA. */
-    static int[] pointsOf(Stage stage, TableRules cupTable) {
+    public static int[] pointsOf(Stage stage, TableRules cupTable) {
         if (stage.points() != null) {
             return stage.points();
         }
         return cupTable != null ? cupTable.points() : DEFAULT_POINTS;
     }
 
-    static List<TieBreaker> orderOf(Stage stage, TableRules cupTable) {
+    public static List<TieBreaker> orderOf(Stage stage, TableRules cupTable) {
         if (stage.order() != null && !stage.order().isEmpty()) {
             List<TieBreaker> out = new ArrayList<>();
             for (String w : stage.order()) {
@@ -358,6 +376,17 @@ public final class CupGroups {
                 TieResolver.Played last = played.remove(played.size() - 1);
                 played.add(new TieResolver.Played(last.matchId, aHome, ga + (aHome ? e[0] : e[1]),
                         gb + (aHome ? e[1] : e[0]), true));
+                d = TieResolver.resolve(rules, played, null, seasonYear, rng);
+            }
+            if (d.kind == TieResolver.Kind.SHOOTOUT) {
+                // ER66-09: a background tie has no sheets: even sides at the spot, on the tie's own stream
+                TieResolver.Played last = played.remove(played.size() - 1);
+                PenaltyShootout.Result r = PenaltyShootout.play(PenaltyShootout.even(), PenaltyShootout.even(),
+                        rng.fork(PenaltyShootout.STREAM + last.matchId));
+                int sa = aHome ? r.home() : r.away();
+                int sb = aHome ? r.away() : r.home();
+                played.add(new TieResolver.Played(last.matchId, last.aHome, last.goalsA, last.goalsB, last.extraTime,
+                        sa, sb));
                 d = TieResolver.resolve(rules, played, null, seasonYear, rng);
             }
             switch (d.kind) {

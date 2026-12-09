@@ -47,12 +47,10 @@ public final class Climate {
         return ContractCalendar.country();
     }
 
-    /** @return the club's country (data id), else the career's */
+    /** @return the club's country (data id: {@link com.rndmodgames.futtoboru.engine.country.CountryContext}), else the career's */
     public static String countryOf(Club club) {
-        if (club != null && club.getCountry() != null && club.getCountry().getDataId() != null) {
-            return club.getCountry().getDataId();
-        }
-        return careerCountry();
+        String own = com.rndmodgames.futtoboru.engine.country.CountryContext.of(club); // D80 DC-03a2: club, else its record
+        return own != null ? own : careerCountry();
     }
 
     /**

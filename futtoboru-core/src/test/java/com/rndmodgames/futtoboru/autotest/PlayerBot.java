@@ -69,6 +69,8 @@ public final class PlayerBot {
     /** Every choice the bot makes that a player could make differently. */
     public static final class Strategy {
         public String clubDataId = "preston-north-end";
+        /** DC-03c: further countries (data ids) ticked beside England */
+        public List<String> alsoCountries = List.of();
         /** chance a month that he moves a bench man into the side */
         public double tinkerChance = 0.3;
         /** RET-02g: chance the retained list follows the trainer (else the committee), as the bulk presses do */
@@ -215,7 +217,12 @@ public final class PlayerBot {
     /** LD-14: as {@link #newGame(long, Strategy)}, starting in the season of that data id ("1893-94") */
     public static PlayerBot newGame(long seed, Strategy strategy, String seasonDataId) {
         Futtoboru app = new Futtoboru(seed);
-        app.prepareNewGame();
+        if ("1888-89".equals(seasonDataId)) {
+            app.prepareNewGame();
+        } else {
+            // the database is built for one start season (pack.json startSeasons), as New Game's season step does
+            app.prepareNewGame(null, seasonDataId);
+        }
 
         Season season = DatabaseLoader.getInstance().getSeasonByDataId(seasonDataId);
         if (season == null) {
@@ -234,6 +241,9 @@ public final class PlayerBot {
         }
         List<Country> selected = new ArrayList<>();
         selected.add(england);
+        for (String id : strategy.alsoCountries) {
+            selected.add(DatabaseLoader.getInstance().getCountryByDataId(id));
+        }
         SaveGame game = new NewCareerBuilder(app).start(new NewCareerChoices().season(season).manager(owner)
                 .countries(selected).startingCountry(england).profession(secretary).club(start)
                 .deskPreset(strategy.deskPreset)
@@ -330,6 +340,13 @@ public final class PlayerBot {
                 openDraws();
                 continue;
             }
+            if (action == FuttoboruGameEngine.SUCCESSION_ACTION) {
+                // FIX-SUCCESSION-CHOICE: the bot, as the player, carries on as the committee's first man
+                presses++;
+                com.rndmodgames.futtoboru.engine.jobs.Succession.choose(game(), app.random(), 0,
+                        engine().getMessageManager());
+                continue;
+            }
             noteFitMen(fitBefore);
             presses++;
             if (action == FuttoboruGameEngine.MATCH_PREVIEW_ACTION) {
@@ -341,6 +358,10 @@ public final class PlayerBot {
             // LP-02: what a "Continue to next event" run started now would not run past
             stopBaseline = engine().attentionSnapshot();
             engine().continueGame();
+            // FIX-SAVE-RACE (D31): an autosave started by the day reads the game on the save worker; the player sees
+            // the save overlay (every press taken) until it is written, so the bot does nothing meanwhile either
+            com.rndmodgames.futtoboru.system.save.SaveJob.awaitIdle(
+                    com.rndmodgames.futtoboru.system.save.SaveJob.DAY_WAIT_MILLIS);
             if (!game().getGameDate().equals(before)) {
                 return fitBefore;
             }
@@ -361,7 +382,8 @@ public final class PlayerBot {
         }
         com.rndmodgames.futtoboru.engine.AutoAdvanceStop stop = engine().autoAdvanceStopReason(stopBaseline);
         stopBaseline = null;
-        if (stop != null) {
+        // POL-26b: the bot never picks a sheet by hand: the unpicked-sheet stop is not one of its stops
+        if (stop != null && stop.kind() != com.rndmodgames.futtoboru.engine.AutoAdvanceStop.Kind.SHEET_UNPICKED) {
             loop.add(new LoopProbe.Event(today(), LoopProbe.Kind.STOP,
                     stop.kind().name().toLowerCase(java.util.Locale.ROOT)));
         }
@@ -469,6 +491,8 @@ public final class PlayerBot {
                 }
             } else if (type.equals(com.rndmodgames.futtoboru.engine.fans.SupportersPetitions.MSG_PETITION)) {
                 answerPetition(g, m); // DEL-01a: hear them, promise, or stand firm
+            } else if (type.equals(com.rndmodgames.futtoboru.engine.finances.DarkGates.MSG_LETTER)) {
+                answerDarkGate(g, m); // POL-DARKGATE: keep the gate, hand it back, or pass-out checks
             } else if (type.equals(com.rndmodgames.futtoboru.engine.jobs.TrainerHiring.MSG_APPLICANTS)) {
                 engageTrainer(g); // TRN-01: engage one of the applicants
             } else if (type.startsWith("COMMITTEE_")) {
@@ -543,6 +567,24 @@ public final class PlayerBot {
                     engine().getMessageManager())) {
                 pulled("treatment");
             }
+        }
+    }
+
+    /** POL-DARKGATE, DarkGateLetterActions: the committee's choice, now and then a seeded other. */
+    void answerDarkGate(SaveGame g, Message m) {
+        Match match = com.rndmodgames.futtoboru.engine.finances.DarkGates.ofLetter(g, m);
+        Club home = match != null ? g.getClubById(match.getHomeClubId()) : null;
+        if (home == null || !match.getDarkGate().isOpen()) {
+            return;
+        }
+        var p = com.rndmodgames.futtoboru.engine.finances.DarkGates.advise(g, match, home);
+        RandomSource r = dice("darkgate:" + m.getId());
+        if (r.nextDouble() < strategy.leverChance) {
+            var all = com.rndmodgames.futtoboru.engine.finances.DarkGates.Policy.values();
+            p = all[r.nextInt(all.length)];
+        }
+        if (com.rndmodgames.futtoboru.engine.finances.DarkGates.choose(g, match, home, p, g.getGameDate(), false)) {
+            pulled("darkgate");
         }
     }
 

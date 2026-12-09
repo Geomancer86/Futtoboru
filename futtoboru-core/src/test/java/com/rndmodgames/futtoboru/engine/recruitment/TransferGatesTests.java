@@ -186,10 +186,26 @@ class TransferGatesTests extends BaseTest {
         TransferGates.Result shut = TransferGates.check(man(river, "argentina", 1940), river, roma, OCT_1966);
         assertFalse(shut.allowed());
         assertEquals("The Italian federation registers no new foreign players.", shut.why());
-        assertTrue(TransferGates.allowed(oriundo, river, roma, OCT_1966), "oriundi still Italian in 1966");
+        assertFalse(TransferGates.allowed(oriundo, river, roma, OCT_1966), "Q-ER66-4: local by registered nationality");
+        assertTrue(TransferGates.allowed(man(river, "italy", 1940), river, roma, OCT_1966), "an Italian-registered oriundo");
         // Italy's own men leave freely
         assertTrue(gate(TransferGates.check(man(roma, "italy", 1940), roma, river, OCT_1966), TransferGates.EXIT)
                 .passed());
+    }
+
+    @Test
+    void italyShutFor1967To1980ThenOneForeigner() {
+        Club river = club("River", "argentina");
+        Club roma = club("Roma", "italy");
+        Player argentine = man(river, "argentina", 1940);
+        assertFalse(TransferGates.eraAllowsForeigners("italy", LocalDate.of(1967, 3, 1)), "the era parameter");
+        assertTrue(TransferGates.eraAllowsForeigners("italy", LocalDate.of(1965, 3, 1)));
+        assertTrue(TransferGates.eraAllowsForeigners("england", LocalDate.of(1967, 3, 1)), "scoped by country");
+        assertFalse(TransferGates.allowed(argentine, river, roma, LocalDate.of(1967, 3, 1)), "Italy 1967 refuses a foreigner");
+        assertTrue(TransferGates.allowed(man(river, "italy", 1940), river, roma, LocalDate.of(1967, 3, 1)), "an oriundo registered Italian");
+        assertTrue(TransferGates.closedEntryLine(roma, LocalDate.of(1970, 3, 1)) != null);
+        assertTrue(TransferGates.allowed(argentine, river, roma, LocalDate.of(1981, 3, 1)), "reopened with a quota of one");
+        assertNull(TransferGates.closedEntryLine(roma, LocalDate.of(1981, 3, 1)));
     }
 
     @Test
@@ -203,7 +219,11 @@ class TransferGatesTests extends BaseTest {
         assertEquals("The Spanish federation registers no new foreign players.", r.why());
         Player oriundo = man(river, "argentina", 1940);
         oriundo.getPerson().setParentsOrigin("spain");
-        assertTrue(TransferGates.allowed(oriundo, river, madrid, OCT_1965));
+        assertFalse(TransferGates.allowed(oriundo, river, madrid, OCT_1965), "registered nationality decides (Q-ER66-4)");
+        assertTrue(TransferGates.allowed(man(river, "spain", 1940), river, madrid, OCT_1965));
+        assertNull(TransferGates.closedEntryLine(river, OCT_1965), "Argentina is open");
+        assertTrue(TransferGates.closedEntryLine(madrid, OCT_1965).contains("registers no new foreign players"));
+        assertNull(TransferGates.closedEntryLine(madrid, LocalDate.of(1974, 1, 1)), "Spain 1974 accepts");
         assertTrue(TransferGates.allowed(argentine, river, madrid, LocalDate.of(1973, 10, 1)), "reopened 1973");
     }
 

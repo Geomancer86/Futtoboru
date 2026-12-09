@@ -157,7 +157,7 @@ public final class Handover {
         String post = RoleTitles.shown(game, club);
         String current = titleOf(h.getRung());
         Message m = new Message();
-        m.setId(game.getIdAllocator().nextId());
+        m.setId(game.nextLetterId());
         m.setCategory(MessageCategory.JOB);
         m.setMessageType(MSG_LETTER);
         m.setPriority(MessagePriority.URGENT);

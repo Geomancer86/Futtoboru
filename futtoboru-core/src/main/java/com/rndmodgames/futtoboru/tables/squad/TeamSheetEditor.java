@@ -62,6 +62,9 @@ public class TeamSheetEditor extends VisTable {
         }
     }
 
+    /** POS-c: the name prefix of a slot's place label ({@code teamSheetSlotPlace0}), for the tests */
+    public static final String SLOT_PLACE = "teamSheetSlotPlace";
+
     private Club club;
     private TeamSheet sheet;
     private boolean editable;
@@ -85,6 +88,9 @@ public class TeamSheetEditor extends VisTable {
     boolean showsPenaltyTaker() {
         return com.rndmodgames.futtoboru.engine.simulation.PenaltyKicks.inForce(lawsDate, null);
     }
+
+    /** CONT-12: the line saying the next match's competition allows no substitute (tests). */
+    public static final String BENCH_RULE_NAME = "team-sheet-bench-rule";
 
     /** SUB-02: the match whose era read sizes the bench (the club's next match); null: the game day's read */
     private com.rndmodgames.futtoboru.data.Match benchMatch;
@@ -259,6 +265,17 @@ public class TeamSheetEditor extends VisTable {
         if (bench != null) {
             head.add(bench).left().colspan(2);
             head.row();
+        } else {
+            // CONT-12: the next match's competition allows no substitute by its own rules: say so where the bench is
+            String why = com.rndmodgames.futtoboru.engine.team.Bench.competitionWhy(benchMatch, game);
+            if (why != null && benchMatch != null) {
+                VisLabel line = new WrapLabel(why);
+                line.setName(BENCH_RULE_NAME);
+                line.setWrap(true);
+                line.setColor(UiTheme.color("text.secondary"));
+                head.add(line).left().growX().colspan(2);
+                head.row();
+            }
         }
         // XI-ROTATE: how the committee fills the eleven (the man he moves in afterwards stays); editable club only
         if (editable) {
@@ -375,10 +392,16 @@ public class TeamSheetEditor extends VisTable {
         places.add(UiTooltips.header("team_sheet_captain_mark", "tip_team_sheet_captain_mark")).left()
                 .width(UiTheme.size("col.short"));
         places.row();
+        // POS-c: the shape's places in the day's words for the club's country (CB, RB... in a modern era)
+        java.util.List<com.rndmodgames.futtoboru.engine.positions.Place> slotPlaces = slotPlaces(sheet.getShape(),
+                countryOfClub(), lawsDay());
         for (int s = 0; s < TeamShape.SLOTS; s++) {
             Position slot = sheet.position(s);
             Player p = sheet.getPlayerId(s) != null ? squad.get(sheet.getPlayerId(s)) : null;
-            places.add(new WrapLabel(LanguageModLoader.getValue(slot.labelKey()))).left();
+            VisLabel slotLabel = new WrapLabel(LanguageModLoader.getValue(slotPlaces.get(s).labelKey(lawsDay())));
+            slotLabel.setName(SLOT_PLACE + s);
+            places.add(slotLabel).left(); // TAC65-04
+
             if (editable) {
                 places.add(manBox(s, squad)).left().width(UiTheme.size("col.wide"));
             } else {
@@ -632,13 +655,27 @@ public class TeamSheetEditor extends VisTable {
         return mark;
     }
 
-    /** His own position, abbreviated with a tooltip; orange (and saying so) when it is not the place's. */
-    private static Actor ownPosition(Player p, Position slot) {
+    /** POS-c: the place of each slot of {@code shape} on {@code day} in {@code country} (the old words before). */
+    public static java.util.List<com.rndmodgames.futtoboru.engine.positions.Place> slotPlaces(TeamShape shape,
+            String country, java.time.LocalDate day) {
+        return com.rndmodgames.futtoboru.engine.positions.PlaceWords.slots(shape.slots(), country, day);
+    }
+
+    private String countryOfClub() {
+        return com.rndmodgames.futtoboru.engine.country.CountryContext.of(club);
+    }
+
+    /**
+     * His own place (POS-c: the day's, for the club's country), abbreviated with a tooltip; orange (and saying so)
+     * when it is not the slot's.
+     */
+    private Actor ownPosition(Player p, Position slot) {
         if (p == null || p.getPosition() == null) {
             return new WrapLabel("");
         }
-        VisLabel label = new WrapLabel(LanguageModLoader.getValue(abbreviationKey(p.getPosition())));
-        String own = LanguageModLoader.getValue(p.getPosition().labelKey());
+        java.time.LocalDate day = lawsDay();
+        VisLabel label = new WrapLabel(com.rndmodgames.futtoboru.engine.positions.PlaceWords.abbreviation(p, club, day));
+        String own = com.rndmodgames.futtoboru.engine.positions.PlaceWords.name(p, club, day);
         if (slot != null && TeamRatings.outOfPosition(p, slot)) {
             label.setColor(UiTheme.color("state.warning"));
             UiTooltips.tipText(label, LanguageModLoader.format("team_sheet_out_of_position", own));
@@ -782,6 +819,12 @@ public class TeamSheetEditor extends VisTable {
         return line;
     }
 
+    /** The day whose laws and words the sheet shows: the laws date given, else the game's date (null: none). */
+    private java.time.LocalDate lawsDay() {
+        return lawsDate != null ? lawsDate : game != null && game.getGameDate() != null
+                ? game.getGameDate().toLocalDate() : null;
+    }
+
     private VisSelectBox<TeamShape> shapeBox() {
         VisSelectBox<TeamShape> box = new VisSelectBox<TeamShape>() {
             @Override
@@ -790,8 +833,7 @@ public class TeamSheetEditor extends VisTable {
             }
         };
         // ERA-25: only the shapes the laws of the day allow (the W-M from 1926-27), and the sheet's own
-        java.time.LocalDate shapeDay = lawsDate != null ? lawsDate : game != null && game.getGameDate() != null
-                ? game.getGameDate().toLocalDate() : null;
+        java.time.LocalDate shapeDay = lawsDay();
         box.setItems(com.rndmodgames.futtoboru.engine.tactics.TacticEra.shapesOffered(
                 shapeDay != null ? com.rndmodgames.futtoboru.engine.tactics.TacticContext.seasonOf(shapeDay.atStartOfDay())
                         : 1888,
@@ -899,8 +941,13 @@ public class TeamSheetEditor extends VisTable {
 
     /** Playtest bug 7: "Tom Smith (CF) - good (4 stars)" for the place; "- Injured" last for a man who cannot play */
     static String slotChoiceLabel(Player p, Position place) {
+        return slotChoiceLabel(p, place, null);
+    }
+
+    /** POS-c: {@link #slotChoiceLabel(Player, Position)} with his place read for {@code club}'s country today. */
+    static String slotChoiceLabel(Player p, Position place, Club club) {
         String pos = p.getPosition() != null
-                ? " (" + LanguageModLoader.getValue(abbreviationKey(p.getPosition())) + ")" : "";
+                ? " (" + com.rndmodgames.futtoboru.engine.positions.PlaceWords.abbreviation(p, club) + ")" : "";
         if (!TeamSheets.isAvailable(p)) {
             return name(p) + pos + " - " + LanguageModLoader.getValue(TeamSheets.reasonOut(p).labelKey());
         }
@@ -931,7 +978,7 @@ public class TeamSheetEditor extends VisTable {
         items.add(none);
         Choice selected = none;
         for (Player p : men) {
-            Choice c = new Choice(p.getId(), slotChoiceLabel(p, place));
+            Choice c = new Choice(p.getId(), slotChoiceLabel(p, place, club));
             items.add(c);
             if (p.getId().equals(sheet.getPlayerId(slot))) {
                 selected = c;
