@@ -46,7 +46,8 @@ class ScotlandStartEnglandUnchangedTest extends BaseTest {
     // on 0ce16c068 before it): low spirits alone no longer raise a transfer or unrest request (a real cause, a cap of two
     // a month, no new signing or man just picked), so AI squads keep other men and the AI play moves; intended rule change
     // STAFF-HIRE-2 (8 Dec): every short list now holds a man within the committee band, so AI clubs engage staff sooner and AI play moves
-    static final String PLAYED_DIGEST = "bfc30a9e3c8cec81/129/129";
+    // batch 42 (8 Dec): POS-b signs AI squads for the club's own shape (1888 2-2-6/1-2-7 clubs), SUCC-05 family day step, SUCC-08 derby standing, SUCC-17 level-up letters; attribution check FIX-PINS42
+    static final String PLAYED_DIGEST = "ebe7feb92ef129c6/129/129";
     static final String FIXTURES_DIGEST = "a556eb7bf3c3a148/132";
 
     @AfterAll
