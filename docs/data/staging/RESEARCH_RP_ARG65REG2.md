@@ -24,3 +24,9 @@ None found. No es Wikipedia league page (Córdoba, Tucumán, Mendoza, Santa Fe, 
 
 ## Third read: RSSSF arg70/arg71/arg72 and arg-mendoza-nat
 RSSSF participant lists (no route labels) give exactly the same interior clubs as es Wikipedia in 1970 (6), 1971 (11), 1972 (8; includes Sportivo Desamparados and Bartolomé Mitre). Game's 1970-72 lists: only plazas fijas present; the Regional qualifiers (1970 Gimnasia Jujuy, San Martín SJ; 1971 seven; 1972 Desamparados, Bartolomé Mitre, Independiente Trelew, Gimnasia M) are absent from it.
+
+## Fold (RP-ARG65REG2, 2026-12-09)
+- `incoming/RP-ARG65REG2/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/leagues_1965_72_RP-ARG65REG2.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/nacional_interior_1967_72_RP-ARG65REG2.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

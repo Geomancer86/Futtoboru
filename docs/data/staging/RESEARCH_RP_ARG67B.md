@@ -21,3 +21,8 @@ Adds: 1970 Independiente over River on "goals for difference (43-42)"; 1971 rele
 Independiente 2-2 San Lorenzo decided on penalties 9-8.
 Not printed by en wiki (no confirmation): how the interior clubs and the Metropolitano places qualified for the Nacional in 1968-72.
 Tie-breaks: only goals-for/goal-difference notes (1969 semifinal 35-34, 1970 43-42); no general rule printed.
+
+## Fold (RP-ARG67B, 2026-12-08)
+- `incoming/RP-ARG67B/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/arg_formats_crossread_RP-ARG67B.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
