@@ -65,6 +65,21 @@ class TieBreakHeadToHeadTests {
     }
 
     @Test
+    void onlyTheSortedLeaguesGameDecides() {
+        // A and B meet in two competitions in one season: B wins the league game (id 7), A the other (id 8)
+        Club a = club(1, "A"), b = club(2, "B");
+        play(a, b, 0, 1).setCompetitionId(7L);
+        play(a, b, 3, 0).setCompetitionId(8L);
+        League l = league(a, b);
+        l.setRules(rules(TieBreaker.POINTS, TieBreaker.HEAD_TO_HEAD));
+        assertEquals(List.of("B", "A"), names(new LeagueStandingsManager(7L).calculateStandings(l)));
+        assertEquals(List.of("A", "B"), names(new LeagueStandingsManager(8L).calculateStandings(l)));
+        // no id given: the id most games carry; a second league game of id 7 makes it the league's
+        play(a, b, 1, 2).setCompetitionId(7L);
+        assertEquals(List.of("B", "A"), names(new LeagueStandingsManager().calculateStandings(l)));
+    }
+
+    @Test
     void withoutTheRuleTheOrderIsUnchanged() {
         Club a = club(1, "A"), b = club(2, "B");
         play(a, b, 0, 1);
@@ -101,7 +116,7 @@ class TieBreakHeadToHeadTests {
         return c;
     }
 
-    private static void play(Club home, Club away, int hg, int ag) {
+    private static Match play(Club home, Club away, int hg, int ag) {
         Match m = new Match();
         m.setMatchType(Match.LEAGUE_MATCH);
         m.setHomeClubId(home.getId());
@@ -111,6 +126,7 @@ class TieBreakHeadToHeadTests {
         m.setIsPlayed(true);
         home.getPlayedMatches().add(m);
         away.getPlayedMatches().add(m);
+        return m;
     }
 
     private static List<String> names(List<Club> table) {

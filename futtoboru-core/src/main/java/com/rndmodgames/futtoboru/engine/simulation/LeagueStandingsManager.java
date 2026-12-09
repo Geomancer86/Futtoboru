@@ -20,6 +20,18 @@ import com.rndmodgames.futtoboru.engine.era.TableRules;
  * @author Geomancer86
  */
 public class LeagueStandingsManager {
+
+    /** the id this league's matches carry ({@code Match.competitionId}); null: inferred from the games played */
+    private final Long competitionId;
+
+    public LeagueStandingsManager() {
+        this(null);
+    }
+
+    /** REV65-16: head-to-head reads only the games carrying {@code competitionId} (the league being sorted) */
+    public LeagueStandingsManager(Long competitionId) {
+        this.competitionId = competitionId;
+    }
     
     /**
      * Recalculate and sort league standings based on competition rules
@@ -83,7 +95,7 @@ public class LeagueStandingsManager {
     /** the order of {@code rules} applied step by step: each step splits the clubs still level into smaller groups */
     private List<Club> sortInGroups(League league, List<Club> clubs, CompetitionRules rules,
             java.util.Map<Long, TieBreaker> why) {
-        List<Match> games = leagueResults(clubs, league);
+        List<Match> games = leagueResults(clubs, league, competitionId);
         List<Club> out = new ArrayList<>();
         split(league, clubs, rules.getTieBreakingOrder(), 0, games, rules, out, why);
         return out;
@@ -160,7 +172,7 @@ public class LeagueStandingsManager {
     }
 
     /** the played league matches of this season among the {@code clubs}, each once */
-    private static List<Match> leagueResults(List<Club> clubs, League league) {
+    private static List<Match> leagueResults(List<Club> clubs, League league, Long competitionId) {
         java.util.Set<Long> ids = new java.util.HashSet<>();
         for (Club c : clubs) {
             if (c.getId() != null) {
@@ -181,6 +193,36 @@ public class LeagueStandingsManager {
                         && seen.add(m)) {
                     out.add(m);
                 }
+            }
+        }
+        return ofOneCompetition(out, competitionId, league);
+    }
+
+    /**
+     * Only the games of the league being sorted: those carrying its competition id (or none, a legacy save); with no
+     * id given, the id most of the games carry (the competition these clubs play in, not a cup or a sister league).
+     */
+    private static List<Match> ofOneCompetition(List<Match> games, Long id, League league) {
+        Long want = id;
+        if (want == null) {
+            java.util.Map<Long, Integer> count = new java.util.TreeMap<>();
+            for (Match m : games) {
+                if (m.getCompetitionId() != null) {
+                    count.merge(m.getCompetitionId(), 1, Integer::sum);
+                }
+            }
+            int best = 0;
+            for (java.util.Map.Entry<Long, Integer> e : count.entrySet()) {
+                if (e.getValue() > best) {
+                    best = e.getValue();
+                    want = e.getKey();
+                }
+            }
+        }
+        List<Match> out = new ArrayList<>();
+        for (Match m : games) {
+            if (m.getCompetitionId() == null || m.getCompetitionId().equals(want)) {
+                out.add(m);
             }
         }
         return out;

@@ -60,11 +60,16 @@ public final class LeagueTableData {
 
     /** The table of {@code league}; {@code own} (may be null) is the player's club, flagged in its row. */
     public static List<Row> rows(League league, Club own) {
+        return rows(league, own, null);
+    }
+
+    /** as {@link #rows(League, Club)}, head-to-head reading the games carrying {@code competitionId} (REV65-16) */
+    public static List<Row> rows(League league, Club own, Long competitionId) {
         List<Row> out = new ArrayList<>();
         if (league == null || league.getLeagueClubs() == null) {
             return out;
         }
-        LeagueStandingsManager manager = new LeagueStandingsManager();
+        LeagueStandingsManager manager = new LeagueStandingsManager(competitionId);
         List<Club> sorted = manager.calculateStandings(league);
         Map<Long, Integer> before = positionsBeforeLastMatchday(league, manager);
         int pos = 1;
