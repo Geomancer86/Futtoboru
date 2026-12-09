@@ -1,0 +1,13 @@
+{
+  "_comment": "ASM-13 (D89, D30): how each vision axis (rules/vision-quiz.json) is read from the pressure ledger's words (PressureLedger, monthly levels 0..1). Each part: a ledger word, a weight, and invert=true when a high level of the word is bad for the axis. Every weight is a placeholder for review. The 'competitive' axis has no results-abroad ledger yet (internationals, D88): it reads the closeness and the goals of the league. Words: indicator_why_<word>_good / _bad.",
+  "confidence": "placeholder",
+  "trendMonths": 12,
+  "trendStep": 0.04,
+  "axes": {
+    "fair":        [ { "word": "competitiveness", "weight": 3, "invert": true }, { "word": "solvency", "weight": 1, "invert": true } ],
+    "competitive": [ { "word": "competitiveness", "weight": 2, "invert": true }, { "word": "scoring", "weight": 1, "invert": false } ],
+    "earning":     [ { "word": "solvency", "weight": 3, "invert": true }, { "word": "wages", "weight": 2, "invert": true } ],
+    "fans":        [ { "word": "crowd-safety", "weight": 2, "invert": false }, { "word": "scoring", "weight": 1, "invert": false } ],
+    "lower":       [ { "word": "league-size", "weight": 2, "invert": true }, { "word": "solvency", "weight": 1, "invert": true } ]
+  }
+}
