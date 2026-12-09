@@ -13,11 +13,12 @@
       "Wembley Stadium"
     ],
     "standingSquad": [],
-    "confidence": "placeholder",
+    "confidence": "low",
     "sources": [
-      "docs/design/NATIONAL_SIDES.md"
+      "https://en.wikipedia.org/wiki/England_national_football_team",
+      "https://en.wikipedia.org/wiki/List_of_first_association_football_internationals_per_country:_1872–1940"
     ],
-    "notes": "NAT-01 (D30): placeholder. T1: squad chosen from the world, so no standing squad. NAT-24b (D31): `from` = the side exists from this day (its first official international, Wikipedia \"england national football team\", one read: placeholder until a second read); no post, manager or offer before it."
+    "notes": "NAT-01 (D30): placeholder. T1: squad chosen from the world, so no standing squad. RB3-NAT-FROM (D88/D30): `from` = first match played by the association's representative side (FIFA recognition not required), v Scotland, Hamilton Crescent, Partick. Both reads are Wikipedia: unverified until a non-Wikipedia read."
   },
   {
     "id": "side-scotland",
@@ -33,11 +34,12 @@
       "Hampden Park"
     ],
     "standingSquad": [],
-    "confidence": "placeholder",
+    "confidence": "low",
     "sources": [
-      "docs/design/NATIONAL_SIDES.md"
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team",
+      "https://en.wikipedia.org/wiki/List_of_first_association_football_internationals_per_country:_1872–1940"
     ],
-    "notes": "NAT-01 (D30): placeholder. T1. NAT-24b (D31): `from` = the side exists from this day (its first official international, Wikipedia \"scotland national football team\", one read: placeholder until a second read); no post, manager or offer before it."
+    "notes": "NAT-01 (D30): placeholder. T1. RB3-NAT-FROM (D88/D30): `from` = first match played by the association's representative side (FIFA recognition not required), v England, Hamilton Crescent, Partick. Both reads are Wikipedia: unverified until a non-Wikipedia read."
   },
   {
     "id": "side-wales",
@@ -54,11 +56,12 @@
       "Vetch Field"
     ],
     "standingSquad": [],
-    "confidence": "placeholder",
+    "confidence": "low",
     "sources": [
-      "docs/design/NATIONAL_SIDES.md"
+      "https://en.wikipedia.org/wiki/Wales_national_football_team",
+      "https://en.wikipedia.org/wiki/List_of_first_association_football_internationals_per_country:_1872–1940"
     ],
-    "notes": "NAT-01 (D30): placeholder. T1 Home nation; grounds to verify. NAT-24b (D31): `from` = the side exists from this day (its first official international, Wikipedia \"wales national football team\", one read: placeholder until a second read); no post, manager or offer before it."
+    "notes": "NAT-01 (D30): placeholder. T1 Home nation; grounds to verify. RB3-NAT-FROM (D88/D30): `from` = first match played by the association's representative side (FIFA recognition not required), v Scotland, Hamilton Crescent, Partick (Glasgow). Both reads are Wikipedia: unverified until a non-Wikipedia read."
   },
   {
     "id": "side-ireland",
@@ -74,16 +77,17 @@
       "Windsor Park"
     ],
     "standingSquad": [],
-    "confidence": "placeholder",
+    "confidence": "medium",
     "sources": [
-      "docs/design/NATIONAL_SIDES.md"
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team",
+      "https://rsssf.org/tablese/eng-intres1872.html"
     ],
-    "notes": "NAT-01 (D30): placeholder. T1 Home nation (Northern Ireland from 1921). NAT-24b (D31): `from` = the side exists from this day (its first official international, Wikipedia \"ireland national football team\", one read: placeholder until a second read); no post, manager or offer before it."
+    "notes": "NAT-01 (D30): placeholder. T1 Home nation (Northern Ireland from 1921). RB3-NAT-FROM (D88/D30): `from` = first match played by the association's representative side (FIFA recognition not required), v England, Bloomfield, Belfast."
   },
   {
     "id": "side-argentina",
     "country": "argentina",
-    "from": "1901-05-16",
+    "from": "1902-07-20",
     "tier": 1,
     "strength": 0.75,
     "colours": [
@@ -94,16 +98,17 @@
       "Estadio Monumental"
     ],
     "standingSquad": [],
-    "confidence": "placeholder",
+    "confidence": "medium",
     "sources": [
-      "docs/design/NATIONAL_SIDES.md"
+      "https://en.wikipedia.org/wiki/List_of_first_association_football_internationals_per_country:_1872–1940",
+      "https://rsssf.org/tablesa/argurures.html"
     ],
-    "notes": "NAT-01 (D30): placeholder. T1. NAT-24b (D31): `from` = the side exists from this day (its first official international, Wikipedia \"argentina national football team\", one read: placeholder until a second read); no post, manager or offer before it."
+    "notes": "NAT-01 (D30): placeholder. T1. RB3-NAT-FROM (D88/D30): `from` = first match played by the association's representative side (FIFA recognition not required), v Uruguay, Albion ground (Paso del Molino), Montevideo. 1901-05-16 Montevideo (unofficial friendly; unverified by a fetched page)"
   },
   {
     "id": "side-uruguay",
     "country": "uruguay",
-    "from": "1901-05-16",
+    "from": "1902-07-20",
     "tier": 3,
     "strength": 0.7,
     "colours": [
@@ -114,11 +119,12 @@
       "Estadio Centenario"
     ],
     "standingSquad": [],
-    "confidence": "placeholder",
+    "confidence": "medium",
     "sources": [
-      "docs/design/NATIONAL_SIDES.md"
+      "https://en.wikipedia.org/wiki/Uruguay_national_football_team",
+      "https://rsssf.org/tablesa/argurures.html"
     ],
-    "notes": "NAT-01 (D30): placeholder. T3: sourced finalists' 22 for 1966. NAT-24b (D31): `from` = the side exists from this day (its first official international, Wikipedia \"uruguay national football team\", one read: placeholder until a second read); no post, manager or offer before it."
+    "notes": "NAT-01 (D30): placeholder. T3: sourced finalists' 22 for 1966. RB3-NAT-FROM (D88/D30): `from` = first match played by the association's representative side (FIFA recognition not required), v Argentina, Albion ground (Paso del Molino), Montevideo."
   },
   {
     "id": "side-west-germany",
@@ -132,11 +138,12 @@
     ],
     "homeGrounds": [],
     "standingSquad": [],
-    "confidence": "placeholder",
+    "confidence": "medium",
     "sources": [
-      "docs/design/NATIONAL_SIDES.md"
+      "https://en.wikipedia.org/wiki/Germany_national_football_team",
+      "https://rsssf.org/tablesd/duizwires.html"
     ],
-    "notes": "H-14a (D30): placeholder strength for the 1966 World Cup background tournament; no squad yet (H-14b generates squads, marked generated). NAT-24b (D31): `from` = the side exists from this day (its first official international, Wikipedia \"west germany national football team\", one read: placeholder until a second read); no post, manager or offer before it."
+    "notes": "H-14a (D30): placeholder strength for the 1966 World Cup background tournament; no squad yet (H-14b generates squads, marked generated). RB3-NAT-FROM (D88/D30): `from` = first match played by the association's representative side (FIFA recognition not required), v Switzerland, Stadion Landhof, Basel. 1950-11-22 Stuttgart v Switzerland is the first post-war match (RSSSF)."
   },
   {
     "id": "side-portugal",
@@ -150,16 +157,17 @@
     ],
     "homeGrounds": [],
     "standingSquad": [],
-    "confidence": "placeholder",
+    "confidence": "low",
     "sources": [
-      "docs/design/NATIONAL_SIDES.md"
+      "https://en.wikipedia.org/wiki/Portugal_national_football_team",
+      "https://en.wikipedia.org/wiki/List_of_first_association_football_internationals_per_country:_1872–1940"
     ],
-    "notes": "H-14a (D30): placeholder strength for the 1966 World Cup background tournament; no squad yet (H-14b generates squads, marked generated). NAT-24b (D31): `from` = the side exists from this day (its first official international, Wikipedia \"portugal national football team\", one read: placeholder until a second read); no post, manager or offer before it."
+    "notes": "H-14a (D30): placeholder strength for the 1966 World Cup background tournament; no squad yet (H-14b generates squads, marked generated). RB3-NAT-FROM (D88/D30): `from` = first match played by the association's representative side (FIFA recognition not required), v Spain, Campo de O'Donnell, Madrid. Both reads are Wikipedia: unverified until a non-Wikipedia read."
   },
   {
     "id": "side-soviet-union",
     "country": "soviet-union",
-    "from": "1952-07-15",
+    "from": "1924-11-16",
     "tier": 3,
     "strength": 0.72,
     "colours": [
@@ -168,11 +176,12 @@
     ],
     "homeGrounds": [],
     "standingSquad": [],
-    "confidence": "placeholder",
+    "confidence": "low",
     "sources": [
-      "docs/design/NATIONAL_SIDES.md"
+      "https://en.wikipedia.org/wiki/Russia_national_football_team",
+      "https://en.wikipedia.org/wiki/List_of_first_association_football_internationals_per_country:_1872–1940"
     ],
-    "notes": "H-14a (D30): placeholder strength for the 1966 World Cup background tournament; no squad yet (H-14b generates squads, marked generated). NAT-24b (D31): `from` = the side exists from this day (its first official international, Wikipedia \"soviet union national football team\", one read: placeholder until a second read); no post, manager or offer before it."
+    "notes": "H-14a (D30): placeholder strength for the 1966 World Cup background tournament; no squad yet (H-14b generates squads, marked generated). RB3-NAT-FROM (D88/D30): `from` = first match played by the association's representative side (FIFA recognition not required), v Turkey, Moscow. RSSSF's 1952 file numbers the 1952-07-15 Kotka match v Bulgaria #11, so earlier matches exist; 1952-07-15 is the first FIFA-era match. Both reads are Wikipedia: unverified until a non-Wikipedia read."
   },
   {
     "id": "side-hungary",
@@ -186,11 +195,12 @@
     ],
     "homeGrounds": [],
     "standingSquad": [],
-    "confidence": "placeholder",
+    "confidence": "medium",
     "sources": [
-      "docs/design/NATIONAL_SIDES.md"
+      "https://rsssf.org/tableso/oost-intres.html",
+      "https://en.wikipedia.org/wiki/List_of_first_association_football_internationals_per_country:_1872–1940"
     ],
-    "notes": "H-14a (D30): placeholder strength for the 1966 World Cup background tournament; no squad yet (H-14b generates squads, marked generated). NAT-24b (D31): `from` = the side exists from this day (its first official international, Wikipedia \"hungary national football team\", one read: placeholder until a second read); no post, manager or offer before it."
+    "notes": "H-14a (D30): placeholder strength for the 1966 World Cup background tournament; no squad yet (H-14b generates squads, marked generated). RB3-NAT-FROM (D88/D30): `from` = first match played by the association's representative side (FIFA recognition not required), v Austria, Wiener A.C. Platz, Vienna."
   },
   {
     "id": "side-italy",
@@ -204,11 +214,12 @@
     ],
     "homeGrounds": [],
     "standingSquad": [],
-    "confidence": "placeholder",
+    "confidence": "low",
     "sources": [
-      "docs/design/NATIONAL_SIDES.md"
+      "https://en.wikipedia.org/wiki/Italy_national_football_team",
+      "https://en.wikipedia.org/wiki/List_of_first_association_football_internationals_per_country:_1872–1940"
     ],
-    "notes": "H-14a (D30): placeholder strength for the 1966 World Cup background tournament; no squad yet (H-14b generates squads, marked generated). NAT-24b (D31): `from` = the side exists from this day (its first official international, Wikipedia \"italy national football team\", one read: placeholder until a second read); no post, manager or offer before it."
+    "notes": "H-14a (D30): placeholder strength for the 1966 World Cup background tournament; no squad yet (H-14b generates squads, marked generated). RB3-NAT-FROM (D88/D30): `from` = first match played by the association's representative side (FIFA recognition not required), v France, Arena Civica, Milan. Both reads are Wikipedia: unverified until a non-Wikipedia read."
   },
   {
     "id": "side-spain",
@@ -222,16 +233,17 @@
     ],
     "homeGrounds": [],
     "standingSquad": [],
-    "confidence": "placeholder",
+    "confidence": "low",
     "sources": [
-      "docs/design/NATIONAL_SIDES.md"
+      "https://en.wikipedia.org/wiki/Spain_national_football_team",
+      "https://en.wikipedia.org/wiki/List_of_first_association_football_internationals_per_country:_1872–1940"
     ],
-    "notes": "H-14a (D30): placeholder strength for the 1966 World Cup background tournament; no squad yet (H-14b generates squads, marked generated). NAT-24b (D31): `from` = the side exists from this day (its first official international, Wikipedia \"spain national football team\", one read: placeholder until a second read); no post, manager or offer before it."
+    "notes": "H-14a (D30): placeholder strength for the 1966 World Cup background tournament; no squad yet (H-14b generates squads, marked generated). RB3-NAT-FROM (D88/D30): `from` = first match played by the association's representative side (FIFA recognition not required), v Denmark, Forest / Brussels (La Butte), Belgium. Both reads are Wikipedia: unverified until a non-Wikipedia read."
   },
   {
     "id": "side-brazil",
     "country": "brazil",
-    "from": "1914-07-21",
+    "from": "1914-09-20",
     "tier": 3,
     "strength": 0.78,
     "colours": [
@@ -240,16 +252,17 @@
     ],
     "homeGrounds": [],
     "standingSquad": [],
-    "confidence": "placeholder",
+    "confidence": "medium",
     "sources": [
-      "docs/design/NATIONAL_SIDES.md"
+      "https://rsssf.org/tablesb/braz-intres191422.html",
+      "https://en.wikipedia.org/wiki/List_of_first_association_football_internationals_per_country:_1872–1940"
     ],
-    "notes": "H-14a (D30): placeholder strength for the 1966 World Cup background tournament; no squad yet (H-14b generates squads, marked generated). NAT-24b (D31): `from` = the side exists from this day (its first official international, Wikipedia \"brazil national football team\", one read: placeholder until a second read); no post, manager or offer before it."
+    "notes": "H-14a (D30): placeholder strength for the 1966 World Cup background tournament; no squad yet (H-14b generates squads, marked generated). RB3-NAT-FROM (D88/D30): `from` = first match played by the association's representative side (FIFA recognition not required), v Argentina, Gimnasia y Esgrima, Buenos Aires. 1914-07-21 Rio de Janeiro v Exeter City (unofficial per RSSSF)"
   },
   {
     "id": "side-mexico",
     "country": "mexico",
-    "from": "1923-10-12",
+    "from": "1923-12-09",
     "tier": 3,
     "strength": 0.45,
     "colours": [
@@ -258,11 +271,12 @@
     ],
     "homeGrounds": [],
     "standingSquad": [],
-    "confidence": "placeholder",
+    "confidence": "medium",
     "sources": [
-      "docs/design/NATIONAL_SIDES.md"
+      "https://rsssf.org/tablesm/mex-intres2039.html",
+      "https://en.wikipedia.org/wiki/Mexico_national_football_team"
     ],
-    "notes": "H-14a (D30): placeholder strength for the 1966 World Cup background tournament; no squad yet (H-14b generates squads, marked generated). NAT-24b (D31): `from` = the side exists from this day (its first official international, Wikipedia \"mexico national football team\", one read: placeholder until a second read); no post, manager or offer before it."
+    "notes": "H-14a (D30): placeholder strength for the 1966 World Cup background tournament; no squad yet (H-14b generates squads, marked generated). RB3-NAT-FROM (D88/D30): `from` = first match played by the association's representative side (FIFA recognition not required), v Guatemala, Parque Espana, Mexico City. played, but RSSSF flags it not recognised as an A-match by FIFA; earlier 1923-01-01 v Guatemala (Guatemala City) printed once (Wikipedia first-internationals list); would move `from` if a second source confirms."
   },
   {
     "id": "side-france",
@@ -276,11 +290,12 @@
     ],
     "homeGrounds": [],
     "standingSquad": [],
-    "confidence": "placeholder",
+    "confidence": "low",
     "sources": [
-      "docs/design/NATIONAL_SIDES.md"
+      "https://en.wikipedia.org/wiki/France_national_football_team",
+      "https://en.wikipedia.org/wiki/List_of_first_association_football_internationals_per_country:_1872–1940"
     ],
-    "notes": "H-14a (D30): placeholder strength for the 1966 World Cup background tournament; no squad yet (H-14b generates squads, marked generated). NAT-24b (D31): `from` = the side exists from this day (its first official international, Wikipedia \"france national football team\", one read: placeholder until a second read); no post, manager or offer before it."
+    "notes": "H-14a (D30): placeholder strength for the 1966 World Cup background tournament; no squad yet (H-14b generates squads, marked generated). RB3-NAT-FROM (D88/D30): `from` = first match played by the association's representative side (FIFA recognition not required), v Belgium, Stade du Vivier d'Oie, Uccle (Brussels). Both reads are Wikipedia: unverified until a non-Wikipedia read."
   },
   {
     "id": "side-chile",
@@ -294,11 +309,12 @@
     ],
     "homeGrounds": [],
     "standingSquad": [],
-    "confidence": "placeholder",
+    "confidence": "low",
     "sources": [
-      "docs/design/NATIONAL_SIDES.md"
+      "https://en.wikipedia.org/wiki/Chile_national_football_team",
+      "https://en.wikipedia.org/wiki/List_of_first_association_football_internationals_per_country:_1872–1940"
     ],
-    "notes": "H-14a (D30): placeholder strength for the 1966 World Cup background tournament; no squad yet (H-14b generates squads, marked generated). NAT-24b (D31): `from` = the side exists from this day (its first official international, Wikipedia \"chile national football team\", one read: placeholder until a second read); no post, manager or offer before it."
+    "notes": "H-14a (D30): placeholder strength for the 1966 World Cup background tournament; no squad yet (H-14b generates squads, marked generated). RB3-NAT-FROM (D88/D30): `from` = first match played by the association's representative side (FIFA recognition not required), v Argentina, Belgrano (Gimnasia ground), Buenos Aires. Both reads are Wikipedia: unverified until a non-Wikipedia read."
   },
   {
     "id": "side-switzerland",
@@ -312,16 +328,17 @@
     ],
     "homeGrounds": [],
     "standingSquad": [],
-    "confidence": "placeholder",
+    "confidence": "low",
     "sources": [
-      "docs/design/NATIONAL_SIDES.md"
+      "https://en.wikipedia.org/wiki/Switzerland_national_football_team",
+      "https://en.wikipedia.org/wiki/List_of_first_association_football_internationals_per_country:_1872–1940"
     ],
-    "notes": "H-14a (D30): placeholder strength for the 1966 World Cup background tournament; no squad yet (H-14b generates squads, marked generated). NAT-24b (D31): `from` = the side exists from this day (its first official international, Wikipedia \"switzerland national football team\", one read: placeholder until a second read); no post, manager or offer before it."
+    "notes": "H-14a (D30): placeholder strength for the 1966 World Cup background tournament; no squad yet (H-14b generates squads, marked generated). RB3-NAT-FROM (D88/D30): `from` = first match played by the association's representative side (FIFA recognition not required), v France, Parc des Princes, Paris. Both reads are Wikipedia: unverified until a non-Wikipedia read."
   },
   {
     "id": "side-north-korea",
     "country": "north-korea",
-    "from": "1948-09-09",
+    "from": "1956-10-07",
     "tier": 3,
     "strength": 0.4,
     "colours": [
@@ -330,11 +347,12 @@
     ],
     "homeGrounds": [],
     "standingSquad": [],
-    "confidence": "placeholder",
+    "confidence": "medium",
     "sources": [
-      "docs/design/NATIONAL_SIDES.md"
+      "https://rsssf.org/tablesn/nkor-intres.html",
+      "https://en.wikipedia.org/wiki/North_Korea_national_football_team"
     ],
-    "notes": "H-14a (D30): placeholder strength for the 1966 World Cup background tournament; no squad yet (H-14b generates squads, marked generated). NAT-24b (D31): `from` = the side exists from this day (its first official international, Wikipedia \"north korea national football team\", one read: placeholder until a second read; the date is a lower bound: the state founded (first match later, not read)); no post, manager or offer before it."
+    "notes": "H-14a (D30): placeholder strength for the 1966 World Cup background tournament; no squad yet (H-14b generates squads, marked generated). RB3-NAT-FROM (D88/D30): `from` = first match played by the association's representative side (FIFA recognition not required), v China, Xiannongtan Stadium, Beijing. the 1964-03-22 v Burma (Rangoon) is the first official match (Wikipedia, RSSSF A-team list)."
   },
   {
     "id": "side-bulgaria",
@@ -348,11 +366,12 @@
     ],
     "homeGrounds": [],
     "standingSquad": [],
-    "confidence": "placeholder",
+    "confidence": "medium",
     "sources": [
-      "docs/design/NATIONAL_SIDES.md"
+      "https://en.wikipedia.org/wiki/Bulgaria_national_football_team",
+      "https://rsssf.org/tableso/oost-intres.html"
     ],
-    "notes": "H-14a (D30): placeholder strength for the 1966 World Cup background tournament; no squad yet (H-14b generates squads, marked generated). NAT-24b (D31): `from` = the side exists from this day (its first official international, Wikipedia \"bulgaria national football team\", one read: placeholder until a second read); no post, manager or offer before it."
+    "notes": "H-14a (D30): placeholder strength for the 1966 World Cup background tournament; no squad yet (H-14b generates squads, marked generated). RB3-NAT-FROM (D88/D30): `from` = first match played by the association's representative side (FIFA recognition not required), v Austria, Simmeringer Sportplatz, Vienna."
   },
   {
     "id": "side-republic-of-ireland",
@@ -394,13 +413,12 @@
       "Lansdowne Road"
     ],
     "standingSquad": [],
-    "confidence": "placeholder",
+    "confidence": "low",
     "sources": [
       "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team",
-      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)",
-      "docs/design/NATIONAL_SIDES.md"
+      "https://en.wikipedia.org/wiki/List_of_first_association_football_internationals_per_country:_1872–1940"
     ],
-    "notes": "NAT-D-ROI (D88, D30): the FAI's side. Names: Irish Free State 1924-36; from 1936 the FAI called it 'Eire or Ireland' (the earlier staged row prints both: Eire is stored) until 1950; 1950-53 is NOT printed, so the previous name runs to the FIFA decree of 1953 (after which neither team could be called Ireland in competitions both could enter): Republic of Ireland. Day-level dates of the changes are not printed (1 Jan placeholders). Strength 0.5 and tier 1 are placeholders; colours are the usual green and white (not sourced here); grounds are the ones of the 1965-72 fixtures (Dalymount Park 16 of the 38 games, Lansdowne Road twice). NAT-24b (D31): `from` = the side exists from this day (its first official international, Wikipedia \"republic of ireland national football team\", one read: placeholder until a second read); no post, manager or offer before it."
+    "notes": "NAT-D-ROI (D88, D30): the FAI's side. Names: Irish Free State 1924-36; from 1936 the FAI called it 'Eire or Ireland' (the earlier staged row prints both: Eire is stored) until 1950; 1950-53 is NOT printed, so the previous name runs to the FIFA decree of 1953 (after which neither team could be called Ireland in competitions both could enter): Republic of Ireland. Day-level dates of the changes are not printed (1 Jan placeholders). Strength 0.5 and tier 1 are placeholders; colours are the usual green and white (not sourced here); grounds are the ones of the 1965-72 fixtures (Dalymount Park 16 of the 38 games, Lansdowne Road twice). RB3-NAT-FROM (D88/D30): `from` = first match played by the association's representative side (FIFA recognition not required), v Bulgaria, Olympics. Wikipedia article treats 1926-03-21 v Italy as the first official game. Both reads are Wikipedia: unverified until a non-Wikipedia read."
   },
   {
     "id": "side-belgium",
@@ -414,17 +432,17 @@
     ],
     "homeGrounds": [],
     "standingSquad": [],
-    "confidence": "placeholder",
+    "confidence": "low",
     "sources": [
-      "docs/design/NATIONAL_SIDES.md",
-      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_qualification"
+      "https://en.wikipedia.org/wiki/Belgium_national_football_team",
+      "https://en.wikipedia.org/wiki/List_of_first_association_football_internationals_per_country:_1872–1940"
     ],
-    "notes": "NAT-11c (D31): a 1970 World Cup finalist (qualified from its printed zone group); placeholder strength; no squad yet (generated, marked generated). NAT-24b (D31): `from` = the side exists from this day (its first official international, Wikipedia \"belgium national football team\", one read: placeholder until a second read); no post, manager or offer before it."
+    "notes": "NAT-11c (D31): a 1970 World Cup finalist (qualified from its printed zone group); placeholder strength; no squad yet (generated, marked generated). RB3-NAT-FROM (D88/D30): `from` = first match played by the association's representative side (FIFA recognition not required), v France, Stade du Vivier d'Oie, Uccle. Both reads are Wikipedia: unverified until a non-Wikipedia read."
   },
   {
     "id": "side-czechoslovakia",
     "country": "czechoslovakia",
-    "from": "1920-04-05",
+    "from": "1920-08-28",
     "tier": 3,
     "strength": 0.55,
     "colours": [
@@ -433,12 +451,12 @@
     ],
     "homeGrounds": [],
     "standingSquad": [],
-    "confidence": "placeholder",
+    "confidence": "medium",
     "sources": [
-      "docs/design/NATIONAL_SIDES.md",
-      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_qualification"
+      "https://rsssf.org/tablesj/joeg-intres20.html",
+      "https://en.wikipedia.org/wiki/List_of_first_association_football_internationals_per_country:_1872–1940"
     ],
-    "notes": "NAT-11c (D31): a 1970 World Cup finalist (qualified from its printed zone group); placeholder strength; no squad yet (generated, marked generated). NAT-24b (D31): `from` = the side exists from this day (its first official international, Wikipedia \"czechoslovakia national football team\", one read: placeholder until a second read); no post, manager or offer before it."
+    "notes": "NAT-11c (D31): a 1970 World Cup finalist (qualified from its printed zone group); placeholder strength; no squad yet (generated, marked generated). RB3-NAT-FROM (D88/D30): `from` = first match played by the association's representative side (FIFA recognition not required), v Yugoslavia, Bosuilstadion, Antwerp. 1903-04-05 Budapest v Hungary (Bohemia)"
   },
   {
     "id": "side-romania",
@@ -452,12 +470,12 @@
     ],
     "homeGrounds": [],
     "standingSquad": [],
-    "confidence": "placeholder",
+    "confidence": "low",
     "sources": [
-      "docs/design/NATIONAL_SIDES.md",
-      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_qualification"
+      "https://en.wikipedia.org/wiki/Romania_national_football_team",
+      "https://en.wikipedia.org/wiki/List_of_first_association_football_internationals_per_country:_1872–1940"
     ],
-    "notes": "NAT-11c (D31): a 1970 World Cup finalist (qualified from its printed zone group); placeholder strength; no squad yet (generated, marked generated). NAT-24b (D31): `from` = the side exists from this day (its first official international, Wikipedia \"romania national football team\", one read: placeholder until a second read); no post, manager or offer before it."
+    "notes": "NAT-11c (D31): a 1970 World Cup finalist (qualified from its printed zone group); placeholder strength; no squad yet (generated, marked generated). RB3-NAT-FROM (D88/D30): `from` = first match played by the association's representative side (FIFA recognition not required), v Yugoslavia, Stadion Jugoslavija, Belgrade. Both reads are Wikipedia: unverified until a non-Wikipedia read."
   },
   {
     "id": "side-sweden",
@@ -471,12 +489,12 @@
     ],
     "homeGrounds": [],
     "standingSquad": [],
-    "confidence": "placeholder",
+    "confidence": "low",
     "sources": [
-      "docs/design/NATIONAL_SIDES.md",
-      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_qualification"
+      "https://en.wikipedia.org/wiki/Sweden_men's_national_football_team",
+      "https://en.wikipedia.org/wiki/List_of_first_association_football_internationals_per_country:_1872–1940"
     ],
-    "notes": "NAT-11c (D31): a 1970 World Cup finalist (qualified from its printed zone group); placeholder strength; no squad yet (generated, marked generated). NAT-24b (D31): `from` = the side exists from this day (its first official international, Wikipedia \"sweden national football team\", one read: placeholder until a second read); no post, manager or offer before it."
+    "notes": "NAT-11c (D31): a 1970 World Cup finalist (qualified from its printed zone group); placeholder strength; no squad yet (generated, marked generated). RB3-NAT-FROM (D88/D30): `from` = first match played by the association's representative side (FIFA recognition not required), v Norway, Balders Hage, Gothenburg. Both reads are Wikipedia: unverified until a non-Wikipedia read."
   },
   {
     "id": "side-peru",
@@ -490,17 +508,17 @@
     ],
     "homeGrounds": [],
     "standingSquad": [],
-    "confidence": "placeholder",
+    "confidence": "medium",
     "sources": [
-      "docs/design/NATIONAL_SIDES.md",
-      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_qualification"
+      "https://rsssf.org/tables/27safull.html",
+      "https://en.wikipedia.org/wiki/Peru_national_football_team"
     ],
-    "notes": "NAT-11c (D31): a 1970 World Cup finalist (qualified from its printed zone group); placeholder strength; no squad yet (generated, marked generated). NAT-24b (D31): `from` = the side exists from this day (its first official international, Wikipedia \"peru national football team\", one read: placeholder until a second read); no post, manager or offer before it."
+    "notes": "NAT-11c (D31): a 1970 World Cup finalist (qualified from its printed zone group); placeholder strength; no squad yet (generated, marked generated). RB3-NAT-FROM (D88/D30): `from` = first match played by the association's representative side (FIFA recognition not required), v Uruguay, Estadio Nacional, Lima."
   },
   {
     "id": "side-el-salvador",
     "country": "el-salvador",
-    "from": "1921-09-15",
+    "from": "1921-09-14",
     "tier": 3,
     "strength": 0.35,
     "colours": [
@@ -509,17 +527,17 @@
     ],
     "homeGrounds": [],
     "standingSquad": [],
-    "confidence": "placeholder",
+    "confidence": "low",
     "sources": [
-      "docs/design/NATIONAL_SIDES.md",
-      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_qualification"
+      "https://en.wikipedia.org/wiki/El_Salvador_national_football_team",
+      "https://en.wikipedia.org/wiki/List_of_first_association_football_internationals_per_country:_1872–1940"
     ],
-    "notes": "NAT-11c (D31): a 1970 World Cup finalist (qualified from its printed zone group); placeholder strength; no squad yet (generated, marked generated). NAT-24b (D31): `from` = the side exists from this day (its first official international, Wikipedia \"el salvador national football team\", one read: placeholder until a second read); no post, manager or offer before it."
+    "notes": "NAT-11c (D31): a 1970 World Cup finalist (qualified from its printed zone group); placeholder strength; no squad yet (generated, marked generated). RB3-NAT-FROM (D88/D30): `from` = first match played by the association's representative side (FIFA recognition not required), v Costa Rica, Guatemala City. Both reads are Wikipedia: unverified until a non-Wikipedia read."
   },
   {
     "id": "side-morocco",
     "country": "morocco",
-    "from": "1956-03-02",
+    "from": "1957-10-19",
     "tier": 3,
     "strength": 0.35,
     "colours": [
@@ -528,12 +546,12 @@
     ],
     "homeGrounds": [],
     "standingSquad": [],
-    "confidence": "placeholder",
+    "confidence": "medium",
     "sources": [
-      "docs/design/NATIONAL_SIDES.md",
-      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_qualification"
+      "https://en.wikipedia.org/wiki/Morocco_national_football_team",
+      "https://rsssf.org/tablesa/arabgam57.html"
     ],
-    "notes": "NAT-11c (D31): a 1970 World Cup finalist (qualified from its printed zone group); placeholder strength; no squad yet (generated, marked generated). NAT-24b (D31): `from` = the side exists from this day (its first official international, Wikipedia \"morocco national football team\", one read: placeholder until a second read; the date is a lower bound: independence (first match later, not read)); no post, manager or offer before it."
+    "notes": "NAT-11c (D31): a 1970 World Cup finalist (qualified from its printed zone group); placeholder strength; no squad yet (generated, marked generated). RB3-NAT-FROM (D88/D30): `from` = first match played by the association's representative side (FIFA recognition not required), v Iraq, Beirut, Lebanon (Camille Chamoun Sports City Stadium per Wikipedia)."
   },
   {
     "id": "side-israel",
@@ -547,11 +565,11 @@
     ],
     "homeGrounds": [],
     "standingSquad": [],
-    "confidence": "placeholder",
+    "confidence": "medium",
     "sources": [
-      "docs/design/NATIONAL_SIDES.md",
-      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_qualification"
+      "https://rsssf.org/tablesi/isra-intres50.html",
+      "https://en.wikipedia.org/wiki/Israel_national_football_team"
     ],
-    "notes": "NAT-11c (D31): a 1970 World Cup finalist (qualified from its printed zone group); placeholder strength; no squad yet (generated, marked generated). NAT-24b (D31): `from` = the side exists from this day (its first official international, Wikipedia \"israel national football team\", one read: placeholder until a second read); no post, manager or offer before it."
+    "notes": "NAT-11c (D31): a 1970 World Cup finalist (qualified from its printed zone group); placeholder strength; no squad yet (generated, marked generated). RB3-NAT-FROM (D88/D30): `from` = first match played by the association's representative side (FIFA recognition not required), v US Olympic team. played; RSSSF notes FIFA does not recognise it as official; first FIFA-recognised match not read."
   }
 ]

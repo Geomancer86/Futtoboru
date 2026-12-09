@@ -64,6 +64,10 @@ STAGING_SCHEMA_PROPOSALS (no placeholder years).
    new post, `doctor` (§4.3).
 6. **Sides** (`sides.json`): keeps tier, strength (seed only), colours and grounds; adds `body` (the selecting authority)
    and `standingSquad` for T4 sides with no clubs in the game (D73 Q2: generated names, sourced where found).
+   **`from` rule (WS PM, 9 Dec; NAT-FROM-APPLY):** a side's `from` = the first match played by the national
+   association's representative side; FIFA recognition is not required. The game uses `from` only to decide whether the
+   side exists (offered posts, managers, offers). A FIFA-recognised or "first official" alternative goes in the row's notes.
+   Schema confidences: `medium` (= sourced) = RSSSF plus another read; `low` (= unverified) = both reads Wikipedia.
 
 Runtime, saved per world:
 - `NationalSideState` per country: manager id, staff ids, squad ids, watch list, `List<Tactic>`, aims, budget ledger,
