@@ -12,6 +12,7 @@
       }
     ],
     "dualRole": "forbidden",
+    "conflicts": ["president", "executive"],
     "friendlyRule": "body-arranges",
     "confidence": "placeholder",
     "sources": [],
@@ -55,6 +56,7 @@
       }
     ],
     "dualRole": "forbidden",
+    "conflicts": ["president", "executive"],
     "friendlyRule": "body-arranges",
     "confidence": "placeholder",
     "sources": [],
@@ -79,6 +81,7 @@
       }
     ],
     "dualRole": "forbidden",
+    "conflicts": ["president", "executive"],
     "friendlyRule": "body-arranges",
     "confidence": "placeholder",
     "sources": [],
@@ -122,6 +125,7 @@
       }
     ],
     "dualRole": "forbidden",
+    "conflicts": ["president", "executive"],
     "friendlyRule": "body-arranges",
     "confidence": "placeholder",
     "sources": [],
@@ -146,6 +150,7 @@
       }
     ],
     "dualRole": "forbidden",
+    "conflicts": ["president", "executive"],
     "friendlyRule": "body-arranges",
     "confidence": "placeholder",
     "sources": [],
@@ -189,6 +194,7 @@
       }
     ],
     "dualRole": "forbidden",
+    "conflicts": ["president", "executive"],
     "friendlyRule": "body-arranges",
     "confidence": "placeholder",
     "sources": [],
@@ -213,6 +219,7 @@
       }
     ],
     "dualRole": "forbidden",
+    "conflicts": ["president", "executive"],
     "friendlyRule": "body-arranges",
     "confidence": "placeholder",
     "sources": [],
@@ -256,6 +263,7 @@
       }
     ],
     "dualRole": "forbidden",
+    "conflicts": ["president", "executive"],
     "friendlyRule": "body-arranges",
     "confidence": "placeholder",
     "sources": [],
@@ -280,6 +288,7 @@
       }
     ],
     "dualRole": "forbidden",
+    "conflicts": ["president", "executive"],
     "friendlyRule": "body-arranges",
     "confidence": "placeholder",
     "sources": [],
@@ -323,6 +332,7 @@
       }
     ],
     "dualRole": "forbidden",
+    "conflicts": ["president", "executive"],
     "friendlyRule": "body-arranges",
     "confidence": "placeholder",
     "sources": [],
@@ -366,6 +376,7 @@
       }
     ],
     "dualRole": "forbidden",
+    "conflicts": ["president", "executive"],
     "friendlyRule": "body-arranges",
     "confidence": "placeholder",
     "sources": [],

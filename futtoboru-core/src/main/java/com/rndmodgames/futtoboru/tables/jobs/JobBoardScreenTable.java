@@ -319,14 +319,16 @@ public class JobBoardScreenTable extends VisTable {
     }
 
     private void acceptNational(String country, String name) {
-        com.rndmodgames.futtoboru.engine.internationals.NationalOffers.accept(currentGame,
+        boolean taken = com.rndmodgames.futtoboru.engine.internationals.NationalOffers.accept(currentGame,
                 com.rndmodgames.futtoboru.engine.internationals.NationalOffers.loaded(),
                 com.rndmodgames.futtoboru.engine.internationals.NationalOffers.loadedBodies(), country,
                 currentGame.getGameDate().toLocalDate(),
                 ((Futtoboru) game).getGameEngine() != null ? ((Futtoboru) game).getGameEngine().getMessageManager()
                         : null);
-        showMessage(LanguageModLoader.format("nat_post_letter_title", name),
-                LanguageModLoader.format("jobs_national_taken", name));
+        showMessage(LanguageModLoader.format("nat_post_letter_title", name), LanguageModLoader
+                .format(taken ? "jobs_national_taken"
+                        : com.rndmodgames.futtoboru.engine.internationals.NationalOffers.keptOffice(currentGame, country)
+                                ? "jobs_national_office_kept" : "jobs_national_office_asked", name)); // ASM-11
         Gdx.app.postRunnable(this::updateDynamicComponents);
     }
 
