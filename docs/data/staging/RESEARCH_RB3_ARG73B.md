@@ -89,3 +89,7 @@ Every table was re-summed from its result rows (P W D L GF GA Pts, 2 pts a win).
 1. Line-ups, goals, referees of the 1973, 1976 (x2) deciders and the per-year top scorers (printed on the same pages).
 2. es Wikipedia `Campeonato de Primera B 19xx` pages as a second source for the 1973-76 faults and the 1975 award scores.
 3. Primera C 1973-76 (RSSSF arg3-nn) to complete the promotion/relegation ledger (Deportivo Armenio, Argentino de Quilmes, Villa Dalmine, El Porvenir...).
+
+## Fold (RB3-ARG73B, 2026-12-09)
+- `incoming/RB3-ARG73B/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.

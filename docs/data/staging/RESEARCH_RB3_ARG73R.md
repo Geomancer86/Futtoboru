@@ -95,3 +95,7 @@ Metropolitano rows = 17 x 16 and every club has 32 matches; Nacional A and B hav
 1. Resolve the 84 `-ar-unresolved` Regional clubs (es Wikipedia / federation pages) and stage them with grounds and places; start with the 1973-76 Nacional guests (Altos Hornos Zapla, Jorge Newbery Junin, Puerto Comercial, Atletico Regina, Atletico Ledesma, Huracan San Rafael).
 2. Scorers and line-ups of the finals and last-round deciders 1973-76 (arg73-arg76) plus the 1976 Top scorers, and the 1973 Tucuman derby check against es Wikipedia.
 3. Primera B 1973-76 (the second-level pages next to these: promotion/relegation feeder for the 1965-pack-era careers) and the 1977 Metropolitano/Nacional batch.
+
+## Fold (RB3-ARG73R, 2026-12-09)
+- `incoming/RB3-ARG73R/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.

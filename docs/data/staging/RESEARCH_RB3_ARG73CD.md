@@ -49,3 +49,7 @@ Reused from ARG65CD/ARG67CD participants and `clubs.json` (`deportivo-espanol-bu
 1. Primera C/D 1977-80 in the same shape (the es Wikipedia series continues), and 1960-64 backwards.
 2. Goleadores tables (C 1973-76) as people/squad notes with birth data.
 3. Resolve the `-ar-unresolved` clubs (club pages) and fold the duplicates (Talleres RdE).
+
+## Fold (RB3-ARG73CD, 2026-12-09)
+- `incoming/RB3-ARG73CD/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.
