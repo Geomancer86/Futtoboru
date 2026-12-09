@@ -82,6 +82,28 @@ public class NationalBudgetTests extends BaseTest {
     }
 
     @Test
+    void aRequestIsAnsweredByLetterAfterDaysOncePerYearAndAGrantRaisesTheCap() {
+        AwayWindows windows = AwayWindows.of(NationalStaffTests.sample(posts(1000)));
+        AwayWindows.override(windows);
+        SaveGame game = new SaveGame();
+        game.setSeed(17L);
+        assertEquals(NationalBudget.R_ASKED, NationalBudget.mayAsk(game, "scotland", DAY));
+        assertEquals(NationalBudget.R_ASKED, NationalBudget.ask(game, "scotland", DAY, 0.5));
+        assertEquals(NationalBudget.R_PENDING, NationalBudget.ask(game, "scotland", DAY, 0.5), "one at a time");
+
+        NationalBudget.daily(game, "scotland", DAY.plusDays(2), true);
+        assertEquals(1000, NationalBudget.position(game, "scotland", DAY).budget(), 0.001, "no letter yet");
+        NationalBudget.daily(game, "scotland", DAY.plusDays(NationalBudget.ANSWER_DAYS), true);
+        NationalSideState s = NationalSideState.peek(game, "scotland");
+        assertNotNull(s.answer());
+        // no results, middling standing: a part or full grant, never nothing here
+        assertEquals(NationalBudget.PART.equals(s.answer()) ? 250 : 500, s.answerUnits(), 0.001);
+        assertEquals(1000 + s.answerUnits(), NationalBudget.position(game, "scotland", DAY).budget(), 0.001);
+        assertEquals(NationalBudget.R_ONCE, NationalBudget.mayAsk(game, "scotland", DAY.plusDays(9)), "once a year");
+        assertEquals(NationalBudget.R_ASKED, NationalBudget.mayAsk(game, "scotland", LocalDate.of(1890, 1, 1)));
+    }
+
+    @Test
     void theShippedDataGivesEveryBodyABudgetRowFrom1900() {
         AwayWindows windows = AwayWindows.of(GameData.loadDefault());
         for (String body : windows.bodyCountry().keySet()) {

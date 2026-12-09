@@ -66,6 +66,11 @@ class NationalBudgetLayoutTest extends SaveScreenHarness {
             assertFalse(after.equals(before), "hiring moved the money left" + at + ": " + after);
             assertNotNull(find(NationalDeskScreenTable.BUDGET_ROW_PREFIX + "0"), "a ledger row" + at);
             assertFalse(text(stage().getRoot()).contains("nat17_"), "no raw key" + at);
+            assertNotNull(find("nat-budget-ask-1"), "the ask buttons" + at);
+            pressAndFrame(find("nat-budget-ask-1"));
+            assertNull(find("nat-budget-ask-1"), "one ask at a time" + at);
+            assertTrue(text(find("nat-budget-ask-why")).contains(LanguageModLoader.getValue("nat17_ask_pending")),
+                    "a why line" + at);
             assertSound("budget after" + at);
         }
     }

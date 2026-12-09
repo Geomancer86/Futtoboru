@@ -119,7 +119,7 @@ public class NationalDeskScreenTable extends VisTable {
                 this::updateDynamicComponents); // NAT-16
         content.add(staff).padLeft(pad).padTop(UiTheme.space("md")).left().row();
 
-        content.add(NationalBudgetCard.build(save, desk.country(), day)).padLeft(pad).padTop(UiTheme.space("md")).left()
+        content.add(NationalBudgetCard.build(save, desk.country(), day, this::updateDynamicComponents)).padLeft(pad).padTop(UiTheme.space("md")).left()
                 .row(); // NAT-17
 
         VisTable standing = card(STANDING_NAME, LanguageModLoader.getValue("nat_desk_standing"));

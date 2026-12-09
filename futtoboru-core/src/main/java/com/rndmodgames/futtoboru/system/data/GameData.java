@@ -2203,9 +2203,6 @@ public class GameData {
                     || f.equals("ui/board_skins.json")) { // TB-11: TacticBoardSkins reads the resource
                 continue; // TAC-01 catalogue (TacticCatalogue), TAC-09 presets (TacticPresets), TAC-11 identities (ClubIdentities), TAC66-09 roles (RoleCatalogue); validate.py
             }
-            if (f.equals("ui/board_skins.json")) {
-                continue; // TB-11 board skins (TacticBoardSkins reads the resource); validate.py checks the file (D31)
-            }
             if (f.equals("youth/intake.json")) {
                 continue; // RG-15 intake dates (YouthIntake reads the resource); validate.py checks the file
             }

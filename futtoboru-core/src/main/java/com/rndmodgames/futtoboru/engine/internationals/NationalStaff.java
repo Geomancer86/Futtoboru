@@ -358,6 +358,7 @@ public final class NationalStaff {
         for (String country : new TreeSet<>(bodyCountry.values())) {
             NationalData.Posts row = row(data, bodyCountry, country, today.toLocalDate());
             renew(game, row, country, today.toLocalDate());
+            NationalBudget.daily(game, country, today.toLocalDate(), NationalJob.holds(game, country)); // NAT-17
             if (NationalJob.holds(game, country)) {
                 continue;
             }

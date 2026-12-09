@@ -3,7 +3,12 @@ package com.rndmodgames.futtoboru.tables.national;
 import java.time.LocalDate;
 import java.util.List;
 
+import com.badlogic.gdx.scenes.scene2d.Actor;
+import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
+import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisTable;
+import com.kotcrab.vis.ui.widget.VisTextButton;
+import com.rndmodgames.futtoboru.engine.internationals.NationalSideState;
 import com.rndmodgames.futtoboru.engine.internationals.CallUps;
 import com.rndmodgames.futtoboru.engine.internationals.NationalBudget;
 import com.rndmodgames.futtoboru.engine.internationals.NationalStaff;
@@ -47,7 +52,58 @@ final class NationalBudgetCard {
         };
     }
 
-    static VisTable build(SaveGame save, String country, LocalDate day) {
+    static final String ASK_NAME = "nat-budget-ask-";
+    static final String LETTER_NAME = "nat-budget-letter";
+    static final String ASK_WHY_NAME = "nat-budget-ask-why";
+
+    /** NAT-17 (Q-NAT-6 A): ask the Association for more this year, and read its last letter. */
+    private static VisTable requestBox(SaveGame save, String country, LocalDate day, float wide, Runnable rebuild) {
+        VisTable box = new VisTable(true);
+        box.top().left();
+        NationalSideState s = NationalSideState.peek(save, country);
+        NationalData.Posts row = NationalBudget.row(country, day);
+        if (s != null && s.answer() != null && s.answerDay() != null) {
+            String key = switch (s.answer()) {
+            case NationalBudget.GRANTED -> "nat17_letter_granted";
+            case NationalBudget.PART -> "nat17_letter_part";
+            default -> "nat17_letter_refused";
+            };
+            VisLabel letter = Cards.prose(LanguageModLoader.format(key, GameFormat.mediumDate(LocalDate.parse(s.answerDay())),
+                    NationalBudget.format(row, s.answerUnits(), day)), "text.primary");
+            letter.setName(LETTER_NAME);
+            box.add(letter).left().width(wide).minWidth(WrapLabel.narrowest()).row();
+        }
+        String may = NationalBudget.mayAsk(save, country, day);
+        if (!NationalBudget.R_ASKED.equals(may)) {
+            String key = NationalBudget.R_PENDING.equals(may) ? "nat17_ask_pending"
+                    : NationalBudget.R_ONCE.equals(may) ? "nat17_ask_once" : "nat17_ask_nobudget";
+            VisLabel why = Cards.prose(LanguageModLoader.getValue(key), "text.secondary");
+            why.setName(ASK_WHY_NAME);
+            box.add(why).left().width(wide).minWidth(WrapLabel.narrowest()).row();
+            return box;
+        }
+        box.add(Cards.prose(LanguageModLoader.getValue("nat17_ask_hint"), "text.secondary")).left().width(wide)
+                .minWidth(WrapLabel.narrowest()).row();
+        VisTable buttons = new VisTable(true);
+        for (int i = 0; i < NationalBudget.STEPS.length; i++) {
+            double share = NationalBudget.STEPS[i];
+            VisTextButton b = new VisTextButton(LanguageModLoader.format("nat17_ask_button",
+                    NationalBudget.format(row, row.perYear() * share, day)));
+            b.setName(ASK_NAME + i);
+            b.addListener(new ChangeListener() {
+                @Override
+                public void changed(ChangeEvent event, Actor actor) {
+                    NationalBudget.ask(save, country, day, share);
+                    rebuild.run();
+                }
+            });
+            buttons.add(b).left();
+        }
+        box.add(buttons).left().row();
+        return box;
+    }
+
+    static VisTable build(SaveGame save, String country, LocalDate day, Runnable rebuild) {
         VisTable card = new VisTable(true);
         card.setName(CARD_NAME);
         card.top().left();
@@ -72,6 +128,8 @@ final class NationalBudgetCard {
         }
         card.add(left).left().padLeft(UiTheme.space("md")).row();
 
+        card.add(requestBox(save, country, day, wide, rebuild)).left().padLeft(UiTheme.space("md")).row();
+
         VisTable ledger = new VisTable(true);
         ledger.setName(LEDGER_NAME);
         ledger.top().left();
@@ -86,6 +144,7 @@ final class NationalBudgetCard {
             String what = switch (e.kind()) {
             case NationalBudget.WAGE -> LanguageModLoader.format("nat17_wage",
                     LanguageModLoader.getValue(roleKey(e.detail())));
+            case NationalBudget.GRANT -> LanguageModLoader.getValue("nat17_grant");
             case NationalBudget.TRAVEL -> LanguageModLoader.format("nat17_travel", CallUps.countryName(e.detail()));
             default -> LanguageModLoader.format("nat17_fee", CallUps.countryName(e.detail()));
             };

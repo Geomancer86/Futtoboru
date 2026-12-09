@@ -156,10 +156,16 @@ public final class NationalBudget {
         NationalData.Posts row = row(country, day);
         String cur = currency(row);
         double spent = 0;
+        double granted = 0;
         for (Entry e : ledger(game, country, day.getYear())) {
-            spent += convert(e.amount(), e.currency(), cur, day);
+            double v = convert(e.amount(), e.currency(), cur, day);
+            if (GRANT.equals(e.kind())) {
+                granted += v;
+            } else {
+                spent += v;
+            }
         }
-        Double budget = capped(row) ? row.perYear() : null;
+        Double budget = capped(row) ? row.perYear() + granted : null;
         return new Position(cur, budget, spent, budget == null ? 0 : budget - spent);
     }
 
@@ -180,6 +186,101 @@ public final class NationalBudget {
         NationalSideState s = NationalSideState.of(game, country);
         s.ledger().add(new Entry(day, kind, detail, units, currency(row)));
         s.ledger().removeIf(e -> e.day().getYear() <= day.getYear() - KEEP_YEARS);
+    }
+
+    // ------------------------------------------------------------------------------------------ the request letter
+
+    /** a grant the body gave this year (raises the year's cap; a ledger row, never spending) */
+    public static final String GRANT = "grant";
+    public static final String R_ASKED = "asked";
+    public static final String R_NO_BUDGET = "no_budget";
+    public static final String R_PENDING = "pending";
+    public static final String R_ONCE = "once";
+    public static final String GRANTED = "granted";
+    public static final String PART = "part";
+    public static final String REFUSED = "refused";
+    /** Placeholders (D30): days the body takes to answer; the asks, as shares of the year's budget. */
+    static final int ANSWER_DAYS = 5;
+    public static final double[] STEPS = { 0.25, 0.5, 1.0 };
+    static final double GRANT_SCORE = 0.6;
+    static final double PART_SCORE = 0.35;
+    /** the body is strained (it refuses) once the year is this far over its budget, as a share of it */
+    static final double STRAIN = 0.5;
+
+    /** @return why the side may not ask today (an {@code R_*} reason), or {@link #R_ASKED} when it may */
+    public static String mayAsk(SaveGame game, String country, LocalDate day) {
+        NationalData.Posts row = row(country, day);
+        if (!capped(row)) {
+            return R_NO_BUDGET;
+        }
+        NationalSideState s = NationalSideState.peek(game, country);
+        if (s != null && s.askDay() != null) {
+            return R_PENDING;
+        }
+        return s != null && s.askYear() == day.getYear() ? R_ONCE : R_ASKED;
+    }
+
+    /** The side asks the Association for {@code share} of the year's budget more; the answer comes by letter. */
+    public static String ask(SaveGame game, String country, LocalDate day, double share) {
+        String may = mayAsk(game, country, day);
+        if (!R_ASKED.equals(may)) {
+            return may;
+        }
+        NationalData.Posts row = row(country, day);
+        NationalSideState.of(game, country).ask(day.toString(), row.perYear() * share, day.getYear());
+        return R_ASKED;
+    }
+
+    /** Answers the asks that are {@link #ANSWER_DAYS} old; an AI side short of money asks first and is answered at once. */
+    static void daily(SaveGame game, String country, LocalDate day, boolean player) {
+        NationalData.Posts row = row(country, day);
+        if (!capped(row)) {
+            return;
+        }
+        if (!player && R_ASKED.equals(mayAsk(game, country, day)) && position(game, country, day).share() < 0.1) {
+            ask(game, country, day, STEPS[0]);
+            answer(game, country, day, row);
+            return;
+        }
+        NationalSideState s = NationalSideState.peek(game, country);
+        if (s != null && s.askDay() != null && !LocalDate.parse(s.askDay()).plusDays(ANSWER_DAYS).isAfter(day)) {
+            answer(game, country, day, row);
+        }
+    }
+
+    private static void answer(SaveGame game, String country, LocalDate day, NationalData.Posts row) {
+        NationalSideState s = NationalSideState.of(game, country);
+        double asked = s.askUnits();
+        Position pos = position(game, country, day);
+        NationalManagers.Post post = NationalManagers.post(game, country);
+        double confidence = post == null ? 0.5 : Math.min(1, Math.max(0, post.confidence() / 100.0));
+        double score = 0.5 * confidence + 0.5 * results(game, country, day);
+        boolean strained = pos.left() < -STRAIN * row.perYear();
+        String how = strained || score < PART_SCORE ? REFUSED : score >= GRANT_SCORE ? GRANTED : PART;
+        double given = GRANTED.equals(how) ? asked : PART.equals(how) ? asked / 2 : 0;
+        if (given > 0) {
+            charge(game, row, country, day, GRANT, country, given);
+        }
+        s.answered(how, given, day.toString());
+    }
+
+    /** @return the share of the side's last five results that were wins (draws half), 0.5 with none */
+    private static double results(SaveGame game, String country, LocalDate day) {
+        double pts = 0;
+        int n = 0;
+        List<NationalRecord.Entry> all = NationalRecord.all(game);
+        for (int i = all.size() - 1; i >= 0 && n < 5; i--) {
+            NationalRecord.Entry e = all.get(i);
+            boolean home = country.equals(e.home());
+            if (!home && !country.equals(e.away()) || e.day().isAfter(day)) {
+                continue;
+            }
+            int mine = home ? e.homeGoals() : e.awayGoals();
+            int theirs = home ? e.awayGoals() : e.homeGoals();
+            pts += mine > theirs ? 1 : mine == theirs ? 0.5 : 0;
+            n++;
+        }
+        return n == 0 ? 0.5 : pts / n;
     }
 
     /** @return the sum as text in the money of the row on the day */
