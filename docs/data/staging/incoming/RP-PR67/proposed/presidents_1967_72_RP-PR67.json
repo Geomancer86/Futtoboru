@@ -82,14 +82,14 @@
       "season": "1967-1972",
       "role": "presidente",
       "person": null,
-      "name": "NerÛn Sordelli",
+      "name": "Ner√≥n Sordelli",
       "from": "1971",
       "to": "1974",
       "source": [
         "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Racing_Club"
       ],
       "confidence": "single-source",
-      "quote": "\"NerÛn Sordelli\" / \"(1971-1974)\"; list: \"1971 - NerÛn Sordelli\"",
+      "quote": "\"Ner√≥n Sordelli\" / \"(1971-1974)\"; list: \"1971 - Ner√≥n Sordelli\"",
       "seasons_covered": [
         "1971",
         "1972"
@@ -108,7 +108,7 @@
         "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atl%C3%A9tico_Independiente"
       ],
       "confidence": "single-source",
-      "quote": "N.∫ 22: \"Herminio Sande\" | \"1964 - 1966\"",
+      "quote": "N.¬∫ 22: \"Herminio Sande\" | \"1964 - 1966\"",
       "seasons_covered": [],
       "note": ""
     },
@@ -124,7 +124,7 @@
         "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atl%C3%A9tico_Independiente"
       ],
       "confidence": "single-source",
-      "quote": "N.∫ 23: \"Carlos Radrizzani\" | \"abril de 1967 - marzo de 1968\"",
+      "quote": "N.¬∫ 23: \"Carlos Radrizzani\" | \"abril de 1967 - marzo de 1968\"",
       "seasons_covered": [
         "1967",
         "1968"
@@ -136,14 +136,14 @@
       "season": "1967-1972",
       "role": "presidente",
       "person": null,
-      "name": "Nicol·s Arias",
+      "name": "Nicol√°s Arias",
       "from": "1969",
       "to": "1970",
       "source": [
         "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atl%C3%A9tico_Independiente"
       ],
       "confidence": "single-source",
-      "quote": "N.∫ 24: \"Nicol·s Arias\" | \"1969 - 10 de mayo de 1970\"",
+      "quote": "N.¬∫ 24: \"Nicol√°s Arias\" | \"1969 - 10 de mayo de 1970\"",
       "seasons_covered": [
         "1969",
         "1970"
@@ -155,14 +155,14 @@
       "season": "1967-1972",
       "role": "presidente",
       "person": null,
-      "name": "JosÈ CortÈs",
+      "name": "Jos√© Cort√©s",
       "from": "1970",
       "to": "1972",
       "source": [
         "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atl%C3%A9tico_Independiente"
       ],
       "confidence": "single-source",
-      "quote": "N.∫ 25: \"JosÈ CortÈs\" | \"10 de mayo de 1970 - 1972\"",
+      "quote": "N.¬∫ 25: \"Jos√© Cort√©s\" | \"10 de mayo de 1970 - 1972\"",
       "seasons_covered": [
         "1970",
         "1971",
@@ -191,7 +191,7 @@
         "1971",
         "1972"
       ],
-      "note": "Titles table prints \"1954ñ1955, 1960ñ1980\"."
+      "note": "Titles table prints \"1954‚Äì1955, 1960‚Äì1980\"."
     },
     {
       "club": "boca-juniors",
@@ -221,14 +221,14 @@
       "season": "1967-1972",
       "role": "presidente",
       "person": null,
-      "name": "Roberto LlaurÛ",
+      "name": "Roberto Llaur√≥",
       "from": "1967",
       "to": "1968",
       "source": [
         "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atl%C3%A9tico_River_Plate"
       ],
       "confidence": "single-source",
-      "quote": "23 | Roberto LlaurÛ | 1967-1968 | Tulio H. Botto",
+      "quote": "23 | Roberto Llaur√≥ | 1967-1968 | Tulio H. Botto",
       "seasons_covered": [
         "1967",
         "1968"
@@ -240,14 +240,14 @@
       "season": "1967-1972",
       "role": "presidente",
       "person": null,
-      "name": "Juli·n Kent",
+      "name": "Juli√°n Kent",
       "from": "1968",
       "to": "1971",
       "source": [
         "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atl%C3%A9tico_River_Plate"
       ],
       "confidence": "single-source",
-      "quote": "24 | Juli·n Kent | 1968ñ1971 | 1.∫ Rafael AragÛn Cabrera | 2.∫ Ricardo Delmastro",
+      "quote": "24 | Juli√°n Kent | 1968‚Äì1971 | 1.¬∫ Rafael Arag√≥n Cabrera | 2.¬∫ Ricardo Delmastro",
       "seasons_covered": [
         "1968",
         "1969",
@@ -268,7 +268,7 @@
         "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atl%C3%A9tico_River_Plate"
       ],
       "confidence": "gap",
-      "quote": "22 | 1964ñ1967 (name cell missing in the extracted text)",
+      "quote": "22 | 1964‚Äì1967 (name cell missing in the extracted text)",
       "seasons_covered": [
         "1967"
       ],
@@ -286,7 +286,7 @@
         "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atl%C3%A9tico_River_Plate"
       ],
       "confidence": "gap",
-      "quote": "25 | 1971ñ1973 (name cell missing in the extracted text)",
+      "quote": "25 | 1971‚Äì1973 (name cell missing in the extracted text)",
       "seasons_covered": [
         "1971",
         "1972"
@@ -298,14 +298,14 @@
       "season": "1967-1972",
       "role": "presidente",
       "person": null,
-      "name": "¡ngel Colacino",
+      "name": "√Ångel Colacino",
       "from": "1966",
       "to": "1969",
       "source": [
         "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atl%C3%A9tico_San_Lorenzo_de_Almagro"
       ],
       "confidence": "single-source",
-      "quote": "\"¡ngel Colacino\" | \"1966/1969\"",
+      "quote": "\"√Ångel Colacino\" | \"1966/1969\"",
       "seasons_covered": [
         "1967",
         "1968",
@@ -339,14 +339,14 @@
       "season": "1967-1972",
       "role": "presidente",
       "person": null,
-      "name": "Osvaldo ValiÒo",
+      "name": "Osvaldo Vali√±o",
       "from": "1972",
       "to": "1976",
       "source": [
         "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atl%C3%A9tico_San_Lorenzo_de_Almagro"
       ],
       "confidence": "single-source",
-      "quote": "\"Osvaldo ValiÒo\" | \"1972/1976\"",
+      "quote": "\"Osvaldo Vali√±o\" | \"1972/1976\"",
       "seasons_covered": [
         "1972"
       ],
@@ -357,14 +357,14 @@
       "season": "1967-1972",
       "role": "presidente",
       "person": null,
-      "name": "JosÈ Amalfitani",
+      "name": "Jos√© Amalfitani",
       "from": "1941",
       "to": "1969",
       "source": [
         "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atl%C3%A9tico_V%C3%A9lez_Sarsfield"
       ],
       "confidence": "single-source",
-      "quote": "\"17.∫\" / \"JosÈ Amalfitani\" / \"1941\" / \"1969\"",
+      "quote": "\"17.¬∫\" / \"Jos√© Amalfitani\" / \"1941\" / \"1969\"",
       "seasons_covered": [
         "1967",
         "1968",
@@ -414,14 +414,14 @@
       "season": "1967-1972",
       "role": "presidente",
       "person": null,
-      "name": "JosÈ RamÛn FeijÛo",
+      "name": "Jos√© Ram√≥n Feij√≥o",
       "from": "1970",
       "to": "1976",
       "source": [
         "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atl%C3%A9tico_V%C3%A9lez_Sarsfield"
       ],
       "confidence": "single-source",
-      "quote": "\"20\" / \"JosÈ RamÛn FeijÛo\" / \"1970\" / \"1976\"",
+      "quote": "\"20\" / \"Jos√© Ram√≥n Feij√≥o\" / \"1970\" / \"1976\"",
       "seasons_covered": [
         "1970",
         "1971",
@@ -434,14 +434,14 @@
       "season": "1967-1972",
       "role": "presidente",
       "person": null,
-      "name": "Laureano Dur·n",
+      "name": "Laureano Dur√°n",
       "from": "1957",
       "to": "1967",
       "source": [
         "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Gimnasia_y_Esgrima_La_Plata"
       ],
       "confidence": "single-source",
-      "quote": "\"50.∫\" / \"Dr. Laureano Dur·n\" / \"1957\" / \"1967\"",
+      "quote": "\"50.¬∫\" / \"Dr. Laureano Dur√°n\" / \"1957\" / \"1967\"",
       "seasons_covered": [
         "1967"
       ],
@@ -459,12 +459,12 @@
         "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Gimnasia_y_Esgrima_La_Plata"
       ],
       "confidence": "single-source",
-      "quote": "\"51.∫\" / \"Dr. Pedro Osvaldo Enrique Soria\" / \"1967\" / \"1968\"; note: \"El 13 de diciembre de 1967 asume la presidencia\"",
+      "quote": "\"51.¬∫\" / \"Dr. Pedro Osvaldo Enrique Soria\" / \"1967\" / \"1968\"",
       "seasons_covered": [
         "1967",
         "1968"
       ],
-      "note": "Page note: Venturino took over 2 April 1968."
+      "note": "Start day not printed in the row."
     },
     {
       "club": "gimnasia-y-esgrima-la-plata",
@@ -478,7 +478,7 @@
         "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Gimnasia_y_Esgrima_La_Plata"
       ],
       "confidence": "single-source",
-      "quote": "\"52.∫\" / \"Oscar Emir Venturino\" / \"1968\" / \"1979\"",
+      "quote": "\"52.¬∫\" / \"Oscar Emir Venturino\" / \"1968\" / \"1979\"",
       "seasons_covered": [
         "1968",
         "1969",
@@ -515,14 +515,14 @@
       "season": "1967-1972",
       "role": "presidente",
       "person": null,
-      "name": "Mario MartÌnez",
+      "name": "Mario Mart√≠nez",
       "from": "1971",
       "to": "1971",
       "source": [
         "https://es.wikipedia.org/wiki/Presidentes_del_Club_Estudiantes_de_La_Plata"
       ],
       "confidence": "single-source",
-      "quote": "\"| Mario MartÌnez | 1971 |\"",
+      "quote": "\"| Mario Mart√≠nez | 1971 |\"",
       "seasons_covered": [
         "1971"
       ],
@@ -533,14 +533,14 @@
       "season": "1967-1972",
       "role": "presidente",
       "person": null,
-      "name": "JosÈ Bernales",
+      "name": "Jos√© Bernales",
       "from": "1972",
       "to": "1972",
       "source": [
         "https://es.wikipedia.org/wiki/Presidentes_del_Club_Estudiantes_de_La_Plata"
       ],
       "confidence": "single-source",
-      "quote": "\"| JosÈ Bernales | 1972 |\"",
+      "quote": "\"| Jos√© Bernales | 1972 |\"",
       "seasons_covered": [
         "1972"
       ],
@@ -607,7 +607,7 @@
       "season": "1967-1972",
       "role": "presidente",
       "person": null,
-      "name": "VÌctor Vesco",
+      "name": "V√≠ctor Vesco",
       "from": "1970",
       "to": "1992",
       "source": [
@@ -615,7 +615,7 @@
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Rosario_Central"
       ],
       "confidence": "single-source",
-      "quote": "\"1970/1992 - VÌctor Vesco\"; main page: \"El presidente VÌctor Vesco óelecto en 1970ó\"",
+      "quote": "\"1970/1992 - V√≠ctor Vesco\"; main page: \"El presidente V√≠ctor Vesco ‚Äîelecto en 1970‚Äî\"",
       "seasons_covered": [
         "1970",
         "1971",
@@ -687,35 +687,35 @@
       "season": "1967-1972",
       "role": "presidente",
       "person": null,
-      "name": "Italo GimÈnez",
+      "name": "Italo Gim√©nez",
       "from": "1964",
       "to": "1970",
       "source": [
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Col%C3%B3n"
       ],
       "confidence": "single-source",
-      "quote": "\"1964-1970: Italo GimÈnez\"",
+      "quote": "\"1964-1970: Italo Gim√©nez\"",
       "seasons_covered": [
         "1967",
         "1968",
         "1969",
         "1970"
       ],
-      "note": "\"1970: JosÈ RelaÒez Passini\" is printed inside the same span."
+      "note": "\"1970: Jos√© Rela√±ez Passini\" is printed inside the same span."
     },
     {
       "club": "colon-santa-fe",
       "season": "1967-1972",
       "role": "presidente",
       "person": null,
-      "name": "JosÈ RelaÒez Passini",
+      "name": "Jos√© Rela√±ez Passini",
       "from": "1970",
       "to": "1970",
       "source": [
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Col%C3%B3n"
       ],
       "confidence": "single-source",
-      "quote": "\"1970: JosÈ RelaÒez Passini\"",
+      "quote": "\"1970: Jos√© Rela√±ez Passini\"",
       "seasons_covered": [
         "1970"
       ],
@@ -803,18 +803,18 @@
       "season": "1967-1972",
       "role": "presidente",
       "person": null,
-      "name": "S˙per Manuel Corral",
+      "name": "S√∫per Manuel Corral",
       "from": "1972",
       "to": "1975",
       "source": [
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Uni%C3%B3n"
       ],
       "confidence": "single-source",
-      "quote": "\"1972-1975 S˙per Manuel Corral\"",
+      "quote": "\"1972-1975 S√∫per Manuel Corral\"",
       "seasons_covered": [
         "1972"
       ],
-      "note": "Name printed with 'S˙per'."
+      "note": "Name printed with 'S√∫per'."
     },
     {
       "club": "quilmes",
@@ -837,14 +837,14 @@
       "season": "1967-1972",
       "role": "presidente",
       "person": null,
-      "name": "Antonio V·zquez",
+      "name": "Antonio V√°zquez",
       "from": "1967",
       "to": "1969",
       "source": [
         "https://es.wikipedia.org/wiki/Quilmes_Atl%C3%A9tico_Club"
       ],
       "confidence": "single-source",
-      "quote": "\"Antonio V·zquez (1967-1969)\"",
+      "quote": "\"Antonio V√°zquez (1967-1969)\"",
       "seasons_covered": [
         "1967",
         "1968",
@@ -857,14 +857,14 @@
       "season": "1967-1972",
       "role": "presidente",
       "person": null,
-      "name": "Orfeo DestÈfano",
+      "name": "Orfeo Dest√©fano",
       "from": "1970",
       "to": "1970",
       "source": [
         "https://es.wikipedia.org/wiki/Quilmes_Atl%C3%A9tico_Club"
       ],
       "confidence": "single-source",
-      "quote": "\"Orfeo DestÈfano (1970)\"",
+      "quote": "\"Orfeo Dest√©fano (1970)\"",
       "seasons_covered": [
         "1970"
       ],
@@ -894,14 +894,14 @@
       "season": "1967-1972",
       "role": "presidente",
       "person": null,
-      "name": "JosÈ RodrÌguez V·zquez",
+      "name": "Jos√© Rodr√≠guez V√°zquez",
       "from": "1966",
       "to": "1970",
       "source": [
         "https://es.wikipedia.org/wiki/Club_Deportivo_Espa%C3%B1ol_(Argentina)"
       ],
       "confidence": "single-source",
-      "quote": "\"1966/70: JosÈ RodrÌguez V·zquez\"",
+      "quote": "\"1966/70: Jos√© Rodr√≠guez V√°zquez\"",
       "seasons_covered": [
         "1967",
         "1968",
@@ -915,14 +915,14 @@
       "season": "1967-1972",
       "role": "presidente",
       "person": null,
-      "name": "Adolfo GarcÌa RebÛn",
+      "name": "Adolfo Garc√≠a Reb√≥n",
       "from": "1971",
       "to": "1977",
       "source": [
         "https://es.wikipedia.org/wiki/Club_Deportivo_Espa%C3%B1ol_(Argentina)"
       ],
       "confidence": "single-source",
-      "quote": "\"1971/77: Adolfo GarcÌa RebÛn\"",
+      "quote": "\"1971/77: Adolfo Garc√≠a Reb√≥n\"",
       "seasons_covered": [
         "1971",
         "1972"
@@ -1047,14 +1047,14 @@
       "season": "1967-1972",
       "role": "presidente",
       "person": null,
-      "name": "BartolomÈ Chiappara",
+      "name": "Bartolom√© Chiappara",
       "from": "1967",
       "to": "1971",
       "source": [
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Lan%C3%BAs"
       ],
       "confidence": "single-source",
-      "quote": "\"1967/1971\" - \"BartolomÈ Chiappara\"",
+      "quote": "\"1967/1971\" - \"Bartolom√© Chiappara\"",
       "seasons_covered": [
         "1967",
         "1968",
@@ -1088,14 +1088,14 @@
       "season": "1967-1972",
       "role": "presidente",
       "person": null,
-      "name": "Carmelo JosÈ Marotta",
+      "name": "Carmelo Jos√© Marotta",
       "from": "1964",
       "to": "1967",
       "source": [
         "https://primeradivision.com.ar/club-atletico-huracan/"
       ],
       "confidence": "single-source",
-      "quote": "\"35.∫ | Carmelo JosÈ Marotta | 1964 ñ 1967 | CÌrculo Arriba Hurac·n\"",
+      "quote": "\"35.¬∫ | Carmelo Jos√© Marotta | 1964 ‚Äì 1967 | C√≠rculo Arriba Hurac√°n\"",
       "seasons_covered": [
         "1967"
       ],
@@ -1113,7 +1113,7 @@
         "https://primeradivision.com.ar/club-atletico-huracan/"
       ],
       "confidence": "single-source",
-      "quote": "\"36.∫ | Luis Seijo | 1967 ñ 1973 | AgrupaciÛn Jorge Newbery | Reelecto en 1970.\"",
+      "quote": "\"36.¬∫ | Luis Seijo | 1967 ‚Äì 1973 | Agrupaci√≥n Jorge Newbery | Reelecto en 1970.\"",
       "seasons_covered": [
         "1967",
         "1968",
@@ -1129,14 +1129,14 @@
       "season": "1967-1972",
       "role": "presidente",
       "person": null,
-      "name": "LeÛn Kolbowski",
+      "name": "Le√≥n Kolbowski",
       "from": "1959",
       "to": "1968",
       "source": [
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Atlanta"
       ],
       "confidence": "single-source",
-      "quote": "\"LeÛn Kolbowski (1959-1968)\"",
+      "quote": "\"Le√≥n Kolbowski (1959-1968)\"",
       "seasons_covered": [
         "1967",
         "1968"
@@ -1168,14 +1168,14 @@
       "season": "1967-1972",
       "role": "presidente",
       "person": null,
-      "name": "JosÈ Davilman",
+      "name": "Jos√© Davilman",
       "from": "1972",
       "to": "1974",
       "source": [
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Atlanta"
       ],
       "confidence": "single-source",
-      "quote": "\"JosÈ Davilman (1972-1974)\"",
+      "quote": "\"Jos√© Davilman (1972-1974)\"",
       "seasons_covered": [
         "1972"
       ],
@@ -1186,14 +1186,14 @@
       "season": "1967-1972",
       "role": "presidente",
       "person": null,
-      "name": "ValentÌn Su·rez",
+      "name": "Valent√≠n Su√°rez",
       "from": "1966",
       "to": "1968",
       "source": [
         "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Banfield"
       ],
       "confidence": "single-source",
-      "quote": "\"1966ñ68: ValentÌn Su·rez\"",
+      "quote": "\"1966‚Äì68: Valent√≠n Su√°rez\"",
       "seasons_covered": [
         "1967",
         "1968"
@@ -1230,7 +1230,7 @@
         "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Banfield"
       ],
       "confidence": "single-source",
-      "quote": "\"1970ñ71: Carlos Ismael Soler\"",
+      "quote": "\"1970‚Äì71: Carlos Ismael Soler\"",
       "seasons_covered": [
         "1970",
         "1971"
@@ -1242,14 +1242,14 @@
       "season": "1967-1972",
       "role": "presidente",
       "person": null,
-      "name": "ValentÌn Su·rez",
+      "name": "Valent√≠n Su√°rez",
       "from": "1972",
       "to": "1974",
       "source": [
         "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Banfield"
       ],
       "confidence": "single-source",
-      "quote": "\"1972ñ74: ValentÌn Su·rez\"",
+      "quote": "\"1972‚Äì74: Valent√≠n Su√°rez\"",
       "seasons_covered": [
         "1972"
       ],
@@ -1267,7 +1267,7 @@
         "https://en.wikipedia.org/wiki/Argentinos_Juniors"
       ],
       "confidence": "single-source",
-      "quote": "\"Domingo Deker (1966ñ70)\"",
+      "quote": "\"Domingo Deker (1966‚Äì70)\"",
       "seasons_covered": [
         "1967",
         "1968",
@@ -1281,20 +1281,20 @@
       "season": "1967-1972",
       "role": "presidente",
       "person": null,
-      "name": "Arturo GracÌa V·zquez",
+      "name": "Arturo Grac√≠a V√°zquez",
       "from": "1970",
       "to": "1973",
       "source": [
         "https://en.wikipedia.org/wiki/Argentinos_Juniors"
       ],
       "confidence": "single-source",
-      "quote": "\"Arturo GracÌa V·zquez (1970ñ73)\"",
+      "quote": "\"Arturo Grac√≠a V√°zquez (1970‚Äì73)\"",
       "seasons_covered": [
         "1970",
         "1971",
         "1972"
       ],
-      "note": "Surname spelled 'GracÌa' as printed."
+      "note": "Surname spelled 'Grac√≠a' as printed."
     },
     {
       "club": "chacarita-juniors",
@@ -1322,14 +1322,14 @@
       "season": "1967-1972",
       "role": "presidente",
       "person": null,
-      "name": "Antonio GÛmez",
+      "name": "Antonio G√≥mez",
       "from": "1971",
       "to": "1972",
       "source": [
         "https://en.wikipedia.org/wiki/Chacarita_Juniors"
       ],
       "confidence": "single-source",
-      "quote": "\"Antonio GÛmez: 1971-1972\"",
+      "quote": "\"Antonio G√≥mez: 1971-1972\"",
       "seasons_covered": [
         "1971",
         "1972"
@@ -1380,14 +1380,14 @@
       "season": "1967-1972",
       "role": "presidente",
       "person": null,
-      "name": "¡ngel Guillermo Alegre",
+      "name": "√Ångel Guillermo Alegre",
       "from": "1963",
       "to": "1971",
       "source": [
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Central_C%C3%B3rdoba_(Santiago_del_Estero)"
       ],
       "confidence": "single-source",
-      "quote": "\"1963-1971: ¡ngel Guillermo Alegre\"",
+      "quote": "\"1963-1971: √Ångel Guillermo Alegre\"",
       "seasons_covered": [
         "1967",
         "1968",
@@ -1402,14 +1402,14 @@
       "season": "1967-1972",
       "role": "presidente",
       "person": null,
-      "name": "JosÈ Alfano (hijo)",
+      "name": "Jos√© Alfano (hijo)",
       "from": "1972",
       "to": "1973",
       "source": [
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Central_C%C3%B3rdoba_(Santiago_del_Estero)"
       ],
       "confidence": "single-source",
-      "quote": "\"1972-1973: JosÈ Alfano (hijo)\"",
+      "quote": "\"1972-1973: Jos√© Alfano (hijo)\"",
       "seasons_covered": [
         "1972"
       ],
@@ -1431,21 +1431,21 @@
       "seasons_covered": [
         "1967"
       ],
-      "note": "Interior Nacional entrant 1968+. Previous row printed \"Salvador MartÌnez (1924-1965)\" as is."
+      "note": "Interior Nacional entrant 1968+. Previous row printed \"Salvador Mart√≠nez (1924-1965)\" as is."
     },
     {
       "club": "belgrano-cordoba",
       "season": "1967-1972",
       "role": "presidente",
       "person": null,
-      "name": "Francisco GarcÌa",
+      "name": "Francisco Garc√≠a",
       "from": "1968",
       "to": "1969",
       "source": [
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Belgrano"
       ],
       "confidence": "single-source",
-      "quote": "\"Francisco GarcÌa (1968-1969)\"",
+      "quote": "\"Francisco Garc√≠a (1968-1969)\"",
       "seasons_covered": [
         "1968",
         "1969"
