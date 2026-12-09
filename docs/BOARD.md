@@ -59,8 +59,10 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | RB3-ARG81B | Primera B 1981-84: tables, results, promotion/relegation (RSSSF arg2-81..84 raw HTML, same shapes as RB3-ARG77B) | merged (research d3837cbba) | 1,848 league results (22 clubs x 42 rounds a year), 45 playoff rows, promedios 1983-84, 32 movements; 1984 re-sums exact, other years differ by awards/suspensions/unexplained printed faults (noted) |
 | RB3-ARG81CL | resolve the 137 new -ar-unresolved clubs of RB3-ARG81R (Nacional guests first); reuse RB3-ARG73CL/77CL ids | running | `b3/R-RB3-ARG81CL` |
 | RB3-ARG81CD | Primera C and D 1981-84: tables, results, promotion (es Wikipedia season articles + RSSSF; same shapes as RB3-ARG77CD) | merged (research 99cad12c7) | es Wikipedia: 2,032 results (C 1,562 incl. Reducido; D 1981 433, D 1983-84 playoffs only, D 1982 none printed), 26 table files, C promedios 1983-84; 2 printed faults noted |
-| RB3-ARG85R | Primera 1985-86 to 1987-88 (first European-calendar seasons) + Nacional 1985: tables, results, Liguilla/pre-Libertadores, promedios, relegation (RSSSF raw HTML, same shapes as RB3-ARG81R) | running | `b3/R-RB3-ARG85R` |
+| RB3-ARG85R | Primera 1985-86 to 1987-88 (first European-calendar seasons) + Nacional 1985: tables, results, Liguilla/pre-Libertadores, promedios, relegation (RSSSF raw HTML, same shapes as RB3-ARG81R) | merged (research 9144a5f7e) | 2,929 results, 413 table rows (Primera re-sums exact; Nacional 1985 groups computed; 24 Interior rows contradict results), promedios, 29 qualifiers, club-name fold list; 162 new -ar-unresolved |
 | RB3-ARG85B | Primera B / Primera B Nacional 1985-86 to 1987-88 (the 1986 split into B Metropolitana and B Nacional): tables, results, promotion (RSSSF raw HTML, same shapes as RB3-ARG81B) | running | `b3/R-RB3-ARG85B` |
+| RB3-ARG88R | Primera 1988-89 to 1990-91 (Apertura/Clausura from 1990-91): tables, results, Liguillas, promedios, relegation (RSSSF raw HTML, same shapes as RB3-ARG85R) | running | `b3/R-RB3-ARG88R` |
+| RB3-ARG85CL | resolve the 162 new -ar-unresolved clubs of RB3-ARG85R (after RB3-ARG81CL; reuse its ids) | todo | |
 
 ## Ready to take (2026-12-05 evening, WS PM; either machine, claim above first; D69: no freeze)
 **1965 era (D72/D73), in dependency order; WS pulls 4 at a time, B3 may claim any card whose deps are merged:**
