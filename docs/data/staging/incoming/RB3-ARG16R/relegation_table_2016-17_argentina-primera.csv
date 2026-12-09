@@ -1,0 +1,31 @@
+season,pos,club_id,pts_2014,pts_2015,pts_2016,pts_2016-17,pts_total,seasons_played,average,status,source,printed_points,printed_matches,average_computed,goal_average,note
+2016-17,1,boca-juniors,31,64,20,63,178,4,1.873,,SRC:https://www.rsssf.org/tablesa/arg2017.html,31+64+20+63,95,1.8737,,
+2016-17,2,racing-club-avellaneda,41,57,24,55,177,4,1.863,,SRC:https://www.rsssf.org/tablesa/arg2017.html,41+57+24+55,95,1.8632,,
+2016-17,3,san-lorenzo-de-almagro,26,61,34,53,174,4,1.831,,SRC:https://www.rsssf.org/tablesa/arg2017.html,26+61+34+53,95,1.8316,,
+2016-17,4,estudiantes-la-plata,31,51,32,56,170,4,1.789,,SRC:https://www.rsssf.org/tablesa/arg2017.html,31+51+32+56,95,1.7895,,
+2016-17,5,club-atletico-independiente,33,54,27,53,167,4,1.757,,SRC:https://www.rsssf.org/tablesa/arg2017.html,33+54+27+53,95,1.7579,,
+2016-17,6,club-atletico-lanus,35,42,38,50,165,4,1.736,,SRC:https://www.rsssf.org/tablesa/arg2017.html,35+42+38+50,95,1.7368,,
+2016-17,7,river-plate-buenos-aires,39,49,18,56,162,4,1.705,,SRC:https://www.rsssf.org/tablesa/arg2017.html,39+49+18+56,95,1.7053,,
+2016-17,8,rosario-central,21,59,20,44,144,4,1.515,,SRC:https://www.rsssf.org/tablesa/arg2017.html,21+59+20+44,95,1.5158,,
+2016-17,9,banfield-athletic-club,20,50,15,54,139,4,1.463,,SRC:https://www.rsssf.org/tablesa/arg2017.html,20+50+15+54,95,1.4632,,
+2016-17,10,gimnasia-y-esgrima-la-plata,24,44,25,43,136,4,1.431,,SRC:https://www.rsssf.org/tablesa/arg2017.html,24+44+25+43,95,1.4316,,
+2016-17,11,talleres-cordoba,,,,42,42,1,1.400,,SRC:https://www.rsssf.org/tablesa/arg2017.html,42,30,1.4000,,"blank column(s) as printed absent: 2014,2015,2016"
+2016-17,12,club-atletico-tucuman,,,30,33,63,2,1.369,,SRC:https://www.rsssf.org/tablesa/arg2017.html,30+33,46,1.3696,,"blank column(s) as printed absent: 2014,2015"
+2016-17,13,newells-old-boys,25,40,16,49,130,4,1.368,,SRC:https://www.rsssf.org/tablesa/arg2017.html,25+40+16+49,95,1.3684,,
+2016-17,14,godoy-cruz-antonio-tomba,21,32,33,43,129,4,1.357,,SRC:https://www.rsssf.org/tablesa/arg2017.html,21+32+33+43,95,1.3579,,
+2016-17,15,defensa-y-justicia,20,32,25,49,126,4,1.326,,SRC:https://www.rsssf.org/tablesa/arg2017.html,20+32+25+49,95,1.3263,,
+2016-17,16,colon-santa-fe,,34,17,49,100,3,1.315,,SRC:https://www.rsssf.org/tablesa/arg2017.html,34+17+49,76,1.3158,,blank column(s) as printed absent: 2014
+2016-17,17,club-atletico-tigre,26,46,20,31,123,4,1.294,,SRC:https://www.rsssf.org/tablesa/arg2017.html,26+46+20+31,95,1.2947,,
+2016-17,18,club-atletico-union-santa-fe,,41,22,32,95,3,1.250,,SRC:https://www.rsssf.org/tablesa/arg2017.html,41+22+32,76,1.2500,,blank column(s) as printed absent: 2014
+2016-17,19,club-atletico-belgrano,25,51,16,26,118,4,1.242,,SRC:https://www.rsssf.org/tablesa/arg2017.html,25+51+16+26,95,1.2421,,
+2016-17,20,club-atletico-san-martin-san-juan,,37,23,33,93,3,1.223,,SRC:https://www.rsssf.org/tablesa/arg2017.html,37+23+33,76,1.2237,,blank column(s) as printed absent: 2014
+2016-17,21,velez-sarsfield,25,29,24,37,115,4,1.210,,SRC:https://www.rsssf.org/tablesa/arg2017.html,25+29+24+37,95,1.2105,,
+2016-17,22,club-atletico-patronato,,,20,34,54,2,1.173,,SRC:https://www.rsssf.org/tablesa/arg2017.html,20+34,46,1.1739,,"blank column(s) as printed absent: 2014,2015"
+2016-17,23,arsenal-de-sarandi,26,27,27,27,107,4,1.126,,SRC:https://www.rsssf.org/tablesa/arg2017.html,26+27+27+27,95,1.1263,,
+2016-17,24,club-atletico-olimpo,19,36,13,38,106,4,1.115,,SRC:https://www.rsssf.org/tablesa/arg2017.html,19+36+13+38,95,1.1158,,
+2016-17,25,club-atletico-huracan,,30,25,29,84,3,1.105,,SRC:https://www.rsssf.org/tablesa/arg2017.html,30+25+29,76,1.1053,,blank column(s) as printed absent: 2014
+2016-17,26,club-atletico-temperley,,30,16,37,83,3,1.092,,SRC:https://www.rsssf.org/tablesa/arg2017.html,30+16+37,76,1.0921,,blank column(s) as printed absent: 2014
+2016-17,27,aldosivi,,40,17,25,82,3,1.078,relegated to second level,SRC:https://www.rsssf.org/tablesa/arg2017.html,40+17+25,76,1.0789,,blank column(s) as printed absent: 2014
+2016-17,28,quilmes-cricket-club,12,45,15,25,97,4,1.021,relegated to second level,SRC:https://www.rsssf.org/tablesa/arg2017.html,12+45+15+25,95,1.0211,,
+2016-17,29,club-atletico-de-rafaela,25,23,9,37,94,4,0.989,relegated to second level,SRC:https://www.rsssf.org/tablesa/arg2017.html,25+23+9+37,95,0.9895,,
+2016-17,30,club-atletico-sarmiento-junin,,30,17,28,75,3,0.986,relegated to second level,SRC:https://www.rsssf.org/tablesa/arg2017.html,30+17+28,76,0.9868,,blank column(s) as printed absent: 2014

@@ -1,0 +1,21 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2013-14,1,velez-sarsfield,38,17,10,11,58,42,61,printed note: (Pre Libertadores Playoff),SRC:https://www.rsssf.org/tablesa/arg2014.html
+2013-14,2,boca-juniors,38,17,10,11,50,34,61,"printed note: (Pre Libertadores Playoff); printed GA 34, re-summed from the Inicial and Final results 39 (P, W, D, L, GF and points equal)",SRC:https://www.rsssf.org/tablesa/arg2014.html
+2013-14,3,san-lorenzo-de-almagro,38,16,12,10,48,40,60,"printed GA 40, re-summed from the Inicial and Final results 37 (P, W, D, L, GF and points equal)",SRC:https://www.rsssf.org/tablesa/arg2014.html
+2013-14,4,club-atletico-lanus,38,16,11,11,53,43,59,"printed GA 43, re-summed from the Inicial and Final results 41 (P, W, D, L, GF and points equal)",SRC:https://www.rsssf.org/tablesa/arg2014.html
+2013-14,5,estudiantes-la-plata,38,14,17,7,36,40,59,"printed GA 40, re-summed from the Inicial and Final results 25 (P, W, D, L, GF and points equal)",SRC:https://www.rsssf.org/tablesa/arg2014.html
+2013-14,6,river-plate-buenos-aires,38,16,10,12,40,45,58,"printed GA 45, re-summed from the Inicial and Final results 29 (P, W, D, L, GF and points equal)",SRC:https://www.rsssf.org/tablesa/arg2014.html
+2013-14,7,gimnasia-y-esgrima-la-plata,38,15,12,11,45,32,57,"printed GA 32, re-summed from the Inicial and Final results 43 (P, W, D, L, GF and points equal)",SRC:https://www.rsssf.org/tablesa/arg2014.html
+2013-14,8,newells-old-boys,38,14,14,10,49,38,56,"printed GA 38, re-summed from the Inicial and Final results 39 (P, W, D, L, GF and points equal)",SRC:https://www.rsssf.org/tablesa/arg2014.html
+2013-14,9,godoy-cruz-antonio-tomba,38,15,11,12,40,46,56,"printed GA 46, re-summed from the Inicial and Final results 35 (P, W, D, L, GF and points equal)",SRC:https://www.rsssf.org/tablesa/arg2014.html
+2013-14,10,rosario-central,38,14,12,12,43,42,54,"printed GA 42, re-summed from the Inicial and Final results 45 (P, W, D, L, GF and points equal)",SRC:https://www.rsssf.org/tablesa/arg2014.html
+2013-14,11,club-atletico-olimpo,38,13,11,14,38,47,50,"printed GA 47, re-summed from the Inicial and Final results 41 (P, W, D, L, GF and points equal)",SRC:https://www.rsssf.org/tablesa/arg2014.html
+2013-14,12,club-atletico-belgrano,38,11,16,11,45,45,49,"printed GA 45, re-summed from the Inicial and Final results 41 (P, W, D, L, GF and points equal)",SRC:https://www.rsssf.org/tablesa/arg2014.html
+2013-14,13,club-atletico-tigre,38,12,13,13,34,49,49,"printed GA 49, re-summed from the Inicial and Final results 35 (P, W, D, L, GF and points equal)",SRC:https://www.rsssf.org/tablesa/arg2014.html
+2013-14,14,club-atletico-de-rafaela,38,12,13,13,47,40,49,"printed GA 40, re-summed from the Inicial and Final results 53 (P, W, D, L, GF and points equal)",SRC:https://www.rsssf.org/tablesa/arg2014.html
+2013-14,15,arsenal-de-sarandi,38,12,12,14,41,41,48,"printed GA 41, re-summed from the Inicial and Final results 47 (P, W, D, L, GF and points equal)",SRC:https://www.rsssf.org/tablesa/arg2014.html
+2013-14,16,quilmes-cricket-club,38,12,9,17,30,23,45,"printed GA 23, re-summed from the Inicial and Final results 45 (P, W, D, L, GF and points equal)",SRC:https://www.rsssf.org/tablesa/arg2014.html
+2013-14,17,argentinos-juniors,38,10,10,18,26,66,40,"printed GA 66, re-summed from the Inicial and Final results 40 (P, W, D, L, GF and points equal)",SRC:https://www.rsssf.org/tablesa/arg2014.html
+2013-14,18,all-boys,38,8,13,17,33,59,37,"printed GA 59, re-summed from the Inicial and Final results 46 (P, W, D, L, GF and points equal)",SRC:https://www.rsssf.org/tablesa/arg2014.html
+2013-14,19,colon-santa-fe,38,11,9,18,22,55,36,"printed note: [-6]; Colón 6 points deducted (printed [-6]; see the Inicial table note); printed GA 55, re-summed from the Inicial and Final results 38 (P, W, D, L, GF and points equal)",SRC:https://www.rsssf.org/tablesa/arg2014.html
+2013-14,20,racing-club-avellaneda,38,8,9,21,31,58,33,"printed GA 58, re-summed from the Inicial and Final results 48 (P, W, D, L, GF and points equal)",SRC:https://www.rsssf.org/tablesa/arg2014.html

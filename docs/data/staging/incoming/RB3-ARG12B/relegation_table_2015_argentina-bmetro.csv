@@ -1,0 +1,23 @@
+season,pos,club_id,pts_2012-13,pts_2013-14,pts_2014,pts_2015,pts_total,matches_played,average,status,source,average_computed,note
+2015,1,club-atletico-defensores-de-belgrano,35,61,,79,79,42,1.880,,SRC:https://www.rsssf.org/tablesa/arg2015a.html,1.8810,"column 2012-13 printed struck through (<s>) as printed, not counted in the total; column 2013-14 printed struck through (<s>) as printed, not counted in the total"
+2015,2,estudiantes-buenos-aires,63,48,41,80,232,142,1.633,,SRC:https://www.rsssf.org/tablesa/arg2015a.html,1.6338,
+2015,3,brown-de-adrogue-1965,63,,19,81,163,102,1.598,,SRC:https://www.rsssf.org/tablesa/arg2015a.html,1.5980,
+2015,4,club-atletico-atlanta,65,65,16,73,219,142,1.542,,SRC:https://www.rsssf.org/tablesa/arg2015a.html,1.5423,
+2015,5,platense,70,64,23,57,214,142,1.507,,SRC:https://www.rsssf.org/tablesa/arg2015a.html,1.5070,
+2015,6,barracas-central,56,58,33,64,211,142,1.485,,SRC:https://www.rsssf.org/tablesa/arg2015a.html,1.4859,
+2015,7,villa-san-carlos-ar-unresolved,72,,31,42,145,102,1.421,,SRC:https://www.rsssf.org/tablesa/arg2015a.html,1.4216,
+2015,8,club-tristan-suarez,50,51,39,58,198,142,1.394,,SRC:https://www.rsssf.org/tablesa/arg2015a.html,1.3944,
+2015,9,club-deportivo-moron,47,56,31,62,196,142,1.380,,SRC:https://www.rsssf.org/tablesa/arg2015a.html,1.3803,
+2015,10,club-almagro,64,53,14,60,191,142,1.345,,SRC:https://www.rsssf.org/tablesa/arg2015a.html,1.3451,
+2015,11,flandria-1965,48,35,,54,54,42,1.285,,SRC:https://www.rsssf.org/tablesa/arg2015a.html,1.2857,"column 2012-13 printed struck through (<s>) as printed, not counted in the total; column 2013-14 printed struck through (<s>) as printed, not counted in the total"
+2015,12,club-atletico-acassuso,48,47,37,47,179,142,1.260,,SRC:https://www.rsssf.org/tablesa/arg2015a.html,1.2606,
+2015,13,fenix-buenos-aires-1965,,60,15,53,128,102,1.254,,SRC:https://www.rsssf.org/tablesa/arg2015a.html,1.2549,
+2015,14,deportivo-armenio-ar-unresolved,58,47,22,46,173,142,1.218,,SRC:https://www.rsssf.org/tablesa/arg2015a.html,1.2183,
+2015,15,deportivo-riestra,,,,51,51,42,1.214,,SRC:https://www.rsssf.org/tablesa/arg2015a.html,1.2143,
+2015,16,club-almirante-brown,,,32,43,75,62,1.209,,SRC:https://www.rsssf.org/tablesa/arg2015a.html,1.2097,
+2015,17,comunicaciones-buenos-aires-1965,54,44,19,51,168,142,1.183,,SRC:https://www.rsssf.org/tablesa/arg2015a.html,1.1831,
+2015,18,uai-urquiza-ar-unresolved,,47,26,45,118,102,1.156,,SRC:https://www.rsssf.org/tablesa/arg2015a.html,1.1569,
+2015,19,deportivo-espanol-buenos-aires,,,26,44,70,62,1.129,,SRC:https://www.rsssf.org/tablesa/arg2015a.html,1.1290,
+2015,20,club-atletico-colegiales-argentina,44,30,18,56,148,142,1.042,,SRC:https://www.rsssf.org/tablesa/arg2015a.html,1.0423,
+2015,21,deportivo-merlo-ar-unresolved,,53,16,37,106,102,1.039,Relegated,SRC:https://www.rsssf.org/tablesa/arg2015a.html,1.0392,
+2015,22,sportivo-italiano-ar-unresolved,,,15,44,59,62,0.951,Relegated,SRC:https://www.rsssf.org/tablesa/arg2015a.html,0.9516,

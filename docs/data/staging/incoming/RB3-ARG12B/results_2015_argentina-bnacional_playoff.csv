@@ -1,0 +1,8 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2015-11-19,ramon-santamarina-tandil,ferro-carril-oeste,2,2,,SRC:https://www.rsssf.org/tablesa/arg2015a.html,"Municipal General San Martín, Tandil",reducido,semifinals-first-leg,
+2015-11-19,instituto-atletico-central-cordoba,club-atletico-patronato,1,1,,SRC:https://www.rsssf.org/tablesa/arg2015a.html,"Juan Domingo Perón, Córdoba",reducido,semifinals-first-leg,
+2015-11-25,club-atletico-patronato,instituto-atletico-central-cordoba,3,1,,SRC:https://www.rsssf.org/tablesa/arg2015a.html,"Presbítero Bartolomé Grella, Paraná",reducido,semifinals-second-leg,
+2015-11-25,ferro-carril-oeste,ramon-santamarina-tandil,0,2,,SRC:https://www.rsssf.org/tablesa/arg2015a.html,"Arquitecto Ricardo Etcheverri, CABA",reducido,semifinals-second-leg,
+2015-11-29,ramon-santamarina-tandil,club-atletico-patronato,3,1,,SRC:https://www.rsssf.org/tablesa/arg2015a.html,"Municipal General San Martín, Tandil",reducido,final-first-leg,
+2015-12-06,club-atletico-patronato,ramon-santamarina-tandil,2,0,,SRC:https://www.rsssf.org/tablesa/arg2015a.html,"Presbítero Bartolomé Grella, Paraná",reducido,final-second-leg,"printed note: [pso, Presbítero Bartolomé Grella, Paraná]"
+2015-11-25,gimnasia-y-esgrima-de-mendoza,guillermo-brown-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg2015a.html,"Diego Armando Maradona, CABA",relegation-playoff,match,"printed note: [pso, Diego Armando Maradona, CABA]"

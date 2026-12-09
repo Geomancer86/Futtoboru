@@ -1,0 +1,21 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2009-10,1,argentinos-juniors,19,12,5,2,35,23,41,printed note: Champions,SRC:https://www.rsssf.org/tablesa/arg2010.html
+2009-10,2,estudiantes-la-plata,19,12,4,3,33,14,40,,SRC:https://www.rsssf.org/tablesa/arg2010.html
+2009-10,3,godoy-cruz-antonio-tomba,19,11,4,4,28,14,37,,SRC:https://www.rsssf.org/tablesa/arg2010.html
+2009-10,4,club-atletico-independiente,19,10,4,5,25,18,34,,SRC:https://www.rsssf.org/tablesa/arg2010.html
+2009-10,5,banfield-athletic-club,19,9,5,5,24,16,32,,SRC:https://www.rsssf.org/tablesa/arg2010.html
+2009-10,6,newells-old-boys,19,8,6,5,32,18,30,,SRC:https://www.rsssf.org/tablesa/arg2010.html
+2009-10,7,club-atletico-lanus,19,8,5,6,25,23,29,,SRC:https://www.rsssf.org/tablesa/arg2010.html
+2009-10,8,racing-club-avellaneda,19,9,2,8,21,22,29,,SRC:https://www.rsssf.org/tablesa/arg2010.html
+2009-10,9,velez-sarsfield,19,7,6,6,25,20,27,,SRC:https://www.rsssf.org/tablesa/arg2010.html
+2009-10,10,club-atletico-huracan,19,7,5,7,21,22,26,,SRC:https://www.rsssf.org/tablesa/arg2010.html
+2009-10,11,club-atletico-tigre,19,7,3,9,28,26,24,,SRC:https://www.rsssf.org/tablesa/arg2010.html
+2009-10,12,gimnasia-y-esgrima-la-plata,19,6,6,7,21,29,24,,SRC:https://www.rsssf.org/tablesa/arg2010.html
+2009-10,13,river-plate-buenos-aires,19,6,4,9,16,21,22,,SRC:https://www.rsssf.org/tablesa/arg2010.html
+2009-10,14,colon-santa-fe,19,4,9,6,20,32,21,,SRC:https://www.rsssf.org/tablesa/arg2010.html
+2009-10,15,san-lorenzo-de-almagro,19,6,2,11,16,21,20,,SRC:https://www.rsssf.org/tablesa/arg2010.html
+2009-10,16,boca-juniors,19,5,5,9,28,35,20,,SRC:https://www.rsssf.org/tablesa/arg2010.html
+2009-10,17,rosario-central,19,3,10,6,12,19,19,,SRC:https://www.rsssf.org/tablesa/arg2010.html
+2009-10,18,arsenal-de-sarandi,19,5,4,10,19,33,19,,SRC:https://www.rsssf.org/tablesa/arg2010.html
+2009-10,19,chacarita-juniors,19,4,1,14,22,33,13,,SRC:https://www.rsssf.org/tablesa/arg2010.html
+2009-10,20,club-atletico-tucuman,19,1,10,8,14,26,13,,SRC:https://www.rsssf.org/tablesa/arg2010.html

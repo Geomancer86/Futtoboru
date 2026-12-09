@@ -1,0 +1,27 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2021,1,colon-santa-fe,16,9,5,2,29,11,32,"printed note: (Santa Fe, S)",SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,2,velez-sarsfield,14,10,2,2,23,13,32,"printed note: (Liniers, C)",SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,3,boca-juniors,15,6,6,3,23,13,24,"printed note: (La Boca, C)",SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,4,estudiantes-la-plata,14,6,5,3,16,10,23,"printed note: (La Plata, B)",SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,5,racing-club-avellaneda,16,6,5,5,14,15,23,"printed note: (Avellaneda, B)",SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,6,river-plate-buenos-aires,14,6,4,4,26,12,22,"printed note: (Belgrano, C)",SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,7,club-atletico-independiente,15,6,3,6,16,12,21,"printed note: (Avellaneda, B)",SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,8,talleres-cordoba,14,5,6,3,20,17,21,"printed note: (Córdoba, X)",SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,9,san-lorenzo-de-almagro,13,6,3,4,16,16,21,"printed note: (Flores, C)",SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,10,banfield-athletic-club,13,5,5,3,14,12,20,"printed note: (Banfield, B)",SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,11,argentinos-juniors,13,5,4,4,14,11,19,"printed note: (La Paternal, C)",SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,12,club-atletico-lanus,13,6,1,6,18,18,19,"printed note: (Lanús Este, B)",SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,13,club-atletico-union-santa-fe,13,4,7,2,12,14,19,"printed note: (Santa Fe, S)",SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,14,club-atletico-tucuman,13,5,3,5,24,20,18,"printed note: (San Miguel de Tucumán, T)",SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,15,rosario-central,13,5,3,5,16,18,18,"printed note: (Rosario, S)",SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,16,club-atletico-central-cordoba-santiago-del-estero,13,4,5,4,14,17,17,"printed note: (Santiago del Estero, G)",SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,17,gimnasia-y-esgrima-la-plata,13,3,6,4,15,20,15,"printed note: (La Plata, B)",SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,18,godoy-cruz-antonio-tomba,13,4,3,6,18,24,15,"printed note: (Godoy Cruz, M)",SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,19,platense,13,4,2,7,12,19,14,"printed note: (Florida, B)",SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,20,club-atletico-huracan,13,2,7,4,14,17,13,"printed note: (Parque de los Patricios, C)",SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,21,club-atletico-patronato,13,4,0,9,12,17,12,"printed note: (Paraná, E)",SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,22,defensa-y-justicia,13,3,3,7,15,21,12,"printed note: (Florencio Varela, B)",SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,23,club-atletico-sarmiento-junin,13,2,6,5,10,19,12,"printed note: (Junín, B)",SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,24,arsenal-de-sarandi,13,3,3,7,11,23,12,"printed note: (Sarandí, B)",SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,25,aldosivi,13,3,2,8,15,21,11,"printed note: (Mar del Plata, B)",SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,26,newells-old-boys,13,2,5,6,14,21,11,"printed note: (Rosario, S)",SRC:https://www.rsssf.org/tablesa/arg2021.html

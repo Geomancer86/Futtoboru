@@ -1,0 +1,307 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2012-08-12,canuelas-ar-unresolved,ituzaingo-1965,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Jorge Alfredo Arín,season,1,kick-off as printed: 15:30
+2012-08-12,argentino-de-rosario-ar-unresolved,deportivo-paraguayo-1965,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,José María Olaeta,season,1,
+2012-08-14,atlas-ar-unresolved,san-martin-de-burzaco-ar-unresolved,3,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Ricardo Puga,season,1,kick-off as printed: 15:30
+2012-08-14,argentino-de-quilmes,centro-espanol-ar-unresolved,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Argentino de Quilmes,season,1,printed note: Partido suspendido por falta de luz natural y tormenta a los 11 minutos del segundo tiempo cuando empataban 0 a 0. Se completan los 34 minutos restantes el miércoles 3 de octubre a las 15:35 horas.
+2012-08-14,yupanqui-ar-unresolved,puerto-nuevo-ar-unresolved,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Juan Antonio Arias,season,1,printed note: Partido suspendido por tormenta en el entretiempo cuando empataban 1 a 1. Se completan los 45 minutos restantes el miércoles 10 de octubre a las 15:30 horas.
+2012-09-19,central-ballester-ar-unresolved,lugano-ar-unresolved,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Franco Muggeri,season,1,kick-off as printed: 15:30
+2012-10-03,muniz-ar-unresolved,juventud-unida-san-miguel-1965,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Carlos Barraza,season,1,kick-off as printed: 15:30
+2012-10-10,claypole-ar-unresolved,leandro-n-alem-1965,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Rodolfo Vicente Capocasa,season,1,kick-off as printed: 15:30
+2012-10-17,deportivo-riestra,victoriano-arenas-1965,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Guillermo Laza,season,1,kick-off as printed: 15:30
+2012-08-19,leandro-n-alem-1965,deportivo-riestra,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Leandro N. Alem,season,2,kick-off as printed: 15:30
+2012-08-20,deportivo-paraguayo-1965,claypole-ar-unresolved,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Juan Antonio Arias,season,2,kick-off as printed: 15:30
+2012-08-20,victoriano-arenas-1965,central-ballester-ar-unresolved,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Saturnino Moure,season,2,
+2012-08-20,ituzaingo-1965,muniz-ar-unresolved,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Ituzaingó,season,2,
+2012-08-20,juventud-unida-san-miguel-1965,argentino-de-quilmes,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Franco Muggeri,season,2,
+2012-08-20,centro-espanol-ar-unresolved,atlas-ar-unresolved,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Nueva España (Dep. Español),season,2,
+2012-08-21,lugano-ar-unresolved,canuelas-ar-unresolved,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,República de Italia,season,2,kick-off as printed: 15:30
+2012-08-21,san-martin-de-burzaco-ar-unresolved,puerto-nuevo-ar-unresolved,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Francisco Boga,season,2,kick-off as printed: 15:40
+2012-08-22,argentino-de-rosario-ar-unresolved,yupanqui-ar-unresolved,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,José María Olaeta,season,2,kick-off as printed: 15:40
+2012-08-25,yupanqui-ar-unresolved,san-martin-de-burzaco-ar-unresolved,1,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Juan Antonio Arias,season,3,kick-off as printed: 15:30
+2012-08-25,central-ballester-ar-unresolved,leandro-n-alem-1965,4,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Franco Muggeri,season,3,
+2012-08-25,atlas-ar-unresolved,juventud-unida-san-miguel-1965,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Ricardo Puga,season,3,
+2012-08-25,canuelas-ar-unresolved,victoriano-arenas-1965,0,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Jorge Alfredo Arín,season,3,kick-off as printed: 15:35
+2012-08-26,deportivo-riestra,deportivo-paraguayo-1965,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Guillermo Laza,season,3,kick-off as printed: 15:30
+2012-08-26,puerto-nuevo-ar-unresolved,centro-espanol-ar-unresolved,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Rubén Carlos Vallejos,season,3,
+2012-08-26,argentino-de-quilmes,ituzaingo-1965,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Argentino de Quilmes,season,3,kick-off as printed: 15:35
+2012-08-27,muniz-ar-unresolved,lugano-ar-unresolved,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Malvinas Argentinas,season,3,kick-off as printed: 15:30
+2012-08-28,claypole-ar-unresolved,argentino-de-rosario-ar-unresolved,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Rodolfo Vicente Capocasa,season,3,kick-off as printed: 15:30
+2012-09-01,lugano-ar-unresolved,argentino-de-quilmes,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,República de Italia,season,4,kick-off as printed: 11:00
+2012-09-01,claypole-ar-unresolved,yupanqui-ar-unresolved,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Rodolfo Vicente Capocasa,season,4,kick-off as printed: 15:30
+2012-09-01,victoriano-arenas-1965,muniz-ar-unresolved,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Saturnino Moure,season,4,
+2012-09-01,ituzaingo-1965,atlas-ar-unresolved,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Ituzaingó,season,4,
+2012-09-01,juventud-unida-san-miguel-1965,puerto-nuevo-ar-unresolved,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Franco Muggeri,season,4,
+2012-09-01,leandro-n-alem-1965,canuelas-ar-unresolved,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Leandro N. Alem,season,4,
+2012-09-02,centro-espanol-ar-unresolved,san-martin-de-burzaco-ar-unresolved,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Nueva España,season,4,kick-off as printed: 15:30
+2012-09-02,argentino-de-rosario-ar-unresolved,deportivo-riestra,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,José María Olaeta,season,4,
+2012-09-02,deportivo-paraguayo-1965,central-ballester-ar-unresolved,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Juan Antonio Arias,season,4,
+2012-09-07,san-martin-de-burzaco-ar-unresolved,juventud-unida-san-miguel-1965,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Francisco Boga,season,5,kick-off as printed: 15:45
+2012-09-08,yupanqui-ar-unresolved,centro-espanol-ar-unresolved,0,4,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Juan Antonio Arias,season,5,kick-off as printed: 15:30
+2012-09-08,atlas-ar-unresolved,lugano-ar-unresolved,4,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Ricardo Puga,season,5,
+2012-09-08,canuelas-ar-unresolved,deportivo-paraguayo-1965,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Jorge Alfredo Arín,season,5,
+2012-09-08,argentino-de-quilmes,victoriano-arenas-1965,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Argentino de Quilmes,season,5,
+2012-09-08,central-ballester-ar-unresolved,argentino-de-rosario-ar-unresolved,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Franco Muggeri,season,5,
+2012-09-09,muniz-ar-unresolved,leandro-n-alem-1965,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Malvinas Argentinas,season,5,kick-off as printed: 15:30
+2012-09-09,puerto-nuevo-ar-unresolved,ituzaingo-1965,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Rubén Carlos Vallejos,season,5,
+2012-09-10,deportivo-riestra,claypole-ar-unresolved,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Guillermo Laza,season,5,kick-off as printed: 15:30
+2012-09-15,argentino-de-rosario-ar-unresolved,canuelas-ar-unresolved,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,José María Olaeta,season,6,kick-off as printed: 15:30
+2012-09-15,leandro-n-alem-1965,argentino-de-quilmes,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Leandro N. Alem,season,6,
+2012-09-15,victoriano-arenas-1965,atlas-ar-unresolved,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Saturnino Moure,season,6,
+2012-09-15,lugano-ar-unresolved,puerto-nuevo-ar-unresolved,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,República de Italia,season,6,
+2012-09-15,ituzaingo-1965,san-martin-de-burzaco-ar-unresolved,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Ituzaingó,season,6,kick-off as printed: 15:35
+2012-09-16,claypole-ar-unresolved,central-ballester-ar-unresolved,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Rodolfo Vicente Capocasa,season,6,kick-off as printed: 15:30
+2012-09-16,deportivo-paraguayo-1965,muniz-ar-unresolved,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Juan Antonio Arias,season,6,
+2012-09-16,juventud-unida-san-miguel-1965,centro-espanol-ar-unresolved,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Franco Muggeri,season,6,
+2012-09-18,deportivo-riestra,yupanqui-ar-unresolved,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Guillermo Laza,season,6,kick-off as printed: 15:30
+2012-09-22,yupanqui-ar-unresolved,juventud-unida-san-miguel-1965,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Juan Antonio Arias,season,7,kick-off as printed: 15:30
+2012-09-22,san-martin-de-burzaco-ar-unresolved,lugano-ar-unresolved,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Francisco Boga,season,7,
+2012-09-22,puerto-nuevo-ar-unresolved,victoriano-arenas-1965,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Rubén Carlos Vallejos,season,7,
+2012-09-22,central-ballester-ar-unresolved,deportivo-riestra,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Franco Muggeri,season,7,
+2012-09-23,argentino-de-quilmes,deportivo-paraguayo-1965,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Argentino de Quilmes,season,7,kick-off as printed: 11:00
+2012-09-23,muniz-ar-unresolved,argentino-de-rosario-ar-unresolved,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Malvinas Argentinas,season,7,kick-off as printed: 15:30
+2012-09-23,canuelas-ar-unresolved,claypole-ar-unresolved,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Jorge Alfredo Arín,season,7,
+2012-09-24,atlas-ar-unresolved,leandro-n-alem-1965,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Ricardo Puga,season,7,kick-off as printed: 15:30
+2012-09-24,centro-espanol-ar-unresolved,ituzaingo-1965,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Nueva España,season,7,
+2012-09-29,central-ballester-ar-unresolved,yupanqui-ar-unresolved,3,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Franco Muggeri,season,8,kick-off as printed: 15:30
+2012-09-29,lugano-ar-unresolved,centro-espanol-ar-unresolved,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,República de Italia,season,8,
+2012-09-29,argentino-de-rosario-ar-unresolved,argentino-de-quilmes,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,José María Olaeta,season,8,
+2012-09-29,ituzaingo-1965,juventud-unida-san-miguel-1965,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Ituzaingó,season,8,
+2012-09-30,claypole-ar-unresolved,muniz-ar-unresolved,1,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Rodolfo Vicente Capocasa,season,8,kick-off as printed: 11:00
+2012-09-30,deportivo-riestra,canuelas-ar-unresolved,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Guillermo Laza,season,8,kick-off as printed: 15:35
+2012-10-01,deportivo-paraguayo-1965,atlas-ar-unresolved,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Juan Antonio Arias,season,8,kick-off as printed: 15:30
+2012-10-01,victoriano-arenas-1965,san-martin-de-burzaco-ar-unresolved,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Saturnino Moure,season,8,
+2012-10-01,leandro-n-alem-1965,puerto-nuevo-ar-unresolved,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Leandro N. Alem,season,8,kick-off as printed: 15:40
+2012-10-05,canuelas-ar-unresolved,central-ballester-ar-unresolved,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Jorge Alfredo Arín,season,9,kick-off as printed: 15:30
+2012-10-06,yupanqui-ar-unresolved,ituzaingo-1965,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Juan Antonio Arias,season,9,kick-off as printed: 15:30
+2012-10-06,juventud-unida-san-miguel-1965,lugano-ar-unresolved,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Franco Muggeri,season,9,
+2012-10-06,san-martin-de-burzaco-ar-unresolved,leandro-n-alem-1965,3,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Francisco Boga,season,9,
+2012-10-06,argentino-de-quilmes,claypole-ar-unresolved,4,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Argentino de Quilmes,season,9,
+2012-10-07,muniz-ar-unresolved,deportivo-riestra,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Malvinas Argentinas,season,9,kick-off as printed: 11:00
+2012-10-07,puerto-nuevo-ar-unresolved,deportivo-paraguayo-1965,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Rubén Carlos Vallejos,season,9,kick-off as printed: 15:30
+2012-10-08,centro-espanol-ar-unresolved,victoriano-arenas-1965,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Nueva España,season,9,kick-off as printed: 15:30
+2012-10-08,atlas-ar-unresolved,argentino-de-rosario-ar-unresolved,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Ricardo Puga,season,9,
+2012-10-13,argentino-de-rosario-ar-unresolved,puerto-nuevo-ar-unresolved,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,José María Olaeta,season,10,kick-off as printed: 15:30
+2012-10-13,victoriano-arenas-1965,juventud-unida-san-miguel-1965,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Saturnino Moure,season,10,
+2012-10-13,claypole-ar-unresolved,atlas-ar-unresolved,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Rodolfo Vicente Capocasa,season,10,kick-off as printed: 15:40
+2012-10-13,central-ballester-ar-unresolved,muniz-ar-unresolved,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Franco Muggeri,season,10,
+2012-10-14,deportivo-paraguayo-1965,san-martin-de-burzaco-ar-unresolved,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Juan Antonio Arias,season,10,kick-off as printed: 15:30
+2012-10-14,leandro-n-alem-1965,centro-espanol-ar-unresolved,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Leandro N. Alem,season,10,
+2012-10-14,deportivo-riestra,argentino-de-quilmes,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Guillermo Laza,season,10,kick-off as printed: 15:35
+2012-10-15,lugano-ar-unresolved,ituzaingo-1965,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Juan Antonio Arias,season,10,kick-off as printed: 15:30
+2012-10-15,canuelas-ar-unresolved,yupanqui-ar-unresolved,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Jorge Alfredo Arín,season,10,kick-off as printed: 15:35
+2012-10-19,argentino-de-quilmes,central-ballester-ar-unresolved,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Argentino de Quilmes,season,11,kick-off as printed: 15:30
+2012-10-19,muniz-ar-unresolved,canuelas-ar-unresolved,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Malvinas Argentinas,season,11,
+2012-10-19,juventud-unida-san-miguel-1965,leandro-n-alem-1965,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Franco Muggeri,season,11,
+2012-10-19,yupanqui-ar-unresolved,lugano-ar-unresolved,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Juan Antonio Arias,season,11,kick-off as printed: 15:35
+2012-10-19,puerto-nuevo-ar-unresolved,claypole-ar-unresolved,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Rubén Carlos Vallejos,season,11,kick-off as printed: 15:45
+2012-10-21,centro-espanol-ar-unresolved,deportivo-paraguayo-1965,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Nueva España,season,11,kick-off as printed: 15:30
+2012-10-24,ituzaingo-1965,victoriano-arenas-1965,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Ituzaingó,season,11,kick-off as printed: 15:30
+2012-10-24,san-martin-de-burzaco-ar-unresolved,argentino-de-rosario-ar-unresolved,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Francisco Boga,season,11,
+2012-11-21,atlas-ar-unresolved,deportivo-riestra,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Ricardo Puga,season,11,kick-off as printed: 17:00
+2012-10-27,muniz-ar-unresolved,yupanqui-ar-unresolved,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Malvinas Argentinas,season,12,kick-off as printed: 15:30
+2012-10-27,canuelas-ar-unresolved,argentino-de-quilmes,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Jorge Alfredo Arín,season,12,
+2012-10-27,argentino-de-rosario-ar-unresolved,centro-espanol-ar-unresolved,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,José María Olaeta,season,12,
+2012-10-27,victoriano-arenas-1965,lugano-ar-unresolved,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Saturnino Moure,season,12,
+2012-10-27,central-ballester-ar-unresolved,atlas-ar-unresolved,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Franco Muggeri,season,12,kick-off as printed: 15:40
+2012-10-28,claypole-ar-unresolved,san-martin-de-burzaco-ar-unresolved,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Rodolfo Vicente Capocasa,season,12,kick-off as printed: 11:05
+2012-10-28,deportivo-paraguayo-1965,juventud-unida-san-miguel-1965,1,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Juan Antonio Arias,season,12,kick-off as printed: 15:30
+2012-10-28,leandro-n-alem-1965,ituzaingo-1965,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Leandro N. Alem,season,12,
+2012-10-28,deportivo-riestra,puerto-nuevo-ar-unresolved,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Guillermo Laza,season,12,
+2012-11-03,yupanqui-ar-unresolved,victoriano-arenas-1965,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Juan Antonio Arias,season,13,kick-off as printed: 15:30
+2012-11-03,argentino-de-quilmes,muniz-ar-unresolved,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Argentino de Quilmes,season,13,
+2012-11-03,atlas-ar-unresolved,canuelas-ar-unresolved,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Ricardo Puga,season,13,kick-off as printed: 15:35
+2012-11-04,lugano-ar-unresolved,leandro-n-alem-1965,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,José Moraños,season,13,kick-off as printed: 15:30
+2012-11-04,ituzaingo-1965,deportivo-paraguayo-1965,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Ituzaingó,season,13,
+2012-11-04,juventud-unida-san-miguel-1965,argentino-de-rosario-ar-unresolved,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Franco Muggeri,season,13,
+2012-11-04,san-martin-de-burzaco-ar-unresolved,deportivo-riestra,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Francisco Boga,season,13,
+2012-11-04,puerto-nuevo-ar-unresolved,central-ballester-ar-unresolved,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Rubén Carlos Vallejos,season,13,
+2012-11-04,centro-espanol-ar-unresolved,claypole-ar-unresolved,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Nueva España,season,13,kick-off as printed: 15:35
+2012-11-10,argentino-de-rosario-ar-unresolved,ituzaingo-1965,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,José María Olaeta,season,14,kick-off as printed: 15:30
+2012-11-10,muniz-ar-unresolved,atlas-ar-unresolved,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Malvinas Argentinas,season,14,kick-off as printed: 15:40
+2012-11-11,deportivo-paraguayo-1965,lugano-ar-unresolved,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Juan Antonio Arias,season,14,kick-off as printed: 15:30
+2012-11-11,leandro-n-alem-1965,victoriano-arenas-1965,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Leandro N. Alem,season,14,
+2012-11-12,argentino-de-quilmes,yupanqui-ar-unresolved,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Argentino de Quilmes,season,14,kick-off as printed: 17:00
+2012-11-12,central-ballester-ar-unresolved,san-martin-de-burzaco-ar-unresolved,4,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Franco Muggeri,season,14,
+2012-11-12,deportivo-riestra,centro-espanol-ar-unresolved,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Guillermo Laza,season,14,
+2012-11-12,canuelas-ar-unresolved,puerto-nuevo-ar-unresolved,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Jorge Alfredo Arín,season,14,
+2012-11-12,claypole-ar-unresolved,juventud-unida-san-miguel-1965,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Rodolfo Vicente Capocasa,season,14,kick-off as printed: 17:10
+2012-11-17,yupanqui-ar-unresolved,leandro-n-alem-1965,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Juan Antonio Arias,season,15,kick-off as printed: 17:00
+2012-11-17,lugano-ar-unresolved,argentino-de-rosario-ar-unresolved,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,José Moraños,season,15,
+2012-11-17,ituzaingo-1965,claypole-ar-unresolved,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Ituzaingó,season,15,
+2012-11-17,atlas-ar-unresolved,argentino-de-quilmes,0,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Ricardo Puga,season,15,
+2012-11-17,victoriano-arenas-1965,deportivo-paraguayo-1965,3,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Saturnino Moure,season,15,
+2012-11-18,puerto-nuevo-ar-unresolved,muniz-ar-unresolved,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Rubén Carlos Vallejos,season,15,kick-off as printed: 17:00
+2012-11-18,juventud-unida-san-miguel-1965,deportivo-riestra,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Franco Muggeri,season,15,
+2012-11-18,san-martin-de-burzaco-ar-unresolved,canuelas-ar-unresolved,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Francisco Boga,season,15,
+2012-11-19,centro-espanol-ar-unresolved,central-ballester-ar-unresolved,4,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Nueva España,season,15,kick-off as printed: 17:00
+2012-11-24,central-ballester-ar-unresolved,juventud-unida-san-miguel-1965,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Ituzaingó,season,16,kick-off as printed: 17:00
+2012-11-24,atlas-ar-unresolved,yupanqui-ar-unresolved,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Ricardo Puga,season,16,
+2012-11-24,argentino-de-quilmes,puerto-nuevo-ar-unresolved,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Argentino de Quilmes,season,16,
+2012-11-24,canuelas-ar-unresolved,centro-espanol-ar-unresolved,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Jorge Alfredo Arín,season,16,
+2012-11-24,muniz-ar-unresolved,san-martin-de-burzaco-ar-unresolved,1,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Malvinas Argentinas,season,16,kick-off as printed: 17:05
+2012-11-24,argentino-de-rosario-ar-unresolved,victoriano-arenas-1965,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,José María Olaeta,season,16,kick-off as printed: 17:15
+2012-11-25,deportivo-riestra,ituzaingo-1965,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Guillermo Laza,season,16,kick-off as printed: 17:00
+2012-11-26,deportivo-paraguayo-1965,leandro-n-alem-1965,0,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Juan Antonio Arias,season,16,kick-off as printed: 17:00
+2012-11-26,claypole-ar-unresolved,lugano-ar-unresolved,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Rodolfo Vicente Capocasa,season,16,
+2012-12-01,juventud-unida-san-miguel-1965,canuelas-ar-unresolved,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Franco Muggeri,season,17,kick-off as printed: 17:00
+2012-12-01,san-martin-de-burzaco-ar-unresolved,argentino-de-quilmes,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Francisco Boga,season,17,
+2012-12-01,puerto-nuevo-ar-unresolved,atlas-ar-unresolved,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Rubén Carlos Vallejos,season,17,
+2012-12-01,ituzaingo-1965,central-ballester-ar-unresolved,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Ituzaingó,season,17,
+2012-12-01,leandro-n-alem-1965,argentino-de-rosario-ar-unresolved,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Leandro N. Alem,season,17,
+2012-12-01,yupanqui-ar-unresolved,deportivo-paraguayo-1965,3,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Juan Antonio Arias,season,17,
+2012-12-01,lugano-ar-unresolved,deportivo-riestra,2,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,José Moraños,season,17,kick-off as printed: 17:05
+2012-12-03,victoriano-arenas-1965,claypole-ar-unresolved,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Saturnino Moure,season,17,kick-off as printed: 17:00
+2012-12-04,centro-espanol-ar-unresolved,muniz-ar-unresolved,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Nueva España,season,17,kick-off as printed: 17:00
+2012-12-08,victoriano-arenas-1965,deportivo-riestra,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Saturnino Moure,season,18,kick-off as printed: 17:00
+2012-12-08,juventud-unida-san-miguel-1965,muniz-ar-unresolved,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Franco Muggeri,season,18,
+2012-12-08,lugano-ar-unresolved,central-ballester-ar-unresolved,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,José Moraños,season,18,
+2012-12-09,puerto-nuevo-ar-unresolved,yupanqui-ar-unresolved,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Rubén Carlos Vallejos,season,18,kick-off as printed: 17:00
+2012-12-09,ituzaingo-1965,canuelas-ar-unresolved,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Ituzaingó,season,18,
+2012-12-09,centro-espanol-ar-unresolved,argentino-de-quilmes,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Nueva España,season,18,kick-off as printed: 17:20
+2012-12-10,san-martin-de-burzaco-ar-unresolved,atlas-ar-unresolved,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Francisco Boga,season,18,kick-off as printed: 17:00
+2012-12-10,deportivo-paraguayo-1965,argentino-de-rosario-ar-unresolved,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Juan Antonio Arias,season,18,kick-off as printed: 17:30
+2012-12-12,leandro-n-alem-1965,claypole-ar-unresolved,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Leandro N. Alem,season,18,kick-off as printed: 17:05
+2012-12-15,yupanqui-ar-unresolved,argentino-de-rosario-ar-unresolved,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Juan Antonio Arias,season,19,kick-off as printed: 17:00
+2012-12-15,atlas-ar-unresolved,centro-espanol-ar-unresolved,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Ricardo Puga,season,19,
+2012-12-15,canuelas-ar-unresolved,lugano-ar-unresolved,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Jorge Alfredo Arín,season,19,
+2012-12-15,argentino-de-quilmes,juventud-unida-san-miguel-1965,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Argentino de Quilmes,season,19,
+2012-12-15,puerto-nuevo-ar-unresolved,san-martin-de-burzaco-ar-unresolved,1,4,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Villa Dálmine,season,19,kick-off as printed: 17:05
+2012-12-16,deportivo-riestra,leandro-n-alem-1965,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Guillermo Laza,season,19,kick-off as printed: 17:00
+2012-12-16,central-ballester-ar-unresolved,victoriano-arenas-1965,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Franco Muggeri,season,19,
+2012-12-16,claypole-ar-unresolved,deportivo-paraguayo-1965,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Rodolfo Vicente Capocasa,season,19,
+2012-12-17,muniz-ar-unresolved,ituzaingo-1965,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Ricardo Puga,season,19,kick-off as printed: 17:00
+2013-02-16,juventud-unida-san-miguel-1965,atlas-ar-unresolved,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Franco Muggeri,season,20,kick-off as printed: 17:00
+2013-02-16,ituzaingo-1965,argentino-de-quilmes,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Ituzaingó,season,20,
+2013-02-16,lugano-ar-unresolved,muniz-ar-unresolved,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,José Moraños,season,20,
+2013-02-16,victoriano-arenas-1965,canuelas-ar-unresolved,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Saturnino Moure,season,20,
+2013-02-16,leandro-n-alem-1965,central-ballester-ar-unresolved,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Leandro N. Alem,season,20,
+2013-02-17,argentino-de-rosario-ar-unresolved,claypole-ar-unresolved,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,José María Olaeta,season,20,kick-off as printed: 17:00
+2013-02-18,deportivo-paraguayo-1965,deportivo-riestra,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Juan Antonio Arias,season,20,kick-off as printed: 17:00
+2013-02-18,san-martin-de-burzaco-ar-unresolved,yupanqui-ar-unresolved,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Francisco Boga,season,20,kick-off as printed: 17:05
+2013-02-19,centro-espanol-ar-unresolved,puerto-nuevo-ar-unresolved,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Nueva España,season,20,kick-off as printed: 17:00
+2013-02-23,yupanqui-ar-unresolved,claypole-ar-unresolved,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Juan Antonio Arias,season,21,kick-off as printed: 17:00
+2013-02-24,central-ballester-ar-unresolved,deportivo-paraguayo-1965,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Franco Muggeri (Juventud Unida),season,21,kick-off as printed: 17:00
+2013-02-24,canuelas-ar-unresolved,leandro-n-alem-1965,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Jorge Alfredo Arín,season,21,
+2013-02-24,atlas-ar-unresolved,ituzaingo-1965,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Ricardo Puga,season,21,
+2013-02-24,san-martin-de-burzaco-ar-unresolved,centro-espanol-ar-unresolved,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Francisco Boga,season,21,
+2013-02-24,puerto-nuevo-ar-unresolved,juventud-unida-san-miguel-1965,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Rubén Carlos Vallejos,season,21,kick-off as printed: 17:25
+2013-02-25,argentino-de-quilmes,lugano-ar-unresolved,4,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Argentino de Quilmes,season,21,kick-off as printed: 17:00
+2013-02-25,muniz-ar-unresolved,victoriano-arenas-1965,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Ramón Roque Martín,season,21,kick-off as printed: 17:10
+2013-02-26,deportivo-riestra,argentino-de-rosario-ar-unresolved,4,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Guillermo Laza,season,21,kick-off as printed: 17:00
+2013-03-02,lugano-ar-unresolved,atlas-ar-unresolved,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,José Moraños,season,22,kick-off as printed: 17:00
+2013-03-02,leandro-n-alem-1965,muniz-ar-unresolved,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Leandro N. Alem,season,22,
+2013-03-03,juventud-unida-san-miguel-1965,san-martin-de-burzaco-ar-unresolved,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Franco Muggeri,season,22,kick-off as printed: 17:00
+2013-03-03,ituzaingo-1965,puerto-nuevo-ar-unresolved,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Ituzaingó,season,22,
+2013-03-03,argentino-de-rosario-ar-unresolved,central-ballester-ar-unresolved,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,José María Olaeta,season,22,
+2013-03-03,claypole-ar-unresolved,deportivo-riestra,0,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Rodolfo Vicente Capocasa,season,22,
+2013-03-04,centro-espanol-ar-unresolved,yupanqui-ar-unresolved,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Nueva España,season,22,kick-off as printed: 17:00
+2013-03-04,victoriano-arenas-1965,argentino-de-quilmes,2,4,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Saturnino Moure,season,22,
+2013-03-04,deportivo-paraguayo-1965,canuelas-ar-unresolved,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Juan Antonio Arias,season,22,
+2013-03-09,yupanqui-ar-unresolved,deportivo-riestra,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Juan Antonio Arias,season,23,kick-off as printed: 17:00
+2013-03-09,atlas-ar-unresolved,victoriano-arenas-1965,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Ricardo Puga,season,23,
+2013-03-09,canuelas-ar-unresolved,argentino-de-rosario-ar-unresolved,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Jorge Alfredo Arín,season,23,
+2013-03-09,san-martin-de-burzaco-ar-unresolved,ituzaingo-1965,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Francisco Boga,season,23,
+2013-03-09,central-ballester-ar-unresolved,claypole-ar-unresolved,2,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Franco Muggeri,season,23,
+2013-03-10,puerto-nuevo-ar-unresolved,lugano-ar-unresolved,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Rubén Carlos Vallejos,season,23,kick-off as printed: 17:00
+2013-03-10,muniz-ar-unresolved,deportivo-paraguayo-1965,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Ramón Roque Martín,season,23,
+2013-03-11,argentino-de-quilmes,leandro-n-alem-1965,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Argentino de Quilmes,season,23,kick-off as printed: 17:00
+2013-03-12,centro-espanol-ar-unresolved,juventud-unida-san-miguel-1965,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Nueva España,season,23,kick-off as printed: 17:00
+2013-03-16,argentino-de-rosario-ar-unresolved,muniz-ar-unresolved,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,José María Olaeta,season,24,kick-off as printed: 15:30
+2013-03-16,victoriano-arenas-1965,puerto-nuevo-ar-unresolved,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Saturnino Moure,season,24,
+2013-03-16,juventud-unida-san-miguel-1965,yupanqui-ar-unresolved,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Franco Muggeri,season,24,
+2013-03-16,ituzaingo-1965,centro-espanol-ar-unresolved,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Ituzaingó,season,24,
+2013-03-17,claypole-ar-unresolved,canuelas-ar-unresolved,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Rodolfo Vicente Capocasa,season,24,kick-off as printed: 11:10
+2013-03-17,lugano-ar-unresolved,san-martin-de-burzaco-ar-unresolved,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,José Moraños,season,24,kick-off as printed: 15:30
+2013-03-17,deportivo-paraguayo-1965,argentino-de-quilmes,0,4,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Juan Antonio Arias,season,24,
+2013-03-17,deportivo-riestra,central-ballester-ar-unresolved,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Guillermo Laza,season,24,
+2013-03-17,leandro-n-alem-1965,atlas-ar-unresolved,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Carlos Barraza,season,24,kick-off as printed: 16:00
+2013-03-23,canuelas-ar-unresolved,deportivo-riestra,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Jorge Alfredo Arín,season,25,kick-off as printed: 15:30
+2013-03-23,yupanqui-ar-unresolved,central-ballester-ar-unresolved,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Juan Antonio Arias,season,25,
+2013-03-23,atlas-ar-unresolved,deportivo-paraguayo-1965,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Ricardo Puga,season,25,kick-off as printed: 15:40
+2013-03-23,puerto-nuevo-ar-unresolved,leandro-n-alem-1965,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Rubén Carlos Vallejos,season,25,
+2013-03-24,juventud-unida-san-miguel-1965,ituzaingo-1965,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Franco Muggeri,season,25,kick-off as printed: 11:00
+2013-03-24,argentino-de-quilmes,argentino-de-rosario-ar-unresolved,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Argentino de Quilmes,season,25,kick-off as printed: 15:30
+2013-03-24,san-martin-de-burzaco-ar-unresolved,victoriano-arenas-1965,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Francisco Boga,season,25,
+2013-03-24,centro-espanol-ar-unresolved,lugano-ar-unresolved,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Nueva España,season,25,
+2013-03-25,muniz-ar-unresolved,claypole-ar-unresolved,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Ramón Roque Martín,season,25,kick-off as printed: 15:35
+2013-03-30,central-ballester-ar-unresolved,canuelas-ar-unresolved,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Franco Muggeri,season,26,kick-off as printed: 13:00
+2013-03-30,ituzaingo-1965,yupanqui-ar-unresolved,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Ituzaingó,season,26,kick-off as printed: 15:30
+2013-03-30,lugano-ar-unresolved,juventud-unida-san-miguel-1965,3,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,José Moraños,season,26,
+2013-03-30,victoriano-arenas-1965,centro-espanol-ar-unresolved,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Saturnino Moure,season,26,
+2013-03-31,argentino-de-rosario-ar-unresolved,atlas-ar-unresolved,2,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,José María Olaeta,season,26,kick-off as printed: 15:30
+2013-03-31,leandro-n-alem-1965,san-martin-de-burzaco-ar-unresolved,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Carlos Barraza,season,26,
+2013-03-31,deportivo-paraguayo-1965,puerto-nuevo-ar-unresolved,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Juan Antonio Arias,season,26,
+2013-04-01,deportivo-riestra,muniz-ar-unresolved,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Guillermo Laza,season,26,kick-off as printed: 15:30
+2013-04-01,claypole-ar-unresolved,argentino-de-quilmes,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Rodolfo Vicente Capocasa,season,26,
+2013-04-06,ituzaingo-1965,lugano-ar-unresolved,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Ituzaingó,season,27,kick-off as printed: 15:30
+2013-04-06,juventud-unida-san-miguel-1965,victoriano-arenas-1965,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Franco Muggeri,season,27,
+2013-04-07,argentino-de-quilmes,deportivo-riestra,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Argentino de Quilmes,season,27,kick-off as printed: 11:00
+2013-04-07,yupanqui-ar-unresolved,canuelas-ar-unresolved,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Juan Antonio Arias,season,27,kick-off as printed: 15:30
+2013-04-08,atlas-ar-unresolved,claypole-ar-unresolved,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Ricardo Puga,season,27,kick-off as printed: 15:30
+2013-04-08,puerto-nuevo-ar-unresolved,argentino-de-rosario-ar-unresolved,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Rubén Carlos Vallejos,season,27,
+2013-04-08,san-martin-de-burzaco-ar-unresolved,deportivo-paraguayo-1965,6,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Francisco Boga,season,27,kick-off as printed: 15:35
+2013-04-09,centro-espanol-ar-unresolved,leandro-n-alem-1965,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Nueva España,season,27,kick-off as printed: 15:30
+2013-04-09,muniz-ar-unresolved,central-ballester-ar-unresolved,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Ramón Roque Martín,season,27,kick-off as printed: 15:45
+2013-04-13,victoriano-arenas-1965,ituzaingo-1965,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Saturnino Moure,season,28,kick-off as printed: 15:30
+2013-04-13,lugano-ar-unresolved,yupanqui-ar-unresolved,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,José Moraños,season,28,
+2013-04-13,central-ballester-ar-unresolved,argentino-de-quilmes,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Franco Muggeri,season,28,
+2013-04-14,claypole-ar-unresolved,puerto-nuevo-ar-unresolved,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Rodolfo Vicente Capocasa,season,28,kick-off as printed: 11:00
+2013-04-14,argentino-de-rosario-ar-unresolved,san-martin-de-burzaco-ar-unresolved,2,4,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,José María Olaeta,season,28,kick-off as printed: 14:00
+2013-04-15,deportivo-riestra,atlas-ar-unresolved,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Guillermo Laza,season,28,kick-off as printed: 15:30
+2013-04-15,deportivo-paraguayo-1965,centro-espanol-ar-unresolved,0,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Juan Antonio Arias,season,28,
+2013-04-15,canuelas-ar-unresolved,muniz-ar-unresolved,1,4,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Jorge Alfredo Arín,season,28,
+2013-04-15,leandro-n-alem-1965,juventud-unida-san-miguel-1965,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Carlos Barraza,season,28,
+2013-04-20,ituzaingo-1965,leandro-n-alem-1965,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Ituzaingó,season,29,printed note: Partido suspendido por la invasión de la parcialidad local a los 35 minutos del segundo tiempo. El Tribunal de Disciplina lo dio terminado con este resultado. | kick-off as printed: 15:30
+2013-04-20,atlas-ar-unresolved,central-ballester-ar-unresolved,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Ricardo Puga,season,29,
+2013-04-20,lugano-ar-unresolved,victoriano-arenas-1965,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,José Moraños,season,29,
+2013-04-21,argentino-de-quilmes,canuelas-ar-unresolved,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Argentino de Quilmes,season,29,kick-off as printed: 11:00
+2013-04-21,yupanqui-ar-unresolved,muniz-ar-unresolved,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Juan Antonio Arias,season,29,
+2013-04-21,san-martin-de-burzaco-ar-unresolved,claypole-ar-unresolved,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Francisco Boga,season,29,
+2013-04-21,puerto-nuevo-ar-unresolved,deportivo-riestra,1,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Rubén Carlos Vallejos,season,29,
+2013-04-21,juventud-unida-san-miguel-1965,deportivo-paraguayo-1965,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Franco Muggeri,season,29,kick-off as printed: 15:30
+2013-04-21,centro-espanol-ar-unresolved,argentino-de-rosario-ar-unresolved,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Nueva España,season,29,
+2013-04-26,claypole-ar-unresolved,centro-espanol-ar-unresolved,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Rodolfo Vicente Capocasa,season,30,kick-off as printed: 15:30
+2013-04-26,leandro-n-alem-1965,lugano-ar-unresolved,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Leandro N. Alem,season,30,kick-off as printed: 15:40
+2013-04-27,canuelas-ar-unresolved,atlas-ar-unresolved,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Jorge Alfredo Arín,season,30,kick-off as printed: 15:30
+2013-04-27,central-ballester-ar-unresolved,puerto-nuevo-ar-unresolved,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Franco Muggeri,season,30,
+2013-04-27,victoriano-arenas-1965,yupanqui-ar-unresolved,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Saturnino Moure,season,30,
+2013-04-27,argentino-de-rosario-ar-unresolved,juventud-unida-san-miguel-1965,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,José María Olaeta,season,30,
+2013-04-28,deportivo-paraguayo-1965,ituzaingo-1965,0,4,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Juan Antonio Arias,season,30,kick-off as printed: 15:30
+2013-04-29,deportivo-riestra,san-martin-de-burzaco-ar-unresolved,1,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Guillermo Laza,season,30,kick-off as printed: 15:30
+2013-04-30,muniz-ar-unresolved,argentino-de-quilmes,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Ciudad de Libertad,season,30,kick-off as printed: 15:30
+2013-05-04,lugano-ar-unresolved,deportivo-paraguayo-1965,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,José Moraños,season,31,kick-off as printed: 15:30
+2013-05-05,juventud-unida-san-miguel-1965,claypole-ar-unresolved,5,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Franco Muggeri,season,31,kick-off as printed: 12:00
+2013-05-05,yupanqui-ar-unresolved,argentino-de-quilmes,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Juan Antonio Arias,season,31,kick-off as printed: 15:30
+2013-05-05,centro-espanol-ar-unresolved,deportivo-riestra,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Nueva España,season,31,
+2013-05-05,san-martin-de-burzaco-ar-unresolved,central-ballester-ar-unresolved,6,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Francisco Boga,season,31,kick-off as printed: 15:45
+2013-05-05,puerto-nuevo-ar-unresolved,canuelas-ar-unresolved,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Rubén Carlos Vallejos,season,31,kick-off as printed: 16:25
+2013-05-06,ituzaingo-1965,argentino-de-rosario-ar-unresolved,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Juan Antonio Arias,season,31,kick-off as printed: 15:35
+2013-05-07,atlas-ar-unresolved,muniz-ar-unresolved,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Ricardo Puga,season,31,kick-off as printed: 15:30
+2013-05-07,victoriano-arenas-1965,leandro-n-alem-1965,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Saturnino Moure,season,31,
+2013-05-11,canuelas-ar-unresolved,san-martin-de-burzaco-ar-unresolved,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Jorge Alfredo Arín,season,32,kick-off as printed: 11:00
+2013-05-11,claypole-ar-unresolved,ituzaingo-1965,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Rodolfo Vicente Capocasa,season,32,
+2013-05-11,argentino-de-quilmes,atlas-ar-unresolved,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Argentino de Quilmes,season,32,kick-off as printed: 13:00
+2013-05-11,argentino-de-rosario-ar-unresolved,lugano-ar-unresolved,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,José María Olaeta,season,32,kick-off as printed: 15:35
+2013-05-12,leandro-n-alem-1965,yupanqui-ar-unresolved,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Leandro N. Alem,season,32,kick-off as printed: 14:00
+2013-05-12,central-ballester-ar-unresolved,centro-espanol-ar-unresolved,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Franco Muggeri,season,32,kick-off as printed: 15:45
+2013-05-13,deportivo-paraguayo-1965,victoriano-arenas-1965,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Juan Antonio Arias,season,32,kick-off as printed: 15:30
+2013-05-13,deportivo-riestra,juventud-unida-san-miguel-1965,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Guillermo Laza,season,32,kick-off as printed: 15:55
+2013-05-14,muniz-ar-unresolved,puerto-nuevo-ar-unresolved,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Ciudad de Libertad,season,32,kick-off as printed: 15:45
+2013-05-17,yupanqui-ar-unresolved,atlas-ar-unresolved,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Juan Antonio Arias,season,33,kick-off as printed: 15:30
+2013-05-17,lugano-ar-unresolved,claypole-ar-unresolved,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,José Moraños,season,33,
+2013-05-18,victoriano-arenas-1965,argentino-de-rosario-ar-unresolved,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Saturnino Moure,season,33,kick-off as printed: 15:30
+2013-05-19,puerto-nuevo-ar-unresolved,argentino-de-quilmes,1,4,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Rubén Carlos Vallejos,season,33,kick-off as printed: 11:05
+2013-05-19,centro-espanol-ar-unresolved,canuelas-ar-unresolved,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Nueva España,season,33,kick-off as printed: 15:30
+2013-05-20,leandro-n-alem-1965,deportivo-paraguayo-1965,3,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Leandro N. Alem,season,33,kick-off as printed: 15:30
+2013-05-20,juventud-unida-san-miguel-1965,central-ballester-ar-unresolved,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Franco Muggeri,season,33,
+2013-05-20,san-martin-de-burzaco-ar-unresolved,muniz-ar-unresolved,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Francisco Boga,season,33,kick-off as printed: 15:50
+2013-05-21,ituzaingo-1965,deportivo-riestra,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Juan Antonio Arias,season,33,kick-off as printed: 15:35
+2013-05-25,deportivo-riestra,lugano-ar-unresolved,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Guillermo Laza,season,34,kick-off as printed: 15:30
+2013-05-25,argentino-de-quilmes,san-martin-de-burzaco-ar-unresolved,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Argentino de Quilmes,season,34,
+2013-05-25,muniz-ar-unresolved,centro-espanol-ar-unresolved,1,4,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,José Moraños,season,34,
+2013-05-25,argentino-de-rosario-ar-unresolved,leandro-n-alem-1965,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,José María Olaeta,season,34,
+2013-05-25,central-ballester-ar-unresolved,ituzaingo-1965,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Franco Muggeri,season,34,
+2013-05-25,canuelas-ar-unresolved,juventud-unida-san-miguel-1965,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Jorge Alfredo Arín,season,34,
+2013-05-26,claypole-ar-unresolved,victoriano-arenas-1965,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Rodolfo Vicente Capocasa,season,34,kick-off as printed: 11:00
+2013-05-26,atlas-ar-unresolved,puerto-nuevo-ar-unresolved,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Ricardo Puga,season,34,kick-off as printed: 15:30
+2013-05-26,deportivo-paraguayo-1965,yupanqui-ar-unresolved,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13,Juan Antonio Arias,season,34,

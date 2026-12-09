@@ -1,0 +1,21 @@
+season,pos,club_id,pts_2009-10,pts_2010-11,pts_2011-12,pts_total,matches_played,average,status,source,average_computed,note
+2011-12,1,river-plate-buenos-aires,,,73,73,38,1.921,,SRC:https://www.rsssf.org/tablesa/arg2012.html,1.9211,
+2011-12,2,quilmes-cricket-club,64,,72,136,76,1.789,,SRC:https://www.rsssf.org/tablesa/arg2012.html,1.7895,
+2011-12,3,instituto-atletico-central-cordoba,60,51,70,181,114,1.587,,SRC:https://www.rsssf.org/tablesa/arg2012.html,1.5877,"printed average 1,587 != total/MP 1.5877"
+2011-12,4,rosario-central,,50,69,119,76,1.565,,SRC:https://www.rsssf.org/tablesa/arg2012.html,1.5658,"printed average 1,565 != total/MP 1.5658"
+2011-12,5,gimnasia-y-esgrima-la-plata,,,54,54,38,1.421,,SRC:https://www.rsssf.org/tablesa/arg2012.html,1.4211,
+2011-12,6,club-almirante-brown,,52,55,107,76,1.407,,SRC:https://www.rsssf.org/tablesa/arg2012.html,1.4079,"printed average 1,407 != total/MP 1.4079"
+2011-12,7,club-atletico-patronato,,50,56,106,76,1.394,,SRC:https://www.rsssf.org/tablesa/arg2012.html,1.3947,"printed average 1,394 != total/MP 1.3947"
+2011-12,8,boca-unidos-corrientes-ar-unresolved,48,52,57,157,114,1.377,,SRC:https://www.rsssf.org/tablesa/arg2012.html,1.3772,
+2011-12,9,ferro-carril-oeste,49,47,56,152,114,1.333,,SRC:https://www.rsssf.org/tablesa/arg2012.html,1.3333,
+2011-12,10,defensa-y-justicia,52,43,54,149,114,1.307,,SRC:https://www.rsssf.org/tablesa/arg2012.html,1.3070,
+2011-12,11,aldosivi,42,52,53,147,114,1.289,,SRC:https://www.rsssf.org/tablesa/arg2012.html,1.2895,
+2011-12,12,gimnasia-y-esgrima-de-jujuy,54,54,34,142,114,1.245,,SRC:https://www.rsssf.org/tablesa/arg2012.html,1.2456,"printed average 1,245 != total/MP 1.2456"
+2011-12,13,deportivo-merlo-ar-unresolved,46,51,43,140,114,1.228,,SRC:https://www.rsssf.org/tablesa/arg2012.html,1.2281,
+2011-12,14,club-atletico-tucuman,,51,42,93,76,1.223,,SRC:https://www.rsssf.org/tablesa/arg2012.html,1.2237,"printed average 1,223 != total/MP 1.2237"
+2011-12,15,club-atletico-huracan,,,46,46,38,1.210,,SRC:https://www.rsssf.org/tablesa/arg2012.html,1.2105,
+2011-12,16,club-sportivo-independiente-rivadavia,47,40,45,132,114,1.157,,SRC:https://www.rsssf.org/tablesa/arg2012.html,1.1579,"printed average 1,157 != total/MP 1.1579"
+2011-12,17,chacarita-juniors,,44,32,76,76,1.000,Relegation playoff,SRC:https://www.rsssf.org/tablesa/arg2012.html,1.0000,
+2011-12,18,guillermo-brown-ar-unresolved,,,38,38,38,1.000,Relegation playoff,SRC:https://www.rsssf.org/tablesa/arg2012.html,1.0000,
+2011-12,19,club-sportivo-desamparados,,,37,37,38,0.973,Relegated,SRC:https://www.rsssf.org/tablesa/arg2012.html,0.9737,"printed average 0,973 != total/MP 0.9737"
+2011-12,20,club-atletico-atlanta,,,34,34,38,0.894,Relegated,SRC:https://www.rsssf.org/tablesa/arg2012.html,0.8947,"printed average 0,894 != total/MP 0.8947"

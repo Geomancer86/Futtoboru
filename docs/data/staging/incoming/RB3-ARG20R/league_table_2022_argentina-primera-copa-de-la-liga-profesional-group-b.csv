@@ -1,0 +1,15 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2022,1,estudiantes-la-plata,14,8,4,2,33,20,28,printed note: (Quarter finals),SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,2,boca-juniors,14,7,6,1,19,11,27,printed note: (Quarter finals),SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,3,club-atletico-tigre,14,5,5,4,17,12,20,printed note: (Quarter finals),SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,4,aldosivi,14,6,2,6,17,16,20,printed note: (Quarter finals),SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,5,barracas-central,14,6,1,7,17,24,19,,SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,6,velez-sarsfield,14,4,6,4,13,12,18,,SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,7,club-atletico-huracan,14,5,3,6,17,19,18,,SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,8,arsenal-de-sarandi,14,3,8,3,20,19,17,,SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,9,colon-santa-fe,14,3,7,4,18,19,16,,SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,10,club-atletico-independiente,14,3,7,4,17,18,16,,SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,11,godoy-cruz-antonio-tomba,14,3,7,4,21,24,16,,SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,12,club-atletico-lanus,14,3,6,5,17,18,15,,SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,13,club-atletico-central-cordoba-santiago-del-estero,14,3,6,5,17,23,15,,SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,14,rosario-central,14,4,2,8,16,20,14,,SRC:https://www.rsssf.org/tablesa/arg2022.html

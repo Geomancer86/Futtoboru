@@ -1,0 +1,21 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2006-07,1,club-atletico-acassuso,19,11,7,1,25,12,40,Apertura Winners,SRC:https://www.rsssf.org/tablesa/arg4-07.html
+2006-07,2,jj-urquiza-1965,19,10,8,1,35,15,38,,SRC:https://www.rsssf.org/tablesa/arg4-07.html
+2006-07,3,barracas-central,19,10,5,4,30,16,35,,SRC:https://www.rsssf.org/tablesa/arg4-07.html
+2006-07,4,canuelas-ar-unresolved,19,9,4,6,27,15,31,,SRC:https://www.rsssf.org/tablesa/arg4-07.html
+2006-07,5,fenix-buenos-aires-1965,19,9,4,6,26,22,31,,SRC:https://www.rsssf.org/tablesa/arg4-07.html
+2006-07,6,lujan-1965,19,8,5,6,23,18,29,,SRC:https://www.rsssf.org/tablesa/arg4-07.html
+2006-07,7,deportivo-laferrere-ar-unresolved,19,7,8,4,24,22,29,,SRC:https://www.rsssf.org/tablesa/arg4-07.html
+2006-07,8,sacachispas-1965,19,9,2,8,22,26,29,,SRC:https://www.rsssf.org/tablesa/arg4-07.html
+2006-07,9,argentino-de-rosario-ar-unresolved,19,7,6,6,18,19,27,,SRC:https://www.rsssf.org/tablesa/arg4-07.html
+2006-07,10,club-atletico-colegiales-argentina,19,7,5,7,25,20,26,,SRC:https://www.rsssf.org/tablesa/arg4-07.html
+2006-07,11,villa-san-carlos-ar-unresolved,19,6,8,5,26,25,26,,SRC:https://www.rsssf.org/tablesa/arg4-07.html
+2006-07,12,san-martin-de-burzaco-ar-unresolved,19,7,5,7,14,20,26,,SRC:https://www.rsssf.org/tablesa/arg4-07.html
+2006-07,13,villa-dalmine,19,6,5,8,19,19,23,,SRC:https://www.rsssf.org/tablesa/arg4-07.html
+2006-07,14,sportivo-dock-sud,19,6,4,9,19,32,22,,SRC:https://www.rsssf.org/tablesa/arg4-07.html
+2006-07,15,club-atletico-san-miguel,19,4,8,7,19,21,20,,SRC:https://www.rsssf.org/tablesa/arg4-07.html
+2006-07,16,barracas-bolivar-ar-unresolved,19,5,5,9,23,33,20,,SRC:https://www.rsssf.org/tablesa/arg4-07.html
+2006-07,17,general-lamadrid-1965,19,4,6,9,19,21,18,,SRC:https://www.rsssf.org/tablesa/arg4-07.html
+2006-07,18,ituzaingo-1965,19,4,6,9,13,26,18,,SRC:https://www.rsssf.org/tablesa/arg4-07.html
+2006-07,19,argentino-de-merlo-ar-unresolved,19,4,3,12,11,26,15,,SRC:https://www.rsssf.org/tablesa/arg4-07.html
+2006-07,20,excursionistas-buenos-aires,19,2,4,13,13,25,10,,SRC:https://www.rsssf.org/tablesa/arg4-07.html

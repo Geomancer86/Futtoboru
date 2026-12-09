@@ -1,0 +1,21 @@
+season,pos,club_id,pts_2004-05,pts_2005-06,pts_2006-07,pts_total,matches_played,average,status,source,average_computed,note
+2006-07,1,club-atletico-acassuso,52,38,76,166,104,1.5962,,SRC:https://www.rsssf.org/tablesa/arg4-07.html,1.5962,
+2006-07,2,deportivo-laferrere-ar-unresolved,,,57,57,38,1.5000,,SRC:https://www.rsssf.org/tablesa/arg4-07.html,1.5000,
+2006-07,3,argentino-de-rosario-ar-unresolved,,43,55,98,66,1.4848,,SRC:https://www.rsssf.org/tablesa/arg4-07.html,1.4848,
+2006-07,4,jj-urquiza-1965,46,30,72,148,104,1.4231,,SRC:https://www.rsssf.org/tablesa/arg4-07.html,1.4231,
+2006-07,5,villa-dalmine,62,32,53,147,104,1.4135,,SRC:https://www.rsssf.org/tablesa/arg4-07.html,1.4135,
+2006-07,6,sacachispas-1965,49,42,54,145,104,1.3942,,SRC:https://www.rsssf.org/tablesa/arg4-07.html,1.3942,
+2006-07,7,fenix-buenos-aires-1965,,42,50,92,66,1.3939,,SRC:https://www.rsssf.org/tablesa/arg4-07.html,1.3939,
+2006-07,8,barracas-bolivar-ar-unresolved,44,46,54,144,104,1.3846,,SRC:https://www.rsssf.org/tablesa/arg4-07.html,1.3846,
+2006-07,9,club-atletico-colegiales-argentina,50,39,55,144,104,1.3846,,SRC:https://www.rsssf.org/tablesa/arg4-07.html,1.3846,
+2006-07,10,barracas-central,46,32,64,142,104,1.3654,,SRC:https://www.rsssf.org/tablesa/arg4-07.html,1.3654,
+2006-07,11,lujan-1965,35,53,53,141,104,1.3558,,SRC:https://www.rsssf.org/tablesa/arg4-07.html,1.3558,
+2006-07,12,general-lamadrid-1965,58,30,53,141,104,1.3558,,SRC:https://www.rsssf.org/tablesa/arg4-07.html,1.3558,
+2006-07,13,argentino-de-merlo-ar-unresolved,60,39,42,141,104,1.3558,,SRC:https://www.rsssf.org/tablesa/arg4-07.html,1.3558,
+2006-07,14,excursionistas-buenos-aires,66,43,30,139,104,1.3365,,SRC:https://www.rsssf.org/tablesa/arg4-07.html,1.3365,
+2006-07,15,canuelas-ar-unresolved,52,33,42,127,104,1.2212,,SRC:https://www.rsssf.org/tablesa/arg4-07.html,1.2212,
+2006-07,16,villa-san-carlos-ar-unresolved,57,22,48,127,104,1.2212,,SRC:https://www.rsssf.org/tablesa/arg4-07.html,1.2212,
+2006-07,17,san-martin-de-burzaco-ar-unresolved,42,34,46,122,104,1.1731,,SRC:https://www.rsssf.org/tablesa/arg4-07.html,1.1731,
+2006-07,18,sportivo-dock-sud,34,36,45,115,104,1.1058,,SRC:https://www.rsssf.org/tablesa/arg4-07.html,1.1058,
+2006-07,19,club-atletico-san-miguel,36,34,43,111,104,1.0865,Relegation Playoff,SRC:https://www.rsssf.org/tablesa/arg4-07.html,1.0673,"printed total 111, season columns sum 113; printed average 1,0865, total/MP 1.0673"
+2006-07,20,ituzaingo-1965,48,,40,88,76,1.0526,Relegated,SRC:https://www.rsssf.org/tablesa/arg4-07.html,1.1579,"printed average 1,0526, total/MP 1.1579"

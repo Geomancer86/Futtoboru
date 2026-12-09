@@ -1,0 +1,11 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2010-04-24,san-martin-de-burzaco-ar-unresolved,victoriano-arenas-1965,2,0,,SRC:https://www.rsssf.org/tablesa/arg5-2010.html,,reducido,quarterfinals,
+2010-04-25,argentino-de-quilmes,sportivo-dock-sud,1,1,,SRC:https://www.rsssf.org/tablesa/arg5-2010.html,,reducido,quarterfinals,
+2010-04-25,liniers-1965,canuelas-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg5-2010.html,,reducido,quarterfinals,
+2010-04-25,yupanqui-ar-unresolved,atlas-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/arg5-2010.html,Riestra,reducido,quarterfinals,
+2010-04-28,argentino-de-quilmes,liniers-1965,1,2,,SRC:https://www.rsssf.org/tablesa/arg5-2010.html,,reducido,semifinals-leg1,
+2010-04-28,atlas-ar-unresolved,san-martin-de-burzaco-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg5-2010.html,,reducido,semifinals-leg1,
+2010-05-02,liniers-1965,argentino-de-quilmes,2,1,,SRC:https://www.rsssf.org/tablesa/arg5-2010.html,,reducido,semifinals-leg2,
+2010-05-03,san-martin-de-burzaco-ar-unresolved,atlas-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg5-2010.html,,reducido,semifinals-leg2,
+2010-05-08,liniers-1965,san-martin-de-burzaco-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg5-2010.html,,reducido,final-leg1,
+2010-05-13,san-martin-de-burzaco-ar-unresolved,liniers-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg5-2010.html,,reducido,final-leg2,

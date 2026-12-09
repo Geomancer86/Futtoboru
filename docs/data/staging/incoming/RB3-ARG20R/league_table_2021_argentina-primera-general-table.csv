@@ -1,0 +1,27 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2021,1,river-plate-buenos-aires,38,22,9,7,78,30,75,printed note: (2022 Libertardores as 2021 Champion),SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,2,velez-sarsfield,38,20,10,8,57,34,70,printed note: (2022 Libertadores),SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,3,talleres-cordoba,38,19,9,10,57,44,66,printed note: (2022 Libertadores),SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,4,colon-santa-fe,38,18,10,10,49,41,64,printed note: (2022 Libertadores as 2021 League Cup champion),SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,5,boca-juniors,38,17,12,9,57,31,63,printed note: (2022 Libertadores as 2019/2020 Copa Argentina champion),SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,6,estudiantes-la-plata,38,16,13,9,59,41,61,printed note: (2022 Libertadores),SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,7,defensa-y-justicia,38,16,11,11,58,45,59,printed note: (2022 Sudamericana),SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,8,club-atletico-independiente,38,16,10,12,43,34,58,printed note: (2022 Sudamericana),SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,9,club-atletico-lanus,38,16,8,14,62,61,56,printed note: (2022 Sudamericana),SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,10,racing-club-avellaneda,38,14,11,13,38,35,53,printed note: (2022 Sudamericana),SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,11,club-atletico-union-santa-fe,38,14,11,13,44,46,53,printed note: (2022 Sudamericana),SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,12,argentinos-juniors,38,13,12,13,40,36,51,,SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,13,club-atletico-huracan,38,12,15,11,42,42,51,,SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,14,gimnasia-y-esgrima-la-plata,38,12,15,11,42,48,51,,SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,15,rosario-central,38,14,8,16,55,59,50,,SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,16,san-lorenzo-de-almagro,38,13,9,16,39,49,48,,SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,17,banfield-athletic-club,38,10,17,11,34,37,47,printed note: (2022 Sudamericana due to 2020 League Cup),SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,18,godoy-cruz-antonio-tomba,38,12,10,16,53,57,46,,SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,19,platense,38,11,12,15,48,55,45,,SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,20,aldosivi,38,13,5,20,44,60,44,,SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,21,club-atletico-central-cordoba-santiago-del-estero,38,10,13,15,44,53,43,,SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,22,club-atletico-tucuman,38,10,10,18,46,66,40,,SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,23,newells-old-boys,38,9,12,17,38,53,39,,SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,24,club-atletico-patronato,38,9,10,19,35,52,37,,SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,25,club-atletico-sarmiento-junin,38,8,12,18,33,52,36,,SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,26,arsenal-de-sarandi,38,7,12,19,23,57,33,,SRC:https://www.rsssf.org/tablesa/arg2021.html

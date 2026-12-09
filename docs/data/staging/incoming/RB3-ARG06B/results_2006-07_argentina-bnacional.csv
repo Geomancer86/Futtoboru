@@ -1,0 +1,383 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2006-08-03,chacarita-juniors,huracan-tres-arroyos-ar-unresolved,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,Almagro,apertura,1,"as printed: Juan Manuel Insaurralde, Facundo Parra (pen), Diego Romano; Matías García"
+2006-08-05,instituto-atletico-central-cordoba,comision-actividades-infantiles-ar-unresolved,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,1,"as printed: Daniel Giménez (2), Nahuel Fioretto; Mauro Villegas"
+2006-08-05,tiro-federal-rosario,club-atletico-de-rafaela,2,3,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,1,"as printed: Martín Perezlindo (pen), Federico Barrionuevo; Claudio Bieler (3)"
+2006-08-05,ferro-carril-oeste,villa-mitre-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,1,as printed: Vicente Monje; Iván Agudiak
+2006-08-05,sportivo-ben-hur-ar-unresolved,club-atletico-union-santa-fe,2,3,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,1,"as printed: Cristian Vella, Emerson Panigutti; Paulo Rosales (2), Cristian Rami"
+2006-08-05,defensa-y-justicia,talleres-cordoba,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,1,as printed: David Vega
+2006-08-05,platense,club-atletico-san-martin-tucuman,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,1,
+2006-08-06,club-atletico-san-martin-san-juan,club-atletico-tigre,4,2,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,1,"as printed: Ariel Agüero, Renato Riggio, Luis Tonelotto (pen), Matías Rinaudo; Sebastián Brusco (og), Matías Giménez"
+2006-08-07,aldosivi,club-almagro,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,1,as printed: Ariel Martinez (og); Sebastián Penco
+2006-10-03,club-atletico-olimpo,club-atletico-huracan,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,1,as printed: Ismael Blanco (2)
+2006-08-10,club-atletico-de-rafaela,instituto-atletico-central-cordoba,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,2,"as printed: Claudio Bieler (pen), Sergio Marclay; Daniel Giménez"
+2006-08-12,platense,club-atletico-san-martin-san-juan,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,2,as printed: Mauricio Ferradas; Luis Tonelotto
+2006-08-12,talleres-cordoba,sportivo-ben-hur-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,2,as printed: Damián Felicia
+2006-08-12,huracan-tres-arroyos-ar-unresolved,aldosivi,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,2,
+2006-08-12,club-atletico-huracan,tiro-federal-rosario,1,5,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,2,"as printed: Gonzalo Díaz; Martín Perezlindo (3), Marcelo Penta, Emanuel Croce"
+2006-08-12,comision-actividades-infantiles-ar-unresolved,club-atletico-tigre,0,3,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,2,"as printed: Nicolás Torres, Aldo Visconti (2)"
+2006-08-13,villa-mitre-ar-unresolved,chacarita-juniors,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,2,as printed: Matías Alustiza
+2006-08-13,club-atletico-union-santa-fe,ferro-carril-oeste,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,2,
+2006-08-13,club-atletico-san-martin-tucuman,defensa-y-justicia,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,2,as printed: Luciano González (pen); Damián Fernández (pen)
+2006-08-14,club-almagro,club-atletico-olimpo,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,2,
+2006-08-17,instituto-atletico-central-cordoba,club-atletico-huracan,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,3,as printed: Héctor Nuñez
+2006-08-19,tiro-federal-rosario,club-almagro,2,3,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,3,"as printed: Gustavo Córdoba, Santiago Bianchi; Matías Raposo, Sebastián Setti, Leonel Natalicchio"
+2006-08-19,chacarita-juniors,club-atletico-union-santa-fe,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,Almagro,apertura,3,
+2006-08-19,sportivo-ben-hur-ar-unresolved,club-atletico-san-martin-tucuman,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,3,"as printed: Matías Saad, Carlos Castilla"
+2006-08-19,club-atletico-tigre,club-atletico-de-rafaela,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,3,
+2006-08-20,club-atletico-olimpo,huracan-tres-arroyos-ar-unresolved,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,3,"as printed: Ismael Blanco, José María Basanta, Martín Cabrera; Diego Escudero"
+2006-08-20,aldosivi,villa-mitre-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,3,as printed: Rubén Ferrer (2); Emanuel Monforte
+2006-08-21,defensa-y-justicia,platense,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,3,"as printed: Jesús Nievas, Emiliano Romero; Alan Sánchez, Juan Acosta Cabrera"
+2006-08-21,club-atletico-san-martin-san-juan,comision-actividades-infantiles-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,3,as printed: Mauro Villegas
+2006-08-21,ferro-carril-oeste,talleres-cordoba,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,3,"as printed: Damián Akerman; Sergio Valenti, Diego Ceballos"
+2006-08-24,club-almagro,instituto-atletico-central-cordoba,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,4,"as printed: Nicolás Castro, Julio Serrano"
+2006-08-25,club-atletico-de-rafaela,comision-actividades-infantiles-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,4,
+2006-08-26,defensa-y-justicia,club-atletico-san-martin-san-juan,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,4,
+2006-08-26,platense,sportivo-ben-hur-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,4,"as printed: Alan Sánchez, Juan Acosta Cabrera; Mariano Echagüe"
+2006-08-26,huracan-tres-arroyos-ar-unresolved,tiro-federal-rosario,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,4,as printed: Maximiliano Natalicchio; Martín Perezlindo (pen)
+2006-08-26,club-atletico-huracan,club-atletico-tigre,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,4,"as printed: Joaquín Larrivey; Cristian Yassogna, Román Martínez"
+2006-08-27,villa-mitre-ar-unresolved,club-atletico-olimpo,1,4,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,4,"as printed: Julio Mugnaini; Ismael Blanco (3), Silvio Carrario"
+2006-08-27,club-atletico-san-martin-tucuman,ferro-carril-oeste,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,4,"as printed: Matías Saad, Carlos Castilla, Lucas Oviedo; Mariano Chirumbolo"
+2006-08-27,club-atletico-union-santa-fe,aldosivi,6,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,4,"as printed: Cristian Rami (2), Paulo Rosales, Roberto Battión (2), Martín Zapata; Luciano Abalos"
+2006-08-28,talleres-cordoba,chacarita-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,4,as printed: Diego Ceballos; Ramiro Leone
+2006-08-31,club-atletico-olimpo,club-atletico-union-santa-fe,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,5,"as printed: Ismael Blanco, Pablo Monsalvo; Paulo Rosales"
+2006-09-02,ferro-carril-oeste,platense,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,5,"as printed: Juan Acosta Cabrera, Juan Casado"
+2006-09-02,comision-actividades-infantiles-ar-unresolved,club-atletico-huracan,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,5,"as printed: Gustavo Caamaño, Germán Cáceres; Manuel Baigorria, Gerardo Solana"
+2006-09-02,tiro-federal-rosario,villa-mitre-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,5,as printed: Federico Barrionuevo
+2006-09-02,sportivo-ben-hur-ar-unresolved,defensa-y-justicia,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,5,"as printed: Claudio Bustos; Jesús Nievas, Leandro Zárate"
+2006-09-02,club-atletico-san-martin-san-juan,club-atletico-de-rafaela,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,5,"as printed: Pablo Cuba, Marcelo Laciar; Damián Toledo"
+2006-09-02,instituto-atletico-central-cordoba,huracan-tres-arroyos-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,5,as printed: Franco Sanchirico; Claudio García
+2006-09-03,club-atletico-tigre,club-almagro,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,5,as printed: Juan Brown (pen)
+2006-09-03,aldosivi,talleres-cordoba,3,2,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,5,"as printed: Rubén Ferrer (3); Agustín Correa, Diego Marcelo Ceballos"
+2006-09-04,chacarita-juniors,club-atletico-san-martin-tucuman,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,Almagro,apertura,5,as printed: Matías Alustiza
+2006-09-07,club-atletico-huracan,club-atletico-de-rafaela,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,6,as printed: Joaquín Larrivey
+2006-09-08,sportivo-ben-hur-ar-unresolved,club-atletico-san-martin-san-juan,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,6,"as printed: Claudio Bustos; Ariel Agüero, Nicolás Herrera"
+2006-09-09,club-almagro,comision-actividades-infantiles-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,6,"as printed: Sebastián Penco, Alberto Yaqué; Gabriel Bustos (pen)"
+2006-09-09,defensa-y-justicia,ferro-carril-oeste,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,6,as printed: Ezequiel Petrovelli
+2006-09-09,huracan-tres-arroyos-ar-unresolved,club-atletico-tigre,1,3,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,6,"as printed: Claudio García; Aldo Visconti, Facundo Diz, Martín Galmarini"
+2006-09-09,platense,chacarita-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,6,as printed: Jorge Ribolzi; Pablo López
+2006-09-10,talleres-cordoba,club-atletico-olimpo,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,6,as printed: Diego Ceballos (pen); Ismael Blanco
+2006-09-10,villa-mitre-ar-unresolved,instituto-atletico-central-cordoba,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,6,"as printed: Diego Minor, Pablo Vázquez; Nahuel Fioretto (2)"
+2006-09-10,club-atletico-san-martin-tucuman,aldosivi,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,6,as printed: Juan Zalazar; Luciano Abalos
+2006-09-12,club-atletico-union-santa-fe,tiro-federal-rosario,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,6,as printed: Lucas Martínez
+2006-09-14,club-atletico-san-martin-san-juan,club-atletico-huracan,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,7,as printed: Sebastián Brusco; Cristian Cellay (pen)
+2006-09-15,club-atletico-de-rafaela,club-almagro,4,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,7,"as printed: Sergio Marclay, Jonathan López, David Depetris (2)"
+2006-09-16,comision-actividades-infantiles-ar-unresolved,huracan-tres-arroyos-ar-unresolved,3,2,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,7,"as printed: Mauro Villegas, Matías Jara, Gustavo Caamaño; Darío Elizondo, Jonathan Vannieuwenhoven"
+2006-09-16,ferro-carril-oeste,sportivo-ben-hur-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,7,"as printed: Vicente Monje, Damián Akerman"
+2006-09-16,club-atletico-tigre,villa-mitre-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,7,"as printed: Aldo Visconti, Facundo Diz; Martín Aguirre"
+2006-09-16,instituto-atletico-central-cordoba,club-atletico-union-santa-fe,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,7,"as printed: Cristian Rami, Marcelo Mosset"
+2006-09-16,tiro-federal-rosario,talleres-cordoba,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,7,as printed: Eduardo Vilce; Diego Ceballos (pen)
+2006-09-16,chacarita-juniors,defensa-y-justicia,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,Almagro,apertura,7,"as printed: Facundo Parra, Federico Iñiguez, Javier Toledo; Leandro Zárate"
+2006-09-17,club-atletico-olimpo,club-atletico-san-martin-tucuman,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,7,as printed: Ismael Blanco; Luciano González (pen)
+2006-09-18,aldosivi,platense,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,7,"as printed: Alan Sánchez, Juan Acosta Cabrera"
+2006-09-21,club-almagro,club-atletico-huracan,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,8,as printed: Uriel Pérez; Claudio Guerra
+2006-09-22,sportivo-ben-hur-ar-unresolved,chacarita-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,8,as printed: Emerson Panigutti (pen); Matías Alustiza
+2006-09-23,ferro-carril-oeste,club-atletico-san-martin-san-juan,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,8,as printed: Matías Díaz; Gabriel Roth
+2006-09-23,defensa-y-justicia,aldosivi,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,Gimnasia y Esgrima-LP,apertura,8,
+2006-09-23,huracan-tres-arroyos-ar-unresolved,club-atletico-de-rafaela,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,8,
+2006-09-23,platense,club-atletico-olimpo,2,3,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,Almagro,apertura,8,"as printed: Angel Puertas, Juan Mercier (pen); Ismael Blanco (2), Silvio Carrario"
+2006-09-23,talleres-cordoba,instituto-atletico-central-cordoba,4,2,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,8,"as printed: Diego Ceballos (2), Raúl Gorostegui (og), Víctor Piriz Alvez; Daniel Giménez (2)"
+2006-09-23,club-atletico-san-martin-tucuman,tiro-federal-rosario,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,8,as printed: Juan José Morales; Santiago Bianchi
+2006-09-24,villa-mitre-ar-unresolved,comision-actividades-infantiles-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,8,as printed: Ezequiel Palacio (pen); Mauro Villegas
+2006-09-24,club-atletico-union-santa-fe,club-atletico-tigre,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,8,as printed: Leandro Lázzaro Liuni
+2006-09-28,club-atletico-huracan,huracan-tres-arroyos-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,Ferro,apertura,9,
+2006-09-29,club-atletico-de-rafaela,villa-mitre-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,9,
+2006-09-29,club-atletico-olimpo,defensa-y-justicia,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,9,
+2006-09-30,comision-actividades-infantiles-ar-unresolved,club-atletico-union-santa-fe,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,9,
+2006-09-30,instituto-atletico-central-cordoba,club-atletico-san-martin-tucuman,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,9,
+2006-09-30,tiro-federal-rosario,platense,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,9,
+2006-09-30,aldosivi,sportivo-ben-hur-ar-unresolved,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,9,
+2006-09-30,chacarita-juniors,ferro-carril-oeste,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,Almagro,apertura,9,
+2006-10-01,club-atletico-san-martin-san-juan,club-almagro,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,9,
+2006-10-02,club-atletico-tigre,talleres-cordoba,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,9,
+2006-10-05,platense,instituto-atletico-central-cordoba,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,10,as printed: Jorge Ribolzi; Daniel Giménez (2)
+2006-10-07,ferro-carril-oeste,aldosivi,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,10,"as printed: Damián Akerman (2); Luciano Abalos, Iván Macalik (og)"
+2006-10-07,defensa-y-justicia,tiro-federal-rosario,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,10,as printed: Moctezuma Serrato; Leandro Escudero
+2006-10-07,chacarita-juniors,club-atletico-san-martin-san-juan,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,Almagro,apertura,10,
+2006-10-07,huracan-tres-arroyos-ar-unresolved,club-almagro,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,10,"as printed: Javier Elizondo, Matías García; Daniel Chaves, Elvio Fredrich"
+2006-10-07,club-atletico-union-santa-fe,club-atletico-de-rafaela,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,10,as printed: Jonathan López
+2006-10-08,villa-mitre-ar-unresolved,club-atletico-huracan,5,2,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,10,"as printed: Julio Mugnaini, Diego Minor (2), Lucas López, Alexis Cabrera; Mauro Milano, Federico Poggi"
+2006-10-08,talleres-cordoba,comision-actividades-infantiles-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,10,
+2006-10-08,club-atletico-san-martin-tucuman,club-atletico-tigre,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,10,
+2006-10-09,sportivo-ben-hur-ar-unresolved,club-atletico-olimpo,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,10,"as printed: Claudio Bustos (pen); Martín Cabrera, Ismael Blanco (pen)"
+2006-10-12,aldosivi,chacarita-juniors,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,11,"as printed: Elvio Martínez; Pablo López, Gustavo Alustiza"
+2006-10-13,club-atletico-de-rafaela,talleres-cordoba,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,11,as printed: Ezequiel Lázaro; Federico Bongioanni
+2006-10-13,instituto-atletico-central-cordoba,defensa-y-justicia,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,11,as printed: Martín Ortíz
+2006-10-14,club-almagro,villa-mitre-ar-unresolved,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,11,"as printed: Uriel Pérez, Lucas Sparapani; Ezequiel Barrionuevo, Alejandro Hidalgo"
+2006-10-14,comision-actividades-infantiles-ar-unresolved,club-atletico-san-martin-tucuman,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,11,"as printed: Gustavo Caamaño, Gabriel Bustos (2); Emanuel Trípodi (og)"
+2006-10-14,tiro-federal-rosario,sportivo-ben-hur-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,11,
+2006-10-14,club-atletico-tigre,platense,0,3,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,11,"as printed: Charles Pérez, Mauricio Ferradas (2)"
+2006-10-14,club-atletico-olimpo,ferro-carril-oeste,,,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,11,abd; as printed: abandoned at 0-1 in 52' | Damián Akerman
+2006-10-15,club-atletico-san-martin-san-juan,huracan-tres-arroyos-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,11,"as printed: Sebastián Brusco, Raúl Antuña; Maximiliano Blanco"
+2006-10-16,club-atletico-huracan,club-atletico-union-santa-fe,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,Ferro,apertura,11,as printed: Cristian Cellay
+2006-11-15,club-atletico-olimpo,ferro-carril-oeste,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,11,"as printed: remaining 38' | Ismael Blanco, Mauro Olivi; Damián Akerman"
+2006-10-19,chacarita-juniors,club-atletico-olimpo,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,Almagro,apertura,12,as printed: Juan Insaurralde
+2006-10-20,sportivo-ben-hur-ar-unresolved,instituto-atletico-central-cordoba,2,3,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,12,"as printed: Daniel Romero, Claudio Bustos; Daniel Giménez (2), Julio César Serrano"
+2006-10-20,club-atletico-san-martin-tucuman,club-atletico-de-rafaela,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,12,as printed: Cristian Zárate; Sergio Marclay
+2006-10-21,platense,comision-actividades-infantiles-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,12,"as printed: Alan Sánchez, Juan Mercier"
+2006-10-21,aldosivi,club-atletico-san-martin-san-juan,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,12,"as printed: in Tandil | Elvio Martínez, Rubén Ferrer; Sebastián Brusco (2)"
+2006-10-21,ferro-carril-oeste,tiro-federal-rosario,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,12,"as printed: Matías Díaz, Vicente Monje; Martín Perezlindo"
+2006-10-21,defensa-y-justicia,club-atletico-tigre,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,12,as printed: in La Plata | Hernán Fernández; Aldo Visconti
+2006-10-21,club-atletico-union-santa-fe,club-almagro,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,12,as printed: Germán Weiner; Carlos Yaqué
+2006-10-22,villa-mitre-ar-unresolved,huracan-tres-arroyos-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,12,as printed: Diego Minor; Francisco Guerrero
+2006-10-23,talleres-cordoba,club-atletico-huracan,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,12,as printed: Diego Ceballos; Joaquín Larrivey (2)
+2006-10-26,tiro-federal-rosario,chacarita-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,Rosario Central,apertura,13,as printed: Federico Barrionuevo; Facundo Parra
+2006-10-27,club-atletico-de-rafaela,platense,1,3,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,13,"as printed: Lucas Aveldaño; Alan Sánchez (pen), Charles Pérez (2)"
+2006-10-28,comision-actividades-infantiles-ar-unresolved,defensa-y-justicia,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,13,as printed: Cristian Bustos (2)
+2006-10-28,club-atletico-tigre,sportivo-ben-hur-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,13,as printed: Leandro Lázaro
+2006-10-28,club-almagro,talleres-cordoba,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,13,as printed: Elbio Fredrich; Diego Ceballos
+2006-10-28,club-atletico-huracan,club-atletico-san-martin-tucuman,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,Ferro Carril Oeste,apertura,13,"as printed: Claudio Guerra, Joaquín Larrivey"
+2006-10-28,instituto-atletico-central-cordoba,ferro-carril-oeste,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,13,"as printed: Alexis Castro, José Sánchez; Vicente Monje, Damián Akerman"
+2006-10-29,huracan-tres-arroyos-ar-unresolved,club-atletico-union-santa-fe,1,6,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,13,"as printed: Mauricio Levato; Germán Weinner, Héctor Desvaux, Cristian Rami (3), Marcelo Mosset"
+2006-10-29,club-atletico-san-martin-san-juan,villa-mitre-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,13,
+2006-10-30,club-atletico-olimpo,aldosivi,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,Huracán-TA,apertura,13,"as printed: Ismael Blanco; Elvio Martínez, Santiago Sandoval"
+2006-11-02,ferro-carril-oeste,club-atletico-tigre,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,14,as printed: Aldo Visconti
+2006-11-03,sportivo-ben-hur-ar-unresolved,comision-actividades-infantiles-ar-unresolved,3,2,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,14,"as printed: Daniel Romero, Miguel Monay, Claudio Bustos; Mauro Villegas (2)"
+2006-11-04,platense,club-atletico-huracan,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,14,
+2006-11-04,aldosivi,tiro-federal-rosario,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,14,"as printed: José María Solaberrieta, Rubén Ferrer (2); Martín Perezlindo"
+2006-11-04,chacarita-juniors,instituto-atletico-central-cordoba,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,Almagro,apertura,14,as printed: Luciano Precone; Daniel Giménez
+2006-11-04,defensa-y-justicia,club-atletico-de-rafaela,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,14,as printed: Claudio Bieler (2)
+2006-11-04,talleres-cordoba,huracan-tres-arroyos-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,14,"as printed: Víctor Piriz Alvez, Diego Ceballos"
+2006-11-04,club-atletico-union-santa-fe,villa-mitre-ar-unresolved,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,14,"as printed: Marcelo Mosset, Héctor Desvaux, Cristian Rami; Roberto Palacio"
+2006-11-05,club-atletico-san-martin-tucuman,club-almagro,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,14,"as printed: Cristian Zárate, Hugo González, Lucas Oviedo; Juan Ignacio Brown"
+2006-11-06,club-atletico-olimpo,club-atletico-san-martin-san-juan,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,14,"as printed: Federico García, Ismael Blanco, Lucas Oviedo"
+2006-11-11,comision-actividades-infantiles-ar-unresolved,ferro-carril-oeste,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,15,as printed: Damián Akerman
+2006-11-11,club-atletico-tigre,chacarita-juniors,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,15,
+2006-11-11,club-atletico-huracan,defensa-y-justicia,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,Argentinos Jrs.,apertura,15,"as printed: Federico Poggi, Mauro Milano"
+2006-11-11,tiro-federal-rosario,club-atletico-olimpo,3,3,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,Rosario Central,apertura,15,"as printed: Federico Barrionuevo (2), Martín Perezlindo; Martín Cabrera (2), Pablo Monsalvo"
+2006-11-11,instituto-atletico-central-cordoba,aldosivi,1,3,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,15,as printed: Gaston Tosi; Elvio Martínez (3)
+2006-11-11,club-atletico-de-rafaela,sportivo-ben-hur-ar-unresolved,4,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,15,"as printed: Ricardo Villalba, Sergio Marclay, Damián Toledo, David Depetris; Cristian Campozano"
+2006-11-12,huracan-tres-arroyos-ar-unresolved,club-atletico-san-martin-tucuman,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,15,"as printed: Oscar Otreras, Claudio García; Esteban Gil"
+2006-11-12,villa-mitre-ar-unresolved,talleres-cordoba,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,15,"as printed: Diego Minor, Julio Bevacqua"
+2006-11-12,club-atletico-san-martin-san-juan,club-atletico-union-santa-fe,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,15,as printed: Luis Tonelotto (2); Marcelo Mosset
+2006-11-13,club-almagro,platense,1,3,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,15,"as printed: Alberto Yaqué; Juan Mercier, Jorge Ribolzi, Mauricio Ferradas"
+2006-11-16,sportivo-ben-hur-ar-unresolved,club-atletico-huracan,3,3,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,16,"as printed: Claudio Bustos (2), Emiliano Romay; Christian Cellay, Mauro Milano, Sanchez Prette"
+2006-11-18,platense,huracan-tres-arroyos-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,16,"as printed: Mauricio Ferradas, Guillermo Baez"
+2006-11-18,chacarita-juniors,comision-actividades-infantiles-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,Almagro,apertura,16,as printed: Facundo Parra; José De Filippi
+2006-11-18,tiro-federal-rosario,club-atletico-san-martin-san-juan,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,16,as printed: Norberto Paparatto
+2006-11-18,defensa-y-justicia,club-almagro,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,16,as printed: Leandro Zárate
+2006-11-19,club-atletico-olimpo,instituto-atletico-central-cordoba,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,16,"as printed: Ismael Blanco (2), Martín Cabrera"
+2006-11-19,ferro-carril-oeste,club-atletico-de-rafaela,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,16,as printed: Damián Akerman
+2006-11-19,talleres-cordoba,club-atletico-union-santa-fe,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,16,
+2006-11-19,club-atletico-san-martin-tucuman,villa-mitre-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,16,"as printed: Sergio Ogga, Cristian Zárate; Martín Aguirre"
+2006-11-20,aldosivi,club-atletico-tigre,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,16,as printed: Leandro Lazzaro
+2006-11-23,club-almagro,sportivo-ben-hur-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,17,as printed: Elvio Friedrich
+2006-11-25,comision-actividades-infantiles-ar-unresolved,aldosivi,5,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,17,"as printed: Cristian Bustos, Ricardo Chavarri, Franco Asencio (2), Martín Rolle; Rubén Ferrer"
+2006-11-25,club-atletico-huracan,ferro-carril-oeste,3,2,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,Argentinos Jrs.,apertura,17,"as printed: Luis Catalán (og), Paolo Goltz, Joaquín Larrivey; Iván Macalick (2)"
+2006-11-25,club-atletico-tigre,club-atletico-olimpo,1,3,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,17,"as printed: Martín Galmarini; Sergio Escudero, Martín Cabrera, Nicolás Torres (og)"
+2006-11-25,club-atletico-union-santa-fe,club-atletico-san-martin-tucuman,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,17,as printed: Juan José Morales
+2006-11-25,instituto-atletico-central-cordoba,tiro-federal-rosario,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,17,as printed: Nicolás Croce
+2006-11-26,huracan-tres-arroyos-ar-unresolved,defensa-y-justicia,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,17,as printed: Mario Ruiz Díaz
+2006-11-26,villa-mitre-ar-unresolved,platense,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,17,as printed: Alexis Cabrera
+2006-11-26,club-atletico-san-martin-san-juan,talleres-cordoba,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,17,"as printed: Luis Tonelotto, Pedro Galván"
+2006-11-27,club-atletico-de-rafaela,chacarita-juniors,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,17,"as printed: Damián Toledo, Ricardo Villalba"
+2006-11-30,club-atletico-san-martin-tucuman,talleres-cordoba,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,18,"as printed: Matías Saad, Juan José Morales; Diego Ceballos"
+2006-12-01,instituto-atletico-central-cordoba,club-atletico-san-martin-san-juan,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,18,as printed: Alejandro Gómez
+2006-12-02,tiro-federal-rosario,club-atletico-tigre,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,18,"as printed: Facundo Diz, Luciano Krikorian"
+2006-12-02,club-atletico-olimpo,comision-actividades-infantiles-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,18,"as printed: Federico García, Ismael Blanco"
+2006-12-02,aldosivi,club-atletico-de-rafaela,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,18,as printed: José M. Solaberrieta
+2006-12-02,chacarita-juniors,club-atletico-huracan,0,3,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,Almagro,apertura,18,"as printed: Sánchez Prette (2), Mauro Milano"
+2006-12-02,sportivo-ben-hur-ar-unresolved,huracan-tres-arroyos-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,18,"as printed: Emerson Panigutti, Emiliano Romay"
+2006-12-02,platense,club-atletico-union-santa-fe,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,18,as printed: Mauricio Ferradas (2); Germán Weinner
+2006-12-02,defensa-y-justicia,villa-mitre-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,18,
+2006-12-04,ferro-carril-oeste,club-almagro,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,18,as printed: Vicente Monje
+2006-12-07,club-atletico-huracan,aldosivi,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,19,"as printed: Joaquín Larrivey, Cristian Sánchez Prette; Rubén Ferrer"
+2006-12-08,club-atletico-union-santa-fe,defensa-y-justicia,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,19,as printed: Conrado Peralta Pino
+2006-12-08,club-atletico-san-martin-san-juan,club-atletico-san-martin-tucuman,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,19,"as printed: Luis Tonelotto, Gabriel Roth; Esteban Gil"
+2006-12-09,comision-actividades-infantiles-ar-unresolved,tiro-federal-rosario,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,19,"as printed: Matías Jara, Pablo De Miranda, Cristian Bustos; Eduardo Casais"
+2006-12-09,club-atletico-tigre,instituto-atletico-central-cordoba,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,19,as printed: Aldo Visconti; Silvio Romero
+2006-12-09,talleres-cordoba,platense,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,19,as printed: Guillermo Báez
+2006-12-10,club-almagro,chacarita-juniors,0,3,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,19,"as printed: Pablo López, Facundo Parra, Gustavo Alustiza"
+2006-12-10,huracan-tres-arroyos-ar-unresolved,ferro-carril-oeste,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,19,as printed: Diego Escudero
+2006-12-10,villa-mitre-ar-unresolved,sportivo-ben-hur-ar-unresolved,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,19,"as printed: Roberto Palacio, Diego Minor; Alejandro Carrizo, Emerson Panigutti"
+2006-12-11,club-atletico-de-rafaela,club-atletico-olimpo,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,apertura,19,as printed: Lucas Aveldaño
+2007-01-26,club-atletico-de-rafaela,tiro-federal-rosario,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,1,
+2007-01-26,club-atletico-union-santa-fe,sportivo-ben-hur-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,1,
+2007-01-27,comision-actividades-infantiles-ar-unresolved,instituto-atletico-central-cordoba,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,1,
+2007-01-27,club-almagro,aldosivi,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,1,
+2007-01-27,club-atletico-huracan,club-atletico-olimpo,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,1,
+2007-01-28,club-atletico-tigre,club-atletico-san-martin-san-juan,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,1,
+2007-01-28,villa-mitre-ar-unresolved,ferro-carril-oeste,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,1,
+2007-01-28,talleres-cordoba,defensa-y-justicia,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,1,
+2007-01-28,club-atletico-san-martin-tucuman,platense,3,2,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,1,
+2007-01-29,huracan-tres-arroyos-ar-unresolved,chacarita-juniors,2,3,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,1,
+2007-02-01,instituto-atletico-central-cordoba,club-atletico-de-rafaela,0,3,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,2,
+2007-02-02,aldosivi,huracan-tres-arroyos-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,2,
+2007-02-02,sportivo-ben-hur-ar-unresolved,talleres-cordoba,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,2,
+2007-02-03,defensa-y-justicia,club-atletico-san-martin-tucuman,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,2,
+2007-02-03,ferro-carril-oeste,club-atletico-union-santa-fe,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,2,
+2007-02-03,chacarita-juniors,villa-mitre-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,Almagro,clausura,2,
+2007-02-03,club-atletico-tigre,comision-actividades-infantiles-ar-unresolved,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,2,
+2007-02-04,club-atletico-olimpo,club-almagro,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,2,
+2007-02-04,club-atletico-san-martin-san-juan,platense,1,3,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,2,
+2007-02-05,tiro-federal-rosario,club-atletico-huracan,,,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,Newell's Old Boys,clausura,2,abd; as printed: abandoned at 1-1 in 88'
+2007-03-06,tiro-federal-rosario,club-atletico-huracan,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,2,as printed: remaining 2'
+2007-02-08,club-atletico-union-santa-fe,chacarita-juniors,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,3,
+2007-02-09,club-atletico-de-rafaela,club-atletico-tigre,3,2,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,3,
+2007-02-10,comision-actividades-infantiles-ar-unresolved,club-atletico-san-martin-san-juan,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,3,
+2007-02-10,club-atletico-huracan,instituto-atletico-central-cordoba,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,3,
+2007-02-10,club-almagro,tiro-federal-rosario,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,3,
+2007-02-10,talleres-cordoba,ferro-carril-oeste,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,3,
+2007-02-10,huracan-tres-arroyos-ar-unresolved,club-atletico-olimpo,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,3,
+2007-02-11,villa-mitre-ar-unresolved,aldosivi,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,3,
+2007-02-11,club-atletico-san-martin-tucuman,sportivo-ben-hur-ar-unresolved,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,3,
+2007-02-12,platense,defensa-y-justicia,1,3,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,3,
+2007-02-15,chacarita-juniors,talleres-cordoba,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,Almagro,clausura,4,
+2007-02-17,club-atletico-tigre,club-atletico-huracan,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,4,
+2007-02-17,ferro-carril-oeste,club-atletico-san-martin-tucuman,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,4,
+2007-02-17,instituto-atletico-central-cordoba,club-almagro,3,3,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,4,
+2007-02-17,aldosivi,club-atletico-union-santa-fe,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,4,
+2007-02-18,club-atletico-san-martin-san-juan,defensa-y-justicia,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,4,
+2007-02-18,club-atletico-olimpo,villa-mitre-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,4,
+2007-02-18,tiro-federal-rosario,huracan-tres-arroyos-ar-unresolved,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,4,
+2007-02-18,comision-actividades-infantiles-ar-unresolved,club-atletico-de-rafaela,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,4,
+2007-02-19,sportivo-ben-hur-ar-unresolved,platense,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,4,
+2007-02-23,club-atletico-union-santa-fe,club-atletico-olimpo,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,5,
+2007-02-24,club-atletico-de-rafaela,club-atletico-san-martin-san-juan,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,5,
+2007-02-24,club-atletico-huracan,comision-actividades-infantiles-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,5,
+2007-02-24,club-almagro,club-atletico-tigre,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,5,
+2007-02-24,talleres-cordoba,aldosivi,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,5,
+2007-02-24,platense,ferro-carril-oeste,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,5,
+2007-02-24,defensa-y-justicia,sportivo-ben-hur-ar-unresolved,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,5,
+2007-02-25,huracan-tres-arroyos-ar-unresolved,instituto-atletico-central-cordoba,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,5,
+2007-02-25,villa-mitre-ar-unresolved,tiro-federal-rosario,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,5,
+2007-02-26,club-atletico-san-martin-tucuman,chacarita-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,5,
+2007-03-01,club-atletico-de-rafaela,club-atletico-huracan,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,6,
+2007-03-02,instituto-atletico-central-cordoba,villa-mitre-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,6,
+2007-03-03,ferro-carril-oeste,defensa-y-justicia,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,6,
+2007-03-03,chacarita-juniors,platense,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,Almagro,clausura,6,
+2007-03-03,aldosivi,club-atletico-san-martin-tucuman,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,6,
+2007-03-03,tiro-federal-rosario,club-atletico-union-santa-fe,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,Newell's Old Boys,clausura,6,
+2007-03-03,comision-actividades-infantiles-ar-unresolved,club-almagro,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,6,
+2007-03-04,club-atletico-san-martin-san-juan,sportivo-ben-hur-ar-unresolved,4,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,6,
+2007-03-04,club-atletico-olimpo,talleres-cordoba,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,6,
+2007-03-05,club-atletico-tigre,huracan-tres-arroyos-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,6,
+2007-03-08,club-almagro,club-atletico-de-rafaela,1,4,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,7,
+2007-03-09,club-atletico-union-santa-fe,instituto-atletico-central-cordoba,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,7,
+2007-03-09,sportivo-ben-hur-ar-unresolved,ferro-carril-oeste,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,7,
+2007-03-09,defensa-y-justicia,chacarita-juniors,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,7,as printed: in La Plata
+2007-03-10,club-atletico-huracan,club-atletico-san-martin-san-juan,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,7,
+2007-03-10,huracan-tres-arroyos-ar-unresolved,comision-actividades-infantiles-ar-unresolved,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,7,
+2007-03-10,talleres-cordoba,tiro-federal-rosario,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,7,
+2007-03-11,villa-mitre-ar-unresolved,club-atletico-tigre,3,3,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,7,
+2007-03-11,club-atletico-san-martin-tucuman,club-atletico-olimpo,0,4,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,7,
+2007-03-12,platense,aldosivi,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,7,
+2007-03-15,club-atletico-de-rafaela,huracan-tres-arroyos-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,8,
+2007-03-17,aldosivi,defensa-y-justicia,1,3,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,8,
+2007-03-17,instituto-atletico-central-cordoba,talleres-cordoba,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,8,
+2007-03-17,club-atletico-tigre,club-atletico-union-santa-fe,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,8,
+2007-03-17,comision-actividades-infantiles-ar-unresolved,villa-mitre-ar-unresolved,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,8,
+2007-03-17,club-atletico-huracan,club-almagro,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,8,
+2007-03-18,club-atletico-san-martin-san-juan,ferro-carril-oeste,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,8,
+2007-03-18,club-atletico-olimpo,platense,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,8,
+2007-03-18,tiro-federal-rosario,club-atletico-san-martin-tucuman,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,Newell's Old Boys,clausura,8,
+2007-03-19,chacarita-juniors,sportivo-ben-hur-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,8,as printed: in La Plata
+2007-03-22,huracan-tres-arroyos-ar-unresolved,club-atletico-huracan,3,2,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,9,
+2007-03-23,club-atletico-union-santa-fe,comision-actividades-infantiles-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,9,
+2007-03-24,club-almagro,club-atletico-san-martin-san-juan,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,9,
+2007-03-24,talleres-cordoba,club-atletico-tigre,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,9,
+2007-03-24,defensa-y-justicia,club-atletico-olimpo,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,9,
+2007-03-24,sportivo-ben-hur-ar-unresolved,aldosivi,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,9,
+2007-03-24,ferro-carril-oeste,chacarita-juniors,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,9,
+2007-03-25,villa-mitre-ar-unresolved,club-atletico-de-rafaela,1,3,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,9,
+2007-03-25,club-atletico-san-martin-tucuman,instituto-atletico-central-cordoba,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,9,
+2007-03-26,platense,tiro-federal-rosario,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,9,
+2007-03-29,club-atletico-san-martin-san-juan,chacarita-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,10,
+2007-03-31,aldosivi,ferro-carril-oeste,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,10,
+2007-03-31,instituto-atletico-central-cordoba,platense,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,10,
+2007-03-31,comision-actividades-infantiles-ar-unresolved,talleres-cordoba,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,10,
+2007-03-31,club-atletico-huracan,villa-mitre-ar-unresolved,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,10,
+2007-03-31,club-almagro,huracan-tres-arroyos-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,10,
+2007-04-01,club-atletico-olimpo,sportivo-ben-hur-ar-unresolved,4,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,10,
+2007-04-02,club-atletico-tigre,club-atletico-san-martin-tucuman,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,10,
+2007-04-10,tiro-federal-rosario,defensa-y-justicia,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,10,
+2007-04-11,club-atletico-de-rafaela,club-atletico-union-santa-fe,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,10,
+2007-04-05,chacarita-juniors,aldosivi,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,Almagro,clausura,11,
+2007-04-06,club-atletico-union-santa-fe,club-atletico-huracan,3,3,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,11,
+2007-04-07,talleres-cordoba,club-atletico-de-rafaela,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,11,"as printed: abandoned at 0-1 in 89', result stood"
+2007-04-07,platense,club-atletico-tigre,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,11,
+2007-04-07,defensa-y-justicia,instituto-atletico-central-cordoba,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,11,
+2007-04-07,sportivo-ben-hur-ar-unresolved,tiro-federal-rosario,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,11,
+2007-04-08,huracan-tres-arroyos-ar-unresolved,club-atletico-san-martin-san-juan,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,11,
+2007-04-08,villa-mitre-ar-unresolved,club-almagro,2,3,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,11,
+2007-04-08,club-atletico-san-martin-tucuman,comision-actividades-infantiles-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,11,
+2007-04-09,ferro-carril-oeste,club-atletico-olimpo,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,11,
+2007-04-12,club-atletico-huracan,talleres-cordoba,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,12,
+2007-04-14,tiro-federal-rosario,ferro-carril-oeste,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,12,
+2007-04-14,instituto-atletico-central-cordoba,sportivo-ben-hur-ar-unresolved,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,12,
+2007-04-14,club-atletico-tigre,defensa-y-justicia,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,12,
+2007-04-14,comision-actividades-infantiles-ar-unresolved,platense,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,12,
+2007-04-14,huracan-tres-arroyos-ar-unresolved,villa-mitre-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,12,
+2007-04-15,club-almagro,club-atletico-union-santa-fe,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,12,
+2007-04-15,club-atletico-san-martin-san-juan,aldosivi,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,12,
+2007-04-15,club-atletico-de-rafaela,club-atletico-san-martin-tucuman,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,12,
+2007-04-16,club-atletico-olimpo,chacarita-juniors,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,12,
+2007-04-19,ferro-carril-oeste,instituto-atletico-central-cordoba,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,13,
+2007-04-20,club-atletico-union-santa-fe,huracan-tres-arroyos-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,13,
+2007-04-21,villa-mitre-ar-unresolved,club-atletico-san-martin-san-juan,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,13,
+2007-04-21,defensa-y-justicia,comision-actividades-infantiles-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,13,
+2007-04-21,sportivo-ben-hur-ar-unresolved,club-atletico-tigre,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,13,
+2007-04-21,chacarita-juniors,tiro-federal-rosario,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,Almagro,clausura,13,
+2007-04-21,aldosivi,club-atletico-olimpo,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,13,
+2007-04-22,club-atletico-san-martin-tucuman,club-atletico-huracan,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,13,
+2007-04-23,talleres-cordoba,club-almagro,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,13,
+2007-04-23,platense,club-atletico-de-rafaela,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,13,
+2007-04-26,instituto-atletico-central-cordoba,chacarita-juniors,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,14,
+2007-04-28,club-atletico-tigre,ferro-carril-oeste,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,14,
+2007-04-28,comision-actividades-infantiles-ar-unresolved,sportivo-ben-hur-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,14,
+2007-04-28,club-atletico-huracan,platense,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,14,
+2007-04-28,huracan-tres-arroyos-ar-unresolved,talleres-cordoba,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,14,
+2007-04-28,villa-mitre-ar-unresolved,club-atletico-union-santa-fe,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,14,
+2007-04-29,club-atletico-san-martin-san-juan,club-atletico-olimpo,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,14,
+2007-04-29,tiro-federal-rosario,aldosivi,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,14,
+2007-04-29,club-almagro,club-atletico-san-martin-tucuman,4,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,14,
+2007-04-30,club-atletico-de-rafaela,defensa-y-justicia,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,14,
+2007-05-03,ferro-carril-oeste,comision-actividades-infantiles-ar-unresolved,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,15,
+2007-05-05,club-atletico-union-santa-fe,club-atletico-san-martin-san-juan,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,15,
+2007-05-05,sportivo-ben-hur-ar-unresolved,club-atletico-de-rafaela,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,15,
+2007-05-05,chacarita-juniors,club-atletico-tigre,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,Almagro,clausura,15,
+2007-05-05,aldosivi,instituto-atletico-central-cordoba,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,15,
+2007-05-06,club-atletico-san-martin-tucuman,huracan-tres-arroyos-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,15,
+2007-05-06,platense,club-almagro,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,15,
+2007-05-06,defensa-y-justicia,club-atletico-huracan,0,3,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,15,as printed: in La Plata
+2007-05-07,talleres-cordoba,villa-mitre-ar-unresolved,5,3,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,Ben Hur,clausura,15,
+2007-05-07,club-atletico-olimpo,tiro-federal-rosario,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,15,
+2007-05-10,club-almagro,defensa-y-justicia,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,16,
+2007-05-12,club-atletico-tigre,aldosivi,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,16,
+2007-05-12,club-atletico-de-rafaela,ferro-carril-oeste,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,16,
+2007-05-12,club-atletico-huracan,sportivo-ben-hur-ar-unresolved,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,16,
+2007-05-12,club-atletico-union-santa-fe,talleres-cordoba,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,16,
+2007-05-12,huracan-tres-arroyos-ar-unresolved,platense,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,16,
+2007-05-13,club-atletico-san-martin-san-juan,tiro-federal-rosario,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,16,
+2007-05-13,comision-actividades-infantiles-ar-unresolved,chacarita-juniors,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,16,
+2007-05-13,villa-mitre-ar-unresolved,club-atletico-san-martin-tucuman,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,16,
+2007-05-14,instituto-atletico-central-cordoba,club-atletico-olimpo,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,16,
+2007-05-17,ferro-carril-oeste,club-atletico-huracan,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,17,
+2007-05-19,club-atletico-san-martin-tucuman,club-atletico-union-santa-fe,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,17,
+2007-05-19,platense,villa-mitre-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,17,
+2007-05-19,defensa-y-justicia,huracan-tres-arroyos-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,17,
+2007-05-19,sportivo-ben-hur-ar-unresolved,club-almagro,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,17,
+2007-05-19,chacarita-juniors,club-atletico-de-rafaela,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,Banfield,clausura,17,
+2007-05-19,aldosivi,comision-actividades-infantiles-ar-unresolved,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,17,
+2007-05-20,talleres-cordoba,club-atletico-san-martin-san-juan,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,17,
+2007-05-20,tiro-federal-rosario,instituto-atletico-central-cordoba,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,17,
+2007-05-21,club-atletico-olimpo,club-atletico-tigre,2,3,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,17,
+2007-05-24,club-atletico-union-santa-fe,platense,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,18,
+2007-05-26,club-atletico-san-martin-san-juan,instituto-atletico-central-cordoba,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,18,
+2007-05-26,comision-actividades-infantiles-ar-unresolved,club-atletico-olimpo,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,18,
+2007-05-26,club-atletico-de-rafaela,aldosivi,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,18,
+2007-05-26,club-atletico-huracan,chacarita-juniors,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,18,
+2007-05-26,huracan-tres-arroyos-ar-unresolved,sportivo-ben-hur-ar-unresolved,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,18,
+2007-05-26,villa-mitre-ar-unresolved,defensa-y-justicia,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,18,
+2007-05-26,talleres-cordoba,club-atletico-san-martin-tucuman,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,18,
+2007-05-28,club-atletico-tigre,tiro-federal-rosario,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,18,
+2007-06-23,club-almagro,ferro-carril-oeste,1,3,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,Tristán Suárez,clausura,18,as printed: closed doors
+2007-05-31,ferro-carril-oeste,huracan-tres-arroyos-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,19,
+2007-06-02,club-atletico-san-martin-tucuman,club-atletico-san-martin-san-juan,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,19,
+2007-06-02,platense,talleres-cordoba,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,19,
+2007-06-02,defensa-y-justicia,club-atletico-union-santa-fe,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,19,
+2007-06-02,sportivo-ben-hur-ar-unresolved,villa-mitre-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,19,
+2007-06-02,chacarita-juniors,club-almagro,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,Banfield,clausura,19,
+2007-06-02,aldosivi,club-atletico-huracan,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,19,
+2007-06-02,club-atletico-olimpo,club-atletico-de-rafaela,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,19,
+2007-06-02,tiro-federal-rosario,comision-actividades-infantiles-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,19,
+2007-06-02,instituto-atletico-central-cordoba,club-atletico-tigre,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,clausura,19,

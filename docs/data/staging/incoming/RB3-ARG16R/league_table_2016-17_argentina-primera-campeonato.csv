@@ -1,0 +1,31 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2016-17,1,boca-juniors,30,18,9,3,62,25,63,"printed note: (La Boca, C); second printed copy of the table: Champion - Copa Libertadores 2018",SRC:https://www.rsssf.org/tablesa/arg2017.html
+2016-17,2,river-plate-buenos-aires,30,16,8,6,51,28,56,"printed note: (Belgrano, C); second printed copy of the table: Copa Libertadores 2018 (a); printed notes under the table: (a) As River Plate qualified to Copa Libertadores as runner-up of Championship and champion of Copa Argentina,",SRC:https://www.rsssf.org/tablesa/arg2017.html
+2016-17,3,estudiantes-la-plata,30,16,8,6,46,26,56,"printed note: (La Plata, B); second printed copy of the table: Copa Libertadores 2018",SRC:https://www.rsssf.org/tablesa/arg2017.html
+2016-17,4,racing-club-avellaneda,30,17,4,9,51,40,55,"printed note: (Avellaneda, B); second printed copy of the table: Copa Libertadores 2018",SRC:https://www.rsssf.org/tablesa/arg2017.html
+2016-17,5,banfield-athletic-club,30,17,3,10,42,35,54,"printed note: (Banfield, B); second printed copy of the table: Copa Libertadores 2018",SRC:https://www.rsssf.org/tablesa/arg2017.html
+2016-17,6,club-atletico-independiente,30,14,11,5,39,23,53,"printed note: (Avellaneda, B); second printed copy of the table: Copa Libertadores 2018 (as Copa Sudamericana champion); printed notes under the table: (b) Independiente qualified to Copa Sudamericana in this Championship and Copa Libertadores as champions of Copa Sudamericana.",SRC:https://www.rsssf.org/tablesa/arg2017.html
+2016-17,7,san-lorenzo-de-almagro,30,16,5,9,46,35,53,"printed note: (Flores, C); second printed copy of the table: Copa Sudamericana 2018",SRC:https://www.rsssf.org/tablesa/arg2017.html
+2016-17,8,club-atletico-lanus,30,14,8,8,36,25,50,"printed note: (Remedios de Escalada, B); second printed copy of the table: Copa Sudamericana 2018",SRC:https://www.rsssf.org/tablesa/arg2017.html
+2016-17,9,newells-old-boys,30,14,7,9,40,30,49,"printed note: (Rosario, S); second printed copy of the table: Copa Sudamericana 2018",SRC:https://www.rsssf.org/tablesa/arg2017.html
+2016-17,10,defensa-y-justicia,30,14,7,9,31,23,49,"printed note: (Florencio Varela, B); second printed copy of the table: Copa Sudamericana 2018",SRC:https://www.rsssf.org/tablesa/arg2017.html
+2016-17,11,colon-santa-fe,30,14,7,9,32,25,49,"printed note: (Santa Fe, S); second printed copy of the table: Copa Sudamericana 2018",SRC:https://www.rsssf.org/tablesa/arg2017.html
+2016-17,12,rosario-central,30,11,11,8,40,31,44,"printed note: (Rosario, S); second printed copy of the table: Copa Sudamericana 2018 (b); printed notes under the table: Then, Rosario Central qualified to Copa Sudamericana.",SRC:https://www.rsssf.org/tablesa/arg2017.html
+2016-17,13,gimnasia-y-esgrima-la-plata,30,12,7,11,26,24,43,"printed note: (La Plata, B)",SRC:https://www.rsssf.org/tablesa/arg2017.html
+2016-17,14,godoy-cruz-antonio-tomba,30,13,4,13,34,34,43,"printed note: (Godoy Cruz, M)",SRC:https://www.rsssf.org/tablesa/arg2017.html
+2016-17,15,talleres-cordoba,30,11,9,10,35,30,42,"printed note: (Córdoba, X)",SRC:https://www.rsssf.org/tablesa/arg2017.html
+2016-17,16,club-atletico-olimpo,30,9,11,10,37,32,38,"printed note: (Bahía Blanca, B)",SRC:https://www.rsssf.org/tablesa/arg2017.html
+2016-17,17,club-atletico-de-rafaela,30,10,7,13,31,30,37,"printed note: (Rafaela, S); second printed copy of the table: Relegation",SRC:https://www.rsssf.org/tablesa/arg2017.html
+2016-17,18,club-atletico-temperley,30,10,7,13,30,38,37,"printed note: (Turdera, B)",SRC:https://www.rsssf.org/tablesa/arg2017.html
+2016-17,19,velez-sarsfield,30,10,7,13,31,40,37,"printed note: (Liniers, C)",SRC:https://www.rsssf.org/tablesa/arg2017.html
+2016-17,20,club-atletico-patronato,30,8,10,12,30,40,34,"printed note: (Paraná, E)",SRC:https://www.rsssf.org/tablesa/arg2017.html
+2016-17,21,club-atletico-tucuman,30,8,9,13,34,40,33,"printed note: (San Miguel de Tucumán, T); second printed copy of the table: Copa Libertadores (as Copa Argentina runner-up); printed notes under the table: Atlético Tucumán qualified to Copa Libertadores as runner-up of Copa Argentina.",SRC:https://www.rsssf.org/tablesa/arg2017.html
+2016-17,22,club-atletico-san-martin-san-juan,30,7,12,11,27,40,33,"printed note: (San Juan, J)",SRC:https://www.rsssf.org/tablesa/arg2017.html
+2016-17,23,club-atletico-union-santa-fe,30,8,8,14,25,39,32,"printed note: (Santa Fe, S)",SRC:https://www.rsssf.org/tablesa/arg2017.html
+2016-17,24,club-atletico-tigre,30,8,7,15,33,43,31,"printed note: (Victoria, B)",SRC:https://www.rsssf.org/tablesa/arg2017.html
+2016-17,25,club-atletico-huracan,30,6,11,13,23,30,29,"printed note: (Parque de los Patricios, C)",SRC:https://www.rsssf.org/tablesa/arg2017.html
+2016-17,26,club-atletico-sarmiento-junin,30,7,7,16,31,51,28,"printed note: (Junín, B); second printed copy of the table: Relegation",SRC:https://www.rsssf.org/tablesa/arg2017.html
+2016-17,27,arsenal-de-sarandi,30,7,6,17,27,50,27,"printed note: (Sarandí, B)",SRC:https://www.rsssf.org/tablesa/arg2017.html
+2016-17,28,club-atletico-belgrano,30,5,11,14,21,34,26,"printed note: (Córdoba, X)",SRC:https://www.rsssf.org/tablesa/arg2017.html
+2016-17,29,quilmes-cricket-club,30,6,7,17,18,43,25,"printed note: (Quilmes, B); second printed copy of the table: Relegation",SRC:https://www.rsssf.org/tablesa/arg2017.html
+2016-17,30,aldosivi,30,5,10,15,15,40,25,"printed note: (Mar del Plata, B); second printed copy of the table: Relegation",SRC:https://www.rsssf.org/tablesa/arg2017.html

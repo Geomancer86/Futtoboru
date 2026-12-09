@@ -1,0 +1,5 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2015-11-19,club-atletico-independiente,club-atletico-belgrano,4,1,,SRC:https://www.rsssf.org/tablesa/arg2015a.html,"Libertadores de América, Avellaneda",liguilla-pre-libertadores,semifinal,
+2015-11-20,racing-club-avellaneda,estudiantes-la-plata,2,1,,SRC:https://www.rsssf.org/tablesa/arg2015a.html,"Presidente Perón, Avellaneda",liguilla-pre-libertadores,semifinal,
+2015-11-29,club-atletico-independiente,racing-club-avellaneda,0,2,,SRC:https://www.rsssf.org/tablesa/arg2015a.html,"Libertadores de América, Avellaneda",liguilla-pre-libertadores,final-first-leg,
+2015-12-06,racing-club-avellaneda,club-atletico-independiente,1,2,,SRC:https://www.rsssf.org/tablesa/arg2015a.html,"Presidente Perón, Avellaneda",liguilla-pre-libertadores,final-second-leg,

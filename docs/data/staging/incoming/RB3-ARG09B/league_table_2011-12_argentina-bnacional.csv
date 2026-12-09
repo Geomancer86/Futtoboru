@@ -1,0 +1,21 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2011-12,1,river-plate-buenos-aires,38,20,13,5,66,28,73,Promoted to First Division,SRC:https://www.rsssf.org/tablesa/arg2012.html
+2011-12,2,quilmes-cricket-club,38,20,12,6,62,21,72,Promoted to First Division,SRC:https://www.rsssf.org/tablesa/arg2012.html
+2011-12,3,instituto-atletico-central-cordoba,38,19,13,6,56,28,70,Promotion playoff,SRC:https://www.rsssf.org/tablesa/arg2012.html
+2011-12,4,rosario-central,38,20,9,9,49,33,69,Promotion playoff,SRC:https://www.rsssf.org/tablesa/arg2012.html
+2011-12,5,boca-unidos-corrientes-ar-unresolved,38,16,9,13,55,48,57,,SRC:https://www.rsssf.org/tablesa/arg2012.html
+2011-12,6,club-atletico-patronato,38,15,11,12,41,38,56,,SRC:https://www.rsssf.org/tablesa/arg2012.html
+2011-12,7,ferro-carril-oeste,38,14,14,10,29,28,56,,SRC:https://www.rsssf.org/tablesa/arg2012.html
+2011-12,8,club-almirante-brown,38,14,13,10,36,30,55,printed table differs from the printed results; re-sum (P W D L GF GA Pts): 38 14 13 11 36 30 55; kept as printed,SRC:https://www.rsssf.org/tablesa/arg2012.html
+2011-12,9,gimnasia-y-esgrima-la-plata,38,14,12,12,38,33,54,,SRC:https://www.rsssf.org/tablesa/arg2012.html
+2011-12,10,defensa-y-justicia,38,14,12,12,50,50,54,printed table differs from the printed results; re-sum (P W D L GF GA Pts): 38 14 12 12 50 49 54; kept as printed,SRC:https://www.rsssf.org/tablesa/arg2012.html
+2011-12,11,aldosivi,38,13,14,11,50,47,53,,SRC:https://www.rsssf.org/tablesa/arg2012.html
+2011-12,12,club-atletico-huracan,38,12,10,16,43,50,46,printed table differs from the printed results; re-sum (P W D L GF GA Pts): 38 12 10 16 42 50 46; kept as printed,SRC:https://www.rsssf.org/tablesa/arg2012.html
+2011-12,13,club-sportivo-independiente-rivadavia,38,11,12,15,35,50,45,,SRC:https://www.rsssf.org/tablesa/arg2012.html
+2011-12,14,deportivo-merlo-ar-unresolved,38,10,13,15,28,38,43,,SRC:https://www.rsssf.org/tablesa/arg2012.html
+2011-12,15,club-atletico-tucuman,38,11,9,18,33,49,42,,SRC:https://www.rsssf.org/tablesa/arg2012.html
+2011-12,16,guillermo-brown-ar-unresolved,38,9,11,17,46,63,38,Relegation playoff; worst average; printed table differs from the printed results; re-sum (P W D L GF GA Pts): 38 9 11 18 46 63 38; kept as printed,SRC:https://www.rsssf.org/tablesa/arg2012.html
+2011-12,17,club-sportivo-desamparados,38,9,10,19,34,55,37,Relegated; worst average,SRC:https://www.rsssf.org/tablesa/arg2012.html
+2011-12,18,gimnasia-y-esgrima-de-jujuy,38,8,10,20,32,50,34,,SRC:https://www.rsssf.org/tablesa/arg2012.html
+2011-12,19,club-atletico-atlanta,38,6,16,16,28,50,34,Relegated; worst average; printed table differs from the printed results; re-sum (P W D L GF GA Pts): 38 7 15 16 28 50 36; kept as printed,SRC:https://www.rsssf.org/tablesa/arg2012.html
+2011-12,20,chacarita-juniors,38,6,15,17,24,46,32,Relegation playoff; worst average; printed table differs from the printed results; re-sum (P W D L GF GA Pts): 38 6 14 18 24 46 32; kept as printed,SRC:https://www.rsssf.org/tablesa/arg2012.html

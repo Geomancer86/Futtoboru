@@ -1,0 +1,5 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2012-06-28,rosario-central,club-atletico-san-martin-san-juan,0,0,,SRC:https://www.rsssf.org/tablesa/arg2012.html,,promotion-relegation-playoff,first-leg,
+2012-06-28,instituto-atletico-central-cordoba,san-lorenzo-de-almagro,0,2,,SRC:https://www.rsssf.org/tablesa/arg2012.html,,promotion-relegation-playoff,first-leg,
+2012-07-01,club-atletico-san-martin-san-juan,rosario-central,0,0,,SRC:https://www.rsssf.org/tablesa/arg2012.html,,promotion-relegation-playoff,second-leg,printed outcome line: NB: San Martín (San Juan) and San Lorenzo remain at first division.
+2012-07-01,san-lorenzo-de-almagro,instituto-atletico-central-cordoba,1,1,,SRC:https://www.rsssf.org/tablesa/arg2012.html,,promotion-relegation-playoff,second-leg,printed outcome line: NB: San Martín (San Juan) and San Lorenzo remain at first division.

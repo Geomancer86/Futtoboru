@@ -1,0 +1,14 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2021,1,colon-santa-fe,13,7,4,2,23,10,25,printed note: (Quarter finals),SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,2,estudiantes-la-plata,13,6,4,3,16,10,22,printed note: (Quarter finals),SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,3,river-plate-buenos-aires,13,6,3,4,25,11,21,printed note: (Quarter finals),SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,4,racing-club-avellaneda,13,6,3,4,14,12,21,printed note: (Quarter finals),SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,5,san-lorenzo-de-almagro,13,6,3,4,16,16,21,,SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,6,banfield-athletic-club,13,5,5,3,14,12,20,,SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,7,argentinos-juniors,13,5,4,4,14,11,19,,SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,8,rosario-central,13,5,3,5,16,18,18,,SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,9,club-atletico-central-cordoba-santiago-del-estero,13,4,5,4,14,17,17,,SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,10,godoy-cruz-antonio-tomba,13,4,3,6,18,24,15,,SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,11,platense,13,4,2,7,12,19,14,,SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,12,arsenal-de-sarandi,13,3,3,7,11,23,12,,SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,13,aldosivi,13,3,2,8,15,21,11,,SRC:https://www.rsssf.org/tablesa/arg2021.html
