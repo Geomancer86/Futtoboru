@@ -1,0 +1,570 @@
+[
+  {
+    "id": "abrahan-litvak-talleres-cordoba-president",
+    "firstName": "Abrahan",
+    "lastName": "Litvak",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Talleres_de_Córdoba"
+    ],
+    "notes": "RB3-ARG-CLUBGOV: printed as president of talleres-cordoba (see club_presidents_1965-72.json). Birth unprinted: 1865 is the staging placeholder (D30)."
+  },
+  {
+    "id": "adolfo-boerio-rosario-central-president",
+    "firstName": "Adolfo",
+    "lastName": "Boerio",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.lacapital.com.ar/edicion-impresa/historia-las-urnas-n743496.html",
+      "https://es.wikipedia.org/wiki/Club_Atlético_Rosario_Central"
+    ],
+    "notes": "RB3-ARG-CLUBGOV: printed as president of rosario-central (see club_presidents_1965-72.json). Birth unprinted: 1865 is the staging placeholder (D30)."
+  },
+  {
+    "id": "alberto-j-armando-boca-juniors-president",
+    "firstName": "Alberto J.",
+    "lastName": "Armando",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atlético_Boca_Juniors",
+      "https://en.wikipedia.org/wiki/List_of_Boca_Juniors_chairmen"
+    ],
+    "notes": "RB3-ARG-CLUBGOV: printed as president of boca-juniors (see club_presidents_1965-72.json). Birth unprinted: 1865 is the staging placeholder (D30)."
+  },
+  {
+    "id": "alfredo-arocena-talleres-cordoba-president",
+    "firstName": "Alfredo",
+    "lastName": "Arocena",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Talleres_de_Córdoba"
+    ],
+    "notes": "RB3-ARG-CLUBGOV: printed as president of talleres-cordoba (see club_presidents_1965-72.json). Birth unprinted: 1865 is the staging placeholder (D30)."
+  },
+  {
+    "id": "alfredo-escuti-club-atletico-belgrano-president",
+    "firstName": "Alfredo",
+    "lastName": "Escuti",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atlético_Belgrano_de_Córdoba"
+    ],
+    "notes": "RB3-ARG-CLUBGOV: printed as president of club-atletico-belgrano (see club_presidents_1965-72.json). Birth unprinted: 1865 is the staging placeholder (D30)."
+  },
+  {
+    "id": "angel-colacino-san-lorenzo-de-almagro-president",
+    "firstName": "Ángel",
+    "lastName": "Colacino",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atlético_San_Lorenzo_de_Almagro"
+    ],
+    "notes": "RB3-ARG-CLUBGOV: printed as president of san-lorenzo-de-almagro (see club_presidents_1965-72.json). Birth unprinted: 1865 is the staging placeholder (D30)."
+  },
+  {
+    "id": "antonio-capellino-instituto-atletico-central-cordoba-president",
+    "firstName": "Antonio",
+    "lastName": "Capellino",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Instituto_Atlético_Central_Córdoba"
+    ],
+    "notes": "RB3-ARG-CLUBGOV: printed as president of instituto-atletico-central-cordoba (see club_presidents_1965-72.json). Birth unprinted: 1865 is the staging placeholder (D30)."
+  },
+  {
+    "id": "antonio-vespucio-liberti-river-plate-buenos-aires-president",
+    "firstName": "Antonio Vespucio",
+    "lastName": "Liberti",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atlético_River_Plate"
+    ],
+    "notes": "RB3-ARG-CLUBGOV: printed as president of river-plate-buenos-aires (see club_presidents_1965-72.json). Birth unprinted: 1865 is the staging placeholder (D30)."
+  },
+  {
+    "id": "armando-botti-newells-old-boys-president",
+    "firstName": "Armando",
+    "lastName": "Botti",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Presidentes_del_Club_Atlético_Newell's_Old_Boys"
+    ],
+    "notes": "RB3-ARG-CLUBGOV: printed as president of newells-old-boys (see club_presidents_1965-72.json). Birth unprinted: 1865 is the staging placeholder (D30)."
+  },
+  {
+    "id": "armando-ramos-ruiz-racing-club-avellaneda-president",
+    "firstName": "Armando",
+    "lastName": "Ramos Ruiz",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Racing_Club"
+    ],
+    "notes": "RB3-ARG-CLUBGOV: printed as president of racing-club-avellaneda (see club_presidents_1965-72.json). Birth unprinted: 1865 is the staging placeholder (D30)."
+  },
+  {
+    "id": "avelino-guirales-talleres-cordoba-president",
+    "firstName": "Avelino",
+    "lastName": "Guirales",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Talleres_de_Córdoba"
+    ],
+    "notes": "RB3-ARG-CLUBGOV: printed as president of talleres-cordoba (see club_presidents_1965-72.json). Birth unprinted: 1865 is the staging placeholder (D30)."
+  },
+  {
+    "id": "baldomero-pico-racing-club-avellaneda-president",
+    "firstName": "Baldomero",
+    "lastName": "Pico",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Racing_Club"
+    ],
+    "notes": "RB3-ARG-CLUBGOV: printed as president of racing-club-avellaneda (see club_presidents_1965-72.json). Birth unprinted: 1865 is the staging placeholder (D30)."
+  },
+  {
+    "id": "carlos-a-sosa-instituto-atletico-central-cordoba-president",
+    "firstName": "Carlos A.",
+    "lastName": "Sosa",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Instituto_Atlético_Central_Córdoba"
+    ],
+    "notes": "RB3-ARG-CLUBGOV: printed as president of instituto-atletico-central-cordoba (see club_presidents_1965-72.json). Birth unprinted: 1865 is the staging placeholder (D30)."
+  },
+  {
+    "id": "carlos-radrizzani-club-atletico-independiente-president",
+    "firstName": "Carlos",
+    "lastName": "Radrizzani",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atlético_Independiente"
+    ],
+    "notes": "RB3-ARG-CLUBGOV: printed as president of club-atletico-independiente (see club_presidents_1965-72.json). Birth unprinted: 1865 is the staging placeholder (D30)."
+  },
+  {
+    "id": "domingo-lucente-newells-old-boys-president",
+    "firstName": "Domingo",
+    "lastName": "Lucente",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Presidentes_del_Club_Atlético_Newell's_Old_Boys"
+    ],
+    "notes": "RB3-ARG-CLUBGOV: printed as president of newells-old-boys (see club_presidents_1965-72.json). Birth unprinted: 1865 is the staging placeholder (D30)."
+  },
+  {
+    "id": "domingo-trimarco-velez-sarsfield-president",
+    "firstName": "Domingo",
+    "lastName": "Trimarco",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atlético_Vélez_Sarsfield"
+    ],
+    "notes": "RB3-ARG-CLUBGOV: printed as president of velez-sarsfield (see club_presidents_1965-72.json). Birth unprinted: 1865 is the staging placeholder (D30)."
+  },
+  {
+    "id": "edgardo-alvarez-vocos-talleres-cordoba-president",
+    "firstName": "Edgardo",
+    "lastName": "Álvarez Vocos",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Talleres_de_Córdoba"
+    ],
+    "notes": "RB3-ARG-CLUBGOV: printed as president of talleres-cordoba (see club_presidents_1965-72.json). Birth unprinted: 1865 is the staging placeholder (D30)."
+  },
+  {
+    "id": "federico-flynn-rosario-central-president",
+    "firstName": "Federico",
+    "lastName": "Flynn",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.lacapital.com.ar/edicion-impresa/historia-las-urnas-n743496.html",
+      "https://es.wikipedia.org/wiki/Club_Atlético_Rosario_Central"
+    ],
+    "notes": "RB3-ARG-CLUBGOV: printed as president of rosario-central (see club_presidents_1965-72.json). Birth unprinted: 1865 is the staging placeholder (D30)."
+  },
+  {
+    "id": "federico-garrone-newells-old-boys-president",
+    "firstName": "Federico",
+    "lastName": "Garrone",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Presidentes_del_Club_Atlético_Newell's_Old_Boys"
+    ],
+    "notes": "RB3-ARG-CLUBGOV: printed as president of newells-old-boys (see club_presidents_1965-72.json). Birth unprinted: 1865 is the staging placeholder (D30)."
+  },
+  {
+    "id": "felix-curtino-talleres-cordoba-president",
+    "firstName": "Félix",
+    "lastName": "Curtino",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Talleres_de_Córdoba"
+    ],
+    "notes": "RB3-ARG-CLUBGOV: printed as president of talleres-cordoba (see club_presidents_1965-72.json). Birth unprinted: 1865 is the staging placeholder (D30)."
+  },
+  {
+    "id": "francisco-garcia-club-atletico-belgrano-president",
+    "firstName": "Francisco",
+    "lastName": "García",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atlético_Belgrano_de_Córdoba"
+    ],
+    "notes": "RB3-ARG-CLUBGOV: printed as president of club-atletico-belgrano (see club_presidents_1965-72.json). Birth unprinted: 1865 is the staging placeholder (D30)."
+  },
+  {
+    "id": "herminio-sande-club-atletico-independiente-president",
+    "firstName": "Herminio",
+    "lastName": "Sande",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atlético_Independiente"
+    ],
+    "notes": "RB3-ARG-CLUBGOV: printed as president of club-atletico-independiente (see club_presidents_1965-72.json). Birth unprinted: 1865 is the staging placeholder (D30)."
+  },
+  {
+    "id": "horacio-fuentes-instituto-atletico-central-cordoba-president",
+    "firstName": "Horacio",
+    "lastName": "Fuentes",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Instituto_Atlético_Central_Córdoba"
+    ],
+    "notes": "RB3-ARG-CLUBGOV: printed as president of instituto-atletico-central-cordoba (see club_presidents_1965-72.json). Birth unprinted: 1865 is the staging placeholder (D30)."
+  },
+  {
+    "id": "jorge-propato-san-lorenzo-de-almagro-president",
+    "firstName": "Jorge",
+    "lastName": "Propato",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atlético_San_Lorenzo_de_Almagro"
+    ],
+    "notes": "RB3-ARG-CLUBGOV: printed as president of san-lorenzo-de-almagro (see club_presidents_1965-72.json). Birth unprinted: 1865 is the staging placeholder (D30)."
+  },
+  {
+    "id": "jose-amalfitani-velez-sarsfield-president",
+    "firstName": "José",
+    "lastName": "Amalfitani",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atlético_Vélez_Sarsfield"
+    ],
+    "notes": "RB3-ARG-CLUBGOV: printed as president of velez-sarsfield (see club_presidents_1965-72.json). Birth unprinted: 1865 is the staging placeholder (D30)."
+  },
+  {
+    "id": "jose-cortes-club-atletico-independiente-president",
+    "firstName": "José",
+    "lastName": "Cortés",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atlético_Independiente"
+    ],
+    "notes": "RB3-ARG-CLUBGOV: printed as president of club-atletico-independiente (see club_presidents_1965-72.json). Birth unprinted: 1865 is the staging placeholder (D30)."
+  },
+  {
+    "id": "jose-ramon-feijoo-velez-sarsfield-president",
+    "firstName": "José Ramón",
+    "lastName": "Feijóo",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atlético_Vélez_Sarsfield"
+    ],
+    "notes": "RB3-ARG-CLUBGOV: printed as president of velez-sarsfield (see club_presidents_1965-72.json). Birth unprinted: 1865 is the staging placeholder (D30)."
+  },
+  {
+    "id": "julian-kent-river-plate-buenos-aires-president",
+    "firstName": "Julián",
+    "lastName": "Kent",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atlético_River_Plate"
+    ],
+    "notes": "RB3-ARG-CLUBGOV: printed as president of river-plate-buenos-aires (see club_presidents_1965-72.json). Birth unprinted: 1865 is the staging placeholder (D30)."
+  },
+  {
+    "id": "julio-cabanellas-newells-old-boys-president",
+    "firstName": "Julio",
+    "lastName": "Cabanellas",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Presidentes_del_Club_Atlético_Newell's_Old_Boys"
+    ],
+    "notes": "RB3-ARG-CLUBGOV: printed as president of newells-old-boys (see club_presidents_1965-72.json). Birth unprinted: 1865 is the staging placeholder (D30)."
+  },
+  {
+    "id": "leonardo-pareja-velez-sarsfield-president",
+    "firstName": "Leonardo",
+    "lastName": "Pareja",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atlético_Vélez_Sarsfield"
+    ],
+    "notes": "RB3-ARG-CLUBGOV: printed as president of velez-sarsfield (see club_presidents_1965-72.json). Birth unprinted: 1865 is the staging placeholder (D30)."
+  },
+  {
+    "id": "luis-teco-talleres-cordoba-president",
+    "firstName": "Luis",
+    "lastName": "Teco",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Talleres_de_Córdoba"
+    ],
+    "notes": "RB3-ARG-CLUBGOV: printed as president of talleres-cordoba (see club_presidents_1965-72.json). Birth unprinted: 1865 is the staging placeholder (D30)."
+  },
+  {
+    "id": "manuel-a-felices-instituto-atletico-central-cordoba-president",
+    "firstName": "Manuel A.",
+    "lastName": "Felices",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Instituto_Atlético_Central_Córdoba"
+    ],
+    "notes": "RB3-ARG-CLUBGOV: printed as president of instituto-atletico-central-cordoba (see club_presidents_1965-72.json). Birth unprinted: 1865 is the staging placeholder (D30)."
+  },
+  {
+    "id": "mariano-mangano-estudiantes-la-plata-president",
+    "firstName": "Mariano",
+    "lastName": "Mangano",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Estudiantes_de_La_Plata"
+    ],
+    "notes": "RB3-ARG-CLUBGOV: printed as president of estudiantes-la-plata (see club_presidents_1965-72.json). Birth unprinted: 1865 is the staging placeholder (D30)."
+  },
+  {
+    "id": "miguel-srur-talleres-cordoba-president",
+    "firstName": "Miguel",
+    "lastName": "Srur",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Talleres_de_Córdoba"
+    ],
+    "notes": "RB3-ARG-CLUBGOV: printed as president of talleres-cordoba (see club_presidents_1965-72.json). Birth unprinted: 1865 is the staging placeholder (D30)."
+  },
+  {
+    "id": "neron-sordelli-racing-club-avellaneda-president",
+    "firstName": "Nerón",
+    "lastName": "Sordelli",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Racing_Club"
+    ],
+    "notes": "RB3-ARG-CLUBGOV: printed as president of racing-club-avellaneda (see club_presidents_1965-72.json). Birth unprinted: 1865 is the staging placeholder (D30)."
+  },
+  {
+    "id": "nicolas-arias-club-atletico-independiente-president",
+    "firstName": "Nicolás",
+    "lastName": "Arias",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atlético_Independiente"
+    ],
+    "notes": "RB3-ARG-CLUBGOV: printed as president of club-atletico-independiente (see club_presidents_1965-72.json). Birth unprinted: 1865 is the staging placeholder (D30)."
+  },
+  {
+    "id": "osvaldo-valino-san-lorenzo-de-almagro-president",
+    "firstName": "Osvaldo",
+    "lastName": "Valiño",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atlético_San_Lorenzo_de_Almagro"
+    ],
+    "notes": "RB3-ARG-CLUBGOV: printed as president of san-lorenzo-de-almagro (see club_presidents_1965-72.json). Birth unprinted: 1865 is the staging placeholder (D30)."
+  },
+  {
+    "id": "ramon-a-maders-instituto-atletico-central-cordoba-president",
+    "firstName": "Ramón A.",
+    "lastName": "Maders",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Instituto_Atlético_Central_Córdoba"
+    ],
+    "notes": "RB3-ARG-CLUBGOV: printed as president of instituto-atletico-central-cordoba (see club_presidents_1965-72.json). Birth unprinted: 1865 is the staging placeholder (D30)."
+  },
+  {
+    "id": "ricardo-soriva-san-lorenzo-de-almagro-president",
+    "firstName": "Ricardo",
+    "lastName": "Soriva",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atlético_San_Lorenzo_de_Almagro"
+    ],
+    "notes": "RB3-ARG-CLUBGOV: printed as president of san-lorenzo-de-almagro (see club_presidents_1965-72.json). Birth unprinted: 1865 is the staging placeholder (D30)."
+  },
+  {
+    "id": "roberto-llauro-river-plate-buenos-aires-president",
+    "firstName": "Roberto",
+    "lastName": "Llauró",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atlético_River_Plate"
+    ],
+    "notes": "RB3-ARG-CLUBGOV: printed as president of river-plate-buenos-aires (see club_presidents_1965-72.json). Birth unprinted: 1865 is the staging placeholder (D30)."
+  },
+  {
+    "id": "rodolfo-berardo-talleres-cordoba-president",
+    "firstName": "Rodolfo",
+    "lastName": "Berardo",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Talleres_de_Córdoba"
+    ],
+    "notes": "RB3-ARG-CLUBGOV: printed as president of talleres-cordoba (see club_presidents_1965-72.json). Birth unprinted: 1865 is the staging placeholder (D30)."
+  },
+  {
+    "id": "rodolfo-correa-club-atletico-belgrano-president",
+    "firstName": "Rodolfo",
+    "lastName": "Correa",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atlético_Belgrano_de_Córdoba"
+    ],
+    "notes": "RB3-ARG-CLUBGOV: printed as president of club-atletico-belgrano (see club_presidents_1965-72.json). Birth unprinted: 1865 is the staging placeholder (D30)."
+  },
+  {
+    "id": "salvador-martinez-club-atletico-belgrano-president",
+    "firstName": "Salvador",
+    "lastName": "Martínez",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atlético_Belgrano_de_Córdoba"
+    ],
+    "notes": "RB3-ARG-CLUBGOV: printed as president of club-atletico-belgrano (see club_presidents_1965-72.json). Birth unprinted: 1865 is the staging placeholder (D30)."
+  },
+  {
+    "id": "samuel-kolton-gimnasia-y-esgrima-de-mendoza-president",
+    "firstName": "Samuel",
+    "lastName": "Kolton",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Gimnasia_y_Esgrima_de_Mendoza"
+    ],
+    "notes": "RB3-ARG-CLUBGOV: printed as president of gimnasia-y-esgrima-de-mendoza (see club_presidents_1965-72.json). Birth unprinted: 1865 is the staging placeholder (D30)."
+  },
+  {
+    "id": "santiago-saccol-racing-club-avellaneda-president",
+    "firstName": "Santiago",
+    "lastName": "Saccol",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Racing_Club"
+    ],
+    "notes": "RB3-ARG-CLUBGOV: printed as president of racing-club-avellaneda (see club_presidents_1965-72.json). Birth unprinted: 1865 is the staging placeholder (D30)."
+  },
+  {
+    "id": "sigifredo-manuel-sisco-racing-club-avellaneda-president",
+    "firstName": "Sigifredo Manuel",
+    "lastName": "Sisco",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Racing_Club"
+    ],
+    "notes": "RB3-ARG-CLUBGOV: printed as president of racing-club-avellaneda (see club_presidents_1965-72.json). Birth unprinted: 1865 is the staging placeholder (D30)."
+  },
+  {
+    "id": "victor-vesco-rosario-central-president",
+    "firstName": "Víctor",
+    "lastName": "Vesco",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.lacapital.com.ar/edicion-impresa/historia-las-urnas-n743496.html",
+      "https://es.wikipedia.org/wiki/Club_Atlético_Rosario_Central"
+    ],
+    "notes": "RB3-ARG-CLUBGOV: printed as president of rosario-central (see club_presidents_1965-72.json). Birth unprinted: 1865 is the staging placeholder (D30)."
+  }
+]

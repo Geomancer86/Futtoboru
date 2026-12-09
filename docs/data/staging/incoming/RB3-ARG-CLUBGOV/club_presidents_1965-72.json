@@ -1,0 +1,545 @@
+[
+  {
+    "club": "boca-juniors",
+    "person": "alberto-j-armando-boca-juniors-president",
+    "from": "1960",
+    "to": "1980",
+    "quote": "\"1960-1980\" (years only; no election notes); en list: From 1960, To 1980, \"First Libertadores and Intercontinental cups won\"",
+    "source": [
+      "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atlético_Boca_Juniors",
+      "https://en.wikipedia.org/wiki/List_of_Boca_Juniors_chairmen"
+    ],
+    "confidence": "sourced"
+  },
+  {
+    "club": "river-plate-buenos-aires",
+    "person": "antonio-vespucio-liberti-river-plate-buenos-aires-president",
+    "from": "1960",
+    "to": "1964",
+    "quote": "row 21: \"Antonio Vespucio Liberti\" \"1960–1964\"; row 22 \"1964–1967\" prints no president name in the read (a second read says Liberti 1964-1967: differs)",
+    "source": [
+      "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atlético_River_Plate"
+    ],
+    "confidence": "differs"
+  },
+  {
+    "club": "river-plate-buenos-aires",
+    "person": "roberto-llauro-river-plate-buenos-aires-president",
+    "from": "1967",
+    "to": "1968",
+    "quote": "row 23: \"Roberto Llauró\" \"1967-1968\", vice \"Tulio H. Botto\"",
+    "source": [
+      "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atlético_River_Plate"
+    ],
+    "confidence": "unverified"
+  },
+  {
+    "club": "river-plate-buenos-aires",
+    "person": "julian-kent-river-plate-buenos-aires-president",
+    "from": "1968",
+    "to": "1971",
+    "quote": "row 24: \"Julián Kent\" \"1968–1971\", vices Rafael Aragón Cabrera and Ricardo Delmastro; row 25 \"1971–1973\" prints no name in the read",
+    "source": [
+      "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atlético_River_Plate"
+    ],
+    "confidence": "unverified"
+  },
+  {
+    "club": "racing-club-avellaneda",
+    "person": "sigifredo-manuel-sisco-racing-club-avellaneda-president",
+    "from": "1961",
+    "to": "1964",
+    "quote": "\"Sigifredo Manuel Sisco (1961-1964)\"",
+    "source": [
+      "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Racing_Club"
+    ],
+    "confidence": "unverified"
+  },
+  {
+    "club": "racing-club-avellaneda",
+    "person": "santiago-saccol-racing-club-avellaneda-president",
+    "from": "1964",
+    "to": "1967",
+    "quote": "\"Santiago Saccol (1964-1967), (1968-1970) y (1980-1983)\"",
+    "source": [
+      "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Racing_Club"
+    ],
+    "confidence": "unverified"
+  },
+  {
+    "club": "racing-club-avellaneda",
+    "person": "baldomero-pico-racing-club-avellaneda-president",
+    "from": "1967",
+    "to": "1968",
+    "quote": "\"Baldomero Pico (1967-1968)\"; \"consiguió el primer campeonato mundial de un club argentino en la historia en 1967\"",
+    "source": [
+      "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Racing_Club"
+    ],
+    "confidence": "unverified"
+  },
+  {
+    "club": "racing-club-avellaneda",
+    "person": "santiago-saccol-racing-club-avellaneda-president",
+    "from": "1968",
+    "to": "1970",
+    "quote": "\"Santiago Saccol (1964-1967), (1968-1970) y (1980-1983)\" (second stage)",
+    "source": [
+      "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Racing_Club"
+    ],
+    "confidence": "unverified"
+  },
+  {
+    "club": "racing-club-avellaneda",
+    "person": "armando-ramos-ruiz-racing-club-avellaneda-president",
+    "from": "1970",
+    "to": "1971",
+    "quote": "\"Armando Ramos Ruiz (1970-1971)\"",
+    "source": [
+      "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Racing_Club"
+    ],
+    "confidence": "unverified"
+  },
+  {
+    "club": "racing-club-avellaneda",
+    "person": "neron-sordelli-racing-club-avellaneda-president",
+    "from": "1971",
+    "to": "1974",
+    "quote": "\"Nerón Sordelli (1971-1974)\"",
+    "source": [
+      "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Racing_Club"
+    ],
+    "confidence": "unverified"
+  },
+  {
+    "club": "club-atletico-independiente",
+    "person": "herminio-sande-club-atletico-independiente-president",
+    "from": "1964",
+    "to": "1966",
+    "quote": "\"1964 - 1966\"; notes \"Padre de Héctor Sande\"",
+    "source": [
+      "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atlético_Independiente"
+    ],
+    "confidence": "unverified"
+  },
+  {
+    "club": "club-atletico-independiente",
+    "person": "carlos-radrizzani-club-atletico-independiente-president",
+    "from": "1967-04",
+    "to": "1968-03",
+    "quote": "\"abril de 1967 - marzo de 1968\"; \"Segundo mandato. Renunció en marzo de 1968 por su asunción a jefe comunal del partido de Avellaneda.\"",
+    "source": [
+      "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atlético_Independiente"
+    ],
+    "confidence": "unverified"
+  },
+  {
+    "club": "club-atletico-independiente",
+    "person": "nicolas-arias-club-atletico-independiente-president",
+    "from": "1969",
+    "to": "1970-05-10",
+    "quote": "\"1969 - 10 de mayo de 1970\"",
+    "source": [
+      "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atlético_Independiente"
+    ],
+    "confidence": "unverified"
+  },
+  {
+    "club": "club-atletico-independiente",
+    "person": "jose-cortes-club-atletico-independiente-president",
+    "from": "1970-05-10",
+    "to": "1972",
+    "quote": "\"10 de mayo de 1970 - 1972\"",
+    "source": [
+      "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atlético_Independiente"
+    ],
+    "confidence": "unverified"
+  },
+  {
+    "club": "san-lorenzo-de-almagro",
+    "person": "ricardo-soriva-san-lorenzo-de-almagro-president",
+    "from": "1963",
+    "to": "1965",
+    "quote": "\"Ricardo Soriva\" \"1963/1965\"",
+    "source": [
+      "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atlético_San_Lorenzo_de_Almagro"
+    ],
+    "confidence": "unverified"
+  },
+  {
+    "club": "san-lorenzo-de-almagro",
+    "person": "angel-colacino-san-lorenzo-de-almagro-president",
+    "from": "1966",
+    "to": "1969",
+    "quote": "\"Ángel Colacino\" \"1966/1969\"",
+    "source": [
+      "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atlético_San_Lorenzo_de_Almagro"
+    ],
+    "confidence": "unverified"
+  },
+  {
+    "club": "san-lorenzo-de-almagro",
+    "person": "jorge-propato-san-lorenzo-de-almagro-president",
+    "from": "1969",
+    "to": "1972",
+    "quote": "\"Jorge Propato\" \"1969/1972\"",
+    "source": [
+      "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atlético_San_Lorenzo_de_Almagro"
+    ],
+    "confidence": "unverified"
+  },
+  {
+    "club": "san-lorenzo-de-almagro",
+    "person": "osvaldo-valino-san-lorenzo-de-almagro-president",
+    "from": "1972",
+    "to": "1976",
+    "quote": "\"Osvaldo Valiño\" \"1972/1976\"; note 5: \"Ante una conspiración interna encabezada por su vicepresidente, renunció al cargo.\"",
+    "source": [
+      "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atlético_San_Lorenzo_de_Almagro"
+    ],
+    "confidence": "unverified"
+  },
+  {
+    "club": "velez-sarsfield",
+    "person": "jose-amalfitani-velez-sarsfield-president",
+    "from": "1941",
+    "to": "1969",
+    "quote": "\"José Amalfitani\" 1941-1969; notes: longest presidency, reelected nine times (read as a paraphrase of the table)",
+    "source": [
+      "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atlético_Vélez_Sarsfield"
+    ],
+    "confidence": "unverified"
+  },
+  {
+    "club": "velez-sarsfield",
+    "person": "leonardo-pareja-velez-sarsfield-president",
+    "from": "1969",
+    "to": "1969",
+    "quote": "\"Leonardo Pareja\" \"1969-1969\"",
+    "source": [
+      "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atlético_Vélez_Sarsfield"
+    ],
+    "confidence": "unverified"
+  },
+  {
+    "club": "velez-sarsfield",
+    "person": "domingo-trimarco-velez-sarsfield-president",
+    "from": "1969",
+    "to": "1970",
+    "quote": "\"Domingo Trimarco\" \"1969-1970\"",
+    "source": [
+      "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atlético_Vélez_Sarsfield"
+    ],
+    "confidence": "unverified"
+  },
+  {
+    "club": "velez-sarsfield",
+    "person": "jose-ramon-feijoo-velez-sarsfield-president",
+    "from": "1970-04-11",
+    "to": "1976",
+    "quote": "\"José Ramón Feijóo\" \"1970-1976\"; elected 11 April 1970, Agrupación Amalfitani, 2717 votes (read as a paraphrase of the table notes); from = election date, handover unprinted",
+    "source": [
+      "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atlético_Vélez_Sarsfield"
+    ],
+    "confidence": "unverified"
+  },
+  {
+    "club": "estudiantes-la-plata",
+    "person": "mariano-mangano-estudiantes-la-plata-president",
+    "from": "1960",
+    "to": "1970",
+    "quote": "\"Mariano Mangano fue quien más años consecutivos ocupó el cargo de presidente del club\" (1960-1970); \"En 1971, tras la presidencia de Mangano\"",
+    "source": [
+      "https://es.wikipedia.org/wiki/Club_Estudiantes_de_La_Plata"
+    ],
+    "confidence": "unverified"
+  },
+  {
+    "club": "rosario-central",
+    "person": "federico-flynn-rosario-central-president",
+    "from": "1963",
+    "to": "1965-01-31",
+    "quote": "\"Adolfo Boerio ... fue vice de Flynn cuando ganó las elecciones en 1963\"; \"le ganó con el 61% de los votos a Federico Flynn\" (31 Jan 1965); es wiki: \"su presidente Federico Flynn\" in 1965. to = date of the lost election, handover unprinted",
+    "source": [
+      "https://www.lacapital.com.ar/edicion-impresa/historia-las-urnas-n743496.html",
+      "https://es.wikipedia.org/wiki/Club_Atlético_Rosario_Central"
+    ],
+    "confidence": "sourced"
+  },
+  {
+    "club": "rosario-central",
+    "person": "adolfo-boerio-rosario-central-president",
+    "from": "1965-01-31",
+    "to": "1970-01-25",
+    "quote": "\"Adolfo Boerio (padre) le ganó con el 61% de los votos a Federico Flynn\" (31 Jan 1965); \"El 25 de enero de 1970 Víctor Vesco venció con el 57% de los votos a Boerio\"; es wiki \"bajo la presidencia de Adolfo Boerio\" (1967). from/to = election dates, handovers unprinted",
+    "source": [
+      "https://www.lacapital.com.ar/edicion-impresa/historia-las-urnas-n743496.html",
+      "https://es.wikipedia.org/wiki/Club_Atlético_Rosario_Central"
+    ],
+    "confidence": "sourced"
+  },
+  {
+    "club": "rosario-central",
+    "person": "victor-vesco-rosario-central-president",
+    "from": "1970-01-25",
+    "to": "1972",
+    "quote": "\"El 25 de enero de 1970 Víctor Vesco venció con el 57% de los votos a Boerio\"; es wiki \"electo en 1970\". to = end of the research window only; his later end is not staged",
+    "source": [
+      "https://www.lacapital.com.ar/edicion-impresa/historia-las-urnas-n743496.html",
+      "https://es.wikipedia.org/wiki/Club_Atlético_Rosario_Central"
+    ],
+    "confidence": "sourced"
+  },
+  {
+    "club": "newells-old-boys",
+    "person": "julio-cabanellas-newells-old-boys-president",
+    "from": "1963",
+    "to": "1965",
+    "quote": "\"Julio Cabanellas | 1963-1965\"",
+    "source": [
+      "https://es.wikipedia.org/wiki/Presidentes_del_Club_Atlético_Newell's_Old_Boys"
+    ],
+    "confidence": "unverified"
+  },
+  {
+    "club": "newells-old-boys",
+    "person": "domingo-lucente-newells-old-boys-president",
+    "from": "1965",
+    "to": "1968",
+    "quote": "\"Domingo Lucente | 1965-1968\"",
+    "source": [
+      "https://es.wikipedia.org/wiki/Presidentes_del_Club_Atlético_Newell's_Old_Boys"
+    ],
+    "confidence": "unverified"
+  },
+  {
+    "club": "newells-old-boys",
+    "person": "federico-garrone-newells-old-boys-president",
+    "from": "1968",
+    "to": "1972",
+    "quote": "\"Federico Garrone | 1968-1972\"",
+    "source": [
+      "https://es.wikipedia.org/wiki/Presidentes_del_Club_Atlético_Newell's_Old_Boys"
+    ],
+    "confidence": "unverified"
+  },
+  {
+    "club": "newells-old-boys",
+    "person": "armando-botti-newells-old-boys-president",
+    "from": "1972",
+    "to": "1977",
+    "quote": "\"Armando Botti | 1972-1977\"",
+    "source": [
+      "https://es.wikipedia.org/wiki/Presidentes_del_Club_Atlético_Newell's_Old_Boys"
+    ],
+    "confidence": "unverified"
+  },
+  {
+    "club": "talleres-cordoba",
+    "person": "felix-curtino-talleres-cordoba-president",
+    "from": "1964",
+    "to": "1964",
+    "quote": "\"(1964) - Félix Curtino\"",
+    "source": [
+      "https://en.wikipedia.org/wiki/Talleres_de_Córdoba"
+    ],
+    "confidence": "unverified"
+  },
+  {
+    "club": "talleres-cordoba",
+    "person": "alfredo-arocena-talleres-cordoba-president",
+    "from": "1965",
+    "to": "1965",
+    "quote": "\"(1965) - Alfredo Arocena\"",
+    "source": [
+      "https://en.wikipedia.org/wiki/Talleres_de_Córdoba"
+    ],
+    "confidence": "unverified"
+  },
+  {
+    "club": "talleres-cordoba",
+    "person": "edgardo-alvarez-vocos-talleres-cordoba-president",
+    "from": "1966",
+    "to": "1966",
+    "quote": "\"(1966) - Edgardo Álvarez Vocos\"",
+    "source": [
+      "https://en.wikipedia.org/wiki/Talleres_de_Córdoba"
+    ],
+    "confidence": "unverified"
+  },
+  {
+    "club": "talleres-cordoba",
+    "person": "rodolfo-berardo-talleres-cordoba-president",
+    "from": "1967",
+    "to": "1968",
+    "quote": "\"(1967 - 1968) - Rodolfo Berardo\"",
+    "source": [
+      "https://en.wikipedia.org/wiki/Talleres_de_Córdoba"
+    ],
+    "confidence": "unverified"
+  },
+  {
+    "club": "talleres-cordoba",
+    "person": "luis-teco-talleres-cordoba-president",
+    "from": "1969",
+    "to": "1969",
+    "quote": "\"(1969) - Luis Teco\"",
+    "source": [
+      "https://en.wikipedia.org/wiki/Talleres_de_Córdoba"
+    ],
+    "confidence": "unverified"
+  },
+  {
+    "club": "talleres-cordoba",
+    "person": "abrahan-litvak-talleres-cordoba-president",
+    "from": "1970",
+    "to": "1970",
+    "quote": "\"(1970) - Abrahan Litvak\"",
+    "source": [
+      "https://en.wikipedia.org/wiki/Talleres_de_Córdoba"
+    ],
+    "confidence": "unverified"
+  },
+  {
+    "club": "talleres-cordoba",
+    "person": "avelino-guirales-talleres-cordoba-president",
+    "from": "1971",
+    "to": "1971",
+    "quote": "\"(1971) - Avelino Guirales\"",
+    "source": [
+      "https://en.wikipedia.org/wiki/Talleres_de_Córdoba"
+    ],
+    "confidence": "unverified"
+  },
+  {
+    "club": "talleres-cordoba",
+    "person": "miguel-srur-talleres-cordoba-president",
+    "from": "1972",
+    "to": "1972",
+    "quote": "\"(1972) - Miguel Srur\"",
+    "source": [
+      "https://en.wikipedia.org/wiki/Talleres_de_Córdoba"
+    ],
+    "confidence": "unverified"
+  },
+  {
+    "club": "club-atletico-belgrano",
+    "person": "salvador-martinez-club-atletico-belgrano-president",
+    "from": "1924",
+    "to": "1965",
+    "quote": "\"Salvador Martínez (1924-1965)\" as printed (a 41-year span; treat the start as doubtful)",
+    "source": [
+      "https://es.wikipedia.org/wiki/Club_Atlético_Belgrano_de_Córdoba"
+    ],
+    "confidence": "unverified"
+  },
+  {
+    "club": "club-atletico-belgrano",
+    "person": "alfredo-escuti-club-atletico-belgrano-president",
+    "from": "1965",
+    "to": "1967",
+    "quote": "\"Alfredo Escuti (1965-1967)\"",
+    "source": [
+      "https://es.wikipedia.org/wiki/Club_Atlético_Belgrano_de_Córdoba"
+    ],
+    "confidence": "unverified"
+  },
+  {
+    "club": "club-atletico-belgrano",
+    "person": "francisco-garcia-club-atletico-belgrano-president",
+    "from": "1968",
+    "to": "1969",
+    "quote": "\"Francisco García (1968-1969)\"",
+    "source": [
+      "https://es.wikipedia.org/wiki/Club_Atlético_Belgrano_de_Córdoba"
+    ],
+    "confidence": "unverified"
+  },
+  {
+    "club": "club-atletico-belgrano",
+    "person": "alfredo-escuti-club-atletico-belgrano-president",
+    "from": "1970",
+    "to": "1971",
+    "quote": "\"Alfredo Escuti (1970-1971)\" (second stage)",
+    "source": [
+      "https://es.wikipedia.org/wiki/Club_Atlético_Belgrano_de_Córdoba"
+    ],
+    "confidence": "unverified"
+  },
+  {
+    "club": "club-atletico-belgrano",
+    "person": "rodolfo-correa-club-atletico-belgrano-president",
+    "from": "1971",
+    "to": "1973",
+    "quote": "\"Rodolfo Correa (1971-1973)\"",
+    "source": [
+      "https://es.wikipedia.org/wiki/Club_Atlético_Belgrano_de_Córdoba"
+    ],
+    "confidence": "unverified"
+  },
+  {
+    "club": "instituto-atletico-central-cordoba",
+    "person": "carlos-a-sosa-instituto-atletico-central-cordoba-president",
+    "from": "1962-12-20",
+    "to": "1965-12-22",
+    "quote": "\"Dr. Carlos A. Sosa | 20.12.1962 - 22.12.1965\"",
+    "source": [
+      "https://es.wikipedia.org/wiki/Instituto_Atlético_Central_Córdoba"
+    ],
+    "confidence": "unverified"
+  },
+  {
+    "club": "instituto-atletico-central-cordoba",
+    "person": "manuel-a-felices-instituto-atletico-central-cordoba-president",
+    "from": "1965-12-23",
+    "to": "1969-06-19",
+    "quote": "\"Sr. Manuel A. Felices | 23.12.1965 - 19.06.1969\"",
+    "source": [
+      "https://es.wikipedia.org/wiki/Instituto_Atlético_Central_Córdoba"
+    ],
+    "confidence": "unverified"
+  },
+  {
+    "club": "instituto-atletico-central-cordoba",
+    "person": "horacio-fuentes-instituto-atletico-central-cordoba-president",
+    "from": "1969-06-20",
+    "to": "1969-12-17",
+    "quote": "\"Ing. Horacio Fuentes | 20.06.1969 - 17.12.1969\"",
+    "source": [
+      "https://es.wikipedia.org/wiki/Instituto_Atlético_Central_Córdoba"
+    ],
+    "confidence": "unverified"
+  },
+  {
+    "club": "instituto-atletico-central-cordoba",
+    "person": "ramon-a-maders-instituto-atletico-central-cordoba-president",
+    "from": "1969-12-18",
+    "to": "1971-12-13",
+    "quote": "\"Ing. Ramón A. Maders | 18.12.1969 - 13.12.1971\"",
+    "source": [
+      "https://es.wikipedia.org/wiki/Instituto_Atlético_Central_Córdoba"
+    ],
+    "confidence": "unverified"
+  },
+  {
+    "club": "instituto-atletico-central-cordoba",
+    "person": "antonio-capellino-instituto-atletico-central-cordoba-president",
+    "from": "1971-12-14",
+    "to": "1975-12-15",
+    "quote": "\"Sr. Antonio Capellino | 14.12.1971 - 15.12.1975\"",
+    "source": [
+      "https://es.wikipedia.org/wiki/Instituto_Atlético_Central_Córdoba"
+    ],
+    "confidence": "unverified"
+  },
+  {
+    "club": "gimnasia-y-esgrima-de-mendoza",
+    "person": "samuel-kolton-gimnasia-y-esgrima-de-mendoza-president",
+    "from": "1973",
+    "to": "1977",
+    "quote": "\"Samuel Kolton\" \"1973-1977\" (earlier presidents print no dates; edge of window)",
+    "source": [
+      "https://es.wikipedia.org/wiki/Club_Gimnasia_y_Esgrima_de_Mendoza"
+    ],
+    "confidence": "unverified"
+  }
+]
