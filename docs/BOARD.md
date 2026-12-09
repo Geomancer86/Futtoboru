@@ -157,16 +157,17 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | RB3-ARG-SEG | Argentine second tier 1965-89 (Primera B, from 1986 Nacional B; Primera C/D only for promotion edges): per season clubs, champion, promoted and relegated clubs with route, format, as printed (RSSSF, es Wikipedia); grep staged second-tier data first; stop on 403; no Wikidata | merged (research f31cfdf96) | second tier already staged 1965-89; added 1965-72 movements ledger (57 rows, 55 sourced) |
 | RB3-ARG-LIB2 | Libertadores follow-up: the 1976/1977/1979/1980 runners-up play-offs (who, date, score, rule), why 1969 Argentina sent no league entrants, the 1968 Primera-vs-Nacional wording, and es Wikipedia edition pages as second read for RB3-ARG-LIBs 249 one-read ties; stop on 403; no Wikidata | running | `b3/R-RB3-ARG-LIB2` |
 | RB3-ARG-CAP2 | Argentine grounds 1973-89 (Primera + Nacional clubs): dated capacities, openings, rebuilds (1978 World Cup works), ground moves and shared grounds as printed, with largest dated crowds from the MATCHDAY files as lower bounds; RB3-ARG-CAP shape; stop on 403; no Wikidata | running | `b3/R-RB3-ARG-CAP2` |
+| RB3-FOLD-1210 | B3 research fold (WS handover 10 Dec): fold every unfolded, foldable B3 batch on research since 2470dc62b into staging with the WS method (PLAN.md handover steps), then a staging-only merge of research into develop | running | `b3/R-RB3-FOLD-1210` |
 
 ## WS bug queue: England 1965 career review (ENG-REV, 2026-12-10; D31 bugs first; after the reset)
 | Card | What | Size |
 |---|---|---|
-| ENGREV-07 | 282 "a rival changes its trainer" letters in 91 days (TrainerHiring.java:99): player's league or a digest | S |
+| ENGREV-07 | 282 "a rival changes its trainer" letters in 91 days (TrainerHiring.java:99): player's league or a digest | S · claimed B3 `b3/ENGREV-07` |
 | ENGREV-08/09/10/11 | History opens on 1925-26; Rules list shows 1874-91 laws; Laws screen prints raw sources; Competitions lists 1898 test matches, "Unknown"/"UEFA T1" | M |
 | ENGREV-12 | 1888 committee/secretary words on 1965 screens (Home, Candidates, Personal Details, recruit tips, chairman/president, HYPE_STAFF, secretary's desk) | M |
 | ENGREV-13/21 | Liverpool 1965 ground rented £100/yr, "Vast", stand £600 / floodlights £12,000, "Mr Duckworth" lease; £100 wage band and cup-tie aim are 1888 scale | M |
-| ENGREV-14/15/16 | "Seasons served 0"; Celtic "only 20 men, short of a side"; other country's draw/fixture letters | S |
-| ENGREV-17/18/19/20 | Finances "Ruinous" beside "Wealthy", friendly gate mismatch; US date order in en_uk; place/form before the season; "young Young ... Ian Young" | S |
+| ENGREV-14/15/16 | "Seasons served 0"; Celtic "only 20 men, short of a side"; other country's draw/fixture letters | S · claimed B3 `b3/ENGREV-14-16` |
+| ENGREV-17/18/19/20 | Finances "Ruinous" beside "Wealthy", friendly gate mismatch; US date order in en_uk; place/form before the season; "young Young ... Ian Young" | S · claimed B3 `b3/ENGREV-17-20` |
 | ARG67-08c | sourced Primera line-ups replace carried-forward 1967 squads (research HOLD 70 club-seasons) | M |
 | ASM-23/24, TAC66-27/29, CAL-66 | next politics/tactics cards once the parked WIP lands | - |
 
