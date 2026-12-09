@@ -312,8 +312,7 @@ public class MatchPreviewScreenTable extends VisTable {
         }
         if (com.rndmodgames.futtoboru.engine.fans.Derbies.isDerby(save, match)) {
             String rivalry = com.rndmodgames.futtoboru.engine.fans.Derbies.rivalryName(save, match); // ARGD-05
-            VisLabel derby = new WrapLabel(rivalry == null ? LanguageModLoader.getValue("preview_derby")
-                    : LanguageModLoader.getValue("preview_derby_named").replace("{0}", rivalry));
+            VisLabel derby = new WrapLabel(derbyLine(rivalry));
             derby.setColor(UiTheme.color("state.warning"));
             info.add(derby).left();
             info.row();
@@ -407,6 +406,12 @@ public class MatchPreviewScreenTable extends VisTable {
     public static final String OPPOSITION_BACK_NAME = "hub-opposition-back";
 
     /** LINK-04: name of a man's name cell on the preview elevens (own club / the opposition), for the links test. */
+    /** ARGD-05: the derby line of the preview letter; names the rivalry when the data does. */
+    public static String derbyLine(String rivalry) {
+        return rivalry == null ? LanguageModLoader.getValue("preview_derby")
+                : LanguageModLoader.getValue("preview_derby_named").replace("{0}", rivalry);
+    }
+
     public static final String PREVIEW_MAN_OWN = "preview-man-own";
     public static final String PREVIEW_MAN_OPP = "preview-man-opp";
 
