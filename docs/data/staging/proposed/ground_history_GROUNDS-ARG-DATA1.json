@@ -1,0 +1,39 @@
+{
+  "_comment": "GROUNDS-ARG-DATA1: crowds at Argentine grounds 1965-72 (RES-ARG-GROUNDS-A/B) as ground-history rows (shape of ground_history_RP-H03.json). recordGate rows are match attendance, not a stated record (the D67 floor reads them; fill_arg_grounds1 floors a pack ground at the largest one dated up to 1972, the Nacional years of the pack). A row flagged `conflict` is ignored by gen_fill.record_attendance. Huracan (Ingeniero White) 11,000 on 1968-09-15 names no ground: note only, no row.",
+  "rows": [
+    {
+      "ground": "racing-club-avellaneda-ground",
+      "season": "1965",
+      "capacity": null,
+      "recordGate": [
+        {"crowd": 99148, "date": "1967-08-15", "match": "Racing Club 0-0 Nacional (Copa Libertadores 1967 final, first leg), Estadio El Cilindro, Avellaneda", "quote": "Asistencia: 99 148 espectadores", "notes": "match attendance, not a stated record"}
+      ],
+      "sources": ["https://es.wikipedia.org/wiki/Copa_Libertadores_1967"],
+      "confidence": "medium",
+      "notes": "GROUNDS-ARG-DATA1 (RES-ARG-GROUNDS-A, verified by two reads): a staged match attendance, not a capacity; dated after the pack's first year, so gen_fill.record_attendance (end year 1966) does not see it and fill_arg_grounds1 applies the D67 floor itself. The en page's 'about 120,000' for Racing 2-1 Celtic (1 Nov 1967) is an estimate, not used."
+    },
+    {
+      "ground": "club-atletico-san-martin-tucuman-ground",
+      "season": "1965",
+      "capacity": null,
+      "recordGate": [
+        {"crowd": 10497, "date": "1968-09-08", "match": "San Martin (T) 1-3 Velez Sarsfield, Nacional 1968, La Ciudadela", "quote": "Entradas vendidas: 10497", "notes": "match attendance (tickets sold, a lower bound), not a stated record"}
+      ],
+      "sources": ["https://velez.com.ar/homenajes/notas/2018/09/07/220520_nacional-68-50-anos-capitulo-1", "https://www.lagaceta.com.ar/nota/1054511/deportes/cronicas-archivo-20-capitulos-para-idolo-futbol-tucumano.html"],
+      "confidence": "medium",
+      "notes": "GROUNDS-ARG-DATA1 (RES-ARG-GROUNDS-B, La Gaceta prints 'vendio 10.500 entradas'): tickets sold, so the real crowd was at least this; below the 12,000 capacity anchor, so no floor binds."
+    },
+    {
+      "ground": "estudiantes-la-plata-ground",
+      "season": "1965",
+      "capacity": null,
+      "conflict": true,
+      "recordGate": [
+        {"crowd": 55000, "date": "1969-05-21", "match": "Estudiantes (LP) 2-0 Nacional (Copa Libertadores 1969 final, second leg), Estadio Estudiantes (LP)", "quote": "Asistencia: 55 000 espectadores", "conflict": true, "notes": "match attendance; conflicts with en Hirschi 'up to 28,000, mostly standing' for 1907-2005; neither used as capacity"}
+      ],
+      "sources": ["https://es.wikipedia.org/wiki/Copa_Libertadores_1969", "https://en.wikipedia.org/wiki/Estadio_Jorge_Luis_Hirschi"],
+      "confidence": "medium",
+      "notes": "GROUNDS-ARG-DATA1 (RES-ARG-GROUNDS-A): conflict kept, unused (D67 ignores a flagged row)."
+    }
+  ]
+}

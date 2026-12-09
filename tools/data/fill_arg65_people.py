@@ -1671,6 +1671,8 @@ def main(argv=None) -> int:
     print(f"ARG65-SQ-LINK dupes merged: {apply_dupe_links(write=not a.dry_run)}")
     print(f"ground names (RP-ARG65G): {apply_ground_names(write=not a.dry_run)}")
     print(f"H03ARG-DATA: {apply_ground_data_h03arg(write=not a.dry_run)}")
+    import fill_arg_grounds1  # noqa: E402  GROUNDS-ARG-DATA1: RES-ARG-GROUNDS-A/B facts on the pack grounds
+    print(f"GROUNDS-ARG-DATA1: {fill_arg_grounds1.apply(write=not a.dry_run)}")
     lu = apply_lineup_men(write=not a.dry_run)
     print(f"{LU_TAG}: {len(lu['added'])} new line-up men, {len(lu['upgraded'])} squad men given the chronicle, "
           f"{len(lu['held'])} held; goalkeepers (A.S.): {lu['goalkeepers']}")
