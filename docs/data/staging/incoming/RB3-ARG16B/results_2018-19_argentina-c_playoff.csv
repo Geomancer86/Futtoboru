@@ -1,0 +1,12 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2019-05-23,berazategui-ar-unresolved,sportivo-barracas,2,0,,SRC:https://www.rsssf.org/tablesa/arg2019.html,"Julio Humberto Grondona, Sarandí, B",relegation-playoff,match,
+2019-05-26,excursionistas-buenos-aires,lujan-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg2019.html,"Coliseo del Bajo Belgrano, Belgrano, C",reducido,quarterfinals,
+2019-05-26,sportivo-dock-sud,berazategui-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg2019.html,"De los Inmigrantes, Dock Sud, B",reducido,quarterfinals,
+2019-05-26,deportivo-laferrere-ar-unresolved,deportivo-merlo-ar-unresolved,3,1,,SRC:https://www.rsssf.org/tablesa/arg2019.html,"Ciudad de Laferrere, Gregorio de Laferrere, B",reducido,quarterfinals,
+2019-05-26,club-atletico-ferrocarril-midland,villa-san-carlos-ar-unresolved,1,2,,SRC:https://www.rsssf.org/tablesa/arg2019.html,"Ciudad de Libertad, Libertad, B",reducido,quarterfinals,
+2019-06-02,villa-san-carlos-ar-unresolved,sportivo-dock-sud,2,0,,SRC:https://www.rsssf.org/tablesa/arg2019.html,"Genacio Sálice, Berisso, B",reducido,semifinals-leg1,
+2019-06-02,excursionistas-buenos-aires,deportivo-laferrere-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg2019.html,"Coliseo del Bajo Belgrano, Belgrano, C",reducido,semifinals-leg1,
+2019-06-08,sportivo-dock-sud,villa-san-carlos-ar-unresolved,0,3,,SRC:https://www.rsssf.org/tablesa/arg2019.html,"De los Inmigrantes, Dock Sud, B",reducido,semifinals-leg2,
+2019-06-08,deportivo-laferrere-ar-unresolved,excursionistas-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg2019.html,"Ciudad de Laferrere, Gregorio de Laferrere, B",reducido,semifinals-leg2,
+2019-06-15,villa-san-carlos-ar-unresolved,excursionistas-buenos-aires,3,2,,SRC:https://www.rsssf.org/tablesa/arg2019.html,"Genacio Sálice, Berisso, B",reducido,final-leg1,
+2019-06-15,excursionistas-buenos-aires,villa-san-carlos-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg2019.html,"Coliseo del Bajo Belgrano, Belgrano, C",reducido,final-leg2,

@@ -1,0 +1,20 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2019-20,1,canuelas-ar-unresolved,18,12,3,3,25,15,39,(2019/2020 Copa Argentina Round of 64 - Championship Final),SRC:https://www.rsssf.org/tablesa/arg2020.html
+2019-20,2,deportivo-laferrere-ar-unresolved,18,11,4,3,23,13,37,(2019/2020 Copa Argentina Round of 64),SRC:https://www.rsssf.org/tablesa/arg2020.html
+2019-20,3,sportivo-dock-sud,18,9,6,3,26,13,33,(2019/2020 Copa Argentina Round of 64),SRC:https://www.rsssf.org/tablesa/arg2020.html
+2019-20,4,real-pilar-ar-unresolved,18,8,6,4,25,16,30,(2019/2020 Copa Argentina Round of 64),SRC:https://www.rsssf.org/tablesa/arg2020.html
+2019-20,5,argentino-de-merlo-ar-unresolved,18,8,5,5,29,17,29,,SRC:https://www.rsssf.org/tablesa/arg2020.html
+2019-20,6,general-lamadrid-1965,18,8,5,5,20,15,29,,SRC:https://www.rsssf.org/tablesa/arg2020.html
+2019-20,7,berazategui-ar-unresolved,18,7,7,4,28,20,28,,SRC:https://www.rsssf.org/tablesa/arg2020.html
+2019-20,8,sportivo-italiano-ar-unresolved,18,7,4,7,17,20,25,,SRC:https://www.rsssf.org/tablesa/arg2020.html
+2019-20,9,central-cordoba-rosario,18,5,9,4,23,20,24,,SRC:https://www.rsssf.org/tablesa/arg2020.html
+2019-20,10,deportivo-merlo-ar-unresolved,18,6,6,6,14,19,24,,SRC:https://www.rsssf.org/tablesa/arg2020.html
+2019-20,11,deportivo-espanol-buenos-aires,18,5,8,5,17,24,23,,SRC:https://www.rsssf.org/tablesa/arg2020.html
+2019-20,12,club-atletico-ferrocarril-midland,18,5,7,6,21,19,22,,SRC:https://www.rsssf.org/tablesa/arg2020.html
+2019-20,13,san-martin-de-burzaco-ar-unresolved,18,5,6,7,16,18,21,,SRC:https://www.rsssf.org/tablesa/arg2020.html
+2019-20,14,leandro-n-alem-1965,18,5,5,8,20,22,20,,SRC:https://www.rsssf.org/tablesa/arg2020.html
+2019-20,15,victoriano-arenas-1965,18,5,5,8,15,24,20,,SRC:https://www.rsssf.org/tablesa/arg2020.html
+2019-20,16,lujan-1965,18,4,5,9,19,23,17,,SRC:https://www.rsssf.org/tablesa/arg2020.html
+2019-20,17,ituzaingo-1965,18,4,5,9,12,19,17,,SRC:https://www.rsssf.org/tablesa/arg2020.html
+2019-20,18,excursionistas-buenos-aires,18,4,3,11,16,28,15,,SRC:https://www.rsssf.org/tablesa/arg2020.html
+2019-20,19,club-el-porvenir,18,1,5,12,8,29,8,,SRC:https://www.rsssf.org/tablesa/arg2020.html

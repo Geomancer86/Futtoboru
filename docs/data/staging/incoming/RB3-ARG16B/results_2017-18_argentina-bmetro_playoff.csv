@@ -1,0 +1,12 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2018-05-02,platense,estudiantes-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg2018.html,"Ciudad de Lanús - Néstor Díaz Pérez, Remedios de Escalada, B",championship-playoff,match,aet
+2018-06-05,club-atletico-atlanta,club-tristan-suarez,0,1,,SRC:https://www.rsssf.org/tablesa/arg2018.html,"León Kolbowski, Villa Crespo, C",reducido,quarterfinals,
+2018-06-05,club-atletico-defensores-de-belgrano,barracas-central,0,0,,SRC:https://www.rsssf.org/tablesa/arg2018.html,"Juan Pasquale, Núñez, C",reducido,quarterfinals,
+2018-06-06,club-atletico-acassuso,uai-urquiza-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/arg2018.html,"República de Italia, Ciudad Evita, B",reducido,quarterfinals,
+2018-06-06,estudiantes-buenos-aires,talleres-remedios-de-escalada,4,1,,SRC:https://www.rsssf.org/tablesa/arg2018.html,"Ciudad de Caseros, Caseros, B",reducido,quarterfinals,
+2018-05-10,uai-urquiza-ar-unresolved,estudiantes-buenos-aires,3,1,,SRC:https://www.rsssf.org/tablesa/arg2018.html,"Monumental de Villa Lynch, Villa Lynch, B",reducido,semifinals-leg1,
+2018-05-10,club-tristan-suarez,club-atletico-defensores-de-belgrano,0,0,,SRC:https://www.rsssf.org/tablesa/arg2018.html,"20 de Octubre, Tristán Suárez, B",reducido,semifinals-leg1,
+2018-05-15,club-atletico-defensores-de-belgrano,club-tristan-suarez,1,0,,SRC:https://www.rsssf.org/tablesa/arg2018.html,"Juan Pasquale, Núñez, C",reducido,semifinals-leg2,
+2018-05-15,estudiantes-buenos-aires,uai-urquiza-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg2018.html,"Ciudad de Caseros, Caseros, B",reducido,semifinals-leg2,
+2018-05-19,uai-urquiza-ar-unresolved,club-atletico-defensores-de-belgrano,0,0,,SRC:https://www.rsssf.org/tablesa/arg2018.html,"Monumental de Villa Lynch, Villa Lynch, B",reducido,final-leg1,
+2018-05-26,club-atletico-defensores-de-belgrano,uai-urquiza-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg2018.html,"Juan Pasquale, Núñez, C",reducido,final-leg2,pso

@@ -1,0 +1,12 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2017-07-05,argentino-de-quilmes,club-atletico-san-miguel,2,3,,SRC:https://www.rsssf.org/tablesa/arg2017.html,"Argentino de Quilmes, Quilmes, B",reducido,quarterfinals,
+2017-07-05,canuelas-ar-unresolved,deportivo-merlo-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/arg2017.html,"Jorge Alfredo Arín, Cañuelas, B",reducido,quarterfinals,
+2017-07-05,club-atletico-defensores-unidos,club-el-porvenir,1,0,,SRC:https://www.rsssf.org/tablesa/arg2017.html,"Gigante de Villa Fox, Zárate, B",reducido,quarterfinals,
+2017-07-05,sportivo-barracas,club-atletico-ferrocarril-midland,1,2,,SRC:https://www.rsssf.org/tablesa/arg2017.html,"República de Italia, Ciudad Evita, B",reducido,quarterfinals,
+2017-07-09,club-atletico-ferrocarril-midland,club-atletico-san-miguel,2,2,,SRC:https://www.rsssf.org/tablesa/arg2017.html,"Nuevo Francisco Urbano, Morón, B",reducido,semifinals-leg1,
+2017-07-09,deportivo-merlo-ar-unresolved,club-atletico-defensores-unidos,0,0,,SRC:https://www.rsssf.org/tablesa/arg2017.html,"José Manuel Moreno, Parque San Martín, B",reducido,semifinals-leg1,
+2017-07-15,club-atletico-defensores-unidos,deportivo-merlo-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg2017.html,"Gigante de Villa Fox, Zárate, B",reducido,semifinals-leg2,
+2017-07-15,club-atletico-san-miguel,club-atletico-ferrocarril-midland,2,0,,SRC:https://www.rsssf.org/tablesa/arg2017.html,"Malvinas Argentinas, Los Polvorines, B",reducido,semifinals-leg2,
+2017-07-22,club-atletico-san-miguel,club-atletico-defensores-unidos,0,0,,SRC:https://www.rsssf.org/tablesa/arg2017.html,"Viaducto Julio Humberto Grondona, Sarandí, B",reducido,final-leg1,
+2017-07-29,club-atletico-defensores-unidos,club-atletico-san-miguel,1,2,,SRC:https://www.rsssf.org/tablesa/arg2017.html,"Gigante de Villa Fox, Zárate, B",reducido,final-leg2,
+2017-07-05,defensores-de-cambaceres-1965,argentino-de-merlo-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg2017.html,"Nuevo Francisco Urbano, Morón, B",relegation-playoff,match,

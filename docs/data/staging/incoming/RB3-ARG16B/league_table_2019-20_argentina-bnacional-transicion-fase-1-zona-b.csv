@@ -1,0 +1,9 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2019-20,1,club-atletico-sarmiento-junin,7,4,3,0,8,4,15,(Final for 1st promotion),SRC:https://www.rsssf.org/tablesa/arg2020.html
+2019-20,2,club-atletico-de-rafaela,7,4,2,1,13,8,14,(Third stage for 2nd promotion),SRC:https://www.rsssf.org/tablesa/arg2020.html
+2019-20,3,club-atletico-defensores-de-belgrano,7,4,1,2,6,3,13,(First stage for 2nd promotion),SRC:https://www.rsssf.org/tablesa/arg2020.html
+2019-20,4,club-atletico-tigre,7,2,2,3,9,9,8,(First stage for 2nd promotion),SRC:https://www.rsssf.org/tablesa/arg2020.html
+2019-20,5,gimnasia-y-esgrima-de-mendoza,7,1,4,2,10,10,7,(First stage for 2nd promotion),SRC:https://www.rsssf.org/tablesa/arg2020.html
+2019-20,6,deportivo-riestra,7,1,3,3,8,11,6,(First stage for 2nd promotion),SRC:https://www.rsssf.org/tablesa/arg2020.html
+2019-20,7,villa-dalmine,7,1,3,3,5,9,6,(First stage for 2nd promotion),SRC:https://www.rsssf.org/tablesa/arg2020.html
+2019-20,8,club-atletico-san-martin-tucuman,7,1,2,4,3,8,5,(First stage for 2nd promotion),SRC:https://www.rsssf.org/tablesa/arg2020.html

@@ -1,0 +1,21 @@
+season,pos,club_id,pts_2009-10,pts_2010-11,pts_2011-12,pts_total,matches_played,average,status,source,average_computed,note
+2011-12,1,uai-urquiza-ar-unresolved,,58,69,127,76,1.671,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_C_2011-12_(Argentina),1.6711,
+2011-12,2,central-cordoba-rosario,,64,57,121,76,1.592,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_C_2011-12_(Argentina),1.5921,
+2011-12,3,excursionistas-buenos-aires,73,56,49,178,114,1.561,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_C_2011-12_(Argentina),1.5614,
+2011-12,4,talleres-remedios-de-escalada,57,69,50,176,114,1.543,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_C_2011-12_(Argentina),1.5439,"printed average 1,543 != total/MP 1.5439"
+2011-12,5,deportivo-laferrere-ar-unresolved,50,64,58,172,114,1.508,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_C_2011-12_(Argentina),1.5088,"printed average 1,508 != total/MP 1.5088"
+2011-12,6,jj-urquiza-1965,55,50,59,164,114,1.438,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_C_2011-12_(Argentina),1.4386,
+2011-12,7,sportivo-dock-sud,,,54,54,38,1.421,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_C_2011-12_(Argentina),1.4211,
+2011-12,8,villa-dalmine,40,46,71,157,114,1.377,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_C_2011-12_(Argentina),1.3772,
+2011-12,9,argentino-de-merlo-ar-unresolved,42,71,44,157,114,1.377,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_C_2011-12_(Argentina),1.3772,
+2011-12,10,berazategui-ar-unresolved,48,55,52,155,114,1.359,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_C_2011-12_(Argentina),1.3596,"printed average 1,359 != total/MP 1.3596"
+2011-12,11,club-atletico-defensores-unidos,65,48,40,153,114,1.342,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_C_2011-12_(Argentina),1.3421,
+2011-12,12,liniers-1965,,64,38,102,76,1.342,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_C_2011-12_(Argentina),1.3421,
+2011-12,13,defensores-de-cambaceres-1965,48,38,60,146,114,1.280,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_C_2011-12_(Argentina),1.2807,"printed average 1,280 != total/MP 1.2807"
+2011-12,14,club-atletico-ferrocarril-midland,53,35,53,141,114,1.236,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_C_2011-12_(Argentina),1.2368,"printed average 1,236 != total/MP 1.2368"
+2011-12,15,club-atletico-san-miguel,52,40,44,136,114,1.193,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_C_2011-12_(Argentina),1.1930,
+2011-12,16,club-el-porvenir,53,37,42,132,114,1.157,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_C_2011-12_(Argentina),1.1579,"printed average 1,157 != total/MP 1.1579"
+2011-12,17,sacachispas-1965,58,32,40,130,114,1.140,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_C_2011-12_(Argentina),1.1404,
+2011-12,18,deportivo-espanol-buenos-aires,,,43,43,38,1.131,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_C_2011-12_(Argentina),1.1316,
+2011-12,19,lujan-1965,37,49,43,129,114,1.131,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_C_2011-12_(Argentina),1.1316,
+2011-12,20,leandro-n-alem-1965,46,32,47,125,114,1.096,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_C_2011-12_(Argentina),1.0965,

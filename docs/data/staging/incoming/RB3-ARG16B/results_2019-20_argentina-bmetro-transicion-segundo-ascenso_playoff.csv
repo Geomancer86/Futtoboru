@@ -1,0 +1,7 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2021-01-12,club-tristan-suarez,argentino-de-quilmes,1,1,,SRC:https://www.rsssf.org/tablesa/arg2020.html,"Alfredo Martín Beranger, Turdera, B",transicion-segundo-ascenso,fist-instance,pso
+2021-01-12,villa-san-carlos-ar-unresolved,club-atletico-san-telmo,2,4,,SRC:https://www.rsssf.org/tablesa/arg2020.html,"Julio Humberto Grondona, Sarandí, B",transicion-segundo-ascenso,fist-instance,
+2021-01-12,comunicaciones-buenos-aires-1965,club-atletico-acassuso,2,0,,SRC:https://www.rsssf.org/tablesa/arg2020.html,"Ciudad de Caseros, Caseros, B",transicion-segundo-ascenso,fist-instance,
+2021-01-18,club-tristan-suarez,comunicaciones-buenos-aires-1965,1,0,,SRC:https://www.rsssf.org/tablesa/arg2020.html,"Arquitecto Ricardo Etcheverri, Caballito, C",transicion-segundo-ascenso,semi-finals,
+2021-01-18,jj-urquiza-1965,club-atletico-san-telmo,0,4,,SRC:https://www.rsssf.org/tablesa/arg2020.html,"Julio Humberto Grondona, Sarandí, B",transicion-segundo-ascenso,semi-finals,
+2021-01-25,club-tristan-suarez,club-atletico-san-telmo,1,0,,SRC:https://www.rsssf.org/tablesa/arg2020.html,"Libertadores de América, Avellaneda, B",transicion-segundo-ascenso,final,
