@@ -22,7 +22,16 @@
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
       }
-    ]
+    ],
+    "recordGate": {
+      "date": "1938-04-23",
+      "attendance": 42684,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Deepdale_(stadium)"
+      ],
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Preston North End v Arsenal, First Division. Quote: \"The record league attendance for Preston North End at Deepdale is 42,684 v Arsenal in the First Division, 23 April 1938.\"."
+    }
   },
   {
     "id": "wellington-road",
@@ -174,7 +183,16 @@
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
       }
-    ]
+    ],
+    "recordGate": {
+      "date": "1952-02-02",
+      "attendance": 61905,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Anfield"
+      ],
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Liverpool v Wolverhampton Wanderers. Quote: \"61,905 (Liverpool v Wolverhampton Wanderers, 2 February 1952)\"."
+    }
   },
   {
     "id": "turf-moor",
@@ -201,7 +219,16 @@
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
       }
-    ]
+    ],
+    "recordGate": {
+      "date": "1924-02-23",
+      "attendance": 54775,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Turf_Moor"
+      ],
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Burnley v Huddersfield Town, FA Cup 3rd round. Quote: \"54,775 (Burnley vs Huddersfield Town, 23 February 1924)\"."
+    }
   },
   {
     "id": "racecourse-ground",
@@ -758,7 +785,16 @@
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
       }
-    ]
+    ],
+    "recordGate": {
+      "date": "1936-02-15",
+      "attendance": 68287,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bramall_Lane"
+      ],
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Sheffield United v Leeds United, FA Cup 5th round. Quote: \"The record attendance at the ground is 68,287, set during an FA Cup fifth round tie between Sheffield United and Leeds United on 15 February 1936.\"."
+    }
   },
   {
     "id": "underwood-park",
@@ -846,7 +882,16 @@
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
       }
-    ]
+    ],
+    "recordGate": {
+      "date": "1932",
+      "attendance": 53396,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tynecastle_Park"
+      ],
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Heart of Midlothian v Rangers, Scottish Cup. Quote: \"Tynecastle's record attendance was achieved in 1932, when 53,396 attended a Scottish Cup tie against Rangers.\"."
+    }
   },
   {
     "id": "ibrox-park-1887",
@@ -880,18 +925,7 @@
       "https://en.wikipedia.org/wiki/Love_Street_(stadium)"
     ],
     "notes": "R-23: the Westmarch Estate on Greenhill Road, two pitches, a grandstand and a pavilion; the move to Love Street followed a landlord's 100 per cent rent increase (the rent itself is not given). Love Street (opened 1894) is staged as love-street. | SCO-1890: capacity 5000 is a placeholder (D30): no 1890s capacity was found; the game needs one for the gate.",
-    "capacity": 5000,
-    "capacityHistory": [
-      {
-        "from": 1965,
-        "capacity": 18500,
-        "confidence": "placeholder",
-        "sources": [
-          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-        ],
-        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
-      }
-    ]
+    "capacity": 5000
   },
   {
     "id": "cathkin-park-old",

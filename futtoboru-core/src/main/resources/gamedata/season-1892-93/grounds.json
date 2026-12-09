@@ -64,7 +64,16 @@
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
       }
-    ]
+    ],
+    "recordGate": {
+      "date": "1948-09-18",
+      "attendance": 78299,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Goodison_Park"
+      ],
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Everton v Liverpool. Quote: \"78,299 (Everton vs Liverpool, 18 September 1948)\"."
+    }
   },
   {
     "id": "loughborough-ground",

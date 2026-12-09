@@ -1,0 +1,706 @@
+{
+  "_comment": "RP-H03: Div 1 + Scottish Div One grounds, en Wikipedia ground articles via WebFetch (tool quotes; pages read 0-100000 chars only where noted). capacity null = no 1960-70 figure printed.",
+  "rows": [
+    {
+      "ground": "anfield",
+      "club": "liverpool",
+      "name_1965": "Anfield",
+      "capacity": null,
+      "record_attendance": {
+        "value": 61905,
+        "date": "1952-02-02",
+        "match": "Liverpool v Wolverhampton Wanderers",
+        "quote": "61,905 (Liverpool v Wolverhampton Wanderers, 2 February 1952)"
+      },
+      "opened": "1884",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Anfield"
+      ],
+      "conflicts": [],
+      "note": "No ground-wide 1960-70 capacity; only one stand (1963): \"accommodating 6,700 spectators.\" First match 28 Sept 1884 Everton v Earlestown."
+    },
+    {
+      "ground": "elland-road",
+      "club": "leeds-united",
+      "name_1965": "Elland Road",
+      "capacity": null,
+      "record_attendance": {
+        "value": 57892,
+        "date": "1967-03-15",
+        "match": "Leeds United v Sunderland, FA Cup 5th-round replay",
+        "quote": "57,892 (Leeds United vs Sunderland, 15 March 1967)"
+      },
+      "opened": "1897",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Elland_Road"
+      ],
+      "conflicts": [],
+      "note": "Former name Old Peacock Ground (no date printed; page does not date the change to Elland Road)."
+    },
+    {
+      "ground": "turf-moor",
+      "club": "burnley",
+      "name_1965": "Turf Moor",
+      "capacity": null,
+      "record_attendance": {
+        "value": 54775,
+        "date": "1924-02-23",
+        "match": "Burnley v Huddersfield Town, FA Cup 3rd round",
+        "quote": "54,775 (Burnley vs Huddersfield Town, 23 February 1924)"
+      },
+      "opened": "1883-02-17",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Turf_Moor"
+      ],
+      "conflicts": [],
+      "note": "No capacity 1960-70. Goal printed for 1970 only: \"with the aim of increasing its capacity to around 20,000.\" (a plan, not a capacity)."
+    },
+    {
+      "ground": "old-trafford",
+      "club": "newton-heath",
+      "name_1965": "Old Trafford",
+      "capacity": null,
+      "record_attendance": {
+        "value": 76962,
+        "date": "1939-03-25",
+        "match": "Wolverhampton Wanderers v Grimsby Town, FA Cup semi-final",
+        "quote": "on 25 March 1939, 76,962 people watched an FA Cup semi-final between Wolverhampton Wanderers and Grimsby Town."
+      },
+      "opened": "1910-02-19",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Old_Trafford"
+      ],
+      "conflicts": [],
+      "note": "North (United Road) stand 1965 holds \"20,000 spectators (10,000 seated and 10,000 standing in front)\" (stand, not ground). Pack club id newton-heath = Man Utd."
+    },
+    {
+      "ground": "stamford-bridge",
+      "club": "chelsea",
+      "name_1965": "Stamford Bridge",
+      "capacity": null,
+      "record_attendance": {
+        "value": 82905,
+        "date": "1935-10-12",
+        "match": "Chelsea v Arsenal, First Division",
+        "quote": "The stadium's highest official attendance is 82,905, for a league match between Chelsea and Arsenal on 12 October 1935."
+      },
+      "opened": "1877-04-28",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Stamford_Bridge_(stadium)"
+      ],
+      "conflicts": [],
+      "note": "No 1960-70 capacity printed."
+    },
+    {
+      "ground": "the-hawthorns",
+      "club": "west-bromwich-albion",
+      "name_1965": "The Hawthorns",
+      "capacity": {
+        "value": 50000,
+        "year": 1964,
+        "quote": "In 1964 the Rainbow Stand replaced the Handsworth Side terrace, \"reducing capacity to around 50,000.\""
+      },
+      "record_attendance": {
+        "value": 64815,
+        "date": "1937-03-06",
+        "match": "West Bromwich Albion v Arsenal, FA Cup",
+        "quote": "All-time Record Attendance: 64,815 v Arsenal, 6 March 1937."
+      },
+      "opened": "1900-09-03",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Hawthorns"
+      ],
+      "conflicts": [
+        "page inconsistent on the round of the record match"
+      ],
+      "note": "\"around 50,000\" is the tool summary of 1964; needs verbatim re-read. Round of the 1937 tie differs inside the page (sixth round vs quarter-final)."
+    },
+    {
+      "ground": "filbert-street",
+      "club": "leicester-fosse",
+      "name_1965": "Filbert Street",
+      "capacity": null,
+      "record_attendance": {
+        "value": 47298,
+        "date": "1928-02-18",
+        "match": "Leicester City v Tottenham Hotspur, FA Cup 5th round",
+        "quote": "record attendance of 47,298 for the Fifth Round FA Cup tie"
+      },
+      "opened": "1891",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Filbert_Street"
+      ],
+      "conflicts": [],
+      "note": "No 1960-70 capacity (page: about 42,000 for 1949; 22,000 at closure). Initial name Walnut Street."
+    },
+    {
+      "ground": "white-hart-lane",
+      "club": "tottenham-hotspur",
+      "name_1965": "White Hart Lane",
+      "capacity": null,
+      "record_attendance": {
+        "value": 75038,
+        "date": "1938-03-05",
+        "match": "Tottenham Hotspur v Sunderland, FA Cup 6th round",
+        "quote": "The record attendance at the ground was 75,038"
+      },
+      "opened": "1899-09-04",
+      "sources": [
+        "https://en.wikipedia.org/wiki/White_Hart_Lane"
+      ],
+      "conflicts": [],
+      "note": "No capacity 1960-70; \"Attendance at White Hart Lane averaged at over 53,000 in 1961.\" is an attendance, not a capacity."
+    },
+    {
+      "ground": "bramall-lane",
+      "club": "sheffield-united",
+      "name_1965": "Bramall Lane",
+      "capacity": null,
+      "record_attendance": {
+        "value": 68287,
+        "date": "1936-02-15",
+        "match": "Sheffield United v Leeds United, FA Cup 5th round",
+        "quote": "The record attendance at the ground is 68,287, set during an FA Cup fifth round tie between Sheffield United and Leeds United on 15 February 1936."
+      },
+      "opened": "1855-04-30",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bramall_Lane"
+      ],
+      "conflicts": [],
+      "note": "No 1960-70 capacity printed."
+    },
+    {
+      "ground": "victoria-ground-stoke",
+      "club": "stoke",
+      "name_1965": "Victoria Ground",
+      "capacity": null,
+      "record_attendance": {
+        "value": 51380,
+        "date": "1937-03-29",
+        "match": "Stoke City v Arsenal, First Division",
+        "quote": "A record crowd of 51,380 packed into the Victoria Ground on 29 March 1937 to watch a First Division match against Arsenal."
+      },
+      "opened": "1878-03",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Victoria_Ground"
+      ],
+      "conflicts": [],
+      "note": "Infobox capacity \"56,000 (approx 25,000 before it closed)\" undated: note only. Page text read 0-100000 not checked for the redirect target."
+    },
+    {
+      "ground": "goodison-park",
+      "club": "everton",
+      "name_1965": "Goodison Park",
+      "capacity": null,
+      "record_attendance": {
+        "value": 78299,
+        "date": "1948-09-18",
+        "match": "Everton v Liverpool",
+        "quote": "78,299 (Everton vs Liverpool, 18 September 1948)"
+      },
+      "opened": "1892-08-24",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Goodison_Park"
+      ],
+      "conflicts": [],
+      "note": "No 1960-70 capacity; average attendance 51,603 (1962-63) is not a capacity. Former name Mere Green Field."
+    },
+    {
+      "ground": "boleyn-ground-upton-park",
+      "club": "west-ham-united",
+      "name_1965": "Boleyn Ground (Upton Park)",
+      "capacity": null,
+      "record_attendance": {
+        "value": 42322,
+        "date": "1970-10-17",
+        "match": "West Ham United v Tottenham Hotspur, Division One",
+        "quote": "The record attendance at the ground was 42,322, against Tottenham in an old Division One match on 17 October 1970"
+      },
+      "opened": "1904",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Boleyn_Ground"
+      ],
+      "conflicts": [],
+      "note": "\"more often referred to as Upton Park\"; no date for the name."
+    },
+    {
+      "ground": "bloomfield-road",
+      "club": "blackpool",
+      "name_1965": "Bloomfield Road",
+      "capacity": {
+        "value": 30000,
+        "year": 1969,
+        "quote": "The capacity of the ground was reduced to 30,000 in the late 1960s when new seating was installed."
+      },
+      "record_attendance": {
+        "value": 38098,
+        "date": "1955-09-17",
+        "match": "Blackpool v Wolverhampton Wanderers",
+        "quote": "The record attendance at Bloomfield Road is 38,098, when Blackpool played Wolverhampton Wanderers on 17 September 1955."
+      },
+      "opened": "1899-10-28",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bloomfield_Road"
+      ],
+      "conflicts": [
+        "capacity year is a range (late 1960s)"
+      ],
+      "note": "Capacity year is \"late 1960s\" (year field 1969 is a stand-in, not printed); this is a reduced capacity after 1965. Gamble's Field 1887-1899."
+    },
+    {
+      "ground": "highbury",
+      "club": "royal-arsenal",
+      "name_1965": "Arsenal Stadium (Highbury)",
+      "capacity": null,
+      "record_attendance": {
+        "value": 73295,
+        "date": "1935-03-09",
+        "match": "Arsenal v Sunderland, First Division",
+        "quote": "its largest attendance was 73,295 on 9 March 1935 when Arsenal played Sunderland in the First Division"
+      },
+      "opened": "1913-09-06",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Arsenal_Stadium"
+      ],
+      "conflicts": [],
+      "note": "\"The stadium's name was also changed from Highbury to Arsenal Stadium.\" (year printed for the station, 1932; ground rename year not clearly printed). Infobox capacity \"38,419 (at closure), 73,000 (peak)\" undated. Highbury en page first tried resolved to the district page."
+    },
+    {
+      "ground": "st-james-park-newcastle",
+      "club": "newcastle-united",
+      "name_1965": "St James' Park",
+      "capacity": null,
+      "record_attendance": {
+        "value": 68386,
+        "date": "1930",
+        "match": "Newcastle United v Chelsea",
+        "quote": "The club record attendance is 68,386 set in 1930 against Chelsea, when standing was allowed on the terraces."
+      },
+      "opened": "1892",
+      "sources": [
+        "https://en.wikipedia.org/wiki/St_James%27_Park"
+      ],
+      "conflicts": [],
+      "note": "Renamed Sports Direct Arena 2011 (later). Only a 1963 aerial photo caption in the 1960s."
+    },
+    {
+      "ground": "villa-park",
+      "club": "aston-villa",
+      "name_1965": "Villa Park",
+      "capacity": null,
+      "record_attendance": {
+        "value": 76588,
+        "date": "1946-03-02",
+        "match": "Aston Villa v Derby County, FA Cup 6th round",
+        "quote": "76,588 (Aston Villa vs Derby County, 2 March 1946)"
+      },
+      "opened": "1897",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Villa_Park"
+      ],
+      "conflicts": [],
+      "note": "Former name Aston Lower Grounds (part of); no rename date printed. 1966 World Cup attendances 42,738; 46,587; 42,187 are not capacities."
+    },
+    {
+      "ground": "owlerton-hillsborough",
+      "club": "sheffield-wednesday",
+      "name_1965": "Hillsborough",
+      "capacity": null,
+      "record_attendance": {
+        "value": 72841,
+        "date": "1934-02-17",
+        "match": "Sheffield Wednesday v Manchester City, FA Cup 5th round",
+        "quote": "The highest ever attendance was 72,841 on 17 February 1934 for an FA Cup 5th-round game against Manchester City."
+      },
+      "opened": "1899-09-02",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hillsborough_Stadium"
+      ],
+      "conflicts": [],
+      "note": "Name for 1965: \"known as the Owlerton Stadium until 1914, when it was renamed Hillsborough\" - so the pack name \"Owlerton Stadium (Hillsborough)\" is wrong for 1965. North Stand 1961 \"The 10,008 capacity all-seater stand\" (stand only)."
+    },
+    {
+      "ground": "city-ground-nottingham",
+      "club": "nottingham-forest",
+      "name_1965": "City Ground",
+      "capacity": null,
+      "record_attendance": {
+        "value": 49946,
+        "date": "1967-10-28",
+        "match": "Nottingham Forest v Manchester United",
+        "quote": "49,946 ... Nottingham Forest vs Manchester United, 28 October 1967"
+      },
+      "opened": "1898-09-03",
+      "sources": [
+        "https://en.wikipedia.org/wiki/City_Ground"
+      ],
+      "conflicts": [],
+      "note": "Capacity figures printed: 48,000 (1957), 35,567 (after 1980): none in 1960-70."
+    },
+    {
+      "ground": "roker-park",
+      "club": "sunderland",
+      "name_1965": "Roker Park",
+      "capacity": {
+        "value": 40310,
+        "year": 1966,
+        "quote": "The capacity of Roker Park during the World Cup was 40,310."
+      },
+      "record_attendance": {
+        "value": 75118,
+        "date": "1933-03-04",
+        "match": "Sunderland v Derby County, FA Cup",
+        "quote": "the 1932-33 FA Cup match on 4 March 1933 attracting a record crowd of 75,118."
+      },
+      "opened": "1898-09-10",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Roker_Park"
+      ],
+      "conflicts": [],
+      "note": "Pack already has 40,310 estimate for 1965 (source of that not checked here). Opponent of the 1933 match not printed in the answer."
+    },
+    {
+      "ground": "craven-cottage",
+      "club": "fulham",
+      "name_1965": "Craven Cottage",
+      "capacity": null,
+      "record_attendance": {
+        "value": 49335,
+        "date": "1938-10-08",
+        "match": "Fulham v Millwall, Division Two",
+        "quote": "On 8 October 1938, 49,335 spectators watched Fulham play Millwall."
+      },
+      "opened": "1896",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Craven_Cottage"
+      ],
+      "conflicts": [],
+      "note": "No 1960-70 capacity (Miller stand 1972 raised seated to 11,000 of 40,000, year not printed)."
+    },
+    {
+      "ground": "ewood-park",
+      "club": "blackburn-rovers",
+      "name_1965": "Ewood Park",
+      "capacity": null,
+      "record_attendance": {
+        "value": 61783,
+        "date": "1929-03-02",
+        "match": "Blackburn Rovers v Bolton Wanderers, FA Cup 6th round",
+        "quote": "61,783 v Bolton Wanderers, 2 March 1929"
+      },
+      "opened": "1882-04",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ewood_Park"
+      ],
+      "conflicts": [
+        "61,783 (infobox) vs 62,522 (body text), same page"
+      ],
+      "note": "Body text gives 62,522 for the same match."
+    },
+    {
+      "ground": "pittodrie",
+      "club": "aberdeen",
+      "name_1965": "Pittodrie Park",
+      "capacity": null,
+      "record_attendance": {
+        "value": 45061,
+        "date": "1954-03-13",
+        "match": "Aberdeen v Heart of Midlothian, Scottish Cup",
+        "quote": "13 March 1954, \"when 45,061 spectators turned up for a Scottish Cup match against Hearts.\""
+      },
+      "opened": "1899-09-02",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pittodrie_Stadium"
+      ],
+      "conflicts": [],
+      "note": "Name for 1965 is Pittodrie Park: \"a change of name from Pittodrie Park to Pittodrie Stadium\" by 1 August 1968."
+    },
+    {
+      "ground": "celtic-park-1892",
+      "club": "celtic",
+      "name_1965": "Celtic Park",
+      "capacity": null,
+      "record_attendance": {
+        "value": 83500,
+        "date": "1938-01-01",
+        "match": "Celtic v Rangers",
+        "quote": "83,500 ... 1 January 1938"
+      },
+      "opened": "1892-08-20",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Celtic_Park"
+      ],
+      "conflicts": [
+        "83,500 vs 92,000 (footnote on the page)"
+      ],
+      "note": "\"There were 4,800 seats, all in the Main Stand, in an overall capacity of 80,000.\" (1957-1971 section, no year); footnote: some sources 92,000 vs 83,500."
+    },
+    {
+      "ground": "barrowfield-park",
+      "club": "clyde",
+      "name_1965": "Shawfield Stadium",
+      "capacity": null,
+      "record_attendance": null,
+      "opened": "1898",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Shawfield_Stadium"
+      ],
+      "conflicts": [],
+      "note": "PACK PROBLEM: pack ground is Barrowfield Park; the page read is Shawfield (Clyde ground from 1920) but this batch did not fetch a Clyde page to confirm Clyde used it in 1965 (not verified here). Shawfield page has no record attendance; 1957 crowd 27,000 and 1937 boxing 40,000 are not records."
+    },
+    {
+      "ground": "dens-park",
+      "club": "dundee",
+      "name_1965": "Dens Park",
+      "capacity": null,
+      "record_attendance": {
+        "value": 43024,
+        "date": "1953-02-07",
+        "match": "Dundee v Rangers, Scottish Cup",
+        "quote": "43,024 v Rangers ... 7 February 1953"
+      },
+      "opened": "1899",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dens_Park"
+      ],
+      "conflicts": [],
+      "note": "Only an undated 11,775 capacity."
+    },
+    {
+      "ground": "tannadice-park",
+      "club": "dundee-united",
+      "name_1965": "Tannadice Park",
+      "capacity": null,
+      "record_attendance": {
+        "value": 28000,
+        "date": "1966-11-16",
+        "match": "Dundee United v FC Barcelona, Inter-Cities Fairs Cup",
+        "quote": "28,000 (16 November 1966, Dundee United v Barcelona)"
+      },
+      "opened": null,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tannadice_Park"
+      ],
+      "conflicts": [],
+      "note": "Infobox lists \"Renovated\" 1891, 1909, 1962: no Opened field. Former name Clepington Park (1882-1909); \"The name of the ground was changed to Tannadice when Dundee Hibernian took over the lease in 1909.\""
+    },
+    {
+      "ground": "east-end-park",
+      "club": "dunfermline-athletic",
+      "name_1965": "East End Park",
+      "capacity": null,
+      "record_attendance": {
+        "value": 27816,
+        "date": "1968-04-30",
+        "match": "Dunfermline Athletic v Celtic",
+        "quote": "The record attendance for a Dunfermline Athletic home game of 27,816 was against Celtic on 30 April 1968."
+      },
+      "opened": "1885",
+      "sources": [
+        "https://en.wikipedia.org/wiki/East_End_Park"
+      ],
+      "conflicts": [],
+      "note": "No capacity 1960-70."
+    },
+    {
+      "ground": "brockville-park",
+      "club": "falkirk",
+      "name_1965": "Brockville Park",
+      "capacity": null,
+      "record_attendance": {
+        "value": 23100,
+        "date": "1953-02-21",
+        "match": "Falkirk v Celtic",
+        "quote": "The record attendance at Brockville Park was 23,100 on 21 February 1953 in a match against"
+      },
+      "opened": "1885",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Brockville_Park"
+      ],
+      "conflicts": [],
+      "note": "Only an undated capacity \"7,500 - 8,000\"."
+    },
+    {
+      "ground": "tynecastle-park",
+      "club": "heart-of-midlothian",
+      "name_1965": "Tynecastle Park",
+      "capacity": null,
+      "record_attendance": {
+        "value": 53396,
+        "date": "1932",
+        "match": "Heart of Midlothian v Rangers, Scottish Cup",
+        "quote": "Tynecastle's record attendance was achieved in 1932, when 53,396 attended a Scottish Cup tie against Rangers."
+      },
+      "opened": "1886-04-10",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tynecastle_Park"
+      ],
+      "conflicts": [],
+      "note": "Renamed Tynecastle Stadium c.1996 (so Park in 1965); no 1960-70 capacity."
+    },
+    {
+      "ground": "easter-road",
+      "club": "hibernian",
+      "name_1965": "Easter Road",
+      "capacity": null,
+      "record_attendance": {
+        "value": 65860,
+        "date": "1950-01-02",
+        "match": "Hibernian v Heart of Midlothian",
+        "quote": "A record attendance of 65,860 was set by an Edinburgh derby against Hearts played on 2 January 1950."
+      },
+      "opened": "1893",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Easter_Road"
+      ],
+      "conflicts": [],
+      "note": "No 1960-70 capacity; reduction to 30,000 in 1975."
+    },
+    {
+      "ground": "rugby-park",
+      "club": "kilmarnock",
+      "name_1965": "Rugby Park",
+      "capacity": null,
+      "record_attendance": {
+        "value": 35995,
+        "date": "1962-03-10",
+        "match": "Kilmarnock v Rangers",
+        "quote": "35,995 v Rangers ... 10 March 1962"
+      },
+      "opened": "1899-08-01",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rugby_Park"
+      ],
+      "conflicts": [],
+      "note": "1961 new grandstand \"to accommodate 4,000 spectators\" (stand only)."
+    },
+    {
+      "ground": "greenock-morton-ground-1965",
+      "club": "greenock-morton",
+      "name_1965": "Cappielow",
+      "capacity": null,
+      "record_attendance": {
+        "value": 23500,
+        "date": "1922",
+        "match": "Morton v Celtic",
+        "quote": "The record attendance of 23,500 was for a league-deciding match against Celtic in 1922."
+      },
+      "opened": "1879",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cappielow"
+      ],
+      "conflicts": [],
+      "note": "Renamed Cappielow Park only in 2022 sponsorship. Pack ground id is the generated greenock-morton-ground-1965."
+    },
+    {
+      "ground": "fir-park",
+      "club": "motherwell",
+      "name_1965": "Fir Park",
+      "capacity": null,
+      "record_attendance": {
+        "value": 35632,
+        "date": "1952",
+        "match": "Motherwell v Rangers, Scottish Cup replay (1951-52)",
+        "quote": "The record attendance for the stadium is 35,632 against Rangers in a 1951-52 Scottish Cup replay."
+      },
+      "opened": "1895",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fir_Park"
+      ],
+      "conflicts": [],
+      "note": "Only undated 35,000 (before 1977 safety cut to 22,500)."
+    },
+    {
+      "ground": "partick-thistle-ground-1965",
+      "club": "partick-thistle",
+      "name_1965": "Firhill Stadium",
+      "capacity": null,
+      "record_attendance": {
+        "value": 49838,
+        "date": "1922",
+        "match": "Partick Thistle v Rangers",
+        "quote": "club record of 49,838 for a Partick Thistle game against Rangers in 1922"
+      },
+      "opened": "1909",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Firhill_Stadium"
+      ],
+      "conflicts": [],
+      "note": "Stadium record 54,728 (Scotland v Ireland 1928). Pack ground id is generated."
+    },
+    {
+      "ground": "ibrox-park-1899",
+      "club": "rangers",
+      "name_1965": "Ibrox Park",
+      "capacity": null,
+      "record_attendance": {
+        "value": 118567,
+        "date": "1939-01-02",
+        "match": "Rangers v Celtic, league",
+        "quote": "On 2 January 1939, the Old Firm game against Celtic attracted a crowd of 118,567"
+      },
+      "opened": "1899-12-30",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ibrox_Stadium"
+      ],
+      "conflicts": [],
+      "note": "Name for 1965 is Ibrox Park (\"Ibrox Park (1899-1997)\"). Undated \"capacity was cut to approximately 80,000 by safety legislation\" (1953-1997 section)."
+    },
+    {
+      "ground": "st-johnstone-ground-1965",
+      "club": "st-johnstone",
+      "name_1965": "Muirton Park",
+      "capacity": null,
+      "record_attendance": {
+        "value": 29972,
+        "date": "1951-02-10",
+        "match": "St Johnstone v Dundee, Scottish Cup",
+        "quote": "Highest attendance: 29,972 v. Dundee (10 February 1951)"
+      },
+      "opened": "1924-12-25",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Muirton_Park"
+      ],
+      "conflicts": [],
+      "note": "Pack ground id is generated; the Muirton Park page read did not state the club used it in 1965 (club page not fetched), but the page dates its opening only."
+    },
+    {
+      "ground": "west-march",
+      "club": "st-mirren",
+      "name_1965": "Love Street",
+      "capacity": null,
+      "record_attendance": {
+        "value": 47438,
+        "date": "1949-08-20",
+        "match": "St Mirren v Celtic, League Cup",
+        "quote": "The ground's record attendance was 47,438 for a match against Celtic in 1949."
+      },
+      "opened": "1894",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Love_Street_(stadium)"
+      ],
+      "conflicts": [
+        "47,438 (1949) vs 47,428 (1924 match) inside the page"
+      ],
+      "note": "Page also says 47,428 after a 1924 match against Celtic."
+    },
+    {
+      "ground": "stirling-albion-fc-ground-1965",
+      "club": "stirling-albion-fc",
+      "name_1965": "Annfield",
+      "capacity": null,
+      "record_attendance": {
+        "value": 26400,
+        "date": "1959",
+        "match": "Stirling Albion v Celtic, Scottish Cup 1958-59",
+        "quote": "The record attendance of 26,400 was set by a 1958-59 Scottish Cup tie against Celtic."
+      },
+      "opened": "1945",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Annfield_Stadium"
+      ],
+      "conflicts": [],
+      "note": "Pack ground id is generated."
+    }
+  ]
+}

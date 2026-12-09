@@ -1,0 +1,53 @@
+{
+  "_comment": "H03-DATA: the 1965-66 ground and capacity rows from RP-H03 + RP-H03B (two reads each), in the RP-30 row shape; fill_grounds.py --season 1965-66 reads them after grounds_1965_RP-30.json (a non-null field overrides).",
+  "rows": [
+    {
+      "club": "clyde",
+      "ground": "shawfield",
+      "capacity": null,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Shawfield_Stadium",
+        "https://en.wikipedia.org/wiki/Clyde_F.C."
+      ],
+      "note": "D31: the pack had Barrowfield Park (Clyde 1877-98). 'Originally a football ground, Shawfield was home to Clyde F.C. from 1898 to 1986.' No 1960s capacity printed: generated."
+    },
+    {
+      "club": "st-mirren",
+      "ground": "love-street",
+      "capacity": null,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Love_Street_(stadium)"
+      ],
+      "note": "D31: the pack had West March (St Mirren 1883-94). 'Until its closure in 2009, it was the home ground of St Mirren F.C.' (infobox 1894-2009). Record attendance printed twice (47,438 / 47,428): a staged conflict, no floor; capacity generated."
+    },
+    {
+      "club": "sheffield-wednesday",
+      "ground": "owlerton-hillsborough",
+      "capacity": null,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hillsborough_Stadium"
+      ],
+      "note": "'The ground was known as the Owlerton Stadium until 1914, when it was renamed Hillsborough' (read twice): the 1965 name is Hillsborough."
+    },
+    {
+      "club": "ipswich-town",
+      "ground": null,
+      "capacity": 31500,
+      "capacityYear": 1963,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Portman_Road"
+      ],
+      "note": "'an increase in capacity to 31,500 by 1963' (read twice)."
+    },
+    {
+      "club": "bury",
+      "ground": null,
+      "capacity": 35000,
+      "capacityYear": 1960,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gigg_Lane"
+      ],
+      "note": "'This raised the capacity to 35,000' (January 1960, read twice)."
+    }
+  ]
+}

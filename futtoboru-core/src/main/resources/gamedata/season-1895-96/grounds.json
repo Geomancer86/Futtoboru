@@ -19,7 +19,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Baseball_Ground"
     ],
-    "notes": "R-65: capacity 4,000 is the page's original capacity (1890), not a 1895-98 figure. Sir Francis Ley owned the ground until the club bought it from his heirs in 1924 for 10,000 pounds. Derby played their 1898 FA Cup final side from here. The earlier staged home is racecourse-ground. | R-80: check: already staged; Derby's permanent home from 1895 (capacity 4,000 is the 1890 original, see R-65). No 1895-1914 stand, rent or record figures read.",
+    "notes": "R-65: capacity 4,000 is the page's original capacity (1890), not a 1895-98 figure. Sir Francis Ley owned the ground until the club bought it from his heirs in 1924 for 10,000 pounds. Derby played their 1898 FA Cup final side from here. The earlier staged home is racecourse-ground. | R-80: check: already staged; Derby's permanent home from 1895 (capacity 4,000 is the 1890 original, see R-65). No 1895-1914 stand, rent or record figures read. | H03-DATA note: '42,000 (highest capacity, 1969-1980)' (after 1966; not a step). Record 41,826 (1969 v Spurs) not re-readable.",
     "capacityHistory": [
       {
         "from": 1965,
@@ -55,7 +55,16 @@
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
       }
-    ]
+    ],
+    "recordGate": {
+      "date": "1933-02-18",
+      "attendance": 69912,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Burnden_Park"
+      ],
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): match not named on page. Quote: \"69,912, 18 February 1933\"."
+    }
   },
   {
     "id": "celtic-ground",

@@ -121,13 +121,17 @@ def _year(d):
 
 def record_attendance(rows: list, ground: str, season: str, core_ground: dict | None = None):
     """The largest record crowd of `ground` dated no later than the season's end year, from staged ground-history rows
-    (`recordGate`: [{crowd, date}]) and the core record (`recordGate: {attendance, date}`); None when none is dated."""
+    (`recordGate`: [{crowd, date}]) and the core record (`recordGate: {attendance, date}`); None when none is dated.
+    H03-DATA: a staged row or entry flagged `conflict` (two printed figures, none decided) is ignored, else the larger
+    one would win and settle the conflict."""
     end = int(season[:4]) + 1
     crowds = []
     for r in rows:
-        if isinstance(r, dict) and r.get("ground") == ground:
+        if isinstance(r, dict) and r.get("ground") == ground and not r.get("conflict"):
             for g in r.get("recordGate") or []:
-                y = _year(g.get("date")) if isinstance(g, dict) else None
+                if not isinstance(g, dict) or g.get("conflict"):
+                    continue
+                y = _year(g.get("date"))
                 if y and y <= end and isinstance(g.get("crowd"), (int, float)):
                     crowds.append(int(g["crowd"]))
     rg = (core_ground or {}).get("recordGate")

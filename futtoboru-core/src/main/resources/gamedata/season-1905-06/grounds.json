@@ -28,7 +28,16 @@
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
       }
-    ]
+    ],
+    "recordGate": {
+      "date": "1935-02-16",
+      "attendance": 43335,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ashton_Gate_Stadium"
+      ],
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Bristol City v Preston North End. Quote: \"43,335 (Bristol City F.C. vs Preston North End F.C., 16 February 1935)\"."
+    }
   },
   {
     "id": "ayresome-park",
@@ -53,7 +62,16 @@
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
       }
-    ]
+    ],
+    "recordGate": {
+      "date": "1949-12-27",
+      "attendance": 53802,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ayresome_Park"
+      ],
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Middlesbrough v Newcastle United. Quote: \"The highest attendance at the ground (53,802) was set on 27 December 1949\"."
+    }
   },
   {
     "id": "barrow-ground",
@@ -81,7 +99,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Bloomfield_Road"
     ],
-    "notes": "R-82: first League visitors Gainsborough Trinity (1-1, 8 September 1900, just under 2,000); one small wooden stand of about 300 on the west side, otherwise a perimeter fence; the Motor Stand (2,000) opened 10 November 1906. Capacity of 1904-05 not given. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "notes": "R-82: first League visitors Gainsborough Trinity (1-1, 8 September 1900, just under 2,000); one small wooden stand of about 300 on the west side, otherwise a perimeter fence; the Motor Stand (2,000) opened 10 November 1906. Capacity of 1904-05 not given. START-89: capacity generated (placeholder, D67); no source gave one. | H03-DATA note: 'The capacity of the ground was reduced to 30,000 in the late 1960s when new seating was installed.' (year a range; not a step).",
     "capacity": 10000,
     "capacityHistory": [
       {
@@ -93,7 +111,16 @@
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
       }
-    ]
+    ],
+    "recordGate": {
+      "date": "1955-09-17",
+      "attendance": 38098,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bloomfield_Road"
+      ],
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Blackpool v Wolverhampton Wanderers. Quote: \"The record attendance at Bloomfield Road is 38,098, when Blackpool played Wolverhampton Wanderers on 17 September 1955.\"."
+    }
   },
   {
     "id": "brighton-and-hove-albion-ground",
@@ -134,7 +161,16 @@
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
       }
-    ]
+    ],
+    "recordGate": {
+      "date": "1953-02-21",
+      "attendance": 23100,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Brockville_Park"
+      ],
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Falkirk v Celtic. Quote: \"The record attendance at Brockville Park was 23,100 on 21 February 1953 in a match against\"."
+    }
   },
   {
     "id": "broomfield-park",
@@ -274,13 +310,13 @@
   },
   {
     "id": "pittodrie",
-    "name": "Pittodrie",
+    "name": "Pittodrie Park",
     "description": "Aberdeen, first used by the old Aberdeen FC in 1899 and taken over by the 1903 merged club (first match 15 Aug 1903, about 8,000).",
     "sources": [
       "https://en.wikipedia.org/wiki/Aberdeen_F.C.",
       "https://en.wikipedia.org/wiki/Pittodrie_Stadium"
     ],
-    "notes": "R-66: opening date and capacity not given on the page. | R-77: first match 2 September 1899, a 7-1 win over Dumbarton, on land leased from Mr Knight Erskine of Pittodrie (a former police-horse dung hill, cleared); the merged Aberdeen's first game there 15 August 1903 (about 8,000); bought outright with the final payment on 1 December 1920. Opened 1899. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "notes": "R-66: opening date and capacity not given on the page. | R-77: first match 2 September 1899, a 7-1 win over Dumbarton, on land leased from Mr Knight Erskine of Pittodrie (a former police-horse dung hill, cleared); the merged Aberdeen's first game there 15 August 1903 (about 8,000); bought outright with the final payment on 1 December 1920. Opened 1899. START-89: capacity generated (placeholder, D67); no source gave one. | H03-DATA: name 'Pittodrie' -> 'Pittodrie Park' (the 1965 name, RP-H03/RP-H03B).",
     "opened": 1899,
     "capacity": 3000,
     "capacityHistory": [
@@ -293,7 +329,16 @@
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
       }
-    ]
+    ],
+    "recordGate": {
+      "date": "1954-03-13",
+      "attendance": 45061,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pittodrie_Stadium"
+      ],
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Aberdeen v Heart of Midlothian, Scottish Cup. Quote: \"13 March 1954, \"when 45,061 spectators turned up for a Scottish Cup match against Hearts.\"\"."
+    }
   },
   {
     "id": "plymouth-argyle-ground",
@@ -353,7 +398,16 @@
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
       }
-    ]
+    ],
+    "recordGate": {
+      "date": "1935-10-12",
+      "attendance": 82905,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Stamford_Bridge_(stadium)"
+      ],
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Chelsea v Arsenal, First Division. Quote: \"The stadium's highest official attendance is 82,905, for a league match between Chelsea and Arsenal on 12 October 1935.\"."
+    }
   },
   {
     "id": "staple-hill-ground",
