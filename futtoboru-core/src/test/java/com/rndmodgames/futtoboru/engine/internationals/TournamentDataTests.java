@@ -141,7 +141,7 @@ class TournamentDataTests extends BaseTest {
     void aFictionalTournamentPlaysFromDataAlone() {
         GameData data = withTestCup();
         List<Tournament.Result> all = Tournament.playAll(data, 5L);
-        assertEquals(2, all.size(), "the shipped 1966 cup and the test cup, each by its own competition id");
+        assertEquals(3, all.size(), "the shipped Home Championship and 1966 cup and the test cup, each by its own competition id");
         Tournament.Result cup = Tournament.play(data, ID, 5L);
         assertNotNull(cup);
         assertEquals(ID, cup.competition());
@@ -153,7 +153,7 @@ class TournamentDataTests extends BaseTest {
         assertEquals(LocalDate.of(2001, 6, 1), cup.opens());
         assertEquals(cup.winner(), Tournament.play(data, ID, 5L).winner(), "seeded: the same career, the same winner");
         assertFalse(cup.rules().finalReplay(), "no replay unless the record says so");
-        Tournament.Result first = all.get(0);
+        Tournament.Result first = all.stream().filter(x -> !x.roundRobin()).findFirst().orElseThrow();
         assertTrue(first.sides().contains("north-korea"), "the 1966 cup is untouched by the test cup's fixtures");
         assertEquals(24, first.stage("group").size());
     }
