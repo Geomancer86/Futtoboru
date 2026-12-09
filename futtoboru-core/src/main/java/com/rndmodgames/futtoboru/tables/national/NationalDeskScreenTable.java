@@ -16,6 +16,8 @@ import com.kotcrab.vis.ui.widget.VisTable;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.engine.internationals.AiWindows;
 import com.rndmodgames.futtoboru.engine.internationals.CallUps;
+import com.rndmodgames.futtoboru.engine.internationals.NationalAims;
+import com.rndmodgames.futtoboru.engine.internationals.NationalManagers;
 import com.rndmodgames.futtoboru.engine.internationals.NationalDesk;
 import com.rndmodgames.futtoboru.engine.internationals.NationalFriendlies;
 import com.rndmodgames.futtoboru.engine.internationals.NationalRecord;
@@ -118,6 +120,14 @@ public class NationalDeskScreenTable extends VisTable {
         String word = LanguageModLoader.getValue(CONFIDENCE_KEYS[desk.confidenceBand() - 1]);
         line(standing, PerceptionStars.withText(word, PerceptionStars.whole(desk.confidenceBand())), "text.primary");
         line(standing, LanguageModLoader.format("nat_desk_played", desk.played()), "text.secondary");
+        NationalManagers.Post mine = NationalManagers.post(save, desk.country());
+        if (mine != null && mine.aimLevel() > 0) { // NAT-20: the Association's aim, in words and stars (D46)
+            String aimWord = LanguageModLoader.getValue(NationalAims.levelKey(mine.aimLevel()));
+            line(standing, LanguageModLoader.format("nat_desk_aim_line",
+                    NationalAims.editionName(save, mine, save.getGameDate().toLocalDate()),
+                    PerceptionStars.withText(aimWord, PerceptionStars.whole(NationalAims.stars(mine.aimLevel())))),
+                    "text.primary");
+        }
         content.add(standing).padLeft(pad).padTop(UiTheme.space("md")).left().row();
 
         VisTable fixtures = card(FIXTURES_NAME, LanguageModLoader.getValue("nat_desk_fixtures"));

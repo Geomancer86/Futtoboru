@@ -64,6 +64,17 @@ class NationalDeskLayoutTest extends SaveScreenHarness {
     }
 
     @Test
+    void theDeskShowsTheAssociationsAimInWordsAndStars() {
+        ready(true);
+        com.rndmodgames.futtoboru.engine.internationals.NationalManagers.post(game, "scotland").aim("some-cup",
+                com.rndmodgames.futtoboru.engine.internationals.NationalAims.ROUND);
+        openScreen(1280, 720);
+        open(GameScreenId.NATIONAL_DESK);
+        assertTrue(text(stage().getRoot()).contains(LanguageModLoader.getValue("nat_aim_level_2")), "the aim shows");
+        assertSound("national desk with an aim");
+    }
+
+    @Test
     void withHisClubBothMenusShow() {
         ready(false);
         openScreen(1280, 720);
