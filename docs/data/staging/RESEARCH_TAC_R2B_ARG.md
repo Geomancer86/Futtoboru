@@ -18,3 +18,11 @@ Gap: Giudice and Dellacha pages print titles only.
 
 ## San Lorenzo 1968
 Style and roles from 442.perfil.com (offensive vocation, Telch/Rendo, Rosl). A search snippet mentioned a flexible 4-5-1 (El Grafico, dead host, season unclear): not recorded as a row. No es.wikipedia "Los Matadores" page (404).
+
+## Fold (TAC-R2b-ARG, 2026-12-09)
+- `incoming/TAC-R2b-ARG/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/tactics_arg_1965_75_TAC-R2b-ARG.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
+
+
+PM (fold): the Boca Di Stefano row came from a search snippet with no fetched page or source URL; snippets are notes only, so it was removed from the proposed rows (note kept here).
