@@ -2,6 +2,7 @@ package com.rndmodgames.futtoboru.match.ecs.laws;
 
 import com.rndmodgames.futtoboru.engine.era.PostwarRules;
 import com.rndmodgames.futtoboru.engine.era.PostwarRules.SubstituteReason;
+import com.rndmodgames.futtoboru.engine.era.PostwarRules.SubstituteWindow;
 import com.rndmodgames.futtoboru.match.ecs.action.ActionParams.KeeperHandling;
 import com.rndmodgames.futtoboru.match.ecs.pitch.RestartLaws;
 import com.rndmodgames.futtoboru.match.ecs.pitch.RestartType;
@@ -51,15 +52,35 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.RestartType;
  *                              bench entities of {@code TeamSheet#bench}
  * @param substituteReason      SUB-05a: who may be replaced ({@code rules.substituteReason}): NONE, the injured keeper,
  *                              an injured man (England 1965) or any man (England 1967). Read by SUB-05b
+ * @param substituteWindow      ERA-SUBWIN: when a substitute may come on ({@code rules.substituteBefore}): ANY minute, or
+ *                              INTERVAL (first half and half-time, none in the second)
  */
 public record RulesProfile(int seasonStartYear, int offsideOpponents, boolean offsideOwnHalfExempt,
         boolean refereeOnField, boolean penalties, boolean keeperChargeProtected, KeeperHandling keeperHandling,
         RestartLaws restartLaws, boolean refereeFullControl, double restartDistanceYd,
         boolean refereeFreeKickWithoutAppeal, boolean refereeActsWithoutAppeal, boolean penaltyKickerSecondTouch,
         boolean dangerousPlay, boolean penaltyForPushing, boolean addedTime, boolean advantage,
-        boolean handballIntentOnly, int maxSubstitutes, int substitutesNamed, SubstituteReason substituteReason) {
+        boolean handballIntentOnly, int maxSubstitutes, int substitutesNamed, SubstituteReason substituteReason,
+        SubstituteWindow substituteWindow) {
+
+    /** As before ERA-SUBWIN: a substitute may come on in any minute. */
+    public RulesProfile(int seasonStartYear, int offsideOpponents, boolean offsideOwnHalfExempt,
+            boolean refereeOnField, boolean penalties, boolean keeperChargeProtected, KeeperHandling keeperHandling,
+            RestartLaws restartLaws, boolean refereeFullControl, double restartDistanceYd,
+            boolean refereeFreeKickWithoutAppeal, boolean refereeActsWithoutAppeal, boolean penaltyKickerSecondTouch,
+            boolean dangerousPlay, boolean penaltyForPushing, boolean addedTime, boolean advantage,
+            boolean handballIntentOnly, int maxSubstitutes, int substitutesNamed, SubstituteReason substituteReason) {
+        this(seasonStartYear, offsideOpponents, offsideOwnHalfExempt, refereeOnField, penalties, keeperChargeProtected,
+                keeperHandling, restartLaws, refereeFullControl, restartDistanceYd, refereeFreeKickWithoutAppeal,
+                refereeActsWithoutAppeal, penaltyKickerSecondTouch, dangerousPlay, penaltyForPushing, addedTime,
+                advantage, handballIntentOnly, maxSubstitutes, substitutesNamed, substituteReason,
+                SubstituteWindow.ANY);
+    }
 
     public RulesProfile {
+        if (substituteWindow == null) {
+            throw new IllegalArgumentException("substitute window is required");
+        }
         if (maxSubstitutes < 0 || substitutesNamed < 0 || substituteReason == null) {
             throw new IllegalArgumentException("substitutes " + maxSubstitutes + "/" + substitutesNamed + " "
                     + substituteReason);
@@ -117,7 +138,7 @@ public record RulesProfile(int seasonStartYear, int offsideOpponents, boolean of
                 flag(era, "rules.advantage", seasonStartYear >= 1903),
                 flag(era, "rules.handballIntentOnly", seasonStartYear >= 1898),
                 PostwarRules.maxSubstitutes(era), PostwarRules.substitutesNamed(era),
-                PostwarRules.substituteReason(era));
+                PostwarRules.substituteReason(era), PostwarRules.substituteWindow(era));
     }
 
     private static boolean flag(com.rndmodgames.futtoboru.system.data.EraProfile.Resolved era, String param,
@@ -130,6 +151,11 @@ public record RulesProfile(int seasonStartYear, int offsideOpponents, boolean of
     }
 
     /** SUB-05a: a substitute may come on in this match (SUB-05b plays him). */
+    /** ERA-SUBWIN: false from the restart of the second half when the window is INTERVAL; {@code secondHalf} says which. */
+    public boolean substituteWindowOpen(boolean secondHalfUnderway) {
+        return substituteWindow != SubstituteWindow.INTERVAL || !secondHalfUnderway;
+    }
+
     public boolean substitutesAllowed() {
         return maxSubstitutes > 0 && substituteReason != SubstituteReason.NONE;
     }

@@ -206,7 +206,8 @@ public class AuthorityManager {
         
         // ER66-06b: an Argentine career's split year (Metropolitano zones, semi-finals and final; then the Nacional)
         com.rndmodgames.futtoboru.engine.season.SplitYear.daily(currentGame,
-                game != null && game.getGameEngine() != null ? game.getGameEngine().getMessageManager() : null);
+                game != null && game.getGameEngine() != null ? game.getGameEngine().getMessageManager() : null,
+                Futtoboru.randomOf(game));
 
         // LG-1892f: the test matches between the divisions, after both tables and before the meetings
         testMatches.daily(currentGame.getGameDate());
@@ -2930,10 +2931,10 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
             return false;
         }
         CompetitionEdition current = getCurrentCupEdition(cup, currentDate);
-        if (current != null && current.getChampionsId() == null) {
+        if (current != null && current.getChampionsId() == null && !current.isAbandoned()) {
             return false;
         }
-        String nextSeasonNameFragment = com.rndmodgames.futtoboru.data.Season.label(nextYear); // "1899-00", not "1899-0"
+        String nextSeasonNameFragment = com.rndmodgames.futtoboru.engine.cup.NationalCups.label(cup, nextYear); // "1899-00", not "1899-0"; ARG67-19: "1969" on a calendar-year country's calendar
         
         for (CompetitionEdition edition : cup.getEditions()) {
             if (!DatabaseLoader.getInstance().isPlayEdition(edition)) {
@@ -2952,7 +2953,7 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         CompetitionEdition nextEdition = new CompetitionEdition();
         nextEdition.setId(ids().nextId());
         int startYear = com.rndmodgames.futtoboru.engine.cup.NationalCups.seasonOf(cup, currentDate.toLocalDate()); // SCO-CUP: the cup's own reckoning
-        nextEdition.setName(cup.getName() + " " + com.rndmodgames.futtoboru.data.Season.label(startYear));
+        nextEdition.setName(cup.getName() + " " + com.rndmodgames.futtoboru.engine.cup.NationalCups.label(cup, startYear));
 
         // Set dates for cup staging (SCO-CUP: on the cup's own calendar; the FA Cup's is forCupDate(date).withCup(id))
         nextEdition.setStartDate(currentDate);

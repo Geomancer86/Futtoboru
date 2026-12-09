@@ -217688,7 +217688,7 @@
       "https://historical-lineups.com/wp-content/uploads/2019/11/1968.pdf"
     ],
     "notes": "Verbatim, PDF p.105 (Promocional 1968, 1st date, Chacarita Juniors v Central Cordoba): \"N.D.R.: Hasta entonces solamente se autorizaba el reemplazo de un jugador de campo durante el primer tiempo. Días después la AFA emitió una aclaratoria, indicando que estaba permitido realizar modificaciones en el entretiempo.\" AFA Crónicas y Estadísticas 1968, p.105; first-half window for a WS rule parameter. Two text-layer extractions (PyMuPDF text and words) agree.",
-    "applied": false
+    "applied": true
   },
   {
     "kind": "event",
@@ -217700,6 +217700,6 @@
       "https://historical-lineups.com/wp-content/uploads/2019/11/1968.pdf"
     ],
     "notes": "Verbatim, PDF p.105 (Promocional 1968, 1st date, Chacarita Juniors v Central Cordoba): \"N.D.R.: Hasta entonces solamente se autorizaba el reemplazo de un jugador de campo durante el primer tiempo. Días después la AFA emitió una aclaratoria, indicando que estaba permitido realizar modificaciones en el entretiempo.\" AFA Crónicas y Estadísticas 1968, p.105; first-half window for a WS rule parameter. Two text-layer extractions (PyMuPDF text and words) agree.",
-    "applied": false
+    "applied": true
   }
 ]

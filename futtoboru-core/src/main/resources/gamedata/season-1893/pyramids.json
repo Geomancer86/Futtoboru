@@ -70,7 +70,7 @@
             "count": 2
           }
         ],
-        "down": [],
+        "down": [{"kind": "averages", "seasons": 3, "count": 2, "notes": "ARGD-12: the promedios (era league.relegation AVERAGES since 1957); the era NONE spell (1964-66) suspends it, so nobody goes down"}],
         "sources": [
           "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_B_1965_(Argentina)",
           "https://en.wikipedia.org/wiki/1965_Argentine_Primera_Divisi%C3%B3n"
@@ -89,7 +89,7 @@
             "count": 2
           }
         ],
-        "down": [],
+        "down": [{"kind": "averages", "seasons": 3, "count": 2, "notes": "ARGD-12: the promedios; suspended by the era NONE spell, nobody goes down"}],
         "sources": [
           "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_B_1966_(Argentina)",
           "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1967_(Argentina)"

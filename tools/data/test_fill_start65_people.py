@@ -47,7 +47,7 @@ def test_sourced_managers_kept_by_name_as_printed():
         m = people[r["manager"]]
         assert f"{m['firstName']} {m['lastName']}" == chosen["nameAsPrinted"]
         assert "generated" not in m and r["managerSource"]["sources"] == chosen["source"]
-    assert n == 112 and sum(1 for r in setup.values() if r["managerSource"]["kind"] == "generated") == 17
+    assert n == 109 and sum(1 for r in setup.values() if r["managerSource"]["kind"] == "generated") == 20
 
 
 def test_overlap_rule_decides_only_on_printed_dates():
@@ -62,7 +62,7 @@ def test_overlap_rule_decides_only_on_printed_dates():
     assert pick["nameAsPrinted"] == "A" and "do not decide" in note and "B (1965 to 1970)" in note
     assert fp.status(row("X", "1 January 1966", None), date(1965, 8, 21)) == "no"
     setup, _ = _state()
-    for c in ("afc-bournemouth", "southend-united", "wrexham", "third-lanark"):
+    for c in ("afc-bournemouth", "southend-united", "wrexham"):
         assert "ambiguity" in setup[c]["managerSource"]
     for c in ("wolverhampton-wanderers", "bury", "small-heath"):
         assert "ambiguity" not in setup[c]["managerSource"]
@@ -73,7 +73,32 @@ def test_east_stirlingshire_is_a_secretary_not_a_manager():
     r = setup["east-stirlingshire"]
     assert r["managerSource"]["kind"] == "generated" and r["managerPost"] == "secretary"
     assert "secretary" in people[r["manager"]]["notes"]
-    assert sum(1 for x in setup.values() if x["managerPost"] == "secretary") == 1
+    assert sum(1 for x in setup.values() if x["managerPost"] == "secretary") == 2
+
+
+def test_scot65_no_manager_and_part_year_rows_stay_unset():
+    """SCOT65-DATA: Queen's Park (no head coach until 1975-76) is a secretary post like East Stirlingshire; a part-year
+    row sets nobody (Albion Rovers: Telfer / Flavell, MGR-DECIDED), Hiddleston is a chairman NOTE only; full-cover rows set the man."""
+    setup, people = _state()
+    qp = setup["queens-park"]
+    assert qp["managerPost"] == "secretary" and qp["managerSource"]["kind"] == "generated" and "noManager" in qp["managerSource"]
+    ar = setup["albion-rovers"]
+    assert ar["managerSource"]["kind"] == "generated" and "unset" in ar["managerSource"]
+    assert {r["name"] for r in ar["managerSource"]["heldBackRows"]} == {"Bobby Flavell", "Willie Telfer"}
+    tl = setup["third-lanark"]
+    # Evans "1964-65" does not cover 1965-66 and Hiddleston has no printed start day: unset, both rows recorded
+    assert tl["managerSource"]["kind"] == "generated" and "does not cover 1965-66" in tl["managerSource"]["unset"]
+    assert {r["name"] for r in tl["managerSource"]["heldBackRows"]} == {"Bobby Evans", "Bill Hiddleston"}
+    # Shearer 1965-66 is a part-year row with no start month: unset like Albion Rovers
+    qs = setup["queen-of-the-south"]
+    assert qs["managerSource"]["kind"] == "generated" and "part-year" in qs["managerSource"]["unset"]
+    assert {r["name"] for r in qs["managerSource"]["heldBackRows"]} == {"Bobby Shearer", "Bobby Shearer (P/C)"}
+    assert "willie-telfer-1927" not in people and "bobby-evans-1913" not in people and "bobby-shearer-1909" not in people
+    assert tl["chairmanSource"]["kind"] == "generated" and "Hiddleston" in tl["chairmanSource"]["note"]
+    for club, last in (("ayr-united", "McCreath"), ("east-fife", "Bonthrone"), ("raith-rovers", "Farm"), ("arbroath", "Henderson"),
+                       ("alloa-athletic", "McPherson"), ("cowdenbeath", "Robertson"), ("berwick-rangers", "Spence"),
+                       ("dumbarton", "Toner")):
+        assert setup[club]["managerSource"]["kind"] == "sourced" and people[setup[club]["manager"]]["lastName"] == last
 
 
 def test_existing_person_only_on_exact_name_and_full_birth_date():

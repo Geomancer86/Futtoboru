@@ -1,0 +1,98 @@
+[
+  {
+    "id": "hc-1965-10-02-northern-ireland-v-scotland",
+    "competition": "british-home-championship",
+    "stage": "group",
+    "group": "1",
+    "date": "1965-10-02",
+    "home": "ireland",
+    "away": "scotland",
+    "venue": "Windsor Park",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-10 (D88): pairing, day and ground from the staged 1965-66 internationals; no result is kept here (D17)."
+  },
+  {
+    "id": "hc-1965-10-02-wales-v-england",
+    "competition": "british-home-championship",
+    "stage": "group",
+    "group": "1",
+    "date": "1965-10-02",
+    "home": "wales",
+    "away": "england",
+    "venue": "Ninian Park",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/England_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-10 (D88): pairing, day and ground from the staged 1965-66 internationals; no result is kept here (D17)."
+  },
+  {
+    "id": "hc-1965-11-10-england-v-northern-ireland",
+    "competition": "british-home-championship",
+    "stage": "group",
+    "group": "1",
+    "date": "1965-11-10",
+    "home": "england",
+    "away": "ireland",
+    "venue": "Wembley Stadium",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/England_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-10 (D88): pairing, day and ground from the staged 1965-66 internationals; no result is kept here (D17)."
+  },
+  {
+    "id": "hc-1965-11-24-scotland-v-wales",
+    "competition": "british-home-championship",
+    "stage": "group",
+    "group": "1",
+    "date": "1965-11-24",
+    "home": "scotland",
+    "away": "wales",
+    "venue": "Hampden Park",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-10 (D88): pairing, day and ground from the staged 1965-66 internationals; no result is kept here (D17)."
+  },
+  {
+    "id": "hc-1966-03-30-wales-v-northern-ireland",
+    "competition": "british-home-championship",
+    "stage": "group",
+    "group": "1",
+    "date": "1966-03-30",
+    "home": "wales",
+    "away": "ireland",
+    "venue": "Ninian Park",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_British_Home_Championship"
+    ],
+    "notes": "NAT-10 (D88): pairing, day and ground from the staged 1965-66 internationals; no result is kept here (D17)."
+  },
+  {
+    "id": "hc-1966-04-02-scotland-v-england",
+    "competition": "british-home-championship",
+    "stage": "group",
+    "group": "1",
+    "date": "1966-04-02",
+    "home": "scotland",
+    "away": "england",
+    "venue": "Hampden Park",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/England_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-10 (D88): pairing, day and ground from the staged 1965-66 internationals; no result is kept here (D17)."
+  }
+]

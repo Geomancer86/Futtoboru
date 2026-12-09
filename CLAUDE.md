@@ -50,6 +50,10 @@ Game data lives in `futtoboru-core/src/main/resources/gamedata/` (JSON packs, se
    vision with measurable aims, advisors with an alignment, corruption as risky fiction with a clean path that also wins.
    Modern office-holders are generated; no living person is named or tied to corruption. Argentine research runs
    chronologically from 1967 (1978 and 1986 starts next).
+14. **D91 (producer 2026-12-09, weekly quota): research moves to BOOK3PRO.** WS starts no new research lanes (running
+   ones finish; the WS PM still folds B3's research); B3 puts its slots on the research queue. WS continues planned and
+   running work with the **tactics board (D90, TB-01..12) first** among new code lanes after bugs; the producer gets a
+   playtest jar as soon as the board (TB-01..05) is on develop. This replaces D82's two Argentina research lanes on WS.
 If an item is not in the plan, it waits. A lane that finds a bug in its area fixes it in the same branch (D31).
 
 ## Tests: the whole rule (D40; one statement, BUILD.md "The gate" says the same)

@@ -300,7 +300,7 @@ public class HomeScreenTable extends VisTable {
                     "text.primary");
             // SCHED-TAGS: the big-match marks (Derby, Cup) under the fixture line, so the player spots it at a glance
             if (fixture.tags() != null && !fixture.tags().isEmpty()) {
-                card.add(com.rndmodgames.futtoboru.ui.FixtureTagBadge.badges(fixture.tags())).left().growX()
+                card.add(com.rndmodgames.futtoboru.ui.FixtureTagBadge.badges(fixture.tags(), fixture.rivalry())).left().growX()
                         .minWidth(UiTheme.space("none")).padBottom(UiTheme.space("xxs"));
                 card.row();
             }

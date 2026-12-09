@@ -1,0 +1,294 @@
+package com.rndmodgames.futtoboru.ui;
+
+import java.util.ArrayList;
+import java.util.List;
+
+import com.badlogic.gdx.graphics.Color;
+import com.badlogic.gdx.graphics.g2d.Batch;
+import com.badlogic.gdx.scenes.scene2d.Actor;
+import com.badlogic.gdx.scenes.scene2d.ui.WidgetGroup;
+import com.badlogic.gdx.scenes.scene2d.utils.Drawable;
+import com.badlogic.gdx.utils.Align;
+import com.kotcrab.vis.ui.VisUI;
+import com.kotcrab.vis.ui.widget.VisLabel;
+import com.kotcrab.vis.ui.widget.VisTable;
+import com.rndmodgames.futtoboru.tables.competitions.CompetitionUi;
+import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
+import com.rndmodgames.localization.LanguageModLoader;
+
+/**
+ * TB-01 (D90): the graphical tactics board, one shared widget (the tactics screen now; the team sheet and the in-match
+ * orders later). A pitch with the eleven places of a shape as discs: the era's place word, the picked man's name and a
+ * role chip. It holds no rules and draws no random numbers: it renders the {@link Model} it is handed and lays the
+ * discs out inside its own box, so it can never reach past it (the overflow guard of {@link UiStage}).
+ *
+ * <p>Coordinates of a {@link Slot} are the shape's kick-off spots in the team's own frame ({@code depth} 0 = own goal
+ * line, 1 = the front line; {@code lateral} -1..1, positive to the left when attacking). The side attacks up the
+ * board, so a positive lateral sits on the left of the screen.
+ */
+public class TacticBoard extends WidgetGroup {
+
+    /** Actor names for the headless tests. */
+    public static final String NAME = "tactic-board", DISC = "tactic-disc-", PLACE = "tactic-place-",
+            MAN = "tactic-man-", ROLE = "tactic-role-", FIT = "tactic-fit-";
+
+    /** One place of the shape: where it stands and what to write on its disc (all text is read from the model). */
+    public record Slot(int index, double depth, double lateral, String place, String man, String role, Long manId,
+            int fit) {
+        /** a slot nobody judges (no fit band, no glow) */
+        public Slot(int index, double depth, double lateral, String place, String man, String role) {
+            this(index, depth, lateral, place, man, role, null, 0);
+        }
+
+        public Slot(int index, double depth, double lateral, String place, String man, String role, Long manId) {
+            this(index, depth, lateral, place, man, role, manId, 0);
+        }
+
+        public Slot(int index, double depth, double lateral, String place, String man, String role, int fit) {
+            this(index, depth, lateral, place, man, role, null, fit);
+        }
+    }
+
+    /**
+     * TB-03: one man of the squad as the board knows him: the band he gets in each of the eleven places (1 unsuited ..
+     * 5 natural, from the model, never worked out here) and his stars there as his observer sees them.
+     */
+    public record Man(Long id, String name, int placedSlot, List<Integer> bands,
+            List<PerceptionStars.Rating> stars) {
+        public Man {
+            bands = List.copyOf(bands);
+            stars = List.copyOf(stars);
+        }
+
+        /** @return his band in a place (0 when the model has none) */
+        public int band(int slot) {
+            return slot >= 0 && slot < bands.size() ? bands.get(slot) : 0;
+        }
+
+        /** @return his stars in a place (none when unknown) */
+        public PerceptionStars.Rating rating(int slot) {
+            return slot >= 0 && slot < stars.size() ? stars.get(slot) : PerceptionStars.NONE;
+        }
+
+        /** @return the place he does best (the first of the best), or his own when placed */
+        public int bestSlot() {
+            if (placedSlot >= 0) {
+                return placedSlot;
+            }
+            int best = 0;
+            for (int i = 1; i < bands.size(); i++) {
+                if (bands.get(i) > bands.get(best)) {
+                    best = i;
+                }
+            }
+            return best;
+        }
+    }
+
+    /** What the board draws: the shape's name, its eleven slots and the squad's fit in each of them. */
+    public record Model(String shape, List<Slot> slots, List<Man> squad) {
+        public Model {
+            slots = List.copyOf(slots);
+            squad = List.copyOf(squad);
+        }
+
+        public Model(String shape, List<Slot> slots) {
+            this(shape, slots, List.of());
+        }
+    }
+
+    /** margins as shares of the board: bottom, the front line's height, and how far a lateral of 1 reaches from the middle */
+    private static final float MARGIN_BOTTOM = 0.05f, FRONT = 0.86f, LATERAL_SPAN = 0.46f;
+
+    /** labels on a disc: place, man, role, fit word */
+    private static final int LABELS = 4;
+
+    private final Model model;
+    private final List<VisTable> discs = new ArrayList<>();
+    private final List<VisLabel> labels = new ArrayList<>();
+    private int cursorSlot = -1, heldSlot = -1;
+    private final List<VisLabel> fitWords = new ArrayList<>();
+    private Man focus;
+
+    public TacticBoard(Model model) {
+        this.model = model;
+        setName(NAME);
+        setTransform(false);
+        for (Slot s : model.slots()) {
+            VisTable disc = new VisTable();
+            disc.setName(DISC + s.index());
+            disc.setBackground(CompetitionUi.card(UiTheme.color("pitch.line")));
+            disc.pad(UiTheme.space("xxs"));
+            disc.add(label(PLACE + s.index(), s.place(), "text.muted")).row();
+            disc.add(label(MAN + s.index(), s.man(), "text.primary")).row();
+            disc.add(label(ROLE + s.index(), s.role(), "text.secondary")).row();
+            VisLabel fit = label(FIT + s.index(), "", "text.primary");
+            fitWords.add(fit);
+            disc.add(fit).row();
+            discs.add(disc);
+            addActor(disc);
+        }
+        focus(null);
+    }
+
+    /** the band (0..5) place {@code i} shows: the focused man's there, else the man standing in it */
+    public int bandAt(int i) {
+        return focus != null ? focus.band(i) : model.slots().get(i).fit();
+    }
+
+    /**
+     * TB-03: glow every place by how this man would do there (a man dragged or picked in the squad list); null goes
+     * back to the men standing in the places.
+     */
+    public void focus(Man man) {
+        this.focus = man;
+        for (int i = 0; i < fitWords.size(); i++) {
+            int band = bandAt(i);
+            VisLabel w = fitWords.get(i);
+            w.setText(band >= 1 ? LanguageModLoader.getValue(com.rndmodgames.futtoboru.engine.team.SlotFit.wordKey(band)) : "");
+            w.setColor(band >= 1 ? UiTheme.color("fit." + band) : UiTheme.color("text.primary"));
+        }
+        invalidateHierarchy();
+    }
+
+    private VisLabel label(String name, String text, String color) {
+        VisLabel l = new WrapLabel(text == null ? "" : text);
+        l.setWrap(false);
+        l.setName(name);
+        l.setEllipsis(true);
+        l.setAlignment(Align.center);
+        l.setColor(UiTheme.color(color));
+        labels.add(l);
+        return l;
+    }
+
+    public Model model() {
+        return model;
+    }
+
+    /** TB-02: the disc of place {@code index} (the drag source and target of the editing panel) */
+    public Actor disc(int index) {
+        return discs.get(index);
+    }
+
+    /** TB-02: marks the place the keyboard stands on and the one whose man was picked up (-1: none) */
+    public void mark(int cursor, int held) {
+        cursorSlot = cursor;
+        heldSlot = held;
+        for (int i = 0; i < discs.size(); i++) {
+            String key = i == held ? "state.warning" : i == cursor ? "text.heading" : "pitch.line";
+            discs.get(i).setBackground(CompetitionUi.card(UiTheme.color(key)));
+        }
+    }
+
+    public int cursorSlot() {
+        return cursorSlot;
+    }
+
+    public int heldSlot() {
+        return heldSlot;
+    }
+
+    @Override
+    public float getPrefWidth() {
+        return UiTheme.size("tactics.board.w");
+    }
+
+    @Override
+    public float getPrefHeight() {
+        return UiTheme.size("tactics.board.h");
+    }
+
+    @Override
+    public float getMinWidth() {
+        return UiTheme.size("tactics.board.min.w");
+    }
+
+    @Override
+    public float getMinHeight() {
+        return getPrefHeight();
+    }
+
+    /** centre of a slot inside the board, in board coordinates (y up) */
+    float centreX(Slot s) {
+        return getWidth() * (0.5f - (float) s.lateral() * LATERAL_SPAN);
+    }
+
+    float centreY(Slot s) {
+        return getHeight() * (MARGIN_BOTTOM + (float) s.depth() * (FRONT - MARGIN_BOTTOM));
+    }
+
+    @Override
+    public void layout() {
+        float w = getWidth();
+        float h = getHeight();
+        // a disc is as wide as the closest two places of one row allow
+        float gap = w * 0.20f;
+        for (Slot a : model.slots()) {
+            for (Slot b : model.slots()) {
+                if (a.index() < b.index() && Math.abs(a.depth() - b.depth()) < 0.12) {
+                    gap = Math.min(gap, Math.abs(centreX(a) - centreX(b)));
+                }
+            }
+        }
+        float pad = UiTheme.space("xxs");
+        // TB-05 (D31): a disc is never wider than the gap, so two close places (4-2-4's strikers on a narrow board)
+        // don't overlap; its labels ellipsise instead (the old 56 px floor made them overlap at 960x540)
+        float dw = Math.max(1f, gap - pad);
+        for (int i = 0; i < discs.size(); i++) {
+            VisTable d = discs.get(i);
+            Slot s = model.slots().get(i);
+            for (int k = 0; k < LABELS; k++) {
+                d.getCell(labels.get(i * LABELS + k)).width(dw - 2 * pad);
+            }
+            d.invalidate();
+            d.setSize(dw, d.getPrefHeight());
+            d.validate();
+            float x = Math.max(0, Math.min(w - dw, centreX(s) - dw / 2f));
+            float y = Math.max(0, Math.min(h - d.getHeight(), centreY(s) - d.getHeight() / 2f));
+            d.setPosition(x, y);
+        }
+    }
+
+    @Override
+    public void draw(Batch batch, float parentAlpha) {
+        validate();
+        float saved = batch.getPackedColor();
+        Drawable white = VisUI.getSkin().getDrawable("white");
+        float a = getColor().a * parentAlpha;
+        Color grass = UiTheme.color("pitch.grass");
+        batch.setColor(grass.r * 0.55f, grass.g * 0.55f, grass.b * 0.55f, a);
+        white.draw(batch, getX(), getY(), getWidth(), getHeight());
+        Color line = UiTheme.color("pitch.line");
+        batch.setColor(line.r, line.g, line.b, a * 0.6f);
+        float t = Math.max(1f, getHeight() / 240f);
+        float top = getY() + getHeight() * (FRONT + 0.05f);
+        white.draw(batch, getX() + 2, getY() + 2, getWidth() - 4, t); // own goal line
+        white.draw(batch, getX() + 2, top, getWidth() - 4, t); // halfway line
+        white.draw(batch, getX() + 2, getY() + 2, t, top - getY() - 2); // touch lines
+        white.draw(batch, getX() + getWidth() - 2 - t, getY() + 2, t, top - getY() - 2);
+        float boxW = getWidth() * 0.5f;
+        float boxH = getHeight() * 0.16f;
+        white.draw(batch, getX() + (getWidth() - boxW) / 2f, getY() + 2, t, boxH); // penalty area
+        white.draw(batch, getX() + (getWidth() + boxW) / 2f - t, getY() + 2, t, boxH);
+        white.draw(batch, getX() + (getWidth() - boxW) / 2f, getY() + 2 + boxH, boxW, t);
+        for (int i = 0; i < discs.size(); i++) { // TB-03: the glow, three soft rings behind the disc
+            int band = bandAt(i);
+            if (band >= 1) {
+                VisTable d = discs.get(i);
+                Color c = UiTheme.color("fit." + band);
+                for (int ring = 3; ring >= 1; ring--) {
+                    float grow = ring * UiTheme.space("xxs");
+                    batch.setColor(c.r, c.g, c.b, a * (0.55f - 0.15f * ring));
+                    float x0 = Math.max(0, d.getX() - grow);
+                    float y0 = Math.max(0, d.getY() - grow);
+                    float x1 = Math.min(getWidth(), d.getRight() + grow);
+                    float y1 = Math.min(getHeight(), d.getTop() + grow);
+                    white.draw(batch, getX() + x0, getY() + y0, x1 - x0, y1 - y0); // inside the board only
+                }
+            }
+        }
+        batch.setPackedColor(saved);
+        super.draw(batch, parentAlpha);
+    }
+}

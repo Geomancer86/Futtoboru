@@ -322,6 +322,16 @@ public class Player implements Serializable {
     /** CALL-UP: true on the match day itself (he is away with his country and cannot play). Optional in saves. */
     private Boolean callUpActive;
 
+    /** NAT-09 (D88): caps and international goals, one record per country. Optional in saves (null reads as none). */
+    private java.util.List<CapRecord> capRecords;
+
+    public java.util.List<CapRecord> getCapRecords() {
+        if (capRecords == null) {
+            capRecords = new java.util.ArrayList<>();
+        }
+        return capRecords;
+    }
+
     public java.time.LocalDateTime getCallUpDate() {
         return callUpDate;
     }
@@ -336,7 +346,42 @@ public class Player implements Serializable {
         this.callUpMatch = match;
         if (date == null) {
             this.callUpActive = null;
+            this.callUpFrom = null;
+            this.callUpUntil = null;
         }
+    }
+
+    /**
+     * NAT-05 (D88): the away window of his call-up: he joins his country on {@code callUpFrom} (assemble) and is
+     * back after {@code callUpUntil} (release); null = the match day alone. Optional in saves.
+     */
+    private java.time.LocalDateTime callUpFrom;
+    private java.time.LocalDateTime callUpUntil;
+
+    public java.time.LocalDateTime getCallUpFrom() {
+        return callUpFrom;
+    }
+
+    public java.time.LocalDateTime getCallUpUntil() {
+        return callUpUntil;
+    }
+
+    /** NAT-05: sets the away window (both null: the match day alone). */
+    public void setCallUpWindow(java.time.LocalDateTime from, java.time.LocalDateTime until) {
+        this.callUpFrom = from;
+        this.callUpUntil = until;
+    }
+
+    /** NAT-05: the first day he is away with his country (assemble), or null when not called up. */
+    public java.time.LocalDate callUpAwayFrom() {
+        java.time.LocalDateTime d = callUpFrom != null ? callUpFrom : callUpDate;
+        return d == null ? null : d.toLocalDate();
+    }
+
+    /** NAT-05: the last day he is away with his country (release), or null when not called up. */
+    public java.time.LocalDate callUpAwayUntil() {
+        java.time.LocalDateTime d = callUpUntil != null ? callUpUntil : callUpDate;
+        return d == null ? null : d.toLocalDate();
     }
 
     public boolean isCallUpActive() {

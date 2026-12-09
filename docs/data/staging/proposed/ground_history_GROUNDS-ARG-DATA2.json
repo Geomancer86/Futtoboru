@@ -1,0 +1,246 @@
+{
+  "_comment": "GROUNDS-ARG-DATA2: dated crowds 1964-72 at the five big Argentine grounds (RES-ARG-GROUNDS-A2, each read twice) as ground-history rows (shape of ground_history_RP-H03.json). recordGate rows are match attendance, not a stated record; neutral venues count for the ground they were played at. An entry or row flagged `conflict` is ignored by gen_fill.record_attendance (Racing 120,000 v Celtic is an estimate; Estudiantes holds a 55,000 / 28,000 conflict). fill_arg_grounds2 floors a pack ground at the largest unflagged crowd dated up to 1972.",
+  "rows": [
+    {
+      "ground": "river-plate-buenos-aires-ground",
+      "season": "1965",
+      "capacity": null,
+      "recordGate": [
+        {
+          "crowd": 45000,
+          "date": "1965-03-24",
+          "match": "Independiente 2-0 Boca Juniors (Libertadores 1965 semifinal), Estadio Monumental (neutral venue)",
+          "quote": "Asistencia: 45 000 espectadores",
+          "notes": "match attendance, not a stated record"
+        },
+        {
+          "crowd": 50000,
+          "date": "1965-03-28",
+          "match": "Boca Juniors 1-0 Independiente (Libertadores 1965 semifinal), Estadio Monumental (neutral venue)",
+          "quote": "Asistencia: 50 000 espectadores",
+          "notes": "match attendance, not a stated record"
+        },
+        {
+          "crowd": 80000,
+          "date": "1965-03-31",
+          "match": "Penarol 2-1 Santos (Libertadores 1965 semifinal playoff), Estadio Monumental (neutral venue)",
+          "quote": "Asistencia: 80 000 espectadores",
+          "notes": "match attendance, not a stated record"
+        },
+        {
+          "crowd": 60000,
+          "date": "1965-04-05",
+          "match": "Independiente 0-0 Boca Juniors (Libertadores 1965 semifinal playoff), Estadio Monumental (neutral venue)",
+          "quote": "Asistencia: 60 000 espectadores",
+          "notes": "match attendance, not a stated record"
+        },
+        {
+          "crowd": 99739,
+          "date": "1966-05-18",
+          "match": "River Plate 3-2 Penarol (Libertadores 1966 final, 2nd leg), Estadio Monumental",
+          "quote": "Asistencia: 99 739 espectadores",
+          "notes": "match attendance, not a stated record"
+        },
+        {
+          "crowd": 50000,
+          "date": "1968-04-27",
+          "match": "Racing Club 1-1 Estudiantes (Libertadores 1968 semifinal playoff, aet), Estadio Monumental (neutral venue)",
+          "quote": "Asistencia: 50 000 espectadores",
+          "notes": "match attendance, not a stated record"
+        },
+        {
+          "crowd": 48000,
+          "date": "1970-05-07",
+          "match": "River Plate 0-1 Estudiantes (Libertadores 1970 semifinal), Estadio Monumental",
+          "quote": "Asistencia: 48 000 espectadores",
+          "notes": "match attendance, not a stated record"
+        }
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Copa_Libertadores_1965",
+        "https://es.wikipedia.org/wiki/Copa_Libertadores_1966",
+        "https://es.wikipedia.org/wiki/Copa_Libertadores_1968",
+        "https://es.wikipedia.org/wiki/Copa_Libertadores_1970"
+      ],
+      "confidence": "medium",
+      "notes": "GROUNDS-ARG-DATA2 (RES-ARG-GROUNDS-A2, each crowd read twice): match attendance at this ground, a lower bound, not a stated record and not a capacity. Floor is the dated 99,739 (18 May 1966, v Peñarol); the 1965 semi-final crowds at the Monumental were neutral-venue matches."
+    },
+    {
+      "ground": "club-atletico-independiente-ground",
+      "season": "1965",
+      "capacity": null,
+      "recordGate": [
+        {
+          "crowd": 60000,
+          "date": "1964-07-22",
+          "match": "Independiente 2-1 Santos (Libertadores 1964 semifinal), La Doble Visera (before window)",
+          "quote": "Asistencia: 60 000 espectadores",
+          "notes": "match attendance, not a stated record"
+        },
+        {
+          "crowd": 80000,
+          "date": "1964-08-12",
+          "match": "Independiente 1-0 Nacional (Libertadores 1964 final, 2nd leg), La Doble Visera (before window)",
+          "quote": "Asistencia: 80 000 espectadores",
+          "notes": "match attendance, not a stated record"
+        },
+        {
+          "crowd": 45000,
+          "date": "1965-04-09",
+          "match": "Independiente 1-0 Penarol (Libertadores 1965 final, 1st leg), La Doble Visera",
+          "quote": "Asistencia: 45 000 espectadores",
+          "notes": "match attendance, not a stated record"
+        },
+        {
+          "crowd": 55000,
+          "date": "1972-05-24",
+          "match": "Independiente 2-1 Universitario (Libertadores 1972 final, 2nd leg), La Doble Visera",
+          "quote": "Asistencia: 55 000 espectadores",
+          "notes": "match attendance, not a stated record"
+        },
+        {
+          "crowd": 60000,
+          "date": "1972-09-06",
+          "match": "Independiente v Ajax (Intercontinental 1972, 1st leg), La Doble Visera",
+          "quote": "\"Estadio La Doble Visera, Avellaneda - 60 000 espectadores\"",
+          "notes": "match attendance, not a stated record"
+        }
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Copa_Intercontinental_1972",
+        "https://es.wikipedia.org/wiki/Copa_Libertadores_1964",
+        "https://es.wikipedia.org/wiki/Copa_Libertadores_1965",
+        "https://es.wikipedia.org/wiki/Copa_Libertadores_1972"
+      ],
+      "confidence": "medium",
+      "notes": "GROUNDS-ARG-DATA2 (RES-ARG-GROUNDS-A2, each crowd read twice): match attendance at this ground, a lower bound, not a stated record and not a capacity. Largest dated crowd 80,000 (12 Aug 1964), already the H03ARG floor; the capacity is higher and stays."
+    },
+    {
+      "ground": "racing-club-avellaneda-ground",
+      "season": "1965",
+      "capacity": null,
+      "recordGate": [
+        {
+          "crowd": 120000,
+          "date": "1967-11-01",
+          "match": "Racing Club 2-1 Celtic (Intercontinental 1967, 2nd leg), El Cilindro",
+          "quote": "Asistencia: 120 000 espectadores",
+          "notes": "estimate (en Racing page: 'about 120,000'), not a floor",
+          "estimate": true,
+          "conflict": true
+        },
+        {
+          "crowd": 45000,
+          "date": "1968-04-18",
+          "match": "Racing Club 2-0 Estudiantes (Libertadores 1968 semifinal), El Cilindro",
+          "quote": "Asistencia: 45 000 espectadores",
+          "notes": "match attendance, not a stated record"
+        },
+        {
+          "crowd": 5000,
+          "date": "1970-05-14",
+          "match": "Penarol 2-2 Universidad de Chile (Libertadores 1970 semifinal playoff, aet), El Cilindro (neutral venue)",
+          "quote": "Asistencia: 5 000 espectadores",
+          "notes": "match attendance, not a stated record"
+        }
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Copa_Intercontinental_1967",
+        "https://es.wikipedia.org/wiki/Copa_Libertadores_1968",
+        "https://es.wikipedia.org/wiki/Copa_Libertadores_1970"
+      ],
+      "confidence": "medium",
+      "notes": "GROUNDS-ARG-DATA2 (RES-ARG-GROUNDS-A2, each crowd read twice): match attendance at this ground, a lower bound, not a stated record and not a capacity. 120,000 v Celtic (1 Nov 1967) is an estimate, not a floor; the 99,148 floor of GROUNDS-ARG-DATA1 stands."
+    },
+    {
+      "ground": "estudiantes-la-plata-ground",
+      "season": "1965",
+      "capacity": null,
+      "recordGate": [
+        {
+          "crowd": 45000,
+          "date": "1968-04-24",
+          "match": "Estudiantes 3-0 Racing Club (Libertadores 1968 semifinal), Estadio Jorge Luis Hirschi (1 y 57)",
+          "quote": "Asistencia: 45 000 espectadores",
+          "notes": "match attendance, not a stated record",
+          "conflict": true
+        },
+        {
+          "crowd": 35000,
+          "date": "1968-05-02",
+          "match": "Estudiantes 2-1 Palmeiras (Libertadores 1968 final, 1st leg), Hirschi",
+          "quote": "Asistencia: 35 000 espectadores",
+          "notes": "match attendance, not a stated record",
+          "conflict": true
+        },
+        {
+          "crowd": 40000,
+          "date": "1970-05-15",
+          "match": "Estudiantes 3-1 River Plate (Libertadores 1970 semifinal), Hirschi",
+          "quote": "Asistencia: 40 000 espectadores",
+          "notes": "match attendance, not a stated record",
+          "conflict": true
+        },
+        {
+          "crowd": 40000,
+          "date": "1970-05-21",
+          "match": "Estudiantes 1-0 Penarol (Libertadores 1970 final, 1st leg), Hirschi",
+          "quote": "Asistencia: 40 000 espectadores",
+          "notes": "match attendance, not a stated record",
+          "conflict": true
+        },
+        {
+          "crowd": 30000,
+          "date": "1971-05-26",
+          "match": "Estudiantes 1-0 Nacional (Libertadores 1971 final, 1st leg), Hirschi",
+          "quote": "Asistencia: 30 000 espectadores",
+          "notes": "match attendance, not a stated record",
+          "conflict": true
+        }
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Copa_Libertadores_1968",
+        "https://es.wikipedia.org/wiki/Copa_Libertadores_1970",
+        "https://es.wikipedia.org/wiki/Copa_Libertadores_1971"
+      ],
+      "confidence": "medium",
+      "notes": "GROUNDS-ARG-DATA2 (RES-ARG-GROUNDS-A2, each crowd read twice): match attendance at this ground, a lower bound, not a stated record and not a capacity. Dated crowds up to 45,000 (24 Apr 1968) are staged, but the ground carries the 55,000 / 28,000 conflict: nothing is floored. 55,000 (21 May 1969) against 'up to 28,000, mostly standing' (en Hirschi): conflict kept, nothing floors.",
+      "conflict": true
+    },
+    {
+      "ground": "boca-juniors-ground",
+      "season": "1965",
+      "capacity": null,
+      "recordGate": [
+        {
+          "crowd": 65134,
+          "date": "1968-09-25",
+          "match": "Estudiantes 1-0 Manchester United (Intercontinental 1968, 1st leg), La Bombonera",
+          "quote": "Asistencia: 65 134 espectadores",
+          "notes": "match attendance, not a stated record"
+        },
+        {
+          "crowd": 45000,
+          "date": "1969-10-22",
+          "match": "Estudiantes 2-1 Milan (Intercontinental 1969, 2nd leg), La Bombonera (year from the page title; the date line prints \"22 de octubre\")",
+          "quote": "Asistencia: 45 000 espectadores",
+          "notes": "match attendance, not a stated record"
+        },
+        {
+          "crowd": 50500,
+          "date": "1970-08-25",
+          "match": "Estudiantes 2-2 Feyenoord (Intercontinental 1970, 1st leg), La Bombonera",
+          "quote": "\"Estadio La Bombonera, Buenos Aires - 50 500 espectadores\"",
+          "notes": "match attendance, not a stated record"
+        }
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Copa_Intercontinental_1968",
+        "https://es.wikipedia.org/wiki/Copa_Intercontinental_1969",
+        "https://es.wikipedia.org/wiki/Copa_Intercontinental_1970"
+      ],
+      "confidence": "medium",
+      "notes": "GROUNDS-ARG-DATA2 (RES-ARG-GROUNDS-A2, each crowd read twice): match attendance at this ground, a lower bound, not a stated record and not a capacity. Floor is the dated 65,134 (25 Sep 1968); the undated infobox 'record 57,395' stays unused."
+    }
+  ]
+}

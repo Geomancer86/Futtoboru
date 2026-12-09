@@ -939,10 +939,36 @@ public final class ForeignLeagues {
          * @param clubs    round-robin, zones (the whole tournament's), mini-league: how many clubs play (0: not printed)
          * @param position playoff: the table position it decides (1: the title, 2: second place); mini-league: the
          *                 table place of its first club
-         * @param legs     playoff, round-robin: matches between each two clubs (1, or 2 home and away)
+         * @param legs     playoff, round-robin, zones: matches between each two clubs (1, or 2 home and away)
+         * @param members  zones (ARG67-15): the club data ids of each zone as printed (one list per zone; empty: dealt
+         *                 in a snake by entry order); a listed club outside the world or the field is skipped
+         * @param pairs    semi-finals/semi-final/final (ARG67-16): the printed pairings, home first, as "A1-B2" (zone
+         *                 letter and final place) or "SF1" (the winner of the first semi-final); empty: the default shape
+         * @param tie      semi-finals/semi-final/final: {@link #TIE_TABLE} (default, also {@code goals-for}), or {@link #TIE_EXTRA_TIME}, {@link #TIE_REPLAY}, {@link #TIE_PENALTIES} joined by {@code +}
+         * @param venue    semi-finals/semi-final/final: {@link #VENUE_NEUTRAL}, or null for the first club's ground
          */
-        public record Stage(String kind, int zones, int qualify, int clubs, int position, int legs) {
+        public record Stage(String kind, int zones, int qualify, int clubs, int position, int legs,
+                List<List<String>> members, List<String> pairs, String tie, String venue) {
+            public Stage(String kind, int zones, int qualify, int clubs, int position, int legs,
+                    List<List<String>> members) {
+                this(kind, zones, qualify, clubs, position, legs, members, List.of(), null, null);
+            }
+
+            public Stage(String kind, int zones, int qualify, int clubs, int position, int legs) {
+                this(kind, zones, qualify, clubs, position, legs, List.of());
+            }
         }
+
+        /** ARG67-16 tie rule: a drawn match goes to the club higher in the table (the default, placeholder) */
+        public static final String TIE_TABLE = "table";
+        /** ARG67-16 tie rule: a level match is settled by kicks from the mark (the shoot-out of the cup) */
+        public static final String TIE_PENALTIES = "penalties";
+        /** FIX-KO-TIES tie rule: thirty more minutes first; words join with {@code +}, e.g. {@code extra-time+penalties} */
+        public static final String TIE_EXTRA_TIME = "extra-time";
+        /** FIX-KO-TIES tie rule: a replay a week on at the same ground */
+        public static final String TIE_REPLAY = "replay";
+        /** ARG67-16 venue: the knock-out match is played on a neutral ground */
+        public static final String VENUE_NEUTRAL = "neutral";
 
         /** the stages of the years {@code from}..{@code until} */
         public record StageBlock(int from, int until, List<Stage> stages) {

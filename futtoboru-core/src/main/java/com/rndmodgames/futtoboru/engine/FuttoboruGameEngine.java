@@ -1370,8 +1370,14 @@ public class FuttoboruGameEngine {
         step("internationals.callups", () -> com.rndmodgames.futtoboru.engine.internationals.CallUps.daily(
                 gameInstance.getCurrentGame(), newDate, messageManager));
         // H-14b (D82 Q-10): the 1966 World Cup squads leave their clubs, and come back with a name
-        step("internationals.worldcup", () -> com.rndmodgames.futtoboru.engine.internationals.WorldCupCallUps.daily(
+        step("internationals.worldcup", () -> com.rndmodgames.futtoboru.engine.internationals.TournamentCallUps.daily(
                 gameInstance.getCurrentGame(), newDate, messageManager));
+        // NAT-08 (D88): today's tournament fixtures are played and kept in the edition's saved state
+        step("internationals.tournament", () -> com.rndmodgames.futtoboru.engine.internationals.TournamentPlay.daily(
+                gameInstance.getCurrentGame(), newDate, Futtoboru.randomOf(gameInstance)));
+        // NAT-07 (D88): today's internationals are played with the men called up; the result goes to the national record
+        step("internationals.play", () -> com.rndmodgames.futtoboru.engine.internationals.InternationalPlay.daily(
+                gameInstance.getCurrentGame(), newDate, Futtoboru.randomOf(gameInstance)));
 
         // Check Game Scripts (may create new scheduled messages)
         step("scripts", scriptsManager::checkGameScripts);

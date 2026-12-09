@@ -1036,7 +1036,7 @@
       {
         "decade": 1900,
         "origin": "packs+staging",
-        "people": 90,
+        "people": 89,
         "firstNames": {
           "Jimmy": 13,
           "John": 7,
@@ -1061,7 +1061,6 @@
           "Bertie": 1,
           "Bill": 1,
           "Billy": 1,
-          "Bobby": 1,
           "Charles": 1,
           "Chic": 1,
           "Dally": 1,
@@ -1153,7 +1152,6 @@
           "Rae": 1,
           "Scarff": 1,
           "Sharp": 1,
-          "Shearer": 1,
           "Shevlin": 1,
           "Simpson": 1,
           "Smith": 1,
@@ -1168,10 +1166,10 @@
       {
         "decade": 1910,
         "origin": "packs+staging",
-        "people": 105,
+        "people": 104,
         "firstNames": {
           "Jimmy": 13,
-          "Bobby": 12,
+          "Bobby": 11,
           "Willie": 7,
           "George": 6,
           "John": 6,
@@ -1250,7 +1248,6 @@
           "Duncanson": 1,
           "Dunlop": 1,
           "Durkan": 1,
-          "Evans": 1,
           "Fagan": 1,
           "Fiddes": 1,
           "Finan": 1,
@@ -1315,9 +1312,9 @@
       {
         "decade": 1920,
         "origin": "packs+staging",
-        "people": 173,
+        "people": 172,
         "firstNames": {
-          "Willie": 23,
+          "Willie": 22,
           "Jimmy": 16,
           "John": 11,
           "Bobby": 10,
@@ -1401,7 +1398,6 @@
           "Robertson": 2,
           "Smith": 2,
           "Stein": 2,
-          "Telfer": 2,
           "Thornton": 2,
           "Toner": 2,
           "Aikman": 1,
@@ -1513,6 +1509,7 @@
           "Stephen": 1,
           "Stewart": 1,
           "Symon": 1,
+          "Telfer": 1,
           "Turnbull": 1,
           "Wardhaugh": 1,
           "Watson": 1,

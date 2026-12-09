@@ -89194,5 +89194,166 @@
       "https://es.wikipedia.org/wiki/Torneo_Regional_(Argentina)"
     ],
     "notes": "ARG67-NAC-DATA: interior club of the Campeonato Nacional 1972 (es Wikipedia, printed 'Independiente', city Trelew; RP-ARG65REG2, two pages agree). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65)."
+  },
+  {
+    "id": "all-boys-santa-rosa",
+    "name": "All Boys (Santa Rosa)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1969",
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+    ],
+    "notes": "ARG67-19: invited interior club of the Copa Argentina 1969 and 1970 (es Wikipedia, printed 'All Boys (Santa Rosa)'; not the Buenos Aires All Boys (all-boys); city Santa Rosa, province La Pampa). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65)."
+  },
+  {
+    "id": "altos-hornos-zapla",
+    "name": "Altos Hornos Zapla",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
+    ],
+    "notes": "ARG67-19: invited interior club of the Copa Argentina 1969 (es Wikipedia, printed 'Altos Hornos Zapla', province Jujuy; province Jujuy). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65)."
+  },
+  {
+    "id": "americo-tesorieri-catamarca",
+    "name": "Americo Tesorieri (Catamarca)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
+    ],
+    "notes": "ARG67-19: invited interior club of the Copa Argentina 1969 (es Wikipedia, printed 'Americo Tesorieri (Catamarca)'; city Catamarca, province Catamarca). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65)."
+  },
+  {
+    "id": "lipton-corrientes",
+    "name": "Lipton",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
+    ],
+    "notes": "ARG67-19: invited interior club of the Copa Argentina 1969 (es Wikipedia, printed 'Lipton', province Corrientes; province Corrientes). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65)."
+  },
+  {
+    "id": "los-andes-san-juan",
+    "name": "Los Andes (San Juan)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
+    ],
+    "notes": "ARG67-19: invited interior club of the Copa Argentina 1969 (es Wikipedia, printed 'Los Andes (San Juan)'; not the Lomas de Zamora Los Andes (club-atletico-los-andes); city San Juan, province San Juan). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65)."
+  },
+  {
+    "id": "sarmiento-santiago-del-estero",
+    "name": "Sarmiento (Santiago del Estero)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
+    ],
+    "notes": "ARG67-19: invited interior club of the Copa Argentina 1969 (es Wikipedia, printed 'Sarmiento (Santiago del Estero)'; not Sarmiento of Junin; city Santiago del Estero, province Santiago del Estero). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65)."
+  },
+  {
+    "id": "sportivo-belgrano-san-francisco",
+    "name": "Sportivo Belgrano (San Francisco)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
+    ],
+    "notes": "ARG67-19: invited interior club of the Copa Argentina 1969 (es Wikipedia, printed 'Sportivo Belgrano (San Francisco)', province Cordoba; city San Francisco, province Cordoba). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65)."
+  },
+  {
+    "id": "sporting-punta-alta",
+    "name": "Sporting (PA)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
+    ],
+    "notes": "ARG67-19: invited interior club of the Copa Argentina 1969 (es Wikipedia, printed 'Sporting (PA)' with the Buenos Aires province flag; the page does not spell the city out (Punta Alta is the likely reading, unverified); province Buenos Aires province). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65)."
+  },
+  {
+    "id": "atenas-santo-tome",
+    "name": "Atenas (Santo Tome)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+    ],
+    "notes": "ARG67-19: invited interior club of the Copa Argentina 1970 (es Wikipedia, printed 'Atenas (Santo Tome)'; not the Uruguayan Atenas of San Carlos; city Santo Tome, province Santa Fe). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65)."
+  },
+  {
+    "id": "argentinos-del-norte-tucuman",
+    "name": "Argentinos del Norte",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+    ],
+    "notes": "ARG67-19: invited interior club of the Copa Argentina 1970 (es Wikipedia, printed 'Argentinos del Norte', province Tucuman; province Tucuman). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65)."
+  },
+  {
+    "id": "central-norte-argentino-chaco",
+    "name": "Central Norte Argentino",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+    ],
+    "notes": "ARG67-19: invited interior club of the Copa Argentina 1970 (es Wikipedia, printed 'Central Norte Argentino', province Chaco; not Central Norte of Salta; province Chaco). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65)."
+  },
+  {
+    "id": "colon-juniors-san-juan",
+    "name": "Colon Juniors",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+    ],
+    "notes": "ARG67-19: invited interior club of the Copa Argentina 1970 (es Wikipedia, printed 'Colon Juniors', province San Juan; not Colon of Santa Fe; province San Juan). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65)."
+  },
+  {
+    "id": "juventud-unida-san-luis",
+    "name": "Juventud Unida (San Luis)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+    ],
+    "notes": "ARG67-19: invited interior club of the Copa Argentina 1970 (es Wikipedia, printed 'Juventud Unida (SL)', province San Luis; not Juventud Unida of San Miguel; province San Luis). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65)."
+  },
+  {
+    "id": "atletico-palmira-mendoza",
+    "name": "Atletico Palmira",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+    ],
+    "notes": "ARG67-19: invited interior club of the Copa Argentina 1970 (es Wikipedia, printed 'Atletico Palmira', province Mendoza; province Mendoza). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65)."
+  },
+  {
+    "id": "quilmes-mar-del-plata",
+    "name": "Quilmes (Mar del Plata)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+    ],
+    "notes": "ARG67-19: invited interior club of the Copa Argentina 1970 (es Wikipedia, printed 'Quilmes (Mar del Plata)'; not Quilmes Cricket Club; city Mar del Plata, province Buenos Aires province). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65)."
+  },
+  {
+    "id": "rosario-puerto-belgrano",
+    "name": "Rosario Puerto Belgrano",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+    ],
+    "notes": "ARG67-19: invited interior club of the Copa Argentina 1970 (es Wikipedia, printed 'Rosario Puerto Belgrano', Buenos Aires province flag; no city printed; province Buenos Aires province). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65)."
   }
 ]

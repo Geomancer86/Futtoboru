@@ -414,6 +414,9 @@ public final class CupStructure {
         Qualification.Result graph = rule == null ? null
                 : Qualification.resolve(rule, new QualificationWorld(game, cup != null ? cup.getDataId() : null, last,
                         null, null), startYear, ids::contains, 0);
+        if (graph != null && rule.closed()) { // ARG67-10b: the board's route objective to this cup is settled by its entry
+            com.rndmodgames.futtoboru.engine.committee.RouteGoals.settle(game, rule, startYear, graph.picks());
+        }
         java.util.Set<Long> holders = new java.util.HashSet<>();
         if (graph == null) {
             if (last != null && last.getChampionsId() != null) {
