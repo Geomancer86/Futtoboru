@@ -53,7 +53,9 @@ public final class SigningForm {
     public static final String OFFER_WHY = "offer-why";
 
     /** BUG-05: the last answer to each counter-offer (shown on the row; not saved) */
-    private static final java.util.Map<Long, String> ANSWERS = new java.util.HashMap<>();
+    static final String APPROACH_LINE = "approach-line";
+    static final String APPROACH_ANSWER = "approach-answer";
+    static final java.util.Map<Long, String> ANSWERS = new java.util.HashMap<>();
     /** BUG-05: shows a toast (set by the game screen) */
     private static Consumer<String> toaster;
 
@@ -245,8 +247,12 @@ public final class SigningForm {
             }
         }
         String name = p != null && p.getPerson() != null ? CandidateSourcesText.name(p.getPerson()) : "?";
-        t.add(new WrapLabel(LanguageModLoader.format("poach_line", name, rival != null ? rival.getName() : "?",
-                termsMoney(TransferMoney.pence(rival, own, a.getOfferedPence())), GameFormat.mediumDate(a.getDue().toLocalDate())))).left();
+        VisLabel line = new WrapLabel(LanguageModLoader.format("poach_line", name, rival != null ? rival.getName() : "?",
+                termsMoney(TransferMoney.pence(rival, own, a.getOfferedPence())), GameFormat.mediumDate(a.getDue().toLocalDate())));
+        line.setWrap(true);
+        line.setName(APPROACH_LINE);
+        // SHEET1888-a: a wrapped line with a width, so a long letter line can never widen the screen
+        t.add(line).left().width(UiTheme.size("text.wrap.narrow")).minWidth(WrapLabel.narrowest());
         if (!a.isOpen()) {
             String doneKey = Approach.STAYED.equals(a.getStatus()) ? "poach_done_stayed" : "poach_done_left";
             VisLabel done = new WrapLabel(text(doneKey));
@@ -278,17 +284,21 @@ public final class SigningForm {
         String answer = ANSWERS.get(a.getId());
         if (answer != null) {
             VisLabel r = new WrapLabel(answer);
+            r.setWrap(true);
+            r.setName(APPROACH_ANSWER);
             r.setColor(UiTheme.color("accent"));
-            t.add(r).left();
+            t.add(r).left().colspan(4).width(UiTheme.size("text.wrap.narrow")).minWidth(WrapLabel.narrowest()).row();
         }
         if (a.getCounterPence() != null) {
             VisLabel c = new WrapLabel(LanguageModLoader.format("poach_countered", termsMoney(a.getCounterPence())));
+            c.setWrap(true);
             c.setColor(UiTheme.color("text.secondary"));
-            t.add(c).left();
+            t.add(c).left().colspan(4).width(UiTheme.size("text.wrap.narrow")).minWidth(WrapLabel.narrowest()).row();
         } else if (a.isReleased()) {
             VisLabel c = new WrapLabel(text("poach_released"));
+            c.setWrap(true);
             c.setColor(UiTheme.color("text.secondary"));
-            t.add(c).left();
+            t.add(c).left().colspan(4).width(UiTheme.size("text.wrap.narrow")).minWidth(WrapLabel.narrowest()).row();
         }
         int counter = TransferMoney.pence(rival, own, a.getOfferedPence()) + COUNTER_OVER * 12; // TRF-09: our money
         t.add(button(LanguageModLoader.format("poach_counter", termsMoney(counter)),

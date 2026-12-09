@@ -4,6 +4,8 @@ import java.time.LocalDateTime;
 import com.rndmodgames.futtoboru.ui.WrapLabel;
 
 import com.badlogic.gdx.scenes.scene2d.Actor;
+import com.badlogic.gdx.scenes.scene2d.InputEvent;
+import com.badlogic.gdx.scenes.scene2d.utils.ClickListener;
 import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
 import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisTable;
@@ -77,6 +79,18 @@ public final class TrialControl {
         if (why != null) {
             // TEST-01 sweep: the reason on the disabled button's tooltip; as a label it widened every candidate row
             com.rndmodgames.futtoboru.ui.UiTooltips.tip(button, why);
+        }
+        if (why != null) {
+            // SHEET1888-a: a greyed button says why when it is clicked, not only on a hover nobody tries
+            button.addListener(new ClickListener() {
+                @Override
+                public void clicked(InputEvent event, float x, float y) {
+                    if (button.isDisabled() && button.getStage() != null) {
+                        UiDialogs.info(button.getStage(), LanguageModLoader.getValue("trial_button"),
+                                LanguageModLoader.getValue(why));
+                    }
+                }
+            });
         }
         button.addListener(new ChangeListener() {
             @Override
