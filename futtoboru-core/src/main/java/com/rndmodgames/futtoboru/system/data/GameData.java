@@ -3529,12 +3529,7 @@ public class GameData {
             checkSourced(v, where);
             checkTreatmentOption(v, where);
             return;
-        case "vice_tuning":
-        case "training_tuning":
-        case "stature_tuning":
-        case "difficulty_mod":
-        case "language_use":
-        case "bloc_rule":
+        case "bloc_rule": // ASM-03: its own case (it once shared the tuning group above and flagged their rows)
             checkSourced(v, where);
             if ("bloc".equals(v.getString("type", ""))) {
                 if (!v.has("criterion") || !v.has("op") || !v.has("value")) {
@@ -3548,6 +3543,11 @@ public class GameData {
                 report.error(where, "type is bloc or stakeholder");
             }
             return;
+        case "vice_tuning":
+        case "training_tuning":
+        case "stature_tuning":
+        case "difficulty_mod":
+        case "language_use":
         case "succession_rule":
         case "career_background":
         case "charity_tuning":

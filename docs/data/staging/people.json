@@ -728294,5 +728294,95 @@
       "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_squads"
     ],
     "notes": "R-196: 1972 Munich Olympic football squad of Poland (shirt 6, midfielder), club as printed 'Ruch Chorzów'; birth date as printed on the en.wikipedia squads page. Started in the 1972 Olympic gold-medal match, Poland 2-1 Hungary, Munich, 10 September 1972 (line-up from the en.wikipedia tournament page). Country is the team he played for. No Wikidata query: the squads page prints the birth date and club; no birthplace staged. R-195: 1974 FIFA World Cup squad of Poland (shirt 14), club as printed 'Ruch Chorzów'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for. Name order as printed on the page."
+  },
+  {
+    "id": "celio-1865-2",
+    "firstName": "",
+    "lastName": "Célio",
+    "born": "1865-01-01",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1967_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1967"
+    ],
+    "notes": "R-184: printed in Copa Libertadores 1967 final, first leg; no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "fernando-parenti-1865",
+    "firstName": "Fernando",
+    "lastName": "Parenti",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1967_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1967"
+    ],
+    "notes": "R-184: printed in Copa Libertadores 1967 final, play-off (substitute); no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "jaime-martinoli-1865",
+    "firstName": "Jaime",
+    "lastName": "Martinoli",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1967_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1967"
+    ],
+    "notes": "R-184: printed in Copa Libertadores 1967 final, first leg; no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "joao-cardoso-1865",
+    "firstName": "João",
+    "lastName": "Cardoso",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_Intercontinental_Cup"
+    ],
+    "notes": "R-184: printed in Intercontinental Cup 1967, second leg; no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "juan-carlos-rulli-1865",
+    "firstName": "Juan Carlos",
+    "lastName": "Rulli",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_Intercontinental_Cup"
+    ],
+    "notes": "R-184: printed in Intercontinental Cup 1967, first leg; no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "nelson-chabay-1865",
+    "firstName": "Nelson",
+    "lastName": "Chabay",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_Intercontinental_Cup"
+    ],
+    "notes": "R-184: printed in Intercontinental Cup 1967, second leg; no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "oscar-martin-1865",
+    "firstName": "Oscar",
+    "lastName": "Martín",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_Intercontinental_Cup"
+    ],
+    "notes": "R-184: printed in Intercontinental Cup 1967, first leg; no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
   }
 ]
