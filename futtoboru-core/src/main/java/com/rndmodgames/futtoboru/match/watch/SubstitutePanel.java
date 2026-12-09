@@ -41,7 +41,13 @@ public final class SubstitutePanel extends VisTable {
 
         /** "Send on": bench place {@code benchPlace} on for original slot {@code slot} */
         void send(int slot, int benchPlace);
+
+        /** TB-10b: the picker's Board button: the shared tactics board over the pitch */
+        default void board() {
+        }
     }
+
+    public static final String BOARD_BUTTON_NAME = "watch-sub-board-button";
 
     private final String ink;
     private final String soft;
@@ -234,6 +240,17 @@ public final class SubstitutePanel extends VisTable {
                 setPicking(false);
             }
         });
+        VisTextButton board = new VisTextButton(LanguageModLoader.getValue("watch_sub_board"));
+        board.setName(BOARD_BUTTON_NAME);
+        board.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                if (listener != null) {
+                    listener.board();
+                }
+            }
+        });
+        picker.add(board).colspan(PER_ROW).growX().row();
         go.add(sendButton).growX().uniformX();
         go.add(cancel).growX().uniformX();
         picker.add(go).colspan(PER_ROW).growX();

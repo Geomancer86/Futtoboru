@@ -152,6 +152,11 @@ public final class MatchWatchView {
                 public void send(int slot, int benchPlace) {
                     substitute(slot, benchPlace);
                 }
+
+                @Override
+                public void board() {
+                    openSubBoard();
+                }
             });
     /** TAC65-09: the dock's cell of the orders, which holds the substitute picker while it is open */
     private com.badlogic.gdx.scenes.scene2d.ui.Cell<Actor> ordersCell;
@@ -2139,6 +2144,7 @@ public final class MatchWatchView {
         layoutPauseMenu();
         layoutKeys();
         layoutOrdersPop();
+        layoutSubBoard();
         layoutScoreboard();
         layoutPanels(delta);
         dressDock();
@@ -2929,6 +2935,61 @@ public final class MatchWatchView {
                 ordersPop.getHeight());
         ordersPop.setPosition(at[0], at[1]);
         ordersPop.toFront();
+    }
+
+    // ---- TB-10b: the shared board in the substitution pop-out ------------------------------------------------------
+
+    /** name of the board's pop-out (tests) */
+    public static final String SUB_BOARD_NAME = "watch-sub-board-pop";
+    private final VisTable subBoardPop = new VisTable();
+
+    /** TB-10b: the substitute picker's "Board" button: the shared board over the pitch; a bench man dropped on a place is the order */
+    void openSubBoard() {
+        com.rndmodgames.futtoboru.data.TeamSheet sheet = managerSide == Team.HOME ? match.getHomeSheet()
+                : match.getAwaySheet();
+        Club club = managerSide == Team.HOME ? homeClub : awayClub;
+        if (sheet == null || club == null || session.readOnly()) {
+            return;
+        }
+        java.time.LocalDate day = match.getMatchDateTime() != null ? match.getMatchDateTime().toLocalDate() : null;
+        subBoardPop.clear();
+        subBoardPop.setName(SUB_BOARD_NAME);
+        subBoardPop.setBackground(tinted("ticker.paper"));
+        subBoardPop.pad(UiTheme.space("sm"));
+        com.rndmodgames.futtoboru.ui.TacticBoardPanel panel = new com.rndmodgames.futtoboru.ui.TacticBoardPanel(
+                new SubstituteBoard(club, sheet, day, subPanel::state, this::substitute), this::refreshSubstitute);
+        VisScrollPane pane = new VisScrollPane(panel);
+        pane.setFadeScrollBars(false);
+        VisTextButton close = new VisTextButton(LanguageModLoader.getValue("watch_orders_close"));
+        close.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                subBoardPop.setVisible(false);
+            }
+        });
+        subBoardPop.add(pane).grow().row();
+        subBoardPop.add(close).growX().padTop(UiTheme.space("xs"));
+        if (subBoardPop.getStage() == null) {
+            stage.addActor(subBoardPop);
+        }
+        subBoardPop.setVisible(true);
+        layoutSubBoard();
+    }
+
+    boolean subBoardShown() {
+        return subBoardPop.isVisible();
+    }
+
+    private void layoutSubBoard() {
+        if (!subBoardPop.isVisible()) {
+            return;
+        }
+        float m = UiTheme.space("md");
+        subBoardPop.setBounds(m, m, Math.max(1f, stage.getViewport().getWorldWidth() - 2 * m),
+                Math.max(1f, stage.getViewport().getWorldHeight() - 2 * m));
+        subBoardPop.invalidateHierarchy();
+        subBoardPop.validate();
+        subBoardPop.toFront();
     }
 
     // ---- MATCH-UX-11: the keys overlay ----------------------------------------------------------------------------
