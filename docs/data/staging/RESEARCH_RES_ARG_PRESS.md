@@ -16,3 +16,9 @@ Dead (404, not retried): es Goles_(revista), Cr%C3%B3nica_(peri%C3%B3dico_de_Arg
 
 ## Gaps
 No 1965-72 circulation, no period headlines. Phrase file holds only mottos, flagged period:false. Game fields tone/palette left null (not sourced).
+
+## Fold (RES-ARG-PRESS, 2026-12-09)
+- `incoming/RES-ARG-PRESS/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/arg_press_1965_72_RES-ARG-PRESS.json`: 11 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/arg_press_phrases_RES-ARG-PRESS.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
