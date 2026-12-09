@@ -1,0 +1,147 @@
+[
+  {
+    "id": "oeste-juniors-comodoro-rivadavia-ar-unresolved",
+    "name": "Oeste Juniors (Comodoro Rivadavia)",
+    "town": "Comodoro Rivadavia",
+    "province": "Chubut",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_de_F%C3%BAtbol_de_Comodoro_Rivadavia"
+    ],
+    "notes": "Printed as champion of three Comodoro Rivadavia tournaments 1967-70 (\"Oeste Juniors\", titles 6-9)."
+  },
+  {
+    "id": "tiro-federal-comodoro-rivadavia-ar-unresolved",
+    "name": "Tiro Federal (Comodoro Rivadavia)",
+    "town": "Comodoro Rivadavia",
+    "province": "Chubut",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_de_F%C3%BAtbol_de_Comodoro_Rivadavia"
+    ],
+    "notes": "Printed \"Tiro Federal\" (16) as 1971 Clasificatorio champion in the Comodoro league table; not matched to a staged Tiro Federal (other towns exist)."
+  },
+  {
+    "id": "central-argentino-villa-maria-ar-unresolved",
+    "name": "Central Argentino (Villa María)",
+    "town": "Villa María",
+    "province": "Córdoba",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Villamariense_de_F%C3%BAtbol",
+      "https://www.puntalvillamaria.com.ar/villa-nueva/loscampeonesde-la-liga-villamariense-futbol-n170332"
+    ],
+    "notes": "Liga Villamariense champion 1971; staged central-argentino-* ids are other towns."
+  },
+  {
+    "id": "union-central-villa-maria-ar-unresolved",
+    "name": "Unión Central (Villa María)",
+    "town": "Villa María",
+    "province": "Córdoba",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Villamariense_de_F%C3%BAtbol",
+      "https://www.puntalvillamaria.com.ar/villa-nueva/loscampeonesde-la-liga-villamariense-futbol-n170332"
+    ],
+    "notes": "Liga Villamariense champion 1972; town not printed beside the name (league is Villa María)."
+  },
+  {
+    "id": "tiro-y-gimnasia-centenario-ar-unresolved",
+    "name": "Tiro y Gimnasia (Centenario)",
+    "town": "Centenario",
+    "province": "Neuquén",
+    "confidence": "unverified",
+    "sources": [
+      "https://ascensodelinterior.com.ar/noticias/13508/campeonatos-histricos-del-interior:-te-contamos-el-torneo-regional-1968/"
+    ],
+    "notes": "Played the 1968 Regional for Neuquén; staged centenario-neuquen is a different name."
+  },
+  {
+    "id": "chocon-lauquen-ar-unresolved",
+    "name": "Chocón Lauquen (Villa El Chocón)",
+    "town": "Villa El Chocón",
+    "province": "Neuquén",
+    "confidence": "unverified",
+    "sources": [
+      "https://ascensodelinterior.com.ar/noticias/14109/campeonatos-histricos-del-interior:-te-contamos-el-torneo-regional-1972/"
+    ],
+    "notes": "Played the 1972 Regional; staged el-chocon-neuquen may be the same club, not matched (name differs)."
+  },
+  {
+    "id": "sportivo-urquiza-parana-ar-unresolved",
+    "name": "Sportivo Urquiza (Paraná)",
+    "town": "Paraná",
+    "province": "Entre Ríos",
+    "confidence": "unverified",
+    "sources": [
+      "https://ascensodelinterior.com.ar/noticias/13508/campeonatos-histricos-del-interior:-te-contamos-el-torneo-regional-1968/"
+    ],
+    "notes": "Played the 1968 Regional; staged sportivo-villa-urquiza not matched."
+  },
+  {
+    "id": "san-martin-esquel-ar-unresolved",
+    "name": "San Martín (Esquel)",
+    "town": "Esquel",
+    "province": "Chubut",
+    "confidence": "unverified",
+    "sources": [
+      "https://ascensodelinterior.com.ar/noticias/13884/campeonatos-histricos-del-interior:-te-contamos-el-torneo-regional-1971/"
+    ],
+    "notes": "Chubut preliminary 1971."
+  },
+  {
+    "id": "sportmans-choele-choel-ar-unresolved",
+    "name": "Sportmans (Choele Choel)",
+    "town": "Choele Choel",
+    "province": "Río Negro",
+    "confidence": "unverified",
+    "sources": [
+      "https://ascensodelinterior.com.ar/noticias/13884/campeonatos-histricos-del-interior:-te-contamos-el-torneo-regional-1971/"
+    ],
+    "notes": "Río Negro preliminary 1971 v Cipolletti."
+  },
+  {
+    "id": "rivadavia-estacion-america-ar-unresolved",
+    "name": "Rivadavia (Estación América)",
+    "town": "Estación América",
+    "province": "Buenos Aires",
+    "confidence": "unverified",
+    "sources": [
+      "https://ascensodelinterior.com.ar/noticias/13884/campeonatos-histricos-del-interior:-te-contamos-el-torneo-regional-1971/"
+    ],
+    "notes": "Group 7 Fase Torneo 1971, second with 7 points."
+  },
+  {
+    "id": "del-progreso-mercedes-ar-unresolved",
+    "name": "Del Progreso (Mercedes)",
+    "town": "Mercedes",
+    "province": "Buenos Aires",
+    "confidence": "unverified",
+    "sources": [
+      "https://ascensodelinterior.com.ar/noticias/13884/campeonatos-histricos-del-interior:-te-contamos-el-torneo-regional-1971/"
+    ],
+    "notes": "Group 7 Fase Torneo 1971."
+  },
+  {
+    "id": "atletico-uruguay-concepcion-del-uruguay-ar-unresolved",
+    "name": "Atlético Uruguay (Concepción del Uruguay)",
+    "town": "Concepción del Uruguay",
+    "province": "Entre Ríos",
+    "confidence": "unverified",
+    "sources": [
+      "https://ascensodelinterior.com.ar/noticias/13884/campeonatos-histricos-del-interior:-te-contamos-el-torneo-regional-1971/"
+    ],
+    "notes": "Group 1 1971 Regional."
+  },
+  {
+    "id": "juventud-unida-benito-legeren-concordia-ar-unresolved",
+    "name": "Juventud Unida Benito Legeren (Concordia)",
+    "town": "Concordia",
+    "province": "Entre Ríos",
+    "confidence": "unverified",
+    "sources": [
+      "https://ascensodelinterior.com.ar/noticias/14109/campeonatos-histricos-del-interior:-te-contamos-el-torneo-regional-1972/"
+    ],
+    "notes": "1972 Regional group 2."
+  }
+]
