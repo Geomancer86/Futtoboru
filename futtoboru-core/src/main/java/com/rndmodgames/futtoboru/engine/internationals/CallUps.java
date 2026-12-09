@@ -194,8 +194,8 @@ public final class CallUps {
             }
             pool = pool != null ? pool : withMen(game, clubs);
             NationalData nat = national();
-            List<Pick> picks = new ArrayList<>(choose(pool, f, f.home(), nat, managerNudge(game, nat, f, f.home())));
-            picks.addAll(choose(pool, f, f.away(), nat, managerNudge(game, nat, f, f.away())));
+            List<Pick> picks = new ArrayList<>(NationalPool.picks(game, pool, f, f.home(), nat, managerNudge(game, nat, f, f.home())));
+            picks.addAll(NationalPool.picks(game, pool, f, f.away(), nat, managerNudge(game, nat, f, f.away())));
             for (Pick pick : picks) {
                 pick.player().setCallUp(f.date().atStartOfDay(), f.id());
                 AwayWindows.Span span = pick.country().equals(f.home()) ? home : away;

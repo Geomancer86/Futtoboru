@@ -55,8 +55,8 @@ public final class InternationalPlay {
             NationalData nat = CallUps.national();
             NationalManagers.Post homeManager = NationalManagers.ensure(game, nat, f.home(), f.date());
             NationalManagers.Post awayManager = NationalManagers.ensure(game, nat, f.away(), f.date());
-            NationalSelection.Squad home = squad(clubs, f, f.home(), NationalManagers.nudge(homeManager, f.home()));
-            NationalSelection.Squad away = squad(clubs, f, f.away(), NationalManagers.nudge(awayManager, f.away()));
+            NationalSelection.Squad home = NationalPool.order(game, f.home(), squad(clubs, f, f.home(), NationalManagers.nudge(homeManager, f.home())));
+            NationalSelection.Squad away = NationalPool.order(game, f.away(), squad(clubs, f, f.away(), NationalManagers.nudge(awayManager, f.away())));
             if (home.men().size() < CallUps.SIDE || away.men().size() < CallUps.SIDE) {
                 Log.info(Log.ENGINE_MATCH, "InternationalPlay", "International " + f.id() + " not played: "
                         + home.men().size() + " and " + away.men().size() + " men called up");

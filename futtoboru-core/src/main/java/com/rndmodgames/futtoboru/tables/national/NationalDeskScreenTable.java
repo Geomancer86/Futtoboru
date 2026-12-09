@@ -36,6 +36,7 @@ public class NationalDeskScreenTable extends VisTable {
     public static final String SQUAD_NAME = "nat-desk-squad";
     public static final String RESULTS_NAME = "nat-desk-results";
     public static final String NONE_NAME = "nat-desk-none";
+    public static final String POOL_BUTTON_NAME = "nat-desk-pool";
 
     /** the words of the standing bands 1..5 (D46: a word with its stars) */
     private static final String[] CONFIDENCE_KEYS = { "nat_conf_1", "nat_conf_2", "nat_conf_3", "nat_conf_4",
@@ -43,6 +44,12 @@ public class NationalDeskScreenTable extends VisTable {
 
     private final Game game;
     private final VisTable content = new VisTable(false);
+    private com.rndmodgames.futtoboru.menu.MainMenuManager menuManager;
+
+    /** NAT-15: the manager the squad button goes through */
+    public void setMenuManager(com.rndmodgames.futtoboru.menu.MainMenuManager menuManager) {
+        this.menuManager = menuManager;
+    }
 
     public NationalDeskScreenTable(Game parent) {
         super(true);
@@ -110,6 +117,18 @@ public class NationalDeskScreenTable extends VisTable {
                 line(squad, LanguageModLoader.format("nat_desk_man", name(m), m.club() == null ? "" : m.club().getName()),
                         "text.primary");
             }
+            com.kotcrab.vis.ui.widget.VisTextButton name = new com.kotcrab.vis.ui.widget.VisTextButton(
+                    LanguageModLoader.getValue("nat_desk_name_squad"));
+            name.setName(POOL_BUTTON_NAME);
+            name.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
+                @Override
+                public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
+                    if (menuManager != null) {
+                        menuManager.setActiveMainScreen(com.rndmodgames.futtoboru.menu.GameScreenId.NATIONAL_POOL);
+                    }
+                }
+            });
+            squad.add(name).left().padLeft(UiTheme.space("md")).row();
             content.add(squad).padLeft(pad).padTop(UiTheme.space("md")).left().row();
         }
 
