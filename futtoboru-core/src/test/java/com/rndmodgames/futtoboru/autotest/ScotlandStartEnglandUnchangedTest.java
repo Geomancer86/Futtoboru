@@ -45,7 +45,8 @@ class ScotlandStartEnglandUnchangedTest extends BaseTest {
     // FIX-PINS41 re-pin (was 6ca8695ec85a9cde/128/128): bisected to batch 40's FIX-REQUESTS-FLOOD merge (f8c4ffeac; green
     // on 0ce16c068 before it): low spirits alone no longer raise a transfer or unrest request (a real cause, a cap of two
     // a month, no new signing or man just picked), so AI squads keep other men and the AI play moves; intended rule change
-    static final String PLAYED_DIGEST = "43c2c10741b249b4/129/129";
+    // STAFF-HIRE-2 (8 Dec): every short list now holds a man within the committee band, so AI clubs engage staff sooner and AI play moves
+    static final String PLAYED_DIGEST = "bfc30a9e3c8cec81/129/129";
     static final String FIXTURES_DIGEST = "a556eb7bf3c3a148/132";
 
     @AfterAll

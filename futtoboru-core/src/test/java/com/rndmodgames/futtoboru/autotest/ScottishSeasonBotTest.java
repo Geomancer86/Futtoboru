@@ -82,7 +82,8 @@ class ScottishSeasonBotTest extends BaseTest {
     // FIX-PINS41 re-pin (was e2dcb74cf14d5392/1440): batch 40's FIX-REQUESTS-FLOOD (f8c4ffeac, bisected): low spirits
     // alone raise no request (real cause, two a month, no new or just-picked man), so AI squads and play move;
     // FIX-PINS41 also ties a voided match's fare to it (Travel.tagOf), which the Oxford University invariant needed
-    static final String ENGLAND_TO_FOUNDING = "e402956bd979c278/1438";
+    // STAFF-HIRE-2 (8 Dec): every short list now holds a man within the committee band, so AI clubs engage staff sooner and AI play moves
+    static final String ENGLAND_TO_FOUNDING = "1485ec160d0056f7/1441";
     /** {@link EnglandDigest#leagueFixtures} 1 Aug 1890 to 31 May 1891, same run. */
     // SCO-CUP re-pin (was fb350ad15cb33c32/320): develop a9b868f21 alone gives e4279acf781f85a3/320 too (same run as
     // above); SCO-CUP leaves it bit-identical (England's calendar and the FA Cup's dates are untouched)
@@ -105,7 +106,8 @@ class ScottishSeasonBotTest extends BaseTest {
     // FIX-START-HOLIDAY re-pin (was 853c22c81bf53350/320): close-season days before the desk day are lighter (instant results, no
     // open-market AiOffers.weekly bids, no regen hype, AI squads filled not strengthened)
     // FIX-PINS41 re-pin (was 82a0da993e08cf83/320): the same FIX-REQUESTS-FLOOD drift (see ENGLAND_TO_FOUNDING)
-    static final String ENGLAND_FIXTURES_1890 = "1999e795831585d0/320";
+    // STAFF-HIRE-2 (8 Dec): every short list now holds a man within the committee band, so AI clubs engage staff sooner and AI play moves
+    static final String ENGLAND_FIXTURES_1890 = "165bdaa987fca2de/320";
     /** {@link EnglandDigest#played} to 30 April 1891, same run (reported, not asserted: see the class note). */
     // SCO-CUP re-pin (reported only; develop a9b868f21: 5abb987a7ed45cf8/2357): the Scottish Cup's ties (from 15 Nov
     // 1890) keep Scottish clubs off friendly dates and draw from the shared id and random streams, so England's
@@ -128,7 +130,8 @@ class ScottishSeasonBotTest extends BaseTest {
     // FIX-START-HOLIDAY re-pin (was d73c6359493d1dc3/2458): close-season days before the desk day are lighter (instant results, no
     // open-market AiOffers.weekly bids, no regen hype, AI squads filled not strengthened)
     // FIX-PINS41 re-pin (was 86e8879d0128ca78/2451): the same FIX-REQUESTS-FLOOD drift (see ENGLAND_TO_FOUNDING)
-    static final String ENGLAND_TO_1891 = "2a42c38ae0717b42/2467";
+    // STAFF-HIRE-2 (8 Dec): every short list now holds a man within the committee band, so AI clubs engage staff sooner and AI play moves
+    static final String ENGLAND_TO_1891 = "c7ab8f58ea11f19b/2462";
     /** SCO-CUP: the played ties of the 1890-91 Scottish Cup in this run (seeded, AI only). */
     // SCOT-PLAY-2 re-pin (was d67460c1f2bbc741/36): the same cause, on purpose: amateur Scottish sides (their men's
     // spirits follow the expenses policy and reach the instant result; men lured south or kept by a job) play other
@@ -157,7 +160,8 @@ class ScottishSeasonBotTest extends BaseTest {
     // batch 33 develop merge re-pin (was 0229e2df244d3c04/36): B3's POL-KICKOFF-LIGHT / POL-DARKGATE (see above)
     // FIX-START-HOLIDAY re-pin (was ead4084bbeb2d5b9/38): lighter close-season days (see ENGLAND_TO_FOUNDING)
     // FIX-PINS41 re-pin (was ba326f60f208328b/37): the whole run moved (FIX-REQUESTS-FLOOD, see ENGLAND_TO_FOUNDING): 35 ties
-    static final String SCOTTISH_CUP_1891 = "4976eb34e099d614/35";
+    // STAFF-HIRE-2 (8 Dec): every short list now holds a man within the committee band, so AI clubs engage staff sooner and AI play moves
+    static final String SCOTTISH_CUP_1891 = "c156a386f204c3f7/38";
 
     @AfterAll
     static void finish() {
