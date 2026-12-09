@@ -4,7 +4,7 @@
     {
       "ground": "boca-juniors-ground",
       "club": "boca-juniors",
-      "name_1965": "Estadio de Boca Juniors (en); es infobox: Estadio del Club AtlÈtico Boca Juniors 1940-1986",
+      "name_1965": "Estadio de Boca Juniors (en); es infobox: Estadio del Club Atl√©tico Boca Juniors 1940-1986",
       "name_1965_verified": "one read",
       "period_name": "La Bombonera",
       "barrio": null,
@@ -64,7 +64,7 @@
       "name_1965": "Estadio Monumental (1938-1986, es infobox)",
       "name_1965_verified": "verified (RP-H03ARG)",
       "period_name": "El Monumental",
-      "barrio": "N˙Òez",
+      "barrio": "N√∫√±ez",
       "capacity": null,
       "capacity_dated_outside_window": null,
       "record_attendance": null,
@@ -107,7 +107,7 @@
     {
       "ground": "racing-club-avellaneda-ground",
       "club": "racing-club-avellaneda",
-      "name_1965": "Estadio Presidente PerÛn",
+      "name_1965": "Estadio Presidente Per√≥n",
       "name_1965_verified": "one read",
       "period_name": "El Cilindro",
       "barrio": "Avellaneda",
@@ -169,7 +169,7 @@
       "conflicts": [
         "closure year 2006 (en) vs 2009 (es RP-H03ARG)"
       ],
-      "note": "en page has almost nothing on the old ground: opened 1928, first concrete stadium in Argentina, closed Dec 2006 and demolished 2007; nav box lists 1928-2006 (RP-H03ARG es said 1928-2009: differs, both kept). No capacity, lights, surface, record. en page 'Estadio Libertadores de AmÈrica (1928)' = 404, dead.",
+      "note": "en page has almost nothing on the old ground: opened 1928, first concrete stadium in Argentina, closed Dec 2006 and demolished 2007; nav box lists 1928-2006 (RP-H03ARG es said 1928-2009: differs, both kept). No capacity, lights, surface, record. en page 'Estadio Libertadores de Am√©rica (1928)' = 404, dead.",
       "verified": "one read",
       "verified_fields": {
         "opened 1928, closed 2006": "one read"
@@ -181,7 +181,7 @@
       "club": "san-lorenzo-de-almagro",
       "name_1965": "Estadio del C.A. San Lorenzo de Almagro",
       "name_1965_verified": "one read",
-      "period_name": "El GasÛmetro",
+      "period_name": "El Gas√≥metro",
       "barrio": "Boedo",
       "capacity": null,
       "capacity_dated_outside_window": null,
@@ -190,11 +190,11 @@
       "opened": "1916-05-07",
       "terraces_seats": null,
       "floodlights_from": null,
-      "surface": "CÈsped (es infobox)",
+      "surface": "C√©sped (es infobox)",
       "works": [
         {
           "year": 1928,
-          "what": "ampliaciÛn, 6 Jun 1928 (infobox)"
+          "what": "ampliaci√≥n, 6 Jun 1928 (infobox)"
         },
         {
           "year": 1979,
@@ -209,7 +209,7 @@
       "conflicts": [
         "closure 2 Dec 1979 (es text) vs 1981 (en infobox; es infobox demolition 15 Aug 1981): closing vs demolition"
       ],
-      "note": "es read: 'Con una capacidad para 75 000 espectadores' (no year); closed 2 Dec 1979 (v Boca 0-0); infobox demolition 15 Aug 1981. en Bidegain page: 'Viejo GasÛmetro (1916-81)'. Floodlights: only an undated photo 'El GasÛmetro iluminado'. Surface CÈsped. No record printed. After 1979 the club played 'in other stadiums' (unnamed).",
+      "note": "es read: 'Con una capacidad para 75 000 espectadores' (no year); closed 2 Dec 1979 (v Boca 0-0); infobox demolition 15 Aug 1981. en Bidegain page: 'Viejo Gas√≥metro (1916-81)'. Floodlights: only an undated photo 'El Gas√≥metro iluminado'. Surface C√©sped. No record printed. After 1979 the club played 'in other stadiums' (unnamed).",
       "verified": "one read each",
       "verified_fields": {
         "75,000 undated": "one read",
@@ -220,7 +220,7 @@
     {
       "ground": "velez-sarsfield-ground",
       "club": "velez-sarsfield",
-      "name_1965": "Estadio de VÈlez Sarsfield; JosÈ Amalfitani from 7 Dec 1968",
+      "name_1965": "Estadio de V√©lez Sarsfield; Jos√© Amalfitani from 7 Dec 1968",
       "name_1965_verified": "one read",
       "period_name": "Liniers (Amalfitani from 1968)",
       "barrio": "Liniers",
@@ -242,7 +242,7 @@
         },
         {
           "year": 1968,
-          "what": "renamed JosÈ Amalfitani 7 Dec"
+          "what": "renamed Jos√© Amalfitani 7 Dec"
         },
         {
           "year": 1969,
@@ -272,9 +272,9 @@
     {
       "ground": "club-atletico-huracan-ground",
       "club": "club-atletico-huracan",
-      "name_1965": "Estadio Jorge Newbery (1947-1967); Tom·s Adolfo DucÛ from 23 Sep 1967",
+      "name_1965": "Estadio Jorge Newbery (1947-1967); Tom√°s Adolfo Duc√≥ from 23 Sep 1967",
       "name_1965_verified": "one read",
-      "period_name": "Parque Patricios (Palacio DucÛ)",
+      "period_name": "Parque Patricios (Palacio Duc√≥)",
       "barrio": "Parque Patricios",
       "capacity": null,
       "capacity_dated_outside_window": null,
@@ -283,7 +283,7 @@
       "opened": "1947-09-07",
       "terraces_seats": null,
       "floodlights_from": null,
-      "surface": "CÈsped 105x70",
+      "surface": "C√©sped 105x70",
       "works": [
         {
           "year": 1977,
@@ -295,7 +295,7 @@
         "https://es.wikipedia.org/wiki/Estadio_Tom%C3%A1s_Adolfo_Duc%C3%B3"
       ],
       "conflicts": [],
-      "note": "es read once: renamed Tom·s Adolfo DucÛ 23 Sep 1967 (new date); official inauguration 11 Nov 1949; first match 7 Sep 1947 Hurac·n 4-3 Boca 'm·s de 80 000'; 1977 remodel with boxes and broadcast cabins (after window). No 1965-72 capacity (current 48,314; 'nominal' 80,000 undated), no lights date, grass. en page Estadio_Tom·s_Adolfo_DucÛ = 404, dead.",
+      "note": "es read once: renamed Tom√°s Adolfo Duc√≥ 23 Sep 1967 (new date); official inauguration 11 Nov 1949; first match 7 Sep 1947 Hurac√°n 4-3 Boca 'm√°s de 80 000'; 1977 remodel with boxes and broadcast cabins (after window). No 1965-72 capacity (current 48,314; 'nominal' 80,000 undated), no lights date, grass. en page Estadio_Tom√°s_Adolfo_Duc√≥ = 404, dead.",
       "verified": "one read (+RP-H03ARG)",
       "verified_fields": {
         "rename 23 Sep 1967": "one read"
@@ -334,7 +334,7 @@
         "https://en.wikipedia.org/wiki/Estadio_Jorge_Luis_Hirschi"
       ],
       "conflicts": [],
-      "note": "en read twice: 'In 1937 a new lighting system was installed and the stadium became the first major venue in Argentina to host night games' (first match v PeÒarol); 'In its initial incarnation (1907 to 2005) the stadium held up to 28,000 people, mostly standing-room' (a ceiling over the whole period, not a 1965-72 figure; effective ~22,000 after safety measures, undated). 1960 fire destroyed the official stand, replaced by a covered concrete stand used to 2007. Grass.",
+      "note": "en read twice: 'In 1937 a new lighting system was installed and the stadium became the first major venue in Argentina to host night games' (first match v Pe√±arol); 'In its initial incarnation (1907 to 2005) the stadium held up to 28,000 people, mostly standing-room' (a ceiling over the whole period, not a 1965-72 figure; effective ~22,000 after safety measures, undated). 1960 fire destroyed the official stand, replaced by a covered concrete stand used to 2007. Grass.",
       "verified": "verified",
       "verified_fields": {
         "1937 lights": "verified",
@@ -373,7 +373,7 @@
         "https://en.wikipedia.org/wiki/Estadio_Juan_Carmelo_Zerillo"
       ],
       "conflicts": [],
-      "note": "en read once: ceremony 26 Apr 1924, official opening 19 Nov 1924 v PeÒarol; 1931 concrete covered midfield stand; individual seats on it from the late 1940s; 1959 wooden stand collapse. No capacity for 1960s-70s (about 30,973 now), no lights date, no record. Grass.",
+      "note": "en read once: ceremony 26 Apr 1924, official opening 19 Nov 1924 v Pe√±arol; 1931 concrete covered midfield stand; individual seats on it from the late 1940s; 1959 wooden stand collapse. No capacity for 1960s-70s (about 30,973 now), no lights date, no record. Grass.",
       "verified": "one read",
       "verified_fields": {
         "1959 collapse": "one read"
@@ -481,9 +481,9 @@
     {
       "ground": "club-atletico-atlanta-ground",
       "club": "club-atletico-atlanta",
-      "name_1965": "Estadio del Club AtlÈtico Atlanta",
+      "name_1965": "Estadio del Club Atl√©tico Atlanta",
       "name_1965_verified": "one read",
-      "period_name": "El Gran LeÛn",
+      "period_name": "El Gran Le√≥n",
       "barrio": "Villa Crespo",
       "capacity": null,
       "capacity_dated_outside_window": null,
@@ -494,7 +494,7 @@
       "floodlights_from": {
         "value": "1963-01"
       },
-      "surface": "CÈsped",
+      "surface": "C√©sped",
       "works": [
         {
           "year": 1967,
@@ -503,7 +503,7 @@
       ],
       "shared": [
         {
-          "club": "night tournament guests Chacarita, Argentinos, Banfield, Deportivo EspaÒol",
+          "club": "night tournament guests Chacarita, Argentinos, Banfield, Deportivo Espa√±ol",
           "years": "1963 (visits, not tenancy)"
         }
       ],
@@ -511,7 +511,7 @@
         "https://es.wikipedia.org/wiki/Estadio_Don_Le%C3%B3n_Kolbowski"
       ],
       "conflicts": [],
-      "note": "es read once: lighting decided 1962, inaugurated Jan 1963 with a night pentagonal tournament (Chacarita, Argentinos, Banfield, Deportivo EspaÒol); 1967 mercury lighting upgraded with quartz lamps; Independiente night friendly 1967. No capacity (9,390 now), no record. CÈsped.",
+      "note": "es read once: lighting decided 1962, inaugurated Jan 1963 with a night pentagonal tournament (Chacarita, Argentinos, Banfield, Deportivo Espa√±ol); 1967 mercury lighting upgraded with quartz lamps; Independiente night friendly 1967. No capacity (9,390 now), no record. C√©sped.",
       "verified": "one read",
       "verified_fields": {
         "lights Jan 1963": "one read"
@@ -521,7 +521,7 @@
     {
       "ground": "banfield-athletic-club-ground",
       "club": "banfield-athletic-club",
-      "name_1965": "Estadio del Club AtlÈtico Banfield (1940-1977)",
+      "name_1965": "Estadio del Club Atl√©tico Banfield (1940-1977)",
       "name_1965_verified": "one read",
       "period_name": "El Lencho",
       "barrio": "Banfield",
@@ -532,14 +532,14 @@
       "opened": "1940-10-06",
       "terraces_seats": null,
       "floodlights_from": null,
-      "surface": "CÈsped",
+      "surface": "C√©sped",
       "works": [],
       "shared": [],
       "sources": [
         "https://es.wikipedia.org/wiki/Estadio_Florencio_Sola"
       ],
       "conflicts": [],
-      "note": "es read once: opened 6 Oct 1940 v Independiente 1-0; nickname El Lencho; 34,901 modern, no 1960s data, no lights date, no record (concerts 32,000 in 2011 not a record). CÈsped.",
+      "note": "es read once: opened 6 Oct 1940 v Independiente 1-0; nickname El Lencho; 34,901 modern, no 1960s data, no lights date, no record (concerts 32,000 in 2011 not a record). C√©sped.",
       "verified": "one read",
       "verified_fields": {
         "opened": "one read"
@@ -549,10 +549,10 @@
     {
       "ground": "chacarita-juniors-ground",
       "club": "chacarita-juniors",
-      "name_1965": "Estadio del Club AtlÈtico Chacarita Juniors",
+      "name_1965": "Estadio del Club Atl√©tico Chacarita Juniors",
       "name_1965_verified": "one read",
       "period_name": "El Templo",
-      "barrio": "Villa Maip˙ (San MartÌn)",
+      "barrio": "Villa Maip√∫ (San Mart√≠n)",
       "capacity": null,
       "capacity_dated_outside_window": {
         "value": 18000,
@@ -563,14 +563,14 @@
       "opened": "1945-07-08",
       "terraces_seats": null,
       "floodlights_from": null,
-      "surface": "CÈsped",
+      "surface": "C√©sped",
       "works": [],
       "shared": [],
       "sources": [
         "https://es.wikipedia.org/wiki/Estadio_Chacarita_Juniors"
       ],
       "conflicts": [],
-      "note": "es read once: opened 8 Jul 1945 (friendly v River Plate of Uruguay 0-1); 18,000 before the 2005 reform (undated), 19,000 now; closed 2005, reopened 30 Jan 2011. No lights date, no record. CÈsped. Address calle GutiÈrrez 351.",
+      "note": "es read once: opened 8 Jul 1945 (friendly v River Plate of Uruguay 0-1); 18,000 before the 2005 reform (undated), 19,000 now; closed 2005, reopened 30 Jan 2011. No lights date, no record. C√©sped. Address calle Guti√©rrez 351.",
       "verified": "one read",
       "verified_fields": {
         "opened": "one read"
@@ -591,7 +591,7 @@
       "opened": "1904",
       "terraces_seats": null,
       "floodlights_from": null,
-      "surface": "CÈsped",
+      "surface": "C√©sped",
       "works": [
         {
           "year": 1971,
@@ -600,11 +600,11 @@
       ],
       "shared": [
         {
-          "club": "VÈlez Sarsfield",
+          "club": "V√©lez Sarsfield",
           "years": "1977 (after window)"
         },
         {
-          "club": "others listed undated: Platense, River, San Lorenzo, Argentinos, Almagro, Nueva Chicago, Atlanta, All Boys, Chacarita, Hurac·n",
+          "club": "others listed undated: Platense, River, San Lorenzo, Argentinos, Almagro, Nueva Chicago, Atlanta, All Boys, Chacarita, Hurac√°n",
           "years": "undated"
         }
       ],
@@ -612,7 +612,7 @@
         "https://es.wikipedia.org/wiki/Estadio_Ricardo_Etcheverri"
       ],
       "conflicts": [],
-      "note": "es read once: 1931 fire; project for the new concrete main stand ordered 1967 and 'Cuatro aÒos m·s tarde' (1971) the main platea opened. Shared with Boca (1938-40 per en Bombonera), Platense, River, VÈlez (1977), San Lorenzo, Argentinos, Almagro, Nueva Chicago, Atlanta, All Boys, Chacarita, Hurac·n (es list, mostly undated). No lights date, no record. 24,442 current.",
+      "note": "es read once: 1931 fire; project for the new concrete main stand ordered 1967 and 'Cuatro a√±os m√°s tarde' (1971) the main platea opened. Shared with Boca (1938-40 per en Bombonera), Platense, River, V√©lez (1977), San Lorenzo, Argentinos, Almagro, Nueva Chicago, Atlanta, All Boys, Chacarita, Hurac√°n (es list, mostly undated). No lights date, no record. 24,442 current.",
       "verified": "one read",
       "verified_fields": {
         "1971 platea": "one read"
@@ -622,10 +622,10 @@
     {
       "ground": "club-atletico-lanus-ground",
       "club": "club-atletico-lanus",
-      "name_1965": "Estadio Ciudad de Lan˙s (1929-2004)",
+      "name_1965": "Estadio Ciudad de Lan√∫s (1929-2004)",
       "name_1965_verified": "one read",
       "period_name": "La Fortaleza",
-      "barrio": "Lan˙s Este (Remedios de Escalada)",
+      "barrio": "Lan√∫s Este (Remedios de Escalada)",
       "capacity": null,
       "capacity_dated_outside_window": null,
       "record_attendance": null,
@@ -633,14 +633,14 @@
       "opened": "1929-02-24",
       "terraces_seats": null,
       "floodlights_from": null,
-      "surface": "CÈsped",
+      "surface": "C√©sped",
       "works": [],
       "shared": [],
       "sources": [
         "https://es.wikipedia.org/wiki/Estadio_Ciudad_de_Lan%C3%BAs"
       ],
       "conflicts": [],
-      "note": "es read once: wooden stadium until the 1990 remodel, demolished 2003 for a concrete stadium; nothing for 1960s-70s capacity, lights, record. CÈsped.",
+      "note": "es read once: wooden stadium until the 1990 remodel, demolished 2003 for a concrete stadium; nothing for 1960s-70s capacity, lights, record. C√©sped.",
       "verified": "one read",
       "verified_fields": {
         "nickname": "one read"
@@ -650,10 +650,10 @@
     {
       "ground": "platense-ground",
       "club": "platense",
-      "name_1965": "Manuela Pedraza y Cr·mer (rented 1917-1971)",
+      "name_1965": "Manuela Pedraza y Cr√°mer (rented 1917-1971)",
       "name_1965_verified": "one read",
       "period_name": "Calamar",
-      "barrio": "Saavedra / Vicente LÛpez",
+      "barrio": "Saavedra / Vicente L√≥pez",
       "capacity": null,
       "capacity_dated_outside_window": null,
       "record_attendance": null,
@@ -665,7 +665,7 @@
       "works": [
         {
           "year": 1974,
-          "what": "works at Vicente LÛpez ground begin (after window)"
+          "what": "works at Vicente L√≥pez ground begin (after window)"
         }
       ],
       "shared": [],
@@ -673,7 +673,7 @@
         "https://es.wikipedia.org/wiki/Estadio_Ciudad_de_Vicente_L%C3%B3pez"
       ],
       "conflicts": [],
-      "note": "es read once: rented the Manuela Pedraza y Cr·mer land in 1917 and stayed 'hasta 1971'; works at the present ground began 1974, inaugurated 22 Jul 1979 v Gimnasia LP; lighting for night games finished 29 Sep 1982. Where Platense played 1971-79 is NOT printed and was not searched elsewhere.",
+      "note": "es read once: rented the Manuela Pedraza y Cr√°mer land in 1917 and stayed 'hasta 1971'; works at the present ground began 1974, inaugurated 22 Jul 1979 v Gimnasia LP; lighting for night games finished 29 Sep 1982. Where Platense played 1971-79 is NOT printed and was not searched elsewhere.",
       "verified": "one read",
       "verified_fields": {},
       "second_read": "see verified_fields"
@@ -681,7 +681,7 @@
     {
       "ground": "colon-santa-fe-ground",
       "club": "colon-santa-fe",
-      "name_1965": "Estadio Brigadier General Estanislao LÛpez (Eva PerÛn 1952-55, Centenario 1955-58)",
+      "name_1965": "Estadio Brigadier General Estanislao L√≥pez (Eva Per√≥n 1952-55, Centenario 1955-58)",
       "name_1965_verified": "one read",
       "period_name": "El Cementerio de los Elefantes",
       "barrio": "Barrio Centenario, Santa Fe",
@@ -697,7 +697,7 @@
       "floodlights_from": {
         "value": "1949-04-02"
       },
-      "surface": "CÈsped",
+      "surface": "C√©sped",
       "works": [
         {
           "year": 1966,
@@ -713,7 +713,7 @@
         "https://es.wikipedia.org/wiki/Estadio_Brigadier_General_Estanislao_L%C3%B3pez"
       ],
       "conflicts": [],
-      "note": "es read twice. Lights first used 2 Apr 1949 (ColÛn 5-1 Hurac·n). 'aumentÛ su capacidad a 20.000 personas' after the first cement tier (1952; outside the window); 33,716 now. First broadcast cabins 1966; cement stand north 1975; plateas/palcos west 1976-78. Opened 9 Jul 1946 v Boca (infobox date; body text gives no year). Pre-1946 ColÛn played at Gimnasia y Esgrima de Ciudadela and the Estadio 15 de Abril; in 1951 back to Ciudadela after a flood. No record (32,500 for Argentina-Panama 20 May 2009 not a record). CÈsped.",
+      "note": "es read twice. Lights first used 2 Apr 1949 (Col√≥n 5-1 Hurac√°n). 'aument√≥ su capacidad a 20.000 personas' after the first cement tier (1952; outside the window); 33,716 now. First broadcast cabins 1966; cement stand north 1975; plateas/palcos west 1976-78. Opened 9 Jul 1946 v Boca (infobox date; body text gives no year). Pre-1946 Col√≥n played at Gimnasia y Esgrima de Ciudadela and the Estadio 15 de Abril; in 1951 back to Ciudadela after a flood. No record (32,500 for Argentina-Panama 20 May 2009 not a record). C√©sped.",
       "verified": "verified",
       "verified_fields": {
         "lights 1949": "verified",
@@ -725,7 +725,7 @@
     {
       "ground": "union-santa-fe-ground",
       "club": "union-santa-fe",
-      "name_1965": "Estadio Club AtlÈtico UniÛn (1929-1985, infobox); now 15 de Abril",
+      "name_1965": "Estadio Club Atl√©tico Uni√≥n (1929-1985, infobox); now 15 de Abril",
       "name_1965_verified": "one read",
       "period_name": "Estadio de la Avenida / Estadio de la Gente",
       "barrio": "Barranquitas / Mariano Comas, Santa Fe",
@@ -741,7 +741,7 @@
       "floodlights_from": {
         "value": "1931-11 (decision 3 Nov 1931; towers)"
       },
-      "surface": "CÈsped",
+      "surface": "C√©sped",
       "works": [
         {
           "year": 1943,
@@ -761,7 +761,7 @@
         "https://es.wikipedia.org/wiki/Estadio_15_de_Abril"
       ],
       "conflicts": [],
-      "note": "es read twice. Opened Sun 28 Apr 1929; on 3 Nov 1931 the club decided to install the first lighting towers; first night match in Santa Fe 12 Dec 1931 UniÛn 3-1 Rosario Central (text does not say it was the same ground). 'en la dÈcada de 1960 y 1970 empezaron con la colocaciÛn de butacas reduciendo la capacidad'; 'llegÛ a tener una capacidad para 30 000' (undated, earlier decades). Remodellings 1931, 1943, 1951, 1975, 1986; enlargements 1944, 1954, 1975, 1977. 1943 north wooden stand replaced in cement. CÈsped. No record.",
+      "note": "es read twice. Opened Sun 28 Apr 1929; on 3 Nov 1931 the club decided to install the first lighting towers; first night match in Santa Fe 12 Dec 1931 Uni√≥n 3-1 Rosario Central (text does not say it was the same ground). 'en la d√©cada de 1960 y 1970 empezaron con la colocaci√≥n de butacas reduciendo la capacidad'; 'lleg√≥ a tener una capacidad para 30 000' (undated, earlier decades). Remodellings 1931, 1943, 1951, 1975, 1986; enlargements 1944, 1954, 1975, 1977. 1943 north wooden stand replaced in cement. C√©sped. No record.",
       "verified": "verified",
       "verified_fields": {
         "lights 3 Nov 1931": "verified",
@@ -803,7 +803,7 @@
         "https://es.wikipedia.org/wiki/Quilmes_Atl%C3%A9tico_Club"
       ],
       "conflicts": [],
-      "note": "es club article read in two windows (chars 0-100,000 and 100,000-200,000): 'tuvo su estadio desde el aÒo 1916 hasta el aÒo 1995'; 'el estadio llegÛ a tener capacidad para 30.000 espectadores' (undated); 1950s stands on four sides, 1960s the corners (codos) built closing it; press box enlarged in the 1970s. Quilmes Cricket Club took the site in January 1898. es Estadio_Guido_y_Sarmiento = 404 dead. Lights, record: not printed in the windows read.",
+      "note": "es club article read in two windows (chars 0-100,000 and 100,000-200,000): 'tuvo su estadio desde el a√±o 1916 hasta el a√±o 1995'; 'el estadio lleg√≥ a tener capacidad para 30.000 espectadores' (undated); 1950s stands on four sides, 1960s the corners (codos) built closing it; press box enlarged in the 1970s. Quilmes Cricket Club took the site in January 1898. es Estadio_Guido_y_Sarmiento = 404 dead. Lights, record: not printed in the windows read.",
       "verified": "one read",
       "verified_fields": {
         "1916-1995": "one read",
@@ -816,7 +816,7 @@
       "club": "nueva-chicago",
       "name_1965": "Sin nombre oficial (es)",
       "name_1965_verified": "one read",
-      "period_name": "Rep˙blica de Mataderos is a stand name",
+      "period_name": "Rep√∫blica de Mataderos is a stand name",
       "barrio": "Mataderos",
       "capacity": null,
       "capacity_dated_outside_window": {
@@ -830,7 +830,7 @@
       "floodlights_from": {
         "value": "1956-12"
       },
-      "surface": "CÈsped",
+      "surface": "C√©sped",
       "works": [
         {
           "year": 1942,
@@ -850,7 +850,7 @@
         "https://es.wikipedia.org/wiki/Estadio_Nueva_Chicago"
       ],
       "conflicts": [],
-      "note": "es read once: infobox opening 27 Oct 1940 but body text 'Fue inaugurado el 14 de junio del aÒo 1969' (contradiction on the page, both kept). First night match Dec 1956 v San Lorenzo, four iron towers and 60 lamps (works list: 1956 lighting). 1942 cement stand raised capacity 9,500 to 15,000. 1958 'Chicago 2000' stand and cement plateas. 1961 works. Midget-championship 18 months playing at other grounds (Estudiantes, Almagro, Hurac·n, Almirante Brown, VÈlez, San Lorenzo, Argentinos, MorÛn; undated). CÈsped.",
+      "note": "es read once: infobox opening 27 Oct 1940 but body text 'Fue inaugurado el 14 de junio del a√±o 1969' (contradiction on the page, both kept). First night match Dec 1956 v San Lorenzo, four iron towers and 60 lamps (works list: 1956 lighting). 1942 cement stand raised capacity 9,500 to 15,000. 1958 'Chicago 2000' stand and cement plateas. 1961 works. Midget-championship 18 months playing at other grounds (Estudiantes, Almagro, Hurac√°n, Almirante Brown, V√©lez, San Lorenzo, Argentinos, Mor√≥n; undated). C√©sped.",
       "verified": "one read",
       "verified_fields": {
         "lights Dec 1956": "one read",
@@ -894,7 +894,7 @@
     {
       "ground": "tigre-ground",
       "club": "tigre",
-      "name_1965": "Estadio del Club AtlÈtico Tigre (1936-2009)",
+      "name_1965": "Estadio del Club Atl√©tico Tigre (1936-2009)",
       "name_1965_verified": "one read",
       "period_name": "Coliseo de Victoria",
       "barrio": "Victoria, Tigre",
@@ -907,7 +907,7 @@
       "floodlights_from": {
         "value": "before 1983 (earlier towers undated)"
       },
-      "surface": "CÈsped",
+      "surface": "C√©sped",
       "works": [
         {
           "year": 1956,
@@ -919,7 +919,7 @@
         "https://es.wikipedia.org/wiki/Estadio_Jos%C3%A9_Dellagiovanna"
       ],
       "conflicts": [],
-      "note": "es read once: opened 20 Sep 1936 v Boca friendly. Works: 1940 two stand sections, 1942 side wooden stand, 1947 visitors stand, 1954-56 concrete head stand and covered platea (opened 15 Apr 1956), 1982 JosÈ No·in low stand. Lights: current towers installed 1983 replacing earlier ones (earlier date not printed). CÈsped. No capacity for window, no record.",
+      "note": "es read once: opened 20 Sep 1936 v Boca friendly. Works: 1940 two stand sections, 1942 side wooden stand, 1947 visitors stand, 1954-56 concrete head stand and covered platea (opened 15 Apr 1956), 1982 Jos√© No√°in low stand. Lights: current towers installed 1983 replacing earlier ones (earlier date not printed). C√©sped. No capacity for window, no record.",
       "verified": "one read",
       "verified_fields": {
         "opened": "one read"
