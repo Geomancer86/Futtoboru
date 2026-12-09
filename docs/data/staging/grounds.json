@@ -29101,21 +29101,21 @@
   },
   {
     "id": "partick-thistle-ground-1965",
-    "name": "Firhill Stadium",
+    "name": "Partick Thistle ground",
     "capacity": 30500,
     "sources": [
       "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)",
       "https://en.wikipedia.org/wiki/Firhill_Stadium"
     ],
-    "notes": "Generated ground for partick-thistle 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 2. Replace when RP-30 finds it. | H03-DATA: name 'Partick Thistle ground' -> 'Firhill Stadium' (the 1965 name, RP-H03/RP-H03B).",
+    "notes": "Generated ground for partick-thistle 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 2. Replace when RP-30 finds it. | H03-DATA: Firhill Stadium (name per the modern article; 1965 name not confirmed). Stadium record 54,728 (Scotland v Ireland 1928): unverified single read (in the row's note, no quote).",
     "recordGate": {
-      "date": "1928",
-      "attendance": 54728,
+      "date": "1922",
+      "attendance": 49838,
       "confidence": "medium",
       "sources": [
         "https://en.wikipedia.org/wiki/Firhill_Stadium"
       ],
-      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Scotland v Ireland. Quote: \"Stadium record 54,728 (Scotland v Ireland 1928)\". Club record 49,838 v Rangers 1922 ('club record of 49,838 for a Partick Thistle game against Rangers in 1922')."
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Partick Thistle v Rangers. Quote: \"club record of 49,838 for a Partick Thistle game against Rangers in 1922\"."
     }
   },
   {

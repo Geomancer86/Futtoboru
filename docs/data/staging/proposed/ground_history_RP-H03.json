@@ -591,17 +591,17 @@
       "capacity": null,
       "recordGate": [
         {
-          "crowd": 54728,
-          "date": "1928",
-          "match": "Scotland v Ireland",
-          "quote": "Stadium record 54,728 (Scotland v Ireland 1928)"
+          "crowd": 49838,
+          "date": "1922",
+          "match": "Partick Thistle v Rangers",
+          "quote": "club record of 49,838 for a Partick Thistle game against Rangers in 1922"
         }
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/Firhill_Stadium"
       ],
       "confidence": "medium",
-      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): verified; on the ground record."
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): verified; on the ground record. Stadium record 54,728 (1928): unverified single read, notes only."
     },
     {
       "ground": "ibrox-park-1899",
