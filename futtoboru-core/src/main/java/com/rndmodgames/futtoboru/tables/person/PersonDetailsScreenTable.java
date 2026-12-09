@@ -59,6 +59,8 @@ public class PersonDetailsScreenTable extends VisTable {
     private MainMenuManager menuManager;
     /** SUCC-13: the next rebuild shows the family screen (read once) */
     private boolean familyOpen;
+    /** SUCC-09: the dynasty page replaces the page until "Back" */
+    private boolean dynastyOpen;
 
     private final DateTimeFormatter dateFormatter = GameFormat.formatter(GameFormat.MEDIUM); // U-12: the game language
 
@@ -116,6 +118,12 @@ public class PersonDetailsScreenTable extends VisTable {
         owner = save == null ? null : save.getOwner();
         boolean family = familyOpen && save != null && person == owner;
         familyOpen = false;
+        boolean dynasty = dynastyOpen && save != null && person == owner;
+        dynastyOpen = false;
+        if (dynasty) { // SUCC-09: "Your line"
+            add(DynastyPage.of(save, "dynasty_back", () -> rebuildKeepingScroll(person))).left().top().grow();
+            return;
+        }
         if (family) { // SUCC-13: the family screen replaces the page until "Back"
             add(FamilyPage.of(save, person, () -> rebuildKeepingScroll(person))).left().top().grow();
             return;
@@ -169,6 +177,21 @@ public class PersonDetailsScreenTable extends VisTable {
         });
         familyCard.add(familyButton).left();
         add(familyCard).colspan(2).left().top().growX().padBottom(gap);
+        row();
+        // SUCC-09: "Your line", the men of this career in order
+        VisTable lineCard = Cards.card("dynasty_title");
+        lineCard.add(Cards.dim(LanguageModLoader.getValue("dynasty_open_hint"))).left().growX().row();
+        VisTextButton lineButton = new VisTextButton(LanguageModLoader.getValue("dynasty_open"));
+        lineButton.setName(DynastyPage.OPEN_NAME);
+        lineButton.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
+                dynastyOpen = true;
+                rebuildKeepingScroll(person);
+            }
+        });
+        lineCard.add(lineButton).left();
+        add(lineCard).colspan(2).left().top().growX().padBottom(gap);
         row();
         // CAREER-08: his background, the five audiences and his spells in posts
         add(SecretaryProfileCard.of(save, person, owner, data.club)).colspan(2).left().top().growX().padBottom(gap);

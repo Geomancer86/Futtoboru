@@ -373,6 +373,7 @@ public final class Succession {
         gone.setDismissals(rec.getDismissedBy().size());
         gone.setFame(old.getReputation());
         gone.setClub(club != null ? club.getId() : offer.getClub());
+        gone.setSuccessorKind(Inheritance.isKind(kind) ? kind : null); // SUCC-09: the dynasty page's family link
         game.getPredecessors().add(gone);
         game.setCareerRecord(new CareerRecord());
         withdrawApplications(game, old);
