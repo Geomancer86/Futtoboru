@@ -59,8 +59,6 @@ import com.rndmodgames.localization.LanguageModLoader;
  */
 public class MenuScreen implements Screen {
 
-    /** the ground behind the menu: Deepdale, Preston North End's (the first champions) */
-    static final String GROUND_ID = "deepdale";
 
     /** picks the archive line: one per launch of the game */
     private static final long LAUNCH = System.currentTimeMillis() / 1000L;
@@ -78,6 +76,8 @@ public class MenuScreen implements Screen {
     private int focused = -1;
 
     private final SaveSummary latest;
+    /** MENU-ERA: the picture and caption of the era of the Continue save (else the newest start season) */
+    private final MenuEra.Look look;
     private final ArchiveLine archive;
 
     /**
@@ -90,6 +90,7 @@ public class MenuScreen implements Screen {
         this.game = (Futtoboru) parent;
         this.stage = new UiStage(UiScale.newViewport());
         this.latest = SaveSlots.latest();
+        this.look = latest != null ? MenuEra.forSave(latest) : MenuEra.forNewestStart(newestStart());
         this.archive = archiveLine();
         this.skin = ShellSkin.acquire();
 
@@ -162,7 +163,7 @@ public class MenuScreen implements Screen {
     /** the ground picture tinted to dusk, the veil that keeps the left column readable and the vignette */
     private void addGround() {
         if (skin.pictureTint != null) {
-            Texture ground = game.getGroundArt().texture(GROUND_ID, false);
+            Texture ground = game.getGroundArt().texture(look.ground(), false);
             if (ground != null) {
                 Image picture = new Image(ground);
                 picture.setScaling(Scaling.fill);
@@ -189,7 +190,7 @@ public class MenuScreen implements Screen {
         column.add(skin.spaced(text("menu_wordmark"), skin.displayStyle, UiTheme.size("menu.wordmark.gap"))).row();
         column.add(skin.rule()).width(UiTheme.size("menu.column.w")).height(UiTheme.size("menu.rule.h"))
                 .padTop(UiTheme.space("xs")).row();
-        column.add(new WrapLabel(text("menu_subtitle"), skin.headingDimStyle)).padTop(UiTheme.space("sm"))
+        column.add(new WrapLabel(text(look.caption()), skin.headingDimStyle)).padTop(UiTheme.space("sm"))
                 .padBottom(UiTheme.space("xl")).row();
 
         float width = UiTheme.size("menu.column.w");
@@ -369,6 +370,17 @@ public class MenuScreen implements Screen {
     private void activate(int index) {
         if (index >= 0 && index < actions.size()) {
             actions.get(index).run();
+        }
+    }
+
+    /** the start date of the newest start season, null when the data cannot say yet */
+    private java.time.LocalDateTime newestStart() {
+        try {
+            java.util.List<com.rndmodgames.futtoboru.system.newgame.NewCareerBuilder.SeasonOption> all = new com.rndmodgames.futtoboru.system.newgame.NewCareerBuilder(
+                    game).seasons();
+            return all.isEmpty() ? null : all.get(all.size() - 1).startDate();
+        } catch (RuntimeException e) {
+            return null;
         }
     }
 

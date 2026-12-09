@@ -39,7 +39,7 @@ def test_committed_png_matches_descriptor(path):
 def test_descriptor_ids_are_ground_ids():
     known = {r["id"] for r in json.loads(GROUNDS_JSON.read_text(encoding="utf-8"))}
     for p in DESCRIPTORS:  # P2-14: the proposed venues (Oval, Bramall Lane, Clee Park) are ground records now
-        assert p.stem in known, f"{p.stem} is not a ground id"
+        assert p.stem in known or p.stem.startswith("menu-"), f"{p.stem} is not a ground id"  # MENU-ERA: menu pictures
 
 
 def test_different_grounds_differ():
