@@ -71,7 +71,7 @@ class FixArgRev07Tests extends BaseTest {
         Club boca = game.getCurrentClub();
         HomeDashboard.LeaguePosition place = HomeDashboard.leaguePosition(game, boca);
         assertNotNull(place);
-        assertEquals("Metropolitano", place.league(), "the Home card names the tournament being played");
+        assertTrue(place.league().startsWith("Metropolitano"), "the Home card names the tournament being played");
         List<LeagueTableData.Section> zones = LeagueTableData.sections(primera, boca, game.getGameDate().plusMonths(3));
         assertEquals(2, zones.size());
         assertEquals(LanguageModLoader.format("league_section_name", "A"), zones.get(0).name());

@@ -234,6 +234,41 @@ public final class LeagueSections {
         return view;
     }
 
+    /** FIX-ARGREV-07b: the club's own section as a league of its own, with the section's printed name. */
+    public record Zone(League view, String name) {
+    }
+
+    /**
+     * FIX-ARGREV-07b: the section of a division in sections that holds {@code club} on {@code now} (its table is the
+     * one place, target and result strip count in), or null for an unsectioned league or a club in none.
+     */
+    public static Zone zoneOf(League league, Club club, LocalDateTime now) {
+        if (league == null || club == null || club.getId() == null) {
+            return null;
+        }
+        // before the season's first day the edition has not started: the one nearest the day is the one coming
+        CompetitionEdition e = playing(league, now) != null ? playing(league, now) : editionFor(league, now);
+        if (e == null || e.getSections().size() < 2) {
+            return null;
+        }
+        for (CupSection s : e.getSections()) {
+            List<Club> clubs = clubsOf(league, s);
+            for (Club c : clubs) {
+                if (club.getId().equals(c.getId())) {
+                    return new Zone(part(league, clubs), nameOf(s));
+                }
+            }
+        }
+        return null;
+    }
+
+    /** A section's printed name, else "Zone A", "Zone B" by its number. */
+    public static String nameOf(CupSection s) {
+        return s.getName() != null ? s.getName()
+                : com.rndmodgames.localization.LanguageModLoader.format("league_section_name",
+                        String.valueOf((char) ('A' + Math.max(0, Math.min(25, s.getNumber() - 1)))));
+    }
+
     /** The section views of the season being played (empty: one table). */
     public static List<League> parts(League league, LocalDateTime now) {
         List<League> out = new ArrayList<>();

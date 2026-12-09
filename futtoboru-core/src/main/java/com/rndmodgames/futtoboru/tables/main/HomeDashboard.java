@@ -315,7 +315,9 @@ public final class HomeDashboard {
         if (league == null) {
             return null;
         }
-        List<Club> table = new LeagueStandingsManager().calculateStandings(league);
+        // FIX-ARGREV-07b: in a division in sections the place is the one in the club's own zone
+        com.rndmodgames.futtoboru.engine.season.LeagueSections.Zone zone = com.rndmodgames.futtoboru.engine.season.LeagueSections.zoneOf(league, club, game.getGameDate());
+        List<Club> table = new LeagueStandingsManager().calculateStandings(zone != null ? zone.view() : league);
         int position = 0;
         for (int i = 0; i < table.size(); i++) {
             if (Objects.equals(table.get(i).getId(), club.getId())) {
@@ -326,7 +328,9 @@ public final class HomeDashboard {
         if (position == 0) {
             return null;
         }
-        return new LeaguePosition(com.rndmodgames.futtoboru.engine.season.Leagues.shownName(game, league), position,
+        String shown = com.rndmodgames.futtoboru.engine.season.Leagues.shownName(game, league);
+        return new LeaguePosition(zone == null ? shown
+                : com.rndmodgames.localization.LanguageModLoader.format("league_in_zone", shown, zone.name()), position,
                 table.size(), // FIX-ARGREV-07: the split tournament being played (the Metropolitano)
                 club.getMatchesPlayed() != null ? club.getMatchesPlayed() : 0,
                 club.getPoints() != null ? club.getPoints() : 0);
@@ -342,7 +346,8 @@ public final class HomeDashboard {
         if (league == null) {
             return null;
         }
-        List<Club> table = new LeagueStandingsManager().calculateStandings(league);
+        com.rndmodgames.futtoboru.engine.season.LeagueSections.Zone zone = com.rndmodgames.futtoboru.engine.season.LeagueSections.zoneOf(league, club, game.getGameDate());
+        List<Club> table = new LeagueStandingsManager().calculateStandings(zone != null ? zone.view() : league);
         int index = -1;
         for (int i = 0; i < table.size(); i++) {
             if (Objects.equals(table.get(i).getId(), club.getId())) {
@@ -361,7 +366,9 @@ public final class HomeDashboard {
             rows.add(new TableRow(i + 1, c.getName(), c.getMatchesPlayed() != null ? c.getMatchesPlayed() : 0,
                     c.getPoints() != null ? c.getPoints() : 0, Objects.equals(c.getId(), club.getId())));
         }
-        return new LeagueSlice(com.rndmodgames.futtoboru.engine.season.Leagues.shownName(game, league), rows,
+        String shownSlice = com.rndmodgames.futtoboru.engine.season.Leagues.shownName(game, league);
+        return new LeagueSlice(zone == null ? shownSlice
+                : com.rndmodgames.localization.LanguageModLoader.format("league_in_zone", shownSlice, zone.name()), rows,
                 table.size());
     }
 
