@@ -79,7 +79,8 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | RB3-ARG03B | lower levels 2003-04 to 2005-06: Nacional B, B Metropolitana, Primera C and D + argall movements (same shapes as RB3-ARG00B / 97B2) | merged (research 3c475ca30) | ~4,300 rows: results (B Metro/C/D 2004-05 tables only), tables, playoffs, promedios, 79 movements; 64 printed-fault notes; 14 new -ar-unresolved |
 | RB3-ARG00BQ | audit RB3-ARG00B: classify its 105 table/re-sum differences (parser vs printed fault), fix parser misses in a corrections file | merged (research 5256166e0) | 105 rows: 2 parser (one San Martin SJ id slip, 1 correction row), 96 printed faults, 7 awards/deductions; results match pages game for game; RB3-ARG00B is clear to fold with it |
 | RB3-ARG09R | Primera 2009-10 to 2011-12 (Apertura/Clausura, Inicial 2012): tables, results, promedios, relegation playoffs (Promocion) (RSSSF raw HTML, same shapes as RB3-ARG06R) | running | `b3/R-RB3-ARG09R` |
-| RB3-ARG04W | B Metro, Primera C, Primera D 2004-05 round results from es Wikipedia (RSSSF prints tables only); cross-check against RB3-ARG03B's tables | running | `b3/R-RB3-ARG04W` |
+| RB3-ARG04W | B Metro, Primera C, Primera D 2004-05 round results from es Wikipedia (RSSSF prints tables only); cross-check against RB3-ARG03B's tables | merged (research f1a867b50) | source ceiling: no 2004-05 round results on es Wikipedia either; cross-check finds 4 unnoted deductions in RB3-ARG03B (apply at fold) |
+| RB3-ARG06B | lower levels 2006-07 to 2008-09: Nacional B, B Metropolitana, Primera C and D + argall movements (RSSSF arg2..arg5; same shapes as RB3-ARG03B) | running | `b3/R-RB3-ARG06B` |
 
 ## Ready to take (2026-12-05 evening, WS PM; either machine, claim above first; D69: no freeze)
 **1965 era (D72/D73), in dependency order; WS pulls 4 at a time, B3 may claim any card whose deps are merged:**
