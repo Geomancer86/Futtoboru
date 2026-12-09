@@ -27,14 +27,22 @@ import com.badlogic.gdx.utils.JsonValue;
  *                          many metres (as he sees them); before the first row's season he never does
  * @param carryUtility      TAC66-23: the worth of that carry against his pass and clear options when he is free
  * @param carryToM          TAC66-23: he carries up to this many metres past halfway; beyond it he plays as anyone
+ * @param markFrom          TAC66-24: season start years (ascending) from which a row of {@code markStrength} holds
+ * @param markStrength      TAC66-24: how wholly a marker (a MARK slot: stopper, the bolt's and the libero line's
+ *                          markers) plays man for man: above 0 he follows his man anywhere in his own half (no
+ *                          leash to his zone), sits at least this share of the way from his spot onto his man whatever
+ *                          his marking and tighter by it, helps a team-mate only near his man, never runs back to his
+ *                          place, and a marker the table left without a man takes the nearest free attacker; 0
+ *                          (before the first row) the TAC65-06 stopper
  */
 public record SweeperKnobs(double behindM, double ballPull, double goalSideM, double stopperRadiusGain,
         double stopperWeight, double blockDropM, double stopperGoalSideM, double stopperLeadShare, double claimS,
-        double claimLeadS, int[] carryFrom, double[] carryFreeM, double carryUtility, double carryToM) {
+        double claimLeadS, int[] carryFrom, double[] carryFreeM, double carryUtility, double carryToM, int[] markFrom,
+        double[] markStrength) {
 
     /** The engine's values when the file has no block (no claim, no carry: the TAC65-06 libero). */
     public static final SweeperKnobs DEFAULT = new SweeperKnobs(4, 0.8, 4, 2.0, 1.0, 6, 3.5, 0.6, 0, 0.5,
-            new int[0], new double[0], 0, 0);
+            new int[0], new double[0], 0, 0, new int[0], new double[0]);
 
     public SweeperKnobs {
         if (!(behindM >= 0 && behindM <= 30 && ballPull >= 0 && ballPull <= 1 && goalSideM >= 0 && goalSideM <= 20
@@ -42,7 +50,7 @@ public record SweeperKnobs(double behindM, double ballPull, double goalSideM, do
                 && blockDropM >= 0 && blockDropM <= 20 && stopperGoalSideM >= 0 && stopperGoalSideM <= 10
                 && stopperLeadShare >= 0 && stopperLeadShare <= 2 && claimS >= 0 && claimS <= 2 && claimLeadS >= 0
                 && claimLeadS <= 3 && carryUtility >= 0 && carryUtility <= 3 && carryToM >= -30 && carryToM <= 40
-                && carryFrom.length == carryFreeM.length)) {
+                && carryFrom.length == carryFreeM.length && markFrom.length == markStrength.length)) {
             throw new IllegalArgumentException("brains.json: markingSweeper knob out of range");
         }
         for (int k = 0; k < carryFrom.length; k++) {
@@ -50,6 +58,23 @@ public record SweeperKnobs(double behindM, double ballPull, double goalSideM, do
                 throw new IllegalArgumentException("brains.json: markingSweeper.sweeperCarry rows out of order or range");
             }
         }
+        for (int k = 0; k < markFrom.length; k++) {
+            if (!(markStrength[k] >= 0 && markStrength[k] <= 1) || k > 0 && markFrom[k] <= markFrom[k - 1]) {
+                throw new IllegalArgumentException("brains.json: markingSweeper.manMarking rows out of order or range");
+            }
+        }
+    }
+
+    /**
+     * TAC66-24: how wholly a marker plays man for man in the season starting {@code seasonStartYear} (0..1): the last
+     * row from on or before it; 0 (the TAC65-06 stopper) before the first row.
+     */
+    public double markStrength(int seasonStartYear) {
+        double m = 0;
+        for (int k = 0; k < markFrom.length && markFrom[k] <= seasonStartYear; k++) {
+            m = markStrength[k];
+        }
+        return m;
     }
 
     /**
@@ -78,6 +103,15 @@ public record SweeperKnobs(double behindM, double ballPull, double goalSideM, do
             from[k] = r.getInt("from");
             free[k] = r.getDouble("freeM");
         }
+        JsonValue marks = m.get("manMarking");
+        int nm = marks == null ? 0 : marks.size;
+        int[] markFrom = new int[nm];
+        double[] strength = new double[nm];
+        k = 0;
+        for (JsonValue r = marks == null ? null : marks.child; r != null; r = r.next, k++) {
+            markFrom[k] = r.getInt("from");
+            strength[k] = r.getDouble("strength");
+        }
         return new SweeperKnobs(m.getDouble("sweeperBehindM", DEFAULT.behindM),
                 m.getDouble("sweeperBallPull", DEFAULT.ballPull), m.getDouble("sweeperGoalSideM", DEFAULT.goalSideM),
                 m.getDouble("stopperRadiusGain", DEFAULT.stopperRadiusGain),
@@ -86,6 +120,6 @@ public record SweeperKnobs(double behindM, double ballPull, double goalSideM, do
                 m.getDouble("stopperLeadShare", DEFAULT.stopperLeadShare),
                 m.getDouble("sweeperClaimS", DEFAULT.claimS), m.getDouble("sweeperClaimLeadS", DEFAULT.claimLeadS),
                 from, free, m.getDouble("sweeperCarryUtility", DEFAULT.carryUtility),
-                m.getDouble("sweeperCarryToM", DEFAULT.carryToM));
+                m.getDouble("sweeperCarryToM", DEFAULT.carryToM), markFrom, strength);
     }
 }
