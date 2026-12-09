@@ -33,7 +33,7 @@ public class TacticBoardPanel extends VisTable {
     /** Actor names for the headless tests. */
     public static final String NAME = "tactic-panel", SQUAD = "tactic-squad-", STARS = "tactic-squad-stars-", SQUAD_LIST = "tactic-squad-list",
             STATUS = "tactic-board-status", UNDO = "tactic-undo", INSPECTOR_AREA = "tactic-inspector-area",
-            PHASES = "tactic-phases", PHASE = "tactic-phase-", PHASE_NONE = "tactic-phase-none",
+            OPP = "tactic-opp", OPP_WHY = "tactic-opp-why", PHASES = "tactic-phases", PHASE = "tactic-phase-", PHASE_NONE = "tactic-phase-none",
             STRIP_AREA = "tactic-strip-area", BEST = "tactic-best-", ORDER = "tactic-order-",
             INSPECT_PLACE = "tactic-inspect-place", INSPECT_ROLE = "tactic-inspect-role",
             INSPECT_DUTIES = "tactic-inspect-duties", INSPECT_COMMITTEE = "tactic-inspect-committee";
@@ -79,6 +79,11 @@ public class TacticBoardPanel extends VisTable {
 
         /** TB-04: the inspector's content for a place (null: no inspector) */
         default Inspect inspect(int slot) {
+            return null;
+        }
+
+        /** TB-09: the next opponent's expected eleven (null: no overlay offered) */
+        default TacticBoard.Opposition opposition() {
             return null;
         }
 
@@ -258,6 +263,7 @@ public class TacticBoardPanel extends VisTable {
             r.add(wrap(LanguageModLoader.getValue("tb_phase_none"), "text.muted", PHASE_NONE)).left().growX()
                     .minWidth(WrapLabel.narrowest());
             view = TacticBoard.View.SHAPE;
+            addOpposition(r);
             return r;
         }
         com.badlogic.gdx.scenes.scene2d.ui.ButtonGroup<VisTextButton> group =
@@ -282,7 +288,45 @@ public class TacticBoardPanel extends VisTable {
             });
             r.add(b);
         }
+        addOpposition(r);
         return r;
+    }
+
+    /**
+     * TB-09: the "Next opponent" toggle beside the phase buttons: the opponent's expected eleven as faint discs on the
+     * far half; when there is no match or no scout report the button is off and a muted line says why.
+     */
+    private void addOpposition(VisTable r) {
+        TacticBoard.Opposition o = controller.opposition();
+        if (o == null) {
+            return;
+        }
+        VisTextButton b = new VisTextButton(LanguageModLoader.getValue("tb_opp_toggle"), UiTheme.style("button.toggle"));
+        b.setName(OPP);
+        b.setDisabled(!o.available());
+        b.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                showOpposition(b.isChecked() ? o : null);
+            }
+        });
+        r.add(b);
+        if (!o.available()) {
+            r.add(wrap(o.why() == null ? LanguageModLoader.getValue("tb_opp_no_match") : o.why(), "text.muted",
+                    OPP_WHY)).left().growX().minWidth(WrapLabel.narrowest());
+        }
+    }
+
+    private boolean oppOn;
+
+    private VisTextButton oppButton() {
+        return findActor(OPP);
+    }
+
+    /** TB-09: shows or hides the opponent's eleven on the board (null hides); read only, public for the tests */
+    public void showOpposition(TacticBoard.Opposition o) {
+        oppOn = o != null;
+        board.setOpposition(o);
     }
 
     /** TB-07: the board shows the shape or a phase; the moves work in the shape view only. Public for the tests. */
@@ -735,6 +779,9 @@ public class TacticBoardPanel extends VisTable {
         zone = old.zone;
         cursor = old.cursor;
         bestCursor = old.bestCursor;
+        if (old.oppOn && oppButton() != null && !oppButton().isDisabled()) {
+            oppButton().setChecked(true); // fires the toggle: the overlay stays on across a rebuild
+        }
         statusText = old.statusText;
         status.setText(statusText);
         clampCursor();
