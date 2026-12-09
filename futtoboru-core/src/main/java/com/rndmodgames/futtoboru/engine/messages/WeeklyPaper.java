@@ -236,9 +236,16 @@ public final class WeeklyPaper {
             if (!away.isEmpty()) {
                 scorers = scorers.isEmpty() ? away : scorers + "; " + away;
             }
-            String line = t("paper_intl_line", com.rndmodgames.futtoboru.engine.internationals.CallUps.countryName(e.home()),
-                    e.homeGoals(), com.rndmodgames.futtoboru.engine.internationals.CallUps.countryName(e.away()),
-                    e.awayGoals());
+            String homeName = com.rndmodgames.futtoboru.engine.internationals.CallUps.countryName(e.home());
+            String awayName = com.rndmodgames.futtoboru.engine.internationals.CallUps.countryName(e.away());
+            String line;
+            if (com.rndmodgames.futtoboru.engine.internationals.AiWindows.KIND_TOUR.equals(e.competition())) {
+                line = t("paper_intl_tour_line", awayName, homeName, e.homeGoals(), e.awayGoals()); // NAT-12
+            } else if (com.rndmodgames.futtoboru.engine.internationals.AiWindows.KIND_FRIENDLY.equals(e.competition())) {
+                line = t("paper_intl_friendly_line", homeName, e.homeGoals(), awayName, e.awayGoals());
+            } else {
+                line = t("paper_intl_line", homeName, e.homeGoals(), awayName, e.awayGoals());
+            }
             out.append(scorers.isEmpty() ? line : line + " " + t("paper_intl_scorers", scorers)).append('\n');
         }
     }
