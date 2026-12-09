@@ -1,0 +1,6 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2010-05-11,club-tristan-suarez,estudiantes-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-2010.html,,reducido,semifinals,
+2010-05-11,club-atletico-sarmiento-junin,club-atletico-colegiales-argentina,2,1,,SRC:https://www.rsssf.org/tablesa/arg3-2010.html,,reducido,semifinals,
+2010-05-15,club-atletico-sarmiento-junin,club-tristan-suarez,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-2010.html,,reducido,final,
+2010-05-18,talleres-remedios-de-escalada,club-almagro,0,3,,SRC:https://www.rsssf.org/tablesa/arg3-2010.html,,promotion-relegation-playoff-3rd-4th-level-metropolitano,leg1,
+2010-05-22,club-almagro,talleres-remedios-de-escalada,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-2010.html,,promotion-relegation-playoff-3rd-4th-level-metropolitano,leg2,

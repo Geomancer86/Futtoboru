@@ -1,0 +1,13 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2012-05-29,club-atletico-colegiales-argentina,club-atletico-acassuso,2,3,,SRC:https://www.rsssf.org/tablesa/arg2012.html,,torneo-reducido,quarterfinals,
+2012-05-29,nueva-chicago,club-atletico-los-andes,3,0,,SRC:https://www.rsssf.org/tablesa/arg2012.html,,torneo-reducido,quarterfinals,
+2012-05-30,estudiantes-buenos-aires,comunicaciones-buenos-aires-1965,1,0,,SRC:https://www.rsssf.org/tablesa/arg2012.html,Platense,torneo-reducido,quarterfinals,
+2012-05-30,brown-de-adrogue-1965,platense,1,3,,SRC:https://www.rsssf.org/tablesa/arg2012.html,,torneo-reducido,quarterfinals,
+2012-06-03,club-atletico-acassuso,estudiantes-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg2012.html,,torneo-reducido,semifinals-leg1,
+2012-06-03,platense,nueva-chicago,0,0,,SRC:https://www.rsssf.org/tablesa/arg2012.html,,torneo-reducido,semifinals-leg1,
+2012-06-10,estudiantes-buenos-aires,club-atletico-acassuso,1,2,,SRC:https://www.rsssf.org/tablesa/arg2012.html,Platense,torneo-reducido,semifinals-leg2,
+2012-06-11,nueva-chicago,platense,3,0,,SRC:https://www.rsssf.org/tablesa/arg2012.html,,torneo-reducido,semifinals-leg2,
+2012-06-17,club-atletico-acassuso,nueva-chicago,2,2,,SRC:https://www.rsssf.org/tablesa/arg2012.html,,torneo-reducido,final-leg1,
+2012-06-22,nueva-chicago,club-atletico-acassuso,1,0,,SRC:https://www.rsssf.org/tablesa/arg2012.html,,torneo-reducido,final-leg2,
+2012-06-26,central-cordoba-rosario,sportivo-italiano-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg2012.html,,relegation-playoff,leg1,
+2012-06-30,sportivo-italiano-ar-unresolved,central-cordoba-rosario,0,2,,SRC:https://www.rsssf.org/tablesa/arg2012.html,,relegation-playoff,leg2,

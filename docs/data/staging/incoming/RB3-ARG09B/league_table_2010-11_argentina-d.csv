@@ -1,0 +1,19 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2010-11,1,sportivo-dock-sud,34,21,9,4,58,23,72,Promoted,SRC:https://www.rsssf.org/tablesa/arg2011.html
+2010-11,2,atlas-ar-unresolved,34,20,6,8,53,22,66,Reducido; printed table differs from the printed results; re-sum (P W D L GF GA Pts): 34 20 6 8 53 23 66; kept as printed,SRC:https://www.rsssf.org/tablesa/arg2011.html
+2010-11,3,san-martin-de-burzaco-ar-unresolved,34,17,7,10,53,39,58,Reducido; printed table differs from the printed results; re-sum (P W D L GF GA Pts): 34 17 7 10 54 39 58; kept as printed,SRC:https://www.rsssf.org/tablesa/arg2011.html
+2010-11,4,deportivo-riestra,34,16,9,9,39,33,57,Reducido; printed table differs from the printed results; re-sum (P W D L GF GA Pts): 34 16 9 9 38 33 57; kept as printed,SRC:https://www.rsssf.org/tablesa/arg2011.html
+2010-11,5,centro-espanol-ar-unresolved,34,15,10,9,41,38,55,Reducido; printed table differs from the printed results; re-sum (P W D L GF GA Pts): 34 15 10 9 41 37 55; kept as printed,SRC:https://www.rsssf.org/tablesa/arg2011.html
+2010-11,6,argentino-de-quilmes,34,16,6,12,50,43,54,Reducido,SRC:https://www.rsssf.org/tablesa/arg2011.html
+2010-11,7,ituzaingo-1965,34,14,9,11,48,38,51,Reducido,SRC:https://www.rsssf.org/tablesa/arg2011.html
+2010-11,8,claypole-ar-unresolved,34,14,8,12,46,41,50,Reducido,SRC:https://www.rsssf.org/tablesa/arg2011.html
+2010-11,9,juventud-unida-san-miguel-1965,34,13,11,10,33,29,50,Reducido,SRC:https://www.rsssf.org/tablesa/arg2011.html
+2010-11,10,lugano-ar-unresolved,34,13,9,12,35,40,48,printed table differs from the printed results; re-sum (P W D L GF GA Pts): 34 13 9 12 35 41 48; kept as printed,SRC:https://www.rsssf.org/tablesa/arg2011.html
+2010-11,11,argentino-de-rosario-ar-unresolved,34,13,7,14,48,35,46,,SRC:https://www.rsssf.org/tablesa/arg2011.html
+2010-11,12,canuelas-ar-unresolved,34,8,16,10,21,31,40,,SRC:https://www.rsssf.org/tablesa/arg2011.html
+2010-11,13,central-ballester-ar-unresolved,34,10,9,15,32,43,39,printed table differs from the printed results; re-sum (P W D L GF GA Pts): 34 10 9 15 33 43 39; kept as printed,SRC:https://www.rsssf.org/tablesa/arg2011.html
+2010-11,14,deportivo-paraguayo-1965,34,11,5,18,34,43,38,,SRC:https://www.rsssf.org/tablesa/arg2011.html
+2010-11,15,barracas-bolivar-ar-unresolved,34,7,12,15,26,31,33,,SRC:https://www.rsssf.org/tablesa/arg2011.html
+2010-11,16,victoriano-arenas-1965,34,9,6,19,28,51,33,,SRC:https://www.rsssf.org/tablesa/arg2011.html
+2010-11,17,yupanqui-ar-unresolved,34,6,9,21,27,59,27,printed table differs from the printed results; re-sum (P W D L GF GA Pts): 34 6 9 19 27 59 27; kept as printed,SRC:https://www.rsssf.org/tablesa/arg2011.html
+2010-11,18,puerto-nuevo-ar-unresolved,34,4,10,20,23,56,22,,SRC:https://www.rsssf.org/tablesa/arg2011.html

@@ -1,0 +1,9 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2012-06-28,instituto-atletico-central-cordoba,san-lorenzo-de-almagro,0,2,,SRC:https://www.rsssf.org/tablesa/arg2012.html,,promotion-relegation-playoffs-1st-2nd-level,leg1,
+2012-06-28,rosario-central,club-atletico-san-martin-san-juan,0,0,,SRC:https://www.rsssf.org/tablesa/arg2012.html,,promotion-relegation-playoffs-1st-2nd-level,leg1,
+2012-07-01,san-lorenzo-de-almagro,instituto-atletico-central-cordoba,1,1,,SRC:https://www.rsssf.org/tablesa/arg2012.html,,promotion-relegation-playoffs-1st-2nd-level,leg2,
+2012-07-01,club-atletico-san-martin-san-juan,rosario-central,0,0,,SRC:https://www.rsssf.org/tablesa/arg2012.html,,promotion-relegation-playoffs-1st-2nd-level,leg2,
+2012-06-27,nueva-chicago,chacarita-juniors,1,0,,SRC:https://www.rsssf.org/tablesa/arg2012.html,,promotion-relegation-playoffs-2nd-3rd-level,leg1,
+2012-06-27,amd-personal-de-crucero-del-norte,guillermo-brown-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg2012.html,,promotion-relegation-playoffs-2nd-3rd-level,leg1,
+2012-06-30,chacarita-juniors,nueva-chicago,1,1,,SRC:https://www.rsssf.org/tablesa/arg2012.html,,promotion-relegation-playoffs-2nd-3rd-level,leg2,
+2012-06-30,guillermo-brown-ar-unresolved,amd-personal-de-crucero-del-norte,0,1,,SRC:https://www.rsssf.org/tablesa/arg2012.html,,promotion-relegation-playoffs-2nd-3rd-level,leg2,
