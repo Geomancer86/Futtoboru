@@ -116,8 +116,9 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | RB3-ARG86SQ | Primera squads 1986-87 from the AFA Cronicas line-ups under the WS identity rule, ids <name>-<club>-1986-87 | merged (research 3e6818226) | 23 clubs (20 + 3 Liguilla), 599 new sourced men, 1 merge; validator 1 = deportivo-armenio-ar-unresolved (fold-order) |
 | RB3-ARG87SQ | Primera squads 1987-88 from the AFA Cronicas line-ups under the WS identity rule, ids <name>-<club>-1987-88 | running | `b3/R-RB3-ARG87SQ` |
 | RB3-ARG88SQ | Primera squads 1988-89 from the AFA Cronicas line-ups under the WS identity rule, ids <name>-<club>-1988-89 | running | `b3/R-RB3-ARG88SQ` |
-| RB3-ARG89SQ | Primera squads 1989-90 from the AFA Cronicas line-ups under the WS identity rule, ids <name>-<club>-1989-90 | running | `b3/R-RB3-ARG89SQ` |
+| RB3-ARG89SQ | Primera squads 1989-90 from the AFA Cronicas line-ups under the WS identity rule, ids <name>-<club>-1989-90 | null (no source) | historical-lineups.com has no 1989-90 volume (404 on every name/folder tried; 1988-89.pdf ends at the 1989 Liguilla); needs another printed line-up source |
 | RB3-ARG90SQ | Primera squads 1990-91 from the AFA Cronicas line-ups under the WS identity rule, ids <name>-<club>-1990-91 | running | `b3/R-RB3-ARG90SQ` |
+| RB3-ARG67BIRTH | births for the RB3-ARG67SQR 1967-68 men: only from non-Wikidata pages (es/en Wikipedia player articles, club histories) that print a FULL date AND tie the man to that club and season; output proposed/births file keyed by person id with quote + source | running | `b3/R-RB3-ARG67BIRTH` |
 
 ## WS bug queue: Argentine career review (ARG-REV, 2026-12-10; D31 bugs first; cards in futtoboru-private/review-arg)
 | Card | What | Size |
