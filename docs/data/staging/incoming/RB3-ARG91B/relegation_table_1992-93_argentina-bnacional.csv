@@ -1,0 +1,23 @@
+season,pos,club_id,pts_1990-91,pts_1991-92,pts_1992-93,pts_total,matches_played,average,status,source,average_computed
+1992-93,1,club-de-gimnasia-y-tiro,,,51,51,42,1.214,,SRC:https://www.rsssf.org/tablesa/arg2-93.html,1.2143
+1992-93,2,quilmes-cricket-club,54,,45,99,84,"printed average 1,176, 99/84 = 1.1786",,SRC:https://www.rsssf.org/tablesa/arg2-93.html,1.1786
+1992-93,3,colon-santa-fe,36,52,56,144,126,1.143,,SRC:https://www.rsssf.org/tablesa/arg2-93.html,1.1429
+1992-93,4,club-almirante-brown,46,52,45,143,126,1.135,,SRC:https://www.rsssf.org/tablesa/arg2-93.html,1.1349
+1992-93,5,banfield-athletic-club,47,40,56,143,126,1.135,,SRC:https://www.rsssf.org/tablesa/arg2-93.html,1.1349
+1992-93,6,club-atletico-tucuman,52,46,42,140,126,1.111,,SRC:https://www.rsssf.org/tablesa/arg2-93.html,1.1111
+1992-93,7,nueva-chicago,,49,44,93,84,1.107,,SRC:https://www.rsssf.org/tablesa/arg2-93.html,1.1071
+1992-93,8,arsenal-de-sarandi,,,45,45,42,1.071,,SRC:https://www.rsssf.org/tablesa/arg2-93.html,1.0714
+1992-93,9,instituto-atletico-central-cordoba,44,47,41,132,126,1.048,,SRC:https://www.rsssf.org/tablesa/arg2-93.html,1.0476
+1992-93,10,central-cordoba-rosario,,42,46,88,84,1.048,,SRC:https://www.rsssf.org/tablesa/arg2-93.html,1.0476
+1992-93,11,chaco-for-ever,,46,41,87,84,1.036,,SRC:https://www.rsssf.org/tablesa/arg2-93.html,1.0357
+1992-93,12,club-atletico-union-santa-fe,,,43,43,42,1.024,,SRC:https://www.rsssf.org/tablesa/arg2-93.html,1.0238
+1992-93,13,douglas-haig-ar-unresolved,44,50,34,128,126,1.016,,SRC:https://www.rsssf.org/tablesa/arg2-93.html,1.0159
+1992-93,14,talleres-remedios-de-escalada,41,44,41,126,126,1.000,,SRC:https://www.rsssf.org/tablesa/arg2-93.html,1.0000
+1992-93,15,club-atletico-de-rafaela,42,35,43,120,126,0.952,,SRC:https://www.rsssf.org/tablesa/arg2-93.html,0.9524
+1992-93,16,deportivo-italiano-buenos-aires,34,38,48,120,126,0.952,,SRC:https://www.rsssf.org/tablesa/arg2-93.html,0.9524
+1992-93,17,club-deportivo-moron,43,41,35,119,126,0.944,,SRC:https://www.rsssf.org/tablesa/arg2-93.html,0.9444
+1992-93,18,deportivo-laferrere-ar-unresolved,39,39,40,118,126,0.937,,SRC:https://www.rsssf.org/tablesa/arg2-93.html,0.9365
+1992-93,19,ituzaingo-1965,,,38,38,42,0.905,,SRC:https://www.rsssf.org/tablesa/arg2-93.html,0.9048
+1992-93,20,racing-cordoba-1965,40,43,28,111,126,0.881,Relegated,SRC:https://www.rsssf.org/tablesa/arg2-93.html,0.8810
+1992-93,21,defensa-y-justicia,38,38,33,109,126,0.865,Relegated,SRC:https://www.rsssf.org/tablesa/arg2-93.html,0.8651
+1992-93,22,villa-dalmine,39,29,29,97,126,0.770,Relegated,SRC:https://www.rsssf.org/tablesa/arg2-93.html,0.7698

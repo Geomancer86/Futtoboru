@@ -1,0 +1,15 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+1994-05-28,club-atletico-tigre,chacarita-juniors,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-94.html,River Plate,championship-playoff,leg1,the page prints [May 28] above both legs
+1994-05-28,chacarita-juniors,club-atletico-tigre,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-94.html,River Plate,championship-playoff,leg2,the page prints [May 28] above both legs
+1994-05-21,club-atletico-defensores-de-belgrano,club-atletico-atlanta,3,3,,SRC:https://www.rsssf.org/tablesa/arg3-94.html,,second-promotion-playoff,qf-leg1,
+1994-05-21,club-atletico-los-andes,defensa-y-justicia,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-94.html,,second-promotion-playoff,qf-leg1,
+1994-05-22,club-el-porvenir,deportivo-armenio-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-94.html,,second-promotion-playoff,qf-leg1,
+1994-05-28,defensa-y-justicia,club-atletico-los-andes,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-94.html,,second-promotion-playoff,qf-leg2,
+1994-05-28,deportivo-armenio-ar-unresolved,club-el-porvenir,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-94.html,,second-promotion-playoff,qf-leg2,penalties 4-2 (home-away order as printed)
+1994-05-29,club-atletico-atlanta,club-atletico-defensores-de-belgrano,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-94.html,,second-promotion-playoff,qf-leg2,after extra time
+1994-06-05,deportivo-armenio-ar-unresolved,club-atletico-atlanta,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-94.html,,second-promotion-playoff,sf-leg1,
+1994-06-12,club-atletico-los-andes,club-atletico-tigre,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-94.html,,second-promotion-playoff,sf-leg1,
+1994-06-11,club-atletico-atlanta,deportivo-armenio-ar-unresolved,0,2,,SRC:https://www.rsssf.org/tablesa/arg3-94.html,,second-promotion-playoff,sf-leg2,
+1994-06-18,club-atletico-tigre,club-atletico-los-andes,2,2,,SRC:https://www.rsssf.org/tablesa/arg3-94.html,,second-promotion-playoff,sf-leg2,after extra time; penalties 3-4 (home-away order as printed)
+1994-06-26,club-atletico-los-andes,deportivo-armenio-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-94.html,,second-promotion-playoff,final-leg1,
+1994-07-03,deportivo-armenio-ar-unresolved,club-atletico-los-andes,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-94.html,,second-promotion-playoff,final-leg2,

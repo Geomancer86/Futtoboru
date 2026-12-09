@@ -1,0 +1,18 @@
+season,pos,club_id,pts_1989-90,pts_1990-91,pts_1991-92,pts_total,matches_played,average,status,source,average_computed
+1991-92,1,club-atletico-sarmiento-junin,,,40,40,32,1.250,,SRC:https://www.rsssf.org/tablesa/arg3-92.html,1.2500
+1991-92,2,club-atletico-tigre,,,37,37,32,1.156,,SRC:https://www.rsssf.org/tablesa/arg3-92.html,1.1562
+1991-92,3,club-atletico-los-andes,,29,42,71,62,1.145,,SRC:https://www.rsssf.org/tablesa/arg3-92.html,1.1452
+1991-92,4,club-almagro,26,39,39,104,94,1.106,,SRC:https://www.rsssf.org/tablesa/arg3-92.html,1.1064
+1991-92,5,arsenal-de-sarandi,29,37,38,104,94,1.106,,SRC:https://www.rsssf.org/tablesa/arg3-92.html,1.1064
+1991-92,6,all-boys,39,22,36,97,94,1.032,,SRC:https://www.rsssf.org/tablesa/arg3-92.html,1.0319
+1991-92,7,ituzaingo-1965,30,25,42,97,94,1.032,,SRC:https://www.rsssf.org/tablesa/arg3-92.html,1.0319
+1991-92,8,club-el-porvenir,36,28,30,94,94,1.000,,SRC:https://www.rsssf.org/tablesa/arg3-92.html,1.0000
+1991-92,9,defensores-de-cambaceres-1965,,,31,31,32,0.969,,SRC:https://www.rsssf.org/tablesa/arg3-92.html,0.9688
+1991-92,10,club-atletico-atlanta,40,,22,62,64,0.969,,SRC:https://www.rsssf.org/tablesa/arg3-92.html,0.9688
+1991-92,11,estudiantes-buenos-aires,32,33,26,91,94,0.968,,SRC:https://www.rsssf.org/tablesa/arg3-92.html,0.9681
+1991-92,12,argentino-de-rosario-ar-unresolved,,29,30,59,62,0.952,,SRC:https://www.rsssf.org/tablesa/arg3-92.html,0.9516
+1991-92,13,chacarita-juniors,27,27,30,84,94,0.894,,SRC:https://www.rsssf.org/tablesa/arg3-92.html,0.8936
+1991-92,14,deportivo-merlo-ar-unresolved,36,25,19,80,94,0.851,,SRC:https://www.rsssf.org/tablesa/arg3-92.html,0.8511
+1991-92,15,club-atletico-san-miguel,23,30,27,80,94,0.851,,SRC:https://www.rsssf.org/tablesa/arg3-92.html,0.8511
+1991-92,16,deportivo-armenio-ar-unresolved,,21,31,52,62,0.839,,SRC:https://www.rsssf.org/tablesa/arg3-92.html,0.8387
+1991-92,17,lujan-1965,,,24,24,32,0.750,Relegation Tournament,SRC:https://www.rsssf.org/tablesa/arg3-92.html,0.7500
