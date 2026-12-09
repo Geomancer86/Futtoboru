@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "note": "MENU-ERA: the main menu's picture (an art/grounds id) and caption (a language key) per era; a look holds from its date until the next look. Read by screens/MenuEra.",
+  "looks": [
+    { "from": "1888-01-01", "ground": "deepdale", "caption": "menu_subtitle" },
+    { "from": "1965-01-01", "ground": "menu-1965", "caption": "menu_subtitle_modern" }
+  ]
+}

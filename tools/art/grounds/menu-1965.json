@@ -1,0 +1,60 @@
+{
+  "id": "menu-1965",
+  "name": "Menu picture, 1965",
+  "season": "autumn",
+  "weather": "clear",
+  "crowd": 80,
+  "view": "MENU-ERA: the main-menu picture of a 1965 career: a covered main stand, terraced ends, houses beyond, painted boxes on the pitch. Not a real ground.",
+  "hills": {
+    "height": 6
+  },
+  "skyline": [
+    {
+      "type": "chimney",
+      "x": 0.1,
+      "height": 36
+    },
+    {
+      "type": "houses",
+      "x": 0.5,
+      "width": 90,
+      "height": 14
+    },
+    {
+      "type": "spire",
+      "x": 0.88,
+      "height": 40
+    }
+  ],
+  "farSide": [
+    {
+      "type": "grandstand",
+      "from": 0.2,
+      "to": 0.8,
+      "covered": true,
+      "height": 22
+    },
+    {
+      "type": "crowd",
+      "from": -0.1,
+      "to": 0.18
+    },
+    {
+      "type": "crowd",
+      "from": 0.82,
+      "to": 1.12
+    }
+  ],
+  "nearSide": {
+    "type": "rope",
+    "crowd": 80
+  },
+  "pitch": {
+    "condition": "good",
+    "boxes": true
+  },
+  "kits": {
+    "home": ["red", "white"],
+    "away": ["white", "navy"]
+  }
+}
