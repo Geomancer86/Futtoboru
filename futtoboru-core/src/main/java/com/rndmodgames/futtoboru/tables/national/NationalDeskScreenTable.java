@@ -37,6 +37,9 @@ public class NationalDeskScreenTable extends VisTable {
     public static final String RESULTS_NAME = "nat-desk-results";
     public static final String NONE_NAME = "nat-desk-none";
     public static final String POOL_BUTTON_NAME = "nat-desk-pool";
+    public static final String HISTORY_NAME = "nat-desk-history";
+    /** NAT-23: the name of a side's history link is this plus the country id */
+    public static final String HISTORY_LINK_PREFIX = "nat-desk-history-";
 
     /** the words of the standing bands 1..5 (D46: a word with its stars) */
     private static final String[] CONFIDENCE_KEYS = { "nat_conf_1", "nat_conf_2", "nat_conf_3", "nat_conf_4",
@@ -142,6 +145,32 @@ public class NationalDeskScreenTable extends VisTable {
                     competition(e.competition())), "text.primary");
         }
         content.add(results).padLeft(pad).padTop(UiTheme.space("md")).left().row();
+
+        // NAT-23: the history page of the side and of each side it meets or met
+        VisTable history = card(HISTORY_NAME, LanguageModLoader.getValue("nat23_histories"));
+        java.util.Set<String> sides = new java.util.LinkedHashSet<>();
+        sides.add(desk.country());
+        for (CallUps.Fixture f : desk.fixtures()) {
+            sides.add(f.home());
+            sides.add(f.away());
+        }
+        for (NationalRecord.Entry e : desk.results()) {
+            sides.add(e.home());
+            sides.add(e.away());
+        }
+        for (String s : sides) {
+            com.kotcrab.vis.ui.widget.LinkLabel link = new com.kotcrab.vis.ui.widget.LinkLabel(
+                    LanguageModLoader.format("nat23_link", CallUps.countryName(s)));
+            link.setName(HISTORY_LINK_PREFIX + s);
+            link.setListener(url -> {
+                if (menuManager != null) {
+                    menuManager.setSelectedNationalSide(s);
+                    menuManager.setActiveMainScreen(com.rndmodgames.futtoboru.menu.GameScreenId.NATIONAL_HISTORY);
+                }
+            });
+            history.add(link).left().padLeft(UiTheme.space("md")).row();
+        }
+        content.add(history).padLeft(pad).padTop(UiTheme.space("md")).left().row();
         content.add().height(UiTheme.space("lg")).row();
     }
 
