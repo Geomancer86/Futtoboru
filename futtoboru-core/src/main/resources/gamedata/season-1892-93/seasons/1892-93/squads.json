@@ -100,218 +100,218 @@
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
       "ned-doig-1866": {
-        "R": 0.935,
+        "R": 0.8258,
         "confidence": 0.9,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:ned-doig-1866:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (squad table, League/FA Cup Apps+Goals), https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad table, League apps), https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (League position 1st)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:ned-doig-1866:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (squad table, League/FA Cup Apps+Goals), https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad table, League apps), https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (League position 1st)",
         "evidence": {
           "leagueApps": 30,
           "leagueGoals": 0,
           "cupApps": 3,
           "honours": [
-            "{'kind': 'champion', 'year': 1892, 'competition': 'Football League', 'club': 'sunderland'}",
-            "{'kind': 'champion', 'year': 1893, 'competition': 'Football League', 'club': 'sunderland'}"
+            "champion",
+            "champion"
           ]
         }
       },
       "john-gillespie-1865": {
-        "R": 0.3098,
+        "R": 0.479,
         "confidence": 0.63,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:john-gillespie-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (squad table, League/FA Cup Apps+Goals), https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (League position 1st)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:john-gillespie-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (squad table, League/FA Cup Apps+Goals), https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (League position 1st)",
         "evidence": {
           "leagueApps": 6,
           "leagueGoals": 0,
           "cupApps": 1,
           "honours": [
-            "{'kind': 'champion', 'year': 1893, 'competition': 'Football League', 'club': 'sunderland'}"
+            "champion"
           ]
         }
       },
       "tom-porteous-1865": {
-        "R": 0.5946,
+        "R": 0.859,
         "confidence": 1.0,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:tom-porteous-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (squad table, League/FA Cup Apps+Goals), https://www.englandstats.com/matches.php?mid=42 (England line-up, cap numbers as listed), https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad table, League apps), https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (League position 1st)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:tom-porteous-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (squad table, League/FA Cup Apps+Goals), https://www.englandstats.com/matches.php?mid=42 (England line-up, cap numbers as listed), https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad table, League apps), https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (League position 1st)",
         "evidence": {
           "leagueApps": 30,
           "leagueGoals": 0,
           "cupApps": 3,
           "caps": 1,
           "honours": [
-            "{'kind': 'champion', 'year': 1892, 'competition': 'Football League', 'club': 'sunderland'}",
-            "{'kind': 'champion', 'year': 1893, 'competition': 'Football League', 'club': 'sunderland'}"
+            "champion",
+            "champion"
           ]
         }
       },
       "john-auld-1862": {
-        "R": 0.7431,
+        "R": 0.8315,
         "confidence": 0.9,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:john-auld-1862:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (squad table, League/FA Cup Apps+Goals), https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad table, League apps), https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (League position 1st)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:john-auld-1862:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (squad table, League/FA Cup Apps+Goals), https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad table, League apps), https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (League position 1st)",
         "evidence": {
           "leagueApps": 27,
           "leagueGoals": 0,
           "cupApps": 3,
           "honours": [
-            "{'kind': 'champion', 'year': 1892, 'competition': 'Football League', 'club': 'sunderland'}",
-            "{'kind': 'champion', 'year': 1893, 'competition': 'Football League', 'club': 'sunderland'}"
+            "champion",
+            "champion"
           ]
         }
       },
       "will-gibson-1865": {
-        "R": 0.906,
+        "R": 0.8258,
         "confidence": 0.9,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:will-gibson-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (squad table, League/FA Cup Apps+Goals), https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad table, League apps), https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (League position 1st)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:will-gibson-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (squad table, League/FA Cup Apps+Goals), https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad table, League apps), https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (League position 1st)",
         "evidence": {
           "leagueApps": 30,
           "leagueGoals": 3,
           "cupApps": 3,
           "honours": [
-            "{'kind': 'champion', 'year': 1892, 'competition': 'Football League', 'club': 'sunderland'}",
-            "{'kind': 'champion', 'year': 1893, 'competition': 'Football League', 'club': 'sunderland'}"
+            "champion",
+            "champion"
           ]
         }
       },
       "jimmy-hannah-1868": {
-        "R": 0.8479,
+        "R": 0.8258,
         "confidence": 0.9,
         "roles": [
           "prolific-scorer",
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jimmy-hannah-1868:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (squad table, League/FA Cup Apps+Goals), https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad table, League apps), https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (League position 1st)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:jimmy-hannah-1868:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (squad table, League/FA Cup Apps+Goals), https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad table, League apps), https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (League position 1st)",
         "evidence": {
           "leagueApps": 28,
           "leagueGoals": 18,
           "cupApps": 3,
           "honours": [
-            "{'kind': 'champion', 'year': 1892, 'competition': 'Football League', 'club': 'sunderland'}",
-            "{'kind': 'champion', 'year': 1893, 'competition': 'Football League', 'club': 'sunderland'}"
+            "champion",
+            "champion"
           ]
         }
       },
       "john-harvey-1865": {
-        "R": 0.2488,
+        "R": 0.6877,
         "confidence": 0.9,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:john-harvey-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (squad table, League/FA Cup Apps+Goals), https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (League position 1st)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:john-harvey-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (squad table, League/FA Cup Apps+Goals), https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (League position 1st)",
         "evidence": {
           "leagueApps": 22,
           "leagueGoals": 6,
           "cupApps": 0,
           "honours": [
-            "{'kind': 'champion', 'year': 1893, 'competition': 'Football League', 'club': 'sunderland'}"
+            "champion"
           ]
         }
       },
       "hughie-wilson-1869": {
-        "R": 0.4738,
+        "R": 0.8117,
         "confidence": 0.9,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:hughie-wilson-1869:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (squad table, League/FA Cup Apps+Goals), https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad table, League apps), https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (League position 1st)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:hughie-wilson-1869:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (squad table, League/FA Cup Apps+Goals), https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad table, League apps), https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (League position 1st)",
         "evidence": {
           "leagueApps": 29,
           "leagueGoals": 8,
           "cupApps": 3,
           "honours": [
-            "{'kind': 'champion', 'year': 1892, 'competition': 'Football League', 'club': 'sunderland'}",
-            "{'kind': 'champion', 'year': 1893, 'competition': 'Football League', 'club': 'sunderland'}"
+            "champion",
+            "champion"
           ]
         }
       },
       "jimmy-millar-1871": {
-        "R": 0.7588,
+        "R": 0.8713,
         "confidence": 0.9,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jimmy-millar-1871:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (squad table, League/FA Cup Apps+Goals), https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad table, League apps), https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (League position 1st)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:jimmy-millar-1871:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (squad table, League/FA Cup Apps+Goals), https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad table, League apps), https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (League position 1st)",
         "evidence": {
           "leagueApps": 21,
           "leagueGoals": 14,
           "cupApps": 2,
           "honours": [
-            "{'kind': 'champion', 'year': 1892, 'competition': 'Football League', 'club': 'sunderland'}",
-            "{'kind': 'champion', 'year': 1893, 'competition': 'Football League', 'club': 'sunderland'}"
+            "champion",
+            "champion"
           ]
         }
       },
       "john-campbell-1869": {
-        "R": 0.8788,
+        "R": 0.8961,
         "confidence": 0.9,
         "roles": [
           "prolific-scorer"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:john-campbell-1869:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (squad table, League/FA Cup Apps+Goals), https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad table, League apps), https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (League position 1st)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:john-campbell-1869:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (squad table, League/FA Cup Apps+Goals), https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad table, League apps), https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (League position 1st)",
         "evidence": {
           "leagueApps": 27,
           "leagueGoals": 29,
           "cupApps": 3,
           "honours": [
-            "{'kind': 'champion', 'year': 1892, 'competition': 'Football League', 'club': 'sunderland'}",
-            "{'kind': 'champion', 'year': 1893, 'competition': 'Football League', 'club': 'sunderland'}"
+            "champion",
+            "champion"
           ]
         }
       },
       "john-scott-1865": {
-        "R": 0.5338,
+        "R": 0.7197,
         "confidence": 0.9,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:john-scott-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (squad table, League/FA Cup Apps+Goals), https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad table, League apps), https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (League position 1st)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:john-scott-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (squad table, League/FA Cup Apps+Goals), https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad table, League apps), https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (League position 1st)",
         "evidence": {
           "leagueApps": 10,
           "leagueGoals": 5,
           "cupApps": 1,
           "honours": [
-            "{'kind': 'champion', 'year': 1892, 'competition': 'Football League', 'club': 'sunderland'}",
-            "{'kind': 'champion', 'year': 1893, 'competition': 'Football League', 'club': 'sunderland'}"
+            "champion",
+            "champion"
           ]
         }
       },
       "james-gillespie-1865": {
-        "R": 0.4288,
+        "R": 0.7609,
         "confidence": 0.9,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:james-gillespie-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (squad table, League/FA Cup Apps+Goals), https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (League position 1st)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:james-gillespie-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (squad table, League/FA Cup Apps+Goals), https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (League position 1st)",
         "evidence": {
           "leagueApps": 23,
           "leagueGoals": 11,
           "cupApps": 3,
           "honours": [
-            "{'kind': 'champion', 'year': 1893, 'competition': 'Football League', 'club': 'sunderland'}"
+            "champion"
           ]
         }
       },
       "david-hannah-1867": {
-        "R": 0.3388,
+        "R": 0.8179,
         "confidence": 0.9,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:david-hannah-1867:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (squad table, League/FA Cup Apps+Goals), https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad table, League apps), https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (League position 1st)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:david-hannah-1867:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (squad table, League/FA Cup Apps+Goals), https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad table, League apps), https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (League position 1st)",
         "evidence": {
           "leagueApps": 20,
           "leagueGoals": 6,
           "cupApps": 3,
           "honours": [
-            "{'kind': 'champion', 'year': 1892, 'competition': 'Football League', 'club': 'sunderland'}",
-            "{'kind': 'champion', 'year': 1893, 'competition': 'Football League', 'club': 'sunderland'}"
+            "champion",
+            "champion"
           ]
         }
       },
       "robert-smillie-1866": {
-        "R": 0.4512,
+        "R": 0.7242,
         "confidence": 0.9,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:robert-smillie-1866:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (squad table, League/FA Cup Apps+Goals), https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (League position 1st)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:robert-smillie-1866:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (squad table, League/FA Cup Apps+Goals), https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season (League position 1st)",
         "evidence": {
           "leagueApps": 22,
           "leagueGoals": 0,
           "cupApps": 2,
           "honours": [
-            "{'kind': 'champion', 'year': 1893, 'competition': 'Football League', 'club': 'sunderland'}"
+            "champion"
           ]
         }
       }
@@ -518,316 +518,328 @@
       }
     },
     "ratings": {
+      "richard-williams-1866": {
+        "R": 0.4152,
+        "confidence": 0.7,
+        "roles": [],
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:richard-williams-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals), https://en.wikipedia.org/wiki/1893_FA_Cup_final (Everton line-up), https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player), https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)",
+        "evidence": {
+          "leagueApps": 11,
+          "honours": [
+            "cup-finalist"
+          ]
+        }
+      },
       "bob-howarth-1865": {
-        "R": 0.8576,
+        "R": 0.8247,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:bob-howarth-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals), https://www.englandstats.com/matches.php?mid=43 (England line-up, cap numbers as listed), https://en.wikipedia.org/wiki/1893_FA_Cup_final (Everton line-up), https://en.wikipedia.org/wiki/1889_FA_Cup_final (Preston North End line-up), https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player), https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:bob-howarth-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals), https://www.englandstats.com/matches.php?mid=43 (England line-up, cap numbers as listed), https://en.wikipedia.org/wiki/1893_FA_Cup_final (Everton line-up), https://en.wikipedia.org/wiki/1889_FA_Cup_final (Preston North End line-up), https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player), https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)",
         "evidence": {
           "leagueApps": 26,
           "caps": 4,
           "honours": [
-            "{'kind': 'cup-finalist', 'year': 1893, 'competition': 'FA Cup', 'club': 'everton'}",
-            "{'kind': 'cup-winner', 'year': 1889, 'competition': 'FA Cup (Preston North End)', 'club': 'everton'}"
+            "cup-finalist",
+            "cup-winner"
           ]
         }
       },
       "james-collins-1865-2": {
-        "R": 0.4654,
+        "R": 0.3036,
         "confidence": 0.54,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:james-collins-1865-2:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals), https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player), https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:james-collins-1865-2:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals), https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player), https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)",
         "evidence": {
           "leagueApps": 9
         }
       },
       "dickie-boyle-1869": {
-        "R": 0.4485,
+        "R": 0.6231,
         "confidence": 0.7,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:dickie-boyle-1869:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals), https://en.wikipedia.org/wiki/1893_FA_Cup_final (Everton line-up), https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player), https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:dickie-boyle-1869:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals), https://en.wikipedia.org/wiki/1893_FA_Cup_final (Everton line-up), https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player), https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)",
         "evidence": {
           "leagueApps": 25,
           "honours": [
-            "{'kind': 'cup-finalist', 'year': 1893, 'competition': 'FA Cup', 'club': 'everton'}"
+            "cup-finalist"
           ]
         }
       },
       "johnny-holt-1865": {
-        "R": 0.6926,
+        "R": 0.8486,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:johnny-holt-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals), https://www.englandstats.com/matches.php?mid=49 (England line-up, cap numbers as listed), https://en.wikipedia.org/wiki/1893_FA_Cup_final (Everton line-up), https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps), https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player), https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:johnny-holt-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals), https://www.englandstats.com/matches.php?mid=49 (England line-up, cap numbers as listed), https://en.wikipedia.org/wiki/1893_FA_Cup_final (Everton line-up), https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps), https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player), https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)",
         "evidence": {
           "leagueApps": 26,
           "caps": 6,
           "honours": [
-            "{'kind': 'cup-finalist', 'year': 1893, 'competition': 'FA Cup', 'club': 'everton'}",
-            "{'kind': 'champion', 'year': 1891, 'competition': 'Football League', 'club': 'everton'}"
+            "cup-finalist",
+            "champion"
           ]
         }
       },
       "jimmy-jamieson-1865": {
-        "R": 0.3981,
+        "R": 0.4392,
         "confidence": 0.6,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jimmy-jamieson-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals), https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player), https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:jimmy-jamieson-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals), https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player), https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)",
         "evidence": {
           "leagueApps": 14
         }
       },
       "alex-latta-1867": {
-        "R": 0.8433,
+        "R": 0.7565,
         "confidence": 0.7,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:alex-latta-1867:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals), https://en.wikipedia.org/wiki/1893_FA_Cup_final (Everton line-up), https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps), https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player), https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:alex-latta-1867:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals), https://en.wikipedia.org/wiki/1893_FA_Cup_final (Everton line-up), https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps), https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player), https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)",
         "evidence": {
           "leagueApps": 28,
           "honours": [
-            "{'kind': 'cup-finalist', 'year': 1893, 'competition': 'FA Cup', 'club': 'everton'}",
-            "{'kind': 'champion', 'year': 1891, 'competition': 'Football League', 'club': 'everton'}"
+            "cup-finalist",
+            "champion"
           ]
         }
       },
       "alan-maxwell-1865": {
-        "R": 0.435,
+        "R": 0.6428,
         "confidence": 0.7,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:alan-maxwell-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals), https://en.wikipedia.org/wiki/1893_FA_Cup_final (Everton line-up), https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player), https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:alan-maxwell-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals), https://en.wikipedia.org/wiki/1893_FA_Cup_final (Everton line-up), https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player), https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)",
         "evidence": {
           "leagueApps": 23,
           "honours": [
-            "{'kind': 'cup-finalist', 'year': 1893, 'competition': 'FA Cup', 'club': 'everton'}"
+            "cup-finalist"
           ]
         }
       },
       "fred-geary-1868": {
-        "R": 0.6333,
+        "R": 0.865,
         "confidence": 1.0,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:fred-geary-1868:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals), https://www.englandstats.com/matches.php?mid=43 (England line-up, cap numbers as listed), https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps), https://en.wikipedia.org/wiki/Fred_Geary (career statistics table), https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player), https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:fred-geary-1868:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals), https://www.englandstats.com/matches.php?mid=43 (England line-up, cap numbers as listed), https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps), https://en.wikipedia.org/wiki/Fred_Geary (career statistics table), https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player), https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)",
         "evidence": {
           "leagueApps": 24,
           "leagueGoals": 19,
           "cupApps": 3,
           "caps": 2,
           "honours": [
-            "{'kind': 'champion', 'year': 1891, 'competition': 'Football League', 'club': 'everton'}"
+            "champion"
           ]
         }
       },
       "edgar-chadwick-1869": {
-        "R": 0.8178,
+        "R": 0.8389,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:edgar-chadwick-1869:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals), https://www.englandstats.com/matches.php?mid=49 (England line-up, cap numbers as listed), https://en.wikipedia.org/wiki/1893_FA_Cup_final (Everton line-up), https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps), https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player), https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:edgar-chadwick-1869:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals), https://www.englandstats.com/matches.php?mid=49 (England line-up, cap numbers as listed), https://en.wikipedia.org/wiki/1893_FA_Cup_final (Everton line-up), https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps), https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player), https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)",
         "evidence": {
           "leagueApps": 27,
           "caps": 4,
           "honours": [
-            "{'kind': 'cup-finalist', 'year': 1893, 'competition': 'FA Cup', 'club': 'everton'}",
-            "{'kind': 'champion', 'year': 1891, 'competition': 'Football League', 'club': 'everton'}"
+            "cup-finalist",
+            "champion"
           ]
         }
       },
       "alf-milward-1865": {
-        "R": 0.7378,
+        "R": 0.8156,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:alf-milward-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals), https://www.englandstats.com/matches.php?mid=43 (England line-up, cap numbers as listed), https://en.wikipedia.org/wiki/1893_FA_Cup_final (Everton line-up), https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps), https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player), https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:alf-milward-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals), https://www.englandstats.com/matches.php?mid=43 (England line-up, cap numbers as listed), https://en.wikipedia.org/wiki/1893_FA_Cup_final (Everton line-up), https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps), https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player), https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)",
         "evidence": {
           "leagueApps": 27,
           "caps": 2,
           "honours": [
-            "{'kind': 'cup-finalist', 'year': 1893, 'competition': 'FA Cup', 'club': 'everton'}",
-            "{'kind': 'champion', 'year': 1891, 'competition': 'Football League', 'club': 'everton'}"
+            "cup-finalist",
+            "champion"
           ]
         }
       },
       "david-jardine-1867": {
-        "R": 0.3033,
+        "R": 0.474,
         "confidence": 0.56,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:david-jardine-1867:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals), https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps), https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player), https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:david-jardine-1867:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals), https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps), https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player), https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)",
         "evidence": {
           "leagueApps": 8,
           "honours": [
-            "{'kind': 'champion', 'year': 1891, 'competition': 'Football League', 'club': 'everton'}"
+            "champion"
           ]
         }
       },
       "archibald-pinnell-1865": {
-        "R": 0.323,
+        "R": 0.2472,
         "confidence": 0.18,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:archibald-pinnell-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals), https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player), https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:archibald-pinnell-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals), https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player), https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)",
         "evidence": {
           "leagueApps": 3
         }
       },
       "william-thomas-1865": {
-        "R": 0.333,
+        "R": 0.2652,
         "confidence": 0.06,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:william-thomas-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals), https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player), https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:william-thomas-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals), https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player), https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)",
         "evidence": {
           "leagueApps": 1
         }
       },
       "joey-murray-1865": {
-        "R": 0.354,
+        "R": 0.2441,
         "confidence": 0.24,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:joey-murray-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals), https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player), https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:joey-murray-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals), https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player), https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)",
         "evidence": {
           "leagueApps": 4
         }
       },
       "alex-rennie-1865": {
-        "R": 0.354,
+        "R": 0.2441,
         "confidence": 0.24,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:alex-rennie-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals), https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player), https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:alex-rennie-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals), https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player), https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)",
         "evidence": {
           "leagueApps": 4
         }
       },
       "bob-kelso-1865": {
-        "R": 0.6232,
+        "R": 0.4003,
         "confidence": 0.6,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:bob-kelso-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals), https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player), https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:bob-kelso-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals), https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player), https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)",
         "evidence": {
           "leagueApps": 14
         }
       },
       "james-dewar-1865": {
-        "R": 0.4762,
+        "R": 0.298,
         "confidence": 0.06,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:james-dewar-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals), https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player), https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:james-dewar-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals), https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player), https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)",
         "evidence": {
           "leagueApps": 1
         }
       },
       "albert-chadwick-1866": {
-        "R": 0.4571,
+        "R": 0.2759,
         "confidence": 0.18,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:albert-chadwick-1866:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals), https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player), https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:albert-chadwick-1866:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals), https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player), https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)",
         "evidence": {
           "leagueApps": 3
         }
       },
       "robert-thompson-1865": {
-        "R": 0.4762,
+        "R": 0.298,
         "confidence": 0.06,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:robert-thompson-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals), https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player), https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:robert-thompson-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals), https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player), https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)",
         "evidence": {
           "leagueApps": 1
         }
       },
       "charlie-parry-1869": {
-        "R": 0.5116,
+        "R": 0.6553,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:charlie-parry-1869:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals), https://en.wikipedia.org/wiki/Charlie_Parry (international appearances table, each cap dated), https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps), https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player), https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:charlie-parry-1869:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals), https://en.wikipedia.org/wiki/Charlie_Parry (international appearances table, each cap dated), https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps), https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player), https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)",
         "evidence": {
           "leagueApps": 10,
           "caps": 3,
           "honours": [
-            "{'kind': 'champion', 'year': 1891, 'competition': 'Football League', 'club': 'everton'}"
+            "champion"
           ]
         }
       },
       "alec-stewart-1865": {
-        "R": 0.3808,
+        "R": 0.4702,
         "confidence": 0.7,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:alec-stewart-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals), https://en.wikipedia.org/wiki/1893_FA_Cup_final (Everton line-up), https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player), https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:alec-stewart-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals), https://en.wikipedia.org/wiki/1893_FA_Cup_final (Everton line-up), https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player), https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)",
         "evidence": {
           "leagueApps": 12,
           "honours": [
-            "{'kind': 'cup-finalist', 'year': 1893, 'competition': 'FA Cup', 'club': 'everton'}"
+            "cup-finalist"
           ]
         }
       },
       "jack-elliott-1865": {
-        "R": 0.2907,
+        "R": 0.52,
         "confidence": 0.28,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jack-elliott-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals), https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps), https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player), https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:jack-elliott-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals), https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps), https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player), https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)",
         "evidence": {
           "leagueApps": 4,
           "honours": [
-            "{'kind': 'champion', 'year': 1891, 'competition': 'Football League', 'club': 'everton'}"
+            "champion"
           ]
         }
       },
       "robert-jones-1868": {
-        "R": 0.3299,
+        "R": 0.3706,
         "confidence": 0.12,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:robert-jones-1868:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals), https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player), https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:robert-jones-1868:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals), https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player), https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)",
         "evidence": {
           "leagueApps": 2
         }
       },
       "hope-robertson-1868": {
-        "R": 0.2801,
+        "R": 0.5114,
         "confidence": 0.42,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:hope-robertson-1868:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals), https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps), https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player), https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:hope-robertson-1868:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals), https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps), https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player), https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)",
         "evidence": {
           "leagueApps": 6,
           "honours": [
-            "{'kind': 'champion', 'year': 1891, 'competition': 'Football League', 'club': 'everton'}"
+            "champion"
           ]
         }
       },
       "jack-bell-1868": {
-        "R": 0.4856,
+        "R": 0.4171,
         "confidence": 0.18,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jack-bell-1868:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals), https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player), https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:jack-bell-1868:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals), https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player), https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)",
         "evidence": {
           "leagueApps": 3
         }
       },
       "patrick-gordon-1865": {
-        "R": 0.575,
+        "R": 0.6248,
         "confidence": 0.7,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:patrick-gordon-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals), https://en.wikipedia.org/wiki/1893_FA_Cup_final (Everton line-up), https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps), https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player), https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:patrick-gordon-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals), https://en.wikipedia.org/wiki/1893_FA_Cup_final (Everton line-up), https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps), https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player), https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)",
         "evidence": {
           "leagueApps": 10,
           "honours": [
-            "{'kind': 'cup-finalist', 'year': 1893, 'competition': 'FA Cup', 'club': 'everton'}",
-            "{'kind': 'champion', 'year': 1891, 'competition': 'Football League', 'club': 'everton'}"
+            "cup-finalist",
+            "champion"
           ]
         }
       },
       "abe-hartley-1865": {
-        "R": 0.5222,
+        "R": 0.4598,
         "confidence": 0.06,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:abe-hartley-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals), https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player), https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:abe-hartley-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals), https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player), https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)",
         "evidence": {
           "leagueApps": 1
         }
       },
       "james-mcmillan-1869": {
-        "R": 0.5029,
+        "R": 0.4365,
         "confidence": 0.12,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:james-mcmillan-1869:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals), https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player), https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:james-mcmillan-1869:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals), https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player), https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)",
         "evidence": {
           "leagueApps": 2
         }
@@ -944,10 +956,10 @@
     },
     "ratings": {
       "bill-rowley-1863": {
-        "R": 0.875,
+        "R": 0.7054,
         "confidence": 0.9,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:bill-rowley-1863:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Stoke_F.C._season (squad statistics table), https://www.englandstats.com/matches.php?mid=45 (England line-up, cap numbers as listed)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:bill-rowley-1863:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Stoke_F.C._season (squad statistics table), https://www.englandstats.com/matches.php?mid=45 (England line-up, cap numbers as listed)",
         "evidence": {
           "leagueApps": 30,
           "leagueGoals": 0,
@@ -956,10 +968,10 @@
         }
       },
       "tommy-clare-1865": {
-        "R": 0.776,
+        "R": 0.7385,
         "confidence": 0.9,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:tommy-clare-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Stoke_F.C._season (squad statistics table), https://www.englandstats.com/matches.php?mid=48 (England line-up, cap numbers as listed)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:tommy-clare-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Stoke_F.C._season (squad statistics table), https://www.englandstats.com/matches.php?mid=48 (England line-up, cap numbers as listed)",
         "evidence": {
           "leagueApps": 30,
           "leagueGoals": 0,
@@ -968,10 +980,10 @@
         }
       },
       "lachie-thomson-1865": {
-        "R": 0.4306,
+        "R": 0.2857,
         "confidence": 0.56,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:lachie-thomson-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:lachie-thomson-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 7,
           "leagueGoals": 0,
@@ -979,10 +991,10 @@
         }
       },
       "alf-underwood-1869": {
-        "R": 0.6057,
+        "R": 0.7126,
         "confidence": 0.9,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:alf-underwood-1869:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Stoke_F.C._season (squad statistics table), https://www.englandstats.com/matches.php?mid=45 (England line-up, cap numbers as listed)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:alf-underwood-1869:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Stoke_F.C._season (squad statistics table), https://www.englandstats.com/matches.php?mid=45 (England line-up, cap numbers as listed)",
         "evidence": {
           "leagueApps": 26,
           "leagueGoals": 0,
@@ -991,12 +1003,12 @@
         }
       },
       "davy-brodie-1863": {
-        "R": 0.627,
+        "R": 0.616,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:davy-brodie-1863:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:davy-brodie-1863:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 30,
           "leagueGoals": 0,
@@ -1004,10 +1016,10 @@
         }
       },
       "davy-christie-1867": {
-        "R": 0.4592,
+        "R": 0.616,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:davy-christie-1867:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:davy-christie-1867:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 27,
           "leagueGoals": 0,
@@ -1015,12 +1027,12 @@
         }
       },
       "jack-proctor-1865": {
-        "R": 0.7431,
+        "R": 0.616,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jack-proctor-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:jack-proctor-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 30,
           "leagueGoals": 1,
@@ -1028,10 +1040,10 @@
         }
       },
       "charlie-baker-1865": {
-        "R": 0.3199,
+        "R": 0.3808,
         "confidence": 0.32,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:charlie-baker-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:charlie-baker-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 4,
           "leagueGoals": 0,
@@ -1039,12 +1051,12 @@
         }
       },
       "billy-dickson-1866": {
-        "R": 0.658,
+        "R": 0.6024,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:billy-dickson-1866:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:billy-dickson-1866:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 30,
           "leagueGoals": 11,
@@ -1052,10 +1064,10 @@
         }
       },
       "billy-dunn-1865": {
-        "R": 0.3773,
+        "R": 0.3705,
         "confidence": 0.4,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:billy-dunn-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:billy-dunn-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 5,
           "leagueGoals": 2,
@@ -1063,10 +1075,10 @@
         }
       },
       "alf-edge-1865": {
-        "R": 0.4428,
+        "R": 0.4767,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:alf-edge-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:alf-edge-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 1,
@@ -1074,10 +1086,10 @@
         }
       },
       "ted-evans-1865": {
-        "R": 0.5113,
+        "R": 0.62,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:ted-evans-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:ted-evans-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 25,
           "leagueGoals": 10,
@@ -1085,10 +1097,10 @@
         }
       },
       "danny-mclaren-1865": {
-        "R": 0.3908,
+        "R": 0.4757,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:danny-mclaren-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:danny-mclaren-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 0,
@@ -1096,10 +1108,10 @@
         }
       },
       "willie-naughton-1870": {
-        "R": 0.3113,
+        "R": 0.5573,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:willie-naughton-1870:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:willie-naughton-1870:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 24,
           "leagueGoals": 6,
@@ -1107,10 +1119,10 @@
         }
       },
       "jimmy-robertson-1865": {
-        "R": 0.6313,
+        "R": 0.6326,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jimmy-robertson-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:jimmy-robertson-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 26,
           "leagueGoals": 11,
@@ -1118,12 +1130,12 @@
         }
       },
       "joe-schofield-1865": {
-        "R": 0.6273,
+        "R": 0.7459,
         "confidence": 0.9,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:joe-schofield-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Stoke_F.C._season (squad statistics table), https://www.englandstats.com/matches.php?mid=48 (England line-up, cap numbers as listed)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:joe-schofield-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Stoke_F.C._season (squad statistics table), https://www.englandstats.com/matches.php?mid=48 (England line-up, cap numbers as listed)",
         "evidence": {
           "leagueApps": 29,
           "leagueGoals": 13,
@@ -1132,10 +1144,10 @@
         }
       },
       "wilmot-turner-1865": {
-        "R": 0.3773,
+        "R": 0.3705,
         "confidence": 0.4,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:wilmot-turner-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:wilmot-turner-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 5,
           "leagueGoals": 2,
@@ -1143,10 +1155,10 @@
         }
       },
       "leon-boullemier-1865": {
-        "R": 0.35,
+        "R": 0.28,
         "confidence": 0.0,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:leon-boullemier-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:leon-boullemier-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 0,
           "leagueGoals": 0,
@@ -1373,10 +1385,10 @@
     },
     "ratings": {
       "chris-charsley-1864": {
-        "R": 0.455,
+        "R": 0.6397,
         "confidence": 0.9,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:chris-charsley-1864:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Small_Heath_F.C._season (appearances and goals table), https://www.englandstats.com/matches.php?mid=47 (England line-up, cap numbers as listed)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:chris-charsley-1864:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Small_Heath_F.C._season (appearances and goals table), https://www.englandstats.com/matches.php?mid=47 (England line-up, cap numbers as listed)",
         "evidence": {
           "leagueApps": 14,
           "leagueGoals": 0,
@@ -1385,10 +1397,10 @@
         }
       },
       "george-hollis-1869": {
-        "R": 0.5527,
+        "R": 0.3136,
         "confidence": 0.64,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:george-hollis-1869:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Small_Heath_F.C._season (appearances and goals table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:george-hollis-1869:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Small_Heath_F.C._season (appearances and goals table)",
         "evidence": {
           "leagueApps": 8,
           "leagueGoals": 0,
@@ -1396,10 +1408,10 @@
         }
       },
       "tom-bayley-1868": {
-        "R": 0.697,
+        "R": 0.5782,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:tom-bayley-1868:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Small_Heath_F.C._season (appearances and goals table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:tom-bayley-1868:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Small_Heath_F.C._season (appearances and goals table)",
         "evidence": {
           "leagueApps": 18,
           "leagueGoals": 0,
@@ -1407,10 +1419,10 @@
         }
       },
       "fred-jones-1865": {
-        "R": 0.4785,
+        "R": 0.347,
         "confidence": 0.72,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:fred-jones-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Small_Heath_F.C._season (appearances and goals table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:fred-jones-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Small_Heath_F.C._season (appearances and goals table)",
         "evidence": {
           "leagueApps": 8,
           "leagueGoals": 0,
@@ -1418,10 +1430,10 @@
         }
       },
       "bernard-pumfrey-1873": {
-        "R": 0.426,
+        "R": 0.2814,
         "confidence": 0.24,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:bernard-pumfrey-1873:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Small_Heath_F.C._season (appearances and goals table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:bernard-pumfrey-1873:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Small_Heath_F.C._season (appearances and goals table)",
         "evidence": {
           "leagueApps": 3,
           "leagueGoals": 0,
@@ -1429,10 +1441,10 @@
         }
       },
       "josiah-roberts-1865": {
-        "R": 0.429,
+        "R": 0.3078,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:josiah-roberts-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Small_Heath_F.C._season (appearances and goals table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:josiah-roberts-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Small_Heath_F.C._season (appearances and goals table)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 0,
@@ -1440,10 +1452,10 @@
         }
       },
       "george-short-1866": {
-        "R": 0.6105,
+        "R": 0.4153,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:george-short-1866:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Small_Heath_F.C._season (appearances and goals table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:george-short-1866:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Small_Heath_F.C._season (appearances and goals table)",
         "evidence": {
           "leagueApps": 10,
           "leagueGoals": 1,
@@ -1451,10 +1463,10 @@
         }
       },
       "fred-speller-1863": {
-        "R": 0.5175,
+        "R": 0.362,
         "confidence": 0.72,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:fred-speller-1863:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Small_Heath_F.C._season (appearances and goals table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:fred-speller-1863:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Small_Heath_F.C._season (appearances and goals table)",
         "evidence": {
           "leagueApps": 9,
           "leagueGoals": 0,
@@ -1462,10 +1474,10 @@
         }
       },
       "ted-devey-1871": {
-        "R": 0.5937,
+        "R": 0.6187,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:ted-devey-1871:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Small_Heath_F.C._season (appearances and goals table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:ted-devey-1871:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Small_Heath_F.C._season (appearances and goals table)",
         "evidence": {
           "leagueApps": 18,
           "leagueGoals": 1,
@@ -1473,13 +1485,13 @@
         }
       },
       "caesar-jenkyns-1866": {
-        "R": 0.8775,
+        "R": 0.6507,
         "confidence": 0.8,
         "roles": [
           "captain-leader",
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): https://en.wikipedia.org/wiki/1892%E2%80%9393_Small_Heath_F.C._season",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/1892%E2%80%9393_Small_Heath_F.C._season",
         "evidence": {
           "leagueApps": 21,
           "leagueGoals": 3,
@@ -1488,10 +1500,10 @@
         }
       },
       "harry-morris-1866": {
-        "R": 0.334,
+        "R": 0.2609,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:harry-morris-1866:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Small_Heath_F.C._season (appearances and goals table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:harry-morris-1866:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Small_Heath_F.C._season (appearances and goals table)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 0,
@@ -1499,12 +1511,12 @@
         }
       },
       "billy-ollis-1871": {
-        "R": 0.8259,
+        "R": 0.6187,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:billy-ollis-1871:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Small_Heath_F.C._season (appearances and goals table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:billy-ollis-1871:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Small_Heath_F.C._season (appearances and goals table)",
         "evidence": {
           "leagueApps": 22,
           "leagueGoals": 1,
@@ -1512,10 +1524,10 @@
         }
       },
       "charlie-simms-1865": {
-        "R": 0.334,
+        "R": 0.2609,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:charlie-simms-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Small_Heath_F.C._season (appearances and goals table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:charlie-simms-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Small_Heath_F.C._season (appearances and goals table)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 0,
@@ -1523,10 +1535,10 @@
         }
       },
       "harry-edwards-1870": {
-        "R": 0.54,
+        "R": 0.4501,
         "confidence": 0.4,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:harry-edwards-1870:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Small_Heath_F.C._season (appearances and goals table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:harry-edwards-1870:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Small_Heath_F.C._season (appearances and goals table)",
         "evidence": {
           "leagueApps": 5,
           "leagueGoals": 1,
@@ -1534,12 +1546,12 @@
         }
       },
       "jack-hallam-1865": {
-        "R": 0.9133,
+        "R": 0.736,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jack-hallam-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Small_Heath_F.C._season (appearances and goals table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:jack-hallam-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Small_Heath_F.C._season (appearances and goals table)",
         "evidence": {
           "leagueApps": 21,
           "leagueGoals": 17,
@@ -1547,12 +1559,12 @@
         }
       },
       "tommy-hands-1870": {
-        "R": 0.8467,
+        "R": 0.6833,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:tommy-hands-1870:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Small_Heath_F.C._season (appearances and goals table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:tommy-hands-1870:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Small_Heath_F.C._season (appearances and goals table)",
         "evidence": {
           "leagueApps": 22,
           "leagueGoals": 11,
@@ -1560,10 +1572,10 @@
         }
       },
       "frank-mobley-1865": {
-        "R": 0.8333,
+        "R": 0.7209,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:frank-mobley-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Small_Heath_F.C._season (appearances and goals table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:frank-mobley-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Small_Heath_F.C._season (appearances and goals table)",
         "evidence": {
           "leagueApps": 19,
           "leagueGoals": 14,
@@ -1571,12 +1583,12 @@
         }
       },
       "billy-walton-1865": {
-        "R": 0.83,
+        "R": 0.568,
         "confidence": 0.8,
         "roles": [
           "prolific-scorer"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:billy-walton-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Small_Heath_F.C._season (appearances and goals table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:billy-walton-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Small_Heath_F.C._season (appearances and goals table)",
         "evidence": {
           "leagueApps": 19,
           "leagueGoals": 14,
@@ -1584,13 +1596,13 @@
         }
       },
       "fred-wheldon-1869": {
-        "R": 0.9533,
+        "R": 0.7661,
         "confidence": 0.8,
         "roles": [
           "prolific-scorer",
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:fred-wheldon-1869:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Small_Heath_F.C._season (appearances and goals table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:fred-wheldon-1869:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Small_Heath_F.C._season (appearances and goals table)",
         "evidence": {
           "leagueApps": 22,
           "leagueGoals": 25,
@@ -1736,10 +1748,10 @@
     },
     "ratings": {
       "joe-brady-1865": {
-        "R": 0.35,
+        "R": 0.28,
         "confidence": 0.0,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:joe-brady-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Sheffield_United_F.C._season (squad table, Div Two columns; Test match and Northern League apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:joe-brady-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Sheffield_United_F.C._season (squad table, Div Two columns; Test match and Northern League apps not counted)",
         "evidence": {
           "leagueApps": 0,
           "leagueGoals": 0,
@@ -1747,10 +1759,10 @@
         }
       },
       "bob-cain-1866": {
-        "R": 0.7051,
+        "R": 0.6119,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:bob-cain-1866:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Sheffield_United_F.C._season (squad table, Div Two columns; Test match and Northern League apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:bob-cain-1866:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Sheffield_United_F.C._season (squad table, Div Two columns; Test match and Northern League apps not counted)",
         "evidence": {
           "leagueApps": 17,
           "leagueGoals": 1,
@@ -1758,10 +1770,10 @@
         }
       },
       "billy-croxon-1865": {
-        "R": 0.3146,
+        "R": 0.2485,
         "confidence": 0.16,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:billy-croxon-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Sheffield_United_F.C._season (squad table, Div Two columns; Test match and Northern League apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:billy-croxon-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Sheffield_United_F.C._season (squad table, Div Two columns; Test match and Northern League apps not counted)",
         "evidence": {
           "leagueApps": 2,
           "leagueGoals": 0,
@@ -1769,10 +1781,10 @@
         }
       },
       "fred-davies-1865": {
-        "R": 0.6458,
+        "R": 0.4236,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:fred-davies-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Sheffield_United_F.C._season (squad table, Div Two columns; Test match and Northern League apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:fred-davies-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Sheffield_United_F.C._season (squad table, Div Two columns; Test match and Northern League apps not counted)",
         "evidence": {
           "leagueApps": 8,
           "leagueGoals": 5,
@@ -1780,10 +1792,10 @@
         }
       },
       "samuel-dobson-1865": {
-        "R": 0.4297,
+        "R": 0.2653,
         "confidence": 0.48,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:samuel-dobson-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Sheffield_United_F.C._season (squad table, Div Two columns; Test match and Northern League apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:samuel-dobson-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Sheffield_United_F.C._season (squad table, Div Two columns; Test match and Northern League apps not counted)",
         "evidence": {
           "leagueApps": 6,
           "leagueGoals": 1,
@@ -1791,12 +1803,12 @@
         }
       },
       "john-drummond-1865": {
-        "R": 0.4592,
+        "R": 0.5646,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:john-drummond-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Sheffield_United_F.C._season (squad table, Div Two columns; Test match and Northern League apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:john-drummond-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Sheffield_United_F.C._season (squad table, Div Two columns; Test match and Northern League apps not counted)",
         "evidence": {
           "leagueApps": 20,
           "leagueGoals": 6,
@@ -1804,10 +1816,10 @@
         }
       },
       "hugh-gallacher-1865": {
-        "R": 0.4442,
+        "R": 0.404,
         "confidence": 0.72,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:hugh-gallacher-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Sheffield_United_F.C._season (squad table, Div Two columns; Test match and Northern League apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:hugh-gallacher-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Sheffield_United_F.C._season (squad table, Div Two columns; Test match and Northern League apps not counted)",
         "evidence": {
           "leagueApps": 9,
           "leagueGoals": 4,
@@ -1815,12 +1827,12 @@
         }
       },
       "harry-hammond-1868": {
-        "R": 0.8125,
+        "R": 0.7102,
         "confidence": 0.8,
         "roles": [
           "prolific-scorer"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:harry-hammond-1868:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Sheffield_United_F.C._season (squad table, Div Two columns; Test match and Northern League apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:harry-hammond-1868:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Sheffield_United_F.C._season (squad table, Div Two columns; Test match and Northern League apps not counted)",
         "evidence": {
           "leagueApps": 18,
           "leagueGoals": 18,
@@ -1828,12 +1840,12 @@
         }
       },
       "billy-hendry-1865": {
-        "R": 0.8349,
+        "R": 0.6439,
         "confidence": 0.8,
         "roles": [
           "captain-leader"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): https://en.wikipedia.org/wiki/1892%E2%80%9393_Sheffield_United_F.C._season",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/1892%E2%80%9393_Sheffield_United_F.C._season",
         "evidence": {
           "leagueApps": 20,
           "leagueGoals": 2,
@@ -1842,10 +1854,10 @@
         }
       },
       "bob-hill-1865": {
-        "R": 0.5062,
+        "R": 0.3743,
         "confidence": 0.56,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:bob-hill-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Sheffield_United_F.C._season (squad table, Div Two columns; Test match and Northern League apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:bob-hill-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Sheffield_United_F.C._season (squad table, Div Two columns; Test match and Northern League apps not counted)",
         "evidence": {
           "leagueApps": 7,
           "leagueGoals": 4,
@@ -1853,10 +1865,10 @@
         }
       },
       "walter-hill-1865": {
-        "R": 0.5378,
+        "R": 0.4331,
         "confidence": 0.16,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:walter-hill-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Sheffield_United_F.C._season (squad table, Div Two columns; Test match and Northern League apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:walter-hill-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Sheffield_United_F.C._season (squad table, Div Two columns; Test match and Northern League apps not counted)",
         "evidence": {
           "leagueApps": 2,
           "leagueGoals": 0,
@@ -1864,10 +1876,10 @@
         }
       },
       "rab-howell-1865": {
-        "R": 0.8997,
+        "R": 0.6119,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:rab-howell-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Sheffield_United_F.C._season (squad table, Div Two columns; Test match and Northern League apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:rab-howell-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Sheffield_United_F.C._season (squad table, Div Two columns; Test match and Northern League apps not counted)",
         "evidence": {
           "leagueApps": 22,
           "leagueGoals": 2,
@@ -1875,10 +1887,10 @@
         }
       },
       "will-lilley-1865": {
-        "R": 0.49,
+        "R": 0.2861,
         "confidence": 0.56,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:will-lilley-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Sheffield_United_F.C._season (squad table, Div Two columns; Test match and Northern League apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:will-lilley-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Sheffield_United_F.C._season (squad table, Div Two columns; Test match and Northern League apps not counted)",
         "evidence": {
           "leagueApps": 7,
           "leagueGoals": 0,
@@ -1886,10 +1898,10 @@
         }
       },
       "arthur-mccabe-1865": {
-        "R": 0.35,
+        "R": 0.28,
         "confidence": 0.0,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:arthur-mccabe-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Sheffield_United_F.C._season (squad table, Div Two columns; Test match and Northern League apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:arthur-mccabe-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Sheffield_United_F.C._season (squad table, Div Two columns; Test match and Northern League apps not counted)",
         "evidence": {
           "leagueApps": 0,
           "leagueGoals": 0,
@@ -1897,10 +1909,10 @@
         }
       },
       "william-mellor-1865": {
-        "R": 0.5325,
+        "R": 0.4047,
         "confidence": 0.24,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:william-mellor-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Sheffield_United_F.C._season (squad table, Div Two columns; Test match and Northern League apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:william-mellor-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Sheffield_United_F.C._season (squad table, Div Two columns; Test match and Northern League apps not counted)",
         "evidence": {
           "leagueApps": 2,
           "leagueGoals": 0,
@@ -1908,10 +1920,10 @@
         }
       },
       "ernest-needham-1873": {
-        "R": 0.7916,
+        "R": 0.6119,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:ernest-needham-1873:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Sheffield_United_F.C._season (squad table, Div Two columns; Test match and Northern League apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:ernest-needham-1873:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Sheffield_United_F.C._season (squad table, Div Two columns; Test match and Northern League apps not counted)",
         "evidence": {
           "leagueApps": 20,
           "leagueGoals": 5,
@@ -1919,10 +1931,10 @@
         }
       },
       "sandy-wallace-1865": {
-        "R": 0.2592,
+        "R": 0.5169,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:sandy-wallace-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Sheffield_United_F.C._season (squad table, Div Two columns; Test match and Northern League apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:sandy-wallace-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Sheffield_United_F.C._season (squad table, Div Two columns; Test match and Northern League apps not counted)",
         "evidence": {
           "leagueApps": 16,
           "leagueGoals": 3,
@@ -1930,10 +1942,10 @@
         }
       },
       "george-waller-1864": {
-        "R": 0.5658,
+        "R": 0.4631,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:george-waller-1864:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Sheffield_United_F.C._season (squad table, Div Two columns; Test match and Northern League apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:george-waller-1864:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Sheffield_United_F.C._season (squad table, Div Two columns; Test match and Northern League apps not counted)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 1,
@@ -1941,10 +1953,10 @@
         }
       },
       "arthur-watson-1865": {
-        "R": 0.4192,
+        "R": 0.6047,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:arthur-watson-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Sheffield_United_F.C._season (squad table, Div Two columns; Test match and Northern League apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:arthur-watson-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Sheffield_United_F.C._season (squad table, Div Two columns; Test match and Northern League apps not counted)",
         "evidence": {
           "leagueApps": 15,
           "leagueGoals": 6,
@@ -1952,10 +1964,10 @@
         }
       },
       "michael-whitham-1867": {
-        "R": 0.3769,
+        "R": 0.5797,
         "confidence": 0.9,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:michael-whitham-1867:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Sheffield_United_F.C._season (squad table, Div Two columns; Test match and Northern League apps not counted), https://www.englandstats.com/matches.php?mid=45 (England line-up, cap numbers as listed)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:michael-whitham-1867:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Sheffield_United_F.C._season (squad table, Div Two columns; Test match and Northern League apps not counted), https://www.englandstats.com/matches.php?mid=45 (England line-up, cap numbers as listed)",
         "evidence": {
           "leagueApps": 11,
           "leagueGoals": 0,
@@ -1964,10 +1976,10 @@
         }
       },
       "walter-wigmore-1865-2": {
-        "R": 0.6068,
+        "R": 0.4997,
         "confidence": 0.0,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:walter-wigmore-1865-2:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Sheffield_United_F.C._season (squad table, Div Two columns; Test match and Northern League apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:walter-wigmore-1865-2:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Sheffield_United_F.C._season (squad table, Div Two columns; Test match and Northern League apps not counted)",
         "evidence": {
           "leagueApps": 0,
           "leagueGoals": 0,
@@ -2248,10 +2260,10 @@
     },
     "ratings": {
       "william-gresham-1865": {
-        "R": 0.6544,
+        "R": 0.6029,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:william-gresham-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season (squad table, League columns)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:william-gresham-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season (squad table, League columns)",
         "evidence": {
           "leagueApps": 22,
           "leagueGoals": 0,
@@ -2259,10 +2271,10 @@
         }
       },
       "quentin-neill-1865": {
-        "R": 0.87,
+        "R": 0.568,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:quentin-neill-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season (squad table, League columns)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:quentin-neill-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season (squad table, League columns)",
         "evidence": {
           "leagueApps": 22,
           "leagueGoals": 0,
@@ -2270,10 +2282,10 @@
         }
       },
       "a-jackson-1865": {
-        "R": 0.4309,
+        "R": 0.3703,
         "confidence": 0.24,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:a-jackson-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season (squad table, League columns)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:a-jackson-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season (squad table, League columns)",
         "evidence": {
           "leagueApps": 2,
           "leagueGoals": 0,
@@ -2281,10 +2293,10 @@
         }
       },
       "charles-coulton-1865": {
-        "R": 0.4144,
+        "R": 0.573,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:charles-coulton-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season (squad table, League columns)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:charles-coulton-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season (squad table, League columns)",
         "evidence": {
           "leagueApps": 12,
           "leagueGoals": 0,
@@ -2292,10 +2304,10 @@
         }
       },
       "ned-mettam-1868": {
-        "R": 0.3281,
+        "R": 0.568,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:ned-mettam-1868:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season (squad table, League columns)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:ned-mettam-1868:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season (squad table, League columns)",
         "evidence": {
           "leagueApps": 15,
           "leagueGoals": 0,
@@ -2303,10 +2315,10 @@
         }
       },
       "george-shaw-1865": {
-        "R": 0.4233,
+        "R": 0.3475,
         "confidence": 0.4,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:george-shaw-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season (squad table, League columns)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:george-shaw-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season (squad table, League columns)",
         "evidence": {
           "leagueApps": 4,
           "leagueGoals": 0,
@@ -2314,10 +2326,10 @@
         }
       },
       "john-richardson-1865": {
-        "R": 0.6144,
+        "R": 0.6029,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:john-richardson-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season (squad table, League columns)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:john-richardson-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season (squad table, League columns)",
         "evidence": {
           "leagueApps": 17,
           "leagueGoals": 2,
@@ -2325,10 +2337,10 @@
         }
       },
       "george-buxton-1865": {
-        "R": 0.4344,
+        "R": 0.4197,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:george-buxton-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season (squad table, League columns)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:george-buxton-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season (squad table, League columns)",
         "evidence": {
           "leagueApps": 0,
           "leagueGoals": 0,
@@ -2336,12 +2348,12 @@
         }
       },
       "john-irving-1865": {
-        "R": 0.3722,
+        "R": 0.5179,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:john-irving-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season (squad table, League columns)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:john-irving-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season (squad table, League columns)",
         "evidence": {
           "leagueApps": 20,
           "leagueGoals": 2,
@@ -2349,12 +2361,12 @@
         }
       },
       "frank-smallman-1865": {
-        "R": 0.8789,
+        "R": 0.6936,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:frank-smallman-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season (squad table, League columns)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:frank-smallman-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season (squad table, League columns)",
         "evidence": {
           "leagueApps": 22,
           "leagueGoals": 17,
@@ -2362,10 +2374,10 @@
         }
       },
       "william-raby-1865": {
-        "R": 0.5158,
+        "R": 0.3629,
         "confidence": 0.56,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:william-raby-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season (squad table, League columns)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:william-raby-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season (squad table, League columns)",
         "evidence": {
           "leagueApps": 7,
           "leagueGoals": 3,
@@ -2373,10 +2385,10 @@
         }
       },
       "james-kelly-1865-2": {
-        "R": 0.4944,
+        "R": 0.44,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:james-kelly-1865-2:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season (squad table, League columns)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:james-kelly-1865-2:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season (squad table, League columns)",
         "evidence": {
           "leagueApps": 8,
           "leagueGoals": 1,
@@ -2384,10 +2396,10 @@
         }
       },
       "robert-cameron-1865": {
-        "R": 0.6944,
+        "R": 0.6029,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:robert-cameron-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season (squad table, League columns)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:robert-cameron-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season (squad table, League columns)",
         "evidence": {
           "leagueApps": 15,
           "leagueGoals": 3,
@@ -2395,12 +2407,12 @@
         }
       },
       "isaac-moore-1865": {
-        "R": 0.87,
+        "R": 0.568,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:isaac-moore-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season (squad table, League columns)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:isaac-moore-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season (squad table, League columns)",
         "evidence": {
           "leagueApps": 22,
           "leagueGoals": 3,
@@ -2408,10 +2420,10 @@
         }
       },
       "james-gresham-1865": {
-        "R": 0.8944,
+        "R": 0.6029,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:james-gresham-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season (squad table, League columns)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:james-gresham-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season (squad table, League columns)",
         "evidence": {
           "leagueApps": 22,
           "leagueGoals": 5,
@@ -2419,10 +2431,10 @@
         }
       },
       "bob-roberts-1864": {
-        "R": 0.5744,
+        "R": 0.6029,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:bob-roberts-1864:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season (squad table, League columns)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:bob-roberts-1864:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season (squad table, League columns)",
         "evidence": {
           "leagueApps": 16,
           "leagueGoals": 2,
@@ -2430,10 +2442,10 @@
         }
       },
       "james-fleming-1865-2": {
-        "R": 0.4922,
+        "R": 0.4828,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:james-fleming-1865-2:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season (squad table, League columns)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:james-fleming-1865-2:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season (squad table, League columns)",
         "evidence": {
           "leagueApps": 11,
           "leagueGoals": 5,
@@ -2441,10 +2453,10 @@
         }
       },
       "george-brammer-1865": {
-        "R": 0.3221,
+        "R": 0.2485,
         "confidence": 0.16,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:george-brammer-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season (squad table, League columns)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:george-brammer-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season (squad table, League columns)",
         "evidence": {
           "leagueApps": 2,
           "leagueGoals": 0,
@@ -2452,10 +2464,10 @@
         }
       },
       "robert-mcdermid-1865": {
-        "R": 0.4367,
+        "R": 0.395,
         "confidence": 0.16,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:robert-mcdermid-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season (squad table, League columns)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:robert-mcdermid-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season (squad table, League columns)",
         "evidence": {
           "leagueApps": 2,
           "leagueGoals": 0,
@@ -2463,10 +2475,10 @@
         }
       },
       "william-graham-1865-2": {
-        "R": 0.4464,
+        "R": 0.4214,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:william-graham-1865-2:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season (squad table, League columns)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:william-graham-1865-2:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season (squad table, League columns)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 0,
@@ -2631,10 +2643,10 @@
     },
     "ratings": {
       "joe-frail-1869": {
-        "R": 0.71,
+        "R": 0.568,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:joe-frail-1869:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:joe-frail-1869:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
         "evidence": {
           "leagueApps": 19,
           "leagueGoals": 0,
@@ -2642,10 +2654,10 @@
         }
       },
       "levi-higginson-1865": {
-        "R": 0.3327,
+        "R": 0.2611,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:levi-higginson-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:levi-higginson-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 0,
@@ -2653,10 +2665,10 @@
         }
       },
       "james-clutton-1865": {
-        "R": 0.8051,
+        "R": 0.568,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:james-clutton-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:james-clutton-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
         "evidence": {
           "leagueApps": 21,
           "leagueGoals": 0,
@@ -2664,10 +2676,10 @@
         }
       },
       "w-e-powell-1865": {
-        "R": 0.3568,
+        "R": 0.2441,
         "confidence": 0.24,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:w-e-powell-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:w-e-powell-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
         "evidence": {
           "leagueApps": 3,
           "leagueGoals": 0,
@@ -2675,10 +2687,10 @@
         }
       },
       "albert-skinner-1865": {
-        "R": 0.3328,
+        "R": 0.2611,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:albert-skinner-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:albert-skinner-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 0,
@@ -2686,10 +2698,10 @@
         }
       },
       "george-youds-1865": {
-        "R": 0.3286,
+        "R": 0.2491,
         "confidence": 0.16,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:george-youds-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:george-youds-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
         "evidence": {
           "leagueApps": 2,
           "leagueGoals": 0,
@@ -2697,10 +2709,10 @@
         }
       },
       "w-downwood-1865": {
-        "R": 0.3974,
+        "R": 0.3622,
         "confidence": 0.32,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:w-downwood-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:w-downwood-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
         "evidence": {
           "leagueApps": 3,
           "leagueGoals": 0,
@@ -2708,10 +2720,10 @@
         }
       },
       "billy-delves-1865": {
-        "R": 0.4224,
+        "R": 0.4011,
         "confidence": 0.16,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:billy-delves-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:billy-delves-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
         "evidence": {
           "leagueApps": 2,
           "leagueGoals": 0,
@@ -2719,10 +2731,10 @@
         }
       },
       "billy-elson-1865": {
-        "R": 0.3765,
+        "R": 0.6042,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:billy-elson-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:billy-elson-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
         "evidence": {
           "leagueApps": 16,
           "leagueGoals": 0,
@@ -2730,12 +2742,12 @@
         }
       },
       "fred-farrington-1865": {
-        "R": 0.7635,
+        "R": 0.6362,
         "confidence": 0.8,
         "roles": [
           "captain-leader"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): https://en.wikipedia.org/wiki/1892%E2%80%9393_Burslem_Port_Vale_F.C._season",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/1892%E2%80%9393_Burslem_Port_Vale_F.C._season",
         "evidence": {
           "leagueApps": 18,
           "leagueGoals": 4,
@@ -2744,12 +2756,12 @@
         }
       },
       "bob-mccrindle-1865": {
-        "R": 0.5313,
+        "R": 0.6042,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:bob-mccrindle-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:bob-mccrindle-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
         "evidence": {
           "leagueApps": 20,
           "leagueGoals": 0,
@@ -2757,10 +2769,10 @@
         }
       },
       "jos-randles-1865": {
-        "R": 0.4224,
+        "R": 0.4011,
         "confidence": 0.16,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jos-randles-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:jos-randles-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
         "evidence": {
           "leagueApps": 2,
           "leagueGoals": 0,
@@ -2768,12 +2780,12 @@
         }
       },
       "jimmy-scarratt-1865": {
-        "R": 0.6603,
+        "R": 0.6042,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jimmy-scarratt-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:jimmy-scarratt-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
         "evidence": {
           "leagueApps": 20,
           "leagueGoals": 1,
@@ -2781,10 +2793,10 @@
         }
       },
       "james-smith-1865-2": {
-        "R": 0.3939,
+        "R": 0.3549,
         "confidence": 0.4,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:james-smith-1865-2:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:james-smith-1865-2:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
         "evidence": {
           "leagueApps": 4,
           "leagueGoals": 0,
@@ -2792,10 +2804,10 @@
         }
       },
       "alf-wood-1865-2": {
-        "R": 0.5469,
+        "R": 0.3735,
         "confidence": 0.56,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:alf-wood-1865-2:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:alf-wood-1865-2:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
         "evidence": {
           "leagueApps": 7,
           "leagueGoals": 2,
@@ -2803,12 +2815,12 @@
         }
       },
       "billy-beats-1865": {
-        "R": 0.35,
+        "R": 0.5139,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:billy-beats-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:billy-beats-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
         "evidence": {
           "leagueApps": 21,
           "leagueGoals": 4,
@@ -2816,10 +2828,10 @@
         }
       },
       "wallace-bliss-1865": {
-        "R": 0.23,
+        "R": 0.4923,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:wallace-bliss-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:wallace-bliss-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
         "evidence": {
           "leagueApps": 13,
           "leagueGoals": 3,
@@ -2827,10 +2839,10 @@
         }
       },
       "meshach-dean-1865": {
-        "R": 0.3233,
+        "R": 0.5641,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:meshach-dean-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:meshach-dean-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
         "evidence": {
           "leagueApps": 16,
           "leagueGoals": 5,
@@ -2838,10 +2850,10 @@
         }
       },
       "jimmy-ditchfield-1865": {
-        "R": 0.1767,
+        "R": 0.3802,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jimmy-ditchfield-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:jimmy-ditchfield-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
         "evidence": {
           "leagueApps": 11,
           "leagueGoals": 0,
@@ -2849,10 +2861,10 @@
         }
       },
       "charles-garner-1865": {
-        "R": 0.142,
+        "R": 0.3692,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:charles-garner-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:charles-garner-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 0,
@@ -2860,10 +2872,10 @@
         }
       },
       "w-jones-1865": {
-        "R": 0.142,
+        "R": 0.3692,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:w-jones-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:w-jones-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 0,
@@ -2871,10 +2883,10 @@
         }
       },
       "johnny-lander-1865": {
-        "R": 0.26,
+        "R": 0.3385,
         "confidence": 0.24,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:johnny-lander-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:johnny-lander-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
         "evidence": {
           "leagueApps": 3,
           "leagueGoals": 2,
@@ -2882,10 +2894,10 @@
         }
       },
       "william-mcfarlane-1865": {
-        "R": 0.1447,
+        "R": 0.3146,
         "confidence": 0.32,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:william-mcfarlane-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:william-mcfarlane-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
         "evidence": {
           "leagueApps": 4,
           "leagueGoals": 0,
@@ -2893,10 +2905,10 @@
         }
       },
       "george-mountford-1865": {
-        "R": 0.26,
+        "R": 0.3385,
         "confidence": 0.24,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:george-mountford-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:george-mountford-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
         "evidence": {
           "leagueApps": 3,
           "leagueGoals": 2,
@@ -2904,10 +2916,10 @@
         }
       },
       "james-mountford-1865": {
-        "R": 0.198,
+        "R": 0.3707,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:james-mountford-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:james-mountford-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 1,
@@ -2915,10 +2927,10 @@
         }
       },
       "john-nash-1865": {
-        "R": 0.1393,
+        "R": 0.3455,
         "confidence": 0.16,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:john-nash-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:john-nash-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
         "evidence": {
           "leagueApps": 2,
           "leagueGoals": 0,
@@ -2926,10 +2938,10 @@
         }
       },
       "arthur-pimlott-1865": {
-        "R": 0.142,
+        "R": 0.3692,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:arthur-pimlott-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:arthur-pimlott-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 0,
@@ -2937,10 +2949,10 @@
         }
       },
       "c-mcalpine-1865": {
-        "R": 0.5241,
+        "R": 0.4043,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:c-mcalpine-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:c-mcalpine-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
         "evidence": {
           "leagueApps": 10,
           "leagueGoals": 0,
@@ -2948,10 +2960,10 @@
         }
       },
       "tommy-walker-1865": {
-        "R": 0.2433,
+        "R": 0.5214,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:tommy-walker-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:tommy-walker-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
         "evidence": {
           "leagueApps": 15,
           "leagueGoals": 3,
@@ -5244,10 +5256,10 @@
     },
     "ratings": {
       "fred-erentz-1865": {
-        "R": 0.7619,
+        "R": 0.568,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:fred-erentz-1865:1892-93, https://en.wikipedia.org/wiki/Fred_Erentz (career statistics table and prose), https://www.mufcinfo.com/manupag/season/1892-1893 (Erentz 32 apps, Test Match competition 2 matches), https://en.wikipedia.org/wiki/1892%E2%80%9393_Newton_Heath_F.C._season (30 League games, 2 test matches)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:fred-erentz-1865:1892-93, https://en.wikipedia.org/wiki/Fred_Erentz (career statistics table and prose), https://www.mufcinfo.com/manupag/season/1892-1893 (Erentz 32 apps, Test Match competition 2 matches), https://en.wikipedia.org/wiki/1892%E2%80%9393_Newton_Heath_F.C._season (30 League games, 2 test matches)",
         "evidence": {
           "leagueApps": 29,
           "leagueGoals": 0,
@@ -5255,10 +5267,10 @@
         }
       },
       "alf-farman-1869": {
-        "R": 0.4833,
+        "R": 0.5504,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:alf-farman-1869:1892-93, https://en.wikipedia.org/wiki/Alf_Farman (career statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:alf-farman-1869:1892-93, https://en.wikipedia.org/wiki/Alf_Farman (career statistics table)",
         "evidence": {
           "leagueApps": 28,
           "leagueGoals": 10,
@@ -5266,23 +5278,34 @@
         }
       },
       "george-perrins-1873": {
-        "R": 0.599,
+        "R": 0.568,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:george-perrins-1873:1892-93, https://en.wikipedia.org/wiki/George_Perrins (career statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:george-perrins-1873:1892-93, https://en.wikipedia.org/wiki/George_Perrins (career statistics table)",
         "evidence": {
           "leagueApps": 30,
           "leagueGoals": 0,
           "cupApps": 1
         }
       },
+      "bob-donaldson-1868": {
+        "R": 0.568,
+        "confidence": 0.8,
+        "roles": [],
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:bob-donaldson-1865:1892-93, https://en.wikipedia.org/wiki/Bob_Donaldson (career statistics table)",
+        "evidence": {
+          "leagueApps": 26,
+          "leagueGoals": 16,
+          "cupApps": 1
+        }
+      },
       "john-davies-1865": {
-        "R": 0.4673,
+        "R": 0.2471,
         "confidence": 0.64,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:john-davies-1865:1892-93, https://en.wikipedia.org/wiki/John_Davies_(goalkeeper) (career statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:john-davies-1865:1892-93, https://en.wikipedia.org/wiki/John_Davies_(goalkeeper) (career statistics table)",
         "evidence": {
           "leagueApps": 7,
           "leagueGoals": 0,
@@ -5411,28 +5434,28 @@
     },
     "ratings": {
       "john-devey-1866": {
-        "R": 0.35,
-        "confidence": 0.0,
+        "R": 0.4652,
+        "confidence": 0.5,
         "roles": [
           "captain-leader"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): https://en.wikipedia.org/wiki/1892%E2%80%9393_Aston_Villa_F.C._season",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/1892%E2%80%9393_Aston_Villa_F.C._season",
         "evidence": {
           "caps": 1,
           "captain": true,
           "honours": [
-            "{'kind': 'cup-finalist', 'year': 1892, 'competition': 'FA Cup', 'club': 'aston-villa'}"
+            "cup-finalist"
           ]
         }
       },
       "dennis-hodgetts-1863": {
-        "R": 0.8167,
+        "R": 0.8039,
         "confidence": 1.0,
         "roles": [
           "captain-leader",
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): https://en.wikipedia.org/wiki/1892%E2%80%9393_Aston_Villa_F.C._season",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/1892%E2%80%9393_Aston_Villa_F.C._season",
         "evidence": {
           "leagueApps": 28,
           "leagueGoals": 8,
@@ -5440,8 +5463,17 @@
           "caps": 5,
           "captain": true,
           "honours": [
-            "{'kind': 'cup-finalist', 'year': 1892, 'competition': 'FA Cup', 'club': 'aston-villa'}"
+            "cup-finalist"
           ]
+        }
+      },
+      "bob-chatt-1869": {
+        "R": 0.2652,
+        "confidence": 0.06,
+        "roles": [],
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:bob-chatt-1865:1892-93, https://en.wikipedia.org/wiki/Bob_Chatt (career statistics table)",
+        "evidence": {
+          "leagueApps": 1
         }
       }
     }
@@ -5679,12 +5711,12 @@
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
       "jimmy-ross-1866": {
-        "R": 0.6833,
+        "R": 0.5454,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jimmy-ross-1866:1892-93, https://en.wikipedia.org/wiki/Jimmy_Ross_(footballer,_born_1866) (career statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:jimmy-ross-1866:1892-93, https://en.wikipedia.org/wiki/Jimmy_Ross_(footballer,_born_1866) (career statistics table)",
         "evidence": {
           "leagueApps": 25,
           "leagueGoals": 8,
@@ -5692,12 +5724,12 @@
         }
       },
       "davie-russell-1871": {
-        "R": 0.665,
+        "R": 0.532,
         "confidence": 0.7,
         "roles": [
           "prolific-scorer"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:davie-russell-1871:1892-93, https://en.wikipedia.org/wiki/Davie_Russell (career statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:davie-russell-1871:1892-93, https://en.wikipedia.org/wiki/Davie_Russell (career statistics table)",
         "evidence": {
           "leagueApps": 18,
           "leagueGoals": 14
@@ -5811,12 +5843,12 @@
     },
     "ratings": {
       "jimmy-turner-1865-2": {
-        "R": 0.6635,
+        "R": 0.568,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jimmy-turner-1865-2:1892-93, https://en.wikipedia.org/wiki/Jimmy_Turner_(English_footballer) (career statistics)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:jimmy-turner-1865-2:1892-93, https://en.wikipedia.org/wiki/Jimmy_Turner_(English_footballer) (career statistics)",
         "evidence": {
           "leagueApps": 29,
           "leagueGoals": 0,
@@ -5940,10 +5972,10 @@
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
       "dan-allsopp-1865": {
-        "R": 0.7633,
+        "R": 0.568,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:dan-allsopp-1865:1892-93, https://en.wikipedia.org/wiki/Dan_Allsopp (career statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:dan-allsopp-1865:1892-93, https://en.wikipedia.org/wiki/Dan_Allsopp (career statistics table)",
         "evidence": {
           "leagueApps": 10,
           "leagueGoals": 0,
@@ -6165,22 +6197,22 @@
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
       "john-goodall-1863": {
-        "R": 0.6883,
+        "R": 0.5781,
         "confidence": 0.7,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:john-goodall-1863:1892-93, https://en.wikipedia.org/wiki/John_Goodall (career statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:john-goodall-1863:1892-93, https://en.wikipedia.org/wiki/John_Goodall (career statistics table)",
         "evidence": {
           "leagueApps": 25,
           "leagueGoals": 13
         }
       },
       "steve-bloomer-1874": {
-        "R": 0.6183,
+        "R": 0.5254,
         "confidence": 0.7,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:steve-bloomer-1874:1892-93, https://en.wikipedia.org/wiki/Steve_Bloomer (career statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:steve-bloomer-1874:1892-93, https://en.wikipedia.org/wiki/Steve_Bloomer (career statistics table)",
         "evidence": {
           "leagueApps": 28,
           "leagueGoals": 11
@@ -6670,10 +6702,10 @@
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
       "jack-reynolds-1865": {
-        "R": 0.7,
+        "R": 0.532,
         "confidence": 0.7,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jack-reynolds-1865:1892-93, https://en.wikipedia.org/wiki/Jack_Reynolds_(footballer,_born_1869) (career statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:jack-reynolds-1865:1892-93, https://en.wikipedia.org/wiki/Jack_Reynolds_(footballer,_born_1869) (career statistics table)",
         "evidence": {
           "leagueApps": 20,
           "leagueGoals": 1
