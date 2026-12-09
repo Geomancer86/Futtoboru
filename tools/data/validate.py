@@ -979,7 +979,13 @@ SPECS = {
                                   "from": ("int", True), "until": ("int", False), "sides": ("int", True),
                                   "groups": ("int", True), "pointsForWin": ("int", False),
                                   "tieBreaks": ("strs", False), "confidence": ("enum:data_confidence", True),
+                                  # H-14d: period names by date; a tournament's call-up rules; the final replay
+                                  "nameHistory": ("list:competition_name", False), "noticeDays": ("int", False),
+                                  "squad": ("int", False), "players": ("int", False), "quota": ("nums", False),
+                                  "gain": ("nums", False), "finalReplay": ("bool", False),
                                   "sources": ("strs", True), "notes": ("str", False)},
+    "competition_name": {"from": ("date", True), "until": ("date", False), "name": ("str", True),
+                         "sources": ("strs", True)},
     "national_selection": {"id": ("str", True), "country": ("ref:country", True), "from": ("date", True),
                            "until": ("date", False), "mode": ("str", True), "person": ("str", False),
                            "clubMustRelease": ("bool", True), "leagueStops": ("bool", True),
@@ -1377,7 +1383,6 @@ PACK_FILES = {
     "internationals/competitions.json": ("international_competition", None),
     "internationals/selection.json": ("national_selection", None),
     "internationals/sides.json": ("national_side", None),
-    "internationals/world_cup_1966.json": ("tournament_fixture", None),
     "recruitment/pools.json": ("pool_region", "pool-region"),
     "recruitment/newspapers.json": ("newspaper", "newspaper"), "recruitment/agents.json": ("agent", "agent"),
     "press/papers.json": ("press_paper", "press-paper"),
@@ -2690,6 +2695,20 @@ def check_international_competitions(data, where: str, rep: Report):
             rep.error(f"{w}.groups", "a competition has one group or more")
         if isinstance(r.get("until"), int) and isinstance(r.get("from"), int) and r["until"] < r["from"]:
             rep.error(w, "`until` is before `from`")
+        last = None
+        for i, n in enumerate(r.get("nameHistory") or []):  # H-14d: names run oldest first, each from its own day
+            if not isinstance(n, dict) or not _dated(n.get("from")):
+                continue
+            nw = f"{w}.nameHistory[{i}]"
+            if last is not None and n["from"] <= last:
+                rep.error(f"{nw}.from", f"{n['from']} is not after the name before ({last}): names run oldest first")
+            last = n["from"]
+            if _dated(n.get("until")) and n["from"] > n["until"]:
+                rep.error(nw, f"`from` {n['from']} is after `until` {n['until']}")
+        if isinstance(r.get("quota"), list) and len(r["quota"]) != 4:
+            rep.error(f"{w}.quota", "four numbers: goal, back, half, forward")
+        if isinstance(r.get("gain"), list) and len(r["gain"]) != 5:
+            rep.error(f"{w}.gain", "five numbers: winners, finalists, semi-finalists, quarter-finalists, others")
 
 
 def check_national_selection(data, where: str, rep: Report):
@@ -6162,6 +6181,8 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
                     continue
             else:
                 spec = PACK_FILES.get(f)
+                if spec is None and f.startswith("internationals/tournament_") and f.endswith(".json"):
+                    spec = ("tournament_fixture", None)  # H-14d: a tournament is a data file
                 if spec is None and len(parts) == 2 and parts[0] == "names" and parts[1].endswith(".json"):
                     spec = ("name_pool", None)  # RG-1a: one record, its country = the file name
                     if not (isinstance(data, list) and len(data) == 1 and isinstance(data[0], dict)

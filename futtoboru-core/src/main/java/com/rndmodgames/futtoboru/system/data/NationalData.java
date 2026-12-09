@@ -17,7 +17,24 @@ public final class NationalData {
 
     /** A tournament shape: {@code kind} round-robin, tournament or knockout; {@code until} 0 = still running. */
     public record Competition(String id, String name, String kind, int from, int until, int sides, int groups,
-            int pointsForWin, List<String> tieBreaks) {
+            int pointsForWin, List<String> tieBreaks, List<CountryName> nameHistory, Rules rules) {
+
+        /** H-14d: the name the competition bore on a day (the period name; {@code name} when no dated name covers it). */
+        public String nameOn(LocalDate day) {
+            return day == null ? name : CountryName.nameOn(nameHistory, day.toString(), name);
+        }
+    }
+
+    /**
+     * H-14d: a tournament's call-up and format rules, from its competition record (a missing field takes the
+     * placeholder default, D30): days of notice before the opening day, men in a squad, men who play, men by line
+     * (goal, back, half, forward), reputation gain on return by finish (winners, finalists, semi-finalists,
+     * quarter-finalists, others), and whether a level final is replayed.
+     */
+    public record Rules(int noticeDays, int squad, int players, int[] quota, int[] gain, boolean finalReplay) {
+
+        public static final Rules DEFAULT = new Rules(7, 22, 11, new int[] { 3, 7, 6, 6 }, new int[] { 8, 6, 4, 3, 2 },
+                false);
     }
 
     /** Who selects a country's side from {@code from} (inclusive) to {@code until} (exclusive, null = open). */
@@ -50,7 +67,8 @@ public final class NationalData {
                     r.integer("until") == null ? 0 : r.integer("until"),
                     r.integer("sides") == null ? 0 : r.integer("sides"),
                     r.integer("groups") == null ? 1 : r.integer("groups"),
-                    r.integer("pointsForWin") == null ? 2 : r.integer("pointsForWin"), r.strs("tieBreaks")));
+                    r.integer("pointsForWin") == null ? 2 : r.integer("pointsForWin"), r.strs("tieBreaks"),
+                    data.countryNames(r), rules(r)));
         }
         for (DataRecord r : data.records("national_selection", null)) {
             String until = r.str("until");
@@ -64,6 +82,27 @@ public final class NationalData {
                     r.integer("tier") == null ? 0 : r.integer("tier"),
                     r.decimal("strength") == null ? 0 : r.decimal("strength").doubleValue(), r.strs("colours"),
                     r.strs("homeGrounds"), r.strs("standingSquad")));
+        }
+        return out;
+    }
+
+    private static Rules rules(DataRecord r) {
+        Rules d = Rules.DEFAULT;
+        return new Rules(r.integer("noticeDays") == null ? d.noticeDays() : r.integer("noticeDays"),
+                r.integer("squad") == null ? d.squad() : r.integer("squad"),
+                r.integer("players") == null ? d.players() : r.integer("players"), ints(r, "quota", d.quota()),
+                ints(r, "gain", d.gain()), r.bool("finalReplay", false));
+    }
+
+    private static int[] ints(DataRecord r, String field, int[] fallback) {
+        com.badlogic.gdx.utils.JsonValue v = r.raw(field);
+        if (v == null || !v.isArray() || v.size != fallback.length) {
+            return fallback;
+        }
+        int[] out = new int[v.size];
+        int i = 0;
+        for (com.badlogic.gdx.utils.JsonValue x = v.child; x != null; x = x.next) {
+            out[i++] = x.asInt();
         }
         return out;
     }

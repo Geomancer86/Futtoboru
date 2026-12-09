@@ -72,7 +72,7 @@ class WorldCupCallUpsTests extends BaseTest {
 
     @Test
     void theBestEnglishmenAreAwayDuringTheCupAndComeBackFamous() {
-        WorldCup1966.Result cup = WorldCup1966.play(GameData.loadDefault(), 1966L);
+        Tournament.Result cup = Tournament.play(GameData.loadDefault(), 1966L);
         Player mineStar = man(101, "england", Position.CENTRE_FORWARD, 18f);
         Player mineOrdinary = man(102, "england", Position.HALF_BACK, 4f);
         Player aiStar = man(201, "england", Position.GOALKEEPER, 17f);
@@ -87,21 +87,21 @@ class WorldCupCallUpsTests extends BaseTest {
         Letters letters = new Letters();
         int before = mineStar.getPerson().getReputation();
 
-        LocalDate selection = cup.opens().minusDays(WorldCupCallUps.NOTICE_DAYS);
-        WorldCupCallUps.daily(game, selection.atStartOfDay(), letters, cup, id -> id);
+        LocalDate selection = cup.opens().minusDays(TournamentCallUps.NOTICE_DAYS);
+        TournamentCallUps.daily(game, selection.atStartOfDay(), letters, cup, id -> id);
         assertEquals("england", mineStar.getWorldCupSide());
         assertEquals("england", aiStar.getWorldCupSide(), "an AI club's man is called up too");
         assertEquals(1, letters.got.size(), "one letter naming the player's men");
         assertTrue(letters.got.get(0).getPlainTextMessage().contains("Man101"));
 
-        WorldCupCallUps.daily(game, cup.opens().atStartOfDay(), letters, cup, id -> id);
+        TournamentCallUps.daily(game, cup.opens().atStartOfDay(), letters, cup, id -> id);
         assertFalse(Availability.of(mineStar, cup.opens().atStartOfDay()).isAvailable(), "away from the first day");
         assertFalse(Availability.of(aiStar, cup.opens().atStartOfDay()).isAvailable());
 
-        LocalDate out = WorldCupCallUps.exit(cup, "england");
-        WorldCupCallUps.daily(game, out.atStartOfDay(), letters, cup, id -> id);
+        LocalDate out = TournamentCallUps.exit(cup, "england");
+        TournamentCallUps.daily(game, out.atStartOfDay(), letters, cup, id -> id);
         assertEquals("england", mineStar.getWorldCupSide(), "still with his country on the day it goes out");
-        WorldCupCallUps.daily(game, out.plusDays(1).atStartOfDay(), letters, cup, id -> id);
+        TournamentCallUps.daily(game, out.plusDays(1).atStartOfDay(), letters, cup, id -> id);
         assertNull(mineStar.getWorldCupSide());
         assertNull(mineStar.getAwayUntil());
         assertTrue(mineStar.getPerson().getReputation() > before, "fame higher on return");

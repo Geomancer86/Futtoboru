@@ -514,6 +514,13 @@ with no overlap per country, `mode` committee/committee-manager/manager/technica
 `tier` 1-4, `strength` 0-1, `colours`, `homeGrounds`, `standingSquad` person ids for T4). Validator: `check_international_competitions`,
 `check_national_selection`, `check_national_sides`; tests `NationalDataTests`, `tools/data/test_internationals.py`.
 
+H-14d (D80): a tournament is data. Any `internationals/tournament_*.json` (listed in `pack.json`) holds `tournament_fixture`
+records (`competition` = the id in `competitions.json`; group matches name `home`/`away`, knockouts `homeSlot`/`awaySlot`
+such as `1:A`, `W:sf1`); `Tournament` plays every competition that has fixtures and `TournamentCallUps` calls men up.
+The competition record carries optional `nameHistory` (`{from, until?, name, sources}`: the period name shows by date, `name`
+is the fallback), `noticeDays`, `squad`, `players`, `quota` (goal, back, half, forward), `gain` (winners, finalists,
+semi-finalists, quarter-finalists, others) and `finalReplay`; a missing field takes the placeholder default.
+
 ## Training (G-09)
 `training/` (pack level; ids 1036-1061), from RECRUITMENT_1888-1900.md 6.3/6.6; numbers `estimate`/`placeholder`:
 `activities.json` (`training-activity`: `group` physical/technical/rest, trained `attributes` of that group,

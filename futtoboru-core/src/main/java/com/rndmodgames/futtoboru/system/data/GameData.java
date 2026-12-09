@@ -355,6 +355,7 @@ public class GameData {
                 "confidence", "enum:confidence", "sources", "strs", "notes", "str");
         // W65-01: one dated name of a country (from..until inclusive, else to the next entry)
         spec("country_name", "from", "date!", "until", "date", "name", "str!");
+        spec("competition_name", "from", "date!", "until", "date", "name", "str!", "sources", "strs!");
         // W65-03: one spell of the country's association in a body (an authorities.json id; validate.py checks the
         // link, the founding day and that spells don't overlap)
         spec("country_membership", "body", "str!", "from", "date!", "until", "date", "confidence", "enum:confidence",
@@ -823,8 +824,12 @@ public class GameData {
                 "neutral", "bool", "score", "str",
                 "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
         // NAT-01: the tournaments, who selects, and the sides; same specs as tools/data/validate.py, nothing reads them yet
+        // H-14d: nameHistory = the name by date (the period name shows, `name` is the fallback); a tournament's call-up
+        // rules (days of notice, squad size, men who play, quota by line, reputation gain by finish) and final replay
         spec("international_competition", "id", "str!", "name", "str!", "kind", "str!", "from", "int!", "until", "int",
                 "sides", "int!", "groups", "int!", "pointsForWin", "int", "tieBreaks", "strs",
+                "nameHistory", "list:competition_name", "noticeDays", "int", "squad", "int", "players", "int",
+                "quota", "nums", "gain", "nums", "finalReplay", "bool",
                 "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
         spec("national_selection", "id", "str!", "country", "ref:country!", "from", "date!", "until", "date",
                 "mode", "str!", "person", "str", "clubMustRelease", "bool!", "leagueStops", "bool!",
@@ -996,7 +1001,6 @@ public class GameData {
         PACK_FILES.put("internationals/competitions.json", new String[] { "international_competition", null });
         PACK_FILES.put("internationals/selection.json", new String[] { "national_selection", null });
         PACK_FILES.put("internationals/sides.json", new String[] { "national_side", null });
-        PACK_FILES.put("internationals/world_cup_1966.json", new String[] { "tournament_fixture", null });
         PACK_FILES.put("institutions.json", new String[] { "institution", INSTITUTION });
         PACK_FILES.put("club_links.json", new String[] { "club_link", CLUB_LINK });
         PACK_FILES.put("places.json", new String[] { "place", PLACE });
@@ -1126,6 +1130,11 @@ public class GameData {
     /** MOD-01b: the player's data packs folder ({@code <game folder>/mods/data}) */
     public static File modsFolder(File gameFolder) {
         return new File(gameFolder, MODS_FOLDER);
+    }
+
+    /** H-14d: {@code internationals/tournament_*.json} holds the fixtures of one or more tournaments (data only). */
+    static boolean isTournamentFile(String f) {
+        return f.startsWith("internationals/tournament_") && f.endsWith(".json");
     }
 
     /** MOD-01b: where {@link #loadDefault} reads mod packs from from now on (null: none) */
@@ -2048,7 +2057,7 @@ public class GameData {
                 continue; // E-19d tick profiles (TickProfiles), B-06H brains (BrainProfiles) and trees (BtLibrary); validate.py
             }
             if (f.equals("tactics/options.json") || f.equals("tactics/presets.json")
-                    || f.equals("tactics/identities.json")) {
+                    || f.equals("tactics/identities.json") || f.equals("tactics/roles.json")) {
                 continue; // TAC-01 catalogue (TacticCatalogue), TAC-09 presets (TacticPresets), TAC-11 identities (ClubIdentities); validate.py
             }
             if (f.equals("youth/intake.json")) {
@@ -2073,6 +2082,9 @@ public class GameData {
                 }
             } else {
                 spec = PACK_FILES.get(f);
+                if (spec == null && isTournamentFile(f)) {
+                    spec = new String[] { "tournament_fixture", null }; // H-14d: a tournament is a data file
+                }
                 if (spec == null && parts.length == 2 && parts[0].equals("names") && parts[1].endsWith(".json")) {
                     spec = new String[] { "name_pool", null }; // RG-1a: one record, its country = the file name
                     String country = parts[1].substring(0, parts[1].length() - 5);

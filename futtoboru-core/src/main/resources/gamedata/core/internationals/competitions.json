@@ -20,6 +20,17 @@
   {
     "id": "world-cup-1966",
     "name": "FIFA World Cup 1966",
+    "nameHistory": [
+      {
+        "from": "1946",
+        "until": "1973",
+        "name": "World Championship for the Jules Rimet Cup 1966",
+        "sources": [
+          "https://en.wikipedia.org/wiki/FIFA_World_Cup_trophy",
+          "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup"
+        ]
+      }
+    ],
     "kind": "tournament",
     "from": 1966,
     "until": 1966,
@@ -29,12 +40,18 @@
     "tieBreaks": [
       "goal-average"
     ],
+    "noticeDays": 7,
+    "squad": 22,
+    "players": 11,
+    "quota": [3, 7, 6, 6],
+    "gain": [8, 6, 4, 3, 2],
+    "finalReplay": true,
     "confidence": "placeholder",
     "sources": [
       "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup",
       "docs/design/NATIONAL_SIDES.md"
     ],
-    "notes": "NAT-01 (D30): 16 finalists in 4 groups of 4, then quarter-finals to the final, no substitutes (NATIONAL_SIDES 4; verify the tie-break order)."
+    "notes": "NAT-01 (D30): 16 finalists in 4 groups of 4, then quarter-finals to the final, no substitutes (NATIONAL_SIDES 4; verify the tie-break order). H-14d: `name` is the modern name (fallback), nameHistory the period name (the trophy was the Jules Rimet Cup from 1946 until 1974); noticeDays, quota, gain are placeholders (D30); squad 22 and players 11 as 1966; finalReplay: a level final was replayed (1966 rule, placeholder)."
   },
   {
     "id": "european-nations-cup-1968",

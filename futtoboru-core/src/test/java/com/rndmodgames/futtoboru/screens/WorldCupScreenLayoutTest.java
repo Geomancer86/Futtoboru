@@ -8,7 +8,7 @@ import java.time.LocalDateTime;
 import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
-import com.rndmodgames.futtoboru.engine.internationals.WorldCup1966;
+import com.rndmodgames.futtoboru.engine.internationals.Tournament;
 import com.rndmodgames.futtoboru.menu.GameScreenId;
 import com.rndmodgames.futtoboru.tables.competitions.CompetitionsScreenTable;
 import com.rndmodgames.futtoboru.tables.competitions.WorldCupScreenTable;
@@ -25,7 +25,7 @@ class WorldCupScreenLayoutTest extends SaveScreenHarness {
 
     @Test
     void theScreenFitsBeforeDuringAndAfter() {
-        assertNotNull(WorldCup1966.of(game.getSeed() == null ? 0L : game.getSeed()), "the tournament is in the data");
+        assertNotNull(Tournament.of(game.getSeed() == null ? 0L : game.getSeed()), "the tournament is in the data");
         int[][] days = { { 1966, 7, 1 }, { 1966, 7, 17 }, { 1966, 8, 5 } };
         for (int[] size : SIZES_H14C) {
             for (int[] d : days) {

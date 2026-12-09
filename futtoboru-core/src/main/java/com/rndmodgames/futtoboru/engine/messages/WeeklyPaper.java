@@ -217,7 +217,7 @@ public final class WeeklyPaper {
 
     /** H-14a: true when a round of the 1966 World Cup ended in [from, monday): the summer paper prints it. */
     private static boolean worldCupRound(SaveGame game, LocalDate from, LocalDate monday) {
-        return com.rndmodgames.futtoboru.engine.internationals.WorldCup1966.roundEndedIn(
+        return com.rndmodgames.futtoboru.engine.internationals.Tournament.roundEndedIn(
                 game.getSeed() == null ? 0L : game.getSeed(), from, monday);
     }
 
@@ -1592,14 +1592,16 @@ public final class WeeklyPaper {
 
     /** H-14a: the 1966 World Cup's round news (group tables, quarter-finals, semi-finals, the final). */
     private void worldCup(StringBuilder out, LocalDate from) {
-        com.rndmodgames.futtoboru.engine.internationals.WorldCup1966.Result cup =
-                com.rndmodgames.futtoboru.engine.internationals.WorldCup1966.of(game.getSeed() == null ? 0L : game.getSeed());
-        List<String> lines = com.rndmodgames.futtoboru.engine.internationals.WorldCup1966.weekLines(cup, from, monday,
+        List<String> lines = new java.util.ArrayList<>();
+        for (com.rndmodgames.futtoboru.engine.internationals.Tournament.Result cup :
+                com.rndmodgames.futtoboru.engine.internationals.Tournament.all(game.getSeed() == null ? 0L : game.getSeed())) {
+            lines.addAll(com.rndmodgames.futtoboru.engine.internationals.Tournament.weekLines(cup, from, monday,
                 id -> {
                     com.rndmodgames.futtoboru.data.Country c = com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance()
                             .getCountryByDataId(id);
                     return c != null && c.getCommonName() != null ? c.getCommonName() : id;
-                }, text);
+                }, text));
+        }
         if (lines.isEmpty()) {
             return;
         }

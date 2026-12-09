@@ -245,13 +245,15 @@ public class CompetitionsScreenTable extends VisTable {
         }
 
         // H-14c: the World Cup, when the tournament is in the game's data
-        com.rndmodgames.futtoboru.engine.internationals.WorldCup1966.Result cup =
-            com.rndmodgames.futtoboru.engine.internationals.WorldCup1966.of(currentGame.getSeed() == null ? 0L : currentGame.getSeed());
+        com.rndmodgames.futtoboru.engine.internationals.Tournament.Result cup =
+            com.rndmodgames.futtoboru.engine.internationals.Tournament.featured(currentGame.getSeed() == null ? 0L : currentGame.getSeed(),
+                currentGame.getGameDate() == null ? null : currentGame.getGameDate().toLocalDate());
         if (com.rndmodgames.futtoboru.engine.internationals.WorldCupView.offered(cup,
                 currentGame.getGameDate() == null ? null : currentGame.getGameDate().toLocalDate())) {
             this.add(CompetitionUi.heading(LanguageModLoader.getValue("wc_competitions_heading"))).growX()
                 .pad(UiTheme.space("md"), pad, UiTheme.space("xs"), pad).row();
-            com.kotcrab.vis.ui.widget.LinkLabel wc = new com.kotcrab.vis.ui.widget.LinkLabel(LanguageModLoader.getValue("wc_title"));
+            com.kotcrab.vis.ui.widget.LinkLabel wc = new com.kotcrab.vis.ui.widget.LinkLabel(
+                cup.name(currentGame.getGameDate().toLocalDate()));
             wc.setName(WORLD_CUP_LINK);
             wc.setListener(url -> {
                 if (menuManager != null) {

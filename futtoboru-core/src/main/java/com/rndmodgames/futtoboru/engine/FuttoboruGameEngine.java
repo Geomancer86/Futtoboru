@@ -1328,7 +1328,7 @@ public class FuttoboruGameEngine {
         step("internationals.callups", () -> com.rndmodgames.futtoboru.engine.internationals.CallUps.daily(
                 gameInstance.getCurrentGame(), newDate, messageManager));
         // H-14b (D82 Q-10): the 1966 World Cup squads leave their clubs, and come back with a name
-        step("internationals.worldcup", () -> com.rndmodgames.futtoboru.engine.internationals.WorldCupCallUps.daily(
+        step("internationals.worldcup", () -> com.rndmodgames.futtoboru.engine.internationals.TournamentCallUps.daily(
                 gameInstance.getCurrentGame(), newDate, messageManager));
 
         // Check Game Scripts (may create new scheduled messages)
