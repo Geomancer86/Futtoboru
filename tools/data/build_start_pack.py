@@ -867,6 +867,8 @@ def setup_money_note(row: dict) -> str:
     return (f"ECO65-ANCHOR: {one('balance', row['balance'], bs)}; {one('wage bill', row['wageBill'], ws)}{members}. The two "
             f"posts are generated placeholders (D30) unless the post is sourced (RP-17a).")
 FA_CUP_SOURCE = "docs/data/staging/proposed/formats_C2-18R.json"
+# FIX-PACK65-BUILD: the --country each shipped country start pack is built with (test_built_files_match_builder.PACKS)
+START_COUNTRIES = {"1965-66": "england,scotland", "1965": "argentina", "1967": "argentina"}
 MANIFEST_EXTRA = {"1965-66": {
     "level": "L1", "squadTarget": 20,
     "sources": ["https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League",
@@ -1896,6 +1898,9 @@ def main(argv=None) -> int:
             print("ERROR", e)
         return 1 if rep.errors else 0
     pack = a.pack or f"season-{a.season}"
+    if not a.country and not a.follow_on and a.season in START_COUNTRIES and not was_follow_on(a.root / pack):
+        a.country = START_COUNTRIES[a.season]  # FIX-PACK65-BUILD (D31): no --country read the whole staged world, not the pack's
+        print(f"note: no --country given; season {a.season} is a country start pack, building --country {a.country}")
     res = build_atomic(a.season, pack, a.root, a.staging, follow_on=a.follow_on or was_follow_on(a.root / pack),
                 evidence=True if a.evidence else None, only_country=a.country, history=not a.no_history)
     print(f"pack season-{a.season}: " + ", ".join(f"{v} {k}" for k, v in res.items()))
