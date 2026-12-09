@@ -181,7 +181,7 @@ class TieLinesLayoutTest extends SaveScreenHarness {
             String where = "cup page " + w[0] + "x" + w[1];
             Actor line = find(CupDetailScreenTable.TIE_LINE_NAME);
             assertNotNull(line, where + ": the tie line under the second leg");
-            assertTrue(say(line).startsWith("Level on aggregate (2-2): "), where + ": " + say(line));
+            assertTrue(say(line).startsWith("Level on aggregate (2-2); ") && say(line).endsWith("won on the toss of a coin"), where + ": " + say(line));
             assertFits(where);
             screen.menuManager.setActiveMainScreen(GameScreenId.CUP_PLAYOFFS);
             frame();
