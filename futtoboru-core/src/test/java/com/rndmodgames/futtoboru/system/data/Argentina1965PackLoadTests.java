@@ -52,7 +52,7 @@ class Argentina1965PackLoadTests {
     void eightyClubsTwentyMenADtAndAPresidentWithMoneyInPesos() {
         GameData data = GameData.loadDefault();
         List<DataRecord> squads = data.records("squad", SEASON);
-        assertEquals(94, squads.size(), "Primera A + B + C + D, the two 1966 Primera D entrants (ARG65-07b) and the Nacional's 12 interior clubs (ER66-06c)");
+        assertEquals(102, squads.size(), "Primera A + B + C + D, the two 1966 Primera D entrants (ARG65-07b) and the Nacional's 20 interior clubs (ER66-06c, ARG67-NAC-DATA)");
         Set<String> clubs = new HashSet<>();
         Set<String> managers = new HashSet<>();
         for (DataRecord sq : squads) {
@@ -70,7 +70,7 @@ class Argentina1965PackLoadTests {
             assertTrue(sq.decimal("wageBill").signum() > 0 && sq.integer("socios") > 0, sq.str("club"));
             assertNotNull(sq.ref("ground"), sq.str("club") + " has a ground");
         }
-        assertEquals(94, clubs.size());
+        assertEquals(102, clubs.size());
         assertTrue(clubs.containsAll(List.of("club-atletico-defensores-unidos", "pilar-1965")), "the 1966 entrants are in the world from the start");
         int[] sizes = { 18, 23, 18, 21 };
         String[] editions = { "argentine-primera-division-1965", "argentine-primera-b-1965", "argentine-primera-c-1965",

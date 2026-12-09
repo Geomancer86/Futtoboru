@@ -124,6 +124,17 @@
     ]
   },
   {
+    "id": "bartolome-mitre-posadas",
+    "name": "Bartolome Mitre",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1972_(Argentina)",
+      "https://es.wikipedia.org/wiki/Torneo_Regional_(Argentina)"
+    ],
+    "notes": "ARG67-NAC-DATA: interior club of the Campeonato Nacional 1972 (es Wikipedia, printed 'Bartolome Mitre', city Posadas; RP-ARG65REG2, two pages agree). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65)."
+  },
+  {
     "id": "boca-juniors",
     "name": "Boca Juniors",
     "fullName": "Club Atletico Boca Juniors",
@@ -467,6 +478,18 @@
       "https://es.wikipedia.org/wiki/Campeonato_Nacional_1972_(Argentina)"
     ],
     "notes": "ER66-06c: interior club of the Campeonato Nacional 1967, 1969, 1972 (es Wikipedia, printed 'San Martin', city printed \"San Martin\" (the page links San Martin (Mendoza))). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30)."
+  },
+  {
+    "id": "club-atletico-san-martin-san-juan",
+    "name": "San Martín (SJ)",
+    "fullName": "Club Atlético San Martín",
+    "founded": 1907,
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Mart%C3%ADn_(San_Juan)"
+    ],
+    "notes": "R-325: es Wikipedia: founded 27 September 1907 in San Juan, at the corner of 25 de Mayo and General Acha in the barber shop of Octavio Alcota (Siglo XX), by young members of Club Atlético de la Juventud (Hermanos Ormeño, Lubergildo Coll, Matías Cuello and others); first honorary president Octavio Alcota. Green and black; Santo, Verdinegro. Ground Estadio Ingeniero Hilario Sánchez, Mendoza Norte 1164, capacity 25,000, inaugurated 9 September 1951; sometimes plays at the Estadio del Bicentenario. First Liga Sanjuanina title 1910, twentieth in 1980; first AFA title the 1995 Torneo del Interior; promoted to Primera 2007, 2011, 2014 and 2024; beat Boca Juniors 6-1 in 2013. Early rival Atlético de la Juventud. First 100,000 of 284,362 characters read. 4 seasons in the 2011-25 Argentine tables."
   },
   {
     "id": "club-atletico-san-martin-tucuman",
@@ -833,6 +856,17 @@
     ]
   },
   {
+    "id": "don-orione-barranqueras",
+    "name": "Don Orione",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)",
+      "https://es.wikipedia.org/wiki/Torneo_Regional_(Argentina)"
+    ],
+    "notes": "ARG67-NAC-DATA: interior club of the Campeonato Nacional 1971 (es Wikipedia, printed 'Don Orione', city Barranqueras; RP-ARG65REG2, two pages agree). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65)."
+  },
+  {
     "id": "estudiantes-buenos-aires",
     "name": "Estudiantes (Buenos Aires)",
     "fullName": "Club Atletico Estudiantes",
@@ -953,6 +987,18 @@
     "notes": "RP-11: Primera D (Primera Aficionados) 1965; Primera D (Primera Aficionados) 1966 participant, city Avellaneda (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
   },
   {
+    "id": "gimnasia-y-esgrima-de-jujuy",
+    "name": "Gimnasia de Jujuy",
+    "fullName": "Club Atlético Gimnasia y Esgrima de Jujuy",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gimnasia_y_Esgrima_de_Jujuy"
+    ],
+    "notes": "R-245: Founded 18 March 1931 in San Salvador de Jujuy; Thomas Yufra served three terms as president; Liga Jujeña 1945; Primera B Nacional 1993-94 and top flight to 2008-09. Nickname of the ground La Tacita de Plata.",
+    "founded": 1931
+  },
+  {
     "id": "gimnasia-y-esgrima-de-mendoza",
     "name": "Gimnasia y Esgrima de Mendoza",
     "fullName": "Club Atlético Gimnasia y Esgrima",
@@ -981,6 +1027,39 @@
     "notes": "R-99: founded 3 Jun 1887 in La Plata, founder and first president Saturnino Perdriel; navy blue and white (statutes), white shirt with a navy horizontal stripe from 1910. Played in Primera B in 1915 and promoted: first Primera season 1916 (4th, 9-9-3, 21-12, 27 points). 1917 10th; 1918 6th; 1919 and 1920 in the AAmF (7th and 5th). Roberto Felices of the club in the Argentina XI of 22 May 1919. Its own stadium (Juan Carmelo Zerillo) was opened in 1924; before it the club used a field at 12 y 71 (es page)."
   },
   {
+    "id": "guarani-antonio-franco-posadas",
+    "name": "Guarani Antonio Franco",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)",
+      "https://es.wikipedia.org/wiki/Torneo_Regional_(Argentina)"
+    ],
+    "notes": "ARG67-NAC-DATA: interior club of the Campeonato Nacional 1971 (es Wikipedia, printed 'Guarani Antonio Franco', city Posadas; RP-ARG65REG2, two pages agree). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65)."
+  },
+  {
+    "id": "huracan-comodoro-rivadavia",
+    "name": "Huracan (Comodoro Rivadavia)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)",
+      "https://es.wikipedia.org/wiki/Torneo_Regional_(Argentina)"
+    ],
+    "notes": "ARG67-NAC-DATA: interior club of the Campeonato Nacional 1971 (es Wikipedia, printed 'Huracan', city Comodoro Rivadavia; RP-ARG65REG2, two pages agree). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65)."
+  },
+  {
+    "id": "independiente-trelew",
+    "name": "Independiente (Trelew)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1972_(Argentina)",
+      "https://es.wikipedia.org/wiki/Torneo_Regional_(Argentina)"
+    ],
+    "notes": "ARG67-NAC-DATA: interior club of the Campeonato Nacional 1972 (es Wikipedia, printed 'Independiente', city Trelew; RP-ARG65REG2, two pages agree). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65)."
+  },
+  {
     "id": "ituzaingo-1965",
     "name": "Ituzaingó",
     "fullName": "Ituzaingó",
@@ -1003,6 +1082,17 @@
       "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1966_(Argentina)"
     ],
     "notes": "RP-11: Primera C 1965; Primera C 1966 participant, city Caseros (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "juventud-antoniana-salta",
+    "name": "Juventud Antoniana",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)",
+      "https://es.wikipedia.org/wiki/Torneo_Regional_(Argentina)"
+    ],
+    "notes": "ARG67-NAC-DATA: interior club of the Campeonato Nacional 1971 (es Wikipedia, printed 'Juventud Antoniana', city Salta; RP-ARG65REG2, two pages agree). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65)."
   },
   {
     "id": "juventud-de-bernal-1965",

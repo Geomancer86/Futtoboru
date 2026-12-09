@@ -257,12 +257,16 @@ class ArgentineSplitYearTests {
                     "club-sportivo-independiente-rivadavia", "club-atletico-san-martin-tucuman"),
             1969, List.of("club-sportivo-desamparados", "san-lorenzo-mar-del-plata-1965",
                     "club-atletico-san-martin-tucuman", "club-atletico-san-martin-mendoza", "talleres-cordoba"),
+            // ARG67-NAC-DATA: 1970-72 are the verified entrants (plazas fijas, then the Torneo Regional's), RP-ARG65REG2
             1970, List.of("gimnasia-y-esgrima-de-mendoza", "kimberley-mar-del-plata", "club-atletico-san-martin-tucuman",
-                    "talleres-cordoba"),
+                    "talleres-cordoba", "gimnasia-y-esgrima-de-jujuy", "club-atletico-san-martin-san-juan"),
             1971, List.of("club-atletico-belgrano", "gimnasia-y-esgrima-de-mendoza", "kimberley-mar-del-plata",
-                    "club-atletico-san-martin-tucuman"),
+                    "club-atletico-san-martin-tucuman", "guarani-antonio-franco-posadas", "don-orione-barranqueras",
+                    "club-atletico-san-martin-mendoza", "club-atletico-central-cordoba-santiago-del-estero",
+                    "juventud-antoniana-salta", "huracan-comodoro-rivadavia", "club-huracan-ingeniero-white"),
             1972, List.of("club-atletico-belgrano", "san-lorenzo-mar-del-plata-1965", "club-atletico-san-martin-tucuman",
-                    "club-atletico-san-martin-mendoza"));
+                    "club-atletico-san-martin-mendoza", "club-sportivo-desamparados", "bartolome-mitre-posadas",
+                    "independiente-trelew", "gimnasia-y-esgrima-de-mendoza"));
 
     /** ARG67-01b: each shipped row gives the same clubs in the same order as the old Java (seeded runs keep their order) */
     @Test
