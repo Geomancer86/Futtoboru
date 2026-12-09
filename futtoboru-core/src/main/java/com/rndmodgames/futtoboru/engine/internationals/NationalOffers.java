@@ -223,6 +223,10 @@ public final class NationalOffers {
         if (bodyCountry != null) {
             for (Map.Entry<String, String> b : bodyCountry.entrySet()) {
                 String country = b.getValue();
+                NationalData.Side side = data.side(country);
+                if (side != null && !side.existsOn(day)) {
+                    continue; // NAT-24b: the side does not exist yet
+                }
                 NationalData.Selection row = data.selection(country, day);
                 NationalData.Posts posts = data.posts(b.getKey(), day);
                 if (row == null || !"manager".equals(row.mode()) || (row.person() != null && !row.person().isBlank())

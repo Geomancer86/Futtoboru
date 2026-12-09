@@ -920,7 +920,7 @@ public class GameData {
         spec("tournament_fixture", "id", "str!", "competition", "str!", "stage", "str!", "group", "str", "date", "date!",
                 "home", "ref:country", "away", "ref:country", "homeSlot", "str", "awaySlot", "str", "venue", "str!",
                 "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
-        spec("national_side", "id", "str!", "country", "ref:country!", "tier", "int!", "strength", "num!",
+        spec("national_side", "id", "str!", "country", "ref:country!", "from", "date", "tier", "int!", "strength", "num!",
                 "colours", "strs", "homeGrounds", "strs", "standingSquad", "strs",
                 "nameHistory", "list:competition_name",
                 "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
