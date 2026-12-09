@@ -147,6 +147,9 @@ public class PeriodWordsGuardTest {
         if (key.endsWith(TacticWords.MODERN)) {
             return true; // TAC65-11: a modern-book variant, read only from the modern sheet (1958 on)
         }
+        if (key.endsWith("@manager")) {
+            return true; // ENGREV-12: the manager rung's words, read only by a career on that rung (useRungSource)
+        }
         if (EXCEPTIONS.containsKey(key)) {
             return true;
         }
