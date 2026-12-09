@@ -50,25 +50,36 @@ public final class InternationalPlay {
         }
         List<Club> clubs = ContractManager.uniqueClubs(game);
         for (CallUps.Fixture f : todays) {
-            NationalSelection.Squad home = squad(clubs, f, f.home());
-            NationalSelection.Squad away = squad(clubs, f, f.away());
+            NationalData nat = CallUps.national();
+            NationalManagers.Post homeManager = NationalManagers.ensure(game, nat, f.home(), f.date());
+            NationalManagers.Post awayManager = NationalManagers.ensure(game, nat, f.away(), f.date());
+            NationalSelection.Squad home = squad(clubs, f, f.home(), NationalManagers.nudge(homeManager, f.home()));
+            NationalSelection.Squad away = squad(clubs, f, f.away(), NationalManagers.nudge(awayManager, f.away()));
             if (home.men().size() < CallUps.SIDE || away.men().size() < CallUps.SIDE) {
                 Log.info(Log.ENGINE_MATCH, "InternationalPlay", "International " + f.id() + " not played: "
                         + home.men().size() + " and " + away.men().size() + " men called up");
                 continue;
             }
-            InternationalMatch.Result r = InternationalMatch.play(game, root, null, f, home, away);
+            InternationalMatch.Result r = InternationalMatch.play(game, root, null, f, home, away,
+                    NationalManagers.tactic(homeManager, f.date().atStartOfDay()),
+                    NationalManagers.tactic(awayManager, f.date().atStartOfDay()));
             NationalRecord.Entry e = new NationalRecord.Entry(f.id(), f.date().toString(), f.competition(), f.venue(),
                     r.home(), r.away(), r.homeGoals(), r.awayGoals(), names(home, r.homeScorerIds()),
                     names(away, r.awayScorerIds()), r.homeGoalMinutes(), r.awayGoalMinutes(), r.engine());
             game.getNationalRecord().add(e);
             played.add(e);
+            NationalManagers.result(game, nat, e); // NAT-13: the run of results judges a generated manager
         }
         return played;
     }
 
     /** The men the selectors called up for {@code f} for {@code country}, best first (the order of the choice). */
     static NationalSelection.Squad squad(List<Club> clubs, CallUps.Fixture f, String country) {
+        return squad(clubs, f, country, null);
+    }
+
+    static NationalSelection.Squad squad(List<Club> clubs, CallUps.Fixture f, String country,
+            java.util.function.ToDoubleFunction<NationalSelection.Chosen> nudge) {
         NationalData.Selection row = CallUps.rule(CallUps.national(), country, f.date());
         NationalData.SelectionRules rules = row == null ? null : row.rules();
         List<NationalSelection.Chosen> men = new ArrayList<>();
@@ -82,7 +93,8 @@ public final class InternationalPlay {
                 }
             }
         }
-        men.sort(Comparator.comparingDouble((NationalSelection.Chosen c) -> -NationalSelection.score(c.player(), rules))
+        men.sort(Comparator.comparingDouble((NationalSelection.Chosen c) -> -(NationalSelection.score(c.player(), rules)
+                + (nudge == null ? 0 : nudge.applyAsDouble(c))))
                 .thenComparing(c -> c.player().getId() != null ? c.player().getId() : Long.MAX_VALUE));
         return new NationalSelection.Squad(men);
     }

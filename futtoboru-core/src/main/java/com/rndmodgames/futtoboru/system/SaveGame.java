@@ -337,6 +337,9 @@ public class SaveGame implements Serializable {
     private List<com.rndmodgames.futtoboru.data.FixtureOffer> fixtureOffers = new ArrayList<>();
     /** NAT-07 (D88): the internationals played, oldest first (optional; absent in older saves). */
     private List<com.rndmodgames.futtoboru.engine.internationals.NationalRecord.Entry> nationalRecord;
+    /** NAT-13 (D88): each side's manager, and the appointments and dismissals the paper reports (optional). */
+    private List<com.rndmodgames.futtoboru.engine.internationals.NationalManagers.Post> nationalManagers;
+    private List<com.rndmodgames.futtoboru.engine.internationals.NationalManagers.News> nationalManagerNews;
     /** QOL-12: the secretary's pencil notes, by player id as text (optional; absent in older saves). */
     private java.util.Map<String, String> playerNotes = new java.util.TreeMap<>();
     /** CRAM-WORLD: the world options the career began with (WorldOptions keys; optional, saveVersion 3). */
@@ -1065,6 +1068,22 @@ public class SaveGame implements Serializable {
             nationalRecord = new ArrayList<>();
         }
         return nationalRecord;
+    }
+
+    /** @return the national managers in post (never null, live list) */
+    public List<com.rndmodgames.futtoboru.engine.internationals.NationalManagers.Post> getNationalManagers() {
+        if (nationalManagers == null) {
+            nationalManagers = new ArrayList<>();
+        }
+        return nationalManagers;
+    }
+
+    /** @return the national managers' appointments and dismissals, oldest first (never null, live list) */
+    public List<com.rndmodgames.futtoboru.engine.internationals.NationalManagers.News> getNationalManagerNews() {
+        if (nationalManagerNews == null) {
+            nationalManagerNews = new ArrayList<>();
+        }
+        return nationalManagerNews;
     }
 
     /** @return every note, player id (as text) to text; never null, read-only */

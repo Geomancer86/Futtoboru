@@ -65,6 +65,14 @@ public final class InternationalMatch {
                 new Side(f.away(), CallUps.countryName(f.away()), away, null), f.venue(), false);
     }
 
+    /** NAT-13: as above, each side with its manager's tactic (null: the era's committee pick). */
+    public static Result play(SaveGame game, RandomSource root, MatchEngine engine, CallUps.Fixture f,
+            NationalSelection.Squad home, NationalSelection.Squad away, Tactic homeTactic, Tactic awayTactic) {
+        return play(game, root, engine, f.id(), f.date().atTime(KICK_OFF),
+                new Side(f.home(), CallUps.countryName(f.home()), home, homeTactic),
+                new Side(f.away(), CallUps.countryName(f.away()), away, awayTactic), f.venue(), false);
+    }
+
     /**
      * @param engine  the engine to play on; null for the game's ({@link MatchEngines#forGame})
      * @param key     the match's stable key (the fixture's data id)
