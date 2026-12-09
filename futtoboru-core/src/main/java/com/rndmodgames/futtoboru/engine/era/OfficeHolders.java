@@ -256,6 +256,13 @@ public final class OfficeHolders {
         String country = AuthorityOverview.countryOf(data, body, day, c -> DatabaseLoader.getInstance().getCountryByDataId(c));
         List<BlocVote.Option> options = options(candidates, rng, day);
         // ASM-05: the electorate votes through the meetings' weighted electorate vote (blocs: needs + trust + favours)
+        if (candidates.get(0).incumbent() != null) { // ASM-06: the sitting chair lobbies the groups by the player's table (D31)
+            List<String> groups = new ArrayList<>();
+            for (BlocVote.Group g : BlocVote.groups(game, body.id(), country, electorate, day)) {
+                groups.add(g.id());
+            }
+            Lobby.seekReelection(game, body.id(), groups, day, rng);
+        }
         BlocVote.Result result = Meetings.electorateVote(game, body.id(), country, electorate, day, options, votes);
         int win = result.winner();
         game.getBlocs().put(VOTE + key(body, office), BlocVote.encode(day, result, options));

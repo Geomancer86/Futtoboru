@@ -49,6 +49,24 @@ public class BodiesTreeTable extends VisTable {
     public static final String BLOC_LINE = "gbh-bloc-";
     /** ASM-03: the bloc lines of a body, "bloc id|text" each (null = none shown) */
     private final Function<Body, List<String>> blocLines;
+    /** ASM-06: name prefix of a lobby button, + body id + "/" + bloc id + "/" + action id */
+    public static final String LOBBY_BUTTON = "gbh-lobby-";
+    /** ASM-06: name prefix of the line that says why a lobby action moved a bloc, + body id */
+    public static final String LOBBY_RESULT = "gbh-lobby-result-";
+
+    /** ASM-06: the lobby actions the player may take toward a bloc of a body (null = none offered) */
+    public interface Lobbying {
+        /** the action ids offered, in order */
+        List<String> actions();
+
+        boolean can(Body body, String bloc, String action);
+
+        /** takes the action; returns the line that says why the stance moved */
+        String take(Body body, String bloc, String action);
+    }
+
+    private Lobbying lobbying;
+    private final java.util.Map<String, String> lobbyResult = new java.util.HashMap<>();
 
     /**
      * @param clubs    the clubs that sit in a body on the date (empty when it lists seats)
@@ -78,6 +96,13 @@ public class BodiesTreeTable extends VisTable {
         this.clubs = clubs;
         this.clubLink = clubLink;
         rebuild();
+    }
+
+    /** ASM-06: offers the lobby actions under each bloc line */
+    public BodiesTreeTable withLobbying(Lobbying lobbying) {
+        this.lobbying = lobbying;
+        rebuild();
+        return this;
     }
 
     private void rebuild() {
@@ -157,6 +182,15 @@ public class BodiesTreeTable extends VisTable {
                 VisLabel bloc = line(bl.substring(bar + 1), false);
                 bloc.setName(BLOC_LINE + b.id() + "/" + bl.substring(0, bar));
                 box.add(bloc).width(w).left().row();
+                String id = bl.substring(0, bar);
+                if (lobbying != null && !id.startsWith("forecast-") && !id.startsWith("vote-")) {
+                    box.add(lobbyButtons(b, id)).left().row();
+                }
+            }
+            if (lobbyResult.containsKey(b.id())) {
+                VisLabel result = line(lobbyResult.get(b.id()), false);
+                result.setName(LOBBY_RESULT + b.id());
+                box.add(result).width(w).left().row();
             }
             String meeting = node.nextMeeting() == null ? LanguageModLoader.getValue("gbh_no_meeting")
                     : LanguageModLoader.format("gbh_next_meeting", GameFormat.mediumDate(node.nextMeeting()));
@@ -165,6 +199,34 @@ public class BodiesTreeTable extends VisTable {
         }
         row.add(box).left();
         return row;
+    }
+
+    private VisTable lobbyButtons(Body b, String bloc) {
+        VisTable t = new VisTable(true);
+        t.defaults().left();
+        float w = CompetitionUi.PARAGRAPH_WIDTH;
+        float used = 0;
+        for (String action : lobbying.actions()) {
+            VisTextButton button = new VisTextButton(LanguageModLoader.getValue(com.rndmodgames.futtoboru.engine.era.Lobby.buttonKey(action)));
+            button.setName(LOBBY_BUTTON + b.id() + "/" + bloc + "/" + action);
+            button.setDisabled(!lobbying.can(b, bloc, action));
+            button.addListener(new ChangeListener() {
+                @Override
+                public void changed(ChangeEvent event, Actor actor) {
+                    if (!button.isDisabled()) {
+                        lobbyResult.put(b.id(), lobbying.take(b, bloc, action));
+                        rebuild();
+                    }
+                }
+            });
+            if (used + button.getPrefWidth() > w && used > 0) { // wrap into the next row, never wider than the box
+                t.row();
+                used = 0;
+            }
+            t.add(button).left();
+            used += button.getPrefWidth() + UiTheme.space("xs");
+        }
+        return t;
     }
 
     private static VisLabel line(String text, boolean dim) {

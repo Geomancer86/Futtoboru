@@ -295,7 +295,8 @@ public final class Needs {
     /** how much the player knows of a bloc: his own club's blocs well, the others little (distance, D46) */
     public static double knowledge(SaveGame game, String bloc, LocalDate day) {
         Club mine = game == null ? null : game.getCurrentClub();
-        return mine != null && Blocs.blocsOf(game, mine, day).contains(bloc) ? KNOWN_OWN : KNOWN_OTHER;
+        double base = mine != null && Blocs.blocsOf(game, mine, day).contains(bloc) ? KNOWN_OWN : KNOWN_OTHER;
+        return clamp(base + Lobby.knowledge(game, bloc)); // ASM-06: meetings, letters and polls narrow the spread
     }
 
     /** "pressing safety (4 stars)": the need's word and dimension, with the stars the observer sees */
