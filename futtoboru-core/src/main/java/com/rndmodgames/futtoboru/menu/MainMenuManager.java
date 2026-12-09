@@ -146,6 +146,12 @@ public class MainMenuManager {
     private com.rndmodgames.futtoboru.tables.club.StaffScreenTable staffScreenTable = null; // POL-10
     private com.rndmodgames.futtoboru.tables.competitions.WorldCupScreenTable worldCupScreenTable = null; // H-14c
     private com.rndmodgames.futtoboru.tables.national.NationalDeskScreenTable nationalDeskScreenTable = null; // NAT-14a
+    private com.rndmodgames.futtoboru.tables.national.NationalPoolScreenTable nationalPoolScreenTable = null; // NAT-15
+    private com.rndmodgames.futtoboru.tables.national.NationalMatchScreenTable nationalMatchScreenTable = null; // NAT-19
+    /** NAT-19: the stand-in club the national side's tactics are edited on (null: the player's own club) */
+    private com.rndmodgames.futtoboru.data.Club nationalTacticClub = null;
+    private com.rndmodgames.futtoboru.tables.national.NationalHistoryScreenTable nationalHistoryScreenTable = null; // NAT-23
+    private String selectedNationalSide = null; // NAT-23: the country id whose history is shown
     // MC-05: the governing body a link opened (null = the tree of all of them)
     private com.rndmodgames.futtoboru.data.Authority selectedAuthority = null;
     private com.rndmodgames.futtoboru.tables.authority.AuthoritiesScreenTable authoritiesScreenTable = null;
@@ -181,6 +187,12 @@ public class MainMenuManager {
         staffScreenTable = new com.rndmodgames.futtoboru.tables.club.StaffScreenTable(game); // POL-10
         worldCupScreenTable = new com.rndmodgames.futtoboru.tables.competitions.WorldCupScreenTable(game); // H-14c
         nationalDeskScreenTable = new com.rndmodgames.futtoboru.tables.national.NationalDeskScreenTable(game); // NAT-14a
+        nationalDeskScreenTable.setMenuManager(this);
+        nationalPoolScreenTable = new com.rndmodgames.futtoboru.tables.national.NationalPoolScreenTable(game); // NAT-15
+        nationalPoolScreenTable.setMenuManager(this);
+        nationalMatchScreenTable = new com.rndmodgames.futtoboru.tables.national.NationalMatchScreenTable(game); // NAT-19
+        nationalMatchScreenTable.setMenuManager(this);
+        nationalHistoryScreenTable = new com.rndmodgames.futtoboru.tables.national.NationalHistoryScreenTable(game); // NAT-23
         authoritiesScreenTable = new com.rndmodgames.futtoboru.tables.authority.AuthoritiesScreenTable(game);
         authoritiesScreenTable.setMenuManager(this);
         authorityScreenTable = new AuthorityScreenTable(game);
@@ -498,6 +510,11 @@ public class MainMenuManager {
             com.rndmodgames.futtoboru.data.Competition cup = selectedCup;
             return cup == null ? null
                     : new NavigationHistory.Subject(cup.getName(), cup, () -> selectedCup = cup);
+        case NATIONAL_HISTORY:
+            String side = selectedNationalSide;
+            return side == null ? null : new NavigationHistory.Subject(
+                    com.rndmodgames.futtoboru.engine.internationals.CallUps.countryName(side), side,
+                    () -> selectedNationalSide = side);
         case COUNTRY:
             com.rndmodgames.futtoboru.data.Country country = selectedCountry;
             return country == null ? null
@@ -864,6 +881,28 @@ public class MainMenuManager {
             parentTable.add(nationalDeskScreenTable).grow();
             break;
 
+        // NAT-15: the national manager's squad pool
+        case NATIONAL_POOL:
+            nationalPoolScreenTable.updateDynamicComponents();
+            parentTable.add(nationalPoolScreenTable).grow();
+            break;
+
+        // NAT-19: the player's international on its match day
+        case NATIONAL_MATCH:
+            nationalMatchScreenTable.updateDynamicComponents();
+            parentTable.add(nationalMatchScreenTable).grow();
+            break;
+
+        // NAT-23: a national side's history
+        case NATIONAL_HISTORY:
+            if (selectedNationalSide == null) {
+                redirectTo(GameScreenId.NATIONAL_DESK);
+                return;
+            }
+            nationalHistoryScreenTable.updateDynamicComponents(selectedNationalSide);
+            parentTable.add(nationalHistoryScreenTable).grow();
+            break;
+
         // POL-10: the club's staff posts
         case STAFF:
             if (currentClub == null) {
@@ -923,11 +962,11 @@ public class MainMenuManager {
 
         case TACTICS:
             // TAC-04: the tactic sheet (from the team sheet's tactics card or the match hub's orders)
-            if (currentClub == null) {
+            if (currentClub == null && nationalTacticClub == null) {
                 redirectTo(GameScreenId.HOME);
                 return;
             }
-            tacticSheetScreenTable.setCurrentClub(currentClub);
+            tacticSheetScreenTable.setCurrentClub(nationalTacticClub != null ? nationalTacticClub : currentClub);
             tacticSheetScreenTable.updateDynamicComponents();
             parentTable.add(com.rndmodgames.futtoboru.ui.UiScroll.vertical(tacticSheetScreenTable)).grow();
             break;
@@ -1449,6 +1488,20 @@ public class MainMenuManager {
             nationalDeskScreenTable.updateDynamicComponents(); // NAT-14a: call-ups and results show on their day
             break;
 
+        case NATIONAL_POOL:
+            nationalPoolScreenTable.updateDynamicComponents(); // NAT-15
+            break;
+
+        case NATIONAL_MATCH:
+            nationalMatchScreenTable.updateDynamicComponents(); // NAT-19
+            break;
+
+        case NATIONAL_HISTORY:
+            if (selectedNationalSide != null) {
+                nationalHistoryScreenTable.updateDynamicComponents(selectedNationalSide); // NAT-23
+            }
+            break;
+
         case STAFF:
             staffScreenTable.updateDynamicComponents(); // POL-10: a hire or a new day shows at once
             break;
@@ -1792,6 +1845,11 @@ public class MainMenuManager {
         this.selectedCountry = country;
     }
 
+    /** NAT-23: the national side whose history a link opened (shown by {@link GameScreenId#NATIONAL_HISTORY}). */
+    public void setSelectedNationalSide(String country) {
+        this.selectedNationalSide = country == null ? null : country.intern();
+    }
+
     /** MC-05: the governing body a link opened (shown by {@link GameScreenId#AUTHORITIES}); null shows the tree. */
     public void setSelectedAuthority(com.rndmodgames.futtoboru.data.Authority authority) {
         this.selectedAuthority = authority;
@@ -1894,8 +1952,83 @@ public class MainMenuManager {
         watchLauncher.accept(session);
     }
 
+    /**
+     * NAT-19: opens the match screen of the player's international; the page the player came from is where he lands
+     * after it (the national desk when he came from anywhere else than the desk).
+     */
+    public void openNationalMatch() {
+        settleNationalTactic();
+        navigation.setBeforeMatch(GameScreenId.NATIONAL_DESK); // the match ends on the national desk
+        setActiveMainScreen(GameScreenId.NATIONAL_MATCH);
+    }
+
+    /** NAT-19: the national side's tactics, edited as a club's on a stand-in made from its squad; Back returns here. */
+    public void openNationalTactics(com.rndmodgames.futtoboru.data.Club standIn) {
+        nationalTacticClub = standIn;
+        setActiveMainScreen(GameScreenId.TACTICS);
+    }
+
+    /**
+     * NAT-19: what was edited on the national side's tactic sheet (its tactic in force) becomes the tactic the side is
+     * played with, kept on its state; the stand-in is let go.
+     */
+    public void settleNationalTactic() {
+        com.rndmodgames.futtoboru.data.Club club = nationalTacticClub;
+        nationalTacticClub = null;
+        com.rndmodgames.futtoboru.system.SaveGame save = currentGame;
+        String country = com.rndmodgames.futtoboru.engine.internationals.NationalJob.country(save);
+        if (club == null || country == null) {
+            return;
+        }
+        com.rndmodgames.futtoboru.data.Tactic active = com.rndmodgames.futtoboru.engine.tactics.TacticLibrary.active(club);
+        if (active != null) {
+            com.rndmodgames.futtoboru.engine.internationals.NationalSideState.of(save, country).setTactic(active.copy());
+        }
+        club.setPlayers(new java.util.ArrayList<>());
+        club.setTeamSheet(null);
+    }
+
+    /** NAT-19: after the match the player lands where the match day began: the national desk. */
+    public void leaveNationalMatch() {
+        setActiveMainScreen(navigation.takeBeforeMatch());
+    }
+
+    /** NAT-19: the bar's main action follows the day (the match played, Continue again). */
+    public void refreshTopBar() {
+        if (topMenuTable != null) {
+            topMenuTable.setMainContainerButton();
+        }
+    }
+
+    /** NAT-19: the player's international readied to be watched on the ECS world; false when it cannot be. */
+    public boolean watchNational() {
+        if (watchLauncher == null) {
+            return false;
+        }
+        com.rndmodgames.futtoboru.engine.FuttoboruGameEngine.WatchSession session =
+                ((com.rndmodgames.futtoboru.game.Futtoboru) gameRef).getGameEngine().startNationalWatch();
+        if (session == null) {
+            return false;
+        }
+        watchLauncher.accept(session);
+        return true;
+    }
+
+    /** NAT-19: true when the player's international can be watched here. */
+    public boolean canWatchNational() {
+        return watchLauncher != null && ((com.rndmodgames.futtoboru.game.Futtoboru) gameRef).getGameEngine().canWatchNational();
+    }
+
     /** The watched match is over: record it and show its result, as the top bar's Match Result does. */
     public void matchWatched(com.rndmodgames.futtoboru.engine.FuttoboruGameEngine.WatchSession session) {
+        if (session.isNational()) { // NAT-19: recorded in the national record; the national screen tells it
+            ((com.rndmodgames.futtoboru.game.Futtoboru) gameRef).getGameEngine().finishWatch(session);
+            setActiveMainScreen(GameScreenId.NATIONAL_MATCH);
+            if (topMenuTable != null) {
+                topMenuTable.setMainContainerButton();
+            }
+            return;
+        }
         if (session.readOnly()) { // F-07: nothing to record, back to the match's report
             showMatchResult(session.prepared().match());
             return;

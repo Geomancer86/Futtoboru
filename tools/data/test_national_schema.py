@@ -55,7 +55,7 @@ def pack(tmp_path):
     shutil.copytree(ROOT.parent / "mods" / "language", tmp_path / "mods" / "language")
     manifest = dst / "core" / "pack.json"
     m = json.loads(manifest.read_text(encoding="utf-8"))
-    m["files"] += ["internationals/editions.json", "internationals/posts.json"]
+    m["files"] += [f for f in ["internationals/editions.json", "internationals/posts.json"] if f not in m["files"]]
     manifest.write_text(json.dumps(m), encoding="utf-8")
     write(dst, "editions", EDITIONS)
     write(dst, "windows", WINDOWS)
@@ -177,3 +177,17 @@ def test_selection_fields_rejected(pack):
         (lambda s: s.pop("matchFeeCurrency"), "`matchFee` needs `matchFeeCurrency`"),
         (lambda s: s.update({"playerMayRefuse": "yes"}), "true/false"),
     ])
+
+
+def test_shipped_posts_rows_cover_1965_and_do_not_overlap():
+    """NAT-16: the shipped placeholder posts rows: every body has a trainer, physio and doctor in 1965, none twice."""
+    rows = json.loads((ROOT / "core" / "internationals" / "posts.json").read_text(encoding="utf-8"))
+    assert rows and all(r["confidence"] == "placeholder" and r["notes"] for r in rows)
+    by_body = {}
+    for r in rows:
+        by_body.setdefault(r["body"], []).append(r)
+    for body, rs in by_body.items():
+        now = [r for r in rs if r["from"] <= "1965-01-01" and ("until" not in r or r["until"] > "1965-01-01")]
+        assert len(now) == 1, body
+        roles = {p["id"] for p in now[0]["posts"]}
+        assert {"trainer", "physio", "doctor"} <= roles, body

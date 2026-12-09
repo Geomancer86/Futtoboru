@@ -24,6 +24,7 @@ import com.rndmodgames.futtoboru.engine.recruitment.TransferDeadline;
 import com.rndmodgames.futtoboru.engine.tactics.RoleCatalogue;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.ui.TacticBoard;
 import com.rndmodgames.futtoboru.ui.TacticBoardPanel;
 import com.rndmodgames.localization.LanguageModLoader;
 
@@ -61,6 +62,19 @@ public final class TacticBoardEdit implements TacticBoardPanel.Controller {
         this.tactic = tactic;
         this.save = save;
         this.managed = managed;
+    }
+
+    private com.rndmodgames.futtoboru.engine.random.RandomSource root;
+
+    /** TB-09: the dice stream the club's views of the opponent's men are read with (the screen's game stream) */
+    public TacticBoardEdit withRandom(com.rndmodgames.futtoboru.engine.random.RandomSource random) {
+        this.root = random;
+        return this;
+    }
+
+    @Override
+    public TacticBoard.Opposition opposition() {
+        return TacticBoardModel.opposition(save, club, root);
     }
 
     /** true when this edit was made for {@code c} and {@code g} (the screen makes a new one otherwise) */

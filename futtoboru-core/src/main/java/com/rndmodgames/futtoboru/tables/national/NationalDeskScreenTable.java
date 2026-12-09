@@ -3,13 +3,21 @@ package com.rndmodgames.futtoboru.tables.national;
 import java.time.LocalDate;
 
 import com.badlogic.gdx.Game;
+import java.util.ArrayList;
+import java.util.List;
+
+import com.badlogic.gdx.scenes.scene2d.Actor;
+import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
 import com.kotcrab.vis.ui.widget.VisLabel;
+import com.kotcrab.vis.ui.widget.VisSelectBox;
+import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.kotcrab.vis.ui.widget.VisScrollPane;
 import com.kotcrab.vis.ui.widget.VisTable;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.engine.internationals.AiWindows;
 import com.rndmodgames.futtoboru.engine.internationals.CallUps;
 import com.rndmodgames.futtoboru.engine.internationals.NationalDesk;
+import com.rndmodgames.futtoboru.engine.internationals.NationalFriendlies;
 import com.rndmodgames.futtoboru.engine.internationals.NationalRecord;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.system.SaveGame;
@@ -36,6 +44,21 @@ public class NationalDeskScreenTable extends VisTable {
     public static final String SQUAD_NAME = "nat-desk-squad";
     public static final String RESULTS_NAME = "nat-desk-results";
     public static final String NONE_NAME = "nat-desk-none";
+    public static final String POOL_BUTTON_NAME = "nat-desk-pool";
+    public static final String HISTORY_NAME = "nat-desk-history";
+    /** NAT-23: the name of a side's history link is this plus the country id */
+    public static final String HISTORY_LINK_PREFIX = "nat-desk-history-";
+    public static final String ARRANGE_NAME = "nat-desk-arrange";
+    public static final String ARRANGE_REPLY_NAME = "nat-desk-arrange-reply";
+    /** the last answer to an offer, kept across the rebuild */
+    private String reply;
+    /** NAT-16: the staff card and its pieces (a post's card, its short list button, a man, his Hire button) */
+    public static final String STAFF_NAME = NationalStaffCard.CARD_NAME;
+    public static final String STAFF_NONE_NAME = NationalStaffCard.NONE_NAME;
+    public static final String STAFF_SLOT_NAME = NationalStaffCard.SLOT_NAME;
+    public static final String STAFF_SHOW_NAME = NationalStaffCard.SHOW_NAME;
+    public static final String STAFF_MAN_NAME = NationalStaffCard.CANDIDATE_NAME;
+    public static final String STAFF_HIRE_NAME = NationalStaffCard.HIRE_NAME;
 
     /** the words of the standing bands 1..5 (D46: a word with its stars) */
     private static final String[] CONFIDENCE_KEYS = { "nat_conf_1", "nat_conf_2", "nat_conf_3", "nat_conf_4",
@@ -43,6 +66,13 @@ public class NationalDeskScreenTable extends VisTable {
 
     private final Game game;
     private final VisTable content = new VisTable(false);
+    private com.rndmodgames.futtoboru.menu.MainMenuManager menuManager;
+
+    /** NAT-15: the manager the squad button goes through */
+    public void setMenuManager(com.rndmodgames.futtoboru.menu.MainMenuManager menuManager) {
+        this.menuManager = menuManager;
+    }
+    private final NationalStaffCard staffCard = new NationalStaffCard();
 
     public NationalDeskScreenTable(Game parent) {
         super(true);
@@ -80,6 +110,10 @@ public class NationalDeskScreenTable extends VisTable {
                 : LanguageModLoader.getValue("nat_desk_no_club"), "text.secondary");
         content.add(post).padLeft(pad).padTop(UiTheme.space("md")).left().row();
 
+        VisTable staff = staffCard.build(save, desk.country(), Futtoboru.randomOf((Futtoboru) game),
+                this::updateDynamicComponents); // NAT-16
+        content.add(staff).padLeft(pad).padTop(UiTheme.space("md")).left().row();
+
         VisTable standing = card(STANDING_NAME, LanguageModLoader.getValue("nat_desk_standing"));
         String word = LanguageModLoader.getValue(CONFIDENCE_KEYS[desk.confidenceBand() - 1]);
         line(standing, PerceptionStars.withText(word, PerceptionStars.whole(desk.confidenceBand())), "text.primary");
@@ -110,8 +144,22 @@ public class NationalDeskScreenTable extends VisTable {
                 line(squad, LanguageModLoader.format("nat_desk_man", name(m), m.club() == null ? "" : m.club().getName()),
                         "text.primary");
             }
+            com.kotcrab.vis.ui.widget.VisTextButton name = new com.kotcrab.vis.ui.widget.VisTextButton(
+                    LanguageModLoader.getValue("nat_desk_name_squad"));
+            name.setName(POOL_BUTTON_NAME);
+            name.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
+                @Override
+                public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
+                    if (menuManager != null) {
+                        menuManager.setActiveMainScreen(com.rndmodgames.futtoboru.menu.GameScreenId.NATIONAL_POOL);
+                    }
+                }
+            });
+            squad.add(name).left().padLeft(UiTheme.space("md")).row();
             content.add(squad).padLeft(pad).padTop(UiTheme.space("md")).left().row();
         }
+
+        content.add(arrangeCard(save, day, side)).padLeft(pad).padTop(UiTheme.space("md")).left().row();
 
         VisTable results = card(RESULTS_NAME, LanguageModLoader.getValue("nat_desk_results"));
         if (desk.results().isEmpty()) {
@@ -123,7 +171,131 @@ public class NationalDeskScreenTable extends VisTable {
                     competition(e.competition())), "text.primary");
         }
         content.add(results).padLeft(pad).padTop(UiTheme.space("md")).left().row();
+
+        // NAT-23: the history page of the side and of each side it meets or met
+        VisTable history = card(HISTORY_NAME, LanguageModLoader.getValue("nat23_histories"));
+        java.util.Set<String> sides = new java.util.LinkedHashSet<>();
+        sides.add(desk.country());
+        for (CallUps.Fixture f : desk.fixtures()) {
+            sides.add(f.home());
+            sides.add(f.away());
+        }
+        for (NationalRecord.Entry e : desk.results()) {
+            sides.add(e.home());
+            sides.add(e.away());
+        }
+        for (String s : sides) {
+            com.kotcrab.vis.ui.widget.LinkLabel link = new com.kotcrab.vis.ui.widget.LinkLabel(
+                    LanguageModLoader.format("nat23_link", CallUps.countryName(s)));
+            link.setName(HISTORY_LINK_PREFIX + s);
+            link.setListener(url -> {
+                if (menuManager != null) {
+                    menuManager.setSelectedNationalSide(s);
+                    menuManager.setActiveMainScreen(com.rndmodgames.futtoboru.menu.GameScreenId.NATIONAL_HISTORY);
+                }
+            });
+            history.add(link).left().padLeft(UiTheme.space("md")).row();
+        }
+        content.add(history).padLeft(pad).padTop(UiTheme.space("md")).left().row();
         content.add().height(UiTheme.space("lg")).row();
+    }
+
+    /** NAT-18: offer a friendly inside a window of the body, to a side whose body has one open; the answer shows below. */
+    private VisTable arrangeCard(SaveGame save, LocalDate today, String side) {
+        VisTable card = card(ARRANGE_NAME, LanguageModLoader.getValue("nat18_title"));
+        List<LocalDate> days = NationalFriendlies.days(save, today);
+        if (days.isEmpty()) {
+            line(card, LanguageModLoader.getValue("nat18_none"), "text.secondary");
+        } else {
+            line(card, LanguageModLoader.getValue("nat18_hint"), "text.secondary");
+            VisSelectBox<String> date = new VisSelectBox<>();
+            date.setName("nat-arrange-date");
+            String[] dayLabels = new String[days.size()];
+            for (int i = 0; i < dayLabels.length; i++) {
+                dayLabels[i] = GameFormat.mediumDate(days.get(i));
+            }
+            date.setItems(dayLabels);
+            VisSelectBox<String> opponent = new VisSelectBox<>();
+            opponent.setName("nat-arrange-opponent");
+            List<String> sides = new ArrayList<>();
+            ChangeListener refill = new ChangeListener() {
+                @Override
+                public void changed(ChangeEvent event, Actor actor) {
+                    fillOpponents(save, days.get(Math.max(0, date.getSelectedIndex())), opponent, sides);
+                }
+            };
+            date.addListener(refill);
+            fillOpponents(save, days.get(0), opponent, sides);
+            VisSelectBox<String> venue = new VisSelectBox<>();
+            venue.setName("nat-arrange-venue");
+            venue.setItems(LanguageModLoader.getValue("nat18_home"), LanguageModLoader.getValue("nat18_away"));
+            VisTextButton offer = new VisTextButton(LanguageModLoader.getValue("nat18_offer"));
+            offer.setName("nat-arrange-offer");
+            offer.addListener(new ChangeListener() {
+                @Override
+                public void changed(ChangeEvent event, Actor actor) {
+                    if (sides.isEmpty()) {
+                        return;
+                    }
+                    LocalDate d = days.get(Math.max(0, date.getSelectedIndex()));
+                    String other = sides.get(Math.max(0, opponent.getSelectedIndex()));
+                    NationalFriendlies.Reply r = NationalFriendlies.offer(save, today, d, other,
+                            venue.getSelectedIndex() == 0);
+                    reply = LanguageModLoader.format(r.accepted() ? "nat18_accepted" : "nat18_declined",
+                            CallUps.countryName(other), GameFormat.mediumDate(d),
+                            LanguageModLoader.getValue(reasonKey(r.reason())));
+                    updateDynamicComponents();
+                }
+            });
+            VisTable row = new VisTable(true);
+            row.add(date).left();
+            row.add(opponent).left();
+            row.add(venue).left();
+            row.add(offer).left();
+            card.add(row).left().padLeft(UiTheme.space("md")).row();
+        }
+        if (reply != null) {
+            VisLabel answer = prose(reply, "text.primary");
+            answer.setName(ARRANGE_REPLY_NAME);
+            card.add(answer).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest())
+                    .padLeft(UiTheme.space("md")).row();
+        }
+        return card;
+    }
+
+    private static String reasonKey(String reason) {
+        switch (reason) {
+        case NationalFriendlies.R_ACCEPTED:
+            return "nat18_reason_accepted";
+        case NationalFriendlies.R_NO_POST:
+            return "nat18_reason_no_post";
+        case NationalFriendlies.R_BODY_ARRANGES:
+            return "nat18_reason_body_arranges";
+        case NationalFriendlies.R_NO_WINDOW:
+            return "nat18_reason_no_window";
+        case NationalFriendlies.R_NOTICE:
+            return "nat18_reason_notice";
+        case NationalFriendlies.R_NO_SIDE:
+            return "nat18_reason_no_side";
+        case NationalFriendlies.R_THEIR_WINDOW:
+            return "nat18_reason_their_window";
+        case NationalFriendlies.R_BUSY:
+            return "nat18_reason_busy";
+        case NationalFriendlies.R_LIMIT:
+            return "nat18_reason_limit";
+        default:
+            return "nat18_reason_declined";
+        }
+    }
+
+    private static void fillOpponents(SaveGame save, LocalDate day, VisSelectBox<String> box, List<String> sides) {
+        sides.clear();
+        sides.addAll(NationalFriendlies.opponents(save, day));
+        String[] names = new String[sides.size()];
+        for (int i = 0; i < names.length; i++) {
+            names[i] = CallUps.countryName(sides.get(i));
+        }
+        box.setItems(names);
     }
 
     private static String competition(String c) {

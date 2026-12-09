@@ -767,7 +767,7 @@ SPECS = {
     # NP-04: a regional paper: the pool regions it covers (none = the fallback), its voice (tone, house phrases, the
     # clubs it favours and needles, how much gossip it prints) and its look (palette, rule, masthead, columns)
     "press_paper": {"id": ("str", True), "name": ("str", True), "tagline": ("str", True),
-                    "regions": ("refs:pool-region", True), "tone": ("enum:paper_tone", True),
+                    "regions": ("refs?:pool-region", True), "tone": ("enum:paper_tone", True),  # ARGD-06: a season pack may define them (soft)
                     "palette": ("enum:paper_palette", True), "rule": ("enum:paper_rule", True),
                     "mastheadScale": ("enum:paper_masthead_scale", True), "mastheadAlign": ("enum:paper_align", True),
                     "columns": ("int", True), "headings": ("enum:paper_headings", True),
@@ -1095,7 +1095,8 @@ SPECS = {
                            "away": ("ref:country", False), "homeSlot": ("str", False), "awaySlot": ("str", False),
                            "venue": ("str", True), "confidence": ("enum:data_confidence", True),
                            "sources": ("strs", True), "notes": ("str", False)},
-    "national_side": {"id": ("str", True), "country": ("ref:country", True), "tier": ("int", True),
+    "national_side": {"id": ("str", True), "country": ("ref:country", True), "from": ("date", False),
+                      "tier": ("int", True),
                       "strength": ("num", True), "colours": ("strs", False), "homeGrounds": ("strs", False),
                       "standingSquad": ("strs", False), "confidence": ("enum:data_confidence", True),
                       # NAT-D-ROI: the names the side bore by date (Irish Free State, Eire, Republic of Ireland)
@@ -6172,6 +6173,79 @@ def check_tactics_roles(data, where: str, rep: Report, root: Path | None = None)
                              f"(season {era_seasons[ev]}: expected {era_seasons[ev] + delta})")
 
 
+def check_board_skins(data, where: str, rep: Report):
+    """TB-11 (D90): ui/board_skins.json, the looks of the tactics board. `skins`: unique kebab `id`, `nameKey`, `status`,
+    `source` and `note` text, colours `ground`, `line`, `discRim`, `labelPlace`, `labelMan`, `labelRole` (#RRGGBB or
+    token:<name>), numbers `groundScale` and `lineAlpha` (0..1), `lineWidth` (> 0), optional `discFill`,
+    `discRounded`, `stripes` {count, color, alpha}. `eras`: unique `id`, `from` date, `skin` an id above, a `source`.
+    Same reading as TacticBoardSkins.java."""
+    if not isinstance(data, dict):
+        rep.error(where, "expected an object")
+        return
+    if data.get("version") != 1:
+        rep.error(where, "`version` must be 1")
+    if data.get("confidence") not in DATA_CONFIDENCE:
+        rep.error(where, f"`confidence` must be one of {sorted(DATA_CONFIDENCE)}")
+    colour = re.compile(r"#[0-9A-Fa-f]{6}|token:[a-z][a-z0-9.]*")
+    ids = set()
+    for i, r in enumerate(data.get("skins") or []):
+        w = f"{where}.skins[{i}]"
+        if not isinstance(r, dict):
+            rep.error(w, "a skin must be an object")
+            continue
+        rid = r.get("id")
+        if not isinstance(rid, str) or not re.fullmatch(r"[a-z][a-z0-9-]*", rid):
+            rep.error(w, "`id` must be lower-case kebab text")
+        elif rid in ids:
+            rep.error(w, f"duplicate skin `{rid}`")
+        else:
+            ids.add(rid)
+        for k in ("nameKey", "status", "source", "note"):
+            if not isinstance(r.get(k), str) or not r[k].strip():
+                rep.error(w, f"`{k}` must be text")
+        for k in ("ground", "line", "discRim", "labelPlace", "labelMan", "labelRole", "discFill"):
+            v = r.get(k)
+            if v is None and k == "discFill":
+                continue
+            if not isinstance(v, str) or not colour.fullmatch(v):
+                rep.error(w, f"`{k}` must be #RRGGBB or token:<name>")
+        for k in ("groundScale", "lineAlpha"):
+            v = r.get(k)
+            if not isinstance(v, (int, float)) or isinstance(v, bool) or not 0 <= v <= 1:
+                rep.error(w, f"`{k}` must be a number 0..1")
+        lw = r.get("lineWidth")
+        if not isinstance(lw, (int, float)) or isinstance(lw, bool) or lw <= 0:
+            rep.error(w, "`lineWidth` must be a number above 0")
+        st = r.get("stripes")
+        if st is not None and not (isinstance(st, dict) and isinstance(st.get("count"), int) and st["count"] > 0
+                                   and isinstance(st.get("color"), str) and colour.fullmatch(st["color"])
+                                   and isinstance(st.get("alpha"), (int, float)) and 0 <= st["alpha"] <= 1):
+            rep.error(w, "`stripes` needs count > 0, a colour and an alpha 0..1")
+    if "pitch" not in ids:
+        rep.error(where, "the `pitch` skin must exist (the fallback)")
+    rows = data.get("eras")
+    if not isinstance(rows, list) or not rows:
+        rep.error(where, "`eras` must be a non-empty list")
+        return
+    seen = set()
+    for i, r in enumerate(rows):
+        w = f"{where}.eras[{i}]"
+        if not isinstance(r, dict):
+            rep.error(w, "a row must be an object")
+            continue
+        if r.get("id") in seen:
+            rep.error(w, f"duplicate row `{r.get('id')}`")
+        seen.add(r.get("id"))
+        try:
+            date.fromisoformat(str(r.get("from")))
+        except ValueError:
+            rep.error(w, "`from` must be a date YYYY-MM-DD")
+        if r.get("skin") not in ids:
+            rep.error(w, f"unknown skin `{r.get('skin')}`")
+        if not isinstance(r.get("source"), str) or not r["source"].strip():
+            rep.error(w, "`source` must be text")
+
+
 def check_tactics_eras(data, where: str, rep: Report, root: Path | None = None):
     """TAC66-20 (D84/D86): tactics/eras.json, the shape-and-role timeline by country. Each row: a unique kebab `id`,
     `kind` shape|role, `ref` an existing step of the shape setting of options.json or a role id of roles.json
@@ -6819,6 +6893,12 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
                 else:
                     rep.error(where, "unknown tactics file (options.json, presets.json, identities.json, roles.json, "
                                      "leanings.json, modern_identities.json, eras.json)")
+                continue
+            if parts[0] == "ui":
+                if f == "ui/board_skins.json":
+                    check_board_skins(data, where, rep)
+                else:
+                    rep.error(where, "unknown ui file (board_skins.json)")
                 continue
             if parts[0] == "youth":
                 if f == "youth/intake.json":

@@ -21,6 +21,10 @@ public record AutoAdvanceStop(Kind kind, Message letter, LocalDate day) {
         MATCH_DAY,
         /** POL-26b: the day before the player's match, his team sheet for it is not picked or confirmed */
         SHEET_UNPICKED,
+        /** NAT-19: the player's international is today */
+        NATIONAL_MATCH,
+        /** NAT-19: the day before the player's international, his XI is not named */
+        NATIONAL_SHEET,
         /** a new letter needs an answer */
         REPLY_NEEDED,
         /** a new urgent or mandatory letter, a job offer or an answered application */
@@ -49,6 +53,16 @@ public record AutoAdvanceStop(Kind kind, Message letter, LocalDate day) {
         return new AutoAdvanceStop(Kind.SHEET_UNPICKED, null, day);
     }
 
+    /** NAT-19: the player's international on {@code day}. */
+    public static AutoAdvanceStop nationalMatch(LocalDate day) {
+        return new AutoAdvanceStop(Kind.NATIONAL_MATCH, null, day);
+    }
+
+    /** NAT-19: the XI of the international on {@code day} is not named. */
+    public static AutoAdvanceStop nationalSheet(LocalDate day) {
+        return new AutoAdvanceStop(Kind.NATIONAL_SHEET, null, day);
+    }
+
     /** POL-26: who wrote the letter (the person's name), or null. */
     public String from() {
         return letter != null && letter.getRemitent() != null && letter.getRemitent().getName() != null
@@ -71,6 +85,10 @@ public record AutoAdvanceStop(Kind kind, Message letter, LocalDate day) {
             return day != null ? "continue_stop_match_day_on" : "continue_stop_match_day";
         case SHEET_UNPICKED:
             return day != null ? "continue_stop_sheet_on" : "continue_stop_sheet";
+        case NATIONAL_MATCH:
+            return day != null ? "continue_stop_nat_match_on" : "continue_stop_nat_match";
+        case NATIONAL_SHEET:
+            return day != null ? "continue_stop_nat_sheet_on" : "continue_stop_nat_sheet";
         case REPLY_NEEDED:
             if (from() != null) {
                 return replyBy() != null ? "continue_stop_reply_from_by" : "continue_stop_reply_from";
@@ -100,6 +118,7 @@ public record AutoAdvanceStop(Kind kind, Message letter, LocalDate day) {
 
     /** POL-26: true when the stop line has an item to open: the letter, or the match day or draw screen. */
     public boolean opensSomething() {
-        return letter != null || kind == Kind.MATCH_DAY || kind == Kind.SHEET_UNPICKED || kind == Kind.DRAW || kind == Kind.SUCCESSION;
+        return letter != null || kind == Kind.MATCH_DAY || kind == Kind.SHEET_UNPICKED || kind == Kind.NATIONAL_MATCH
+                || kind == Kind.NATIONAL_SHEET || kind == Kind.DRAW || kind == Kind.SUCCESSION;
     }
 }

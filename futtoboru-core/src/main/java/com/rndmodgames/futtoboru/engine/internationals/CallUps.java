@@ -139,11 +139,16 @@ public final class CallUps {
 
     /** NAT-12: the sourced fixtures plus the AI friendlies and tours of the coming weeks (none without window rows). */
     static List<Fixture> withAi(SaveGame game, LocalDate day, List<Fixture> sourced) {
-        List<Fixture> ai = AiWindows.upcoming(game, day, AiWindows.LOOKAHEAD_DAYS, sourced);
-        if (ai.isEmpty()) {
-            return sourced;
+        List<Fixture> base = sourced;
+        if (game != null && !game.getArrangedFriendlies().isEmpty()) { // NAT-18: the player's arranged matches
+            base = new ArrayList<>(sourced);
+            base.addAll(game.getArrangedFriendlies());
         }
-        List<Fixture> all = new ArrayList<>(sourced);
+        List<Fixture> ai = AiWindows.upcoming(game, day, AiWindows.LOOKAHEAD_DAYS, base);
+        if (ai.isEmpty()) {
+            return base;
+        }
+        List<Fixture> all = new ArrayList<>(base);
         all.addAll(ai);
         return all;
     }
@@ -194,8 +199,8 @@ public final class CallUps {
             }
             pool = pool != null ? pool : withMen(game, clubs);
             NationalData nat = national();
-            List<Pick> picks = new ArrayList<>(choose(pool, f, f.home(), nat, managerNudge(game, nat, f, f.home())));
-            picks.addAll(choose(pool, f, f.away(), nat, managerNudge(game, nat, f, f.away())));
+            List<Pick> picks = new ArrayList<>(NationalPool.picks(game, pool, f, f.home(), nat, managerNudge(game, nat, f, f.home())));
+            picks.addAll(NationalPool.picks(game, pool, f, f.away(), nat, managerNudge(game, nat, f, f.away())));
             for (Pick pick : picks) {
                 pick.player().setCallUp(f.date().atStartOfDay(), f.id());
                 AwayWindows.Span span = pick.country().equals(f.home()) ? home : away;
@@ -390,6 +395,7 @@ public final class CallUps {
         m.setPriority(MessagePriority.NORMAL);
         m.setTitle(LanguageModLoader.format("msg_callup_title", fullName(pick.player()), country, date));
         m.setPlainTextMessage(text);
+        m.setActionData("natspare:" + pick.player().getId()); // NAT-22: the inbox offers "ask to spare him"
         m.setIsRead(false);
         m.setIsDeleted(false);
         return m;

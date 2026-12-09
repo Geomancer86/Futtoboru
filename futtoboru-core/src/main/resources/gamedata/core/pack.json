@@ -87,6 +87,7 @@
     "internationals/selection.json",
     "internationals/sides.json",
     "internationals/windows.json",
+    "internationals/posts.json",
     "internationals/tournament_home_championship_1965_66.json",
     "internationals/editions.json",
     "internationals/tournament_world_cup_1966.json",
@@ -216,6 +217,7 @@
     "transfers/anchors.json",
     "travel/tuning.json",
     "orders/tuning.json",
+    "ui/board_skins.json",
     "youth/intake.json"
   ]
 }

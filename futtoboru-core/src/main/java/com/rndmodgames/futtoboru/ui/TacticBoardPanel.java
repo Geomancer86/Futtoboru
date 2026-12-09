@@ -33,6 +33,7 @@ public class TacticBoardPanel extends VisTable {
     /** Actor names for the headless tests. */
     public static final String NAME = "tactic-panel", SQUAD = "tactic-squad-", STARS = "tactic-squad-stars-", SQUAD_LIST = "tactic-squad-list",
             STATUS = "tactic-board-status", UNDO = "tactic-undo", INSPECTOR_AREA = "tactic-inspector-area",
+            OPP = "tactic-opp", OPP_WHY = "tactic-opp-why", PHASES = "tactic-phases", PHASE = "tactic-phase-", PHASE_NONE = "tactic-phase-none",
             STRIP_AREA = "tactic-strip-area", BEST = "tactic-best-", ORDER = "tactic-order-",
             INSPECT_PLACE = "tactic-inspect-place", INSPECT_ROLE = "tactic-inspect-role",
             INSPECT_DUTIES = "tactic-inspect-duties", INSPECT_COMMITTEE = "tactic-inspect-committee";
@@ -81,6 +82,11 @@ public class TacticBoardPanel extends VisTable {
             return null;
         }
 
+        /** TB-09: the next opponent's expected eleven (null: no overlay offered) */
+        default TacticBoard.Opposition opposition() {
+            return null;
+        }
+
         /** TB-04: gives the man of {@code slot} the order, or takes it off him; null when done, else why not */
         default String toggleOrder(int slot, String orderId) {
             return null;
@@ -116,6 +122,7 @@ public class TacticBoardPanel extends VisTable {
     private final Runnable onChange;
     private final DragAndDrop dnd = new DragAndDrop();
     private Content content;
+    public static final String SKINS = "tactic-skins", SKIN = "tactic-skin-", SKIN_LABEL = "tactic-skin-label";
     private TacticBoard board;
     private final List<VisTable> rows = new ArrayList<>();
     private VisScrollPane squadPane;
@@ -136,6 +143,7 @@ public class TacticBoardPanel extends VisTable {
         stripContent = strip;
         build();
     }
+    private TacticBoard.View view = TacticBoard.View.SHAPE;
 
     /**
      * @param onChange run after every move that changed the sheet (the screen refreshes its gauges); may be null
@@ -222,6 +230,10 @@ public class TacticBoardPanel extends VisTable {
                 .minWidth(UiTheme.size("tactics.side.min.w")).padLeft(UiTheme.space("xs"));
         row();
 
+        add(phaseRow()).left().colspan(3).growX().padTop(UiTheme.space("xxs")).row(); // TB-07
+        board.setView(view);
+        add(skinRow()).left().colspan(3).growX().padTop(UiTheme.space("xxs")).row(); // TB-11
+
         VisTable foot = new VisTable(true);
         status = new WrapLabel(statusText);
         status.setName(STATUS);
@@ -254,6 +266,117 @@ public class TacticBoardPanel extends VisTable {
         }
         clampCursor();
         showMarks();
+    }
+
+    /** TB-11: the look of the board: one toggle per skin of the data; the pick is kept in the preferences */
+    private VisTable skinRow() {
+        VisTable r = new VisTable(true);
+        r.setName(SKINS);
+        r.add(wrap(LanguageModLoader.getValue("tb_skin_label"), "text.muted", SKIN_LABEL)).left()
+                .minWidth(WrapLabel.narrowest());
+        com.badlogic.gdx.scenes.scene2d.ui.ButtonGroup<VisTextButton> group =
+                new com.badlogic.gdx.scenes.scene2d.ui.ButtonGroup<>();
+        for (TacticBoardSkins.Skin sk : TacticBoardSkins.shipped().all()) {
+            VisTextButton b = new VisTextButton(LanguageModLoader.getValue(sk.nameKey()), UiTheme.style("button.toggle"));
+            b.setName(SKIN + sk.id());
+            group.add(b);
+            b.setChecked(sk.id().equals(board.skin().id()));
+            b.addListener(new ChangeListener() {
+                @Override
+                public void changed(ChangeEvent event, Actor actor) {
+                    if (b.isChecked()) {
+                        TacticBoardSkins.savePick(sk.id());
+                        board.setSkin(sk);
+                    }
+                }
+            });
+            r.add(b);
+        }
+        return r;
+    }
+
+    /** TB-07: Shape / With the ball / Without the ball; a shape without anchors says so instead */
+    private VisTable phaseRow() {
+        VisTable r = new VisTable(true);
+        r.setName(PHASES);
+        if (!content.model().hasPhases()) {
+            r.add(wrap(LanguageModLoader.getValue("tb_phase_none"), "text.muted", PHASE_NONE)).left().growX()
+                    .minWidth(WrapLabel.narrowest());
+            view = TacticBoard.View.SHAPE;
+            addOpposition(r);
+            return r;
+        }
+        com.badlogic.gdx.scenes.scene2d.ui.ButtonGroup<VisTextButton> group =
+                new com.badlogic.gdx.scenes.scene2d.ui.ButtonGroup<>();
+        for (TacticBoard.View v : TacticBoard.View.values()) {
+            String word = LanguageModLoader.getValue(switch (v) {
+                case SHAPE -> "tb_phase_shape";
+                case ATTACK -> "tb_phase_attack";
+                case DEFEND -> "tb_phase_defend";
+            });
+            VisTextButton b = new VisTextButton(word, UiTheme.style("button.toggle"));
+            b.setName(PHASE + v.name().toLowerCase());
+            group.add(b);
+            b.setChecked(v == view);
+            b.addListener(new ChangeListener() {
+                @Override
+                public void changed(ChangeEvent event, Actor actor) {
+                    if (b.isChecked()) {
+                        showView(v);
+                    }
+                }
+            });
+            r.add(b);
+        }
+        addOpposition(r);
+        return r;
+    }
+
+    /**
+     * TB-09: the "Next opponent" toggle beside the phase buttons: the opponent's expected eleven as faint discs on the
+     * far half; when there is no match or no scout report the button is off and a muted line says why.
+     */
+    private void addOpposition(VisTable r) {
+        TacticBoard.Opposition o = controller.opposition();
+        if (o == null) {
+            return;
+        }
+        VisTextButton b = new VisTextButton(LanguageModLoader.getValue("tb_opp_toggle"), UiTheme.style("button.toggle"));
+        b.setName(OPP);
+        b.setDisabled(!o.available());
+        b.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                showOpposition(b.isChecked() ? o : null);
+            }
+        });
+        r.add(b);
+        if (!o.available()) {
+            r.add(wrap(o.why() == null ? LanguageModLoader.getValue("tb_opp_no_match") : o.why(), "text.muted",
+                    OPP_WHY)).left().growX().minWidth(WrapLabel.narrowest());
+        }
+    }
+
+    private boolean oppOn;
+
+    private VisTextButton oppButton() {
+        return findActor(OPP);
+    }
+
+    /** TB-09: shows or hides the opponent's eleven on the board (null hides); read only, public for the tests */
+    public void showOpposition(TacticBoard.Opposition o) {
+        oppOn = o != null;
+        board.setOpposition(o);
+    }
+
+    /** TB-07: the board shows the shape or a phase; the moves work in the shape view only. Public for the tests. */
+    public void showView(TacticBoard.View v) {
+        view = v;
+        board.setView(v);
+        if (v != TacticBoard.View.SHAPE) {
+            held = null;
+            board.mark(-1, -1);
+        }
     }
 
     private void wireDrag() {
@@ -362,6 +485,11 @@ public class TacticBoardPanel extends VisTable {
      * keyboard. Public for the headless tests.
      */
     public void drop(Pick from, int slot) {
+        if (view != TacticBoard.View.SHAPE) { // TB-07: the phases are read only
+            held = null;
+            setStatus(LanguageModLoader.getValue("tb_phase_readonly"));
+            return;
+        }
         String why;
         if (slot >= 0) {
             why = from.slot() >= 0 ? controller.swap(from.slot(), slot) : controller.place(from.man(), slot);
@@ -691,6 +819,9 @@ public class TacticBoardPanel extends VisTable {
         zone = old.zone;
         cursor = old.cursor;
         bestCursor = old.bestCursor;
+        if (old.oppOn && oppButton() != null && !oppButton().isDisabled()) {
+            oppButton().setChecked(true); // fires the toggle: the overlay stays on across a rebuild
+        }
         statusText = old.statusText;
         status.setText(statusText);
         clampCursor();

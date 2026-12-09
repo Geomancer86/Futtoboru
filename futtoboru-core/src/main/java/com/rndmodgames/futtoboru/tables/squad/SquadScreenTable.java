@@ -238,6 +238,7 @@ public class SquadScreenTable extends VisTable{
                 teamSheetEditor.setLawsDate(today != null ? today.toLocalDate() : null);
                 SaveGame save = game.getSession().getGame(); // RES-01: the second eleven's last opponent by name
                 teamSheetEditor.setGame(save);
+                teamSheetEditor.setRandom(game.random()); // TB-09: the next-opponent overlay reads the scouts' views
                 // SUB-02: the bench follows the rules of the club's next match
                 teamSheetEditor.setBenchMatch(
                         com.rndmodgames.futtoboru.tables.main.HomeDashboard.nextMatch(displayedClub, today));

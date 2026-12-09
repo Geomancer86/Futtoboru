@@ -342,8 +342,14 @@ public class SaveGame implements Serializable {
     /** NAT-13 (D88): each side's manager, and the appointments and dismissals the paper reports (optional). */
     private List<com.rndmodgames.futtoboru.engine.internationals.NationalManagers.Post> nationalManagers;
     private List<com.rndmodgames.futtoboru.engine.internationals.NationalManagers.News> nationalManagerNews;
+    /** NAT-15 (D88): the player's watch list, named squad and XI for his national side (optional; absent in older saves). */
+    private List<com.rndmodgames.futtoboru.engine.internationals.NationalSideState> nationalSides;
+    /** NAT-16: the national staff posts, optional (null in older saves) */
+    private List<com.rndmodgames.futtoboru.engine.internationals.NationalStaff.Slot> nationalStaff;
     /** NAT-14a (D88): the national post the player holds, with or without a club (saveVersion 16; null: none). */
     private com.rndmodgames.futtoboru.engine.internationals.NationalPost nationalPost;
+    /** NAT-18 (D88): the friendlies and tour matches the player's national manager arranged (optional; absent in older saves). */
+    private List<com.rndmodgames.futtoboru.engine.internationals.CallUps.Fixture> arrangedFriendlies;
     /** NAT-14b (D88): the national posts open for applications (optional; absent in older saves). */
     private List<com.rndmodgames.futtoboru.engine.internationals.NationalOffers.Vacancy> nationalVacancies;
     /** QOL-12: the secretary's pencil notes, by player id as text (optional; absent in older saves). */
@@ -1092,6 +1098,14 @@ public class SaveGame implements Serializable {
         return nationalManagers;
     }
 
+    /** @return the national staff slots (never null, live list) */
+    public List<com.rndmodgames.futtoboru.engine.internationals.NationalStaff.Slot> getNationalStaff() {
+        if (nationalStaff == null) {
+            nationalStaff = new ArrayList<>();
+        }
+        return nationalStaff;
+    }
+
     /** @return the national managers' appointments and dismissals, oldest first (never null, live list) */
     public List<com.rndmodgames.futtoboru.engine.internationals.NationalManagers.News> getNationalManagerNews() {
         if (nationalManagerNews == null) {
@@ -1106,6 +1120,22 @@ public class SaveGame implements Serializable {
             nationalVacancies = new ArrayList<>();
         }
         return nationalVacancies;
+    }
+
+    /** @return what the player keeps for his national side (never null, live list; NAT-15) */
+    public List<com.rndmodgames.futtoboru.engine.internationals.NationalSideState> getNationalSides() {
+        if (nationalSides == null) {
+            nationalSides = new ArrayList<>();
+        }
+        return nationalSides;
+    }
+
+    /** @return the friendlies the player arranged, oldest first (never null, live list; NAT-18) */
+    public List<com.rndmodgames.futtoboru.engine.internationals.CallUps.Fixture> getArrangedFriendlies() {
+        if (arrangedFriendlies == null) {
+            arrangedFriendlies = new ArrayList<>();
+        }
+        return arrangedFriendlies;
     }
 
     /** @return the national post the player holds, or null (NAT-14a) */

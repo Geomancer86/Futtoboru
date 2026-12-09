@@ -126,6 +126,16 @@ public final class AwayWindows {
                 r.integer("release")));
     }
 
+    /** NAT-22: the match kind of a fixture (its row's stage; a friendly or tour by its competition; else a championship). */
+    public String kindOf(CallUps.Fixture f) {
+        Match m = match(f);
+        if (m != null) {
+            return m.kind();
+        }
+        String c = f.competition();
+        return AiWindows.KIND_FRIENDLY.equals(c) || AiWindows.KIND_TOUR.equals(c) ? c : KIND_CHAMPIONSHIP;
+    }
+
     /** @return the away days of {@code country}'s men for a fixture of {@code CallUps} (kind from its row) */
     public Span span(CallUps.Fixture f, String country) {
         Match m = match(f);
@@ -142,12 +152,12 @@ public final class AwayWindows {
     }
 
     /** NAT-12: the national data of these windows (null for {@link #NONE}). */
-    NationalData national() {
+    public NationalData national() {
         return national;
     }
 
     /** NAT-12: body id to country id. */
-    Map<String, String> bodyCountry() {
+    public Map<String, String> bodyCountry() {
         return bodyCountry;
     }
 

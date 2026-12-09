@@ -223,6 +223,10 @@ public final class NationalOffers {
         if (bodyCountry != null) {
             for (Map.Entry<String, String> b : bodyCountry.entrySet()) {
                 String country = b.getValue();
+                NationalData.Side side = data.side(country);
+                if (side != null && !side.existsOn(day)) {
+                    continue; // NAT-24b: the side does not exist yet
+                }
                 NationalData.Selection row = data.selection(country, day);
                 NationalData.Posts posts = data.posts(b.getKey(), day);
                 if (row == null || !"manager".equals(row.mode()) || (row.person() != null && !row.person().isBlank())
@@ -231,6 +235,10 @@ public final class NationalOffers {
                 }
                 open(game, country, day, "body");
             }
+        }
+        if (bodyCountry != null && game.getSeed() != null) { // NAT-16: the AI sides fill their staff posts
+            NationalStaff.daily(game, data, bodyCountry, day.atTime(9, 0),
+                    com.rndmodgames.futtoboru.engine.random.RandomSource.seeded(game.getSeed()));
         }
         for (Vacancy v : new ArrayList<>(game.getNationalVacancies())) {
             if (NationalJob.holds(game, v.country)) {

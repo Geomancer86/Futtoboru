@@ -41,6 +41,8 @@ internationals.callups
 internationals.worldcup
 internationals.tournament
 internationals.play
+internationals.matchday
+internationals.clubLevers
 internationals.offers
 scripts
 authority.schedule

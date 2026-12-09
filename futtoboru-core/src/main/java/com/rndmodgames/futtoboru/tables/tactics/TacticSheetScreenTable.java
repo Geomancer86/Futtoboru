@@ -212,7 +212,7 @@ public class TacticSheetScreenTable extends VisTable {
     private TacticBoardEdit boardEdit() {
         if (boardEdit == null || !boardEdit.isFor(club, save)) {
             boardEdit = new TacticBoardEdit(club, this::sheet, this::editing, save,
-                    TeamSheets.isManaged(club, save));
+                    TeamSheets.isManaged(club, save)).withRandom(game == null ? null : game.random());
         }
         return boardEdit;
     }
@@ -251,6 +251,11 @@ public class TacticSheetScreenTable extends VisTable {
         if (hadFocus && getStage() != null) {
             getStage().setKeyboardFocus(boardPanel);
         }
+        // TB-12: how the shape in force and the passing game have gone this season, under the board
+        VisTable results = new TacticResultsPanel(save, club, sheet(), t, season());
+        results.setBackground(CompetitionUi.card());
+        results.pad(UiTheme.space("xs"));
+        add(results).left().colspan(2).growX().padBottom(UiTheme.space("xs")).row();
         // FIX-SPILL: the side column goes under the settings when the panel is too narrow for both (960x540)
         add(new SideBySide(settings(t), side(t), UiTheme.space("sm"), 0f, false)).top().left().colspan(2);
         row();

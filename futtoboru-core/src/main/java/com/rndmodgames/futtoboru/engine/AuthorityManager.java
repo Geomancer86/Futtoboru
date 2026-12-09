@@ -764,6 +764,18 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
                 LEAGUE_CHAMPION_PRIZE, LEAGUE_RUNNER_UP_PRIZE);
     }
 
+    /** ARG67-08b: the league's edition still to be played (no final table), or null */
+    static CompetitionEdition openEditionOf(League league) {
+        if (league != null && league.getEditions() != null) {
+            for (CompetitionEdition edition : league.getEditions()) {
+                if (edition != null && edition.getFinalStandings().isEmpty() && edition.getStartDate() != null) {
+                    return edition;
+                }
+            }
+        }
+        return null;
+    }
+
     /**
      * ALL-01a: the day a league's first fixtures start from: the game's start date, or the league's own open season
      * when it starts later (a league founded during the game), never the game's start date for it.
@@ -848,9 +860,15 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
                     LocalDateTime seasonStart = seasonStartFor(league);
                     LocalDateTime seasonEnd = getSeasonEndDate(league, seasonStart);
                     Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Season dates: " + seasonStart + " to " + seasonEnd);
-                    List<com.rndmodgames.futtoboru.data.Match> fixtures = 
-                        fixtureGenerator.generateLeagueFixtures(league, seasonStart, seasonEnd);
-                    
+                    // ARG67-08b (D85, D80): a career that starts in a split year opens it as the rollover does
+                    CompetitionEdition opening = openEditionOf(league);
+                    int splitYear = opening != null && opening.getStartDate() != null
+                            ? opening.getStartDate().getYear() : seasonStart.getYear();
+                    List<com.rndmodgames.futtoboru.data.Match> fixtures = opening != null
+                            && com.rndmodgames.futtoboru.engine.season.SplitYear.splits(league, splitYear)
+                        ? com.rndmodgames.futtoboru.engine.season.SplitYear.open(currentGame, league, opening, splitYear)
+                        : fixtureGenerator.generateLeagueFixtures(league, seasonStart, seasonEnd);
+
                     Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Generated " + fixtures.size() + " fixtures for " + league.getName());
                 } else {
                     Log.debug(Log.ENGINE_AUTHORITY, "AuthorityManager", "League " + league.getName() + " already has fixtures scheduled");

@@ -199,6 +199,10 @@ public final class NationalManagers {
         if (game == null || country == null || day == null) {
             return null;
         }
+        NationalData.Side side = data == null ? null : data.side(country);
+        if (side != null && !side.existsOn(day)) {
+            return null; // NAT-24b: the side has not played its first international: no man is made
+        }
         NationalData.Selection row = data == null ? null : data.selection(country, day);
         Post cur = post(game, country);
         if (NationalJob.holds(game, country)) {

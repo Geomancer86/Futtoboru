@@ -112,6 +112,54 @@ class TeamSheetBoardTest extends BaseTest {
     }
 
     @Test
+    void theNextOpponentToggleIsOpenWhenTheClubHasAScoutReport() {
+        SaveGame game = NewGameFixture.newGame(application);
+        Club club = game.getCurrentClub();
+        TeamSheet sheet = TeamSheets.standing(club);
+        Club opp = null;
+        for (Club c : com.rndmodgames.futtoboru.engine.contracts.ContractManager.uniqueClubs(game)) {
+            if (c != club && c.getPlayers().size() >= 11) {
+                opp = c;
+                break;
+            }
+        }
+        com.rndmodgames.futtoboru.data.Match m = new com.rndmodgames.futtoboru.data.Match();
+        m.setId(game.getIdAllocator().nextId());
+        m.setHomeClubId(club.getId());
+        m.setAwayClubId(opp.getId());
+        m.setMatchDateTime(game.getGameDate().toLocalDate().plusDays(5).atTime(15, 30));
+        for (Club c : java.util.List.of(club, opp)) {
+            if (c.getScheduledMatches() == null) {
+                c.setScheduledMatches(new java.util.ArrayList<>());
+            }
+            c.getScheduledMatches().add(m);
+        }
+        com.rndmodgames.futtoboru.data.matchday.ScoutOrder o = new com.rndmodgames.futtoboru.data.matchday.ScoutOrder(
+                club.getId(), com.rndmodgames.futtoboru.data.matchday.ScoutOrder.OPPONENT, null, opp.getId(), m.getId(),
+                "s", "Scout", game.getGameDate(), null);
+        o.file(new com.rndmodgames.futtoboru.data.matchday.ScoutOrder.Report(game.getGameDate(), null, null, "",
+                java.util.List.of(), null));
+        game.getScoutOrders().add(o);
+        Stage stage = stage(1280, 720);
+        try {
+            TeamSheetEditor editor = new TeamSheetEditor();
+            editor.setFillParent(true);
+            stage.addActor(editor);
+            editor.setLawsDate(LocalDate.of(1888, 9, 8));
+            editor.setGame(game);
+            editor.setRandom(com.rndmodgames.futtoboru.engine.random.RandomSource.seeded(1));
+            editor.show(club, sheet, true, null);
+            validate(stage.getRoot());
+            com.kotcrab.vis.ui.widget.VisTextButton b = stage.getRoot().findActor(TacticBoardPanel.OPP);
+            assertNotNull(b, "the toggle");
+            assertTrue(!b.isDisabled(), "open: the club has a scout report");
+            assertNull(stage.getRoot().findActor(TacticBoardPanel.OPP_WHY), "no false reason line");
+        } finally {
+            stage.dispose();
+        }
+    }
+
+    @Test
     void theBoardSitsOnTopOfThePlayersSheetAndFitsTheWindow() {
         SaveGame game = NewGameFixture.newGame(application);
         Club club = game.getCurrentClub();

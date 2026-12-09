@@ -148,6 +148,11 @@ public class MatchSimulator {
         }
     }
 
+    /** NAT-19: a prepared match for an international: a transient match (never in the save) and its stand-in clubs. */
+    public static Prepared preparedFor(Match match, Club homeClub, Club awayClub, MatchFixture fixture) {
+        return new Prepared(match, homeClub, awayClub, fixture.matchKey(), false, fixture);
+    }
+
     /**
      * E-21f: the prepared match readied to be watched, on the same stream {@link #compute} uses, so watching it to the
      * end gives the outcome {@code compute} gives. Null when the engine has nothing to watch (the instant result).

@@ -172,6 +172,14 @@ public class TeamSheetEditor extends VisTable {
         this.game = game;
     }
 
+    private com.rndmodgames.futtoboru.engine.random.RandomSource random;
+
+    /** TB-09: the dice stream of the game, for the board's next-opponent overlay (null: the overlay says so) */
+    public void setRandom(com.rndmodgames.futtoboru.engine.random.RandomSource random) {
+        this.random = random;
+        this.boardEdit = null;
+    }
+
     /** FILLER-MARK: the game data whose made-up men get a mark; null: no marks */
     private com.rndmodgames.futtoboru.system.data.GameData gameData;
 
@@ -226,7 +234,7 @@ public class TeamSheetEditor extends VisTable {
     private void addBoard() {
         if (boardEdit == null || !boardEdit.isFor(club, game)) {
             boardEdit = new com.rndmodgames.futtoboru.tables.tactics.TacticBoardEdit(club, () -> sheet,
-                    () -> sheet.getTactic(), game, TeamSheets.isManaged(club, game));
+                    () -> sheet.getTactic(), game, TeamSheets.isManaged(club, game)).withRandom(random);
         }
         com.rndmodgames.futtoboru.ui.TacticBoardPanel old = boardPanel;
         boolean hadFocus = boardHadFocus;

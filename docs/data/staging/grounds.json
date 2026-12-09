@@ -31737,5 +31737,14 @@
       ],
       "notes": "first used 6 Dec 1967 (stadium section, 0-0 v Racing, Nacional md 7) vs 5 Dec 1967 (history section): day conflict kept (https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Central_C%C3%B3rdoba_(Santiago_del_Estero))"
     }
+  },
+  {
+    "id": "sportivo-barracas-ground",
+    "name": "Sportivo Barracas ground",
+    "capacity": 6000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated ground for sportivo-barracas 1967 (ARG67-08, D30): capacity 6000 by strength band 4; no source names the 1967 ground. Replace when research finds it."
   }
 ]

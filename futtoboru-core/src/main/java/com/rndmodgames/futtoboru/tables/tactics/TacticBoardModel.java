@@ -7,6 +7,15 @@ import java.util.Map;
 import java.util.function.ToDoubleFunction;
 
 import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.Match;
+import com.rndmodgames.futtoboru.data.matchday.ScoutOrder;
+import com.rndmodgames.futtoboru.engine.matchday.OppositionWatch;
+import com.rndmodgames.futtoboru.engine.matchday.ScoutOrders;
+import com.rndmodgames.futtoboru.engine.random.RandomSource;
+import com.rndmodgames.futtoboru.engine.recruitment.CandidateOpinions;
+import com.rndmodgames.futtoboru.engine.team.ClubShape;
+import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.tables.main.HomeDashboard;
 import com.rndmodgames.futtoboru.data.SetPieceTakers;
 import com.rndmodgames.futtoboru.engine.simulation.PenaltyKicks;
 import com.rndmodgames.futtoboru.data.Player;
@@ -103,7 +112,87 @@ public final class TacticBoardModel {
             }
             men.add(new TacticBoard.Man(p.getId(), nameOf(p), placed, bands, stars));
         }
-        return new TacticBoard.Model(shape.label(), slots, men);
+        return new TacticBoard.Model(shape.label(), slots, men, phasesOf(engine, tactic, roles));
+    }
+
+    /**
+     * TB-09: the next opponent's expected eleven for the overlay, as the club's scouts know it. Read only: the opponent's
+     * standing sheet is peeked (nothing stored), the stars come from the club's own view of each man
+     * ({@link Perception#report}; an unseen man carries no stars, never his real figures; the spread follows the
+     * observers), the danger men from the filed scout report. Without a next match or a filed scout report the overlay
+     * is a muted line saying why.
+     */
+    public static TacticBoard.Opposition opposition(SaveGame game, Club club, RandomSource root) {
+        if (game == null || club == null || game.getGameDate() == null) {
+            return TacticBoard.Opposition.none(LanguageModLoader.getValue("tb_opp_no_match"));
+        }
+        Match next = HomeDashboard.nextMatch(club, game.getGameDate());
+        Club opp = next == null ? null : OppositionWatch.opponentOf(game, club, next);
+        if (opp == null) {
+            return TacticBoard.Opposition.none(LanguageModLoader.getValue("tb_opp_no_match"));
+        }
+        ScoutOrder order = ScoutOrders.forMatch(game, club.getId(), next.getId());
+        ScoutOrder.Report filed = order == null ? null : order.latest();
+        if (filed == null || root == null) {
+            return TacticBoard.Opposition.none(LanguageModLoader.format("tb_opp_no_report", opp.getName()));
+        }
+        TeamShape shape = ClubShape.of(game, opp);
+        Shape engine = engineShape(shape);
+        TeamSheet sheet = TeamSheets.peek(opp);
+        if (sheet.getShape() != shape) {
+            sheet = sheet.copy();
+            sheet.reshape(shape);
+        }
+        Map<Long, Player> squad = TeamSheets.squadById(opp);
+        List<TacticBoard.Foe> men = new ArrayList<>();
+        for (int i = 0; i < TeamShape.SLOTS; i++) {
+            Long id = sheet.getPlayerId(i);
+            Player p = id == null ? null : squad.get(id);
+            if (p == null) {
+                continue;
+            }
+            Perception.Report view = Perception.report(game, p, root);
+            PerceptionStars.Rating stars = !view.seen() ? PerceptionStars.NONE
+                    : PerceptionStars.onScale(CandidateOpinions.abilityRange(view.consensus(), Perception.isKeeper(p)),
+                            CandidateOpinions.LEVEL_CUTS);
+            Shape.Slot spot = engine.slot(i);
+            men.add(new TacticBoard.Foe(i, spot.depth(), spot.lateral(), nameOf(p), stars,
+                    filed.getDangerIds().contains(id)));
+        }
+        return men.isEmpty() ? TacticBoard.Opposition.none(LanguageModLoader.format("tb_opp_no_report", opp.getName()))
+                : new TacticBoard.Opposition(men, null);
+    }
+
+    /**
+     * TB-07: the engine's own spots per phase for each slot ({@link Shape.Anchors}, with the roles of the tactic's slots
+     * on top, as the match plays them); empty for a shape without anchors. Read only.
+     */
+    public static List<TacticBoard.PhaseSpot> phasesOf(Shape engine, Tactic tactic, RoleCatalogue roles) {
+        Shape.Anchors anchors = engine.anchors();
+        if (anchors == null) {
+            return List.of();
+        }
+        Shape.Duty[] duties = new Shape.Duty[TeamShape.SLOTS];
+        double[] widths = new double[TeamShape.SLOTS];
+        java.util.Arrays.fill(widths, 1.0);
+        for (int i = 1; i < TeamShape.SLOTS; i++) {
+            RoleCatalogue.Role role = tactic == null || tactic.getRole(i) == null ? null : roles.role(tactic.getRole(i));
+            if (role != null) {
+                duties[i] = role.duty() == null ? null : Shape.Duty.valueOf(role.duty());
+                Double w = role.knobs().get("width");
+                widths[i] = w == null ? 1.0 : w;
+            }
+        }
+        anchors = anchors.withRoles(duties, widths);
+        List<TacticBoard.PhaseSpot> out = new ArrayList<>();
+        for (int i = 0; i < TeamShape.SLOTS; i++) {
+            Shape.Slot slot = engine.slot(i);
+            Shape.Duty duty = anchors.duty(i);
+            out.add(new TacticBoard.PhaseSpot(anchors.depth(i, slot, Shape.Phase.ATTACK),
+                    anchors.lateral(i, slot, Shape.Phase.ATTACK), anchors.depth(i, slot, Shape.Phase.DEFEND),
+                    anchors.lateral(i, slot, Shape.Phase.DEFEND), duty != null && duty.marksTight()));
+        }
+        return out;
     }
 
     /**

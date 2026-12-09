@@ -430,7 +430,11 @@ public class ScriptsManager {
                 new com.rndmodgames.futtoboru.engine.temporal.LeagueFixtureGenerator(gameInstance);
             
             Log.info(Log.ENGINE_SCRIPTS, "Calling generateLeagueFixtures()...");
-            fixtures = fixtureGenerator.generateLeagueFixtures(league, seasonStart, seasonEnd);
+            // ARG67-08b (D85, D80): a career that starts in a split year opens it as the rollover does (data decides)
+            int splitYear = edition.getStartDate() != null ? edition.getStartDate().getYear() : seasonStart.getYear();
+            fixtures = com.rndmodgames.futtoboru.engine.season.SplitYear.splits(league, splitYear)
+                    ? com.rndmodgames.futtoboru.engine.season.SplitYear.open(currentGame, league, edition, splitYear)
+                    : fixtureGenerator.generateLeagueFixtures(league, seasonStart, seasonEnd);
             
             Log.info(Log.ENGINE_SCRIPTS, "========================================");
             Log.info(Log.ENGINE_SCRIPTS, "FIXTURE GENERATION RESULT:");

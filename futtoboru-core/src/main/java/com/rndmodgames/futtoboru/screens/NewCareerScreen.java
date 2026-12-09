@@ -2306,6 +2306,14 @@ public class NewCareerScreen implements Screen {
             line.setWrap(true);
             summary.add(line).colspan(2).growX().minWidth(UiTheme.space("none")).left().row();
         }
+        // ARG67-08b (D85): an interior club's road to the top tournament, read from the qualification graph
+        String road = started && !unattached ? builder.routeLine(choices) : null;
+        if (road != null) {
+            Label route = new WrapLabel(road, skin.smallDimStyle);
+            route.setName("start-route-line");
+            route.setWrap(true);
+            summary.add(route).colspan(2).growX().minWidth(UiTheme.space("none")).left().row();
+        }
         skin.shell(summary);
     }
 
