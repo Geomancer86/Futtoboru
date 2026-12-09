@@ -119,7 +119,7 @@ public final class ClubFrontPage {
         Color shirt = MatchPreviewScreenTable.kitColour(club, today);
         info.add(new Image(VisUI.getSkin().newDrawable("white", shirt))).size(UiTheme.size("preview.chip")).left().row();
         if (data.secretary != null) {
-            line(info, "club_secretary", data.secretary);
+            line(info, com.rndmodgames.futtoboru.engine.club.RoleTitles.shown(save, club) + ":", data.secretary);
         }
         if (save.getCurrentClub() != null && club.getId() != null && club.getId().equals(save.getCurrentClub().getId())
                 && (save.getDelegateStanding() != null || !save.getDelegateBook().isEmpty())) {
@@ -155,7 +155,7 @@ public final class ClubFrontPage {
     }
 
     private static void line(VisTable t, String labelKey, String value) {
-        VisLabel k = new WrapLabel(LanguageModLoader.getValue(labelKey));
+        VisLabel k = new WrapLabel(LanguageModLoader.hasValue(labelKey) ? LanguageModLoader.getValue(labelKey) : labelKey);
         k.setColor(UiTheme.color("text.secondary"));
         t.add(k).left().minWidth(UiTheme.size("col.value")).padRight(UiTheme.space("sm"));
         t.add(new WrapLabel(value)).left().row();

@@ -110,7 +110,7 @@ public final class SecretaryProfileCard {
 
     /** the card: his background, the five audiences, the spells table */
     public static VisTable of(SaveGame save, Person p, Person owner, Club club) {
-        VisTable card = Cards.card("sp_title");
+        VisTable card = Cards.card(rungKey(save, club, "sp_title"));
         float wrap = UiTheme.size("col.xwide");
         boolean self = p == owner;
         // where he came from
@@ -124,7 +124,7 @@ public final class SecretaryProfileCard {
         ClubCommittee committee = club == null ? null : club.getCommittee();
         if (committee != null) {
             int confidence = committee.getConfidence();
-            audience(card, "sp_aud_committee", PerceptionCard.verdict(
+            audience(card, rungKey(save, club, "sp_aud_committee"), PerceptionCard.verdict(
                     LanguageModLoader.getValue(Committee.confidenceKey(confidence)),
                     ManagerDetailsData.confidenceStars(confidence), GameFormat.integer(confidence), false));
             for (CommitteeMover m : CommitteeReadout.lately(committee).subList(0,
@@ -134,7 +134,7 @@ public final class SecretaryProfileCard {
                 card.row();
             }
         } else {
-            audience(card, "sp_aud_committee", new WrapLabel(LanguageModLoader.getValue("sp_aud_none")));
+            audience(card, rungKey(save, club, "sp_aud_committee"), new WrapLabel(LanguageModLoader.getValue("sp_aud_none")));
         }
         // 2. his players: the captain's word, one star of doubt to himself, wider to another man
         double room = DressingRoom.of(p);
@@ -183,7 +183,7 @@ public final class SecretaryProfileCard {
         // 5. his peers at the governing body: votes are counted in public (only the player sits in the room)
         if (self && save != null) {
             Delegate.Standing standing = Delegate.standing(save);
-            audience(card, "sp_aud_peers", PerceptionCard.verdict(LanguageModLoader.getValue(standing.wordKey()),
+            audience(card, rungKey(save, club, "sp_aud_peers"), PerceptionCard.verdict(LanguageModLoader.getValue(standing.wordKey()),
                     standing.rating(), GameFormat.integer(standing.points()), false));
             // GB-2: the offices he holds (the League management committee beside the club's delegate seat)
             Integer since = com.rndmodgames.futtoboru.engine.era.Committee.since(save,
@@ -204,7 +204,7 @@ public final class SecretaryProfileCard {
             offices.setName(OFFICES_NAME);
             Cards.pair(card, LanguageModLoader.getValue("sp_offices"), offices);
         } else {
-            audience(card, "sp_aud_peers", new WrapLabel(LanguageModLoader.getValue("sp_aud_peers_unknown")));
+            audience(card, rungKey(save, club, "sp_aud_peers"), new WrapLabel(LanguageModLoader.getValue("sp_aud_peers_unknown")));
         }
         // CAREER-05: the styles he has run, words and stars (the best three)
         List<java.util.Map.Entry<String, Double>> styles = com.rndmodgames.futtoboru.engine.team.StyleHabits.known(p);
@@ -236,6 +236,13 @@ public final class SecretaryProfileCard {
         LegacyCard.honours(card, p, wrap);
         LegacyCard.longest(card, save, club, wrap);
         return card;
+    }
+
+    /** REV65-03: the audience words of a club on the manager rung ("_mgr": the board, the directors, fellow managers) */
+    public static String rungKey(SaveGame save, Club club, String key) {
+        boolean manager = save != null && club != null && com.rndmodgames.futtoboru.engine.club.ClubRoles
+                .isManager(com.rndmodgames.futtoboru.engine.club.RoleTitles.of(save, club).rung());
+        return manager ? key + "_mgr" : key;
     }
 
     private static void audience(VisTable card, String nameKey, com.badlogic.gdx.scenes.scene2d.Actor value) {
