@@ -102,6 +102,7 @@ public class PeriodWordsGuardTest {
             Map.entry("who_holder_coach", "MGR-05: the coach holds a power only once a club keeps one (later eras)"),
             Map.entry("who_why_coach", "MGR-05: the coach holds a power only once a club keeps one (later eras)"),
             Map.entry("handover_letter_secretary", "MGR-07: written only when a committee offers a manager's post"),
+            Map.entry("handover_letter_secretary@argentina", "MGR-07: written only when a committee offers a manager's post (FIX-ARG-COMMITTEE)"),
             Map.entry("position_striker", "TAC65-01: a 1958-70 place, in the slots of the modern shapes only"),
             Map.entry("cont12_sub_why_competition", "CONT-12: a 1965-66 UEFA tie's bench line (substitutes exist from 1965)"),
             Map.entry("season_laws_subs_any", "POL-06: laws page line only in a season with substitutes (1965 on)"),
