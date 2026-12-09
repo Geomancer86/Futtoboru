@@ -469,7 +469,7 @@ public class TacticBoard extends WidgetGroup {
     }
 
     /** FIX-UXWALKER: the font floor of a disc word on a narrow board (below it the word ellipsises) */
-    private static final float MIN_FONT = 0.5f;
+    private static final float MIN_FONT = 0.3f; // at 2560 the font is twice its 1280 size on the same logical board, so 0.5 was too high
 
     /**
      * FIX-UXWALKER: a disc word that shrinks its font to the cell it was given (down to {@link #MIN_FONT}) instead of

@@ -221,7 +221,7 @@ public class TacticBoardPanel extends VisTable {
                 }
             });
         }
-        add(board).top().left();
+        add(board).top().left().growX().fillX(); // FIX-UXWALKER: takes the width left, so the discs stay wide
         inspector = new VisTable(); // TB-04
         inspector.setName(INSPECTOR_AREA);
         inspector.top().left();
