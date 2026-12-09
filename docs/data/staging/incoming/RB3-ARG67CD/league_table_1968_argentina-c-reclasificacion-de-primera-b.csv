@@ -1,0 +1,11 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1968,1,club-almirante-brown,18,8,7,3,38,19,23,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_C_1968_(Argentina)
+1968,2,club-el-porvenir,18,9,5,4,34,22,23,Ascendió a la Primera B,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_C_1968_(Argentina)
+1968,3,club-atletico-san-telmo,18,9,5,4,26,15,23,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_C_1968_(Argentina)
+1968,4,sportivo-dock-sud,18,9,4,5,30,23,22,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_C_1968_(Argentina)
+1968,5,villa-dalmine,18,8,5,5,33,24,21,Descendió a la Primera C,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_C_1968_(Argentina)
+1968,6,sportivo-italiano-ar-unresolved,18,5,5,8,25,31,15,Descendió a la Primera C,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_C_1968_(Argentina)
+1968,7,jj-urquiza-1965,18,5,5,8,24,40,15,Permaneció en la Primera C,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_C_1968_(Argentina)
+1968,8,club-atletico-sarmiento-junin,18,4,6,8,16,22,14,Descendió a la Primera C,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_C_1968_(Argentina)
+1968,9,club-atletico-colegiales-argentina,18,4,5,9,20,30,13,Permaneció en la Primera C,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_C_1968_(Argentina)
+1968,10,fenix-buenos-aires-1965,18,4,3,11,14,34,11,Permaneció en la Primera C,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_C_1968_(Argentina)
