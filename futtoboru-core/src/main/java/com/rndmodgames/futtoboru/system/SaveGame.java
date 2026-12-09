@@ -1317,6 +1317,16 @@ public class SaveGame implements Serializable {
         return shapeRecords;
     }
 
+    /** TAC66-18: each club's results per instruction step and season, packed, by club id (engine/report/StepRecords). Optional in saves. */
+    private java.util.Map<String, String> stepRecords = new java.util.TreeMap<>();
+
+    public java.util.Map<String, String> getStepRecords() {
+        if (stepRecords == null) {
+            stepRecords = new java.util.TreeMap<>();
+        }
+        return stepRecords;
+    }
+
     /** TAC-10: each club's tactics ledger, packed, by club id (engine/report/TacticLedger). Optional in saves, no bump. */
     private java.util.Map<String, String> tacticLedger = new java.util.TreeMap<>();
 
