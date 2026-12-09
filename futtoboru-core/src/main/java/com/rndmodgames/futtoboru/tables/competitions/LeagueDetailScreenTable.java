@@ -391,6 +391,9 @@ public class LeagueDetailScreenTable extends VisTable {
         com.rndmodgames.futtoboru.ui.UiFit.fit(standings);
         standings.setName(STANDINGS_NAME);
         contentTable.add(standings).padLeft(pad).padRight(pad).fill(false, false).row();
+        if (zonesOn) {
+            addTieWhy(table, pad); // REV65-16
+        }
         if (!zones.isEmpty()) {
             VisTable legend = new VisTable(true);
             legend.add(CompetitionUi.dim(LanguageModLoader.getValue("league_zone_legend"))).left();
@@ -402,6 +405,26 @@ public class LeagueDetailScreenTable extends VisTable {
                 }
             }
             contentTable.add(legend).padLeft(pad).padTop(UiTheme.space("xs")).left().row();
+        }
+    }
+
+    /** REV65-16: one why line per step (head-to-head, the lot) that parted clubs level on the table's earlier steps */
+    private void addTieWhy(List<LeagueTableData.Row> table, float pad) {
+        java.util.Map<Long, com.rndmodgames.futtoboru.data.CompetitionRules.TieBreaker> why =
+                new com.rndmodgames.futtoboru.engine.simulation.LeagueStandingsManager().decidingSteps(selectedLeague);
+        for (com.rndmodgames.futtoboru.data.CompetitionRules.TieBreaker step : com.rndmodgames.futtoboru.data.CompetitionRules.TieBreaker.values()) {
+            StringBuilder names = new StringBuilder();
+            for (LeagueTableData.Row r : table) {
+                if (r.club().getId() != null && why.get(r.club().getId()) == step) {
+                    names.append(names.length() > 0 ? ", " : "").append(r.club().getName());
+                }
+            }
+            if (names.length() > 0) {
+                String key = step == com.rndmodgames.futtoboru.data.CompetitionRules.TieBreaker.LOTS
+                        ? "league_tie_why_lot" : "league_tie_why_h2h";
+                contentTable.add(new WrapLabel(LanguageModLoader.format(key, names.toString()))).padLeft(pad).padTop(UiTheme.space("xs"))
+                        .left().row();
+            }
         }
     }
 
