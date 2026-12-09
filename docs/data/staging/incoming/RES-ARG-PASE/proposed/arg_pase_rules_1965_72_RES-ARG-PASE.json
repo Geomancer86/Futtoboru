@@ -1,0 +1,120 @@
+{
+  "batch": "RES-ARG-PASE",
+  "topic": "Argentine Primera 1965-72: the pase (registration ownership), libre, contract length, transfer periods, loans, nationalised players",
+  "answer": "For 1965-72 NO pase/libre/contract/window/loan/foreigner rule is printed in any source read. The first printed rule text is Ley 20.160 (sanctioned 15 Feb 1973, Boletin Oficial 23 Feb 1973), just after the window. Two dated facts are printed in the AFA Cronicas (1968 signing ban, 1971 players' strike).",
+  "rows": [
+    {
+      "id": "ley-20160-contract-length",
+      "target": "contract length/ending",
+      "date": "1973-02-15",
+      "date_note": "sanctioned 15-02-1973, published Boletin Oficial 23-02-1973 (outside 1965-72; records the change, does not describe 1965-72)",
+      "what": "Contracts may not run less than one year nor more than four; term counted from signing to 31 December; club offers a one-year contract with club option to extend by annual periods (players 21+); under-21s: one year plus up to two one-year options.",
+      "quote": "El término de duración de los contratos no podrá ser inferior a un año ni mayor de cuatro",
+      "article": "Art. 12",
+      "source": "https://www.argentina.gob.ar/normativa/nacional/norma-32637/texto",
+      "second_source": "https://argentina.justia.com/federales/leyes/ley-n-20160-feb-23-1973/gdoc",
+      "verified": "verified (two sites, same law text; quote read twice)"
+    },
+    {
+      "id": "ley-20160-libre",
+      "target": "libre",
+      "date": "1973-02-15",
+      "date_note": "as above, outside window",
+      "what": "A player becomes free (libre de contratacion) automatically if the club fails to file the telegram copy or register the contract by 1 February; a free player may sign with any other domestic club and obtain an international transfer certificate. Right of first refusal: if the owning club does not use it, the rival club pays compensation of three times the offered annual pay.",
+      "quote": "el jugador adquiera automáticamente la condición de libre de contratación",
+      "article": "Art. 13, Art. 17",
+      "source": "https://www.argentina.gob.ar/normativa/nacional/norma-32637/texto",
+      "second_source": "https://argentina.justia.com/federales/leyes/ley-n-20160-feb-23-1973/gdoc",
+      "verified": "verified for the libre rule and Art. 17 (read twice); the 3x-pay compensation detail read once (argentina.gob.ar only)"
+    },
+    {
+      "id": "ley-20160-transfer-10pct",
+      "target": "pase / transfer",
+      "date": "1973-02-15",
+      "date_note": "as above, outside window",
+      "what": "A contract in force may be transferred to another club; the player is entitled to 10 percent of the total transfer amount, paid by the selling club and deposited with the association before the transfer is authorised; new contract signed with the buyer.",
+      "quote": "corresponderá al jugador el 10 % del monto total que se abone para producir la transferencia del contrato",
+      "article": "Art. 14",
+      "source": "https://www.argentina.gob.ar/normativa/nacional/norma-32637/texto",
+      "second_source": "https://argentina.justia.com/federales/leyes/ley-n-20160-feb-23-1973/gdoc",
+      "verified": "verified (read twice)"
+    },
+    {
+      "id": "ley-20160-loan",
+      "target": "loans",
+      "date": "1973-02-15",
+      "date_note": "as above, outside window",
+      "what": "Temporary assignment (cesion temporaria, the printed term; the word prestamo is not used) for at most one year; pay may not be reduced; assigning club jointly liable; assignment does not suspend the contract term.",
+      "quote": "Durante la vigencia del contrato, éste podrá ser cedido temporariamente por el término máximo de un año.",
+      "article": "Art. 15",
+      "source": "https://www.argentina.gob.ar/normativa/nacional/norma-32637/texto",
+      "second_source": "https://argentina.justia.com/federales/leyes/ley-n-20160-feb-23-1973/gdoc",
+      "verified": "verified (read twice; the sites differ only temporariamente/temporalmente)"
+    },
+    {
+      "id": "ley-20160-foreigners",
+      "target": "nationalised / foreign quota",
+      "date": "1973-02-15",
+      "date_note": "as above",
+      "what": "No article of Ley 20.160 regulates foreign players or who counts as Argentine.",
+      "quote": "",
+      "source": "https://argentina.justia.com/federales/leyes/ley-n-20160-feb-23-1973/gdoc",
+      "verified": "absence reported by both site reads"
+    },
+    {
+      "id": "faa-estatuto-1973",
+      "target": "pase / contract (context)",
+      "date": "1973",
+      "what": "Futbolistas Argentinos Agremiados obtained the Estatuto del Futbolista (Ley 20.160) and the first collective agreement no. 141/73 in 1973.",
+      "quote": "En 1973 obtuvo el Estatuto del Futbolista (Ley 20.160) y el primer convenio colectivo, que lleva el N.º 141/73.",
+      "source": "https://es.wikipedia.org/wiki/Futbolistas_Argentinos_Agremiados",
+      "verified": "read once"
+    },
+    {
+      "id": "afa-1968-nacional-no-signings",
+      "target": "transfer periods",
+      "date": "1968 (second half, Nacional)",
+      "date_note": "the chronicle gives no calendar dates, no rule number and no reason",
+      "what": "The AFA chronicle says that during the 1968 Nacional it was impossible to make signings (contrataciones), so the Metropolitano finalists were expected to be the Nacional contenders. Read as a closed signing period between the two 1968 tournaments; no dates and no cause printed.",
+      "quote": "La imposibilidad de hacer contrataciones, obligaba a especular que los equipos protagonistas de la etapa final del Metropolitano iban a ser los mismos que peleasen por el título del Nacional.",
+      "page": 3,
+      "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf",
+      "verified": "verified (two PyMuPDF passes, text and blocks; same text layer, no independent read)"
+    },
+    {
+      "id": "menotti-1965-mercado-invernal",
+      "target": "transfer periods",
+      "date": "1965",
+      "what": "es Wikipedia says Menotti was acquired by Boca Juniors with Federico Sacchi in the 1965 winter market; no start/end dates, no fee printed.",
+      "quote": "En el mercado invernal de 1965, fue adquirido por Boca Juniors junto al defensor Federico Sacchi.",
+      "source": "https://es.wikipedia.org/wiki/César_Luis_Menotti",
+      "verified": "read once; the AFA 1965 chronicle p.2 has Sacchi and Menotti at Boca before the 1965 championship started, a timing disagreement kept"
+    },
+    {
+      "id": "afa-1971-strike",
+      "target": "pase / contract context",
+      "date": "1971 (Nacional)",
+      "what": "A strike of professional players during the 1971 Nacional forced clubs to field amateurs, except some interior clubs that kept their first squad. No pase demand is printed in the chronicle.",
+      "quote": "se vio alterada al declararse una huelga de jugadores profesionales que obligó a los clubes a continuar jugando con elementos amateurs",
+      "page": 2,
+      "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1971.pdf",
+      "verified": "verified (two PyMuPDF passes, same text layer)"
+    },
+    {
+      "id": "pase-undated-testimony",
+      "target": "pase ownership / libre",
+      "date": null,
+      "what": "Undated recollections of ex-players printed by TiempoAr: a private person was prohibited from owning a pase; clubs negotiated six months ahead and left the player unused; a player left 'con el pase en tu poder' when not renewed; a 20 percent extension clause (two more years) was later removed. Not dated to 1965-72: a lead only.",
+      "quote": "A veces los dirigentes venían seis meses antes a negociar y te dejaban sin jugar.",
+      "source": "https://www.tiempoar.com.ar/ta_article/laburantes-de-la-pelota/amp/",
+      "verified": "read once; undated, not a 1965-72 rule"
+    }
+  ],
+  "not_printed": [
+    "who owned a pase 1965-72 (club or player): no dated text",
+    "libre rules before 1973: no dated text",
+    "transfer window dates by season: none (only the 1968 closure and the 1965 winter-market phrase)",
+    "prestamo rules and durations before 1973: none",
+    "nacionalizados / who counts as Argentine for a quota: none (no quota printed; see RES-ARG-QUOTA2)"
+  ]
+}
