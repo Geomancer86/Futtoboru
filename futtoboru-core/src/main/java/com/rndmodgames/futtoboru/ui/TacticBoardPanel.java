@@ -190,11 +190,10 @@ public class TacticBoardPanel extends VisTable {
             row.setName(SQUAD + m.id());
             row.pad(UiTheme.space("xxs"));
             VisLabel l = new WrapLabel(m.label());
-            l.setWrap(false);
-            l.setEllipsis(true);
+            l.setWrap(true); // a long line ("- in the eleven") wraps in a narrow pane: nothing is cut
             l.setColor(UiTheme.color(m.unavailable() != null ? "state.injured" : m.inEleven() ? "text.muted"
                     : "text.primary"));
-            row.add(l).growX().minWidth(WrapLabel.narrowest());
+            row.add(l).growX().minWidth(UiTheme.size("tactics.squad.name.min")); // below the prose floor: names are short
             TacticBoard.Man known = boardMan(m.id()); // TB-23: his stars where he stands, or where he does best
             if (known != null) {
                 Actor stars = PerceptionCard.stars(known.rating(known.bestSlot()));
@@ -226,7 +225,7 @@ public class TacticBoardPanel extends VisTable {
         inspector = new VisTable(); // TB-04
         inspector.setName(INSPECTOR_AREA);
         inspector.top().left();
-        add(inspector).top().left().prefWidth(UiTheme.size("tactics.side.w"))
+        add(inspector).top().left().fillX().prefWidth(UiTheme.size("tactics.side.w"))
                 .minWidth(UiTheme.size("tactics.side.min.w")).padLeft(UiTheme.space("xs"));
         row();
 
@@ -746,7 +745,8 @@ public class TacticBoardPanel extends VisTable {
                         }
                     }
                 });
-                orders.add(b).left().growX().uniformX();
+                b.getLabel().setEllipsis(true); // a narrow pane shortens the words ("...") instead of widening the pane
+                orders.add(b).left().growX().uniformX().minWidth(UiTheme.size("tactics.order.min"));
                 if (++n % 2 == 0) {
                     orders.row();
                 }

@@ -304,7 +304,9 @@
     "tactics.board.h": 480,
     "tactics.board.min.w": 300,
     "tactics.squad.w": 260,
-    "tactics.squad.min.w": 170,
+    "tactics.squad.min.w": 150,
+    "tactics.squad.name.min": 70,
+    "tactics.order.min": 70,
     "tactics.side.min.w": 170
   },
   "styles": {
