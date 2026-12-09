@@ -101,7 +101,7 @@
       "confidence": "three-pages-agree"
     },
     "ground": "boca-juniors-ground",
-    "capacity": 61500,
+    "capacity": 81500,
     "floodlights": true,
     "balance": 11646000,
     "wageBill": 33967000,
@@ -555,7 +555,7 @@
       ]
     },
     "ground": "river-plate-buenos-aires-ground",
-    "capacity": 60500,
+    "capacity": 107500,
     "floodlights": true,
     "balance": 12938000,
     "wageBill": 37737000,
@@ -978,7 +978,7 @@
       ]
     },
     "ground": "club-deportivo-moron-ground",
-    "capacity": 50500,
+    "capacity": 10000,
     "floodlights": true,
     "balance": 13102000,
     "wageBill": 38214000,
@@ -1046,7 +1046,7 @@
       ]
     },
     "ground": "club-el-porvenir-ground",
-    "capacity": 14000,
+    "capacity": 10000,
     "floodlights": false,
     "balance": 2335000,
     "wageBill": 8407000,
@@ -1250,7 +1250,7 @@
       ]
     },
     "ground": "club-atletico-san-telmo-ground",
-    "capacity": 35500,
+    "capacity": 15000,
     "floodlights": true,
     "balance": 6024000,
     "wageBill": 24097000,
