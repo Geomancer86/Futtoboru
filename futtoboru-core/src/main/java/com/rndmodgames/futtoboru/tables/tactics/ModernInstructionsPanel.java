@@ -167,7 +167,7 @@ public class ModernInstructionsPanel extends VisTable {
                 selected = item;
             }
         }
-        VisLabel label = new WrapLabel(TacticWords.text(s.labelKey(), true));
+        VisLabel label = WrapLabel.wrapped(TacticWords.text(s.labelKey(), true)); // REV65-01b: wraps, never cut
         rows.add(label).left().top().width(UiTheme.size("tactics.label.w"));
         VisSelectBox<Item> box = new VisSelectBox<>();
         box.setName(PICK + s.id());

@@ -1554,7 +1554,9 @@ public class MatchResultScreenTable extends VisTable {
 
     /** a label/value line of the match facts */
     private static void addFact(VisTable facts, String label, String value) {
-        facts.add(CompetitionUi.dim(label)).left().width(UiTheme.size("col.long")).padTop(UiTheme.space("xxs"));
+        VisLabel name = CompetitionUi.dim(label);
+        name.setWrap(true); // REV65-01b: a long label ("Visitors share received") wraps, never cut
+        facts.add(name).left().width(UiTheme.size("col.long")).padTop(UiTheme.space("xxs"));
         facts.add(new WrapLabel(value)).left().padTop(UiTheme.space("xxs")).row();
     }
 
