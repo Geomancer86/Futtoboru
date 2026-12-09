@@ -133,12 +133,17 @@ public final class FamilyPage {
             grid.add(new WrapLabel(LanguageModLoader.getValue(
                     k.getSex() == NameSex.FEMALE ? "family_daughter" : "family_son"))).left().width(sex);
             if (children) {
-                grid.add(new WrapLabel("-")).left().width(school); // SUCC-06/14 fill this
+                grid.add(new WrapLabel(schooling(k))).left().width(school);
             }
             grid.row();
         }
         card.add(grid).left().growX();
         return card;
+    }
+
+    /** @return "-" while at the first school years, then his or her path in a word */
+    static String schooling(Kin k) {
+        return com.rndmodgames.futtoboru.engine.career.FamilyKids.pathWord(k.getPath());
     }
 
     private static VisTable eventsCard(Family family) {
@@ -149,8 +154,15 @@ public final class FamilyPage {
             return card;
         }
         for (FamilyEvents.Event e : events) {
-            String key = FamilyEvents.MARRIAGE.equals(e.kind()) ? "family_event_marriage" : "family_event_birth";
-            card.add(new WrapLabel(LanguageModLoader.format(key, GameFormat.mediumDate(e.date()), e.who().fullName())))
+            String key = switch (e.kind()) {
+            case FamilyEvents.MARRIAGE -> "family_event_marriage";
+            case FamilyEvents.LEFT_SCHOOL -> "family_event_left_school";
+            case FamilyEvents.FIRST_MATCH -> "family_event_first_match";
+            case FamilyEvents.CHILD_MARRIAGE -> "family_event_child_marriage";
+            default -> "family_event_birth";
+            };
+            card.add(new WrapLabel(LanguageModLoader.format(key, GameFormat.mediumDate(e.date()), e.who().fullName(),
+                    e.who().getPath() == null ? "" : com.rndmodgames.futtoboru.engine.career.FamilyKids.pathWord(e.who().getPath()))))
                     .left().growX().row();
         }
         return card;

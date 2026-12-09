@@ -85,6 +85,21 @@ public final class FamilyRules {
         return num("marriage-reply-days", country, year, 30);
     }
 
+    /** SUCC-14: the weight of a path a child takes at the leaving age: school, trade, football or leave */
+    public static int pathWeight(String path, String country, int year) {
+        return num("path-weight-" + path, country, year, 1);
+    }
+
+    /** SUCC-14: the age a child marries from (a seeded chance each month after) */
+    public static int childMarryAge(String country, int year) {
+        return num("child-marry-age", country, year, 24);
+    }
+
+    /** SUCC-14: the age a football child plays a first match */
+    public static int firstMatchAge(String country, int year) {
+        return num("first-match-age", country, year, 16);
+    }
+
     public static boolean isPlaceholder(String key, String country, int year) {
         return TABLE.placeholder("family", key, country, year);
     }

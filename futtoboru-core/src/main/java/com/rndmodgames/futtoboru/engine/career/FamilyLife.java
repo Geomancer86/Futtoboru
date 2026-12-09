@@ -130,6 +130,9 @@ public final class FamilyLife {
             deliver(game, birth(owner, country, today, root(game)), messages);
             written++;
         }
+        if (today.getDayOfMonth() == 1) {
+            written += FamilyKids.monthly(game, now, messages);
+        }
         return written;
     }
 
@@ -414,7 +417,7 @@ public final class FamilyLife {
         return CountryContext.home(game);
     }
 
-    private static RandomSource root(SaveGame game) {
+    static RandomSource root(SaveGame game) {
         return RandomSource.seeded(game.getSeed() != null ? game.getSeed() : 0L);
     }
 
@@ -422,7 +425,7 @@ public final class FamilyLife {
         return man.getId() != null ? String.valueOf(man.getId()) : (man.getName() + "_" + man.getLastname());
     }
 
-    private static void deliver(SaveGame game, Message m, MessageManager messages) {
+    static void deliver(SaveGame game, Message m, MessageManager messages) {
         if (m.getId() == null) {
             m.setId(game.nextLetterId());
         }
@@ -433,7 +436,7 @@ public final class FamilyLife {
         }
     }
 
-    private static String countryName(String country, LocalDate day) {
+    static String countryName(String country, LocalDate day) {
         Country c = CountryContext.country(country);
         String name = c != null ? c.getNameOn(day) : null;
         return name != null ? name : country;

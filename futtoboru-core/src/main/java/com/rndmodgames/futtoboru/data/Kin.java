@@ -26,6 +26,13 @@ public class Kin implements Serializable {
     /** null reads as alive */
     private Boolean alive;
     private Long personId;
+    /** SUCC-14: school, trade, football or home, set the day he or she leaves school (null before) */
+    private String path;
+    private LocalDate leftSchoolOn;
+    private LocalDate firstMatchOn;
+    private LocalDate marriedOn;
+    /** a child's husband or wife (name only) */
+    private String partner;
 
     public Kin() {
     }
@@ -97,6 +104,46 @@ public class Kin implements Serializable {
 
     public void setPersonId(Long personId) {
         this.personId = personId;
+    }
+
+    public String getPath() {
+        return path;
+    }
+
+    public void setPath(String path) {
+        this.path = path;
+    }
+
+    public LocalDate getLeftSchoolOn() {
+        return leftSchoolOn;
+    }
+
+    public void setLeftSchoolOn(LocalDate leftSchoolOn) {
+        this.leftSchoolOn = leftSchoolOn;
+    }
+
+    public LocalDate getFirstMatchOn() {
+        return firstMatchOn;
+    }
+
+    public void setFirstMatchOn(LocalDate firstMatchOn) {
+        this.firstMatchOn = firstMatchOn;
+    }
+
+    public LocalDate getMarriedOn() {
+        return marriedOn;
+    }
+
+    public void setMarriedOn(LocalDate marriedOn) {
+        this.marriedOn = marriedOn;
+    }
+
+    public String getPartner() {
+        return partner;
+    }
+
+    public void setPartner(String partner) {
+        this.partner = partner;
     }
 
     /** @return his or her age in whole years on {@code day} (0 with no birth day) */
