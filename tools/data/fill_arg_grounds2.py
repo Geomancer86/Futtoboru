@@ -37,10 +37,12 @@ CAP_YEAR = 1965  # the capacity is the anchor in force at the pack's start year
 CROWD_GROUNDS = ["river-plate-buenos-aires-ground", "club-atletico-independiente-ground", "racing-club-avellaneda-ground",
                  "estudiantes-la-plata-ground", "boca-juniors-ground"]
 # a crowd that is not a floor: (ground, date) -> why
-ESTIMATE = {("racing-club-avellaneda-ground", "1967-11-01"): "estimate (en Racing page: 'about 120,000'), not a floor"}
+ESTIMATE = {("racing-club-avellaneda-ground", "1967-11-01"): "estimate (en Racing page: 'about 120,000'), not a floor",
+            ("boca-juniors-ground", "1968-09-25"): "conflict: 65,134 (es Intercontinental 1968) v 35,000 (es Estadio Alberto J. Armando), not a floor",
+            ("boca-juniors-ground", "1970-08-25"): "conflict: 50,500 (es Intercontinental 1970) v 60,000 (es Estadio Alberto J. Armando), not a floor"}
 CONFLICT_GROUNDS = {"estudiantes-la-plata-ground": "55,000 (21 May 1969) against 'up to 28,000, mostly standing' (en Hirschi): conflict kept, nothing floors"}
 CROWD_NOTE = {
-    "boca-juniors-ground": "Floor is the dated 65,134 (25 Sep 1968); the undated infobox 'record 57,395' stays unused.",
+    "boca-juniors-ground": "The 65,134 (25 Sep 1968) and 50,500 (25 Aug 1970) crowds are in conflict with the stadium page (35,000 and 60,000): not floors. The 45,000 (22 Oct 1969) is below the capacity, which stays 61,500; the undated infobox 'record 57,395' stays unused.",
     "river-plate-buenos-aires-ground": "Floor is the dated 99,739 (18 May 1966, v Peñarol); the 1965 semi-final crowds at the Monumental were neutral-venue matches.",
     "club-atletico-independiente-ground": "Largest dated crowd 80,000 (12 Aug 1964), already the H03ARG floor; the capacity is higher and stays.",
     "racing-club-avellaneda-ground": "120,000 v Celtic (1 Nov 1967) is an estimate, not a floor; the 99,148 floor of GROUNDS-ARG-DATA1 stands.",

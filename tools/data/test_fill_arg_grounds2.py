@@ -17,7 +17,10 @@ def _hist():
 
 def test_boca_floored_at_the_dated_crowd_not_the_undated_record():
     g = _grounds()["boca-juniors-ground"]
-    assert g["capacity"] >= 65134 and "D67 floor" in g["notes"] and "57,395" in g["notes"]
+    assert g["capacity"] == 61500 and "D67 floor" not in g["notes"] and "conflict" in g["notes"]
+    entries = _hist()["boca-juniors-ground"]["recordGate"]
+    assert {e["date"] for e in entries if e.get("conflict")} == {"1968-09-25", "1970-08-25"}
+    assert fg2.floor_candidate(entries) == (45000, "1969-10-22")
 
 
 def test_river_floored_and_racing_estimate_is_not_a_floor():
