@@ -1,0 +1,57 @@
+[
+  {
+    "id": "bishop-auckland",
+    "name": "Bishop Auckland",
+    "fullName": "Bishop Auckland Football Club",
+    "country": "england",
+    "founded": 1886,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bishop_Auckland_F.C.",
+      "https://en.wikipedia.org/wiki/1889–90_Northern_Football_League"
+    ],
+    "notes": "Founded 1886 as Auckland Town after a breakaway; The Two Blues. Northern League founder 1889-90 (8th as Auckland Town); no league 1891-93; Durham Challenge Cup 1892. Kingsway from 1892. | R-427: 'Auckland Town' from 1886 until 'changed in 1893 to Bishop Auckland' (Wikipedia; the older line above says Kingsway from 1892, the page says Kingsway 1892-2002). Colours: light (Cambridge) and dark (Oxford) blue, first royal blue with white facings. Nicknames The Bishops and The Two Blues. The R-425 Northern League 1889-90 row 'Auckland Town' (8th) is this club.",
+    "nameHistory": [
+      {
+        "name": "Auckland Town",
+        "from": 1886,
+        "to": 1893,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Bishop_Auckland_F.C."
+        ]
+      },
+      {
+        "name": "Bishop Auckland",
+        "from": 1893,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Bishop_Auckland_F.C."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "northampton-town",
+    "name": "Northampton Town",
+    "fullName": "Northampton Town Football Club",
+    "country": "england",
+    "founded": 1897,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northampton_Town_F.C.",
+      "https://en.wikipedia.org/wiki/County_Ground,_Northampton",
+      "https://en.wikipedia.org/wiki/1908%E2%80%9309_Southern_Football_League"
+    ],
+    "notes": "R-76: founded 6 Mar 1897 (infobox says 9 Mar) by local school teachers and the solicitor A. J. \"Pat\" Darnell at the Princess Royal Inn, Wellingborough Road; first called Northampton FC, renamed Town after objections from the rugby club. Northants League (champions in the second of two seasons), two seasons in the Midland League, then Southern League Division One from 1901-02 (11th, 53-65). County Ground from 1897 (shared with the county cricket club from 1905). Herbert Chapman player-manager 1907-12 and champions 1908-09 (25-5-10, 90-45, 55 points); lost the 1909 Charity Shield 2-0 to Newcastle United at The Oval. Last of 20 in 1906-07 but not relegated; fourth in 1909-10."
+  },
+  {
+    "id": "oxford-city",
+    "name": "Oxford City",
+    "country": "england",
+    "founded": 1882,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oxford_City_F.C.",
+      "https://www.stevesfootballstats.uk/fa_cup_1895-96.html"
+    ],
+    "notes": "R-439: Oxford (town from the name). 1 FA Cup ties in 1895-96 as printed on the qualifying pages. Wikipedia Oxford_City_F.C. (read 2026-12-03): founded 1882, Marston, Oxford; nickname the Hoops; the page says the club was \"reorganized and reconstituted in 1897\" and prints no 1893-97 FA Cup tie. The 1895-96 tie prints Oxford City; identity implied by the name only."
+  }
+]

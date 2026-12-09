@@ -52,36 +52,6 @@
     "notes": "R-104: founded 16 July 1901 at the old Drill Hall (later the Palais) on the Strand, Barrow-in-Furness. Strawberry Ground, Ainslie Street (Sep 1904), Little Park in Roose (Mar 1905), Holker Street from 1909 (opening match a 5-2 win over Eccles Borough; the site was a rubbish dump and former home of Hindpool Athletic). Lancashire Combination Division Two 1903, Division One 1908, champions 1920-21, then a founder member of the Third Division North in 1921. 15th in 1921-22 (14-5-19, 42-54, 33), 18th in 1922-23 (30)."
   },
   {
-    "id": "bishop-auckland",
-    "name": "Bishop Auckland",
-    "fullName": "Bishop Auckland Football Club",
-    "country": "england",
-    "founded": 1886,
-    "origin": "other",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Bishop_Auckland_F.C.",
-      "https://en.wikipedia.org/wiki/1889–90_Northern_Football_League"
-    ],
-    "notes": "Founded 1886 as Auckland Town after a breakaway; The Two Blues. Northern League founder 1889-90 (8th as Auckland Town); no league 1891-93; Durham Challenge Cup 1892. Kingsway from 1892. | R-427: 'Auckland Town' from 1886 until 'changed in 1893 to Bishop Auckland' (Wikipedia; the older line above says Kingsway from 1892, the page says Kingsway 1892-2002). Colours: light (Cambridge) and dark (Oxford) blue, first royal blue with white facings. Nicknames The Bishops and The Two Blues. The R-425 Northern League 1889-90 row 'Auckland Town' (8th) is this club.",
-    "nameHistory": [
-      {
-        "name": "Auckland Town",
-        "from": 1886,
-        "to": 1893,
-        "sources": [
-          "https://en.wikipedia.org/wiki/Bishop_Auckland_F.C."
-        ]
-      },
-      {
-        "name": "Bishop Auckland",
-        "from": 1893,
-        "sources": [
-          "https://en.wikipedia.org/wiki/Bishop_Auckland_F.C."
-        ]
-      }
-    ]
-  },
-  {
     "id": "bradford-city",
     "name": "Bradford City",
     "fullName": "Bradford City Association Football Club",
@@ -111,35 +81,6 @@
       "https://en.wikipedia.org/wiki/1909%E2%80%9310_Southern_Football_League"
     ],
     "notes": "R-76: formed 24 June 1901 as Brighton & Hove United and quickly renamed Brighton & Hove Albion, taking the place of the defunct Brighton & Hove Rangers in the Southern League (table-only record brighton-united is a different club, to 1900). First at the Hove County Ground, then the Goldstone Ground from 1902 (first club match there 22 Feb 1902, permanent home from 1902-03). Division Two 1901-02 (third), 1902-03 (second on goal average to Fulham; won the 5-3 test at Watford, promoted), Division One 1903-10; champions 1909-10 (23-13-6, 69-28, 59 points) and as such won the 1910 FA Charity Shield against Aston Villa. Elected to the Football League only in 1920."
-  },
-  {
-    "id": "bristol-rovers",
-    "name": "Bristol Rovers",
-    "fullName": "Bristol Rovers Football Club",
-    "country": "england",
-    "founded": 1883,
-    "origin": "other",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Bristol_Rovers_F.C.",
-      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southern_Football_League"
-    ],
-    "notes": "R-63: formed at a meeting at the Eastville Restaurant in September 1883 as Black Arabs F.C.; Eastville Rovers from 1884; entered the Bristol and District League in 1892; joined the Southern League in 1899 as Bristol Rovers (exact rename date not given). Grounds: Purdown 1883-84, Three Acres 1884-91, Schoolmasters Cricket Ground 1891-92, Durdham Down 1892-94, Ridgeway 1894-97, Eastville Stadium from 1897. Tenth in 1899-1900, seventh in 1900-01."
-  },
-  {
-    "id": "burton-united",
-    "name": "Burton United",
-    "fullName": "Burton United Football Club",
-    "founded": 1901,
-    "country": "england",
-    "origin": "other",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Burton_United_F.C.",
-      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League",
-      "https://en.wikipedia.org/wiki/1909%E2%80%9310_Southern_Football_League",
-      "https://en.wikipedia.org/wiki/1906%E2%80%9307_Southern_Football_League",
-      "https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League"
-    ],
-    "notes": "R-75: formed in 1901 by the merger of Burton Swifts and Burton Wanderers; took the Swifts' place in the Football League Second Division and moved into the Swifts' ground, Peel Croft. League member 1901-07 (10th in 1901-02, 13th in 1902-03; never above 10th; bottom in 1906-07, replaced by Fulham). Merged with Burton All Saints in 1910. The page gives no exact dates for the merger. R-76: table-only record. Division Two A 1909-10 (fifth, six matches); resigned. The 1906-07 page says Fulham took its Football League place. R-86: second from bottom in 1904-05 and 1905-06 (19th of 20 in 1905-06, re-elected), 20th with 23 points in 1906-07 and failed re-election; applied for Port Vale's vacancy in 1907 but Oldham Athletic got it."
   },
   {
     "id": "chelsea",
@@ -302,20 +243,6 @@
     "notes": "R-533 minimal record: printed name in the 1905-06 FA Cup first round proper (New Crusaders 3-6 Plymouth Argyle, 13 January 1906). No club page read: town, founding and history not researched; no link to any modern club claimed. confidence placeholder."
   },
   {
-    "id": "northampton-town",
-    "name": "Northampton Town",
-    "fullName": "Northampton Town Football Club",
-    "country": "england",
-    "founded": 1897,
-    "origin": "other",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Northampton_Town_F.C.",
-      "https://en.wikipedia.org/wiki/County_Ground,_Northampton",
-      "https://en.wikipedia.org/wiki/1908%E2%80%9309_Southern_Football_League"
-    ],
-    "notes": "R-76: founded 6 Mar 1897 (infobox says 9 Mar) by local school teachers and the solicitor A. J. \"Pat\" Darnell at the Princess Royal Inn, Wellingborough Road; first called Northampton FC, renamed Town after objections from the rugby club. Northants League (champions in the second of two seasons), two seasons in the Midland League, then Southern League Division One from 1901-02 (11th, 53-65). County Ground from 1897 (shared with the county cricket club from 1905). Herbert Chapman player-manager 1907-12 and champions 1908-09 (25-5-10, 90-45, 55 points); lost the 1909 Charity Shield 2-0 to Newcastle United at The Oval. Last of 20 in 1906-07 but not relegated; fourth in 1909-10."
-  },
-  {
     "id": "norwich-city",
     "name": "Norwich City",
     "fullName": "Norwich City Football Club",
@@ -328,17 +255,6 @@
       "https://en.wikipedia.org/wiki/1906%E2%80%9307_Southern_Football_League"
     ],
     "notes": "R-76: formed after a meeting at the Criterion Cafe, Norwich, on 17 June 1902; first match 6 Sep 1902 v Harwich & Parkeston at Newmarket Road; Norfolk & Suffolk League 1902-03. Declared professional by an FA commission and ousted from the amateur game in 1905, then elected to the Southern League later that year (Division One from 1906-07: seventh). Citizens, light blue and white; \"Canaries\" from an April 1905 Eastern Daily Press interview with manager John Bowman, yellow shirts by 1907-08 (the page is inconsistent on the year). A rent dispute at Newmarket Road (record 10,366 v Sheffield Wednesday, FA Cup 1908) sent the club in 1908 to The Nest, Rosary Road; lost 10-2 at Swindon in 1908."
-  },
-  {
-    "id": "oxford-city",
-    "name": "Oxford City",
-    "country": "england",
-    "founded": 1882,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Oxford_City_F.C.",
-      "https://www.stevesfootballstats.uk/fa_cup_1895-96.html"
-    ],
-    "notes": "R-439: Oxford (town from the name). 1 FA Cup ties in 1895-96 as printed on the qualifying pages. Wikipedia Oxford_City_F.C. (read 2026-12-03): founded 1882, Marston, Oxford; nickname the Hoops; the page says the club was \"reorganized and reconstituted in 1897\" and prints no 1893-97 FA Cup tie. The 1895-96 tie prints Oxford City; identity implied by the name only."
   },
   {
     "id": "plymouth-argyle",
