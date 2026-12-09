@@ -17,6 +17,8 @@ import java.util.TreeMap;
  * <li>{@code outcomes}: {@code body/office/season/question} = {@code option|yes|no|abstain|caster}</li>
  * <li>{@code casts}: {@code body/office/season/question} = the player-president's casting vote</li>
  * <li>{@code sent}: the letters sent once ({@code invite/...}, {@code agenda/...}, {@code casting/...})</li>
+ * <li>ASM-15 {@code advisors}: {@code side/body/portfolio} = {@code personId|name|skill|law|ethic|wage|since} (side
+ * {@code player} or {@code ai}); {@code advisorPaid}: {@code side/body} = the wages paid so far (null in older saves)</li>
  * </ul>
  */
 public final class PoliticsState implements Serializable {
@@ -33,6 +35,8 @@ public final class PoliticsState implements Serializable {
     private TreeMap<String, String> outcomes = new TreeMap<>();
     private TreeMap<String, String> casts = new TreeMap<>();
     private TreeMap<String, String> sent = new TreeMap<>();
+    private TreeMap<String, String> advisors = new TreeMap<>();
+    private TreeMap<String, String> advisorPaid = new TreeMap<>();
 
     /** For the save codec. */
     public PoliticsState() {
@@ -84,5 +88,15 @@ public final class PoliticsState implements Serializable {
 
     public Map<String, String> sent() {
         return sent = safe(sent);
+    }
+
+    /** ASM-15: the advisors hired, {@code side/body/portfolio} = the man as {@link Advisors.Advisor#encode} */
+    public Map<String, String> advisors() {
+        return advisors = safe(advisors);
+    }
+
+    /** ASM-15: the wages paid so far, {@code side/body} = the amount (whole money) */
+    public Map<String, String> advisorPaid() {
+        return advisorPaid = safe(advisorPaid);
     }
 }
