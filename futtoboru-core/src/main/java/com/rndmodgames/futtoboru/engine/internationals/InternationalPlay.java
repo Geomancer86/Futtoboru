@@ -10,6 +10,7 @@ import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Person;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
+import com.rndmodgames.futtoboru.engine.messages.MessageManager;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.system.Log;
 import com.rndmodgames.futtoboru.system.SaveGame;
@@ -36,6 +37,19 @@ public final class InternationalPlay {
     /** @return the results recorded today */
     public static List<NationalRecord.Entry> daily(SaveGame game, LocalDateTime today, RandomSource root,
             List<CallUps.Fixture> fixtures) {
+        return daily(game, today, root, fixtures, null);
+    }
+
+    /** NAT-22: the day's step with the letters of the club levers (hurt with the country) going to {@code messages}. */
+    public static List<NationalRecord.Entry> daily(SaveGame game, LocalDateTime today, RandomSource root,
+            MessageManager messages) {
+        List<CallUps.Fixture> sourced = CallUps.current();
+        return daily(game, today, root, today == null ? sourced : CallUps.withAi(game, today.toLocalDate(), sourced),
+                messages);
+    }
+
+    static List<NationalRecord.Entry> daily(SaveGame game, LocalDateTime today, RandomSource root,
+            List<CallUps.Fixture> fixtures, MessageManager messages) {
         List<NationalRecord.Entry> played = new ArrayList<>();
         if (game == null || today == null || root == null || fixtures == null || fixtures.isEmpty()) {
             return played;
@@ -71,6 +85,7 @@ public final class InternationalPlay {
             game.getNationalRecord().add(e);
             Caps.award(xi(home), r.homeScorerIds(), r.home(), r.away(), e.date());
             Caps.award(xi(away), r.awayScorerIds(), r.away(), r.home(), e.date());
+            ClubLevers.afterMatch(game, root, f, xi(home), xi(away), messages); // NAT-22: hurt and tired men
             played.add(e);
             NationalManagers.result(game, nat, e); // NAT-13: the run of results judges a generated manager
         }

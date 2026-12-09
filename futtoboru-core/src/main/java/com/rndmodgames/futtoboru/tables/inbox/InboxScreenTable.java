@@ -979,6 +979,12 @@ public class InboxScreenTable extends VisTable {
         if (boardAsk != null) {
             replyBox.add(boardAsk).left().pad(UiTheme.space("xs")).row();
         }
+        // NAT-22: ask the selectors to spare a called-up man; the answer to an AI club's ask
+        VisTable spare = SpareActions.of(currentGame, message,
+                ((Futtoboru) game).getGameEngine().getMessageManager(), () -> displayMessageDetail(message));
+        if (spare != null) {
+            replyBox.add(spare).left().pad(UiTheme.space("xs")).row();
+        }
         // W-13: the club delegate's letter before a League AGM / FA meeting (For / Against / Abstain, table a motion)
         VisTable delegate = DelegateLetterActions.of(currentGame, message, () -> displayMessageDetail(message));
         if (delegate != null) {
