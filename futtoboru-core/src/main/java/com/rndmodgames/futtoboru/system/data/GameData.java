@@ -2178,7 +2178,8 @@ public class GameData {
             }
             if (f.equals("tactics/options.json") || f.equals("tactics/presets.json")
                     || f.equals("tactics/identities.json") || f.equals("tactics/roles.json")
-                    || f.equals("tactics/leanings.json") || f.equals("tactics/modern_identities.json")) {
+                    || f.equals("tactics/leanings.json") || f.equals("tactics/modern_identities.json")
+                    || f.equals("tactics/eras.json")) {
                 continue; // TAC-01 catalogue (TacticCatalogue), TAC-09 presets (TacticPresets), TAC-11 identities (ClubIdentities), TAC66-09 roles (RoleCatalogue); validate.py
             }
             if (f.equals("youth/intake.json")) {
