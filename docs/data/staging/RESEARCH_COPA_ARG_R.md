@@ -11,3 +11,9 @@ Sources: es Wikipedia Copa_Argentina_1969 and _1970 (each read twice), RSSSF arg
 
 ## Part 2: foreign-player quota
 AFA "Cronicas y Estadisticas" PDFs 1961 (57 pp), 1965 (69), 1966 (84), 1972 (179) from historical-lineups.com, each fetched once, whole text searched locally (extranjer, reglament, transferen, naturaliz, nacionaliz, pases, forane, cupo, prohib). Answer: not printed in any of the four. Only prose: 1961 PDF p.2 says the fashion of bringing foreign players grew in 1961 (Boca 8 of 22, River 7), no limit stated. 1972 reglamento hits concern semifinal rules, relegation, neutral venues. 1962/1963 not read.
+
+## Fold (COPA-ARG-R, 2026-12-09)
+- `incoming/COPA-ARG-R/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/arg_quota_COPA-ARG-R.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/copa_argentina_1969_70_COPA-ARG-R.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

@@ -1,0 +1,38 @@
+{
+  "batch": "COPA-ARG-R",
+  "topic": "Argentine Primera foreign-player quota, 1960s-72: AFA 'Cronicas y Estadisticas' PDFs",
+  "answer": "not printed: no foreign-player limit or definition of 'Argentine' is printed in any of the four PDFs read",
+  "method": "Each PDF saved once by WebFetch, then full text searched locally (pymupdf) for: extranjer, reglament, transferen, naturaliz, nacionaliz, pases, forane, estatuto, cupo, prohib, permit. Searched all pages.",
+  "pdfs": [
+    {
+      "year": "1961",
+      "url": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1961.pdf",
+      "pages": 57,
+      "rule_printed": false,
+      "relevant_text": "PDF page 2: 'La moda iniciada en 1960 de traer a jugadores extranjeros, se acentuo en 1961, al punto de que casi todos los clubes se procuraron a algun foraneo.' Boca had 8 extranjeros in a squad of 22; River 7 (Brazilians, Uruguayans, one Spaniard), at times an all-foreign attack; Racing only the Uruguayans Borges and Mesias. Describes practice, states no limit."
+    },
+    {
+      "year": "1965",
+      "url": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+      "pages": 69,
+      "rule_printed": false,
+      "relevant_text": "none: zero hits for any search term"
+    },
+    {
+      "year": "1966",
+      "url": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf",
+      "pages": 84,
+      "rule_printed": false,
+      "relevant_text": "PDF page 2 names the Paraguayan Bordon among arrivals; no rule"
+    },
+    {
+      "year": "1972",
+      "url": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1972.pdf",
+      "pages": 179,
+      "rule_printed": false,
+      "relevant_text": "'reglamentacion'/'reglamento' hits (PDF pages 2, 71, 97, 135) concern semifinal qualification, relegation points and neutral venues only"
+    }
+  ],
+  "not_read": "1962, 1963 (URLs surfaced by search, not fetched); other sources (el Grafico 403, en wiki 1965_in_Argentine_football) printed no 1960s rule (RES-ARG-CUP)",
+  "status": "single reading per PDF, text search over the whole file; 'not printed' is a statement about these four files only"
+}
