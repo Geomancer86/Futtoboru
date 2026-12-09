@@ -322,6 +322,16 @@ public class Player implements Serializable {
     /** CALL-UP: true on the match day itself (he is away with his country and cannot play). Optional in saves. */
     private Boolean callUpActive;
 
+    /** NAT-09 (D88): caps and international goals, one record per country. Optional in saves (null reads as none). */
+    private java.util.List<CapRecord> capRecords;
+
+    public java.util.List<CapRecord> getCapRecords() {
+        if (capRecords == null) {
+            capRecords = new java.util.ArrayList<>();
+        }
+        return capRecords;
+    }
+
     public java.time.LocalDateTime getCallUpDate() {
         return callUpDate;
     }

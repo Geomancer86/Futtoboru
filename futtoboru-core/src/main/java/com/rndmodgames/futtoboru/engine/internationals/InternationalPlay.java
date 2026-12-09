@@ -41,7 +41,7 @@ public final class InternationalPlay {
         LocalDate day = today.toLocalDate();
         List<CallUps.Fixture> todays = new ArrayList<>();
         for (CallUps.Fixture f : fixtures) {
-            if (f.date().equals(day) && !NationalRecord.has(game, f.id())) {
+            if (f.id() != null && f.date().equals(day) &&!NationalRecord.has(game, f.id())) {
                 todays.add(f);
             }
         }
@@ -67,6 +67,8 @@ public final class InternationalPlay {
                     r.home(), r.away(), r.homeGoals(), r.awayGoals(), names(home, r.homeScorerIds()),
                     names(away, r.awayScorerIds()), r.homeGoalMinutes(), r.awayGoalMinutes(), r.engine());
             game.getNationalRecord().add(e);
+            Caps.award(xi(home), r.homeScorerIds(), r.home(), r.away(), e.date());
+            Caps.award(xi(away), r.awayScorerIds(), r.away(), r.home(), e.date());
             played.add(e);
             NationalManagers.result(game, nat, e); // NAT-13: the run of results judges a generated manager
         }
@@ -97,6 +99,17 @@ public final class InternationalPlay {
                 + (nudge == null ? 0 : nudge.applyAsDouble(c))))
                 .thenComparing(c -> c.player().getId() != null ? c.player().getId() : Long.MAX_VALUE));
         return new NationalSelection.Squad(men);
+    }
+
+    /** The XI the stand-in fielded: the squad's first men (see {@code NationalStandIn}). */
+    private static List<Player> xi(NationalSelection.Squad squad) {
+        List<Player> out = new ArrayList<>();
+        for (NationalSelection.Chosen c : squad.men()) {
+            if (out.size() < CallUps.SIDE) {
+                out.add(c.player());
+            }
+        }
+        return out;
     }
 
     private static List<String> names(NationalSelection.Squad squad, List<Long> personIds) {
