@@ -4368,7 +4368,7 @@ def check_body_v2(b: dict, w: str, rep: Report):
             rep.error(f"{w}.founding.anchor", "differs from `from` by more than a day")
 
 
-OFFICE_FIELDS = {"id", "seats", "electorate", "terms", "mayHoldWith", "generatedHolderFrom", "placeholder", "notes"}
+OFFICE_FIELDS = {"id", "seats", "electorate", "terms", "mayHoldWith", "generatedHolderFrom", "holders", "placeholder", "notes"}
 VOTER_KINDS = {"club", "league", "region", "union", "delegate", "council"}
 
 
@@ -4456,6 +4456,23 @@ def check_office_politics(o: dict, w: str, siblings: set, rep: Report):
                     rep.error(f"{w}.mayHoldWith", f"`{x}` is not an office of this body (use `body:office` for another)")
     if "generatedHolderFrom" in o and _body_date(o["generatedHolderFrom"]) is None:
         rep.error(f"{w}.generatedHolderFrom", "expected a date yyyy-mm-dd")
+    if "holders" in o:  # ASM-02: sourced historical holders, older eras only, a name and a span, never past the generated date
+        rows = o["holders"]
+        if not isinstance(rows, list) or not rows:
+            rep.error(f"{w}.holders", "expected a non-empty list of {name, from, until}")
+            rows = []
+        gen = _body_date(o.get("generatedHolderFrom")) if "generatedHolderFrom" in o else None
+        for i, r in enumerate(rows):
+            hw = f"{w}.holders[{i}]"
+            if not isinstance(r, dict) or not isinstance(r.get("name"), str) or not r["name"].strip():
+                rep.error(hw, "expected {name, from, until}")
+                continue
+            if set(r) - {"name", "from", "until"}:
+                rep.error(hw, f"unknown field(s) {sorted(set(r) - {'name', 'from', 'until'})}")
+            check_body_span(r, hw, rep)
+            if gen is not None and (_body_date(r.get("until")) is None or _body_date(r["until"]) > gen):
+                rep.error(hw, "a sourced holder must end by the generatedHolderFrom date (Q5: modern holders are generated)")
+        _office_spans([r for r in rows if isinstance(r, dict)], f"{w}.holders", rep)
 
 
 def check_body_names(b: dict, w: str, rep: Report):

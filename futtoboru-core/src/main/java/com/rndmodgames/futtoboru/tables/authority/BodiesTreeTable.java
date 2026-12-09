@@ -37,10 +37,14 @@ public class BodiesTreeTable extends VisTable {
 
     private final LivingHistoryData data;
     private final LocalDate date;
+    /** ASM-02: name prefix of an office-holder line, + body id + "/" + office id */
+    public static final String HOLDER_LINE = "gbh-holder-";
     private final Function<Body, List<Club>> clubs;
     private final BiFunction<Club, String, VisLabel> clubLink;
     private final Set<String> expanded = new HashSet<>();
     private boolean showHidden;
+    /** ASM-02: the holder of an office of a body that day (null = none shown) */
+    private final BiFunction<Body, LivingHistoryData.Office, com.rndmodgames.futtoboru.engine.era.OfficeHolders.Holder> holders;
 
     /**
      * @param clubs    the clubs that sit in a body on the date (empty when it lists seats)
@@ -48,6 +52,14 @@ public class BodiesTreeTable extends VisTable {
      */
     public BodiesTreeTable(LivingHistoryData data, LocalDate date, Function<Body, List<Club>> clubs,
             BiFunction<Club, String, VisLabel> clubLink) {
+        this(data, date, clubs, clubLink, null);
+    }
+
+    /** ASM-02: with the holders of the offices that have terms ("President: X (since 1967)"). */
+    public BodiesTreeTable(LivingHistoryData data, LocalDate date, Function<Body, List<Club>> clubs,
+            BiFunction<Club, String, VisLabel> clubLink,
+            BiFunction<Body, LivingHistoryData.Office, com.rndmodgames.futtoboru.engine.era.OfficeHolders.Holder> holders) {
+        this.holders = holders;
         this.data = data;
         this.date = date;
         this.clubs = clubs;
@@ -115,6 +127,17 @@ public class BodiesTreeTable extends VisTable {
             box.add(line(majorityLine(node), false)).width(w).left().row();
             if (!b.offices().isEmpty()) {
                 box.add(line(LanguageModLoader.format("gbh_offices", offices(b)), false)).width(w).left().row();
+                for (LivingHistoryData.Office o : b.offices()) {
+                    com.rndmodgames.futtoboru.engine.era.OfficeHolders.Holder h = holders == null ? null
+                            : holders.apply(b, o);
+                    if (h != null) {
+                        VisLabel holder = line(LanguageModLoader.format("asm_holder_line", Character.toUpperCase(
+                                word("gbh_office_", o.id()).charAt(0)) + word("gbh_office_", o.id()).substring(1),
+                                h.name(), h.since().getYear()), false);
+                        holder.setName(HOLDER_LINE + b.id() + "/" + o.id());
+                        box.add(holder).width(w).left().row();
+                    }
+                }
             }
             String meeting = node.nextMeeting() == null ? LanguageModLoader.getValue("gbh_no_meeting")
                     : LanguageModLoader.format("gbh_next_meeting", GameFormat.mediumDate(node.nextMeeting()));

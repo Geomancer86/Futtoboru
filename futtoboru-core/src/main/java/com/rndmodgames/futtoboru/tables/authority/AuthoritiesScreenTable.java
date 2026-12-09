@@ -69,7 +69,9 @@ public class AuthoritiesScreenTable extends VisTable {
         if (selected == null && save != null && save.getGameDate() != null) { // GBH-05: the bodies as of today
             java.time.LocalDate today = save.getGameDate().toLocalDate();
             content.add(new BodiesTreeTable(Meetings.data(), today, body -> Meetings.clubsOf(save, body, today),
-                    (club, text) -> EntityLink.toClub(menuManager, club, text))).left().padLeft(UiTheme.space("sm"))
+                    (club, text) -> EntityLink.toClub(menuManager, club, text),
+                    (body, office) -> com.rndmodgames.futtoboru.engine.era.OfficeHolders.holderOf(save, Meetings.data(),
+                            body, office, today, Futtoboru.randomOf((Futtoboru) game)))).left().padLeft(UiTheme.space("sm"))
                 .padTop(UiTheme.space("sm")).row();
         }
         content.add(page(db.getAuthorities(), db.getCompetitions(), selected, menuManager,

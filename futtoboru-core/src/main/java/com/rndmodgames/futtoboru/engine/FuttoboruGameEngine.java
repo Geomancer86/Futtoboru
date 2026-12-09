@@ -1498,6 +1498,9 @@ public class FuttoboruGameEngine {
         // RULE-91: a levy the League calls from its members (five guineas, 19 Sep 1891) is booked on its day, every club
         step("era.levy", () -> com.rndmodgames.futtoboru.engine.era.LeagueLevy.daily(gameInstance.getCurrentGame(),
                 newDate.toLocalDate()));
+        // ASM-02: an office whose term ends today is voted by its electorate (AI), the news and the new holder
+        step("era.offices", () -> com.rndmodgames.futtoboru.engine.era.OfficeHolders.daily(gameInstance.getCurrentGame(),
+                newDate.toLocalDate(), Futtoboru.randomOf(gameInstance), messageManager));
 
         // G-02: the day's injury recovery, every club (a man fit again is available for today's matches)
         step("injuries.recover", () -> com.rndmodgames.futtoboru.engine.injuries.InjuryManager.recoverDaily(
