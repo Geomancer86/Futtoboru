@@ -1,0 +1,17 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2000-01,1,club-atletico-acassuso,15,10,5,0,40,11,35,Clausura Champions; re-sum from printed results differs (G W D L GF GA P): 15-10-5-0-38-11-35; printed table differs from the printed results; kept as printed,SRC:https://www.rsssf.org/tablesa/arg5-01.html
+2000-01,2,villa-san-carlos-ar-unresolved,15,11,1,3,39,15,34,re-sum from printed results differs (G W D L GF GA P): 15-11-1-3-39-16-34; printed table differs from the printed results; kept as printed,SRC:https://www.rsssf.org/tablesa/arg5-01.html
+2000-01,3,fenix-buenos-aires-1965,15,9,2,4,31,16,29,,SRC:https://www.rsssf.org/tablesa/arg5-01.html
+2000-01,4,central-ballester-ar-unresolved,15,8,5,2,26,11,29,,SRC:https://www.rsssf.org/tablesa/arg5-01.html
+2000-01,5,sportivo-barracas,15,9,1,5,45,23,28,,SRC:https://www.rsssf.org/tablesa/arg5-01.html
+2000-01,6,juventud-unida-san-miguel-1965,15,8,3,4,25,20,27,re-sum from printed results differs (G W D L GF GA P): 15-8-3-4-25-21-27; printed table differs from the printed results; kept as printed,SRC:https://www.rsssf.org/tablesa/arg5-01.html
+2000-01,7,victoriano-arenas-1965,15,7,5,3,34,23,26,,SRC:https://www.rsssf.org/tablesa/arg5-01.html
+2000-01,8,club-atletico-defensores-unidos,15,8,2,5,28,20,26,,SRC:https://www.rsssf.org/tablesa/arg5-01.html
+2000-01,9,ferrocarril-urquiza-ar-unresolved,15,7,1,7,22,25,22,re-sum from printed results differs (G W D L GF GA P): 15-7-1-7-22-26-22; printed table differs from the printed results; kept as printed,SRC:https://www.rsssf.org/tablesa/arg5-01.html
+2000-01,10,puerto-nuevo-ar-unresolved,15,5,3,7,24,28,18,,SRC:https://www.rsssf.org/tablesa/arg5-01.html
+2000-01,11,claypole-ar-unresolved,15,5,2,8,19,28,17,,SRC:https://www.rsssf.org/tablesa/arg5-01.html
+2000-01,12,centro-espanol-villa-sarmiento-1965,15,4,1,10,23,39,13,,SRC:https://www.rsssf.org/tablesa/arg5-01.html
+2000-01,13,yupanqui-ar-unresolved,15,3,4,8,12,31,13,,SRC:https://www.rsssf.org/tablesa/arg5-01.html
+2000-01,14,lugano-ar-unresolved,15,1,5,9,13,40,8,,SRC:https://www.rsssf.org/tablesa/arg5-01.html
+2000-01,15,muniz-ar-unresolved,15,2,1,12,13,35,7,,SRC:https://www.rsssf.org/tablesa/arg5-01.html
+2000-01,16,deportivo-paraguayo-1965,15,1,3,11,15,39,6,,SRC:https://www.rsssf.org/tablesa/arg5-01.html

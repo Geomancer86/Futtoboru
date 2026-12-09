@@ -1,0 +1,11 @@
+season,pos,club_id,pts_1999-2000,pts_2000-01,pts_2001-02,pts_total,matches_played,average,status,source,average_computed
+2001-02,1,quilmes-cricket-club,63,50,65,178,96,1.854,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,1.8542
+2001-02,2,arsenal-de-sarandi,55,44,64,163,96,1.697,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,1.6979
+2001-02,3,club-atletico-los-andes,63,,49,112,72,1.555,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,1.5556
+2001-02,4,club-atletico-defensores-de-belgrano,,,56,56,38,1.473,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,1.4737
+2001-02,5,defensa-y-justicia,52,29,57,138,96,1.437,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,1.4375
+2001-02,6,club-almagro,62,,40,102,72,1.416,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,1.4167
+2001-02,7,club-el-porvenir,50,19,59,128,96,1.333,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,1.3333
+2001-02,8,platense,45,33,49,127,96,1.322,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,1.3229
+2001-02,9,central-cordoba-rosario,38,31,57,126,96,1.312,Relegated,SRC:https://www.rsssf.org/tablesa/arg2-02.html,1.3125
+2001-02,10,club-atletico-tigre,45,26,22,93,96,0.968,Relegated,SRC:https://www.rsssf.org/tablesa/arg2-02.html,0.9688

@@ -1,0 +1,19 @@
+season,pos,club_id,pts_2000-01,pts_2001-02,pts_2002-03,pts_total,matches_played,average,status,source,average_computed
+2002-03,1,sacachispas-1965,,72,53,125,59,2.118,,SRC:https://www.rsssf.org/tablesa/arg5-03.html,2.1186
+2002-03,2,club-atletico-defensores-unidos,48,60,53,161,89,1.808,,SRC:https://www.rsssf.org/tablesa/arg5-03.html,1.8090
+2002-03,3,fenix-buenos-aires-1965,58,63,38,159,89,1.786,,SRC:https://www.rsssf.org/tablesa/arg5-03.html,1.7865
+2002-03,4,victoriano-arenas-1965,50,49,46,145,89,1.629,,SRC:https://www.rsssf.org/tablesa/arg5-03.html,1.6292
+2002-03,5,juventud-unida-san-miguel-1965,48,42,46,136,89,1.528,,SRC:https://www.rsssf.org/tablesa/arg5-03.html,1.5281
+2002-03,6,central-ballester-ar-unresolved,50,48,36,134,89,1.505,,SRC:https://www.rsssf.org/tablesa/arg5-03.html,1.5056
+2002-03,7,puerto-nuevo-ar-unresolved,35,53,41,129,89,1.449,,SRC:https://www.rsssf.org/tablesa/arg5-03.html,1.4494
+2002-03,8,lugano-ar-unresolved,16,57,39,112,89,1.258,,SRC:https://www.rsssf.org/tablesa/arg5-03.html,1.2584
+2002-03,9,leandro-n-alem-1965,,33,38,71,59,1.203,[*],SRC:https://www.rsssf.org/tablesa/arg5-03.html,1.2034
+2002-03,10,yupanqui-ar-unresolved,25,24,57,106,89,1.191,,SRC:https://www.rsssf.org/tablesa/arg5-03.html,1.1910
+2002-03,11,club-atletico-ferrocarril-midland,,,32,32,27,1.185,,SRC:https://www.rsssf.org/tablesa/arg5-03.html,1.1852
+2002-03,12,ferrocarril-urquiza-ar-unresolved,43,20,52,105,89,1.179,printed total 105 but season columns sum 115; kept as printed,SRC:https://www.rsssf.org/tablesa/arg5-03.html,1.1798
+2002-03,13,sportivo-barracas,47,34,16,97,89,1.089,,SRC:https://www.rsssf.org/tablesa/arg5-03.html,1.0899
+2002-03,14,centro-espanol-villa-sarmiento-1965,39,45,12,96,89,1.078,,SRC:https://www.rsssf.org/tablesa/arg5-03.html,1.0787
+2002-03,15,deportivo-riestra,,,28,28,27,1.037,,SRC:https://www.rsssf.org/tablesa/arg5-03.html,1.0370
+2002-03,16,claypole-ar-unresolved,34,30,28,92,89,1.033,,SRC:https://www.rsssf.org/tablesa/arg5-03.html,1.0337
+2002-03,17,atlas-ar-unresolved,,22,34,56,59,0.949,,SRC:https://www.rsssf.org/tablesa/arg5-03.html,0.9492
+2002-03,18,deportivo-paraguayo-1965,,,23,22,27,0.814,Relegated; printed total 22 but season columns sum 23; kept as printed,SRC:https://www.rsssf.org/tablesa/arg5-03.html,0.8148

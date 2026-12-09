@@ -1,0 +1,21 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2000-01,1,club-atletico-sarmiento-junin,38,21,9,8,66,43,72,Semifinal Promotion Playoff,SRC:https://www.rsssf.org/tablesa/arg3-01.html
+2000-01,2,club-atletico-san-telmo,38,17,18,3,58,35,69,Semifinal Promotion Playoff,SRC:https://www.rsssf.org/tablesa/arg3-01.html
+2000-01,3,club-almirante-brown,38,20,8,10,65,42,65,First Round Promotion Playoff [*]; 3 points deducted ([*]) applied to the re-sum,SRC:https://www.rsssf.org/tablesa/arg3-01.html
+2000-01,4,club-atletico-defensores-de-belgrano,38,17,13,8,57,40,64,First Round Promotion Playoff; re-sum from printed results differs (G W D L GF GA P): 38-17-12-9-57-41-63; printed table differs from the printed results; kept as printed,SRC:https://www.rsssf.org/tablesa/arg3-01.html
+2000-01,5,club-atletico-temperley,38,16,14,8,59,42,62,First Round Promotion Playoff,SRC:https://www.rsssf.org/tablesa/arg3-01.html
+2000-01,6,brown-de-adrogue-1965,38,15,14,9,47,38,59,First Round Promotion Playoff,SRC:https://www.rsssf.org/tablesa/arg3-01.html
+2000-01,7,deportivo-italiano-buenos-aires,38,15,13,10,60,50,58,First Round Promotion Playoff,SRC:https://www.rsssf.org/tablesa/arg3-01.html
+2000-01,8,club-tristan-suarez,38,14,15,9,56,38,57,First Round Promotion Playoff,SRC:https://www.rsssf.org/tablesa/arg3-01.html
+2000-01,9,argentino-de-quilmes,38,16,8,14,52,48,56,First Round Promotion Playoff,SRC:https://www.rsssf.org/tablesa/arg3-01.html
+2000-01,10,deportivo-espanol-buenos-aires,38,16,6,16,61,51,54,First Round Promotion Playoff,SRC:https://www.rsssf.org/tablesa/arg3-01.html
+2000-01,11,defensores-de-cambaceres-1965,38,13,14,11,70,64,53,,SRC:https://www.rsssf.org/tablesa/arg3-01.html
+2000-01,12,talleres-remedios-de-escalada,38,12,15,11,47,45,51,,SRC:https://www.rsssf.org/tablesa/arg3-01.html
+2000-01,13,deportivo-merlo-ar-unresolved,38,12,16,10,40,44,49,[*]; 3 points deducted ([*]) applied to the re-sum,SRC:https://www.rsssf.org/tablesa/arg3-01.html
+2000-01,14,club-deportivo-moron,38,11,12,15,32,32,45,re-sum from printed results differs (G W D L GF GA P): 38-12-11-15-33-32-47; printed table differs from the printed results; kept as printed,SRC:https://www.rsssf.org/tablesa/arg3-01.html
+2000-01,15,deportivo-armenio-ar-unresolved,38,9,15,14,39,51,42,,SRC:https://www.rsssf.org/tablesa/arg3-01.html
+2000-01,16,club-atletico-atlanta,38,7,15,16,37,51,36,,SRC:https://www.rsssf.org/tablesa/arg3-01.html
+2000-01,17,flandria-1965,38,6,16,16,30,43,34,,SRC:https://www.rsssf.org/tablesa/arg3-01.html
+2000-01,18,berazategui-ar-unresolved,38,8,9,21,33,64,33,,SRC:https://www.rsssf.org/tablesa/arg3-01.html
+2000-01,19,argentino-de-rosario-ar-unresolved,38,8,4,26,34,83,28,,SRC:https://www.rsssf.org/tablesa/arg3-01.html
+2000-01,20,club-atletico-colegiales-argentina,38,2,16,20,36,75,22,,SRC:https://www.rsssf.org/tablesa/arg3-01.html

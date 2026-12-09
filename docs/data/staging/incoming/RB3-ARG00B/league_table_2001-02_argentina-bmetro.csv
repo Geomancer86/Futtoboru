@@ -1,0 +1,23 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2001-02,1,ferro-carril-oeste,42,24,9,9,79,34,81,Semi-Finals Promotion Playoff,SRC:https://www.rsssf.org/tablesa/arg3-02.html
+2001-02,2,deportivo-espanol-buenos-aires,42,20,15,7,72,46,75,Semi-Finals Promotion Playoff,SRC:https://www.rsssf.org/tablesa/arg3-02.html
+2001-02,3,estudiantes-buenos-aires,42,21,10,11,63,54,73,First Round Promotion Playoff,SRC:https://www.rsssf.org/tablesa/arg3-02.html
+2001-02,4,deportivo-italiano-buenos-aires,42,21,9,12,65,43,72,First Round Promotion Playoff; re-sum from printed results differs (G W D L GF GA P): 42-21-9-12-67-46-72; printed table differs from the printed results; kept as printed,SRC:https://www.rsssf.org/tablesa/arg3-02.html
+2001-02,5,brown-de-adrogue-1965,42,19,10,13,71,52,67,First Round Promotion Playoff,SRC:https://www.rsssf.org/tablesa/arg3-02.html
+2001-02,6,deportivo-armenio-ar-unresolved,42,16,17,9,63,46,65,First Round Promotion Playoff; re-sum from printed results differs (G W D L GF GA P): 42-16-17-9-64-47-65; printed table differs from the printed results; kept as printed,SRC:https://www.rsssf.org/tablesa/arg3-02.html
+2001-02,7,club-almirante-brown,42,18,16,8,58,44,64,First Round Promotion Playoff [-]; re-sum from printed results differs (G W D L GF GA P): 42-18-16-8-58-44-70; printed table differs from the printed results; kept as printed; printed points differ from 3W+D,SRC:https://www.rsssf.org/tablesa/arg3-02.html
+2001-02,8,all-boys,42,18,11,13,69,54,62,First Round Promotion Playoff [*]; 3 points deducted ([*]) applied to the re-sum; re-sum from printed results differs (G W D L GF GA P): 42-18-11-13-70-55-62; printed table differs from the printed results; kept as printed,SRC:https://www.rsssf.org/tablesa/arg3-02.html
+2001-02,9,flandria-1965,42,16,14,12,52,55,62,First Round Promotion Playoff; re-sum from printed results differs (G W D L GF GA P): 42-15-15-12-50-45-60; printed table differs from the printed results; kept as printed,SRC:https://www.rsssf.org/tablesa/arg3-02.html
+2001-02,10,club-deportivo-moron,42,15,16,11,53,44,61,First Round Promotion Playoff,SRC:https://www.rsssf.org/tablesa/arg3-02.html
+2001-02,11,argentino-de-rosario-ar-unresolved,42,17,9,16,45,43,60,,SRC:https://www.rsssf.org/tablesa/arg3-02.html
+2001-02,12,argentino-de-quilmes,42,16,11,15,55,55,59,re-sum from printed results differs (G W D L GF GA P): 42-16-11-15-53-56-59; printed table differs from the printed results; kept as printed,SRC:https://www.rsssf.org/tablesa/arg3-02.html
+2001-02,13,club-atletico-temperley,42,15,16,11,49,47,58,[*]; 3 points deducted ([*]) applied to the re-sum,SRC:https://www.rsssf.org/tablesa/arg3-02.html
+2001-02,14,talleres-remedios-de-escalada,42,13,15,14,55,62,54,,SRC:https://www.rsssf.org/tablesa/arg3-02.html
+2001-02,15,club-atletico-sarmiento-junin,42,15,8,19,61,71,53,re-sum from printed results differs (G W D L GF GA P): 42-15-8-19-62-72-53; printed table differs from the printed results; kept as printed,SRC:https://www.rsssf.org/tablesa/arg3-02.html
+2001-02,16,club-atletico-san-miguel,42,13,13,16,53,54,52,re-sum from printed results differs (G W D L GF GA P): 42-13-13-16-53-53-52; printed table differs from the printed results; kept as printed,SRC:https://www.rsssf.org/tablesa/arg3-02.html
+2001-02,17,defensores-de-cambaceres-1965,42,13,13,16,52,60,52,re-sum from printed results differs (G W D L GF GA P): 42-13-14-15-52-58-53; printed table differs from the printed results; kept as printed,SRC:https://www.rsssf.org/tablesa/arg3-02.html
+2001-02,18,club-atletico-san-telmo,42,11,14,17,41,51,47,re-sum from printed results differs (G W D L GF GA P): 42-11-14-17-41-49-47; printed table differs from the printed results; kept as printed,SRC:https://www.rsssf.org/tablesa/arg3-02.html
+2001-02,19,club-tristan-suarez,42,9,12,21,54,74,39,,SRC:https://www.rsssf.org/tablesa/arg3-02.html
+2001-02,20,club-atletico-atlanta,42,8,9,25,37,59,33,,SRC:https://www.rsssf.org/tablesa/arg3-02.html
+2001-02,21,deportivo-merlo-ar-unresolved,42,7,8,27,37,95,29,,SRC:https://www.rsssf.org/tablesa/arg3-02.html
+2001-02,22,ituzaingo-1965,42,3,13,26,34,83,22,re-sum from printed results differs (G W D L GF GA P): 42-3-13-26-33-83-22; printed table differs from the printed results; kept as printed,SRC:https://www.rsssf.org/tablesa/arg3-02.html

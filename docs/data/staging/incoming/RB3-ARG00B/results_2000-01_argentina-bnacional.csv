@@ -1,0 +1,431 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2000-08-26,ferro-carril-oeste,club-el-porvenir,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,1,scorers as printed: Meijide (pen) - Cardozo
+2000-08-26,nueva-chicago,platense,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,1,scorers as printed: O. Gómez (pen)
+2000-08-26,arsenal-de-sarandi,central-cordoba-rosario,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,1,scorers as printed: Carnero
+2000-08-26,quilmes-cricket-club,banfield-athletic-club,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,1,"scorers as printed: Domínguez, Bordi, Schiavi (pen)"
+2000-08-27,club-atletico-tigre,all-boys,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,1,
+2000-09-05,club-atletico-san-miguel,defensa-y-justicia,0,4,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,1,"scorers as printed: Cuartas (2), Galleguillo, Grioni"
+2000-09-02,defensa-y-justicia,club-atletico-tigre,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,2,scorers as printed: Cuartas - Frangipane
+2000-09-02,all-boys,arsenal-de-sarandi,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,2,scorers as printed: D. Yáñez - Soler (2)
+2000-09-02,central-cordoba-rosario,quilmes-cricket-club,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,2,
+2000-09-02,platense,ferro-carril-oeste,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,2,"scorers as printed: Leva (2) - Grana, De la Canal"
+2000-09-02,club-el-porvenir,estudiantes-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,2,
+2000-09-03,banfield-athletic-club,nueva-chicago,6,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,2,"scorers as printed: Pavone, San Martín (2), Sánchez (pen), Leeb, Sanguinetti - Kloker"
+2000-09-09,ferro-carril-oeste,banfield-athletic-club,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,3,scorers as printed: Sánchez (pen)
+2000-09-10,quilmes-cricket-club,all-boys,6,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,3,"scorers as printed: Bordi, Giampietri, Domínguez (2), Díaz, Corti"
+2000-09-12,estudiantes-buenos-aires,platense,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,3,scorers as printed: Rodríguez
+2000-09-12,nueva-chicago,central-cordoba-rosario,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,3,"scorers as printed: Olmedo, Santos"
+2000-09-12,arsenal-de-sarandi,defensa-y-justicia,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,3,"scorers as printed: Palavecino, Soler - Vallejos"
+2000-09-12,club-atletico-tigre,club-atletico-san-miguel,1,3,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,3,"scorers as printed: Laspada - Fernández, Giménez, Rodas"
+2000-09-16,club-atletico-san-miguel,arsenal-de-sarandi,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,4,
+2000-09-16,defensa-y-justicia,quilmes-cricket-club,2,5,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,4,"scorers as printed: Sánchez, Rondina - Díaz, Clementz, Bordi, Giampietri, Schiavi (pen)"
+2000-09-16,all-boys,nueva-chicago,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,4,"scorers as printed: Jesús, O. Gómez"
+2000-09-16,central-cordoba-rosario,ferro-carril-oeste,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,4,"scorers as printed: Oliva, Jeandet - Bogado"
+2000-09-16,banfield-athletic-club,estudiantes-buenos-aires,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,4,scorers as printed: Gomis
+2000-09-17,platense,club-el-porvenir,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,4,"scorers as printed: Krikorián, Insaurralde, Ceballos"
+2000-09-23,club-el-porvenir,banfield-athletic-club,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,5,scorers as printed: Colliard
+2000-09-23,estudiantes-buenos-aires,central-cordoba-rosario,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,5,scorers as printed: Galván
+2000-09-23,ferro-carril-oeste,all-boys,1,3,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,5,"scorers as printed: Bogado - Biazotti, Vázquez (2)"
+2000-09-23,nueva-chicago,defensa-y-justicia,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,5,scorers as printed: Martens (2) - Galleguillo
+2000-09-23,arsenal-de-sarandi,club-atletico-tigre,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,5,scorers as printed: Guaymas (o.g)
+2000-09-24,quilmes-cricket-club,club-atletico-san-miguel,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,5,
+2000-09-28,banfield-athletic-club,platense,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,6,scorers as printed: Leeb
+2000-09-30,club-atletico-tigre,quilmes-cricket-club,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,6,
+2000-09-30,club-atletico-san-miguel,nueva-chicago,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,6,"scorers as printed: Delfino, Giménez - O. Gómez"
+2000-09-30,defensa-y-justicia,ferro-carril-oeste,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,6,"scorers as printed: Grioni, Cuartas - Bogado, Quiñónez"
+2000-09-30,all-boys,estudiantes-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,6,scorers as printed: Villarreal
+2000-09-30,central-cordoba-rosario,club-el-porvenir,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,6,
+2000-10-07,platense,central-cordoba-rosario,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,7,
+2000-10-07,club-el-porvenir,all-boys,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,7,scorers as printed: Dezotti - Yáñez
+2000-10-07,estudiantes-buenos-aires,defensa-y-justicia,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,7,scorers as printed: Benítez
+2000-10-07,ferro-carril-oeste,club-atletico-san-miguel,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,7,"scorers as printed: Tula, Figún - Fernández, Artaza"
+2000-10-07,nueva-chicago,club-atletico-tigre,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,7,"scorers as printed: Barragán, Marinho"
+2000-10-07,quilmes-cricket-club,arsenal-de-sarandi,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,7,scorers as printed: C. Díaz
+2000-10-14,arsenal-de-sarandi,nueva-chicago,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,8,
+2000-10-14,club-atletico-san-miguel,estudiantes-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,8,scorers as printed: F. Fernández - J. Gómez
+2000-10-14,defensa-y-justicia,club-el-porvenir,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,8,scorers as printed: Grioni
+2000-10-14,all-boys,platense,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,8,
+2000-10-14,central-cordoba-rosario,banfield-athletic-club,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,8,
+2000-10-15,club-atletico-tigre,ferro-carril-oeste,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,8,scorers as printed: Mannara
+2000-10-21,platense,defensa-y-justicia,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,9,scorers as printed: Ceballos
+2000-10-21,club-el-porvenir,club-atletico-san-miguel,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,9,
+2000-10-21,estudiantes-buenos-aires,club-atletico-tigre,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,9,"scorers as printed: Porcel, Galván - Lucco, Laspada (pen)"
+2000-10-21,ferro-carril-oeste,arsenal-de-sarandi,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,9,scorers as printed: Bogado
+2000-10-21,nueva-chicago,quilmes-cricket-club,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,9,"scorers as printed: O. Gómez, C. Gómez"
+2000-10-21,banfield-athletic-club,all-boys,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,9,"scorers as printed: Forestello, Sánchez (pen) - Dezotti"
+2000-10-26,club-atletico-tigre,club-el-porvenir,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,10,
+2000-10-28,quilmes-cricket-club,ferro-carril-oeste,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,10,"scorers as printed: Bordi, Braña"
+2000-10-28,arsenal-de-sarandi,estudiantes-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,10,scorers as printed: Campodónico
+2000-10-28,club-atletico-san-miguel,platense,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,10,"scorers as printed: Fernández, D. Giménez - Krikorián"
+2000-10-28,defensa-y-justicia,banfield-athletic-club,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,10,scorers as printed: Fonseca
+2000-10-28,all-boys,central-cordoba-rosario,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,10,"scorers as printed: Medina, Jeandet"
+2000-11-04,central-cordoba-rosario,defensa-y-justicia,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,11,"scorers as printed: Santa Cruz, Leone - Frutos"
+2000-11-04,platense,club-atletico-tigre,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,11,"scorers as printed: Maisterra, Formidábile - Barclay"
+2000-11-04,club-el-porvenir,arsenal-de-sarandi,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,11,scorers as printed: O. Espínola
+2000-11-04,estudiantes-buenos-aires,quilmes-cricket-club,3,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,11,"scorers as printed: Garay, Porcel (pen), Agostena - Giampietri, Bordi"
+2000-11-04,ferro-carril-oeste,nueva-chicago,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,11,"scorers as printed: Meijide (pen) - O. Gómez, C. Gómez"
+2000-11-05,banfield-athletic-club,club-atletico-san-miguel,4,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,11,"scorers as printed: Leeb, Mazzucco, Sánchez (pen), Damián Giménez - Daniel Giménez"
+2000-11-12,nueva-chicago,estudiantes-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,12,"scorers as printed: C. Gómez (pen), Jesús - Porcel (pen)"
+2000-11-12,quilmes-cricket-club,club-el-porvenir,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,12,"scorers as printed: Braña, Bordi - Cardozo"
+2000-11-12,arsenal-de-sarandi,platense,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,12,"scorers as printed: Palavecino, Campodónico, Esmerado (pen) - Molina (o.g)"
+2000-11-12,club-atletico-tigre,banfield-athletic-club,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,12,
+2000-11-12,club-atletico-san-miguel,central-cordoba-rosario,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,12,"scorers as printed: Bernuez, Artaza, Giménez - Jeandet"
+2000-11-12,defensa-y-justicia,all-boys,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,12,"scorers as printed: Cuartas (2, 1 pen)"
+2000-11-18,all-boys,club-atletico-san-miguel,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,13,scorers as printed: Bernuez
+2000-11-18,central-cordoba-rosario,club-atletico-tigre,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,13,scorers as printed: Frangipane
+2000-11-18,banfield-athletic-club,arsenal-de-sarandi,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,13,"scorers as printed: Forestello, Mazzucco"
+2000-11-18,platense,quilmes-cricket-club,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,13,scorers as printed: Bordi
+2000-11-18,club-el-porvenir,nueva-chicago,4,3,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,13,"scorers as printed: Cinto, Báez (2), Aróstegui (pen) - Farías, Jesús, O. Gómez"
+2000-11-19,estudiantes-buenos-aires,ferro-carril-oeste,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,13,scorers as printed: Galván
+2000-11-25,club-el-porvenir,ferro-carril-oeste,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,14,"scorers as printed: Delfino, Franceschi - Cracco, Mannara"
+2000-11-25,platense,nueva-chicago,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,14,scorers as printed: Santo - O. Gómez
+2000-11-25,banfield-athletic-club,quilmes-cricket-club,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,14,
+2000-11-25,all-boys,club-atletico-tigre,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,14,"scorers as printed: Blanco - Frangipane, Laspada (pen)"
+2000-11-25,defensa-y-justicia,club-atletico-san-miguel,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,14,"scorers as printed: Agotegaray, Frutos (pen), Cuartas"
+2000-11-26,central-cordoba-rosario,arsenal-de-sarandi,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,14,"scorers as printed: Campodónico, Carnero"
+2000-12-02,arsenal-de-sarandi,all-boys,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,15,scorers as printed: Franco
+2000-12-02,quilmes-cricket-club,central-cordoba-rosario,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,15,scorers as printed: Bordi (2) - Santa Cruz
+2000-12-02,nueva-chicago,banfield-athletic-club,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,15,"scorers as printed: Jesús, O. Gómez - Leeb, Forestello"
+2000-12-02,ferro-carril-oeste,platense,0,4,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,15,"scorers as printed: F. Rodríguez (3), Santo"
+2000-12-02,estudiantes-buenos-aires,club-el-porvenir,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,15,scorers as printed: L. González - Aróstegui
+2000-12-03,club-atletico-tigre,defensa-y-justicia,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,15,scorers as printed: Frangipane (2) - Vallejos
+2000-12-10,banfield-athletic-club,ferro-carril-oeste,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,16,scorers as printed: Sánchez - Benítez
+2000-12-10,central-cordoba-rosario,nueva-chicago,1,3,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,16,"scorers as printed: Herrera - Jesús, C. Gómez, Martens"
+2000-12-10,all-boys,quilmes-cricket-club,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,16,scorers as printed: Rodríguez
+2000-12-10,defensa-y-justicia,arsenal-de-sarandi,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,16,
+2000-12-10,club-atletico-san-miguel,club-atletico-tigre,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,16,
+2000-12-11,platense,estudiantes-buenos-aires,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,16,"scorers as printed: Lovos, Rodríguez, Leva"
+2000-12-16,quilmes-cricket-club,defensa-y-justicia,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,17,scorers as printed: Domínguez
+2000-12-16,nueva-chicago,all-boys,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,17,"scorers as printed: Martens, O. Gómez - Diz (2)"
+2000-12-16,ferro-carril-oeste,central-cordoba-rosario,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,17,
+2000-12-17,club-el-porvenir,platense,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,17,"scorers as printed: Amadei - Santo, Krikorián"
+2000-12-17,arsenal-de-sarandi,club-atletico-san-miguel,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,17,scorers as printed: Palavecino - Zaragoza
+2000-12-17,estudiantes-buenos-aires,banfield-athletic-club,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,17,"scorers as printed: Porcel, Goroso - Leeb, Castro"
+2001-02-17,banfield-athletic-club,club-el-porvenir,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,18,scorers as printed: Leeb
+2001-02-17,central-cordoba-rosario,estudiantes-buenos-aires,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,18,"scorers as printed: Formica, Jeandet"
+2001-02-17,all-boys,ferro-carril-oeste,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,18,
+2001-02-17,club-atletico-tigre,arsenal-de-sarandi,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,18,"scorers as printed: Barclay - Mannara, Campodónico"
+2001-02-17,defensa-y-justicia,nueva-chicago,0,4,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,18,"scorers as printed: Manrique, Jesús (3)"
+2001-02-18,club-atletico-san-miguel,quilmes-cricket-club,0,3,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,18,"scorers as printed: Domínguez (2), Sá"
+2001-02-22,ferro-carril-oeste,defensa-y-justicia,2,3,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,19,"scorers as printed: Meijide (pen), Tula - Grioni, Genero (2)"
+2001-02-24,quilmes-cricket-club,club-atletico-tigre,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,19,"scorers as printed: Sá, Bordi (2) - Laspada (pen)"
+2001-02-24,club-el-porvenir,central-cordoba-rosario,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,19,
+2001-02-24,platense,banfield-athletic-club,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,19,"scorers as printed: Rodríguez - Krikorián (o.g), Forestello"
+2001-02-24,nueva-chicago,club-atletico-san-miguel,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,19,"scorers as printed: Jesús, C. Gómez - Correa"
+2001-02-24,estudiantes-buenos-aires,all-boys,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,19,scorers as printed: Diz
+2001-03-03,all-boys,club-el-porvenir,3,3,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,20,"scorers as printed: Virardi, Diz, Pizzela - Amadei (2), Aróstegui"
+2001-03-03,defensa-y-justicia,estudiantes-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,20,scorers as printed: Sánchez - Rossi
+2001-03-03,club-atletico-san-miguel,ferro-carril-oeste,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,20,scorers as printed: Giménez (2)
+2001-03-03,club-atletico-tigre,nueva-chicago,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,20,scorers as printed: Frangipane - C. Gómez
+2001-03-03,arsenal-de-sarandi,quilmes-cricket-club,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,20,"scorers as printed: Mannara, Esmerado - Alayes"
+2001-03-04,central-cordoba-rosario,platense,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,20,"scorers as printed: Rodríguez, Formidábile"
+2001-03-10,ferro-carril-oeste,club-atletico-tigre,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,21,
+2001-03-10,club-el-porvenir,defensa-y-justicia,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,21,scorers as printed: Rodríguez
+2001-03-10,estudiantes-buenos-aires,club-atletico-san-miguel,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,21,scorers as printed: González - Rodas
+2001-03-10,banfield-athletic-club,central-cordoba-rosario,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,21,"scorers as printed: Leeb, González, Forestello - Aira (pen)"
+2001-03-10,nueva-chicago,arsenal-de-sarandi,2,3,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,21,"scorers as printed: Martens, C. Gómez - González, Morales, Campodónico"
+2001-03-11,platense,all-boys,,,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,21,"printed ""abd"" (no score printed in the row); no score stored; printed: Abandoned before beginning because of incidents"
+2001-03-20,platense,all-boys,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,21,scorers as printed: Yáñez (pen)
+2001-03-17,all-boys,banfield-athletic-club,0,4,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,22,"scorers as printed: Sánchez (2), Leeb (2)"
+2001-03-17,defensa-y-justicia,platense,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,22,"scorers as printed: Cuartas, Sánchez - Hirsig"
+2001-03-17,club-atletico-san-miguel,club-el-porvenir,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,22,scorers as printed: Correa - Lago Estalote
+2001-03-17,arsenal-de-sarandi,ferro-carril-oeste,4,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,22,"scorers as printed: Campodónico, P. González, Palavecino, R. Mannara - Velázquez"
+2001-03-17,quilmes-cricket-club,nueva-chicago,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,22,"scorers as printed: Bordi (2), Rodríguez - O. Gómez (pen)"
+2001-03-18,club-atletico-tigre,estudiantes-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,22,scorers as printed: Barclay - Agostena
+2001-03-26,central-cordoba-rosario,all-boys,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,23,scorers as printed: Jeandet - Yáñez
+2001-03-26,estudiantes-buenos-aires,arsenal-de-sarandi,4,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,23,"scorers as printed: Goroso (3), Garay - Marangoni, Campodónico (pen)"
+2001-03-26,club-el-porvenir,club-atletico-tigre,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,23,scorers as printed: Ávila
+2001-03-26,platense,club-atletico-san-miguel,3,3,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,23,"scorers as printed: Santo, Leva (pen), Verón (pen) - Delfino, Rodas, Zaragoza"
+2001-03-26,banfield-athletic-club,defensa-y-justicia,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,23,scorers as printed: Leeb - Cuartas
+2001-03-26,ferro-carril-oeste,quilmes-cricket-club,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,23,"scorers as printed: Costas - Clementz, Sá"
+2001-03-31,defensa-y-justicia,central-cordoba-rosario,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,24,"scorers as printed: Género - Celebroni, Pochettino"
+2001-03-31,club-atletico-san-miguel,banfield-athletic-club,2,5,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,24,"scorers as printed: F. Fernández (2) - Rodas (o.g), Del Río (2), Leeb (2)"
+2001-03-31,club-atletico-tigre,platense,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,24,scorers as printed: Frangipane (pen) - F. Rodríguez
+2001-03-31,arsenal-de-sarandi,club-el-porvenir,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,24,
+2001-03-31,quilmes-cricket-club,estudiantes-buenos-aires,5,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,24,"scorers as printed: Pagés (2), A. Rodríguez (2), Giampietri"
+2001-03-31,nueva-chicago,ferro-carril-oeste,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,24,"scorers as printed: Martens, Jesús, Manrique"
+2001-04-05,platense,arsenal-de-sarandi,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,25,"scorers as printed: Verón (pen) - Esmerado, Morales"
+2001-04-07,estudiantes-buenos-aires,nueva-chicago,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,25,"scorers as printed: Meske, Nicastro - Herbella, Manrique"
+2001-04-07,club-el-porvenir,quilmes-cricket-club,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,25,scorers as printed: Estanciero - Corti
+2001-04-07,central-cordoba-rosario,club-atletico-san-miguel,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,25,"scorers as printed: Santa Cruz, Fórmica - Correa"
+2001-04-07,all-boys,defensa-y-justicia,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,25,scorers as printed: Yáñez (pen)
+2001-04-07,banfield-athletic-club,club-atletico-tigre,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,25,scorers as printed: Leeb
+2001-04-14,club-atletico-san-miguel,all-boys,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,26,scorers as printed: Yáñez (pen)
+2001-04-14,club-atletico-tigre,central-cordoba-rosario,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,26,scorers as printed: Jeandet
+2001-04-14,nueva-chicago,club-el-porvenir,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,26,"scorers as printed: Sánchez, Cardozo"
+2001-04-14,ferro-carril-oeste,estudiantes-buenos-aires,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,26,scorers as printed: Costas (3)
+2001-04-14,arsenal-de-sarandi,banfield-athletic-club,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,26,scorers as printed: Campodónico (pen) - Sánchez (2)
+2001-04-15,quilmes-cricket-club,platense,2,3,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-metropolitana,26,"scorers as printed: Parra, Bordi - Rodríguez, Leva, Maisterra"
+2000-08-12,club-atletico-san-martin-tucuman,juventud-antoniana-salta,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,1,scorers as printed: Velarde
+2000-08-12,general-paz-juniors-ar-unresolved,club-atletico-san-martin-san-juan,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,1,scorers as printed: Caballero
+2000-08-12,almirante-brown-arrecifes-ar-unresolved,gimnasia-y-esgrima-concepcion-del-uruguay,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,1,scorers as printed: Iglesias
+2000-08-13,club-atletico-san-martin-mendoza,racing-cordoba-1965,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,1,scorers as printed: Becerra
+2000-08-13,cipolletti,club-atletico-tucuman,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,1,"scorers as printed: Homman, Beltrán (o.g)"
+2000-08-13,villa-mitre-ar-unresolved,club-sportivo-independiente-rivadavia,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,1,scorers as printed: Gerk
+2000-08-30,godoy-cruz-antonio-tomba,club-atletico-olimpo,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,1,"scorers as printed: Abaurre, Cabrera, Torresi"
+2000-09-20,instituto-atletico-central-cordoba,gimnasia-y-esgrima-de-jujuy,4,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,1,"scorers as printed: Ríos, W. Jiménez, Maldonado (2)"
+2000-08-17,club-sportivo-independiente-rivadavia,cipolletti,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,2,"scorers as printed: Canedo (pen), Paratore, Favre"
+2000-08-19,racing-cordoba-1965,almirante-brown-arrecifes-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,2,
+2000-08-19,gimnasia-y-esgrima-de-jujuy,villa-mitre-ar-unresolved,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,2,"scorers as printed: Cartes (2), Czornomaz"
+2000-08-20,club-atletico-tucuman,club-atletico-san-martin-mendoza,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,2,"printed: [Videla, Raggio (pen)]"
+2000-08-20,club-atletico-san-martin-san-juan,club-atletico-san-martin-tucuman,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,2,"scorers as printed: Caballero, Díaz"
+2000-08-20,juventud-antoniana-salta,godoy-cruz-antonio-tomba,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,2,"scorers as printed: Alfaro, Hernández (2) - Oste"
+2000-08-20,club-atletico-olimpo,club-atletico-de-rafaela,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,2,scorers as printed: Del Cero - Cantoro
+2000-08-21,gimnasia-y-esgrima-concepcion-del-uruguay,general-paz-juniors-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,2,"scorers as printed: Leguizamón, Quiña - Cuello"
+2000-08-24,club-atletico-de-rafaela,juventud-antoniana-salta,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,3,"scorers as printed: Rosales, García"
+2000-08-26,godoy-cruz-antonio-tomba,club-atletico-san-martin-san-juan,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,3,scorers as printed: Nicotra
+2000-08-26,club-atletico-san-martin-tucuman,gimnasia-y-esgrima-concepcion-del-uruguay,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,3,
+2000-08-26,general-paz-juniors-ar-unresolved,racing-cordoba-1965,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,3,"scorers as printed: Ríos - Becerra, L. Martínez"
+2000-08-26,almirante-brown-arrecifes-ar-unresolved,club-atletico-tucuman,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,3,scorers as printed: Ábalos (2)
+2000-08-26,club-atletico-san-martin-mendoza,club-sportivo-independiente-rivadavia,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,3,
+2000-08-26,cipolletti,gimnasia-y-esgrima-de-jujuy,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,3,"scorers as printed: Herrera, Cartes"
+2000-08-26,villa-mitre-ar-unresolved,instituto-atletico-central-cordoba,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,3,scorers as printed: Gerk (3)
+2000-08-31,instituto-atletico-central-cordoba,cipolletti,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,4,"scorers as printed: Maldonado, Miranda - Godoy, Urbano"
+2000-09-02,club-sportivo-independiente-rivadavia,almirante-brown-arrecifes-ar-unresolved,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,4,"scorers as printed: Paratore - Lescano (pen), Guerra"
+2000-09-02,club-atletico-san-martin-san-juan,club-atletico-de-rafaela,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,4,scorers as printed: Marini - Barrientos
+2000-09-03,gimnasia-y-esgrima-de-jujuy,club-atletico-san-martin-mendoza,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,4,"scorers as printed: Testa, Mencia"
+2000-09-03,club-atletico-tucuman,general-paz-juniors-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,4,"scorers as printed: Sosa, Ibáñez"
+2000-09-03,racing-cordoba-1965,club-atletico-san-martin-tucuman,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,4,
+2000-09-03,gimnasia-y-esgrima-concepcion-del-uruguay,godoy-cruz-antonio-tomba,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,4,"scorers as printed: Colombo, Leguizamón"
+2000-09-03,juventud-antoniana-salta,club-atletico-olimpo,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,4,scorers as printed: Silva (2)
+2000-09-07,almirante-brown-arrecifes-ar-unresolved,gimnasia-y-esgrima-de-jujuy,4,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,5,"scorers as printed: Testa (o.g), Castano, Porcel, Aranzadi - Czornomaz (2, 1 pen)"
+2000-09-09,club-atletico-de-rafaela,gimnasia-y-esgrima-concepcion-del-uruguay,0,3,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,5,"scorers as printed: Leguizamón, Iglesias, Grelak (pen)"
+2000-09-09,godoy-cruz-antonio-tomba,racing-cordoba-1965,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,5,"scorers as printed: Dillon, Oste - Becerra (pen)"
+2000-09-10,club-atletico-san-martin-tucuman,club-atletico-tucuman,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,5,
+2000-09-10,general-paz-juniors-ar-unresolved,club-sportivo-independiente-rivadavia,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,5,scorers as printed: Ríos - Ortiz
+2000-09-10,club-atletico-san-martin-mendoza,instituto-atletico-central-cordoba,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,5,scorers as printed: Villalba
+2000-09-10,cipolletti,villa-mitre-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,5,"scorers as printed: Cella Ruggeri, Urbano"
+2000-09-11,club-atletico-olimpo,club-atletico-san-martin-san-juan,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,5,"scorers as printed: Álvarez (2), Cuenca Saldíval (pen) - Marini"
+2000-09-14,club-sportivo-independiente-rivadavia,club-atletico-san-martin-tucuman,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,6,"scorers as printed: Centeno, Saccone, Del Bosco"
+2000-09-15,instituto-atletico-central-cordoba,almirante-brown-arrecifes-ar-unresolved,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,6,"scorers as printed: Antuña (2), Maldonado - Guerra"
+2000-09-16,gimnasia-y-esgrima-de-jujuy,general-paz-juniors-ar-unresolved,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,6,"scorers as printed: Czornomaz (2), Comelles - Ríos"
+2000-09-16,villa-mitre-ar-unresolved,club-atletico-san-martin-mendoza,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,6,scorers as printed: Gerk (2) - Novarese
+2000-09-16,club-atletico-tucuman,godoy-cruz-antonio-tomba,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,6,scorers as printed: Beltrán (pen) - Martínez
+2000-09-16,racing-cordoba-1965,club-atletico-de-rafaela,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,6,"scorers as printed: Salas, Watson"
+2000-09-16,gimnasia-y-esgrima-concepcion-del-uruguay,club-atletico-olimpo,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,6,"scorers as printed: Sena, Leguizamón - Álvarez"
+2000-09-16,club-atletico-san-martin-san-juan,juventud-antoniana-salta,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,6,scorers as printed: Lisi
+2000-09-21,juventud-antoniana-salta,gimnasia-y-esgrima-concepcion-del-uruguay,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,7,"scorers as printed: Saavedra, Silva"
+2000-09-22,almirante-brown-arrecifes-ar-unresolved,villa-mitre-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,7,scorers as printed: Lezcano - Pelanda
+2000-09-22,club-atletico-de-rafaela,club-atletico-tucuman,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,7,"scorers as printed: Del Bono - Saavedra, Barreto"
+2000-09-23,godoy-cruz-antonio-tomba,club-sportivo-independiente-rivadavia,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,7,scorers as printed: Abaurre
+2000-09-23,club-atletico-san-martin-tucuman,gimnasia-y-esgrima-de-jujuy,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,7,"scorers as printed: Corbalán, López Maradona (2)"
+2000-09-23,general-paz-juniors-ar-unresolved,instituto-atletico-central-cordoba,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,7,
+2000-09-24,club-atletico-olimpo,racing-cordoba-1965,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,7,scorers as printed: Galarza
+2000-09-24,club-atletico-san-martin-mendoza,cipolletti,4,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,7,"scorers as printed: Batalla, Villalba, Bermegui (2) - Homman"
+2000-09-27,cipolletti,almirante-brown-arrecifes-ar-unresolved,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,8,"scorers as printed: Parra (pen), Urbano - Castano, Guerra"
+2000-09-27,villa-mitre-ar-unresolved,general-paz-juniors-ar-unresolved,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,8,"scorers as printed: Módica, Colazo"
+2000-09-27,instituto-atletico-central-cordoba,club-atletico-san-martin-tucuman,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,8,"scorers as printed: Amato, D. Jiménez - Comba"
+2000-09-27,gimnasia-y-esgrima-de-jujuy,godoy-cruz-antonio-tomba,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,8,scorers as printed: Oste
+2000-09-27,club-sportivo-independiente-rivadavia,club-atletico-de-rafaela,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,8,"scorers as printed: Saccone, Del Bosco"
+2000-09-27,club-atletico-tucuman,club-atletico-olimpo,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,8,scorers as printed: Beltrán (pen) - Spontón
+2000-09-27,racing-cordoba-1965,juventud-antoniana-salta,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,8,"scorers as printed: Becerra, Watson"
+2000-09-27,gimnasia-y-esgrima-concepcion-del-uruguay,club-atletico-san-martin-san-juan,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,8,"scorers as printed: Colombo, Iglesias (2) - Díaz"
+2000-10-01,club-atletico-san-martin-san-juan,racing-cordoba-1965,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,9,scorers as printed: Godoy
+2000-10-01,juventud-antoniana-salta,club-atletico-tucuman,0,3,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,9,"scorers as printed: Saavedra, Barreto, Ibáñez"
+2000-10-01,club-atletico-olimpo,club-sportivo-independiente-rivadavia,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,9,scorers as printed: M. Álvarez (2)
+2000-10-01,club-atletico-de-rafaela,gimnasia-y-esgrima-de-jujuy,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,9,
+2000-10-01,godoy-cruz-antonio-tomba,instituto-atletico-central-cordoba,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,9,
+2000-10-01,club-atletico-san-martin-tucuman,villa-mitre-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,9,scorers as printed: Comba
+2000-10-01,general-paz-juniors-ar-unresolved,cipolletti,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,9,scorers as printed: Dertycia - Godoy
+2000-10-01,almirante-brown-arrecifes-ar-unresolved,club-atletico-san-martin-mendoza,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,9,
+2000-10-05,racing-cordoba-1965,gimnasia-y-esgrima-concepcion-del-uruguay,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,10,scorers as printed: Salas - Leguizamón
+2000-10-06,instituto-atletico-central-cordoba,club-atletico-de-rafaela,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,10,"scorers as printed: Amato, Maldonado - Castro"
+2000-10-06,club-atletico-tucuman,club-atletico-san-martin-san-juan,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,10,"scorers as printed: Colusso, Saavedra - Cativa (o.g)"
+2000-10-08,club-atletico-san-martin-mendoza,general-paz-juniors-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,10,"scorers as printed: Villalba, Bermegui - Reinoso"
+2000-10-08,cipolletti,club-atletico-san-martin-tucuman,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,10,scorers as printed: Cela Ruggeri - Katip
+2000-10-08,villa-mitre-ar-unresolved,godoy-cruz-antonio-tomba,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,10,"scorers as printed: Zwenger, Ochoa"
+2000-10-08,gimnasia-y-esgrima-de-jujuy,club-atletico-olimpo,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,10,"scorers as printed: Piro, Coronel, Czornomaz"
+2000-10-08,club-sportivo-independiente-rivadavia,juventud-antoniana-salta,4,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,10,"scorers as printed: Saccone (2), Paratore, D. Fernández"
+2000-10-12,juventud-antoniana-salta,gimnasia-y-esgrima-de-jujuy,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,11,scorers as printed: Contreras
+2000-10-13,club-atletico-olimpo,instituto-atletico-central-cordoba,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,11,"scorers as printed: M. Álvarez - Antuña, Brusco (pen)"
+2000-10-13,club-atletico-de-rafaela,villa-mitre-ar-unresolved,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,11,"scorers as printed: C. Torres (2), Cantoro - Ruiz Díaz (o.g)"
+2000-10-13,club-atletico-san-martin-tucuman,club-atletico-san-martin-mendoza,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,11,"scorers as printed: Comba (pen) - Villalba, Martínez"
+2000-10-14,club-atletico-san-martin-san-juan,club-sportivo-independiente-rivadavia,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,11,scorers as printed: Marini
+2000-10-14,godoy-cruz-antonio-tomba,cipolletti,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,11,"scorers as printed: Oste (pen), Abaurre - Godoy"
+2000-10-14,general-paz-juniors-ar-unresolved,almirante-brown-arrecifes-ar-unresolved,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,11,"scorers as printed: Calabrese - Osella, Guerra"
+2000-10-15,gimnasia-y-esgrima-concepcion-del-uruguay,club-atletico-tucuman,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,11,scorers as printed: Iglesias
+2000-10-19,club-atletico-tucuman,racing-cordoba-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,12,scorers as printed: Barreto - Capdevilla
+2000-10-20,instituto-atletico-central-cordoba,juventud-antoniana-salta,6,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,12,"scorers as printed: Jiménez (2, 1 pen), Antuña, Amato, Felicia, Ríos - Silva"
+2000-10-20,club-sportivo-independiente-rivadavia,gimnasia-y-esgrima-concepcion-del-uruguay,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,12,scorers as printed: Del Bosco - Noir
+2000-10-20,almirante-brown-arrecifes-ar-unresolved,club-atletico-san-martin-tucuman,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,12,"scorers as printed: Guerra, Lezcano (pen)"
+2000-10-20,cipolletti,club-atletico-de-rafaela,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,12,"scorers as printed: Torres, Del Bono"
+2000-10-21,gimnasia-y-esgrima-de-jujuy,club-atletico-san-martin-san-juan,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,12,
+2000-10-22,club-atletico-san-martin-mendoza,godoy-cruz-antonio-tomba,4,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,12,"scorers as printed: Panela, Bermegui (2), De María - Martínez"
+2000-10-22,villa-mitre-ar-unresolved,club-atletico-olimpo,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,12,scorers as printed: del Cero
+2000-10-25,racing-cordoba-1965,club-sportivo-independiente-rivadavia,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,13,"scorers as printed: Capdevilla, Álvarez - Favre"
+2000-10-25,gimnasia-y-esgrima-concepcion-del-uruguay,gimnasia-y-esgrima-de-jujuy,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,13,scorers as printed: Biasotto
+2000-10-25,club-atletico-san-martin-san-juan,instituto-atletico-central-cordoba,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,13,scorers as printed: Amato
+2000-10-25,juventud-antoniana-salta,villa-mitre-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,13,scorers as printed: Alfaro
+2000-10-25,club-atletico-olimpo,cipolletti,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,13,"scorers as printed: Pais, Álvarez"
+2000-10-25,club-atletico-de-rafaela,club-atletico-san-martin-mendoza,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,13,scorers as printed: Cantoro - Novarese
+2000-10-25,godoy-cruz-antonio-tomba,almirante-brown-arrecifes-ar-unresolved,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,13,"scorers as printed: Abaurre, Oldrá, Osela (o.g) - Guerra"
+2000-10-25,club-atletico-san-martin-tucuman,general-paz-juniors-ar-unresolved,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,13,"scorers as printed: Comba (2, 1 pen), Ruiz - Calabrese"
+2000-10-29,general-paz-juniors-ar-unresolved,godoy-cruz-antonio-tomba,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,14,scorers as printed: Bozzoletti
+2000-10-29,almirante-brown-arrecifes-ar-unresolved,club-atletico-de-rafaela,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,14,scorers as printed: Guerra (2)
+2000-10-29,club-atletico-san-martin-mendoza,club-atletico-olimpo,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,14,scorers as printed: Bermegui
+2000-10-29,cipolletti,juventud-antoniana-salta,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,14,scorers as printed: Silva
+2000-10-29,villa-mitre-ar-unresolved,club-atletico-san-martin-san-juan,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,14,"scorers as printed: Ochoa, Severini"
+2000-10-29,instituto-atletico-central-cordoba,gimnasia-y-esgrima-concepcion-del-uruguay,4,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,14,"scorers as printed: Sánchez (2), D. Jiménez (2, 1 pen) (bracket not closed in the source)"
+2000-10-29,gimnasia-y-esgrima-de-jujuy,racing-cordoba-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,14,scorers as printed: Coronel - Bértola
+2000-10-29,club-sportivo-independiente-rivadavia,club-atletico-tucuman,4,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,14,"scorers as printed: Favre, Paratore, Del Bosco, Álvarez"
+2000-11-02,godoy-cruz-antonio-tomba,club-atletico-san-martin-tucuman,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,15,scorers as printed: Pereyra
+2000-11-03,club-atletico-tucuman,gimnasia-y-esgrima-de-jujuy,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,15,"scorers as printed: Czornomaz, Coronel"
+2000-11-03,club-atletico-san-martin-san-juan,cipolletti,4,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,15,"scorers as printed: R. González, Marini, Molina - Godoy"
+2000-11-04,racing-cordoba-1965,instituto-atletico-central-cordoba,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,15,"scorers as printed: Amato, Ríos"
+2000-11-04,club-atletico-de-rafaela,general-paz-juniors-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,15,
+2000-11-04,gimnasia-y-esgrima-concepcion-del-uruguay,villa-mitre-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,15,scorers as printed: Coronel
+2000-11-04,juventud-antoniana-salta,club-atletico-san-martin-mendoza,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,15,"scorers as printed: Contreras, Alfaro, García, Bermegui"
+2000-11-04,club-atletico-olimpo,almirante-brown-arrecifes-ar-unresolved,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,15,"scorers as printed: Cabrera - Guerra, Castano"
+2000-11-09,almirante-brown-arrecifes-ar-unresolved,juventud-antoniana-salta,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,16,scorers as printed: Orellano - Iturrieta
+2000-11-10,club-atletico-san-martin-tucuman,club-atletico-de-rafaela,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,16,scorers as printed: Torres
+2000-11-10,general-paz-juniors-ar-unresolved,club-atletico-olimpo,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,16,"scorers as printed: Ramos (o.g), Ríos, Brandán - Pais"
+2000-11-10,club-atletico-san-martin-mendoza,club-atletico-san-martin-san-juan,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,16,scorers as printed: Demaría
+2000-11-10,cipolletti,gimnasia-y-esgrima-concepcion-del-uruguay,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,16,scorers as printed: Homann - Quiña
+2000-11-10,villa-mitre-ar-unresolved,racing-cordoba-1965,5,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,16,"scorers as printed: Del Cero, Landeiro, Zwenger, Luppino, Larroque (pen) - Becerra (pen)"
+2000-11-10,instituto-atletico-central-cordoba,club-atletico-tucuman,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,16,"scorers as printed: Amato, Moyano"
+2000-11-10,gimnasia-y-esgrima-de-jujuy,club-sportivo-independiente-rivadavia,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,16,scorers as printed: Comelles
+2000-11-16,gimnasia-y-esgrima-concepcion-del-uruguay,club-atletico-san-martin-mendoza,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,17,scorers as printed: Leguizamón
+2000-11-17,club-atletico-tucuman,villa-mitre-ar-unresolved,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,17,"scorers as printed: Ibáñez, Coronel (o.g), Ábalos - Zwenger"
+2000-11-17,racing-cordoba-1965,cipolletti,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,17,"scorers as printed: Becerra (2), Capdevilla - Homann"
+2000-11-17,club-atletico-san-martin-san-juan,almirante-brown-arrecifes-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,17,scorers as printed: Marini - Guerra
+2000-11-17,juventud-antoniana-salta,general-paz-juniors-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,17,
+2000-11-19,club-atletico-olimpo,club-atletico-san-martin-tucuman,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,17,"scorers as printed: Rodríguez, Álvarez - Katip, Mércuri"
+2000-11-19,club-sportivo-independiente-rivadavia,instituto-atletico-central-cordoba,1,3,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,17,"scorers as printed: Saccone - Amato (2), D. Jiménez"
+2000-11-19,club-atletico-de-rafaela,godoy-cruz-antonio-tomba,3,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,17,"scorers as printed: Del Bono, Rosín, Romero (pen) - Dillon (2)"
+2000-11-26,club-atletico-olimpo,godoy-cruz-antonio-tomba,3,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,18,"scorers as printed: Del Orte, Cuenca Zaldívar, Pais - Abaurre, Dillon (pen)"
+2000-11-26,juventud-antoniana-salta,club-atletico-san-martin-tucuman,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,18,"scorers as printed: Ramasco, Berardi - Ruiz"
+2000-11-26,club-atletico-san-martin-san-juan,general-paz-juniors-ar-unresolved,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,18,"scorers as printed: Marini, Molina - Galarza, Reinoso"
+2000-11-26,gimnasia-y-esgrima-concepcion-del-uruguay,almirante-brown-arrecifes-ar-unresolved,4,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,18,"scorers as printed: Vendakis, Leguizamón, Montalbetti, Colombo - Guerra"
+2000-11-26,racing-cordoba-1965,club-atletico-san-martin-mendoza,4,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,18,"scorers as printed: Juárez (2), Bértola, Salas - Fernández, Velásquez"
+2000-11-26,club-atletico-tucuman,cipolletti,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,18,"scorers as printed: Rami, Colusso"
+2000-11-26,club-sportivo-independiente-rivadavia,villa-mitre-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,18,scorers as printed: Favre
+2000-11-26,gimnasia-y-esgrima-de-jujuy,instituto-atletico-central-cordoba,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,18,
+2000-11-30,club-atletico-de-rafaela,club-atletico-olimpo,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,19,"scorers as printed: Bonnet, Torres - M. Álvarez (pen)"
+2000-12-01,godoy-cruz-antonio-tomba,juventud-antoniana-salta,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,19,"scorers as printed: Abaurre, Oldrá - Saavedra"
+2000-12-02,cipolletti,club-sportivo-independiente-rivadavia,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,19,scorers as printed: Parra (pen) - Favre (pen)
+2000-12-03,villa-mitre-ar-unresolved,gimnasia-y-esgrima-de-jujuy,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,19,"printed ""abd"" (no played score in the row); the abandoned score is stored; printed: [Abandoned 1-0 at 77' because of incidents] ; scorers as printed: Larroque (pen)"
+2000-12-03,club-atletico-san-martin-mendoza,club-atletico-tucuman,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,19,scorers as printed: Molina
+2000-12-03,almirante-brown-arrecifes-ar-unresolved,racing-cordoba-1965,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,19,
+2000-12-03,general-paz-juniors-ar-unresolved,gimnasia-y-esgrima-concepcion-del-uruguay,2,4,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,19,"printed ""awd"" (no played score in the row); the abandoned score is stored; printed: [Abandoned 2-4 at 85' because of incidents; [Britos, Ríos - Britos (o.g), Leguizamón, Grelak (pen), Vendakis] Awarded 0-4]"
+2000-12-03,club-atletico-san-martin-tucuman,club-atletico-san-martin-san-juan,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,19,scorers as printed: Laciar
+2001-03-06,villa-mitre-ar-unresolved,gimnasia-y-esgrima-de-jujuy,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,19,printed: [Remaining 13 minutes]; scorers as printed: Larroque (pen)
+2000-12-07,instituto-atletico-central-cordoba,villa-mitre-ar-unresolved,7,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,20,"scorers as printed: D. Jiménez (2), Amato (2), Antuña (2), W. Jiménez"
+2000-12-08,club-atletico-tucuman,almirante-brown-arrecifes-ar-unresolved,1,3,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,20,"scorers as printed: Cativa - Guerra, Colusso, Lovera"
+2000-12-08,club-sportivo-independiente-rivadavia,club-atletico-san-martin-mendoza,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,20,"scorers as printed: Favre (pen), Del Bosco - Batalla, Bermegui"
+2000-12-09,gimnasia-y-esgrima-concepcion-del-uruguay,club-atletico-san-martin-tucuman,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,20,"scorers as printed: Leguizamón, Bernal"
+2000-12-10,juventud-antoniana-salta,club-atletico-de-rafaela,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,20,
+2000-12-10,club-atletico-san-martin-san-juan,godoy-cruz-antonio-tomba,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,20,"scorers as printed: Caballero, Laciar"
+2000-12-10,racing-cordoba-1965,general-paz-juniors-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,20,"scorers as printed: Capdevilla, Watson"
+2000-12-10,gimnasia-y-esgrima-de-jujuy,cipolletti,4,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,20,"scorers as printed: Czornomaz (2), Sartori, A. González"
+2000-12-14,godoy-cruz-antonio-tomba,gimnasia-y-esgrima-concepcion-del-uruguay,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,21,"scorers as printed: Dillon (pen), Dobrik - Iglesias, Grelak (pen) (bracket not closed in the source)"
+2000-12-15,club-atletico-olimpo,juventud-antoniana-salta,3,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,21,"scorers as printed: Delorte, Gil, Gilardi - Velarde, Albornoz"
+2000-12-15,club-atletico-san-martin-mendoza,gimnasia-y-esgrima-de-jujuy,3,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,21,"printed: [Valdivieso (2), Raggio - Coronel, Czornomaz]"
+2000-12-15,general-paz-juniors-ar-unresolved,club-atletico-tucuman,1,3,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,21,"printed: Tucumán; scorers as printed: Dertycia - Rami, Ábalos (2)"
+2000-12-15,club-atletico-san-martin-tucuman,racing-cordoba-1965,5,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,21,"scorers as printed: Pereyra, Chacana (2), Ruiz, J. Pérez"
+2000-12-16,cipolletti,instituto-atletico-central-cordoba,0,4,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,21,"scorers as printed: D. Jiménez (2), Antuña, Maldonado"
+2000-12-17,almirante-brown-arrecifes-ar-unresolved,club-sportivo-independiente-rivadavia,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,21,scorers as printed: Guerra (3) - Aranzadi (o.g)
+2000-12-17,club-atletico-de-rafaela,club-atletico-san-martin-san-juan,2,4,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,21,"scorers as printed: Romero (pen), Torres - Artés, Caballero, Gómez, Marini"
+2001-02-01,club-atletico-san-martin-san-juan,club-atletico-olimpo,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,22,"scorers as printed: Marini (2), Buena"
+2001-02-02,villa-mitre-ar-unresolved,cipolletti,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,22,"scorers as printed: Gerk, Larroque (pen) - Martínez, Amorone"
+2001-02-03,instituto-atletico-central-cordoba,club-atletico-san-martin-mendoza,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,22,"scorers as printed: D. Jiménez (3, 1 pen) - Bermegui"
+2001-02-03,racing-cordoba-1965,godoy-cruz-antonio-tomba,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,22,scorers as printed: Gaboardi
+2001-02-04,gimnasia-y-esgrima-concepcion-del-uruguay,club-atletico-de-rafaela,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,22,scorers as printed: Rosín
+2001-02-04,club-atletico-tucuman,club-atletico-san-martin-tucuman,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,22,"scorers as printed: Rami, Beltrán (Pen) - Ruiz"
+2001-02-04,club-sportivo-independiente-rivadavia,general-paz-juniors-ar-unresolved,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,22,"scorers as printed: Lemes - Dertycia, Cuello (pen)"
+2001-02-04,gimnasia-y-esgrima-de-jujuy,almirante-brown-arrecifes-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,22,scorers as printed: Castano
+2001-02-08,almirante-brown-arrecifes-ar-unresolved,instituto-atletico-central-cordoba,3,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,23,"scorers as printed: Lezcano, Pizarro, Castano - Felicia, D. Jiménez"
+2001-02-09,club-atletico-olimpo,gimnasia-y-esgrima-concepcion-del-uruguay,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,23,"scorers as printed: Delorte, Pais - Iglesias, Leguizamón"
+2001-02-10,club-atletico-de-rafaela,racing-cordoba-1965,3,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,23,"scorers as printed: Torres (2), Semino - Capdevilla (2)"
+2001-02-10,general-paz-juniors-ar-unresolved,gimnasia-y-esgrima-de-jujuy,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,23,scorers as printed: Díaz
+2001-02-10,godoy-cruz-antonio-tomba,club-atletico-tucuman,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,23,
+2001-02-11,club-atletico-san-martin-tucuman,club-sportivo-independiente-rivadavia,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,23,"scorers as printed: Ortiz (pen), Ruiz"
+2001-02-11,juventud-antoniana-salta,club-atletico-san-martin-san-juan,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,23,"scorers as printed: Silva (pen) - Marini, Buena"
+2001-02-11,club-atletico-san-martin-mendoza,villa-mitre-ar-unresolved,4,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,23,"scorers as printed: Bermegui (2), García, Villalba - Larroque (pen), Gerk"
+2001-02-15,gimnasia-y-esgrima-concepcion-del-uruguay,juventud-antoniana-salta,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,24,scorers as printed: Montalbetti
+2001-02-16,racing-cordoba-1965,club-atletico-olimpo,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,24,scorers as printed: Bértola
+2001-02-16,gimnasia-y-esgrima-de-jujuy,club-atletico-san-martin-tucuman,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,24,"scorers as printed: Testa, Balvorín - Contreras"
+2001-02-16,villa-mitre-ar-unresolved,almirante-brown-arrecifes-ar-unresolved,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,24,"scorers as printed: Severini, Gerk - Lovera (2)"
+2001-02-16,instituto-atletico-central-cordoba,general-paz-juniors-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,24,
+2001-02-16,club-atletico-tucuman,club-atletico-de-rafaela,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,24,scorers as printed: Rami - Ruiz Díaz - Bonet
+2001-02-16,cipolletti,club-atletico-san-martin-mendoza,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,24,scorers as printed: Bermegui][Feb 18
+2001-02-16,club-sportivo-independiente-rivadavia,godoy-cruz-antonio-tomba,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,24,"scorers as printed: Del Bosco, Favre - Abaurre (2)"
+2001-02-21,almirante-brown-arrecifes-ar-unresolved,cipolletti,4,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,25,"scorers as printed: Lovera (2), Lezcano (pen), Martínez - Dupre"
+2001-02-21,general-paz-juniors-ar-unresolved,villa-mitre-ar-unresolved,3,4,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,25,"scorers as printed: Colazo, Díaz, Dertycia - Minor, Severini, Boggio (pen), Hidalgo"
+2001-02-21,club-atletico-de-rafaela,club-sportivo-independiente-rivadavia,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,25,"scorers as printed: Torres - Álvarez, Del Bosco"
+2001-02-21,club-atletico-olimpo,club-atletico-tucuman,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,25,"scorers as printed: Delorte (2), Martínez - Márquez"
+2001-02-21,club-atletico-san-martin-tucuman,instituto-atletico-central-cordoba,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,25,printed: [Amato]
+2001-02-21,godoy-cruz-antonio-tomba,gimnasia-y-esgrima-de-jujuy,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,25,scorers as printed: Dillon (pen) - Almaraz
+2001-02-21,juventud-antoniana-salta,racing-cordoba-1965,2,3,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,25,"scorers as printed: Silva (pen), Aguirre - Watson (2), Salas"
+2001-02-21,club-atletico-san-martin-san-juan,gimnasia-y-esgrima-concepcion-del-uruguay,4,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,25,"scorers as printed: Marini (2, 1 pen), Laciar, Cavallero"
+2001-02-25,club-atletico-san-martin-mendoza,almirante-brown-arrecifes-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,26,
+2001-02-25,racing-cordoba-1965,club-atletico-san-martin-san-juan,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,26,"scorers as printed: Watson, Becerra (pen) - Berza"
+2001-02-25,villa-mitre-ar-unresolved,club-atletico-san-martin-tucuman,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,26,"scorers as printed: Salas, Gerk - Contreras"
+2001-02-25,gimnasia-y-esgrima-de-jujuy,club-atletico-de-rafaela,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,26,scorers as printed: Czornomaz (pen)
+2001-02-25,instituto-atletico-central-cordoba,godoy-cruz-antonio-tomba,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,26,"scorers as printed: Antuña, Ríos"
+2001-02-25,club-atletico-tucuman,juventud-antoniana-salta,4,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,26,"scorers as printed: Márquez, Pavón (2), Rami - Alfaro"
+2001-02-25,cipolletti,general-paz-juniors-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,26,scorers as printed: Homann (2) - Dertycia
+2001-02-25,club-sportivo-independiente-rivadavia,club-atletico-olimpo,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,26,"scorers as printed: Favre, Real"
+2001-03-01,club-atletico-san-martin-san-juan,club-atletico-tucuman,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,27,scorers as printed: Molina - Ábalos
+2001-03-02,club-atletico-san-martin-tucuman,cipolletti,2,3,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,27,"scorers as printed: Díaz, Ruiz - Díaz (o.g), Amorone, Urbano"
+2001-03-02,godoy-cruz-antonio-tomba,villa-mitre-ar-unresolved,3,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,27,"scorers as printed: Dillon, Oldrá, Abaurre - Minor, Severini"
+2001-03-03,juventud-antoniana-salta,club-sportivo-independiente-rivadavia,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,27,scorers as printed: Jara
+2001-03-03,general-paz-juniors-ar-unresolved,club-atletico-san-martin-mendoza,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,27,"scorers as printed: Módica, Maruán - Villalba, Bermegui"
+2001-03-03,gimnasia-y-esgrima-concepcion-del-uruguay,racing-cordoba-1965,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,27,"scorers as printed: Leguizamón, Casal - Watson"
+2001-03-04,club-atletico-de-rafaela,instituto-atletico-central-cordoba,3,5,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,27,"scorers as printed: Torres, F. Sánchez, Rosín - Barrionuevo, D. Jiménez (2), C. Sánchez, Ríos"
+2001-03-04,club-atletico-olimpo,gimnasia-y-esgrima-de-jujuy,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,27,"scorers as printed: Pais - Balvorín, Sartori"
+2001-03-08,almirante-brown-arrecifes-ar-unresolved,general-paz-juniors-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,28,scorers as printed: Osella
+2001-03-09,club-atletico-san-martin-mendoza,club-atletico-san-martin-tucuman,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,28,printed: [Abandoned at 90' because of incidents; scorers as printed: Acosta] Score allowed to stand
+2001-03-09,cipolletti,godoy-cruz-antonio-tomba,2,4,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,28,"scorers as printed: Urbano (2, 1 pen) - Dillon, Abaurre, Oste, Martínez"
+2001-03-10,villa-mitre-ar-unresolved,club-atletico-de-rafaela,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,28,"scorers as printed: Severini, Luppino - Torres"
+2001-03-11,instituto-atletico-central-cordoba,club-atletico-olimpo,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,28,"scorers as printed: Felicia, Amato"
+2001-03-11,gimnasia-y-esgrima-de-jujuy,juventud-antoniana-salta,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,28,"scorers as printed: Sartori, Czornomaz - Pérez"
+2001-03-11,club-atletico-tucuman,gimnasia-y-esgrima-concepcion-del-uruguay,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,28,scorers as printed: Ávalos - Grelak
+2001-03-11,club-sportivo-independiente-rivadavia,club-atletico-san-martin-san-juan,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,28,scorers as printed: García - Buena
+2001-03-15,club-atletico-de-rafaela,cipolletti,7,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,29,"scorers as printed: Torres (3), Rosín (2), Barrientos, Morales (o.g) - San Martín"
+2001-03-15,gimnasia-y-esgrima-concepcion-del-uruguay,club-sportivo-independiente-rivadavia,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,29,scorers as printed: Grelak (pen)
+2001-03-16,club-atletico-san-martin-tucuman,almirante-brown-arrecifes-ar-unresolved,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,29,"scorers as printed: Garate, Guerra"
+2001-03-16,juventud-antoniana-salta,instituto-atletico-central-cordoba,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,29,
+2001-03-16,club-atletico-san-martin-san-juan,gimnasia-y-esgrima-de-jujuy,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,29,scorers as printed: Buena - Czornomaz
+2001-03-16,racing-cordoba-1965,club-atletico-tucuman,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,29,"printed: [Abandoned at 45' because Atl. Tucumán; printed: [Gaboardi, Bértola - Kalujerovich] had only 6 players on playground]"
+2001-03-17,godoy-cruz-antonio-tomba,club-atletico-san-martin-mendoza,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,29,scorers as printed: Dillon (pen) - Arrieta
+2001-03-17,club-atletico-olimpo,villa-mitre-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,29,scorers as printed: Martínez
+2001-03-23,club-atletico-de-rafaela,almirante-brown-arrecifes-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,31,scorers as printed: Torres
+2001-03-25,club-atletico-tucuman,club-sportivo-independiente-rivadavia,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,31,
+2001-03-25,club-atletico-olimpo,club-atletico-san-martin-mendoza,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,31,scorers as printed: Delorte - Panella
+2001-03-25,juventud-antoniana-salta,cipolletti,3,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,31,"scorers as printed: Alfaro, Velarde, Silva - Homann, Urbano"
+2001-03-25,club-atletico-san-martin-san-juan,villa-mitre-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,31,"scorers as printed: Laciar, Marini - Severini"
+2001-03-25,racing-cordoba-1965,gimnasia-y-esgrima-de-jujuy,4,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,31,"scorers as printed: Watson (2), Sartori (o.g), Becerra (pen)"
+2001-03-25,godoy-cruz-antonio-tomba,general-paz-juniors-ar-unresolved,4,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,31,"scorers as printed: Dillon (pen), Almeida, Abaurre, Oldrá - Dertycia (pen), Alarcón"
+2001-03-25,gimnasia-y-esgrima-concepcion-del-uruguay,instituto-atletico-central-cordoba,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,31,scorers as printed: Barrionuevo (o.g) - Cervera
+2001-03-29,almirante-brown-arrecifes-ar-unresolved,club-atletico-olimpo,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,32,"scorers as printed: Grecco, Álvarez"
+2001-03-30,gimnasia-y-esgrima-de-jujuy,club-atletico-tucuman,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,32,scorers as printed: Cravero - Bustamante
+2001-03-30,cipolletti,club-atletico-san-martin-san-juan,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,32,scorers as printed: Morales - Gómez
+2001-03-30,club-atletico-san-martin-mendoza,juventud-antoniana-salta,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,32,scorers as printed: Romay
+2001-03-30,general-paz-juniors-ar-unresolved,club-atletico-de-rafaela,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,32,"scorers as printed: Módica - Barrientos, Rosín"
+2001-03-30,club-atletico-san-martin-tucuman,godoy-cruz-antonio-tomba,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,32,"scorers as printed: Contreras, Ruiz - Hormaechea"
+2001-03-31,villa-mitre-ar-unresolved,gimnasia-y-esgrima-concepcion-del-uruguay,1,3,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,32,"scorers as printed: Larroque (pen) - Monge, Bernal, Casal"
+2001-03-31,instituto-atletico-central-cordoba,racing-cordoba-1965,4,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,32,"scorers as printed: Antuña, Amato (2), Smiegel"
+2001-04-03,gimnasia-y-esgrima-de-jujuy,gimnasia-y-esgrima-concepcion-del-uruguay,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,30,scorers as printed: Herrera - Iglesias
+2001-04-03,instituto-atletico-central-cordoba,club-atletico-san-martin-san-juan,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,30,"scorers as printed: Jiménez, Amato - Buena"
+2001-04-03,villa-mitre-ar-unresolved,juventud-antoniana-salta,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,30,
+2001-04-03,cipolletti,club-atletico-olimpo,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,30,scorers as printed: Urbano (2) - Delorte
+2001-04-03,club-atletico-san-martin-mendoza,club-atletico-de-rafaela,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,30,"printed: [Panella, Raggio - Torres]"
+2001-04-03,almirante-brown-arrecifes-ar-unresolved,godoy-cruz-antonio-tomba,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,30,"scorers as printed: Guerra, Lezcano (pen) - Dillon (2, 1 pen)"
+2001-04-03,general-paz-juniors-ar-unresolved,club-atletico-san-martin-tucuman,3,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,30,"scorers as printed: Migliori, Ríos, Pizarro (pen) - Ruiz (2)"
+2001-04-04,club-sportivo-independiente-rivadavia,racing-cordoba-1965,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,30,"scorers as printed: Paratore (2), Lemes"
+2001-04-07,juventud-antoniana-salta,almirante-brown-arrecifes-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,33,
+2001-04-07,club-atletico-de-rafaela,club-atletico-san-martin-tucuman,4,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,33,"scorers as printed: Del Bono, Torres (2), Godinovic - César, Argañaraz"
+2001-04-07,club-atletico-olimpo,general-paz-juniors-ar-unresolved,2,3,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,33,"scorers as printed: Álvarez, Pais - Elúa, Ríos, Maruán"
+2001-04-08,club-atletico-tucuman,instituto-atletico-central-cordoba,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,33,scorers as printed: San Román - Felicia
+2001-04-08,club-atletico-san-martin-san-juan,club-atletico-san-martin-mendoza,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,33,scorers as printed: Buena - Villalba (2)
+2001-04-08,racing-cordoba-1965,villa-mitre-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,33,"scorers as printed: Capdevilla, Salas"
+2001-04-08,gimnasia-y-esgrima-concepcion-del-uruguay,cipolletti,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,33,
+2001-04-08,club-sportivo-independiente-rivadavia,gimnasia-y-esgrima-de-jujuy,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,33,"scorers as printed: Piro, Saccone"
+2001-04-12,instituto-atletico-central-cordoba,club-sportivo-independiente-rivadavia,4,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,34,"scorers as printed: D. Jiménez (2, 1 pen), Antuña, W. Jiménez - Lucero"
+2001-04-14,almirante-brown-arrecifes-ar-unresolved,club-atletico-san-martin-san-juan,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,34,"scorers as printed: Lezcano - Marini, Berza"
+2001-04-14,villa-mitre-ar-unresolved,club-atletico-tucuman,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,34,"scorers as printed: Zwenger, Pelanda - Osores"
+2001-04-14,godoy-cruz-antonio-tomba,club-atletico-de-rafaela,4,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,34,"scorers as printed: Martínez, Torresi, Oste, Dillon - Torres, Godinovich"
+2001-04-15,club-atletico-san-martin-tucuman,club-atletico-olimpo,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,34,"scorers as printed: Acosta (2), Pereyra"
+2001-04-15,general-paz-juniors-ar-unresolved,juventud-antoniana-salta,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,34,"scorers as printed: Ríos - Silva, Contreras"
+2001-04-15,cipolletti,racing-cordoba-1965,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,34,"scorers as printed: Martínez, Urbano (pen) - Leiva, Caminos"
+2001-04-15,club-atletico-san-martin-mendoza,gimnasia-y-esgrima-concepcion-del-uruguay,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-01.html,,zona-interior,34,"printed: [Demaría, Raggio (pen), Córdoba]"

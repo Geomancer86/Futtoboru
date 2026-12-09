@@ -1,0 +1,19 @@
+season,pos,club_id,pts_1999-2000,pts_2000-01,pts_2001-02,pts_total,matches_played,average,status,source,average_computed
+2001-02,1,argentino-de-merlo-ar-unresolved,55,56,68,179,102,1.754,,SRC:https://www.rsssf.org/tablesa/arg4-02.html,1.7549
+2001-02,2,sportivo-dock-sud,67,49,58,174,102,1.705,,SRC:https://www.rsssf.org/tablesa/arg4-02.html,1.7059
+2001-02,3,club-atletico-acassuso,,,57,57,34,1.676,,SRC:https://www.rsssf.org/tablesa/arg4-02.html,1.6765
+2001-02,4,club-atletico-colegiales-argentina,,,56,56,34,1.647,,SRC:https://www.rsssf.org/tablesa/arg4-02.html,1.6471
+2001-02,5,excursionistas-buenos-aires,43,60,52,155,102,1.519,,SRC:https://www.rsssf.org/tablesa/arg4-02.html,1.5196
+2001-02,6,villa-dalmine,54,50,50,154,102,1.509,,SRC:https://www.rsssf.org/tablesa/arg4-02.html,1.5098
+2001-02,7,comunicaciones-buenos-aires-1965,56,35,62,153,102,1.500,,SRC:https://www.rsssf.org/tablesa/arg4-02.html,1.5000
+2001-02,8,deportivo-laferrere-ar-unresolved,42,48,56,149,102,1.460,printed total 149 but season columns sum 146; kept as printed,SRC:https://www.rsssf.org/tablesa/arg4-02.html,1.4608
+2001-02,9,jj-urquiza-1965,41,57,30,128,102,1.254,,SRC:https://www.rsssf.org/tablesa/arg4-02.html,1.2549
+2001-02,10,barracas-central,45,37,42,127,102,1.245,printed total 127 but season columns sum 124; kept as printed,SRC:https://www.rsssf.org/tablesa/arg4-02.html,1.2451
+2001-02,11,general-lamadrid-1965,,51,33,84,68,1.235,,SRC:https://www.rsssf.org/tablesa/arg4-02.html,1.2353
+2001-02,12,berazategui-ar-unresolved,,,38,41,34,1.205,printed total 41 but season columns sum 38; kept as printed,SRC:https://www.rsssf.org/tablesa/arg4-02.html,1.2059
+2001-02,13,san-martin-de-burzaco-ar-unresolved,34,56,32,122,102,1.196,,SRC:https://www.rsssf.org/tablesa/arg4-02.html,1.1961
+2001-02,14,liniers-1965,38,44,38,121,102,1.186,printed total 121 but season columns sum 120; kept as printed,SRC:https://www.rsssf.org/tablesa/arg4-02.html,1.1863
+2001-02,15,lujan-1965,36,39,47,121,102,1.186,printed total 121 but season columns sum 122; kept as printed,SRC:https://www.rsssf.org/tablesa/arg4-02.html,1.1863
+2001-02,16,canuelas-ar-unresolved,32,53,35,120,102,1.176,,SRC:https://www.rsssf.org/tablesa/arg4-02.html,1.1765
+2001-02,17,club-atletico-ferrocarril-midland,39,41,34,113,102,1.107,Relegated; printed total 113 but season columns sum 114; kept as printed,SRC:https://www.rsssf.org/tablesa/arg4-02.html,1.1078
+2001-02,18,deportivo-riestra,37,32,29,97,102,0.950,Relegated; printed total 97 but season columns sum 98; kept as printed,SRC:https://www.rsssf.org/tablesa/arg4-02.html,0.9510

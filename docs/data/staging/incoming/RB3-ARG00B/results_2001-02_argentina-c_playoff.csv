@@ -1,0 +1,19 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2002-05-29,barracas-central,comunicaciones-buenos-aires-1965,1,0,,SRC:https://www.rsssf.org/tablesa/arg4-02.html,,promotion-playoff,r1-leg1,
+2002-05-29,villa-dalmine,club-atletico-acassuso,1,1,,SRC:https://www.rsssf.org/tablesa/arg4-02.html,,promotion-playoff,r1-leg1,
+2002-05-29,excursionistas-buenos-aires,club-atletico-colegiales-argentina,1,1,,SRC:https://www.rsssf.org/tablesa/arg4-02.html,,promotion-playoff,r1-leg1,
+2002-05-30,lujan-1965,sportivo-dock-sud,3,0,,SRC:https://www.rsssf.org/tablesa/arg4-02.html,,promotion-playoff,r1-leg1,
+2002-06-02,comunicaciones-buenos-aires-1965,barracas-central,0,2,,SRC:https://www.rsssf.org/tablesa/arg4-02.html,,promotion-playoff,r1-leg2,printed in capitals (the side that went through): BARRACAS CENTRAL
+2002-06-02,club-atletico-acassuso,villa-dalmine,1,1,,SRC:https://www.rsssf.org/tablesa/arg4-02.html,,promotion-playoff,r1-leg2,printed: [Agg: 2-2 - Acassuso qualified on better record]; printed in capitals (the side that went through): ACASSUSO
+2002-06-02,club-atletico-colegiales-argentina,excursionistas-buenos-aires,3,2,,SRC:https://www.rsssf.org/tablesa/arg4-02.html,,promotion-playoff,r1-leg2,printed in capitals (the side that went through): COLEGIALES
+2002-06-03,sportivo-dock-sud,lujan-1965,2,0,,SRC:https://www.rsssf.org/tablesa/arg4-02.html,,promotion-playoff,r1-leg2,printed in capitals (the side that went through): LUJÁN
+2002-06-06,lujan-1965,club-atletico-colegiales-argentina,2,2,,SRC:https://www.rsssf.org/tablesa/arg4-02.html,,promotion-playoff,r2-leg1,
+2002-06-07,barracas-central,club-atletico-acassuso,1,3,,SRC:https://www.rsssf.org/tablesa/arg4-02.html,,promotion-playoff,r2-leg1,
+2002-06-09,club-atletico-colegiales-argentina,lujan-1965,3,2,,SRC:https://www.rsssf.org/tablesa/arg4-02.html,,promotion-playoff,r2-leg2,printed in capitals (the side that went through): COLEGIALES
+2002-06-10,club-atletico-acassuso,barracas-central,0,2,,SRC:https://www.rsssf.org/tablesa/arg4-02.html,,promotion-playoff,r2-leg2,printed: [Agg: 3-3 - Acassuso qualified on better record]; printed in capitals (the side that went through): ACASSUSO
+2002-06-15,club-atletico-colegiales-argentina,argentino-de-merlo-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg4-02.html,,promotion-playoff,sf-leg1,
+2002-06-17,club-atletico-acassuso,deportivo-laferrere-ar-unresolved,2,3,,SRC:https://www.rsssf.org/tablesa/arg4-02.html,,promotion-playoff,sf-leg1,
+2002-06-22,argentino-de-merlo-ar-unresolved,club-atletico-colegiales-argentina,0,1,,SRC:https://www.rsssf.org/tablesa/arg4-02.html,,promotion-playoff,sf-leg2,printed in capitals (the side that went through): COLEGIALES
+2002-06-22,deportivo-laferrere-ar-unresolved,club-atletico-acassuso,2,0,,SRC:https://www.rsssf.org/tablesa/arg4-02.html,,promotion-playoff,sf-leg2,printed in capitals (the side that went through): DEPORTIVO LAFERRERE
+2002-06-29,club-atletico-colegiales-argentina,deportivo-laferrere-ar-unresolved,1,2,,SRC:https://www.rsssf.org/tablesa/arg4-02.html,,promotion-playoff,final-leg1,
+2002-07-13,deportivo-laferrere-ar-unresolved,club-atletico-colegiales-argentina,2,0,,SRC:https://www.rsssf.org/tablesa/arg4-02.html,,promotion-playoff,final-leg2,"printed ""abd"" (no played score in the row); the abandoned score is stored; printed: [Abandoned 2-0 at 75' because of incidents. Score allowed to stand]"

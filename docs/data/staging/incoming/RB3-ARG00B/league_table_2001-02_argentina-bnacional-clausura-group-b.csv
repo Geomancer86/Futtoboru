@@ -1,0 +1,9 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2001-02,1,gimnasia-y-esgrima-concepcion-del-uruguay,14,7,4,3,25,16,25,Second Promotion Playoff,SRC:https://www.rsssf.org/tablesa/arg2-02.html
+2001-02,2,platense,14,7,4,3,24,16,25,,SRC:https://www.rsssf.org/tablesa/arg2-02.html
+2001-02,3,defensa-y-justicia,14,7,3,4,24,19,24,,SRC:https://www.rsssf.org/tablesa/arg2-02.html
+2001-02,4,club-atletico-de-rafaela,14,7,3,4,28,23,24,,SRC:https://www.rsssf.org/tablesa/arg2-02.html
+2001-02,5,racing-cordoba-1965,14,7,3,4,29,25,24,,SRC:https://www.rsssf.org/tablesa/arg2-02.html
+2001-02,6,club-el-porvenir,14,6,3,5,25,23,21,,SRC:https://www.rsssf.org/tablesa/arg2-02.html
+2001-02,7,club-atletico-san-martin-mendoza,14,0,6,8,14,30,6,,SRC:https://www.rsssf.org/tablesa/arg2-02.html
+2001-02,8,club-atletico-tucuman,14,0,4,10,8,25,4,,SRC:https://www.rsssf.org/tablesa/arg2-02.html
