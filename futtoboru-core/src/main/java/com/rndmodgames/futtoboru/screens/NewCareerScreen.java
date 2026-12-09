@@ -1968,6 +1968,9 @@ public class NewCareerScreen implements Screen {
             if (unattached) {
                 choices.club(null);
             } else {
+                if (!clubAllowedWithPost()) {
+                    choices.nationalPost(null); // NAT-24: the body lets no manager hold a club post
+                }
                 fitClub();
             }
             refresh();
@@ -1984,6 +1987,10 @@ public class NewCareerScreen implements Screen {
         for (int i = 0; i < clubs.size(); i++) {
             final Club club = clubs.get(i);
             Button card = card(club, () -> {
+                if (!clubAllowedWithPost()) {
+                    choices.nationalPost(null); // NAT-24: a club and that national post exclude each other
+                    rebuildLater();
+                }
                 choices.club(club);
                 unattached = false;
                 if (unattachedBox != null) {
@@ -2036,6 +2043,13 @@ public class NewCareerScreen implements Screen {
         }
     }
 
+    /** NAT-24: false when the picked national post and a club post exclude each other (the body's dualRole) */
+    boolean clubAllowedWithPost() {
+        return choices.nationalPost() == null || com.rndmodgames.futtoboru.engine.internationals.NationalStart
+                .mayHoldClub(com.rndmodgames.futtoboru.engine.internationals.NationalOffers.loaded(),
+                        choices.nationalPost(), NewCareerBuilder.startDay(choices.season()));
+    }
+
     /** NAT-24 (D88 Q-NAT-1 = B): a card per side, the open posts pickable, the others with their why line */
     private void buildNationalPost(Table content) {
         fitNationalPost();
@@ -2066,6 +2080,10 @@ public class NewCareerScreen implements Screen {
                 card.add(body).growX().left().minWidth(UiTheme.space("none"));
                 card.addListener(changed(() -> {
                     choices.nationalPost(o.country().equals(choices.nationalPost()) ? null : o.country());
+                    if (choices.nationalPost() != null && !clubAllowedWithPost()) {
+                        unattached = true; // NAT-24: this post and a club exclude each other: the club pick goes
+                        choices.club(null);
+                    }
                     rebuildLater();
                 }));
                 grid.addActor(card);
@@ -2073,6 +2091,12 @@ public class NewCareerScreen implements Screen {
                 body.setName("national-off:" + o.country());
                 grid.addActor(body);
             }
+        }
+        if (choices.nationalPost() != null && !clubAllowedWithPost()) {
+            Label excl = new WrapLabel(text("nat_start_exclusive"), skin.smallDimStyle);
+            excl.setName("national-exclusive-why");
+            excl.setWrap(true);
+            shareWidth(content.add(excl), UiTheme.size("newcareer.content.w")).padBottom(UiTheme.space("xs")).row();
         }
         content.add(grid).growX().left().padBottom(UiTheme.space("md")).row();
     }

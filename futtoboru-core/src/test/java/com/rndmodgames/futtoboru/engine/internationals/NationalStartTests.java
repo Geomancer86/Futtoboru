@@ -143,4 +143,33 @@ class NationalStartTests {
         assertEquals(first.plusDays(7), game.getGameDate());
         assertTrue(NationalJob.holds(game, side), "the post stays his");
     }
+
+    /** a body that does not allow both (unsourced: not allowed) refuses a club and its post together */
+    @Test
+    void aClubAndAPostTheBodyDoesNotAllowTogetherAreRefused() {
+        Futtoboru app = prepare();
+        DatabaseLoader db = DatabaseLoader.getInstance();
+        LocalDate day = NewCareerBuilder.startDay(db.getSeasonByDataId(SEASON));
+        NationalData data = NationalOffers.loaded();
+        String side = null;
+        for (NationalStart.Option o : NationalStart.options(data, day)) {
+            if (o.available() && !NationalStart.mayHoldClub(data, o.country(), day)) {
+                side = o.country();
+                break;
+            }
+        }
+        assertNotNull(side, "an open side whose body does not allow both");
+        Person owner = new Person();
+        owner.setName("Bot");
+        owner.setLastname("Manager");
+        owner.setBirthDate(LocalDateTime.of(1925, 7, 14, 0, 0));
+        Country england = db.getCountryByDataId("england");
+        owner.setCountry(england);
+        SaveGame game = new NewCareerBuilder(app).start(new NewCareerChoices().season(db.getSeasonByDataId(SEASON))
+                .manager(owner).countries(new ArrayList<>(List.of(england))).startingCountry(england)
+                .profession(db.getProfessionByDataId(Profession.MANAGER)).club(db.getClubByDataId("liverpool"))
+                .ecsEngine(false).seed(SEED).nationalPost(side));
+        assertFalse(NationalJob.holds(game), "refused: he keeps the club");
+        assertNotNull(game.getCurrentClub());
+    }
 }

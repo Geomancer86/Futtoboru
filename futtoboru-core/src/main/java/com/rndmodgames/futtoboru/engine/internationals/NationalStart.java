@@ -71,4 +71,12 @@ public final class NationalStart {
         Option o = option(data, country, day);
         return o != null && o.available();
     }
+
+    /**
+     * @return true when the side's body lets its manager hold a club post as well on {@code day} (its {@code dualRole};
+     *         unsourced: not allowed, placeholder D30)
+     */
+    public static boolean mayHoldClub(NationalData data, String country, LocalDate day) {
+        return NationalOffers.mayHoldBoth(data, NationalOffers.loadedBodies(), country, day);
+    }
 }

@@ -1155,12 +1155,15 @@ public final class NewCareerBuilder {
         if (choices.nationalPost() != null) {
             if (com.rndmodgames.futtoboru.engine.internationals.NationalStart.available(
                     com.rndmodgames.futtoboru.engine.internationals.NationalOffers.loaded(), choices.nationalPost(),
-                    startDay(startingSeason))) {
+                    startDay(startingSeason))
+                    && (assignedClub == null || com.rndmodgames.futtoboru.engine.internationals.NationalStart
+                            .mayHoldClub(com.rndmodgames.futtoboru.engine.internationals.NationalOffers.loaded(),
+                                    choices.nationalPost(), startDay(startingSeason)))) {
                 com.rndmodgames.futtoboru.engine.internationals.NationalJob.appoint(currentGame,
                         choices.nationalPost(), currentGame.getGameDate().toLocalDate(), false,
                         app.getGameEngine() != null ? app.getGameEngine().getMessageManager() : null);
             } else {
-                Log.error(Log.UI_MENU, TAG, "National post " + choices.nationalPost() + " is not open at the start");
+                Log.error(Log.UI_MENU, TAG, "National post " + choices.nationalPost() + " is not open at the start, or its body does not let him hold a club post too");
             }
         }
 
