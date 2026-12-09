@@ -841,6 +841,10 @@ public class GameData {
         spec("bloc_rule", "id", "str!", "type", "str!", "bloc", "str!", "criterion", "str", "op", "str", "value", "num",
                 "disposition", "num", "body", "str", "country", "ref:country", "from", "int!", "to", "int", "confidence",
                 "enum:data_confidence!", "sources", "strs!", "notes", "str");
+        // ASM-15 (D89): the advisors' portfolios, alignment cells, skill range and budget (placeholder numbers, D30)
+        spec("advisor_rule", "id", "str!", "type", "str!", "key", "str!", "law", "str", "ethic", "str", "wage", "num",
+                "factor", "num", "lo", "int", "hi", "int", "from", "int!", "to", "int", "confidence",
+                "enum:data_confidence!", "sources", "strs!", "notes", "str");
         // CAREER-07: a secretary's background (starting differences)
         spec("career_background", "id", "str!", "name", "str!", "fame", "int!", "physical", "int!", "technical", "int!",
                 "mental", "int!", "keeper", "int!", "committee", "int!", "press", "int!", "players", "int!",
@@ -1080,6 +1084,7 @@ public class GameData {
         PACK_FILES.put("career/succession.json", new String[] { "succession_rule", null });
         PACK_FILES.put("people/family.json", new String[] { "succession_rule", null });
         PACK_FILES.put("politics/blocs.json", new String[] { "bloc_rule", null });
+        PACK_FILES.put("politics/advisors.json", new String[] { "advisor_rule", null });
         PACK_FILES.put("career/backgrounds.json", new String[] { "career_background", null });
         PACK_FILES.put("club/stature.json", new String[] { "stature_tuning", null });
         PACK_FILES.put("club/board_traits.json", new String[] { "stature_tuning", null });
@@ -3528,6 +3533,9 @@ public class GameData {
         case "treatment_option":
             checkSourced(v, where);
             checkTreatmentOption(v, where);
+            return;
+        case "advisor_rule": // ASM-15
+            checkSourced(v, where);
             return;
         case "bloc_rule": // ASM-03: its own case (it once shared the tuning group above and flagged their rows)
             checkSourced(v, where);

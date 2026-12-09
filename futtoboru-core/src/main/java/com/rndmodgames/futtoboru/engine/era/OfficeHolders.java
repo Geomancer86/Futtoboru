@@ -213,7 +213,7 @@ public final class OfficeHolders {
         return new Candidate(null, n[0], n[1], day.getYear() - 42 - r.nextInt(20));
     }
 
-    private static Country countryOf(LivingHistoryData data, Body body, LocalDate day) {
+    static Country countryOf(LivingHistoryData data, Body body, LocalDate day) {
         String id = AuthorityOverview.countryOf(data, body, day, c -> DatabaseLoader.getInstance().getCountryByDataId(c));
         return id == null ? null : DatabaseLoader.getInstance().getCountryByDataId(id);
     }
@@ -232,7 +232,7 @@ public final class OfficeHolders {
         return new Holder(p.getId(), c.name(), start, end, true);
     }
 
-    private static Person makePerson(SaveGame game, String first, String last, int birthYear, Country country) {
+    static Person makePerson(SaveGame game, String first, String last, int birthYear, Country country) {
         Person p = new Person();
         p.setName(first);
         p.setLastname(last);
@@ -266,6 +266,9 @@ public final class OfficeHolders {
         List<Candidate> candidates = race(game, data, body, office, h, day, rng);
         RandomSource votes = rng.fork("pol:" + body.id() + ":" + office.id() + ":" + day);
         String country = AuthorityOverview.countryOf(data, body, day, c -> DatabaseLoader.getInstance().getCountryByDataId(c));
+        if (candidates.get(0).incumbent() != null && !candidates.get(0).player()) { // ASM-14: the AI chair's term, judged against his vision
+            Mandate.aiTerm(game, body.id(), candidates.get(0).name(), day, term.years(), rng);
+        }
         List<BlocVote.Option> options = options(game, body, office, candidates, rng, day);
         // ASM-05: the electorate votes through the meetings' weighted electorate vote (blocs: needs + trust + favours)
         if (candidates.get(0).incumbent() != null && !candidates.get(0).player()) { // ASM-06: the sitting chair lobbies the groups by the player's table (D31)
@@ -282,6 +285,7 @@ public final class OfficeHolders {
             BlocVote.newChair(game, body.id());
         }
         Candidate winner = candidates.get(win);
+        Mandate.endTerm(game, body.id()); // ASM-14: a new term, a fresh mandate
         news.add(newsLine(body, office, day, winner.name(), h.name(), winner.name().equals(h.name()), term.years()));
         Holder next = crown(game, data, body, winner, day, end);
         int mine = -1;
@@ -343,7 +347,11 @@ public final class OfficeHolders {
                 out.add(Presidency.option(game, body.id(), office.id(), day, c.name()));
                 continue;
             }
-            out.add(new BlocVote.Option(c.name(), c.name(), BlocVote.offerOf(Needs.stance(rng, c.name(), day)),
+            java.util.Map<String, Double> offer = BlocVote.offerOf(Needs.stance(rng, c.name(), day));
+            if (game != null && body != null && c.incumbent() != null) { // ASM-14: a mandate lifts or lowers the sitting chair's offer (D31)
+                offer = Mandate.lift(offer, Mandate.factor(game, body.id(), c.name()));
+            }
+            out.add(new BlocVote.Option(c.name(), c.name(), offer,
                     c.incumbent() != null ? BlocVote.Backer.CHAIR : BlocVote.Backer.NEWCOMER));
         }
         return out;
