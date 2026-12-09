@@ -47,3 +47,7 @@ Unsure pairs for the PM: `ituzaingo-1965` and `lujan-1965` as the staged 1965 cl
 1. C and D 1988-91 from Biblioteca del Futbol Argentino / club sites; the C and D 1985-87 seasons (the es Wikipedia series has articles to 1986).
 2. Top scorers of Nacional B and B Metro 1988-91 as people/squad notes.
 3. Resolve the nine new and the older `-ar-unresolved` ids with club pages (Argentine regional clubs, es Wikipedia).
+
+## Fold (RB3-ARG88B, 2026-12-09)
+- `incoming/RB3-ARG88B/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.

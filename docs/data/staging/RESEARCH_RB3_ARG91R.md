@@ -58,3 +58,7 @@ Rule used: 2 for a win, 1 a draw, 0 a loss, printed deductions subtracted. W/D/L
 - Home/away split of the tables is not staged (only checked).
 - Second level and third level of the three seasons (separate RSSSF pages) are not staged; the 1993-94 page and the others print no Nacional B / promotion playoff on the first-level page.
 - Second source (es Wikipedia, El Grafico, Solo Futbol) not read; no printed-table inconsistency beyond the three home/away splits.
+
+## Fold (RB3-ARG91R, 2026-12-09)
+- `incoming/RB3-ARG91R/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.

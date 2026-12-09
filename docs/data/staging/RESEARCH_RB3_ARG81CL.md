@@ -31,3 +31,10 @@ Sarmiento (Santiago del Estero) vs the La Banda club; El Progreso (Mercedes) vs 
 ## Gaps
 - 92 stubs: no article found (search plus title guesses, not exhaustive). Next: provincial league pages (Liga Santiagueña, Liga Chaqueña, Liga Misionera/Obereña, Liga Pampeana, Liga Platense, Liga Bellvillense...) and club history sites; es Wikipedia `Torneo Regional 1985+` tables if later batches need them. Grounds, places and colours are not staged (only where the lead/infobox printed them, in the notes).
 - The 1981-83 es Wikipedia participant tables are complete for the buckets they print (Buenos Aires, Patagonia, Cuyo; the 1982 page prints the other zones only inside group tables). 1984 has names with towns inside the group tables only.
+
+## Fold (RB3-ARG81CL, 2026-12-09)
+- `incoming/RB3-ARG81CL/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 116 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/club_resolutions_RB3-ARG81CL.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/unsure_pairs_RB3-ARG81CL.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

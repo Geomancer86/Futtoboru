@@ -28,3 +28,12 @@ Concepción (Tucumán) Atlético vs Concepción F.C. of ARG73CL; Alianza Juventu
 - 60 stubs: no article found (search plus title guesses, not exhaustive). Next: league/regional federation pages (Liga Cordobesa, Liga Santafesina, Liga Pampeana, Liga Mendocina...) and es Wikipedia `Torneo Regional 1977..1980` participant tables (town and province per club, as ARG73CL did with 1973-76) were not read in this lane (rate budget); they would settle the province of the stubs and several town doubts.
 - Grounds, places and colours not staged (only where the infobox printed them, in the notes).
 - Los Andes (San Juan) and Círculo Deportivo (Mar del Plata) are Nacional 1977 guests with no article found.
+
+## Fold (RB3-ARG77CL, 2026-12-09)
+- `incoming/RB3-ARG77CL/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 83 new, 0 identical, 2 differing, 0 squads unioned
+- `proposed/club_resolutions_RB3-ARG77CL.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/unsure_pairs_RB3-ARG77CL.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - clubs.json: `los-andes-san-juan` differs from the top-level record (top-level kept, sources/notes merged)
+  - clubs.json: `quilmes-mar-del-plata` differs from the top-level record (top-level kept, sources/notes merged)

@@ -55,3 +55,7 @@ Results per file: C 1985 394 (380 league + 14 Reducido legs); C 1986 Apertura 19
 1. Primera C / D 1988-89 to 1991-92 in the same shape (C 1989-90 introduced Torneo Reducido changes; the articles are `Campeonato_de_Primera_C_<yy-yy>_(Argentina)`), and the 1985-87 zone results of D from the Biblioteca del Fútbol Argentino if it can be fetched without a bot check.
 2. Goleadores tables of C and D 1977-88 as people/squad notes.
 3. Resolve the `-ar-unresolved` club ids of C/D (club pages, Lugano = General Belgrano) and fold them.
+
+## Fold (RB3-ARG85CD, 2026-12-09)
+- `incoming/RB3-ARG85CD/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.

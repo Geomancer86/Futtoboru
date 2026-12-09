@@ -49,3 +49,10 @@ Settled differently or corrected (id and place differ from the RB3-ARG73R slug):
 1. Club-history and liga sources for the 45 stubs (Liga Concordiense, Liga Goyana, Liga Nicoleña, Liga Tresarroyense, Liga de Azul).
 2. Places for the new clubs' towns (Palpalá, Ingeniero White, Villa Regina, Gardey, Tancacha, Arroyo Cabral...) with provinces, for `places.json`.
 3. Check the 1973 Loma Negra (Barker) and Unión/Defensores Unidos pairs against El Gráfico or the liga pages.
+
+## Fold (RB3-ARG73CL, 2026-12-09)
+- `incoming/RB3-ARG73CL/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 82 new, 0 identical, 1 differing, 0 squads unioned
+- `proposed/club_resolutions_RB3-ARG73CL.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - clubs.json: `sporting-punta-alta` differs from the top-level record (top-level kept, sources/notes merged)

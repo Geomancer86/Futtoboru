@@ -52,3 +52,7 @@ Reused from ARG67CD/73CD/77CD `participants_*` and `clubs.json`: Almagro `club-a
 1. Primera C/D 1985-88 in the same shape (the es Wikipedia series continues), and 1960-64 backwards.
 2. Goleadores tables (C and D 1977-84) as people/squad notes with birth data.
 3. Resolve the `-ar-unresolved` clubs (club pages) and fold the duplicates; find zone-match sources for D 1982-84 (Biblioteca del Fútbol Argentino "Resultados de 198x" is cited by every page).
+
+## Fold (RB3-ARG81CD, 2026-12-09)
+- `incoming/RB3-ARG81CD/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.

@@ -93,3 +93,7 @@ Dates: the pages print `[Jul 6]` / `[Jan 19, 1986]` / `[Oct 14, Sun 1984]` (Naci
 1. Resolve the 162 new `-ar-unresolved` clubs (es Wikipedia / provincial federation pages) and the pairs above (Concepcion FC / Atletico Concepcion, Argentinos del Sud / argentino-del-sud, Altos Hornos Zapla ids); start with the Nacional 1985 guests (Circulo Deportivo, Huracan Las Heras, Ramon Santamarina, Juventud Alianza, Argentino (Firmat), Estudiantes (RC)) and the Nacional B entrants of 1986.
 2. Primera 1988-89 and 1989-90 (arg89, arg90, argint89..) and the Nacional B / Primera B 1986-87 to 1987-88 second-level pages (arg87 "1986/87 second level" and "1987/88 (2nd level)" are linked from these pages), to complete the promotion/relegation links staged here.
 3. Scorers, line-ups, referees and tickets of the deciders and the Liguilla 1985-86 goals from the same pages, and the Interior discrepancy rows against es Wikipedia / El Grafico.
+
+## Fold (RB3-ARG85R, 2026-12-09)
+- `incoming/RB3-ARG85R/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.

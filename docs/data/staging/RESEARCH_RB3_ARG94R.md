@@ -56,3 +56,7 @@ Rule: 2 (1994-95) or 3 (1995-96, 1996-97) for a win, 1 a draw, printed deduction
 - Home/away split is checked but not a staged column; the 1995-96 and 1996-97 tables print none.
 - The 1995-96 page also prints the Nacional B (second level) tables of that season; not staged (separate batch if wanted).
 - Second source (es Wikipedia, El Grafico) not read.
+
+## Fold (RB3-ARG94R, 2026-12-09)
+- `incoming/RB3-ARG94R/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.

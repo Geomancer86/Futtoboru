@@ -59,3 +59,7 @@ The argall lists, as printed, for first-level rows 1985-86 to 1987-88, second-le
 1. Primera C 1985 to 1987-88 and the Torneo Apertura 1986 of Primera C (arg3-85/86 style pages), to complete the promotion ledger and resolve Deportivo Armenio, Berazategui, Merlo, Laferrere.
 2. Regional leagues 1986 (RSSSF `argint86`) and the Torneo del Interior to resolve the interior ids (Douglas Haig, Ferro (G. Pico), Union (Villa Krause), Sarmiento (Leones)...).
 3. Top scorers and the printed line-ups of any deciding round, plus es Wikipedia season pages as a second source for the unlocated table faults.
+
+## Fold (RB3-ARG85B, 2026-12-09)
+- `incoming/RB3-ARG85B/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.

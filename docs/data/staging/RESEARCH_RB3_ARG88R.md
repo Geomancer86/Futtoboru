@@ -72,3 +72,7 @@ Rule used: 1988-89 3 / 2 (shoot-out win) / 1 (shoot-out loss); 1989-90 and 1990-
 - Nacional B (second level) of 1990/91 on arg91 and the 2nd-level seasons on arg89/arg90 links: not staged.
 - The relegation-average pages print the promedios only as a total; the 1990-91 column is the sum of Apertura and Clausura points.
 - Second source (es Wikipedia, El Grafico, Solo Futbol) not read; the page inconsistencies listed above have no second source to settle them.
+
+## Fold (RB3-ARG88R, 2026-12-09)
+- `incoming/RB3-ARG88R/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.
