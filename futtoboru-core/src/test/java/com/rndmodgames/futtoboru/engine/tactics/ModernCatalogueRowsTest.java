@@ -83,7 +83,7 @@ class ModernCatalogueRowsTest {
 
         TacticEffect e = new TacticEffect("t", Map.of(), List.of(), 1.0, 1.0, 0.0,
                 Map.of(TacticCatalogue.AHEAD, new Factors(0.97, 1.01)), Map.of(), null, List.of(), 1.0, 1.0, 1.0,
-                List.of(), null);
+                List.of(), null, List.of(), List.of());
         Factors base = new Factors(1.1, 0.9);
         Factors led = e.withAhead(base, true);
         assertEquals(1.1 * 0.97, led.attack(), 1e-9);
