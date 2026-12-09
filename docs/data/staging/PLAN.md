@@ -1122,7 +1122,7 @@ Redo the identity step under the rule: line-up men as printed per season/club be
 | RB3-ARG-ASKS10, ASKS10B | Menotti 1965, Liga Santafesina 1969-72 members, neutral linesmen dates | merged (research) | Folded; ASKS10B null result kept as a record; Boca 1965 position fix stays optional |
 | RB3-ARG-3CLUBS | club records cipolletti, sportivo-patria-formosa, atletico-uruguay-concepcion-del-uruguay | merged (research) | Folded as 3 staging records (`replaces` dropped: research core has none); their 8 held squads (171 men) left the -HOLD folders and folded |
 | RB3-ARG-GOV, CLUBGOV | AFA and club governance 1965-72 | merged (research) | Folded: office holders, presidents, events as proposals; 47 presidents into people.json |
-| RB3-ARG67BIRTH2, 69BIRTH | births (non-Wikidata, full dates) | merged (research, proposal) | proposed/births_<batch>.json; not applied |
+| RB3-ARG67BIRTH2, 69BIRTH, 69BIRTH2 | births (non-Wikidata, full dates) | merged (research, proposal) | proposed/births_<batch>.json; not applied |
 | RB3-ARG-COPA69 | Copa Argentina 1969-70 legs | merged (research) | Results CSV; the core-shaped competition record stays a proposal |
 | RB3-ARG-COACH, COACH2, COACH3 | head coaches 1965-89 (1,368 spells) | merged (research) | Spells as proposals (verbatim); 1,095 coach persons into people.json |
 | RB3-ARG-TREG, TREG2 | Torneo Regional 1967-72 | merged (research) | Folded; TREG2 corrections applied to the TREG results CSV (1968 tie sourced; 1967 toss kept differs, both readings) |

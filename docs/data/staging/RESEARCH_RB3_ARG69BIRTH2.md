@@ -21,3 +21,9 @@ Zero names with U+FFFD in staging people.json and in the -HOLD people.json (chec
 
 ## Not done
 en pass ranks 183-344 (about 150 men); men with no article or no 1969 line; the three truncated-line men above.
+
+## Fold (RB3-ARG69BIRTH2, 2026-12-09)
+- `incoming/RB3-ARG69BIRTH2/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/births_RB3-ARG69BIRTH2.json`: 62 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
+- Fold note (B3 research PM, RB3-FOLD-1210): births stay a proposal (proposed/births_RB3-ARG69BIRTH2.json); not applied to people.
