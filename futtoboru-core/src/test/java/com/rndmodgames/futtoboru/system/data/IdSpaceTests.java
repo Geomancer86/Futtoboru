@@ -9,6 +9,7 @@ import com.badlogic.gdx.utils.JsonValue;
 import java.io.IOException;
 import java.io.InputStream;
 import java.nio.charset.StandardCharsets;
+import java.util.List;
 import org.junit.jupiter.api.Test;
 
 /** ID-SPACE: the ids.json number bands (core, country, mod, pack) the loader checks. */
@@ -43,15 +44,29 @@ class IdSpaceTests {
                 continue;
             }
             JsonValue range = new JsonReader().parse(read("/gamedata/" + pack + "/ids.json")).get("range");
-            long first = range.getLong(0);
-            long last = range.getLong(1);
-            assertNull(IdAllocator.bandProblem(pack, first, last), pack);
-            if (!pack.equals("core")) {
-                assertEquals(10_000, last - first + 1, pack + ": one block of 10 000");
+            for (long[] r : GameData.parseRanges(range)) {
+                assertNull(IdAllocator.bandProblem(pack, r[0], r[1]), pack);
+                if (!pack.equals("core")) {
+                    assertEquals(10_000, r[1] - r[0] + 1, pack + ": blocks of 10 000");
+                }
             }
             packs++;
         }
         assertEquals(true, packs >= 9, "core and the start packs");
+    }
+
+    @Test
+    void aRangeIsOnePairOrAListOfPairs() {
+        JsonReader json = new JsonReader();
+        List<long[]> one = GameData.parseRanges(json.parse("[860000, 869999]"));
+        assertEquals(1, one.size(), "the old single range is a one-item list");
+        assertEquals(869_999L, one.get(0)[1]);
+        List<long[]> two = GameData.parseRanges(json.parse("[[860000, 869999], [730000, 739999]]"));
+        assertEquals(2, two.size());
+        assertEquals(730_000L, two.get(1)[0]);
+        assertNull(GameData.parseRanges(json.parse("[[860000, 869999], [5]]")));
+        assertNull(GameData.parseRanges(json.parse("[]")));
+        assertNull(GameData.parseRanges(json.parse("[869999, 860000]")));
     }
 
     private static String read(String path) throws IOException {

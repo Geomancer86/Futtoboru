@@ -1928,25 +1928,54 @@ public class GameData {
             return "no ids.json (a mod pack needs its own number range: python tools/data/assign_ids.py --mod <folder>)";
         }
         JsonValue ids = quietParse(source, pack + "/ids.json");
-        JsonValue range = ids.isObject() ? ids.get("range") : null;
-        if (range == null || !range.isArray() || range.size != 2 || !range.child.isLong() || !range.child.next.isLong()
-                || range.child.asLong() < IdAllocator.DATA_START || range.child.asLong() > range.child.next.asLong()
-                || range.child.next.asLong() > IdAllocator.REGISTRY_MAX) {
-            return "ids.json `range` must be [first, last] with 1 <= first <= last <= " + IdAllocator.REGISTRY_MAX;
+        List<long[]> mine = parseRanges(ids.isObject() ? ids.get("range") : null);
+        if (mine == null) {
+            return "ids.json `range` must be [first, last] (or a list of them) with 1 <= first <= last <= "
+                    + IdAllocator.REGISTRY_MAX;
         }
-        long first = range.child.asLong();
-        long last = range.child.next.asLong();
-        String band = IdAllocator.bandProblem(pack, first, last);
-        if (band != null) {
-            return band;
-        }
-        for (Map.Entry<String, Registry> r : registries.entrySet()) {
-            if (first <= r.getValue().last && r.getValue().first <= last) {
-                return "ids.json range [" + first + ", " + last + "] overlaps pack `" + r.getKey() + "` ["
-                        + r.getValue().first + ", " + r.getValue().last + "]";
+        for (long[] r : mine) {
+            String band = IdAllocator.bandProblem(pack, r[0], r[1]);
+            if (band != null) {
+                return band;
+            }
+            for (Map.Entry<String, Registry> o : registries.entrySet()) {
+                for (long[] x : o.getValue().ranges) {
+                    if (r[0] <= x[1] && x[0] <= r[1]) {
+                        return "ids.json range [" + r[0] + ", " + r[1] + "] overlaps pack `" + o.getKey() + "` ["
+                                + x[0] + ", " + x[1] + "]";
+                    }
+                }
             }
         }
         return null;
+    }
+
+    /**
+     * IDS-BLOCK2: the ranges of an {@code ids.json} `range`: one [first, last] (the old form) or a list of such pairs;
+     * null when it is neither or a pair is out of bounds.
+     */
+    static List<long[]> parseRanges(JsonValue range) {
+        if (range == null || !range.isArray() || range.size == 0) {
+            return null;
+        }
+        List<JsonValue> pairs = new ArrayList<>();
+        if (range.child.isLong()) {
+            pairs.add(range);
+        } else {
+            for (JsonValue p = range.child; p != null; p = p.next) {
+                pairs.add(p);
+            }
+        }
+        List<long[]> out = new ArrayList<>();
+        for (JsonValue p : pairs) {
+            if (!p.isArray() || p.size != 2 || !p.child.isLong() || !p.child.next.isLong()
+                    || p.child.asLong() < IdAllocator.DATA_START || p.child.asLong() > p.child.next.asLong()
+                    || p.child.next.asLong() > IdAllocator.REGISTRY_MAX) {
+                return null;
+            }
+            out.add(new long[] { p.child.asLong(), p.child.next.asLong() });
+        }
+        return out;
     }
 
     /** MOD-01b: a file parsed without reporting (null when missing or not JSON) */
@@ -4163,8 +4192,8 @@ public class GameData {
     /** One pack's {@code ids.json}: its number range, the next free number and kind -> lower data id -> number. */
     static final class Registry {
         final String where;
-        long first = IdAllocator.DATA_START;
-        long last = IdAllocator.REGISTRY_MAX;
+        /** IDS-BLOCK2: the pack's number ranges [first, last], in hand-out order (the last one holds `next`) */
+        final List<long[]> ranges = new ArrayList<>(List.of(new long[] { IdAllocator.DATA_START, IdAllocator.REGISTRY_MAX }));
         long next = Long.MAX_VALUE;
         final Map<String, Map<String, Long>> ids = new LinkedHashMap<>();
         /** PACK-89: kind -> lower data id -> {number, from pack} of the records moved in from a season pack */
@@ -4172,6 +4201,28 @@ public class GameData {
 
         Registry(String where) {
             this.where = where;
+        }
+
+        boolean inRange(long n) {
+            for (long[] r : ranges) {
+                if (r[0] <= n && n <= r[1]) {
+                    return true;
+                }
+            }
+            return false;
+        }
+
+        boolean inLastRange(long n) {
+            long[] r = ranges.get(ranges.size() - 1);
+            return r[0] <= n && n <= r[1];
+        }
+
+        String rangesText() {
+            StringBuilder sb = new StringBuilder();
+            for (long[] r : ranges) {
+                sb.append(sb.length() == 0 ? "" : ", ").append('[').append(r[0]).append(", ").append(r[1]).append(']');
+            }
+            return sb.toString();
         }
     }
 
@@ -4214,18 +4265,19 @@ public class GameData {
             report.error(where, "expected an object with range, next, ids, retired");
             return;
         }
-        JsonValue range = data.get("range");
-        if (range != null && range.isArray() && range.size == 2 && range.child.isLong() && range.child.next.isLong()
-                && range.child.asLong() >= IdAllocator.DATA_START && range.child.asLong() <= range.child.next.asLong()
-                && range.child.next.asLong() <= IdAllocator.REGISTRY_MAX) {
-            reg.first = range.child.asLong();
-            reg.last = range.child.next.asLong();
-            String band = IdAllocator.bandProblem(pack, reg.first, reg.last);
-            if (band != null) {
-                report.error(where, band);
+        List<long[]> parsed = parseRanges(data.get("range"));
+        if (parsed != null) {
+            reg.ranges.clear();
+            reg.ranges.addAll(parsed);
+            for (long[] r : parsed) {
+                String band = IdAllocator.bandProblem(pack, r[0], r[1]);
+                if (band != null) {
+                    report.error(where, band);
+                }
             }
         } else {
-            report.error(where, "`range` must be [first, last] with 1 <= first <= last <= " + IdAllocator.REGISTRY_MAX);
+            report.error(where, "`range` must be [first, last] (or a list of them) with 1 <= first <= last <= "
+                    + IdAllocator.REGISTRY_MAX);
         }
         JsonValue next = data.get("next");
         if (next != null && next.isLong()) {
@@ -4252,9 +4304,9 @@ public class GameData {
                     continue;
                 }
                 long n = e.asLong();
-                if (n < reg.first || n > reg.last || n >= reg.next) {
-                    report.error(at, "number " + n + " is outside the pack's range [" + reg.first + ", " + reg.last
-                            + "] or not below `next` (" + reg.next + ")");
+                if (!reg.inRange(n) || (reg.inLastRange(n) && n >= reg.next)) {
+                    report.error(at, "number " + n + " is outside the pack's ranges " + reg.rangesText()
+                            + " or not below `next` (" + reg.next + ")");
                     continue;
                 }
                 table.put(e.name.toLowerCase(), n);

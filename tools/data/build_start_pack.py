@@ -1627,8 +1627,7 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
         taken = []
         for p in root.iterdir():
             reg = _read(p / "ids.json") if p.is_dir() and p.name != pack else None
-            if isinstance(reg, dict) and isinstance(reg.get("range"), list):
-                taken.append(tuple(reg["range"]))
+            taken.extend(validate.ranges_of(reg) or [])
         first, size = number_block(taken, pack)
         kept_ids = {"range": [first, first + size - 1], "next": first,
                     "ids": {kind: {} for kind in validate.KINDS}, "retired": {}}
