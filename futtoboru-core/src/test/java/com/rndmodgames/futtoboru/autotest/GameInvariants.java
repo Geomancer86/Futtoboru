@@ -144,11 +144,11 @@ public final class GameInvariants {
     /**
      * FIX-UNPLAYED90: a fixture played on {@code day}, stopped by the referee for bad light before its score could
      * stand and voided (DarkStops.voidAndReplay): it is back in the scheduled lists, unplayed, on a later day with the
-     * why "darkness". Not a match left unplayed.
+     * why "darkness" (ENG-FOGSTOP: or "fog"). Not a match left unplayed.
      */
     static boolean voidedForDarkness(Match m, LocalDate day) {
         return com.rndmodgames.futtoboru.engine.simulation.DarkStops.voids(m) > 0
-                && com.rndmodgames.futtoboru.engine.simulation.DarkStops.WHY.equals(m.getPostponedWhy())
+                && com.rndmodgames.futtoboru.engine.simulation.DarkStops.isStopWhy(m.getPostponedWhy())
                 && m.getDarkVoidMinute() != null && !Boolean.TRUE.equals(m.getIsPlayed())
                 && m.getMatchDateTime() != null && m.getMatchDateTime().toLocalDate().isAfter(day);
     }

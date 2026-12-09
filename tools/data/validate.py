@@ -221,6 +221,8 @@ ERA_COUNTS = {
     # DATA-DARKPARAMS: the darkness stop and the kick-off light
     "rules.darkMaxVoids": (0, 5), "rules.darkKickOffHour": (10, 20), "rules.kickOffAiMaxBand": (1, 5),
     "rules.kickOffEarliest": (0, 1439), "rules.kickOffLatest": (0, 1439), "rules.kickOffStepMinutes": (1, 240),
+    # ENG-FOGSTOP: the fog months
+    "rules.fogMonthFirst": (1, 12), "rules.fogMonthLast": (1, 12), "rules.fogThickenMinutes": (1, 90),
 }
 ERA_MONTH_DAY_RE = re.compile(r"(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])")
 BUNDLES = ("BaseBundle_en_us", "BaseBundle_en_uk", "BaseBundle_sp_sp", "BaseBundle_sp_la")
@@ -4682,6 +4684,18 @@ def era_baseline_problems(params: dict) -> list:
         out.append(f"`rules.kickOffEarliest` {early} is after `rules.kickOffLatest` {late}")
     if is_number(early) and is_number(late) and is_number(hour) and not early <= hour * 60 <= late:
         out.append(f"`rules.darkKickOffHour` {hour} is outside the kick-off choices {early} to {late} minutes")
+    # ENG-FOGSTOP: the chances are chances, the fog thickens by a positive amount, the visibility falls from the goal
+    # distance to the full one
+    for name in ("rules.fogThickenChance", "rules.fogMaxHazard"):
+        v = params.get(name)
+        if is_number(v) and not 0 <= v <= 1:
+            out.append(f"`{name}` {v} must be a chance from 0 to 1")
+    thicken = params.get("rules.fogThickenMax")
+    if is_number(thicken) and thicken < 0:
+        out.append(f"`rules.fogThickenMax` {thicken} must not be negative")
+    goal, seen = params.get("rules.fogGoalDistanceM"), params.get("rules.fogFullVisibilityM")
+    if is_number(goal) and is_number(seen) and not 0 < seen < goal:
+        out.append(f"`rules.fogFullVisibilityM` {seen} must be above 0 and below `rules.fogGoalDistanceM` {goal}")
     return out
 
 

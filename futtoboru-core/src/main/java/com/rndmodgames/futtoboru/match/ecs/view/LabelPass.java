@@ -221,7 +221,7 @@ public final class LabelPass extends EntitySystem implements DrawPass {
         if (a <= 0f) {
             return;
         }
-        String text = words.apply(stop ? DarknessCue.STOP_CAPTION_KEY : DarknessCue.CAPTION_KEY);
+        String text = words.apply(stop ? view.stopCaptionKey() : DarknessCue.CAPTION_KEY); // ENG-FOGSTOP: or fog
         if (text == null) {
             return;
         }

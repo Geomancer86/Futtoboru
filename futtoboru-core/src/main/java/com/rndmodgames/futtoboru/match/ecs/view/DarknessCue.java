@@ -16,6 +16,8 @@ public final class DarknessCue {
     public static final String CAPTION_KEY = "view_darkcue_caption";
     /** VIEW-DARKSTOP: the caption of a match the referee stopped for bad light (VIEW-DARKSTOP.properties). */
     public static final String STOP_CAPTION_KEY = "view_darkstop_caption";
+    /** ENG-FOGSTOP: the caption of a match the referee stopped for fog (ENG-FOGSTOP.properties). */
+    public static final String FOG_STOP_CAPTION_KEY = "view_fogstop_caption";
     /** Seconds the stop caption takes to fade in after the whistle. placeholder (D30) */
     static final double STOP_FADE_S = 0.8;
     /** The era effect that gates the whole cue. */

@@ -481,7 +481,10 @@ final class MonthView {
             String why = text(flood ? "schedule_why_flood"
                     : "bereavement".equals(match.getPostponedWhy()) ? "schedule_why_bereavement"
                     : com.rndmodgames.futtoboru.engine.simulation.DarkStops.WHY.equals(match.getPostponedWhy())
-                            ? "schedule_why_darkness" : "schedule_why_frost");
+                            ? "schedule_why_darkness"
+                    // ENG-FOGSTOP: or for fog
+                    : com.rndmodgames.futtoboru.engine.simulation.FogStops.WHY.equals(match.getPostponedWhy())
+                            ? "schedule_why_fog" : "schedule_why_frost");
             return FriendlyArranger.fill(text(key), GameFormat.mediumDate(match.getPostponedFrom().toLocalDate()), why);
         }
         return text(key);
