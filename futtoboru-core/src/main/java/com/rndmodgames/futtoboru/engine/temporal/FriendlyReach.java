@@ -45,7 +45,34 @@ public final class FriendlyReach {
         if (a == null || b == null || a == b) {
             return true;
         }
-        return countriesWithinReach(countryOf(a), countryOf(b));
+        if (!countriesWithinReach(countryOf(a), countryOf(b))) {
+            return false;
+        }
+        // FIX-ARGREV-09: two clubs of different regional bodies (Cordoba and La Rioja) are far apart: no Saturday friendly
+        String ra = regionOf(a);
+        String rb = regionOf(b);
+        return ra == null || rb == null || ra.equals(rb);
+    }
+
+    /**
+     * FIX-ARGREV-09: the regional body whose league the club plays in ({@code authorities.json} kind regional), or null
+     * for a club outside every regional pyramid. Read from the data; no body or province id in Java.
+     */
+    public static String regionOf(Club c) {
+        com.rndmodgames.futtoboru.system.DatabaseLoader db = com.rndmodgames.futtoboru.system.DatabaseLoader
+                .loadedOrNull();
+        return db == null ? null : regionOf(c, db.getGameData());
+    }
+
+    /** {@link #regionOf(Club)} against the given data */
+    public static String regionOf(Club c, com.rndmodgames.futtoboru.system.data.GameData data) {
+        com.rndmodgames.futtoboru.data.League league = c == null ? null : c.getCurrentLeague();
+        if (league == null || league.getDataId() == null || data == null) {
+            return null;
+        }
+        com.rndmodgames.futtoboru.engine.season.RegionalLeagues.Division d = com.rndmodgames.futtoboru.engine.season.RegionalLeagues
+                .divisionOf(data, league.getDataId());
+        return d == null ? null : d.body();
     }
 
     /** @return true when the two clubs play in the same country (both known) */

@@ -103,6 +103,8 @@ public final class HomeDashboard {
     private final BalanceCue balanceCue;
     private final int pendingApplications;
     private final int pendingOffers;
+    /** FIX-ARGREV-19: letters awaiting an answer (the Inbox entry's count) */
+    private int toAnswer;
 
     private HomeDashboard(String managerName, String clubName, LocalDateTime date, Fixture nextFixture,
             Result lastResult, int unreadMessages, int unreadNeedingAction, LeaguePosition leaguePosition,
@@ -162,7 +164,7 @@ public final class HomeDashboard {
             }
         }
 
-        return new HomeDashboard(managerName(owner), club != null ? club.getName() : null, today,
+        HomeDashboard built = new HomeDashboard(managerName(owner), club != null ? club.getName() : null, today,
                 club != null ? nextFixture(game, club, today) : null,
                 club != null ? lastResult(game, club) : null,
                 unread, needingAction,
@@ -171,6 +173,16 @@ public final class HomeDashboard {
                 club != null ? club.getClubBalance() : null,
                 club != null ? balanceCue(club) : null,
                 applications, offers);
+        if (today != null) {
+            built.toAnswer = com.rndmodgames.futtoboru.tables.inbox.InboxData
+                    .toAnswer(game, game.getAllMessages(), today.toLocalDate()).size();
+        }
+        return built;
+    }
+
+    /** @return the letters awaiting an answer today, as the Inbox entry counts them */
+    public int getToAnswer() {
+        return toAnswer;
     }
 
     private static String managerName(Person owner) {
