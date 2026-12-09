@@ -48,8 +48,6 @@ public final class CallUps {
     static final int NOTICE_DAYS = 7;
     /** Placeholder (D30): the score a man needs to be chosen (ability 0..1 plus his standing, see {@link #score}). */
     static final double SCORE_MIN = 0.55;
-    /** Placeholder (D30): what a reputation of 100 (0) adds to (takes off) the score; 50 is neutral. */
-    static final double REPUTATION_WEIGHT = 0.15;
     /**
      * NAT-03: the side size, the per-club cap, the amateur favour (England's sides of 1888-92 were mostly gentlemen,
      * R-11) and the SFA ban are dated {@code national_selection} rows ({@code selection.json}); these two are only the
@@ -217,78 +215,30 @@ public final class CallUps {
 
     static List<Pick> choose(List<Club> clubs, Fixture fixture, String country, NationalData national) {
         NationalData.Selection row = rule(national, country, fixture.date());
-        NationalData.SelectionRules rules = row == null ? null : row.rules();
-        int side = rules == null ? SIDE : rules.squad(KIND, SIDE);
-        int perClub = rules == null || rules.perClub() < 1 ? PER_CLUB : rules.perClub();
-        LocalDateTime when = fixture.date().atStartOfDay();
-        List<Pick> candidates = new ArrayList<>();
-        Map<Club, Integer> away = new IdentityHashMap<>();
-        Map<Player, Double> scores = new IdentityHashMap<>();
-        Set<Player> seen = Collections.newSetFromMap(new IdentityHashMap<>());
-        for (Club club : clubs) {
-            for (Player p : squad(club)) {
-                if (!seen.add(p)) {
-                    continue;
-                }
-                if (p.getCallUpDate() != null && p.getCallUpDate().toLocalDate().equals(fixture.date())) {
-                    away.merge(club, 1, Integer::sum);
-                    continue;
-                }
-                if (!country.equals(nationality(p)) || !Availability.of(p, when).isAvailable()) {
-                    continue;
-                }
-                if (rules != null && rules.sfaBan() && com.rndmodgames.futtoboru.engine.recruitment.Bars.sfaBarred(p, fixture.date())
-                        && com.rndmodgames.futtoboru.engine.recruitment.Registrations.scottishBan(fixture.date())) {
-                    continue; // SCOT-PRO: a man the SFA barred for going south is never capped while barred
-                }
-                if (com.rndmodgames.futtoboru.engine.recruitment.StateFootball.lostTo(p, country)) {
-                    continue; // TRF-15: a strict amateur who turned professional abroad is lost to his side
-                }
-                double s = score(p, country, rules);
-                if (s >= SCORE_MIN) {
-                    scores.put(p, s);
-                    candidates.add(new Pick(p, club, fixture, country));
-                }
-            }
-        }
-        candidates.sort(Comparator.comparingDouble((Pick c) -> -scores.get(c.player()))
-                .thenComparing(c -> c.player().getId() != null ? c.player().getId() : Long.MAX_VALUE));
+        NationalSelection.Params params = NationalSelection.Params.of(row == null ? null : row.rules(), KIND, SIDE,
+                PER_CLUB, null, SCORE_MIN);
+        NationalSelection.Squad squad = NationalSelection.choose(clubs, country, fixture.date(), params,
+                p -> p.getCallUpDate() != null && p.getCallUpDate().toLocalDate().equals(fixture.date()));
         List<Pick> out = new ArrayList<>();
-        for (Pick c : candidates) {
-            if (out.size() >= side) {
-                break;
-            }
-            if (away.getOrDefault(c.club(), 0) >= perClub) {
-                continue;
-            }
-            away.merge(c.club(), 1, Integer::sum);
-            out.add(c);
+        for (NationalSelection.Chosen c : squad.xi(params.size())) {
+            out.add(new Pick(c.player(), c.club(), fixture, country));
         }
         return out;
     }
 
     /** The country he can play for: his birth country's id (null when unknown). */
     static String nationality(Player p) {
-        Person person = p.getPerson();
-        return person != null && person.getCountry() != null ? person.getCountry().getDataId() : null;
+        return NationalSelection.nationality(p);
     }
 
-    /**
-     * The selectors' score: his ability (0..1, {@link ContractTerms#ability}), his standing ({@code (reputation - 50)
-     * / 50 * REPUTATION_WEIGHT}) and, for England, the gentleman amateur's favour.
-     */
+    /** The selectors' score, see {@link NationalSelection#score}. */
     static double score(Player p, String country, LocalDate day) {
         NationalData.Selection row = rule(national(), country, day);
         return score(p, country, row == null ? null : row.rules());
     }
 
     static double score(Player p, String country, NationalData.SelectionRules rules) {
-        Integer rep = p.getPerson() != null ? p.getPerson().getReputation() : null;
-        double s = ContractTerms.ability(p) + ((rep != null ? rep : 50) - 50) / 50.0 * REPUTATION_WEIGHT;
-        if (rules != null && p.isGentlemanAmateur()) {
-            s += rules.amateurBonus();
-        }
-        return s;
+        return NationalSelection.score(p, rules);
     }
 
     private static List<Player> squad(Club club) {

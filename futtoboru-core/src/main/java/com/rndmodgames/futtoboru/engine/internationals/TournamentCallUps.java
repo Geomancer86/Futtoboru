@@ -3,11 +3,7 @@ package com.rndmodgames.futtoboru.engine.internationals;
 import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.util.ArrayList;
-import java.util.Collections;
-import java.util.Comparator;
-import java.util.IdentityHashMap;
 import java.util.List;
-import java.util.Set;
 import java.util.function.Function;
 
 import com.rndmodgames.futtoboru.data.Club;
@@ -16,11 +12,8 @@ import com.rndmodgames.futtoboru.data.MessageCategory;
 import com.rndmodgames.futtoboru.data.MessagePriority;
 import com.rndmodgames.futtoboru.data.Person;
 import com.rndmodgames.futtoboru.data.Player;
-import com.rndmodgames.futtoboru.data.Position;
 import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
-import com.rndmodgames.futtoboru.engine.injuries.Availability;
 import com.rndmodgames.futtoboru.engine.messages.MessageManager;
-import com.rndmodgames.futtoboru.engine.recruitment.StateFootball;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.data.NationalData;
 import com.rndmodgames.localization.LanguageModLoader;
@@ -38,6 +31,9 @@ import com.rndmodgames.localization.LanguageModLoader;
 public final class TournamentCallUps {
 
     public static final String MSG = "WORLD_CUP";
+
+    /** The match kind whose squad size, cap and quota a selection row may name for a tournament. */
+    static final String KIND = "finals";
 
     /** Placeholder (D30) default, overridden by the competition record: days between the selectors' letter and the first day. */
     static final int NOTICE_DAYS = NationalData.Rules.DEFAULT.noticeDays();
@@ -101,8 +97,6 @@ public final class TournamentCallUps {
         List<Club> pool = CallUps.withMen(game, clubs);
         for (String country : cup.sides()) {
             List<Player> side = squad(pool, country, when, cup.rules());
-            side.sort(Comparator.comparingDouble((Player p) -> -CallUps.score(p, country, when.toLocalDate())).thenComparing(Player::getId,
-                    Comparator.nullsLast(Comparator.naturalOrder())));
             for (int i = 0; i < side.size(); i++) {
                 side.get(i).setWorldCup(country, i < cup.rules().players());
             }
@@ -128,44 +122,17 @@ public final class TournamentCallUps {
         }
     }
 
-    /** The twenty-two of {@code country}: best by position quota across the clubs, then the best of the rest. */
+    /** The squad of {@code country} by {@link NationalSelection}: the row's size, cap and quota, else the competition's. */
     static List<Player> squad(List<Club> clubs, String country, LocalDateTime when, NationalData.Rules rules) {
-        List<Player> cands = new ArrayList<>();
-        Set<Player> seen = Collections.newSetFromMap(new IdentityHashMap<>());
-        for (Club club : clubs) {
-            for (Player p : men(club)) {
-                if (seen.add(p) && country.equals(CallUps.nationality(p)) && Availability.of(p, when).isAvailable()
-                        && !StateFootball.lostTo(p, country)) {
-                    cands.add(p);
-                }
-            }
-        }
-        cands.sort(Comparator.comparingDouble((Player p) -> -CallUps.score(p, country, when.toLocalDate())).thenComparing(Player::getId,
-                Comparator.nullsLast(Comparator.naturalOrder())));
+        NationalData.Selection row = CallUps.rule(CallUps.national(), country, when.toLocalDate());
+        NationalSelection.Params params = NationalSelection.Params.of(row == null ? null : row.rules(), KIND,
+                rules.squad(), 0, rules.quota(), 0);
         List<Player> out = new ArrayList<>();
-        int[] quota = rules.quota();
-        int[] taken = new int[quota.length];
-        for (Player p : cands) {
-            int line = Math.min(line(p), quota.length - 1);
-            if (taken[line] < quota[line]) {
-                taken[line]++;
-                out.add(p);
-            }
-        }
-        for (Player p : cands) {
-            if (out.size() >= rules.squad()) {
-                break;
-            }
-            if (!out.contains(p)) {
-                out.add(p);
-            }
+        for (NationalSelection.Chosen c : NationalSelection.choose(clubs, country, when.toLocalDate(), params,
+                p -> false).men()) {
+            out.add(c.player());
         }
         return out;
-    }
-
-    private static int line(Player p) {
-        Position pos = p.getPosition();
-        return pos == null ? 2 : pos.getLine().ordinal();
     }
 
     private static void returned(SaveGame game, Club club, Player p, Tournament.Result cup, String side,
