@@ -32,7 +32,9 @@ public class TacticBoardPanel extends VisTable {
     /** Actor names for the headless tests. */
     public static final String NAME = "tactic-panel", SQUAD = "tactic-squad-", SQUAD_LIST = "tactic-squad-list",
             STATUS = "tactic-board-status", UNDO = "tactic-undo", INSPECTOR_AREA = "tactic-inspector-area",
-            STRIP_AREA = "tactic-strip-area";
+            STRIP_AREA = "tactic-strip-area", BEST = "tactic-best-", ORDER = "tactic-order-",
+            INSPECT_PLACE = "tactic-inspect-place", INSPECT_ROLE = "tactic-inspect-role",
+            INSPECT_DUTIES = "tactic-inspect-duties", INSPECT_COMMITTEE = "tactic-inspect-committee";
 
     /** One man of the squad list: his line, and why he cannot play (null: he can). */
     public record Man(long id, String label, boolean inEleven, String unavailable) {
@@ -45,9 +47,43 @@ public class TacticBoardPanel extends VisTable {
         }
     }
 
+    /**
+     * TB-04: one of the best men for a place: his name, his fit as a word and 1-5 stars, and where he stands in the
+     * eleven now ({@code fromSlot} -1: he is out of it).
+     */
+    public record Candidate(long man, String name, String word,
+            com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.Rating stars, int fromSlot, String note) {
+    }
+
+    /** TB-04: an individual order of the man of the place; {@code greyedWhy} non-null = not open (the date or why). */
+    public record Order(String id, String label, boolean on, String greyedWhy) {
+    }
+
+    /**
+     * TB-04: what the inspector shows for a place: its word, the role and its duties in words, the man and his orders,
+     * the best men for the place, and in committee years the committee's pick ({@code committee} null: not those years).
+     */
+    public record Inspect(int slot, String place, String role, String duties, String man, List<Order> orders,
+            String ordersNote, List<Candidate> best, String committee) {
+        public Inspect {
+            orders = List.copyOf(orders);
+            best = List.copyOf(best);
+        }
+    }
+
     /** The rules side: the team sheet and its legality (the panel asks, never decides). */
     public interface Controller {
         Content content();
+
+        /** TB-04: the inspector's content for a place (null: no inspector) */
+        default Inspect inspect(int slot) {
+            return null;
+        }
+
+        /** TB-04: gives the man of {@code slot} the order, or takes it off him; null when done, else why not */
+        default String toggleOrder(int slot, String orderId) {
+            return null;
+        }
 
         /** @return null when {@code man} now plays place {@code slot} (swapping), else why not */
         String place(long man, int slot);
@@ -72,7 +108,7 @@ public class TacticBoardPanel extends VisTable {
     }
 
     private enum Zone {
-        SQUAD, PITCH
+        SQUAD, PITCH, BEST
     }
 
     private final Controller controller;
@@ -88,6 +124,10 @@ public class TacticBoardPanel extends VisTable {
     private Zone zone = Zone.PITCH;
     private int cursor;
     private Pick held;
+    private VisTable inspector;
+    private Inspect inspected;
+    private final List<VisTable> bestRows = new ArrayList<>();
+    private int bestCursor;
 
     /**
      * @param onChange run after every move that changed the sheet (the screen refreshes its gauges); may be null
@@ -149,10 +189,19 @@ public class TacticBoardPanel extends VisTable {
                 .padRight(UiTheme.space("xs"));
 
         board = new TacticBoard(content.model());
+        for (TacticBoard.Slot s : content.model().slots()) { // TB-04: a click on a disc inspects its place
+            board.disc(s.index()).addListener(new com.badlogic.gdx.scenes.scene2d.utils.ClickListener() {
+                @Override
+                public void clicked(InputEvent event, float x, float y) {
+                    later(() -> select(s.index()));
+                }
+            });
+        }
         add(board).top().left();
-        VisTable inspector = new VisTable(); // TB-04 fills this
+        inspector = new VisTable(); // TB-04
         inspector.setName(INSPECTOR_AREA);
-        add(inspector).top().left().padLeft(UiTheme.space("xs"));
+        inspector.top().left();
+        add(inspector).top().left().width(UiTheme.size("tactics.side.w")).padLeft(UiTheme.space("xs"));
         row();
 
         VisTable foot = new VisTable(true);
@@ -325,10 +374,20 @@ public class TacticBoardPanel extends VisTable {
             undoLast();
             return true;
         }
+        if (zone == Zone.BEST) {
+            return bestKey(keycode);
+        }
         switch (keycode) {
         case Input.Keys.TAB:
             zone = zone == Zone.PITCH ? Zone.SQUAD : Zone.PITCH;
             cursor = 0;
+            break;
+        case Input.Keys.I: // TB-04: into the inspector's best men
+            if (zone != Zone.PITCH || inspected == null || inspected.best().isEmpty()) {
+                return false;
+            }
+            zone = Zone.BEST;
+            bestCursor = 0;
             break;
         case Input.Keys.ESCAPE:
             if (held == null) {
@@ -353,6 +412,46 @@ public class TacticBoardPanel extends VisTable {
         clampCursor();
         showMarks();
         return true;
+    }
+
+    /** the keys while the cursor is among the best men: up/down, Enter puts him there, Esc/I/Tab back to the pitch */
+    private boolean bestKey(int keycode) {
+        switch (keycode) {
+        case Input.Keys.UP:
+        case Input.Keys.DOWN:
+            bestCursor += keycode == Input.Keys.DOWN ? 1 : -1;
+            break;
+        case Input.Keys.ENTER:
+        case Input.Keys.NUMPAD_ENTER:
+            if (inspected != null && bestCursor < inspected.best().size()) {
+                pickBest(inspected.best().get(bestCursor));
+                return true;
+            }
+            break;
+        case Input.Keys.ESCAPE:
+        case Input.Keys.TAB:
+        case Input.Keys.I:
+            zone = Zone.PITCH;
+            break;
+        default:
+            return false;
+        }
+        showMarks();
+        return true;
+    }
+
+    /** TB-04: a best man of the inspector goes to the place (a man of the eleven swaps; the moves and undo are the board's) */
+    public void pickBest(Candidate c) {
+        zone = Zone.PITCH;
+        drop(new Pick(c.man(), c.fromSlot()), inspected.slot());
+    }
+
+    /** TB-04: the place the inspector shows (a click on its disc, or the keyboard's) */
+    public void select(int slot) {
+        zone = Zone.PITCH;
+        cursor = slot;
+        clampCursor();
+        showMarks();
     }
 
     private void enter() {
@@ -416,7 +515,7 @@ public class TacticBoardPanel extends VisTable {
     }
 
     private void clampCursor() {
-        int n = zone == Zone.PITCH ? content.model().slots().size() : content.squad().size();
+        int n = zone != Zone.SQUAD ? content.model().slots().size() : content.squad().size();
         cursor = Math.max(0, Math.min(Math.max(0, n - 1), cursor));
     }
 
@@ -426,7 +525,8 @@ public class TacticBoardPanel extends VisTable {
     }
 
     private void showMarks() {
-        board.mark(zone == Zone.PITCH ? cursor : -1, held != null ? held.slot() : -1);
+        board.mark(zone != Zone.SQUAD ? cursor : -1, held != null ? held.slot() : -1);
+        fillInspector();
         for (int i = 0; i < rows.size(); i++) {
             boolean at = zone == Zone.SQUAD && i == cursor;
             boolean isHeld = held != null && held.slot() < 0 && held.man() == content.squad().get(i).id();
@@ -438,10 +538,116 @@ public class TacticBoardPanel extends VisTable {
         }
     }
 
+    // ------------------------------------------------------------------------------------------- the inspector
+
+    private void fillInspector() {
+        inspector.clearChildren();
+        bestRows.clear();
+        inspected = zone == Zone.SQUAD || cursor >= content.model().slots().size() ? null : controller.inspect(cursor);
+        float w = UiTheme.size("tactics.side.w");
+        if (inspected == null) {
+            inspector.add(wrap(LanguageModLoader.getValue("tb_inspect_hint"), "text.muted", null)).left().width(w)
+                    .minWidth(WrapLabel.narrowest()).row();
+            return;
+        }
+        Inspect in = inspected;
+        VisLabel place = wrap(in.place(), "text.heading", INSPECT_PLACE);
+        inspector.add(place).left().width(w).minWidth(WrapLabel.narrowest()).row();
+        inspector.add(wrap(in.man(), "text.primary", null)).left().width(w).minWidth(WrapLabel.narrowest()).row();
+        inspector.add(wrap(in.role(), "text.secondary", INSPECT_ROLE)).left().width(w).minWidth(WrapLabel.narrowest())
+                .row();
+        inspector.add(wrap(in.duties(), "text.muted", INSPECT_DUTIES)).left().width(w).minWidth(WrapLabel.narrowest())
+                .padBottom(UiTheme.space("xs")).row();
+        if (!in.orders().isEmpty()) {
+            inspector.add(CompetitionUi.dim(LanguageModLoader.getValue("tb_inspect_orders"))).left().row();
+            VisTable orders = new VisTable(true);
+            int n = 0;
+            for (Order o : in.orders()) {
+                VisTextButton b = new VisTextButton(o.label(), UiTheme.style("button.toggle"));
+                b.setName(ORDER + o.id());
+                b.setChecked(o.on());
+                b.setDisabled(o.greyedWhy() != null);
+                b.addListener(new ChangeListener() {
+                    @Override
+                    public void changed(ChangeEvent event, Actor actor) {
+                        if (!b.isDisabled()) {
+                            later(() -> order(in.slot(), o.id()));
+                        }
+                    }
+                });
+                orders.add(b).left().growX().uniformX();
+                if (++n % 2 == 0) {
+                    orders.row();
+                }
+            }
+            inspector.add(orders).left().growX().row();
+            if (in.ordersNote() != null) {
+                inspector.add(wrap(in.ordersNote(), "text.muted", null)).left().width(w)
+                        .minWidth(WrapLabel.narrowest()).row();
+            }
+        } else if (in.ordersNote() != null) {
+            inspector.add(wrap(in.ordersNote(), "text.muted", null)).left().width(w).minWidth(WrapLabel.narrowest())
+                    .row();
+        }
+        if (!in.best().isEmpty()) {
+            inspector.add(CompetitionUi.dim(LanguageModLoader.getValue("tb_inspect_best"))).left().padTop(UiTheme.space("xs"))
+                    .row();
+            bestCursor = Math.max(0, Math.min(in.best().size() - 1, bestCursor));
+            for (int i = 0; i < in.best().size(); i++) {
+                Candidate c = in.best().get(i);
+                VisTable row = new VisTable();
+                row.setName(BEST + i);
+                row.pad(UiTheme.space("xxs"));
+                VisLabel name = new WrapLabel(c.name());
+                name.setWrap(false);
+                name.setEllipsis(true);
+                row.add(name).left().growX().minWidth(WrapLabel.narrowest()).row();
+                row.add(com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.verdict(c.word(), c.stars(), null,
+                        false)).left().row();
+                if (c.note() != null) {
+                    row.add(wrap(c.note(), "text.muted", null)).left().growX().minWidth(WrapLabel.narrowest()).row();
+                }
+                row.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ClickListener() {
+                    @Override
+                    public void clicked(InputEvent event, float x, float y) {
+                        later(() -> pickBest(c));
+                    }
+                });
+                bestRows.add(row);
+                inspector.add(row).left().growX().row();
+            }
+            for (int i = 0; i < bestRows.size(); i++) {
+                bestRows.get(i).setBackground(zone == Zone.BEST && i == bestCursor
+                        ? CompetitionUi.card(UiTheme.color("text.heading")) : null);
+            }
+        }
+        if (in.committee() != null) {
+            inspector.add(wrap(in.committee(), "state.warning", INSPECT_COMMITTEE)).left().width(w)
+                    .minWidth(WrapLabel.narrowest()).padTop(UiTheme.space("xs")).row();
+        }
+    }
+
+    private static VisLabel wrap(String text, String color, String name) {
+        VisLabel l = new WrapLabel(text == null ? "" : text);
+        l.setWrap(true);
+        l.setColor(UiTheme.color(color));
+        if (name != null) {
+            l.setName(name);
+        }
+        return l;
+    }
+
+    private void order(int slot, String id) {
+        String why = controller.toggleOrder(slot, id);
+        statusText = why != null ? why : "";
+        changed(why == null);
+    }
+
     /** The screen rebuilds the panel after a move: it keeps the keyboard's place and the last line. */
     public void adopt(TacticBoardPanel old) {
         zone = old.zone;
         cursor = old.cursor;
+        bestCursor = old.bestCursor;
         statusText = old.statusText;
         status.setText(statusText);
         clampCursor();
