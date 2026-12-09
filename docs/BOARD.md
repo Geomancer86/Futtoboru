@@ -70,7 +70,8 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | RB3-ARG94R | Primera 1994-95 to 1996-97 (Apertura/Clausura): tables, results, promedios, relegation (RSSSF raw HTML, same shapes as RB3-ARG91R) | merged (research c408e2913) | 1,142 results, 120 table rows (re-sum bar Talleres -2 printed), promedios 1994-95 + 1995-96 (last 6), 2 Libertadores playoffs; 3 points a win from 1995-96 as printed |
 | RB3-ARG97R | Primera 1997-98 to 1999-2000 (Apertura/Clausura): tables, results, promedios, relegation (RSSSF raw HTML, same shapes as RB3-ARG94R) | merged (research 5d57f3f19) | 1,159 results (incl. Libertadores, promotion and Nacional B playoffs), 120 table rows, promedios 1998-99 + 1999-2000, qualification tables; printed faults flagged |
 | RB3-ARG94B | lower levels 1994-95 to 1996-97: Nacional B, B Metropolitana, Primera C and D (RSSSF arg2/arg3 raw HTML + es Wikipedia for C/D; same shapes as RB3-ARG91B) | running | `b3/R-RB3-ARG94B` |
-| RB3-ARG00R | Primera 2000-01 to 2002-03 (Apertura/Clausura): tables, results, promedios, relegation and promotion playoffs (RSSSF raw HTML, same shapes as RB3-ARG97R) | running | `b3/R-RB3-ARG00R` |
+| RB3-ARG00R | Primera 2000-01 to 2002-03 (Apertura/Clausura): tables, results, promedios, relegation and promotion playoffs (RSSSF raw HTML, same shapes as RB3-ARG97R) | merged (research 9b3a577f9) | 1,152 results (1,036 with scorers), 180 table rows, 3 promedios, qualification lists; printed faults flagged; 1 new -ar-unresolved (Huracan Tres Arroyos) |
+| RB3-ARG97B | lower levels 1997-98 to 1999-2000: Nacional B, B Metropolitana, Primera C and D (RSSSF arg2/arg3 + es Wikipedia; same shapes as RB3-ARG91B) | running | `b3/R-RB3-ARG97B` |
 
 ## Ready to take (2026-12-05 evening, WS PM; either machine, claim above first; D69: no freeze)
 **1965 era (D72/D73), in dependency order; WS pulls 4 at a time, B3 may claim any card whose deps are merged:**
