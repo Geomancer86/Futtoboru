@@ -72,14 +72,39 @@ class ResultStripTest extends BaseTest {
         assertEquals(1, ResultStrip.starsOf(10, 10));
     }
 
-    @Test
-    void aCupMatchTellsTheTie() {
-        EngineTestWorld.Cup cup = world.cup(List.of(world.club(0), me));
-        Match tie = cup.matches.stream().filter(m -> m.getRound() == 1).findFirst().orElseThrow();
-        EngineTestWorld.score(tie, 3, 1);
+    /** the first-round tie of {@code me}, played with {@code me} winning or losing */
+    private Match playTie(EngineTestWorld.Cup cup, boolean win) {
+        Match tie = cup.matches.stream()
+                .filter(m -> m.getRound() == 1 && (me.getId().equals(m.getHomeClubId()) || me.getId().equals(m.getAwayClubId())))
+                .findFirst().orElseThrow();
+        boolean home = me.getId().equals(tie.getHomeClubId());
+        EngineTestWorld.score(tie, home == win ? 3 : 1, home == win ? 1 : 3);
         tie.setMatchDateTime(LocalDateTime.of(1888, 10, 6, 15, 0));
+        return tie;
+    }
+
+    @Test
+    void aCupMatchNamesTheRound() {
+        EngineTestWorld.Cup cup = world.cup(List.of(world.club(0), me, world.club(2), world.club(3)));
+        Match tie = playTie(cup, true);
         ResultStrip.Lines lines = ResultStrip.of(world.game, me, tie, Futtoboru.randomOf(application));
         assertNotNull(lines.cup());
-        assertTrue(lines.cup().startsWith("Test Cup"), lines.cup());
+        assertTrue(lines.cup().startsWith("Test Cup, ") && lines.cup().contains(": your club goes through"), lines.cup());
+        assertTrue(lines.cup().contains(com.rndmodgames.localization.LanguageModLoader.getValue("msg_round_semi_final")),
+                lines.cup());
+    }
+
+    @Test
+    void aWonFinalSaysTheCupIsWon() {
+        EngineTestWorld.Cup cup = world.cup(List.of(world.club(0), me));
+        ResultStrip.Lines lines = ResultStrip.of(world.game, me, playTie(cup, true), Futtoboru.randomOf(application));
+        assertEquals("Test Cup: your club has won the cup.", lines.cup());
+    }
+
+    @Test
+    void aLostFinalSaysRunnersUp() {
+        EngineTestWorld.Cup cup = world.cup(List.of(world.club(0), me));
+        ResultStrip.Lines lines = ResultStrip.of(world.game, me, playTie(cup, false), Futtoboru.randomOf(application));
+        assertEquals("Test Cup: your club are the runners-up.", lines.cup());
     }
 }

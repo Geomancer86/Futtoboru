@@ -9,6 +9,7 @@ import com.rndmodgames.futtoboru.data.Competition;
 import com.rndmodgames.futtoboru.data.CompetitionEdition;
 import com.rndmodgames.futtoboru.data.League;
 import com.rndmodgames.futtoboru.data.Match;
+import com.rndmodgames.futtoboru.engine.cup.CupRounds;
 import com.rndmodgames.futtoboru.engine.cup.TieState;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.season.Leagues;
@@ -141,6 +142,7 @@ public final class ResultStrip {
             return null;
         }
         String cupName = null;
+        CompetitionEdition edition = null;
         for (Competition cup : save.getAllCups()) {
             if (cup == null || cup.getEditions() == null) {
                 continue;
@@ -148,17 +150,34 @@ public final class ResultStrip {
             for (CompetitionEdition e : cup.getEditions()) {
                 if (e != null && match.getCompetitionEditionId().equals(e.getId())) {
                     cupName = cup.getName();
+                    edition = e;
                 }
             }
         }
         if (cupName == null) {
             return null;
         }
+        int inRound = 0;
+        int last = 0;
+        for (Match m : TieState.editionMatches(save, match.getCompetitionEditionId())) {
+            if (m.getRound() == null) {
+                continue;
+            }
+            last = Math.max(last, m.getRound());
+            if (m.getRound().equals(match.getRound())) {
+                inRound++;
+            }
+        }
+        boolean isFinal = match.getRound() >= last;
+        String round = CupRounds.name(edition, match.getRound(), isFinal ? 2 : 2 * Math.max(1, inRound));
         TieState tie = TieState.of(save, match, null, random);
         if (tie == null || !tie.decided() || tie.shared() || tie.winnerId() == null) {
-            return LanguageModLoader.format("result_strip_cup_open", cupName);
+            return LanguageModLoader.format("result_strip_cup_open", cupName, round);
         }
-        return LanguageModLoader.format(me.getId().equals(tie.winnerId()) ? "result_strip_cup_through"
-                : "result_strip_cup_out", cupName);
+        boolean won = me.getId().equals(tie.winnerId());
+        if (isFinal) {
+            return LanguageModLoader.format(won ? "result_strip_cup_won" : "result_strip_cup_runners", cupName);
+        }
+        return LanguageModLoader.format(won ? "result_strip_cup_through" : "result_strip_cup_out", cupName, round);
     }
 }
