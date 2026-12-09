@@ -21,6 +21,26 @@ public final class FamilyRules {
         return num("marry-age-min", country, year, 25);
     }
 
+    /**
+     * FAM-AGES (D83): the age this person first marries at, centred on the sourced mean age of first marriage for the
+     * country and date (men or women) with a seeded spread ({@code first-marriage-age-spread}, placeholder, D30). The draw
+     * depends only on {@code key}, so it is the same on every call.
+     *
+     * @return the age, or -1 when no sourced row covers the country and date (callers fall back to the placeholders)
+     */
+    public static int firstMarriageAge(String country, int year, boolean male, String key) {
+        String k = male ? "first-marriage-age-men" : "first-marriage-age-women";
+        if (!TABLE.has("family", k, country, year)) {
+            return -1;
+        }
+        double mean = TABLE.value("family", k, country, year, 0);
+        double spread = TABLE.value("family", "first-marriage-age-spread", country, year, 3);
+        com.rndmodgames.futtoboru.engine.random.RandomSource rng =
+                com.rndmodgames.futtoboru.engine.random.RandomSource.seeded(key.hashCode()).fork("family:firstmarriage");
+        double u = rng.nextDouble() + rng.nextDouble() - 1.0; // triangular, mean 0
+        return Math.max(16, (int) Math.round(mean + u * spread));
+    }
+
     public static int marryAgeMax(String country, int year) {
         return num("marry-age-max", country, year, 30);
     }

@@ -60,13 +60,14 @@ public final class FamilyEvents {
      * @return the age at which his next marriage letter is due, or -1 when none will come (married, said "not for me",
      *         a letter open, or past the last age letters are written)
      */
-    public static int nextLetterAge(Family family, int age, int thisYear, String country) {
+    public static int nextLetterAge(Family family, int age, int thisYear, String country,
+            int firstAge) {
         if (family != null && (family.isMarried() || FamilyLife.NEVER.equals(family.getMarriageAnswer())
                 || FamilyLife.PENDING.equals(family.getMarriageAnswer())
                 || FamilyLife.MARRY.equals(family.getMarriageAnswer()))) {
             return -1;
         }
-        int min = FamilyRules.marryAgeMin(country, thisYear);
+        int min = firstAge;
         int last = FamilyRules.marryOfferAgeLast(country, thisYear);
         int next = age < min ? min : age + (family != null && family.getLastOfferYear() != null
                 && family.getLastOfferYear() >= thisYear ? 1 : 0);
