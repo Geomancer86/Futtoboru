@@ -1,0 +1,11 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1976,1,club-atletico-temperley,9,6,2,1,15,6,14,Metropolitano 1976 Relegation Group,SRC:https://www.rsssf.org/tablesa/arg76.html
+1976,2,club-atletico-atlanta,9,3,5,1,14,13,11,Metropolitano 1976 Relegation Group,SRC:https://www.rsssf.org/tablesa/arg76.html
+1976,3,ferro-carril-oeste,9,3,4,2,13,11,10,Metropolitano 1976 Relegation Group,SRC:https://www.rsssf.org/tablesa/arg76.html
+1976,4,banfield-athletic-club,9,2,5,2,16,12,9,Metropolitano 1976 Relegation Group,SRC:https://www.rsssf.org/tablesa/arg76.html
+1976,5,velez-sarsfield,9,2,5,2,11,10,9,Metropolitano 1976 Relegation Group,SRC:https://www.rsssf.org/tablesa/arg76.html
+1976,6,chacarita-juniors,9,3,3,3,11,14,9,Metropolitano 1976 Relegation Group,SRC:https://www.rsssf.org/tablesa/arg76.html
+1976,7,argentinos-juniors,9,0,8,1,11,15,8,Metropolitano 1976 Relegation Group,SRC:https://www.rsssf.org/tablesa/arg76.html
+1976,8,all-boys,9,2,3,4,12,14,7,Metropolitano 1976 Relegation Group,SRC:https://www.rsssf.org/tablesa/arg76.html
+1976,9,racing-club-avellaneda,9,2,3,4,9,12,7,Metropolitano 1976 Relegation Group,SRC:https://www.rsssf.org/tablesa/arg76.html
+1976,10,club-atletico-san-telmo,9,2,2,5,12,17,6,Relegated; Metropolitano 1976 Relegation Group,SRC:https://www.rsssf.org/tablesa/arg76.html
