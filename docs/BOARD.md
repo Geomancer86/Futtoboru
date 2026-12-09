@@ -93,7 +93,8 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | RB3-ARG09CL | resolve the -ar-unresolved clubs of RB3-ARG09R, 09B, 12R, 12B, 16R, 20R, 20B (and 16B if landed) not resolved by earlier CL batches; decode the RSSSF town codes (OYO, UAQ, AFA, SSJ, SMa, MCo, Raf) to settle 91CL's stubs (same method as RB3-ARG91CL) | running | `b3/R-RB3-ARG09CL` |
 | RB3-ARG16BQ | audit RB3-ARG16B (2017-18 C table: CS Barracas missing, 7 GF/GA differences; other re-sum gaps) with corrections file; complete its movements from the playoff/promedios CSVs (Reducido, second promotion, relegations) | merged (research 886da82a6) | 0 parser misses, 31 printed faults, 19 awards/conventions; 7 table-row corrections; 71 movements (19 new, 8 Federal A fixes); RB3-ARG16B clear to fold with it |
 | RB3-ARG73SQ | Primera squads 1973 (Metropolitano + Nacional clubs): players per club with positions, births where printed (same shapes as RB3-ARG71SQ) | running | `b3/R-RB3-ARG73SQ` |
-| RB3-ARG77SQ | Primera squads 1977 (Metropolitano + Nacional clubs): players per club with positions, births where printed (same shapes as RB3-ARG73SQ / 71SQ) | running | `b3/R-RB3-ARG77SQ` |
+| RB3-ARG77SQ | Primera squads 1977 (Metropolitano + Nacional clubs): players per club with positions, births where printed (same shapes as RB3-ARG73SQ / 71SQ) | merged (research 685bfedf4) | 35 clubs, 1,070 men (765 new, 305 reused, 254 unsure pairs) from the 1977 Cronicas PDF; births pending (RB3-ARG77BIRTH) |
+| RB3-ARG77BIRTH | births for the placeholder-born men of RB3-ARG77SQ (and RB3-ARG73SQ once landed): Wikidata one SPARQL query per club, honouring 429 Retry-After (same method as RB3-ARGBIRTH2) | running | `b3/R-RB3-ARG77BIRTH` |
 
 ## Ready to take (2026-12-05 evening, WS PM; either machine, claim above first; D69: no freeze)
 **1965 era (D72/D73), in dependency order; WS pulls 4 at a time, B3 may claim any card whose deps are merged:**
