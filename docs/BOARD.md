@@ -162,7 +162,6 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 ## WS bug queue: England 1965 career review (ENG-REV, 2026-12-10; D31 bugs first; after the reset)
 | Card | What | Size |
 |---|---|---|
-| ENGREV-07 | 282 "a rival changes its trainer" letters in 91 days (TrainerHiring.java:99): player's league or a digest | S · claimed B3 `b3/ENGREV-07` |
 | ENGREV-08/09/10/11 | History opens on 1925-26; Rules list shows 1874-91 laws; Laws screen prints raw sources; Competitions lists 1898 test matches, "Unknown"/"UEFA T1" | M |
 | ENGREV-12 | 1888 committee/secretary words on 1965 screens (Home, Candidates, Personal Details, recruit tips, chairman/president, HYPE_STAFF, secretary's desk) | M · claimed B3 `b3/ENGREV-12` |
 | ENGREV-13/21 | Liverpool 1965 ground rented £100/yr, "Vast", stand £600 / floodlights £12,000, "Mr Duckworth" lease; £100 wage band and cup-tie aim are 1888 scale | M |
