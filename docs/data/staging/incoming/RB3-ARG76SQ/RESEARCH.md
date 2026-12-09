@@ -24,7 +24,7 @@ batch, so no man is tied to an existing id; no Wikidata used. A man printed at t
 ## Method
 Only identity inside one club's line-ups: printed variants of one man within a club (prefix-compatible first names, bare surname, accent variants) are one record (45 merges logged in
 `proposed/unsure_pairs_RB3-ARG76SQ.json` as `same-club-spelling-merge`). New ids are `first-names-surname-1865`; when that id is already taken by any staged or core man (or by another 1976 man) the id gets `-2`, `-3`... before `-1865`
-(an id is only a unique key here, not a claim of identity; `oscar-mas-1865` is a dropped id of a dedupe merge, so Oscar Mas is `oscar-mas-2-1865`).
+(an id is only a unique key here, not a claim of identity; `oscar-mas-1865` is a dropped id of a dedupe merge, so Oscar Mas is `oscar-mas-river-plate-buenos-aires-1976`).
 
 ## Gaps
 - **No births:** the PDF prints none; the 977 men sit on the 1865 placeholder (RB3-ARGBIRTH does births). Country = argentina (nationality not printed). Positions are not printed.
@@ -38,4 +38,4 @@ Only identity inside one club's line-ups: printed variants of one man within a c
 
 ## Validator (`validate_staging.py --incoming RB3-ARG76SQ`, ~18 min)
 2 errors, both expected fold-order artefacts, 0 on the batch own records: "unknown club" `atletico-ledesma-libertador-general-san-martin-ar-unresolved` and `sportivo-patria-formosa`
-(clubs staged by RB3-ARG73R/CL, not yet folded). No unknown-person errors (every man is a new record). 113085 warnings are the usual staging ones. (An earlier run found `oscar-mas-1865` dropped by a dedupe merge; renamed `oscar-mas-2-1865`.)
+(clubs staged by RB3-ARG73R/CL, not yet folded). No unknown-person errors (every man is a new record). 113085 warnings are the usual staging ones. (An earlier run found `oscar-mas-1865` dropped by a dedupe merge; renamed `oscar-mas-river-plate-buenos-aires-1976`.)

@@ -29,7 +29,7 @@ RB3-ARG74SQR branch, or by a dropped id of a dedupe merge, or by another 1975 ma
 ## Gaps
 - **No births:** the PDF prints none; the men sit on the 1865 placeholder. Country = argentina (nationality not printed). Positions are not printed.
 - One line-up pair is split by a page break (Cipolletti 1 - Ferro Carril Oeste 2, PDF page 149: the Ferro heading sits inside the Cipolletti line-up and the Cipolletti tail "STRAK y Carlos Alberto AVANZI ... DT: Juan Carlos Murua" sits 64 lines earlier); patched by script.
-- Bench men who never came on and coaches (DT) are not staged. Mixed-case printed names (no capital surname; 6 men) are split as "first names + last token". The mononym ZEZINHO (All Boys) is staged as `zezinho-1865` with no first name.
+- Bench men who never came on and coaches (DT) are not staged. Mixed-case printed names (no capital surname; 6 men) are split as "first names + last token". The mononym ZEZINHO (All Boys) is staged as `zezinho-all-boys-1975` with no first name.
 - Stats tables in the volume (player lists with page-break spacing) were not used.
 - Sibling lanes running at the same time (e.g. 77SQR) may pick the same free suffix; the fold reports differing records with equal ids, so check that at fold time.
 
