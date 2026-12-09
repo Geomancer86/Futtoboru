@@ -163,6 +163,43 @@ def test_qualification_graph_fields(pack):
     assert "`fill` is a `LEAGUE_PLACE` edge's" in out
 
 
+def test_per_section_league_place_edge(pack):
+    """ARG67-01b: `perSection` (places in each zone) validates on a LEAGUE_PLACE edge; elsewhere, or with `fill`,
+    it is refused."""
+    q = copy.deepcopy(QUALIFICATION)
+    q["edges"] = [{"source": "LEAGUE_PLACE", "pyramid": "england-fl", "level": 1, "places": [1, 2, 3],
+                   "perSection": True}]
+    write(pack, qualification=q)
+    assert errors(pack) == ""
+    q["edges"] = [{"source": "HOLDER", "perSection": True},
+                  {"source": "LEAGUE_PLACE", "pyramid": "england-fl", "level": 1, "places": [1], "fill": True,
+                   "perSection": True}]
+    write(pack, qualification=q)
+    assert errors(pack).count("`perSection` is a `LEAGUE_PLACE` edge's, without `fill`") == 2
+
+
+def test_fixed_and_playoff_edges(pack):
+    """ARG67-12: FIXED and PLAYOFF edges validate; a malformed one is refused."""
+    q = copy.deepcopy(QUALIFICATION)
+    q["edges"] = [{"source": "FIXED", "clubs": ["kilmarnock"]},
+                  {"source": "FIXED", "pyramid": "england-fl", "level": 1, "places": [1]},
+                  {"source": "PLAYOFF", "clubs": ["kilmarnock", "aston-villa"], "tieRule": "EXTRA_TIME",
+                   "venue": "neutral"},
+                  {"source": "PLAYOFF", "pyramid": "england-fl", "level": 2, "places": [3, 4], "tieRule": "GOALS_FOR"}]
+    write(pack, qualification=q)
+    assert errors(pack) == ""
+    q["edges"] = [{"source": "FIXED"}, {"source": "PLAYOFF", "clubs": ["kilmarnock"]},
+                  {"source": "PLAYOFF", "clubs": ["kilmarnock", "aston-villa"], "tieRule": "COIN"},
+                  {"source": "HOLDER", "tieRule": "REPLAY"}]
+    write(pack, qualification=q)
+    out = errors(pack)
+    assert "a `FIXED` edge names `clubs` or one table" in out
+    assert "a `PLAYOFF` edge needs `tieRule`" in out
+    assert "a `PLAYOFF` edge names at least two `clubs`" in out
+    assert "COIN" in out
+    assert "`tieRule` and `venue` are a `PLAYOFF` edge's" in out
+
+
 def test_continental_entry_edges(pack):
     """CONT-05: CHAMPION / RUNNER_UP / WINNER_OF / WITHDRAWAL edges validate, a continental id is a valid `to` and
     `excludeIfIn`; each malformed edge is refused."""
@@ -462,3 +499,17 @@ def test_shipped_foreign_manifest_keeps_argentina_a_digest():
     entries = json.loads((ROOT.parent / "foreign" / "leagues.json").read_text(encoding="utf-8"))
     arg = next(e for e in entries if e["id"] == "argentine-primera-division")
     assert [b["depth"] for b in arg["depth"]] == ["digest"]
+
+
+def test_group_winner_and_group_stage_words(pack):
+    """ARG67-05a: a STAGE edge reads `GW` (the group winners of a groups stage) and an INVITATION edge names its
+    group by `G<letter>`; other stage words stay refused."""
+    q = copy.deepcopy(QUALIFICATION)
+    q["edges"] = [{"source": "STAGE", "stage": "GW", "competition": "football-league", "count": 4},
+                  {"source": "INVITATION", "stage": "GA", "clubs": ["kilmarnock"]}]
+    write(pack, qualification=q)
+    assert errors(pack) == ""
+    q["edges"] = [{"source": "STAGE", "stage": "GWX", "competition": "football-league"},
+                  {"source": "INVITATION", "stage": "Ga", "clubs": ["kilmarnock"]}]
+    write(pack, qualification=q)
+    assert errors(pack).count("is not a stage") == 2

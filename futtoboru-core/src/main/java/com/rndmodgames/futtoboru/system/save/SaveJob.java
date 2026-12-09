@@ -22,6 +22,10 @@ import com.rndmodgames.futtoboru.system.ProgressSource;
  * read by the worker; the one part of a save that changes the game ({@link SaveCodec#prepare}) runs on the render
  * thread before the job starts. The progress (the step running and how many are done) is read by the overlay's bar.
  * Jobs run one at a time, in order.
+ *
+ * <p>FIX-SAVE-RACE (D31): the worker reads the live game, so every driver that changes it waits first: the engine's
+ * day ({@code startDay}), the committee holiday's press ({@code CommitteeHoliday.begin}; its window loop skips the
+ * frame), the top bar's Continue (polls), every press (the overlay); the autosave is the day's last step.
  */
 public final class SaveJob implements ProgressSource {
 
@@ -43,6 +47,8 @@ public final class SaveJob implements ProgressSource {
     /** jobs started and not finished */
     private static final AtomicInteger ACTIVE = new AtomicInteger();
     private static volatile SaveJob latest;
+    /** FIX-SAVE-RACE tests: hears each step on the worker as it begins (may block it); null in the game */
+    static volatile java.util.function.Consumer<String> stepHookForTests;
 
     private final List<String> stepKeys;
     private final String titleKey;
@@ -113,6 +119,10 @@ public final class SaveJob implements ProgressSource {
 
     /** The worker: the step {@code key} begins (the ones before it are done). */
     public void begin(String key) {
+        java.util.function.Consumer<String> hook = stepHookForTests;
+        if (hook != null) {
+            hook.accept(key);
+        }
         int at = stepKeys.indexOf(key);
         if (at >= 0) {
             begunKeys.add(key);

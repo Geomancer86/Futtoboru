@@ -62,7 +62,7 @@ public class ScriptsManager {
      * era profile's for a historical start (2-1-0 and goal average in 1888-89 and 1889-90 alike), the modern defaults
      * otherwise or for a league whose competition is not in the data (D80 DC-03a2: no League assumed).
      */
-    static com.rndmodgames.futtoboru.data.CompetitionRules rulesFor(java.time.LocalDateTime startDate, String scope) {
+    public static com.rndmodgames.futtoboru.data.CompetitionRules rulesFor(java.time.LocalDateTime startDate, String scope) {
         if (scope != null && startDate != null && !com.rndmodgames.futtoboru.engine.era.EraRules.onFor(startDate.toLocalDate(), scope,
                 com.rndmodgames.futtoboru.engine.era.TableRules.MODERN_POINTS)) {
             Log.info(Log.ENGINE_SCRIPTS, "Assigned HISTORICAL competition rules to league (" + scope + ", "
@@ -328,6 +328,9 @@ public class ScriptsManager {
         // (the Third Division sections 3); the top, the Second Division (Leagues.levelOf reads the pyramid) and a
         // league outside every pyramid (the Scottish League) store none, as before (ClubStature reads the stored one)
         league.setPyramidId(com.rndmodgames.futtoboru.engine.season.Leagues.pyramidOfDivision(league.getDataId()));
+        // ARG67-04: a regional division plays on its body's own season calendar when the data gives it one
+        league.setCalendarBody(com.rndmodgames.futtoboru.engine.season.RegionalLeagues.calendarBody(
+                DatabaseLoader.getInstance().getGameData(), league.getDataId()));
         Integer level = com.rndmodgames.futtoboru.engine.season.Leagues.pyramidLevel(league.getDataId());
         com.rndmodgames.futtoboru.system.data.GameData gameData = DatabaseLoader.getInstance().getGameData();
         if (level != null && gameData != null && gameData.competitionLevel(league.getDataId()) != null) {
@@ -353,11 +356,11 @@ public class ScriptsManager {
         // The season's edition: the one from the game data (season.json) if there is one (P2-9: a second,
         // script-made edition was never drawn or finished), else a new one
         String seasonName = startDate == null ? "Season 1" // PACK-AR93: a calendar-year country's "1893"
-                : league.getCountryDataId() != null ? com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar
-                        .forDate(startDate.toLocalDate(), league.getCountryDataId()).label()
+                : league.calendarKey() != null ? com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar
+                        .forDate(startDate.toLocalDate(), league.calendarKey()).label()
                 : com.rndmodgames.futtoboru.data.Season.label(startDate.getYear());
         com.rndmodgames.futtoboru.data.CompetitionEdition edition = findSeasonEdition(leagueCompetition,
-                (Long) script.getScriptValues().get(ScriptsLoader.LEAGUE_EDITION), startDate, league.getCountryDataId());
+                (Long) script.getScriptValues().get(ScriptsLoader.LEAGUE_EDITION), startDate, league.calendarKey());
         boolean fromData = edition != null;
         if (!fromData) {
             edition = new com.rndmodgames.futtoboru.data.CompetitionEdition();
@@ -367,7 +370,7 @@ public class ScriptsManager {
         edition.setStartDate(startDate);
         // P2-11: the season runs to the league's last match day of the era calendar (mid-April)
         edition.setEndDate(edition.getStartDate() != null
-                ? com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar.forDate(edition.getStartDate().toLocalDate(), league.getCountryDataId()).leagueEnd() : null);
+                ? com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar.forDate(edition.getStartDate().toLocalDate(), league.calendarKey()).leagueEnd() : null);
 
         setParticipants(edition, clubIds);
 
@@ -419,7 +422,7 @@ public class ScriptsManager {
             
             // P2-11: the fixtures follow the era calendar (Saturdays, September to mid-April); see SeasonCalendar
             java.time.LocalDateTime seasonEnd = com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar
-                    .forDate(seasonStart.toLocalDate(), league.getCountryDataId()).leagueEnd(); // PACK-AR93: own calendar
+                    .forDate(seasonStart.toLocalDate(), league.calendarKey()).leagueEnd(); // PACK-AR93, ARG67-04: own calendar
             Log.info(Log.ENGINE_SCRIPTS, "Season end date: " + seasonEnd);
             
             // Generate fixtures
@@ -531,7 +534,7 @@ public class ScriptsManager {
                     // P2-11: the dates the fixtures are played between (era calendar)
                     com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar calendar =
                             com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar.forDate(seasonStart.toLocalDate(),
-                                    league.getCountryDataId()); // C2-15: the league's calendar, never the career's
+                                    league.calendarKey()); // C2-15: the league's calendar, never the career's
                     if (seasonStart.toLocalDate().isBefore(calendar.leagueOpening())) {
                         seasonStart = calendar.leagueOpening().atTime(com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar.KICK_OFF);
                     }

@@ -36,6 +36,7 @@
       "handballIntentOnly": false,
       "benchOrders": 0,
       "cardsInLaws": false,
+      "timeWastingCaution": false,
       "abandonedStandsFromMinute": 0,
       "darkGateKeepMood": -6,
       "darkGateRefundMood": 1,

@@ -355,7 +355,15 @@
       "kimberley-mar-del-plata",
       "lujan-1965",
       "san-lorenzo-mar-del-plata-1965",
-      "villa-dalmine"
+      "villa-dalmine",
+      "bartolome-mitre-posadas",
+      "club-atletico-san-martin-san-juan",
+      "don-orione-barranqueras",
+      "gimnasia-y-esgrima-de-jujuy",
+      "guarani-antonio-franco-posadas",
+      "huracan-comodoro-rivadavia",
+      "independiente-trelew",
+      "juventud-antoniana-salta"
     ],
     "size": 18,
     "monthly": 1,
@@ -397,6 +405,6 @@
       "https://www.rsssf.org/tablesa/arg65.html",
       "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1965_(Argentina)"
     ],
-    "notes": "FIX-ARG65-POOLS: an Argentine pool region of the professional era (from 1931, placeholder): men born here take Argentine names of their birth decade (no community); born abroad in Italy, Spain, Uruguay or Paraguay at placeholder shares. Size, arrivals, kinds, club patterns and shares are placeholders (D30). ER66-06c: the Nacional interior clubs of 1967-72 that sit in the 1965 world in no league join their region (Belgrano and Talleres to Córdoba; Santiago del Estero, Chaco, San Juan, Mendoza, Tucumán, Mar del Plata and Ingeniero White here)."
+    "notes": "FIX-ARG65-POOLS: an Argentine pool region of the professional era (from 1931, placeholder): men born here take Argentine names of their birth decade (no community); born abroad in Italy, Spain, Uruguay or Paraguay at placeholder shares. Size, arrivals, kinds, club patterns and shares are placeholders (D30). ER66-06c: the Nacional interior clubs of 1967-72 that sit in the 1965 world in no league join their region (Belgrano and Talleres to Córdoba; Santiago del Estero, Chaco, San Juan, Mendoza, Tucumán, Mar del Plata and Ingeniero White here). Batch 46: the eight interior clubs added by ARG67-04/04b (Posadas, Barranqueras, Salta, Comodoro Rivadavia, Trelew, Jujuy, San Juan) join arg-interior."
   }
 ]

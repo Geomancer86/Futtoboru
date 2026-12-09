@@ -21,7 +21,8 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * </ul>
  * A league declares it as dated blocks, {@code "depth": [{"from": "1893", "depth": "digest"}, ...]}, on its
  * competition record ({@code competitions.json}) or its entry in {@code foreign/leagues.json}; the competition record
- * wins. With no block covering the season, a manifest league is a digest and any other league is full. Only a digest
+ * wins. With no block covering the season, a manifest league is a digest, a regional division (ARG67-04) quick and
+ * any other league full. Only a digest
  * season is shown by {@link ForeignLeagues}; a league the game holds itself is played, whatever its depth says.
  */
 public enum LeagueDepth {
@@ -117,7 +118,9 @@ public enum LeagueDepth {
             return d;
         }
         if (!ForeignLeagues.leagues().contains(league)) {
-            return FULL;
+            // ARG67-04 (Q-ARG67-2 A): a regional division with no block of its own plays its AI matches on the
+            // instant result (squads and fixtures, no event log)
+            return com.rndmodgames.futtoboru.engine.season.RegionalLeagues.isRegionalDivision(league) ? QUICK : FULL;
         }
         d = at(ForeignLeagues.entry(league).depth(), season);
         return d != null ? d : DIGEST;

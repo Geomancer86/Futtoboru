@@ -450,7 +450,10 @@ SPECS = {
                   # ARG-PLAY-3 (D71 Q4): the body allows no professionals (wages, fees, retain) before this day
                   "amateurUntil": ("datetime", False),
                   # SCOT-PLAY-1: the amateur rule holds only in a career whose start season plays the body's country
-                  "amateurStartOnly": ("bool", False)},
+                  "amateurStartOnly": ("bool", False),
+                  # ARG67-03 (ARGENTINA_1967 2.1): the kind of body (`regional` = a provincial league's) and the names
+                  # it bore by date (the Federacion Tucumana before the Liga Tucumana)
+                  "kind": ("enum:authority_kind", False), "nameHistory": ("list:country_name", False)},
     "club": {"id": ("str", True), "name": ("str", True), "fullName": ("str", False),
              "founded": ("int", False), "country": ("ref:country", True), "sources": ("strs", True),
              # CLUB-ARRIVALS: the founding day when sourced (a running career takes the club in that day)
@@ -571,7 +574,9 @@ SPECS = {
     # months from July on fall in the season's first year, January to June in the next.
     "calendar": {"league": ("obj:calendar_league", False), "cups": ("list:calendar_cup", False),
                  "notes": ("str", False), "country": ("ref:country", False), "inverted": ("bool", False),
-                 "seasonTurns": ("monthday", False), "rollover": ("monthday", False)},
+                 "seasonTurns": ("monthday", False), "rollover": ("monthday", False),
+                 # ARG67-04: a `countryCalendars` entry of a regional body (an authority id): its divisions' calendar
+                 "body": ("str", False)},
     "calendar_league": {"opens": ("obj:day_rule", True), "closes": ("obj:day_rule", True),
                         "midweek": ("enum:weekday", False), "noMatchOn": ("monthdays", False), "extraDays": ("monthdays", False), "breakFrom": ("monthday", False), "breakTo": ("monthday", False), "founding": ("monthday", False),
                         "sources": ("strs", True), "notes": ("str", False)},
@@ -1032,18 +1037,27 @@ QUALIFICATION_SOURCES = {"LEAGUE_PLACE", "CUP_WINNER", "CUP_RUNNER_UP_IF_DOUBLE"
                          # CONT-05 (CONTINENTAL_CUPS 3.1): the continental entry edges
                          "CHAMPION", "RUNNER_UP", "WINNER_OF", "WITHDRAWAL",
                          # CONT-06: the Mitropa Cup's national slots
-                         "REGIONAL"}
+                         "REGIONAL",
+                         # ARG67-12: a fixed place and a deciding match
+                         "FIXED", "PLAYOFF"}
+QUALIFICATION_TIE_RULES = {"EXTRA_TIME", "REPLAY", "PENALTIES", "GOALS_FOR"}
+QUALIFICATION_VENUES = {"home", "neutral"}
 QUALIFICATION_CONSTRAINTS = {"oneClubPerCity", "notAlreadyIn"}
 QUALIFICATION_FALLBACKS = {"NEXT_PLACE", "RUNNER_UP", "NONE"}
 LEAGUE_DEPTHS = {"full", "quick", "digest"}  # C2-16 (LeagueDepth)
 ROUND_TOKEN = r"(?:Q[1-9]\d*|[1-9]\d*|QF|SF|F|G)"  # C2-12: G = a groups stage
 ROUNDS_RE = re.compile(rf"^{ROUND_TOKEN}(?:-{ROUND_TOKEN})?$")  # one round or a range: 1-SF, Q1-Q4, F
-STAGE_RE = re.compile(r"^(?:L[1-9]\d*|QF|SF|F)$")  # C2-13: a STAGE edge: the last n clubs (L16), QF, SF, F
+STAGE_RE = re.compile(r"^(?:L[1-9]\d*|QF|SF|F|PT|GW|G[A-Z])$")  # C2-13: a STAGE edge: the last n clubs (L16), QF, SF, F, PT;
+# ARG67-05a: GW = the group winners of a groups stage, G<letter> = the group an INVITATION edge's clubs enter
+ENUMS.update({"authority_kind": {"international", "national", "league", "county", "regional", "federation"},
+              "qualification_season": {"current", "previous"}})
 ENUMS.update({"pyramid_move": PYRAMID_MOVES, "tie_rule": TIE_RULES, "table_order": TABLE_ORDERS,
               "table_tie": TABLE_TIES, "stage_kind": STAGE_KINDS, "draw_kind": DRAW_KINDS, "venue_kind": VENUE_KINDS,
               "pairing": PAIRINGS, "playoff_format": PLAYOFF_FORMATS, "assign_by": ASSIGN_BY, "exempt_who": EXEMPT_WHO,
               "qualification_source": QUALIFICATION_SOURCES, "qualification_constraint": QUALIFICATION_CONSTRAINTS,
-              "qualification_fallback": QUALIFICATION_FALLBACKS, "structure_who": {"holder"},
+              "qualification_fallback": QUALIFICATION_FALLBACKS,
+              "qualification_tie_rule": QUALIFICATION_TIE_RULES, "qualification_venue": QUALIFICATION_VENUES,
+              "structure_who": {"holder"},
               "formed_by": {"data", "vote", "replaces"}, "league_depth": LEAGUE_DEPTHS})
 _DATED = {"from": ("seasonkey", True), "until": ("seasonkey", False)}
 _GRADE = {"sources": ("strs", False), "confidence": ("enum:data_confidence", False), "notes": ("str", False)}
@@ -1055,6 +1069,8 @@ SPECS.update({
                 "movesByTable": ("bool", False),  # ER66-06c (D80): auto links move clubs by the table, no votes
                 # DC-06w2 (D80): the national cup its clubs play (the FA Cup for England's): the cup holder of a re-election
                 "nationalCup": ("ref:competition", False),
+                # ARG67-04b: a regional pyramid sits below this national level (default: its country's pyramid depth)
+                "belowLevel": ("int", False),
                 "sources": ("strs", True), "confidence": ("enum:data_confidence", True), "notes": ("str", False)},
     "pyramid_level": {**_DATED, "level": ("int", True), "divisions": ("refs:competition", True),
                       "formedBy": ("obj:division_formation", False), "notes": ("str", False)},
@@ -1137,7 +1153,14 @@ SPECS.update({
                            "date": ("date", False),
                            # CONT-06: a REGIONAL edge's country; an INVITATION edge's city list (the Fairs Cup)
                            "country": ("ref:country", False), "cities": ("list:qualification_city", False),
-                           "league": ("ref:competition", False)},
+                           "league": ("ref:competition", False),
+                           # ARG67-01b: a LEAGUE_PLACE edge's places taken in each section (zone) of the table
+                           "perSection": ("bool", False),
+                           # ARG67-03: which season of the league feeds the entry (a Regional reads the one just played)
+                           "season": ("enum:qualification_season", False),
+                           # ARG67-12: a PLAYOFF edge's tie rule and venue rule
+                           "tieRule": ("enum:qualification_tie_rule", False),
+                           "venue": ("enum:qualification_venue", False)},
     "qualification_city": {"id": ("str", True), "name": ("str", False), "clubs": ("refs?:club", True),
                            "notes": ("str", False)},
 })
@@ -1779,21 +1802,84 @@ def check_competitions_v2(rec: dict, spec_name: str, where: str, rep: Report):
                 rep.error(where, "a `REGIONAL` edge needs `country`")
             if rec.get("competition") is not None and rec.get("pyramid") is not None:
                 rep.error(where, "a `REGIONAL` edge names at most one of `competition` / `pyramid`")
+        elif src == "FIXED":  # ARG67-12: named clubs, or a league's clubs at its places
+            if not rec.get("clubs") and not _table_entrants(rec):
+                rep.error(where, "a `FIXED` edge names `clubs` or one table (`competition` / `pyramid` + `level`) with `places`")
+        elif src == "PLAYOFF":  # ARG67-12: two entrants and a rule for a level match
+            if rec.get("tieRule") is None:
+                rep.error(where, "a `PLAYOFF` edge needs `tieRule`")
+            if len(rec.get("clubs") or []) < 2 and not (_table_entrants(rec) and len(rec.get("places") or []) >= 2):
+                rep.error(where, "a `PLAYOFF` edge names at least two `clubs`, or a table's at least two `places`")
         elif src == "PYRAMID" and rec.get("pyramid") is None:
             rep.error(where, "a `PYRAMID` edge needs `pyramid`")
         elif src == "STAGE" and rec.get("stage") is None:
             rep.error(where, "a `STAGE` edge needs `stage`")
         stage, rnd = rec.get("stage"), rec.get("round")  # C2-13
         if isinstance(stage, str) and not STAGE_RE.match(stage):
-            rep.error(f"{where}.stage", f"`{stage}` is not a stage (L16 = the last sixteen, QF, SF, F)")
+            rep.error(f"{where}.stage", f"`{stage}` is not a stage (L16 = the last sixteen, QF, SF, F, GW = group winners, GA.. = a group)")
         if isinstance(rnd, str) and (not ROUNDS_RE.match(rnd) or "-" in rnd or rnd == "G"):
             rep.error(f"{where}.round", f"`{rnd}` is not a round (Q1.., 1.., QF, SF, F)")
         if rec.get("fill") and src != "LEAGUE_PLACE":
             rep.error(f"{where}.fill", "`fill` is a `LEAGUE_PLACE` edge's")
+        if rec.get("perSection") and (src != "LEAGUE_PLACE" or rec.get("fill")):
+            rep.error(f"{where}.perSection", "`perSection` is a `LEAGUE_PLACE` edge's, without `fill`")
+        if rec.get("season") is not None and src != "LEAGUE_PLACE":
+            rep.error(f"{where}.season", "`season` is a `LEAGUE_PLACE` edge's")
+        if (rec.get("tieRule") is not None or rec.get("venue") is not None) and src != "PLAYOFF":
+            rep.error(f"{where}.tieRule", "`tieRule` and `venue` are a `PLAYOFF` edge's")
 
 
-def check_pyramid_bodies(pyramids, authority_ids: set, rep: Report):
-    """C2-01: a pyramid's `body` (and a move's) is an authorities.json id (cross-file, so here and not in GameData)."""
+def _table_entrants(rec) -> bool:
+    """ARG67-12: an edge that reads one table at its places (a pyramid also names its level)."""
+    if not rec.get("places") or (rec.get("competition") is None) == (rec.get("pyramid") is None):
+        return False
+    return rec.get("pyramid") is None or rec.get("level") is not None
+
+
+def check_calendar_bodies(seasons: dict, authority_rows, rep: Report):
+    """ARG67-04: a `countryCalendars` entry's `body` names a regional body (authorities.json, `kind: regional`) of
+    the entry's country; its divisions play on that calendar (cross-file, so here and not in GameData)."""
+    rows = {r["id"]: r for r in authority_rows if isinstance(r, dict) and isinstance(r.get("id"), str)}
+    for sid, season in seasons.items():
+        for i, cal in enumerate((season or {}).get("countryCalendars") or []):
+            body = cal.get("body") if isinstance(cal, dict) else None
+            if body is None:
+                continue
+            where = f"seasons/{sid}/season.json.countryCalendars[{i}].body"
+            row = rows.get(body)
+            if row is None or row.get("kind") != "regional":
+                rep.error(where, f"`{body}` is not a regional body of authorities.json")
+            elif cal.get("country") is not None and cal.get("country") != row.get("country"):
+                rep.error(where, f"`{body}` is not a body of `{cal.get('country')}`")
+
+
+def check_pyramid_bodies(pyramids, authority_ids: set, rep: Report, authority_rows=()):
+    """C2-01: a pyramid's `body` (and a move's) is an authorities.json id (cross-file, so here and not in GameData).
+    ARG67-03: one pyramid per body, the body's country, and a regional body's levels inside its life."""
+    rows = {r["id"]: r for r in authority_rows if isinstance(r, dict) and isinstance(r.get("id"), str)}
+    owner = {}
+    for recs, where in pyramids:
+        for i, p in enumerate(recs):
+            body = p.get("body") if isinstance(p, dict) else None
+            row = rows.get(body)
+            if row is None:
+                continue
+            w = f"{where}[{i}]"
+            if body in owner and owner[body] != p.get("id"):
+                rep.error(f"{w}.body", f"`{body}` already has the pyramid `{owner[body]}` (one pyramid per body)")
+            owner.setdefault(body, p.get("id"))
+            if p.get("country") != row.get("country"):
+                rep.error(f"{w}.country", f"`{p.get('country')}` is not the country of `{body}` ({row.get('country')})")
+            if row.get("kind") == "regional":
+                born, died = str(row.get("founded") or "")[:4], str(row.get("dissolved") or "")[:4]
+                for j, lv in enumerate(p.get("levels") or []):
+                    a, b = season_start(lv.get("from")), season_start(lv.get("until"))
+                    if a is not None and born.isdigit() and a < int(born):
+                        rep.error(f"{w}.levels[{j}].from", f"{lv['from']} is before `{body}` was founded ({born})")
+                    if a is not None and died.isdigit() and a > int(died):
+                        rep.error(f"{w}.levels[{j}].from", f"{lv['from']} is after `{body}` was dissolved ({died})")
+                    if b is not None and died.isdigit() and b > int(died):
+                        rep.error(f"{w}.levels[{j}].until", f"{lv['until']} is after `{body}` was dissolved ({died})")
     for recs, where in pyramids:
         for i, p in enumerate(recs):
             if not isinstance(p, dict):
@@ -1844,6 +1930,29 @@ def check_country_dates(rec: dict, where: str, rep: Report):
         if isinstance(n.get("name"), str) and not n["name"].strip():
             rep.error(f"{w}.name", "empty")
     check_country_memberships(rec, where, rep)
+
+
+def check_authority_names(rec: dict, where: str, rep: Report):
+    """ARG67-03: a body's `nameHistory` runs oldest first, `until` not before `from`, inside the body's life
+    (`founded` .. `dissolved`; dates compare as text, a partial date against the same prefix). Same in Java GameData."""
+    start = str(rec.get("founded") or "")[:10]
+    end = str(rec.get("dissolved") or "")[:10]
+    last = None
+    for i, n in enumerate(rec.get("nameHistory") or []):
+        if not isinstance(n, dict) or not _dated(n.get("from")):
+            continue
+        f, u, w = n["from"], n.get("until"), f"{where}.nameHistory[{i}]"
+        if last is not None and f <= last:
+            rep.error(f"{w}.from", f"{f} is not after the name before ({last}): names run oldest first")
+        last = f
+        if _dated(u) and f > u:
+            rep.error(w, f"`from` {f} is after `until` {u}")
+        if start and f < start[:len(f)]:
+            rep.error(f"{w}.from", f"{f} is before the body was founded ({start})")
+        if end and f > end[:len(f)]:
+            rep.error(f"{w}.from", f"{f} is after the body was dissolved ({end})")
+        if isinstance(n.get("name"), str) and not n["name"].strip():
+            rep.error(f"{w}.name", "empty")
 
 
 def check_club_states(rec: dict, where: str, rep: Report):
@@ -1962,6 +2071,8 @@ def check_rules(rec: dict, spec_name: str, where: str, rep: Report):
             check_country_dates(rec, where, rep)
     elif spec_name == "club":
         check_club_states(rec, where, rep)
+    elif spec_name == "authority":
+        check_authority_names(rec, where, rep)
     elif spec_name in COMPETITIONS_V2_SPECS:
         check_competitions_v2(rec, spec_name, where, rep)
     elif spec_name in LADDER_SPECS:
@@ -5246,8 +5357,44 @@ def check_tactics_options(data, where: str, rep: Report, root: Path | None = Non
             for k in p:
                 if k not in ("id", "labelKey", "doesKey", "counterKey", "source", "fromSeason", "untilSeason",
                              "shape", "legacyStyle", "instruction", "note", "instant", "ecs", "eraFrom", "eraUntil",
-                             "gateKey", "needsEngine", "countryFrom"):
+                             "gateKey", "needsEngine", "countryFrom", "backFour"):
                     rep.error(pw, f"unknown field `{k}`")
+            # TAC66-07: a step's second meaning for a flat back four, with its own dated gate, instant and ecs blocks
+            bf = p.get("backFour")
+            if bf is not None:
+                bw = f"{pw}.backFour"
+                if not isinstance(bf, dict):
+                    rep.error(bw, "must be an object")
+                    bf = {}
+                for k in bf:
+                    if k not in ("note", "source", "eraFrom", "fromSeason", "instant", "ecs"):
+                        rep.error(bw, f"unknown field `{k}`")
+                source(bf.get("source"), bw)
+                bfr, bev = bf.get("fromSeason"), bf.get("eraFrom")
+                if not is_int(bfr) or not 1888 <= bfr <= 2100:
+                    rep.error(bw, "`fromSeason` must be a season start year within the data range (1888 on)")
+                elif bev is not None and (era_seasons is None or bev not in era_seasons):
+                    rep.error(bw, f"`eraFrom` `{bev}` is not an era event (core era/events.json)")
+                elif bev is not None and bfr != era_seasons[bev]:
+                    rep.error(bw, f"`fromSeason` {bfr} differs from era event `{bev}` (season {era_seasons[bev]})")
+                bi = bf.get("instant")
+                if not isinstance(bi, dict) or bi.get("conditions"):
+                    rep.error(bw, "needs an `instant` block without conditions")
+                else:
+                    factors(bi, f"{bw}.instant")
+                    bv = bi.get("variance", 0)
+                    if not is_num(bv) or not -0.1 <= bv <= 0.15:
+                        rep.error(f"{bw}.instant", "`variance` must be a number -0.1..0.15")
+                be = bf.get("ecs")
+                bk = be.get("knobs") if isinstance(be, dict) else None
+                if not isinstance(bk, dict) or not bk or any(k != "knobs" for k in be):
+                    rep.error(bw, "needs an `ecs` block with `knobs` only")
+                else:
+                    for k, v in bk.items():
+                        if k not in knobs or not is_num(v) or v == 0:
+                            rep.error(f"{bw}.ecs.knobs", f"`{k}`: a known knob with a non-zero delta")
+                if pid == s.get("default"):
+                    rep.error(bw, "a default step cannot have a back-four form (it must stay neutral)")
             ref = f"{sid}:{pid}"
             if ref in steps:
                 rep.error(pw, "duplicate step")
@@ -6259,7 +6406,8 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
     check_era(root, era_baselines, era_events, rep, refs, set(s.mod_packs))
     check_body_links(era_bodies, authority_ids, rep)
     check_continental_organisers(continental, era_bodies, rep)
-    check_pyramid_bodies(pyramid_files, authority_ids, rep)
+    check_pyramid_bodies(pyramid_files, authority_ids, rep, authority_rows)
+    check_calendar_bodies(seasons, authority_rows, rep)
     check_membership_bodies(country_files, authority_rows, rep)
     check_club_state_countries(s.clubs, country_files, rep)
     season_rules.check_season_packs(rep, seasons, manifests, squads_by_season, results, era_baselines, era_events,
@@ -6343,8 +6491,61 @@ def validate(root: Path = DEFAULT_ROOT, mods=()) -> Report:
     return rep
 
 
-FOREIGN_FIELDS = {"id", "country", "resource", "calendar", "firstYear", "detail", "textKey", "data", "notes", "depth", "pyramid"}
+FOREIGN_FIELDS = {"id", "country", "resource", "calendar", "firstYear", "detail", "textKey", "data", "notes", "depth", "pyramid", "split"}
 DEPTH_FIELDS = {"from", "until", "depth", "sources", "confidence", "notes"}
+
+
+SPLIT_STAGE_KINDS = {"zones", "semi-finals", "semi-final", "final", "round-robin", "mini-league", "playoff"}
+SPLIT_STAGE_FIELDS = {"kind", "zones", "qualify", "clubs", "position", "legs"}
+SPLIT_BLOCK_FIELDS = {"from", "until", "stages", "sources", "confidence", "notes"}
+
+
+def check_split_stages(split, w: str, rep: Report):
+    """ARG67-13: a split's tournaments carry dated `stages` blocks (year range + a list of stages, each of a known kind);
+    ranges of one tournament never overlap; a zones stage names its zones, a playoff its position."""
+    if not isinstance(split, dict):
+        return
+    for which in ("first", "second"):
+        t = split.get(which)
+        blocks = t.get("stages") if isinstance(t, dict) else None
+        if blocks is None:
+            continue
+        if not isinstance(blocks, list):
+            rep.error(f"{w}.split.{which}", "`stages` must be a list of dated blocks")
+            continue
+        seen = []
+        for j, b in enumerate(blocks):
+            bw = f"{w}.split.{which}.stages[{j}]"
+            if not isinstance(b, dict) or not isinstance(b.get("stages"), list) or not b["stages"]:
+                rep.error(bw, "needs `from`, `until` and a non-empty `stages` list")
+                continue
+            for k in sorted(set(b) - SPLIT_BLOCK_FIELDS):
+                rep.error(bw, f"unknown field `{k}`")
+            try:
+                lo, hi = int(b["from"]), int(b.get("until", b["from"]))
+            except (KeyError, TypeError, ValueError):
+                rep.error(bw, "`from`/`until` must be whole years")
+                continue
+            if hi < lo or any(not (hi < a or lo > z) for a, z in seen):
+                rep.error(bw, "year range is reversed or overlaps another block")
+            seen.append((lo, hi))
+            for st in b["stages"]:
+                if not isinstance(st, dict) or st.get("kind") not in SPLIT_STAGE_KINDS:
+                    rep.error(bw, f"a stage needs `kind` one of {sorted(SPLIT_STAGE_KINDS)}")
+                    continue
+                for k in sorted(set(st) - SPLIT_STAGE_FIELDS):
+                    rep.error(bw, f"unknown stage field `{k}`")
+                if st["kind"] == "zones" and not (is_int(st.get("zones")) and st["zones"] >= 1):
+                    rep.error(bw, "a zones stage needs `zones` >= 1")
+                if st["kind"] == "playoff" and st.get("position") not in (1, 2, 3):
+                    rep.error(bw, "a playoff stage needs `position` (the place it decides)")
+                if st["kind"] in ("round-robin", "mini-league") and not (is_int(st.get("clubs")) and st["clubs"] >= 2):
+                    rep.error(bw, f"a {st['kind']} stage needs `clubs` >= 2")
+                if st["kind"] == "mini-league" and not (is_int(st.get("position")) and st["position"] >= 1
+                                                         and is_int(st.get("qualify")) and st["qualify"] >= 1):
+                    rep.error(bw, "a mini-league stage needs `position` (its first table place) and `qualify`")
+                if st.get("legs") is not None and st["legs"] not in (1, 2):
+                    rep.error(bw, "`legs` is 1 or 2")
 
 
 def check_foreign_manifest(path: Path, s: "Scan", rep: Report):
@@ -6392,6 +6593,7 @@ def check_foreign_manifest(path: Path, s: "Scan", rep: Report):
                 rep.error(f"{w}.depth[{j}]", f"needs `from` (a season key) and `depth` one of {sorted(LEAGUE_DEPTHS)}")
             elif set(b) - DEPTH_FIELDS:
                 rep.error(f"{w}.depth[{j}]", f"unknown fields {sorted(set(b) - DEPTH_FIELDS)}")
+        check_split_stages(e.get("split"), w, rep)
         data = e.get("data")
         if data is not None and (not isinstance(data, list) or not data or not all(isinstance(d, str) for d in data)):
             rep.error(w, "`data` must be a non-empty list of file names")

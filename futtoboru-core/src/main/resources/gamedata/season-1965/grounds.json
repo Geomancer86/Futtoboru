@@ -107,6 +107,15 @@
     "notes": "Generated ground for barracas-central 1965 (ARG65-03, D30): capacity 13000 by strength band 3, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
   },
   {
+    "id": "bartolome-mitre-posadas-ground",
+    "name": "Bartolome Mitre ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1972_(Argentina)"
+    ],
+    "notes": "START-89: generated ground for bartolome-mitre-posadas 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
     "id": "boca-juniors-ground",
     "name": "Estadio de Boca Juniors",
     "capacity": 61500,
@@ -386,6 +395,15 @@
     "notes": "START-89: generated ground for club-atletico-san-martin-mendoza 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   },
   {
+    "id": "club-atletico-san-martin-san-juan-ground",
+    "name": "San Martín (SJ) ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Mart%C3%ADn_(San_Juan)"
+    ],
+    "notes": "START-89: generated ground for club-atletico-san-martin-san-juan 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
     "id": "club-atletico-san-martin-tucuman-ground",
     "name": "San Martín de Tucumán ground",
     "capacity": 3000,
@@ -611,6 +629,15 @@
     "notes": "Generated ground for deportivo-riestra 1965 (ARG65-03, D30): capacity 16000 by strength band 3, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
   },
   {
+    "id": "don-orione-barranqueras-ground",
+    "name": "Don Orione ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)"
+    ],
+    "notes": "START-89: generated ground for don-orione-barranqueras 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
     "id": "estudiantes-buenos-aires-ground",
     "name": "Estudiantes (Buenos Aires) ground",
     "capacity": 48500,
@@ -740,6 +767,15 @@
     "notes": "Generated ground for general-san-martin-avellaneda-1965 1965 (ARG65-03, D30): capacity 6000 by strength band 4, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
   },
   {
+    "id": "gimnasia-y-esgrima-de-jujuy-ground",
+    "name": "Gimnasia de Jujuy ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gimnasia_y_Esgrima_de_Jujuy"
+    ],
+    "notes": "START-89: generated ground for gimnasia-y-esgrima-de-jujuy 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
     "id": "gimnasia-y-esgrima-de-mendoza-ground",
     "name": "Gimnasia y Esgrima de Mendoza ground",
     "capacity": 3000,
@@ -774,6 +810,33 @@
     ]
   },
   {
+    "id": "guarani-antonio-franco-posadas-ground",
+    "name": "Guarani Antonio Franco ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)"
+    ],
+    "notes": "START-89: generated ground for guarani-antonio-franco-posadas 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "huracan-comodoro-rivadavia-ground",
+    "name": "Huracan (Comodoro Rivadavia) ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)"
+    ],
+    "notes": "START-89: generated ground for huracan-comodoro-rivadavia 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "independiente-trelew-ground",
+    "name": "Independiente (Trelew) ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1972_(Argentina)"
+    ],
+    "notes": "START-89: generated ground for independiente-trelew 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
     "id": "ituzaingo-1965-ground",
     "name": "Ituzaingó ground",
     "capacity": 6000,
@@ -790,6 +853,15 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated ground for jj-urquiza-1965 1965 (ARG65-03, D30): capacity 15000 by strength band 3, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "juventud-antoniana-salta-ground",
+    "name": "Juventud Antoniana ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)"
+    ],
+    "notes": "START-89: generated ground for juventud-antoniana-salta 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   },
   {
     "id": "juventud-de-bernal-1965-ground",

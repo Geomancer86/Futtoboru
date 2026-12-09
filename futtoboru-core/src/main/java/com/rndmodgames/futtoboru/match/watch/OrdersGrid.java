@@ -50,6 +50,15 @@ final class OrdersGrid extends VisTable {
      */
     OrdersGrid(int goalDiff, double minute, boolean intervalOnly, boolean atBreak, String ink, String inkSoft,
             Consumer<OrderMenu.Choice> give, int season, String country, boolean anachronism) {
+        this(goalDiff, minute, intervalOnly, atBreak, ink, inkSoft, give, season, country, anachronism, false);
+    }
+
+    /**
+     * TAC66-14: as above; on the modern book ({@code modern}) the seven classic instructions are left out (the
+     * dock's team instructions order its steps, {@link StepOrdersPanel}).
+     */
+    OrdersGrid(int goalDiff, double minute, boolean intervalOnly, boolean atBreak, String ink, String inkSoft,
+            Consumer<OrderMenu.Choice> give, int season, String country, boolean anachronism, boolean modern) {
         super(true);
         this.intervalOnly = intervalOnly && !atBreak; // at the break a new shape waits only for the kick-off
         VisLabel title = new WrapLabel(LanguageModLoader.getValue("watch_orders_half"));
@@ -59,6 +68,9 @@ final class OrdersGrid extends VisTable {
         MatchCommand.Kind last = null;
         int col = 0;
         for (OrderMenu.Choice c : OrderMenu.open(intervalOnly, atBreak, season, country, anachronism)) {
+            if (modern && c.kind() == MatchCommand.Kind.INSTRUCTION) {
+                continue; // TAC66-14: the modern book orders steps
+            }
             if (last != null && c.kind() != last && col > 0) {
                 row(); // each kind starts its own row
                 col = 0;

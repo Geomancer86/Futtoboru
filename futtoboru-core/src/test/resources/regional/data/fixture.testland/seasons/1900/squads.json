@@ -1,0 +1,1826 @@
+[
+ {
+  "club": "testland-ashby",
+  "players": [
+   "ashby-man01-1870",
+   "ashby-man02-1870",
+   "ashby-man03-1870",
+   "ashby-man04-1870",
+   "ashby-man05-1870",
+   "ashby-man06-1870",
+   "ashby-man07-1870",
+   "ashby-man08-1870",
+   "ashby-man09-1870",
+   "ashby-man10-1870",
+   "ashby-man11-1870",
+   "ashby-man12-1870",
+   "ashby-man13-1870",
+   "ashby-man14-1870"
+  ],
+  "notes": "",
+  "ground": "testland-ashby-ground",
+  "balance": 300,
+  "positions": {
+   "ashby-man01-1870": {
+    "position": "goalkeeper",
+    "source": "placeholder"
+   },
+   "ashby-man02-1870": {
+    "position": "full-back",
+    "source": "placeholder"
+   },
+   "ashby-man03-1870": {
+    "position": "full-back",
+    "source": "placeholder"
+   },
+   "ashby-man04-1870": {
+    "position": "half-back",
+    "source": "placeholder"
+   },
+   "ashby-man05-1870": {
+    "position": "half-back",
+    "source": "placeholder"
+   },
+   "ashby-man06-1870": {
+    "position": "half-back",
+    "source": "placeholder"
+   },
+   "ashby-man07-1870": {
+    "position": "right-wing",
+    "source": "placeholder"
+   },
+   "ashby-man08-1870": {
+    "position": "inside-right",
+    "source": "placeholder"
+   },
+   "ashby-man09-1870": {
+    "position": "centre-forward",
+    "source": "placeholder"
+   },
+   "ashby-man10-1870": {
+    "position": "inside-left",
+    "source": "placeholder"
+   },
+   "ashby-man11-1870": {
+    "position": "left-wing",
+    "source": "placeholder"
+   },
+   "ashby-man12-1870": {
+    "position": "goalkeeper",
+    "source": "placeholder"
+   },
+   "ashby-man13-1870": {
+    "position": "full-back",
+    "source": "placeholder"
+   },
+   "ashby-man14-1870": {
+    "position": "half-back",
+    "source": "placeholder"
+   }
+  },
+  "ratings": {
+   "ashby-man01-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "ashby-man02-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "ashby-man03-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "ashby-man04-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "ashby-man05-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "ashby-man06-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "ashby-man07-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "ashby-man08-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "ashby-man09-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "ashby-man10-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "ashby-man11-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "ashby-man12-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "ashby-man13-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "ashby-man14-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   }
+  }
+ },
+ {
+  "club": "testland-barlow",
+  "players": [
+   "barlow-man01-1870",
+   "barlow-man02-1870",
+   "barlow-man03-1870",
+   "barlow-man04-1870",
+   "barlow-man05-1870",
+   "barlow-man06-1870",
+   "barlow-man07-1870",
+   "barlow-man08-1870",
+   "barlow-man09-1870",
+   "barlow-man10-1870",
+   "barlow-man11-1870",
+   "barlow-man12-1870",
+   "barlow-man13-1870",
+   "barlow-man14-1870"
+  ],
+  "notes": "",
+  "ground": "testland-barlow-ground",
+  "balance": 300,
+  "positions": {
+   "barlow-man01-1870": {
+    "position": "goalkeeper",
+    "source": "placeholder"
+   },
+   "barlow-man02-1870": {
+    "position": "full-back",
+    "source": "placeholder"
+   },
+   "barlow-man03-1870": {
+    "position": "full-back",
+    "source": "placeholder"
+   },
+   "barlow-man04-1870": {
+    "position": "half-back",
+    "source": "placeholder"
+   },
+   "barlow-man05-1870": {
+    "position": "half-back",
+    "source": "placeholder"
+   },
+   "barlow-man06-1870": {
+    "position": "half-back",
+    "source": "placeholder"
+   },
+   "barlow-man07-1870": {
+    "position": "right-wing",
+    "source": "placeholder"
+   },
+   "barlow-man08-1870": {
+    "position": "inside-right",
+    "source": "placeholder"
+   },
+   "barlow-man09-1870": {
+    "position": "centre-forward",
+    "source": "placeholder"
+   },
+   "barlow-man10-1870": {
+    "position": "inside-left",
+    "source": "placeholder"
+   },
+   "barlow-man11-1870": {
+    "position": "left-wing",
+    "source": "placeholder"
+   },
+   "barlow-man12-1870": {
+    "position": "goalkeeper",
+    "source": "placeholder"
+   },
+   "barlow-man13-1870": {
+    "position": "full-back",
+    "source": "placeholder"
+   },
+   "barlow-man14-1870": {
+    "position": "half-back",
+    "source": "placeholder"
+   }
+  },
+  "ratings": {
+   "barlow-man01-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "barlow-man02-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "barlow-man03-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "barlow-man04-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "barlow-man05-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "barlow-man06-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "barlow-man07-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "barlow-man08-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "barlow-man09-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "barlow-man10-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "barlow-man11-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "barlow-man12-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "barlow-man13-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "barlow-man14-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   }
+  }
+ },
+ {
+  "club": "testland-crook",
+  "players": [
+   "crook-man01-1870",
+   "crook-man02-1870",
+   "crook-man03-1870",
+   "crook-man04-1870",
+   "crook-man05-1870",
+   "crook-man06-1870",
+   "crook-man07-1870",
+   "crook-man08-1870",
+   "crook-man09-1870",
+   "crook-man10-1870",
+   "crook-man11-1870",
+   "crook-man12-1870",
+   "crook-man13-1870",
+   "crook-man14-1870"
+  ],
+  "notes": "",
+  "ground": "testland-crook-ground",
+  "balance": 300,
+  "positions": {
+   "crook-man01-1870": {
+    "position": "goalkeeper",
+    "source": "placeholder"
+   },
+   "crook-man02-1870": {
+    "position": "full-back",
+    "source": "placeholder"
+   },
+   "crook-man03-1870": {
+    "position": "full-back",
+    "source": "placeholder"
+   },
+   "crook-man04-1870": {
+    "position": "half-back",
+    "source": "placeholder"
+   },
+   "crook-man05-1870": {
+    "position": "half-back",
+    "source": "placeholder"
+   },
+   "crook-man06-1870": {
+    "position": "half-back",
+    "source": "placeholder"
+   },
+   "crook-man07-1870": {
+    "position": "right-wing",
+    "source": "placeholder"
+   },
+   "crook-man08-1870": {
+    "position": "inside-right",
+    "source": "placeholder"
+   },
+   "crook-man09-1870": {
+    "position": "centre-forward",
+    "source": "placeholder"
+   },
+   "crook-man10-1870": {
+    "position": "inside-left",
+    "source": "placeholder"
+   },
+   "crook-man11-1870": {
+    "position": "left-wing",
+    "source": "placeholder"
+   },
+   "crook-man12-1870": {
+    "position": "goalkeeper",
+    "source": "placeholder"
+   },
+   "crook-man13-1870": {
+    "position": "full-back",
+    "source": "placeholder"
+   },
+   "crook-man14-1870": {
+    "position": "half-back",
+    "source": "placeholder"
+   }
+  },
+  "ratings": {
+   "crook-man01-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "crook-man02-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "crook-man03-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "crook-man04-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "crook-man05-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "crook-man06-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "crook-man07-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "crook-man08-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "crook-man09-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "crook-man10-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "crook-man11-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "crook-man12-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "crook-man13-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "crook-man14-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   }
+  }
+ },
+ {
+  "club": "testland-dixon",
+  "players": [
+   "dixon-man01-1870",
+   "dixon-man02-1870",
+   "dixon-man03-1870",
+   "dixon-man04-1870",
+   "dixon-man05-1870",
+   "dixon-man06-1870",
+   "dixon-man07-1870",
+   "dixon-man08-1870",
+   "dixon-man09-1870",
+   "dixon-man10-1870",
+   "dixon-man11-1870",
+   "dixon-man12-1870",
+   "dixon-man13-1870",
+   "dixon-man14-1870"
+  ],
+  "notes": "",
+  "ground": "testland-dixon-ground",
+  "balance": 300,
+  "positions": {
+   "dixon-man01-1870": {
+    "position": "goalkeeper",
+    "source": "placeholder"
+   },
+   "dixon-man02-1870": {
+    "position": "full-back",
+    "source": "placeholder"
+   },
+   "dixon-man03-1870": {
+    "position": "full-back",
+    "source": "placeholder"
+   },
+   "dixon-man04-1870": {
+    "position": "half-back",
+    "source": "placeholder"
+   },
+   "dixon-man05-1870": {
+    "position": "half-back",
+    "source": "placeholder"
+   },
+   "dixon-man06-1870": {
+    "position": "half-back",
+    "source": "placeholder"
+   },
+   "dixon-man07-1870": {
+    "position": "right-wing",
+    "source": "placeholder"
+   },
+   "dixon-man08-1870": {
+    "position": "inside-right",
+    "source": "placeholder"
+   },
+   "dixon-man09-1870": {
+    "position": "centre-forward",
+    "source": "placeholder"
+   },
+   "dixon-man10-1870": {
+    "position": "inside-left",
+    "source": "placeholder"
+   },
+   "dixon-man11-1870": {
+    "position": "left-wing",
+    "source": "placeholder"
+   },
+   "dixon-man12-1870": {
+    "position": "goalkeeper",
+    "source": "placeholder"
+   },
+   "dixon-man13-1870": {
+    "position": "full-back",
+    "source": "placeholder"
+   },
+   "dixon-man14-1870": {
+    "position": "half-back",
+    "source": "placeholder"
+   }
+  },
+  "ratings": {
+   "dixon-man01-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "dixon-man02-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "dixon-man03-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "dixon-man04-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "dixon-man05-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "dixon-man06-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "dixon-man07-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "dixon-man08-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "dixon-man09-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "dixon-man10-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "dixon-man11-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "dixon-man12-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "dixon-man13-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "dixon-man14-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   }
+  }
+ },
+ {
+  "club": "testland-eccles",
+  "players": [
+   "eccles-man01-1870",
+   "eccles-man02-1870",
+   "eccles-man03-1870",
+   "eccles-man04-1870",
+   "eccles-man05-1870",
+   "eccles-man06-1870",
+   "eccles-man07-1870",
+   "eccles-man08-1870",
+   "eccles-man09-1870",
+   "eccles-man10-1870",
+   "eccles-man11-1870",
+   "eccles-man12-1870",
+   "eccles-man13-1870",
+   "eccles-man14-1870"
+  ],
+  "notes": "",
+  "ground": "testland-eccles-ground",
+  "balance": 300,
+  "positions": {
+   "eccles-man01-1870": {
+    "position": "goalkeeper",
+    "source": "placeholder"
+   },
+   "eccles-man02-1870": {
+    "position": "full-back",
+    "source": "placeholder"
+   },
+   "eccles-man03-1870": {
+    "position": "full-back",
+    "source": "placeholder"
+   },
+   "eccles-man04-1870": {
+    "position": "half-back",
+    "source": "placeholder"
+   },
+   "eccles-man05-1870": {
+    "position": "half-back",
+    "source": "placeholder"
+   },
+   "eccles-man06-1870": {
+    "position": "half-back",
+    "source": "placeholder"
+   },
+   "eccles-man07-1870": {
+    "position": "right-wing",
+    "source": "placeholder"
+   },
+   "eccles-man08-1870": {
+    "position": "inside-right",
+    "source": "placeholder"
+   },
+   "eccles-man09-1870": {
+    "position": "centre-forward",
+    "source": "placeholder"
+   },
+   "eccles-man10-1870": {
+    "position": "inside-left",
+    "source": "placeholder"
+   },
+   "eccles-man11-1870": {
+    "position": "left-wing",
+    "source": "placeholder"
+   },
+   "eccles-man12-1870": {
+    "position": "goalkeeper",
+    "source": "placeholder"
+   },
+   "eccles-man13-1870": {
+    "position": "full-back",
+    "source": "placeholder"
+   },
+   "eccles-man14-1870": {
+    "position": "half-back",
+    "source": "placeholder"
+   }
+  },
+  "ratings": {
+   "eccles-man01-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "eccles-man02-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "eccles-man03-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "eccles-man04-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "eccles-man05-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "eccles-man06-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "eccles-man07-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "eccles-man08-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "eccles-man09-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "eccles-man10-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "eccles-man11-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "eccles-man12-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "eccles-man13-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "eccles-man14-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   }
+  }
+ },
+ {
+  "club": "testland-fenton",
+  "players": [
+   "fenton-man01-1870",
+   "fenton-man02-1870",
+   "fenton-man03-1870",
+   "fenton-man04-1870",
+   "fenton-man05-1870",
+   "fenton-man06-1870",
+   "fenton-man07-1870",
+   "fenton-man08-1870",
+   "fenton-man09-1870",
+   "fenton-man10-1870",
+   "fenton-man11-1870",
+   "fenton-man12-1870",
+   "fenton-man13-1870",
+   "fenton-man14-1870"
+  ],
+  "notes": "",
+  "ground": "testland-fenton-ground",
+  "balance": 300,
+  "positions": {
+   "fenton-man01-1870": {
+    "position": "goalkeeper",
+    "source": "placeholder"
+   },
+   "fenton-man02-1870": {
+    "position": "full-back",
+    "source": "placeholder"
+   },
+   "fenton-man03-1870": {
+    "position": "full-back",
+    "source": "placeholder"
+   },
+   "fenton-man04-1870": {
+    "position": "half-back",
+    "source": "placeholder"
+   },
+   "fenton-man05-1870": {
+    "position": "half-back",
+    "source": "placeholder"
+   },
+   "fenton-man06-1870": {
+    "position": "half-back",
+    "source": "placeholder"
+   },
+   "fenton-man07-1870": {
+    "position": "right-wing",
+    "source": "placeholder"
+   },
+   "fenton-man08-1870": {
+    "position": "inside-right",
+    "source": "placeholder"
+   },
+   "fenton-man09-1870": {
+    "position": "centre-forward",
+    "source": "placeholder"
+   },
+   "fenton-man10-1870": {
+    "position": "inside-left",
+    "source": "placeholder"
+   },
+   "fenton-man11-1870": {
+    "position": "left-wing",
+    "source": "placeholder"
+   },
+   "fenton-man12-1870": {
+    "position": "goalkeeper",
+    "source": "placeholder"
+   },
+   "fenton-man13-1870": {
+    "position": "full-back",
+    "source": "placeholder"
+   },
+   "fenton-man14-1870": {
+    "position": "half-back",
+    "source": "placeholder"
+   }
+  },
+  "ratings": {
+   "fenton-man01-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "fenton-man02-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "fenton-man03-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "fenton-man04-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "fenton-man05-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "fenton-man06-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "fenton-man07-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "fenton-man08-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "fenton-man09-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "fenton-man10-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "fenton-man11-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "fenton-man12-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "fenton-man13-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "fenton-man14-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   }
+  }
+ },
+ {
+  "club": "testland-gill",
+  "players": [
+   "gill-man01-1870",
+   "gill-man02-1870",
+   "gill-man03-1870",
+   "gill-man04-1870",
+   "gill-man05-1870",
+   "gill-man06-1870",
+   "gill-man07-1870",
+   "gill-man08-1870",
+   "gill-man09-1870",
+   "gill-man10-1870",
+   "gill-man11-1870",
+   "gill-man12-1870",
+   "gill-man13-1870",
+   "gill-man14-1870"
+  ],
+  "notes": "",
+  "ground": "testland-gill-ground",
+  "balance": 300,
+  "positions": {
+   "gill-man01-1870": {
+    "position": "goalkeeper",
+    "source": "placeholder"
+   },
+   "gill-man02-1870": {
+    "position": "full-back",
+    "source": "placeholder"
+   },
+   "gill-man03-1870": {
+    "position": "full-back",
+    "source": "placeholder"
+   },
+   "gill-man04-1870": {
+    "position": "half-back",
+    "source": "placeholder"
+   },
+   "gill-man05-1870": {
+    "position": "half-back",
+    "source": "placeholder"
+   },
+   "gill-man06-1870": {
+    "position": "half-back",
+    "source": "placeholder"
+   },
+   "gill-man07-1870": {
+    "position": "right-wing",
+    "source": "placeholder"
+   },
+   "gill-man08-1870": {
+    "position": "inside-right",
+    "source": "placeholder"
+   },
+   "gill-man09-1870": {
+    "position": "centre-forward",
+    "source": "placeholder"
+   },
+   "gill-man10-1870": {
+    "position": "inside-left",
+    "source": "placeholder"
+   },
+   "gill-man11-1870": {
+    "position": "left-wing",
+    "source": "placeholder"
+   },
+   "gill-man12-1870": {
+    "position": "goalkeeper",
+    "source": "placeholder"
+   },
+   "gill-man13-1870": {
+    "position": "full-back",
+    "source": "placeholder"
+   },
+   "gill-man14-1870": {
+    "position": "half-back",
+    "source": "placeholder"
+   }
+  },
+  "ratings": {
+   "gill-man01-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "gill-man02-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "gill-man03-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "gill-man04-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "gill-man05-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "gill-man06-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "gill-man07-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "gill-man08-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "gill-man09-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "gill-man10-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "gill-man11-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "gill-man12-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "gill-man13-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "gill-man14-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   }
+  }
+ },
+ {
+  "club": "testland-hulme",
+  "players": [
+   "hulme-man01-1870",
+   "hulme-man02-1870",
+   "hulme-man03-1870",
+   "hulme-man04-1870",
+   "hulme-man05-1870",
+   "hulme-man06-1870",
+   "hulme-man07-1870",
+   "hulme-man08-1870",
+   "hulme-man09-1870",
+   "hulme-man10-1870",
+   "hulme-man11-1870",
+   "hulme-man12-1870",
+   "hulme-man13-1870",
+   "hulme-man14-1870"
+  ],
+  "notes": "",
+  "ground": "testland-hulme-ground",
+  "balance": 300,
+  "positions": {
+   "hulme-man01-1870": {
+    "position": "goalkeeper",
+    "source": "placeholder"
+   },
+   "hulme-man02-1870": {
+    "position": "full-back",
+    "source": "placeholder"
+   },
+   "hulme-man03-1870": {
+    "position": "full-back",
+    "source": "placeholder"
+   },
+   "hulme-man04-1870": {
+    "position": "half-back",
+    "source": "placeholder"
+   },
+   "hulme-man05-1870": {
+    "position": "half-back",
+    "source": "placeholder"
+   },
+   "hulme-man06-1870": {
+    "position": "half-back",
+    "source": "placeholder"
+   },
+   "hulme-man07-1870": {
+    "position": "right-wing",
+    "source": "placeholder"
+   },
+   "hulme-man08-1870": {
+    "position": "inside-right",
+    "source": "placeholder"
+   },
+   "hulme-man09-1870": {
+    "position": "centre-forward",
+    "source": "placeholder"
+   },
+   "hulme-man10-1870": {
+    "position": "inside-left",
+    "source": "placeholder"
+   },
+   "hulme-man11-1870": {
+    "position": "left-wing",
+    "source": "placeholder"
+   },
+   "hulme-man12-1870": {
+    "position": "goalkeeper",
+    "source": "placeholder"
+   },
+   "hulme-man13-1870": {
+    "position": "full-back",
+    "source": "placeholder"
+   },
+   "hulme-man14-1870": {
+    "position": "half-back",
+    "source": "placeholder"
+   }
+  },
+  "ratings": {
+   "hulme-man01-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "hulme-man02-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "hulme-man03-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "hulme-man04-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "hulme-man05-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "hulme-man06-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "hulme-man07-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "hulme-man08-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "hulme-man09-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "hulme-man10-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "hulme-man11-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "hulme-man12-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "hulme-man13-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "hulme-man14-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   }
+  }
+ },
+ {
+  "club": "testland-ivy",
+  "players": [
+   "ivy-man01-1870",
+   "ivy-man02-1870",
+   "ivy-man03-1870",
+   "ivy-man04-1870",
+   "ivy-man05-1870",
+   "ivy-man06-1870",
+   "ivy-man07-1870",
+   "ivy-man08-1870",
+   "ivy-man09-1870",
+   "ivy-man10-1870",
+   "ivy-man11-1870",
+   "ivy-man12-1870",
+   "ivy-man13-1870",
+   "ivy-man14-1870"
+  ],
+  "notes": "",
+  "ground": "testland-ivy-ground",
+  "balance": 150,
+  "positions": {
+   "ivy-man01-1870": {
+    "position": "goalkeeper",
+    "source": "placeholder"
+   },
+   "ivy-man02-1870": {
+    "position": "full-back",
+    "source": "placeholder"
+   },
+   "ivy-man03-1870": {
+    "position": "full-back",
+    "source": "placeholder"
+   },
+   "ivy-man04-1870": {
+    "position": "half-back",
+    "source": "placeholder"
+   },
+   "ivy-man05-1870": {
+    "position": "half-back",
+    "source": "placeholder"
+   },
+   "ivy-man06-1870": {
+    "position": "half-back",
+    "source": "placeholder"
+   },
+   "ivy-man07-1870": {
+    "position": "right-wing",
+    "source": "placeholder"
+   },
+   "ivy-man08-1870": {
+    "position": "inside-right",
+    "source": "placeholder"
+   },
+   "ivy-man09-1870": {
+    "position": "centre-forward",
+    "source": "placeholder"
+   },
+   "ivy-man10-1870": {
+    "position": "inside-left",
+    "source": "placeholder"
+   },
+   "ivy-man11-1870": {
+    "position": "left-wing",
+    "source": "placeholder"
+   },
+   "ivy-man12-1870": {
+    "position": "goalkeeper",
+    "source": "placeholder"
+   },
+   "ivy-man13-1870": {
+    "position": "full-back",
+    "source": "placeholder"
+   },
+   "ivy-man14-1870": {
+    "position": "half-back",
+    "source": "placeholder"
+   }
+  },
+  "ratings": {
+   "ivy-man01-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "ivy-man02-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "ivy-man03-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "ivy-man04-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "ivy-man05-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "ivy-man06-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "ivy-man07-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "ivy-man08-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "ivy-man09-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "ivy-man10-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "ivy-man11-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "ivy-man12-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "ivy-man13-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "ivy-man14-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   }
+  }
+ },
+ {
+  "club": "testland-jarrow",
+  "players": [
+   "jarrow-man01-1870",
+   "jarrow-man02-1870",
+   "jarrow-man03-1870",
+   "jarrow-man04-1870",
+   "jarrow-man05-1870",
+   "jarrow-man06-1870",
+   "jarrow-man07-1870",
+   "jarrow-man08-1870",
+   "jarrow-man09-1870",
+   "jarrow-man10-1870",
+   "jarrow-man11-1870",
+   "jarrow-man12-1870",
+   "jarrow-man13-1870",
+   "jarrow-man14-1870"
+  ],
+  "notes": "",
+  "ground": "testland-jarrow-ground",
+  "balance": 150,
+  "positions": {
+   "jarrow-man01-1870": {
+    "position": "goalkeeper",
+    "source": "placeholder"
+   },
+   "jarrow-man02-1870": {
+    "position": "full-back",
+    "source": "placeholder"
+   },
+   "jarrow-man03-1870": {
+    "position": "full-back",
+    "source": "placeholder"
+   },
+   "jarrow-man04-1870": {
+    "position": "half-back",
+    "source": "placeholder"
+   },
+   "jarrow-man05-1870": {
+    "position": "half-back",
+    "source": "placeholder"
+   },
+   "jarrow-man06-1870": {
+    "position": "half-back",
+    "source": "placeholder"
+   },
+   "jarrow-man07-1870": {
+    "position": "right-wing",
+    "source": "placeholder"
+   },
+   "jarrow-man08-1870": {
+    "position": "inside-right",
+    "source": "placeholder"
+   },
+   "jarrow-man09-1870": {
+    "position": "centre-forward",
+    "source": "placeholder"
+   },
+   "jarrow-man10-1870": {
+    "position": "inside-left",
+    "source": "placeholder"
+   },
+   "jarrow-man11-1870": {
+    "position": "left-wing",
+    "source": "placeholder"
+   },
+   "jarrow-man12-1870": {
+    "position": "goalkeeper",
+    "source": "placeholder"
+   },
+   "jarrow-man13-1870": {
+    "position": "full-back",
+    "source": "placeholder"
+   },
+   "jarrow-man14-1870": {
+    "position": "half-back",
+    "source": "placeholder"
+   }
+  },
+  "ratings": {
+   "jarrow-man01-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "jarrow-man02-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "jarrow-man03-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "jarrow-man04-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "jarrow-man05-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "jarrow-man06-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "jarrow-man07-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "jarrow-man08-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "jarrow-man09-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "jarrow-man10-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "jarrow-man11-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "jarrow-man12-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "jarrow-man13-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "jarrow-man14-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   }
+  }
+ },
+ {
+  "club": "testland-kirk",
+  "players": [
+   "kirk-man01-1870",
+   "kirk-man02-1870",
+   "kirk-man03-1870",
+   "kirk-man04-1870",
+   "kirk-man05-1870",
+   "kirk-man06-1870",
+   "kirk-man07-1870",
+   "kirk-man08-1870",
+   "kirk-man09-1870",
+   "kirk-man10-1870",
+   "kirk-man11-1870",
+   "kirk-man12-1870",
+   "kirk-man13-1870",
+   "kirk-man14-1870"
+  ],
+  "notes": "",
+  "ground": "testland-kirk-ground",
+  "balance": 150,
+  "positions": {
+   "kirk-man01-1870": {
+    "position": "goalkeeper",
+    "source": "placeholder"
+   },
+   "kirk-man02-1870": {
+    "position": "full-back",
+    "source": "placeholder"
+   },
+   "kirk-man03-1870": {
+    "position": "full-back",
+    "source": "placeholder"
+   },
+   "kirk-man04-1870": {
+    "position": "half-back",
+    "source": "placeholder"
+   },
+   "kirk-man05-1870": {
+    "position": "half-back",
+    "source": "placeholder"
+   },
+   "kirk-man06-1870": {
+    "position": "half-back",
+    "source": "placeholder"
+   },
+   "kirk-man07-1870": {
+    "position": "right-wing",
+    "source": "placeholder"
+   },
+   "kirk-man08-1870": {
+    "position": "inside-right",
+    "source": "placeholder"
+   },
+   "kirk-man09-1870": {
+    "position": "centre-forward",
+    "source": "placeholder"
+   },
+   "kirk-man10-1870": {
+    "position": "inside-left",
+    "source": "placeholder"
+   },
+   "kirk-man11-1870": {
+    "position": "left-wing",
+    "source": "placeholder"
+   },
+   "kirk-man12-1870": {
+    "position": "goalkeeper",
+    "source": "placeholder"
+   },
+   "kirk-man13-1870": {
+    "position": "full-back",
+    "source": "placeholder"
+   },
+   "kirk-man14-1870": {
+    "position": "half-back",
+    "source": "placeholder"
+   }
+  },
+  "ratings": {
+   "kirk-man01-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "kirk-man02-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "kirk-man03-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "kirk-man04-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "kirk-man05-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "kirk-man06-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "kirk-man07-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "kirk-man08-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "kirk-man09-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "kirk-man10-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "kirk-man11-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "kirk-man12-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "kirk-man13-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "kirk-man14-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   }
+  }
+ },
+ {
+  "club": "testland-lowe",
+  "players": [
+   "lowe-man01-1870",
+   "lowe-man02-1870",
+   "lowe-man03-1870",
+   "lowe-man04-1870",
+   "lowe-man05-1870",
+   "lowe-man06-1870",
+   "lowe-man07-1870",
+   "lowe-man08-1870",
+   "lowe-man09-1870",
+   "lowe-man10-1870",
+   "lowe-man11-1870",
+   "lowe-man12-1870",
+   "lowe-man13-1870",
+   "lowe-man14-1870"
+  ],
+  "notes": "",
+  "ground": "testland-lowe-ground",
+  "balance": 150,
+  "positions": {
+   "lowe-man01-1870": {
+    "position": "goalkeeper",
+    "source": "placeholder"
+   },
+   "lowe-man02-1870": {
+    "position": "full-back",
+    "source": "placeholder"
+   },
+   "lowe-man03-1870": {
+    "position": "full-back",
+    "source": "placeholder"
+   },
+   "lowe-man04-1870": {
+    "position": "half-back",
+    "source": "placeholder"
+   },
+   "lowe-man05-1870": {
+    "position": "half-back",
+    "source": "placeholder"
+   },
+   "lowe-man06-1870": {
+    "position": "half-back",
+    "source": "placeholder"
+   },
+   "lowe-man07-1870": {
+    "position": "right-wing",
+    "source": "placeholder"
+   },
+   "lowe-man08-1870": {
+    "position": "inside-right",
+    "source": "placeholder"
+   },
+   "lowe-man09-1870": {
+    "position": "centre-forward",
+    "source": "placeholder"
+   },
+   "lowe-man10-1870": {
+    "position": "inside-left",
+    "source": "placeholder"
+   },
+   "lowe-man11-1870": {
+    "position": "left-wing",
+    "source": "placeholder"
+   },
+   "lowe-man12-1870": {
+    "position": "goalkeeper",
+    "source": "placeholder"
+   },
+   "lowe-man13-1870": {
+    "position": "full-back",
+    "source": "placeholder"
+   },
+   "lowe-man14-1870": {
+    "position": "half-back",
+    "source": "placeholder"
+   }
+  },
+  "ratings": {
+   "lowe-man01-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "lowe-man02-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "lowe-man03-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "lowe-man04-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "lowe-man05-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "lowe-man06-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "lowe-man07-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "lowe-man08-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "lowe-man09-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "lowe-man10-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "lowe-man11-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "lowe-man12-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "lowe-man13-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   },
+   "lowe-man14-1870": {
+    "tier": 2,
+    "roles": [],
+    "source": "placeholder"
+   }
+  }
+ }
+]

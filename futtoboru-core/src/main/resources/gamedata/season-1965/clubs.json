@@ -19,9 +19,13 @@
     "country": "argentina",
     "origin": "other",
     "sources": [
-      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_All_Boys"
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_All_Boys",
+      "https://en.wikipedia.org/wiki/Football_rivalries_in_Argentina"
     ],
-    "notes": "R-325: es Wikipedia: founded 15 March 1913 in Floresta (Buenos Aires) as All Boys Athletic Club by Vicente Cincotta, Jerónimo Siffredi and others (11 people); the founding group had chosen 'Todos Muchachos'. White and black; Albo, Blanquinegro. Ground Estadio Islas Malvinas, Mercedes 1951, barrio Monte Castro, capacity 21,500, opened 28 September 1963. Segunda División title 1972; Tercera titles 1946, 1950, 1992-93, 2007-08; 19 Primera seasons (1923-26, 1932-34, 1973-80, 2010/11-2013/14), best place 4th (1924). Rivalry sections are headings only. First 100,000 of 236,467 characters read. In the 2011-25 Argentine tables 7 seasons."
+    "notes": "R-325: es Wikipedia: founded 15 March 1913 in Floresta (Buenos Aires) as All Boys Athletic Club by Vicente Cincotta, Jerónimo Siffredi and others (11 people); the founding group had chosen 'Todos Muchachos'. White and black; Albo, Blanquinegro. Ground Estadio Islas Malvinas, Mercedes 1951, barrio Monte Castro, capacity 21,500, opened 28 September 1963. Segunda División title 1972; Tercera titles 1946, 1950, 1992-93, 2007-08; 19 Primera seasons (1923-26, 1932-34, 1973-80, 2010/11-2013/14), best place 4th (1924). Rivalry sections are headings only. First 100,000 of 236,467 characters read. In the 2011-25 Argentine tables 7 seasons. | ARG-RIVALS-DATA: rival Nueva Chicago (Clasico All Boys-Nueva Chicago / Superclasico del Ascenso), confidence medium, single source (en Football rivalries in Argentina).",
+    "rivals": [
+      "nueva-chicago"
+    ]
   },
   {
     "id": "argentino-de-quilmes",
@@ -97,9 +101,13 @@
       "https://www.rsssf.org/tablesa/arg1897.html",
       "https://www.rsssf.org/tablesa/arg1898.html",
       "https://en.wikipedia.org/wiki/1899_Argentine_Primera_Divisi%C3%B3n",
-      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Banfield"
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Banfield",
+      "https://en.wikipedia.org/wiki/Football_rivalries_in_Argentina"
     ],
-    "notes": "Colours brown and old gold in 1900 (railway origin), white and green after the 1904 reorganisation; first pitch a grazing field two blocks north of the station, beside the tracks on the east side (es Banfield article)."
+    "notes": "Colours brown and old gold in 1900 (railway origin), white and green after the 1904 reorganisation; first pitch a grazing field two blocks north of the station, beside the tracks on the east side (es Banfield article). | ARG-RIVALS-DATA: rival Lanús (Clasico del Sur (Southern derby)), confidence LOW, single source (en Football rivalries in Argentina).",
+    "rivals": [
+      "club-atletico-lanus"
+    ]
   },
   {
     "id": "barracas-central",
@@ -124,6 +132,17 @@
     ]
   },
   {
+    "id": "bartolome-mitre-posadas",
+    "name": "Bartolome Mitre",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1972_(Argentina)",
+      "https://es.wikipedia.org/wiki/Torneo_Regional_(Argentina)"
+    ],
+    "notes": "ARG67-NAC-DATA: interior club of the Campeonato Nacional 1972 (es Wikipedia, printed 'Bartolome Mitre', city Posadas; RP-ARG65REG2, two pages agree). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65)."
+  },
+  {
     "id": "boca-juniors",
     "name": "Boca Juniors",
     "fullName": "Club Atletico Boca Juniors",
@@ -134,9 +153,13 @@
       "https://en.wikipedia.org/wiki/Boca_Juniors",
       "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Boca_Juniors",
       "https://es.wikipedia.org/wiki/Estadio_Alberto_J._Armando",
-      "https://en.wikipedia.org/wiki/La_Bombonera"
+      "https://en.wikipedia.org/wiki/La_Bombonera",
+      "https://en.wikipedia.org/wiki/Football_rivalries_in_Argentina"
     ],
-    "notes": "Founded 3 Apr 1905 in La Boca by sons of Italian (mostly Genoese) immigrants meeting at Esteban Baglietto's house (founders include Alfredo Scarpatti, Santiago Sana, Juan and Teodoro Farenga, Arturo Penney, Marcelino Vergara, Luis Cerezo, Adolfo Taggio, Donato Abbatangelo); Patrick McCarthy, an Irishman, first coach. First ground at the Dársena Sur 1905-07 (left because it did not meet league requirements), then three grounds in the Isla Demarchi area 1908-12. Colours: the yellow and blue of the Swedish flag (a legend, disputed). Liga Central champion 1906; promoted to the Primera in 1913 when the AFA went from 6 to 15 clubs; no ground of its own that year; moved to Wilde (Avellaneda) in 1914-15 and returned to La Boca in 1915. Lost the 1910 promotion final to Racing. | R-51 grounds: ground ids boca-darsena-sur-ground (1905, first match 21 Apr 1905), boca-observatorio-ground (1912, avenida España 2000), boca-wilde-ground (after the eviction, 1912-16), boca-ministro-brin-senguel (own stadium from 1916 to 1924). The es page puts the return to La Boca in 1916 where this note says 1915."
+    "notes": "Founded 3 Apr 1905 in La Boca by sons of Italian (mostly Genoese) immigrants meeting at Esteban Baglietto's house (founders include Alfredo Scarpatti, Santiago Sana, Juan and Teodoro Farenga, Arturo Penney, Marcelino Vergara, Luis Cerezo, Adolfo Taggio, Donato Abbatangelo); Patrick McCarthy, an Irishman, first coach. First ground at the Dársena Sur 1905-07 (left because it did not meet league requirements), then three grounds in the Isla Demarchi area 1908-12. Colours: the yellow and blue of the Swedish flag (a legend, disputed). Liga Central champion 1906; promoted to the Primera in 1913 when the AFA went from 6 to 15 clubs; no ground of its own that year; moved to Wilde (Avellaneda) in 1914-15 and returned to La Boca in 1915. Lost the 1910 promotion final to Racing. | R-51 grounds: ground ids boca-darsena-sur-ground (1905, first match 21 Apr 1905), boca-observatorio-ground (1912, avenida España 2000), boca-wilde-ground (after the eviction, 1912-16), boca-ministro-brin-senguel (own stadium from 1916 to 1924). The es page puts the return to La Boca in 1916 where this note says 1915. | ARG-RIVALS-DATA: rival River Plate (Superderby (Superclasico)), confidence medium, single source (en Football rivalries in Argentina).",
+    "rivals": [
+      "river-plate-buenos-aires"
+    ]
   },
   {
     "id": "brown-de-adrogue-1965",
@@ -194,9 +217,13 @@
     "country": "argentina",
     "origin": "other",
     "sources": [
-      "https://es.wikipedia.org/wiki/Club_Atlético_Chacarita_Juniors"
+      "https://es.wikipedia.org/wiki/Club_Atlético_Chacarita_Juniors",
+      "https://en.wikipedia.org/wiki/Football_rivalries_in_Argentina"
     ],
-    "notes": "Founded 1 May 1906 by friends of the San Bernardo parish in the premises of the 17th section of the Socialist Party (Dorrego and Giribone, now Córdoba), Buenos Aires. One of the eighteen clubs of the 1931 Liga Argentina de Football; its first professional match was a draw away at Boca Juniors on 31 May 1931; 1931 final position 7th (42 points). Ground not staged: the page's stadium dates from 2011 (earlier ground in San Martín 1945-2005); the 1930s ground was not read."
+    "notes": "Founded 1 May 1906 by friends of the San Bernardo parish in the premises of the 17th section of the Socialist Party (Dorrego and Giribone, now Córdoba), Buenos Aires. One of the eighteen clubs of the 1931 Liga Argentina de Football; its first professional match was a draw away at Boca Juniors on 31 May 1931; 1931 final position 7th (42 points). Ground not staged: the page's stadium dates from 2011 (earlier ground in San Martín 1945-2005); the 1930s ground was not read. | ARG-RIVALS-DATA: rival Atlanta (Clasico de Villa Crespo), confidence medium, single source (en Football rivalries in Argentina).",
+    "rivals": [
+      "club-atletico-atlanta"
+    ]
   },
   {
     "id": "chaco-for-ever",
@@ -291,9 +318,13 @@
     "origin": "other",
     "sources": [
       "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Atlanta",
-      "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Atlanta"
+      "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Atlanta",
+      "https://en.wikipedia.org/wiki/Football_rivalries_in_Argentina"
     ],
-    "notes": "Founded 12 Oct 1904 in Villa Crespo, Buenos Aires (nickname Los Bohemios); played Independiente's first match, a 2-2 on 19 Aug 1904 in Flores (en Wikipedia, Independiente page; that predates the founding date and is unreconciled). Joined the AFA's third division in 1906, the Segunda in 1907, promoted to the Primera in 1912 (es Wikipedia). Atlanta was one of the clubs of the 1912 FAF table. Colours and ground not given in the cited text."
+    "notes": "Founded 12 Oct 1904 in Villa Crespo, Buenos Aires (nickname Los Bohemios); played Independiente's first match, a 2-2 on 19 Aug 1904 in Flores (en Wikipedia, Independiente page; that predates the founding date and is unreconciled). Joined the AFA's third division in 1906, the Segunda in 1907, promoted to the Primera in 1912 (es Wikipedia). Atlanta was one of the clubs of the 1912 FAF table. Colours and ground not given in the cited text. | ARG-RIVALS-DATA: rival Chacarita Juniors (Clasico de Villa Crespo), confidence medium, single source (en Football rivalries in Argentina).",
+    "rivals": [
+      "chacarita-juniors"
+    ]
   },
   {
     "id": "club-atletico-belgrano",
@@ -306,9 +337,13 @@
       "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Belgrano",
       "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)",
       "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)",
-      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1972_(Argentina)"
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1972_(Argentina)",
+      "https://en.wikipedia.org/wiki/Football_rivalries_in_Argentina"
     ],
-    "notes": "R-325: es Wikipedia (Córdoba; not the Belgrano of Buenos Aires staged as belgrano-football-club / belgrano-athletic-club): officially founded 19 March 1905 in a vacant lot of the Pueblo de La Toma (today barrio Alberdi) by a group of children (the five Lascano brothers Esteban, Balbino, Nicolás, José and Ricardo, Telmo Baigorria, Ernesto Barabraham, Nicolás Flores, Ramón Quiroga, Arturo Orgaz and others) and one adult woman, Rosario Soria de Lascano. Sky blue with white details; La B, El Pirata, El Celeste. Ground Julio César Villagra (Gigante de Alberdi), Arturo Orgaz 510, Córdoba, capacity 38,500, opened 17 March 1929. First Liga Cordobesa champion 1933; Torneo Regional 1985-86; promotions to Primera 1991, 1998, 2006, 2011; Copa Sudamericana 2013 and 2015; Apertura champion May 2026 (3-2 v River Plate in the final as printed). The page is inconsistent on the Apertura 2011 finish (third or fourth). Rival Talleres (Clásico cordobés). First 100,000 of 367,069 characters read. 6 seasons in the 2011-25 Argentine tables. ER66-06c: an interior club of the Campeonato Nacional 1968, 1971, 1972 (es Wikipedia)."
+    "notes": "R-325: es Wikipedia (Córdoba; not the Belgrano of Buenos Aires staged as belgrano-football-club / belgrano-athletic-club): officially founded 19 March 1905 in a vacant lot of the Pueblo de La Toma (today barrio Alberdi) by a group of children (the five Lascano brothers Esteban, Balbino, Nicolás, José and Ricardo, Telmo Baigorria, Ernesto Barabraham, Nicolás Flores, Ramón Quiroga, Arturo Orgaz and others) and one adult woman, Rosario Soria de Lascano. Sky blue with white details; La B, El Pirata, El Celeste. Ground Julio César Villagra (Gigante de Alberdi), Arturo Orgaz 510, Córdoba, capacity 38,500, opened 17 March 1929. First Liga Cordobesa champion 1933; Torneo Regional 1985-86; promotions to Primera 1991, 1998, 2006, 2011; Copa Sudamericana 2013 and 2015; Apertura champion May 2026 (3-2 v River Plate in the final as printed). The page is inconsistent on the Apertura 2011 finish (third or fourth). Rival Talleres (Clásico cordobés). First 100,000 of 367,069 characters read. 6 seasons in the 2011-25 Argentine tables. ER66-06c: an interior club of the Campeonato Nacional 1968, 1971, 1972 (es Wikipedia). | ARG-RIVALS-DATA: rival Talleres (Córdoba) (Clasico cordobes (Cordoba derby)), confidence medium, single source (en Football rivalries in Argentina).",
+    "rivals": [
+      "talleres-cordoba"
+    ]
   },
   {
     "id": "club-atletico-central-cordoba-santiago-del-estero",
@@ -404,9 +439,13 @@
     "origin": "other",
     "sources": [
       "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Hurac%C3%A1n",
-      "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Hurac%C3%A1n"
+      "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Hurac%C3%A1n",
+      "https://en.wikipedia.org/wiki/Football_rivalries_in_Argentina"
     ],
-    "notes": "Founded 25 May 1903 in Pompeya (es Wikipedia), reorganised on 1 Nov 1908, the date en Wikipedia gives as founding; nickname El Globo, from a balloon flown by Jorge Newbery in 1909; white shirts with red details; based in Parque Patricios. First Primera titles 1921 and 1922. 1911-14 league standing not read."
+    "notes": "Founded 25 May 1903 in Pompeya (es Wikipedia), reorganised on 1 Nov 1908, the date en Wikipedia gives as founding; nickname El Globo, from a balloon flown by Jorge Newbery in 1909; white shirts with red details; based in Parque Patricios. First Primera titles 1921 and 1922. 1911-14 league standing not read. | ARG-RIVALS-DATA: rival San Lorenzo (Porteno derby (Clasico porteno)), confidence medium, single source (en Football rivalries in Argentina).",
+    "rivals": [
+      "san-lorenzo-de-almagro"
+    ]
   },
   {
     "id": "club-atletico-independiente",
@@ -418,9 +457,10 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Independiente",
       "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Independiente",
-      "https://es.wikipedia.org/wiki/Estadio_Libertadores_de_Am%C3%A9rica"
+      "https://es.wikipedia.org/wiki/Estadio_Libertadores_de_Am%C3%A9rica",
+      "https://en.wikipedia.org/wiki/Football_rivalries_in_Argentina"
     ],
-    "notes": "Formed 4 Aug 1904 by employees of the shop 'A la Ciudad de Londres' in Monserrat (Rosendo Degiorgi named it and was first president); official founding 1 Jan 1905; first match 19 Aug 1904, 2-2 v Atlanta in Flores; first v Boca 27 Aug 1905 (4-1). Improvised fields in Flores and La Paternal, a rented field in Recoleta (1904-06); rented field in East Crucecita 1906-11 (Avellaneda, near Dock Sud from 1907); wooden Estadio Crucecita on Avenida Mitre opened 1911. Shirts white with a blue 'IFBC' badge until the red shirt debuted 10 May 1908. AFA 1907; relegated to the Third Division 1908; Bullrich Cup 1909; 1911 promoted from the Intermedia (runner-up); Primera debut 14 Jul 1912; name Spanishised to Club Atletico Independiente in 1914. Played in the FAF in 1912-14 (finished level on points at the top of the 1912 FAF table). | R-51 grounds: ground ids independiente-crucecita-rented-field (1906-11, calle Manuel Ocantos) and independiente-estadio-crucecita (wooden, 1911-28, Mitre y Lacarra, 4,000 built).",
+    "notes": "Formed 4 Aug 1904 by employees of the shop 'A la Ciudad de Londres' in Monserrat (Rosendo Degiorgi named it and was first president); official founding 1 Jan 1905; first match 19 Aug 1904, 2-2 v Atlanta in Flores; first v Boca 27 Aug 1905 (4-1). Improvised fields in Flores and La Paternal, a rented field in Recoleta (1904-06); rented field in East Crucecita 1906-11 (Avellaneda, near Dock Sud from 1907); wooden Estadio Crucecita on Avenida Mitre opened 1911. Shirts white with a blue 'IFBC' badge until the red shirt debuted 10 May 1908. AFA 1907; relegated to the Third Division 1908; Bullrich Cup 1909; 1911 promoted from the Intermedia (runner-up); Primera debut 14 Jul 1912; name Spanishised to Club Atletico Independiente in 1914. Played in the FAF in 1912-14 (finished level on points at the top of the 1912 FAF table). | R-51 grounds: ground ids independiente-crucecita-rented-field (1906-11, calle Manuel Ocantos) and independiente-estadio-crucecita (wooden, 1911-28, Mitre y Lacarra, 4,000 built). | ARG-RIVALS-DATA: rival Racing Club (Avellaneda derby (clasico de Avellaneda)), confidence medium, single source (en Football rivalries in Argentina).",
     "nameHistory": [
       {
         "name": "Independiente Foot-Ball Club",
@@ -430,6 +470,9 @@
           "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Independiente"
         ]
       }
+    ],
+    "rivals": [
+      "racing-club-avellaneda"
     ]
   },
   {
@@ -440,9 +483,13 @@
     "country": "argentina",
     "origin": "merger",
     "sources": [
-      "https://es.wikipedia.org/wiki/Club_Atlético_Lanús"
+      "https://es.wikipedia.org/wiki/Club_Atlético_Lanús",
+      "https://en.wikipedia.org/wiki/Football_rivalries_in_Argentina"
     ],
-    "notes": "R-129: Founded 3 January 1915 in Lanús, Buenos Aires province; the page says it most likely arose from a merger of Lanús United (1905) and El Progreso, at whose headquarters the founding meeting took place. First president Miguel Usaray, vice-president Francisco Galarza; Carlos Pointis and Juan Messeguer designed the crest. Wooden-plank stadium inaugurated 24 February 1929 on land ceded by the Ferrocarril del Sud (name not printed in the part read). Colours granate and white. 1937 Primera 13th (31 points), 1938 14th, 1939 12th (91 goals scored), 1940 15th; Luis Arrieta (debut 1939) later the all-time top scorer with 120 goals."
+    "notes": "R-129: Founded 3 January 1915 in Lanús, Buenos Aires province; the page says it most likely arose from a merger of Lanús United (1905) and El Progreso, at whose headquarters the founding meeting took place. First president Miguel Usaray, vice-president Francisco Galarza; Carlos Pointis and Juan Messeguer designed the crest. Wooden-plank stadium inaugurated 24 February 1929 on land ceded by the Ferrocarril del Sud (name not printed in the part read). Colours granate and white. 1937 Primera 13th (31 points), 1938 14th, 1939 12th (91 goals scored), 1940 15th; Luis Arrieta (debut 1939) later the all-time top scorer with 120 goals. | ARG-RIVALS-DATA: rival Banfield (Clasico del Sur (Southern derby)), confidence LOW, single source (en Football rivalries in Argentina).",
+    "rivals": [
+      "banfield-athletic-club"
+    ]
   },
   {
     "id": "club-atletico-los-andes",
@@ -451,10 +498,14 @@
     "country": "argentina",
     "origin": "other",
     "sources": [
-      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Los_Andes"
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Los_Andes",
+      "https://en.wikipedia.org/wiki/Football_rivalries_in_Argentina"
     ],
-    "notes": "R-357: es Wikipedia: Lomas de Zamora, Buenos Aires province; founded 1 January 1917 as Los Andes Foot-ball Club (first assembly at a feed shop of the Jurjo and Cobiella families; first board Eduardo Gallardón, Adolfo Langet, Marcos Panizzi); red and white stripes from 1921; Lomas, Mil Rayitas. Ground Estadio Eduardo Gallardón, capacity 35,000, opened 28 September 1940. Primera C champion 1938; Primera División 1960, 1967-71 and 2000-01; Primera B Metropolitana champion 2014; Primera Nacional. First 100,000 of 330,355 characters read. Not universidad-de-los-andes-fc (name match only).",
-    "founded": 1917
+    "notes": "R-357: es Wikipedia: Lomas de Zamora, Buenos Aires province; founded 1 January 1917 as Los Andes Foot-ball Club (first assembly at a feed shop of the Jurjo and Cobiella families; first board Eduardo Gallardón, Adolfo Langet, Marcos Panizzi); red and white stripes from 1921; Lomas, Mil Rayitas. Ground Estadio Eduardo Gallardón, capacity 35,000, opened 28 September 1940. Primera C champion 1938; Primera División 1960, 1967-71 and 2000-01; Primera B Metropolitana champion 2014; Primera Nacional. First 100,000 of 330,355 characters read. Not universidad-de-los-andes-fc (name match only). | ARG-RIVALS-DATA: rival Temperley (Lomas derby), confidence LOW, single source (en Football rivalries in Argentina).",
+    "founded": 1917,
+    "rivals": [
+      "club-atletico-temperley"
+    ]
   },
   {
     "id": "club-atletico-san-martin-mendoza",
@@ -467,6 +518,18 @@
       "https://es.wikipedia.org/wiki/Campeonato_Nacional_1972_(Argentina)"
     ],
     "notes": "ER66-06c: interior club of the Campeonato Nacional 1967, 1969, 1972 (es Wikipedia, printed 'San Martin', city printed \"San Martin\" (the page links San Martin (Mendoza))). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30)."
+  },
+  {
+    "id": "club-atletico-san-martin-san-juan",
+    "name": "San Martín (SJ)",
+    "fullName": "Club Atlético San Martín",
+    "founded": 1907,
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Mart%C3%ADn_(San_Juan)"
+    ],
+    "notes": "R-325: es Wikipedia: founded 27 September 1907 in San Juan, at the corner of 25 de Mayo and General Acha in the barber shop of Octavio Alcota (Siglo XX), by young members of Club Atlético de la Juventud (Hermanos Ormeño, Lubergildo Coll, Matías Cuello and others); first honorary president Octavio Alcota. Green and black; Santo, Verdinegro. Ground Estadio Ingeniero Hilario Sánchez, Mendoza Norte 1164, capacity 25,000, inaugurated 9 September 1951; sometimes plays at the Estadio del Bicentenario. First Liga Sanjuanina title 1910, twentieth in 1980; first AFA title the 1995 Torneo del Interior; promoted to Primera 2007, 2011, 2014 and 2024; beat Boca Juniors 6-1 in 2013. Early rival Atlético de la Juventud. First 100,000 of 284,362 characters read. 4 seasons in the 2011-25 Argentine tables."
   },
   {
     "id": "club-atletico-san-martin-tucuman",
@@ -537,9 +600,10 @@
     "country": "argentina",
     "origin": "other",
     "sources": [
-      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Temperley"
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Temperley",
+      "https://en.wikipedia.org/wiki/Football_rivalries_in_Argentina"
     ],
-    "notes": "R-328: es Wikipedia: founded 1 November 1912 at an assembly in the former Colegio Arias, Turdera (Lomas de Zamora, Buenos Aires province); begun as Centenario Football Club (1910) / Club Atlético Centenario, Club Atlético Temperley from 1921, Argentino de Temperley after the 1932 merger with Argentino de Lomas; celeste and white; El Gasolero. First division 1922 (runner-up 1924), 1974, 1982, 2014; Primera C champion 1994-95. Page read to 100,000 of 369,009 characters.",
+    "notes": "R-328: es Wikipedia: founded 1 November 1912 at an assembly in the former Colegio Arias, Turdera (Lomas de Zamora, Buenos Aires province); begun as Centenario Football Club (1910) / Club Atlético Centenario, Club Atlético Temperley from 1921, Argentino de Temperley after the 1932 merger with Argentino de Lomas; celeste and white; El Gasolero. First division 1922 (runner-up 1924), 1974, 1982, 2014; Primera C champion 1994-95. Page read to 100,000 of 369,009 characters. | ARG-RIVALS-DATA: rival Los Andes (Lomas derby), confidence LOW, single source (en Football rivalries in Argentina).",
     "nameHistory": [
       {
         "name": "Club Atlético Centenario",
@@ -549,6 +613,9 @@
           "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Temperley"
         ]
       }
+    ],
+    "rivals": [
+      "club-atletico-los-andes"
     ]
   },
   {
@@ -559,9 +626,13 @@
     "country": "argentina",
     "origin": "other",
     "sources": [
-      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Tigre"
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Tigre",
+      "https://en.wikipedia.org/wiki/Football_rivalries_in_Argentina"
     ],
-    "notes": "R-99: founded 3 Aug 1902 in Tigre (Buenos Aires province) as Club Atlético Juventud del Tigre, first president José Dellagiovanna; colours azul francia and rojo bermellón. Joined the Argentine Football Association in 1911 (renamed Club Atlético del Tigre), won the División Intermedia in 1912 and debuted in the Primera on 1 May 1913 (0-0 v Porteño). In 1913 Dellagiovanna rented a plot on Calle Rocha by the Reconquista river (the Lechero Ahogado ground, first home match 12 Apr 1914, 3-2 v Atlanta). Expelled from the Federación in 1914 after the incidents at the Independiente match of 11 Oct 1914. Tigre men in the Argentina XIs of 1916-17: Heisinger and Alfredo Martín. Primera finishes 1915-1920: 18th, 10th, 17th, 14th, 12th (AAmF 1919) and 15th (AAmF 1920). The es page (first 100,000 characters read) names no 1915-20 events."
+    "notes": "R-99: founded 3 Aug 1902 in Tigre (Buenos Aires province) as Club Atlético Juventud del Tigre, first president José Dellagiovanna; colours azul francia and rojo bermellón. Joined the Argentine Football Association in 1911 (renamed Club Atlético del Tigre), won the División Intermedia in 1912 and debuted in the Primera on 1 May 1913 (0-0 v Porteño). In 1913 Dellagiovanna rented a plot on Calle Rocha by the Reconquista river (the Lechero Ahogado ground, first home match 12 Apr 1914, 3-2 v Atlanta). Expelled from the Federación in 1914 after the incidents at the Independiente match of 11 Oct 1914. Tigre men in the Argentina XIs of 1916-17: Heisinger and Alfredo Martín. Primera finishes 1915-1920: 18th, 10th, 17th, 14th, 12th (AAmF 1919) and 15th (AAmF 1920). The es page (first 100,000 characters read) names no 1915-20 events. | ARG-RIVALS-DATA: rival Platense (Clasico de la Zona Norte (North Zone derby)), confidence medium, single source (en Football rivalries in Argentina).",
+    "rivals": [
+      "platense"
+    ]
   },
   {
     "id": "club-atletico-union-santa-fe",
@@ -570,10 +641,14 @@
     "country": "argentina",
     "origin": "other",
     "sources": [
-      "https://en.wikipedia.org/wiki/Uni%C3%B3n_de_Santa_Fe"
+      "https://en.wikipedia.org/wiki/Uni%C3%B3n_de_Santa_Fe",
+      "https://en.wikipedia.org/wiki/Football_rivalries_in_Argentina"
     ],
-    "notes": "R-245: Founded 15 April 1907 by fourteen former members of Santa Fe Foot-ball Club (the history section says 13 April); first \"Club United\", then Unión Foot-Ball Club in 1907, Club Atlético Unión in 1918. First Primera División 1966 after the second-tier title; 1979 Nacional final lost to River Plate on away goals; 18 regional Santa Fe titles. Not Colón (staged colon-santa-fe).",
-    "founded": 1907
+    "notes": "R-245: Founded 15 April 1907 by fourteen former members of Santa Fe Foot-ball Club (the history section says 13 April); first \"Club United\", then Unión Foot-Ball Club in 1907, Club Atlético Unión in 1918. First Primera División 1966 after the second-tier title; 1979 Nacional final lost to River Plate on away goals; 18 regional Santa Fe titles. Not Colón (staged colon-santa-fe). | ARG-RIVALS-DATA: rival Colón (Santa Fe) (Clasico santafesino), confidence medium, single source (en Football rivalries in Argentina).",
+    "founded": 1907,
+    "rivals": [
+      "colon-santa-fe"
+    ]
   },
   {
     "id": "club-deportivo-moron",
@@ -648,9 +723,10 @@
     "origin": "other",
     "sources": [
       "https://es.wikipedia.org/wiki/Club_Sportivo_Independiente_Rivadavia",
-      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)"
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)",
+      "https://en.wikipedia.org/wiki/Football_rivalries_in_Argentina"
     ],
-    "notes": "R-328: es Wikipedia: founded 24 January 1913 (officially; refounded by the merger with Club Sportivo Rivadavia on 4 January 1919) in Mendoza (founders not printed); names Club Belgrano (1902), Club Atlético Belgrano (1908), Club Atlético Independiente (1913); blue; La Lepra, Azul del Parque. 25 Liga Mendocina titles; Torneo Regional 1980; promoted to the Primera División 2023 (Primera B Nacional Zona B and final); Copa Argentina 2025 (5-3 on penalties v Argentinos Juniors after 2-2). Page read to 100,000 of 300,270 characters. ER66-06c: an interior club of the Campeonato Nacional 1968 (es Wikipedia).",
+    "notes": "R-328: es Wikipedia: founded 24 January 1913 (officially; refounded by the merger with Club Sportivo Rivadavia on 4 January 1919) in Mendoza (founders not printed); names Club Belgrano (1902), Club Atlético Belgrano (1908), Club Atlético Independiente (1913); blue; La Lepra, Azul del Parque. 25 Liga Mendocina titles; Torneo Regional 1980; promoted to the Primera División 2023 (Primera B Nacional Zona B and final); Copa Argentina 2025 (5-3 on penalties v Argentinos Juniors after 2-2). Page read to 100,000 of 300,270 characters. ER66-06c: an interior club of the Campeonato Nacional 1968 (es Wikipedia). | ARG-RIVALS-DATA: rival Gimnasia y Esgrima de Mendoza (Mendozan derby), confidence medium, single source (en Football rivalries in Argentina).",
     "nameHistory": [
       {
         "name": "Club Belgrano",
@@ -676,6 +752,9 @@
           "https://es.wikipedia.org/wiki/Club_Sportivo_Independiente_Rivadavia"
         ]
       }
+    ],
+    "rivals": [
+      "gimnasia-y-esgrima-de-mendoza"
     ]
   },
   {
@@ -724,9 +803,13 @@
     "country": "argentina",
     "origin": "other",
     "sources": [
-      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Col%C3%B3n"
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Col%C3%B3n",
+      "https://en.wikipedia.org/wiki/Football_rivalries_in_Argentina"
     ],
-    "notes": "R-103: founded 5 May 1905 in Santa Fe as Colón Foot-Ball Club by a group of boys aged 8-14 including Ernesto and Adolfo Celli, Atilio Badalini, Ricardo and Guillermo Cullen Funes, Geadá Montenegro and the Rebecchi brothers; red and black; first president the governor Rodolfo Freyre. Affiliated to the Liga Santafesina in 1912; league titles in 1913, 1914, 1916, 1918, 1922, 1923, 1924 and 1925; name Club Atlético Colón from 1920. First international friendlies in 1922 (beat Peñarol 2-1). Not the Colón of Montevideo (colon-montevideo)."
+    "notes": "R-103: founded 5 May 1905 in Santa Fe as Colón Foot-Ball Club by a group of boys aged 8-14 including Ernesto and Adolfo Celli, Atilio Badalini, Ricardo and Guillermo Cullen Funes, Geadá Montenegro and the Rebecchi brothers; red and black; first president the governor Rodolfo Freyre. Affiliated to the Liga Santafesina in 1912; league titles in 1913, 1914, 1916, 1918, 1922, 1923, 1924 and 1925; name Club Atlético Colón from 1920. First international friendlies in 1922 (beat Peñarol 2-1). Not the Colón of Montevideo (colon-montevideo). | ARG-RIVALS-DATA: rival Unión de Santa Fe (Clasico santafesino), confidence medium, single source (en Football rivalries in Argentina).",
+    "rivals": [
+      "club-atletico-union-santa-fe"
+    ]
   },
   {
     "id": "comunicaciones-buenos-aires-1965",
@@ -833,6 +916,17 @@
     ]
   },
   {
+    "id": "don-orione-barranqueras",
+    "name": "Don Orione",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)",
+      "https://es.wikipedia.org/wiki/Torneo_Regional_(Argentina)"
+    ],
+    "notes": "ARG67-NAC-DATA: interior club of the Campeonato Nacional 1971 (es Wikipedia, printed 'Don Orione', city Barranqueras; RP-ARG65REG2, two pages agree). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65)."
+  },
+  {
     "id": "estudiantes-buenos-aires",
     "name": "Estudiantes (Buenos Aires)",
     "fullName": "Club Atletico Estudiantes",
@@ -866,9 +960,13 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Estudiantes_de_La_Plata",
       "https://es.wikipedia.org/wiki/Club_Estudiantes_de_La_Plata",
-      "https://es.wikipedia.org/wiki/Estadio_Jorge_Luis_Hirschi"
+      "https://es.wikipedia.org/wiki/Estadio_Jorge_Luis_Hirschi",
+      "https://en.wikipedia.org/wiki/Football_rivalries_in_Argentina"
     ],
-    "notes": "Founded 4 Aug 1905 in La Plata (a shoe shop on 7th street) as Club Atletico Estudiantes by players and fans who broke away from Gimnasia y Esgrima La Plata, whose football had been neglected after its field closed; first president Miguel Gutierrez, statutes by member no. 1 Alfredo Lartigue. First match 7 Nov 1905 v Nacional Juniors at the first pitch (19th and 53rd streets, now Plaza Islas Malvinas); stadium on 1st Avenue opened 25 Dec 1907. Red and white stripes from 28 Feb 1906, taken from Alumni (later a red shirt with a white chest stripe). Primera B title 1911 and promotion; 1913 first Primera title in the dissident FAF (14 wins in 18, 64 goals); second in 1914 (to Porteno). Entered AFA tournaments in 1906. Not the Estudiantes of Buenos Aires. | R-51 grounds: ground ids estudiantes-la-clementina-field (first pitch, Nov 1905) and estudiantes-estadio-1-y-57 (opened 25 Dec 1907, provincial land, ex-velodrome)."
+    "notes": "Founded 4 Aug 1905 in La Plata (a shoe shop on 7th street) as Club Atletico Estudiantes by players and fans who broke away from Gimnasia y Esgrima La Plata, whose football had been neglected after its field closed; first president Miguel Gutierrez, statutes by member no. 1 Alfredo Lartigue. First match 7 Nov 1905 v Nacional Juniors at the first pitch (19th and 53rd streets, now Plaza Islas Malvinas); stadium on 1st Avenue opened 25 Dec 1907. Red and white stripes from 28 Feb 1906, taken from Alumni (later a red shirt with a white chest stripe). Primera B title 1911 and promotion; 1913 first Primera title in the dissident FAF (14 wins in 18, 64 goals); second in 1914 (to Porteno). Entered AFA tournaments in 1906. Not the Estudiantes of Buenos Aires. | R-51 grounds: ground ids estudiantes-la-clementina-field (first pitch, Nov 1905) and estudiantes-estadio-1-y-57 (opened 25 Dec 1907, provincial land, ex-velodrome). | ARG-RIVALS-DATA: rival Gimnasia y Esgrima La Plata (Clasico platense / Clasico de las diagonales), confidence medium, single source (en Football rivalries in Argentina).",
+    "rivals": [
+      "gimnasia-y-esgrima-la-plata"
+    ]
   },
   {
     "id": "excursionistas-buenos-aires",
@@ -900,9 +998,13 @@
     "country": "argentina",
     "origin": "works",
     "sources": [
-      "https://es.wikipedia.org/wiki/Club_Ferro_Carril_Oeste"
+      "https://es.wikipedia.org/wiki/Club_Ferro_Carril_Oeste",
+      "https://en.wikipedia.org/wiki/Football_rivalries_in_Argentina"
     ],
-    "notes": "Founded 28 July 1904 in Caballito, Buenos Aires, by 95 employees of the Ferrocarril Oeste de Buenos Aires company. One of the founders of the Liga Argentina de Football and tenth in the 1931 championship (32 points). The page gives two inauguration dates for its stadium (8 Dec 1904 or 2 Jan 1905); the stadium is not staged."
+    "notes": "Founded 28 July 1904 in Caballito, Buenos Aires, by 95 employees of the Ferrocarril Oeste de Buenos Aires company. One of the founders of the Liga Argentina de Football and tenth in the 1931 championship (32 points). The page gives two inauguration dates for its stadium (8 Dec 1904 or 2 Jan 1905); the stadium is not staged. | ARG-RIVALS-DATA: rival Vélez Sarsfield (Clasico del Oeste (Western derby)), confidence medium, single source (en Football rivalries in Argentina).",
+    "rivals": [
+      "velez-sarsfield"
+    ]
   },
   {
     "id": "flandria-1965",
@@ -953,6 +1055,18 @@
     "notes": "RP-11: Primera D (Primera Aficionados) 1965; Primera D (Primera Aficionados) 1966 participant, city Avellaneda (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
   },
   {
+    "id": "gimnasia-y-esgrima-de-jujuy",
+    "name": "Gimnasia de Jujuy",
+    "fullName": "Club Atlético Gimnasia y Esgrima de Jujuy",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gimnasia_y_Esgrima_de_Jujuy"
+    ],
+    "notes": "R-245: Founded 18 March 1931 in San Salvador de Jujuy; Thomas Yufra served three terms as president; Liga Jujeña 1945; Primera B Nacional 1993-94 and top flight to 2008-09. Nickname of the ground La Tacita de Plata.",
+    "founded": 1931
+  },
+  {
     "id": "gimnasia-y-esgrima-de-mendoza",
     "name": "Gimnasia y Esgrima de Mendoza",
     "fullName": "Club Atlético Gimnasia y Esgrima",
@@ -962,10 +1076,14 @@
       "https://es.wikipedia.org/wiki/Gimnasia_y_Esgrima_de_Mendoza",
       "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)",
       "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)",
-      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1972_(Argentina)"
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1972_(Argentina)",
+      "https://en.wikipedia.org/wiki/Football_rivalries_in_Argentina"
     ],
-    "notes": "R-357: es Wikipedia: football club founded 30 August 1908 in the city of Mendoza by members of the Club de Pelota (founders printed: Pedro and Vicente Elorza, Máximo Sartori, Facundo and Salvador Civit, Facundo and Roberto Levalle, Fernando Menéndez, Juan A. Moyano, César and Jorge Ortiz, R. Cass, Reinaldo Young, W. Hooden, F. G. Wood, Luciano Chabrié); white and black; Lobo del Parque, Mensana, Los 33. Predecessors printed: Club de Esgrima (1890), Club de Pelota (1893), Club Social de Gimnasia y Esgrima (renaming decided 1902) (no nameHistory: not names of this club id). Ground Estadio Víctor Antonio Legrotaglie, capacity 14,000, opened 25 March 1934. Liga Mendocina 20 titles (1922 to 2001 printed); Campeonato Nacional/Primera División 1967-85 (nine appearances); Torneo Argentino B 2005-06 and 2013-14; Federal A promotion 2014. The 2025 Primera Nacional title is staged as an event but not printed in the first 100,000 of 312,923 characters read. Earlier staged Argentine tables call it Gimnasia y Esgrima (M). ER66-06c: an interior club of the Campeonato Nacional 1970, 1971, 1972 (es Wikipedia).",
-    "founded": 1908
+    "notes": "R-357: es Wikipedia: football club founded 30 August 1908 in the city of Mendoza by members of the Club de Pelota (founders printed: Pedro and Vicente Elorza, Máximo Sartori, Facundo and Salvador Civit, Facundo and Roberto Levalle, Fernando Menéndez, Juan A. Moyano, César and Jorge Ortiz, R. Cass, Reinaldo Young, W. Hooden, F. G. Wood, Luciano Chabrié); white and black; Lobo del Parque, Mensana, Los 33. Predecessors printed: Club de Esgrima (1890), Club de Pelota (1893), Club Social de Gimnasia y Esgrima (renaming decided 1902) (no nameHistory: not names of this club id). Ground Estadio Víctor Antonio Legrotaglie, capacity 14,000, opened 25 March 1934. Liga Mendocina 20 titles (1922 to 2001 printed); Campeonato Nacional/Primera División 1967-85 (nine appearances); Torneo Argentino B 2005-06 and 2013-14; Federal A promotion 2014. The 2025 Primera Nacional title is staged as an event but not printed in the first 100,000 of 312,923 characters read. Earlier staged Argentine tables call it Gimnasia y Esgrima (M). ER66-06c: an interior club of the Campeonato Nacional 1970, 1971, 1972 (es Wikipedia). | ARG-RIVALS-DATA: rival Independiente Rivadavia (Mendozan derby), confidence medium, single source (en Football rivalries in Argentina).",
+    "founded": 1908,
+    "rivals": [
+      "club-sportivo-independiente-rivadavia"
+    ]
   },
   {
     "id": "gimnasia-y-esgrima-la-plata",
@@ -976,9 +1094,46 @@
     "origin": "other",
     "sources": [
       "https://es.wikipedia.org/wiki/Club_de_Gimnasia_y_Esgrima_La_Plata",
-      "https://en.wikipedia.org/wiki/1916_Argentine_Primera_Divisi%C3%B3n"
+      "https://en.wikipedia.org/wiki/1916_Argentine_Primera_Divisi%C3%B3n",
+      "https://en.wikipedia.org/wiki/Football_rivalries_in_Argentina"
     ],
-    "notes": "R-99: founded 3 Jun 1887 in La Plata, founder and first president Saturnino Perdriel; navy blue and white (statutes), white shirt with a navy horizontal stripe from 1910. Played in Primera B in 1915 and promoted: first Primera season 1916 (4th, 9-9-3, 21-12, 27 points). 1917 10th; 1918 6th; 1919 and 1920 in the AAmF (7th and 5th). Roberto Felices of the club in the Argentina XI of 22 May 1919. Its own stadium (Juan Carmelo Zerillo) was opened in 1924; before it the club used a field at 12 y 71 (es page)."
+    "notes": "R-99: founded 3 Jun 1887 in La Plata, founder and first president Saturnino Perdriel; navy blue and white (statutes), white shirt with a navy horizontal stripe from 1910. Played in Primera B in 1915 and promoted: first Primera season 1916 (4th, 9-9-3, 21-12, 27 points). 1917 10th; 1918 6th; 1919 and 1920 in the AAmF (7th and 5th). Roberto Felices of the club in the Argentina XI of 22 May 1919. Its own stadium (Juan Carmelo Zerillo) was opened in 1924; before it the club used a field at 12 y 71 (es page). | ARG-RIVALS-DATA: rival Estudiantes (La Plata) (Clasico platense / Clasico de las diagonales), confidence medium, single source (en Football rivalries in Argentina).",
+    "rivals": [
+      "estudiantes-la-plata"
+    ]
+  },
+  {
+    "id": "guarani-antonio-franco-posadas",
+    "name": "Guarani Antonio Franco",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)",
+      "https://es.wikipedia.org/wiki/Torneo_Regional_(Argentina)"
+    ],
+    "notes": "ARG67-NAC-DATA: interior club of the Campeonato Nacional 1971 (es Wikipedia, printed 'Guarani Antonio Franco', city Posadas; RP-ARG65REG2, two pages agree). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65)."
+  },
+  {
+    "id": "huracan-comodoro-rivadavia",
+    "name": "Huracan (Comodoro Rivadavia)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)",
+      "https://es.wikipedia.org/wiki/Torneo_Regional_(Argentina)"
+    ],
+    "notes": "ARG67-NAC-DATA: interior club of the Campeonato Nacional 1971 (es Wikipedia, printed 'Huracan', city Comodoro Rivadavia; RP-ARG65REG2, two pages agree). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65)."
+  },
+  {
+    "id": "independiente-trelew",
+    "name": "Independiente (Trelew)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1972_(Argentina)",
+      "https://es.wikipedia.org/wiki/Torneo_Regional_(Argentina)"
+    ],
+    "notes": "ARG67-NAC-DATA: interior club of the Campeonato Nacional 1972 (es Wikipedia, printed 'Independiente', city Trelew; RP-ARG65REG2, two pages agree). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65)."
   },
   {
     "id": "ituzaingo-1965",
@@ -1003,6 +1158,17 @@
       "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1966_(Argentina)"
     ],
     "notes": "RP-11: Primera C 1965; Primera C 1966 participant, city Caseros (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "juventud-antoniana-salta",
+    "name": "Juventud Antoniana",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)",
+      "https://es.wikipedia.org/wiki/Torneo_Regional_(Argentina)"
+    ],
+    "notes": "ARG67-NAC-DATA: interior club of the Campeonato Nacional 1971 (es Wikipedia, printed 'Juventud Antoniana', city Salta; RP-ARG65REG2, two pages agree). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65)."
   },
   {
     "id": "juventud-de-bernal-1965",
@@ -1120,9 +1286,13 @@
     "origin": "old-boys",
     "sources": [
       "https://en.wikipedia.org/wiki/Newell%27s_Old_Boys",
-      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Newell%27s_Old_Boys"
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Newell%27s_Old_Boys",
+      "https://en.wikipedia.org/wiki/Football_rivalries_in_Argentina"
     ],
-    "notes": "Founded 3 Nov 1903 in Rosario (Santa Fe) by former pupils of the Colegio Comercial Anglicano Argentino that Isaac Newell opened in 1884 (Claudio Newell among the founders; first president Victor Heitz); colours red and black from the school's coat of arms. First official match 21 May 1905 v Argentino; Liga Rosarina champion 1905 (unbeaten) and 1906; Copa Nicasio Vila 1907, 1909, 1910, 1911, 1913; Copa de Honor Municipalidad de Buenos Aires 1911 (3-2 v Porteno); Copa Damas de Caridad 1913. Stadium in Parque Independencia dated 1911. Played in the Liga Rosarina, not the AFA, until 1939."
+    "notes": "Founded 3 Nov 1903 in Rosario (Santa Fe) by former pupils of the Colegio Comercial Anglicano Argentino that Isaac Newell opened in 1884 (Claudio Newell among the founders; first president Victor Heitz); colours red and black from the school's coat of arms. First official match 21 May 1905 v Argentino; Liga Rosarina champion 1905 (unbeaten) and 1906; Copa Nicasio Vila 1907, 1909, 1910, 1911, 1913; Copa de Honor Municipalidad de Buenos Aires 1911 (3-2 v Porteno); Copa Damas de Caridad 1913. Stadium in Parque Independencia dated 1911. Played in the Liga Rosarina, not the AFA, until 1939. | ARG-RIVALS-DATA: rival Rosario Central (Rosario derby (clasico rosarino)), confidence medium, single source (en Football rivalries in Argentina).",
+    "rivals": [
+      "rosario-central"
+    ]
   },
   {
     "id": "nueva-chicago",
@@ -1133,9 +1303,13 @@
     "origin": "other",
     "sources": [
       "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Nueva_Chicago",
-      "https://en.wikipedia.org/wiki/1925_Argentine_Primera_Divisi%C3%B3n"
+      "https://en.wikipedia.org/wiki/1925_Argentine_Primera_Divisi%C3%B3n",
+      "https://en.wikipedia.org/wiki/Football_rivalries_in_Argentina"
     ],
-    "notes": "R-103: founded 1 Jul 1911 in Mataderos, Buenos Aires, by Benjamín Picazza, Carlos Rodríguez (goalkeeper and first president), Felipe Maglio, José Varela, Cristóbal Cambiazo, Sergio Varela, Antonio Carini and Gastón Lespy as Los Unidos de Nueva Chicago; green and black. Played at Piedrabuena y Campana from 1913. Joined the AFA in 1913 (debut 13 Apr, 0-2 v Argentino de Lomas B), promoted to the Segunda in 1915, to the Primera on 30 Nov 1919 (4-0 at Argentinos Juniors), Primera debut 1920. Fourth in 1921, runner-up of the Copa Competencia Jockey Club 1921 (lost to Sportivo Barracas). 1925: level with Huracán on 38 points; the playoff (en: 22 Aug 1925; es Wikipedia: 26 Aug 1926, a date conflict) at Sportivo Barracas ended 1-1 with Nueva Chicago leaving the field, the title was awarded to Huracán."
+    "notes": "R-103: founded 1 Jul 1911 in Mataderos, Buenos Aires, by Benjamín Picazza, Carlos Rodríguez (goalkeeper and first president), Felipe Maglio, José Varela, Cristóbal Cambiazo, Sergio Varela, Antonio Carini and Gastón Lespy as Los Unidos de Nueva Chicago; green and black. Played at Piedrabuena y Campana from 1913. Joined the AFA in 1913 (debut 13 Apr, 0-2 v Argentino de Lomas B), promoted to the Segunda in 1915, to the Primera on 30 Nov 1919 (4-0 at Argentinos Juniors), Primera debut 1920. Fourth in 1921, runner-up of the Copa Competencia Jockey Club 1921 (lost to Sportivo Barracas). 1925: level with Huracán on 38 points; the playoff (en: 22 Aug 1925; es Wikipedia: 26 Aug 1926, a date conflict) at Sportivo Barracas ended 1-1 with Nueva Chicago leaving the field, the title was awarded to Huracán. | ARG-RIVALS-DATA: rival All Boys (Clasico All Boys-Nueva Chicago / Superclasico del Ascenso), confidence medium, single source (en Football rivalries in Argentina).",
+    "rivals": [
+      "all-boys"
+    ]
   },
   {
     "id": "pilar-1965",
@@ -1169,9 +1343,13 @@
     "origin": "other",
     "sources": [
       "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Platense",
-      "https://albicelestes.com/1913"
+      "https://albicelestes.com/1913",
+      "https://en.wikipedia.org/wiki/Football_rivalries_in_Argentina"
     ],
-    "notes": "R-47 minimal record: Vicente Lopez / Florida side (nickname Calamar); en Wikipedia dates its first league title (2025 Apertura) 'after 120 years of existence', so founded 1905 (day not read). The es Wikipedia infobox/lead says 'fundado el 25 de mayo de 1930', which looks like a later refounding or an error and is not used. No staged man is named for Platense in the 1911-14 Argentina XIs; the club was listed by the brief."
+    "notes": "R-47 minimal record: Vicente Lopez / Florida side (nickname Calamar); en Wikipedia dates its first league title (2025 Apertura) 'after 120 years of existence', so founded 1905 (day not read). The es Wikipedia infobox/lead says 'fundado el 25 de mayo de 1930', which looks like a later refounding or an error and is not used. No staged man is named for Platense in the 1911-14 Argentina XIs; the club was listed by the brief. | ARG-RIVALS-DATA: rival Tigre (Clasico de la Zona Norte (North Zone derby)), confidence medium, single source (en Football rivalries in Argentina).",
+    "rivals": [
+      "club-atletico-tigre"
+    ]
   },
   {
     "id": "porteno-ac-1965",
@@ -1224,9 +1402,10 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Racing_Club_de_Avellaneda",
       "https://es.wikipedia.org/wiki/Racing_Club_de_Avellaneda",
-      "https://es.wikipedia.org/wiki/Estadio_de_Racing_Club"
+      "https://es.wikipedia.org/wiki/Estadio_de_Racing_Club",
+      "https://en.wikipedia.org/wiki/Football_rivalries_in_Argentina"
     ],
-    "notes": "Founded 25 Mar 1903 in Barracas al Sud (Avellaneda), the first Argentine club made up entirely of Criollos; sky blue and white for the national flag. Affiliated to the Argentine Association in 1905; pitch on Miguel O'Gorman (now 25 de Mayo) street, back to Alsina y Colon in 1906 after floods. Promoted to the Primera in 1910 by beating Boca Juniors in the final; Copa de Honor (MCBA) 1912; Primera champion 1913 and 1914 (AFA), Copa Ibarguren 1913 and 1914. Ground names are not given in the cited text beyond those streets. | R-51 grounds: ground ids racing-ogorman-roca-lot (Ferrocarril del Sud lot, before 1906) and racing-alsina-y-colon (from 1906, railway land).",
+    "notes": "Founded 25 Mar 1903 in Barracas al Sud (Avellaneda), the first Argentine club made up entirely of Criollos; sky blue and white for the national flag. Affiliated to the Argentine Association in 1905; pitch on Miguel O'Gorman (now 25 de Mayo) street, back to Alsina y Colon in 1906 after floods. Promoted to the Primera in 1910 by beating Boca Juniors in the final; Copa de Honor (MCBA) 1912; Primera champion 1913 and 1914 (AFA), Copa Ibarguren 1913 and 1914. Ground names are not given in the cited text beyond those streets. | R-51 grounds: ground ids racing-ogorman-roca-lot (Ferrocarril del Sud lot, before 1906) and racing-alsina-y-colon (from 1906, railway land). | ARG-RIVALS-DATA: rival Independiente (Avellaneda derby (clasico de Avellaneda)), confidence medium, single source (en Football rivalries in Argentina).",
     "nameHistory": [
       {
         "name": "Foot Ball Racing Club",
@@ -1235,6 +1414,9 @@
           "https://en.wikipedia.org/wiki/Racing_Club_de_Avellaneda"
         ]
       }
+    ],
+    "rivals": [
+      "club-atletico-independiente"
     ]
   },
   {
@@ -1246,9 +1428,13 @@
     "origin": "merger",
     "sources": [
       "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_River_Plate",
-      "https://en.wikipedia.org/wiki/1911_Argentine_Primera_Divisi%C3%B3n"
+      "https://en.wikipedia.org/wiki/1911_Argentine_Primera_Divisi%C3%B3n",
+      "https://en.wikipedia.org/wiki/Football_rivalries_in_Argentina"
     ],
-    "notes": "Founded 25 May 1901 in La Boca, Buenos Aires, by the merger of Santa Rosa and La Rosales; first president and captain Leopoldo Bard; shirt colours taken from the flag of Genoa. A poor first season, then the Segunda; beat Racing 2-1 on 13 Dec 1908 (void, spectators on the pitch) and 7-0 on 27 Dec 1908 to go up; Primera debut 2 May 1909, 7-3 v Argentino de Quilmes. 1909 runner-up (24 points); 1911 fifth of nine. First ground east of the Darsena Sur behind Wilson's coal yards, briefly in Sarandi, then back in La Boca; covered stand and terrace on calle Gaboto in 1914."
+    "notes": "Founded 25 May 1901 in La Boca, Buenos Aires, by the merger of Santa Rosa and La Rosales; first president and captain Leopoldo Bard; shirt colours taken from the flag of Genoa. A poor first season, then the Segunda; beat Racing 2-1 on 13 Dec 1908 (void, spectators on the pitch) and 7-0 on 27 Dec 1908 to go up; Primera debut 2 May 1909, 7-3 v Argentino de Quilmes. 1909 runner-up (24 points); 1911 fifth of nine. First ground east of the Darsena Sur behind Wilson's coal yards, briefly in Sarandi, then back in La Boca; covered stand and terrace on calle Gaboto in 1914. | ARG-RIVALS-DATA: rival Boca Juniors (Superderby (Superclasico)), confidence medium, single source (en Football rivalries in Argentina).",
+    "rivals": [
+      "boca-juniors"
+    ]
   },
   {
     "id": "rosario-central",
@@ -1259,9 +1445,13 @@
     "origin": "works",
     "sources": [
       "https://en.wikipedia.org/wiki/Rosario_Central",
-      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Rosario_Central"
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Rosario_Central",
+      "https://en.wikipedia.org/wiki/Football_rivalries_in_Argentina"
     ],
-    "notes": "Founded 24 Dec 1889 in Rosario by workers of the British-owned Central Argentine Railway as Central Argentine Railway Athletic Club (first president Colin Calder); first field on railway land with a disused wagon as headquarters; first recorded match 1890, 1-1 v a ship's crew. Became Club Atletico Rosario Central in 1904 when the railway companies merged and non-railway members joined. Liga Rosarina: Copa Nicasio Vila 1908 (first official title), league 1914. In 1913 left the Liga Rosarina, helped found the dissident Federacion Rosarina and won it; Copa de Competencia La Nacion 1913 (3-2 v Argentino de Quilmes)."
+    "notes": "Founded 24 Dec 1889 in Rosario by workers of the British-owned Central Argentine Railway as Central Argentine Railway Athletic Club (first president Colin Calder); first field on railway land with a disused wagon as headquarters; first recorded match 1890, 1-1 v a ship's crew. Became Club Atletico Rosario Central in 1904 when the railway companies merged and non-railway members joined. Liga Rosarina: Copa Nicasio Vila 1908 (first official title), league 1914. In 1913 left the Liga Rosarina, helped found the dissident Federacion Rosarina and won it; Copa de Competencia La Nacion 1913 (3-2 v Argentino de Quilmes). | ARG-RIVALS-DATA: rival Newell's Old Boys (Rosario derby (clasico rosarino)), confidence medium, single source (en Football rivalries in Argentina).",
+    "rivals": [
+      "newells-old-boys"
+    ]
   },
   {
     "id": "sacachispas-1965",
@@ -1284,9 +1474,13 @@
     "origin": "other",
     "sources": [
       "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Lorenzo_de_Almagro",
-      "https://en.wikipedia.org/wiki/1915_Argentine_Primera_Divisi%C3%B3n"
+      "https://en.wikipedia.org/wiki/1915_Argentine_Primera_Divisi%C3%B3n",
+      "https://en.wikipedia.org/wiki/Football_rivalries_in_Argentina"
     ],
-    "notes": "R-99: founded 1 Apr 1908 in Almagro, Buenos Aires, by local boys with the help of the Salesian priest Lorenzo Massa; blue and red (azulgrana). Activity stopped in late 1911; nine players regrouped, entered the AFA second division for 1914 and won promotion (promotion final won 1 Jan 1915). First Primera season 1915 (13th of 25); 1916 7th; 1917 12th; 1918 13th; 1919 and 1920 in the AAmF (6th and 3rd). First stadium on Avenida La Plata, rented land, used 1916-79. The 1919 Primera pages list it among the disaffiliated clubs of the AAmF."
+    "notes": "R-99: founded 1 Apr 1908 in Almagro, Buenos Aires, by local boys with the help of the Salesian priest Lorenzo Massa; blue and red (azulgrana). Activity stopped in late 1911; nine players regrouped, entered the AFA second division for 1914 and won promotion (promotion final won 1 Jan 1915). First Primera season 1915 (13th of 25); 1916 7th; 1917 12th; 1918 13th; 1919 and 1920 in the AAmF (6th and 3rd). First stadium on Avenida La Plata, rented land, used 1916-79. The 1919 Primera pages list it among the disaffiliated clubs of the AAmF. | ARG-RIVALS-DATA: rival Huracan (Porteno derby (Clasico porteno)), confidence medium, single source (en Football rivalries in Argentina).",
+    "rivals": [
+      "club-atletico-huracan"
+    ]
   },
   {
     "id": "san-lorenzo-mar-del-plata-1965",
@@ -1352,9 +1546,13 @@
     "sources": [
       "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Talleres_(C%C3%B3rdoba)",
       "https://es.wikipedia.org/wiki/Campeonato_Nacional_1969_(Argentina)",
-      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)"
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)",
+      "https://en.wikipedia.org/wiki/Football_rivalries_in_Argentina"
     ],
-    "notes": "R-103: founded 12 Oct 1913 (first meeting 4 Oct) in Córdoba by workers of the Ferrocarril Central Córdoba workshops: Tomás Lawson (first president), Ángel Savatelli, the writer Juan Filloy and José María Sánchez; first Atlético Talleres Central Córdoba, merged with Olimpo Infantil in 1913, Talleres from 1918. Blue-and-white stripes copied from Blackburn Rovers. Liga Cordobesa champion 1915, 1916 (as Central Córdoba) and 1918. Barrio Jardín stadium opened in 1931. Manuel Dellavalle appears with the club in the Argentina XIs of 1921-22. ER66-06c: an interior club of the Campeonato Nacional 1969, 1970 (es Wikipedia)."
+    "notes": "R-103: founded 12 Oct 1913 (first meeting 4 Oct) in Córdoba by workers of the Ferrocarril Central Córdoba workshops: Tomás Lawson (first president), Ángel Savatelli, the writer Juan Filloy and José María Sánchez; first Atlético Talleres Central Córdoba, merged with Olimpo Infantil in 1913, Talleres from 1918. Blue-and-white stripes copied from Blackburn Rovers. Liga Cordobesa champion 1915, 1916 (as Central Córdoba) and 1918. Barrio Jardín stadium opened in 1931. Manuel Dellavalle appears with the club in the Argentina XIs of 1921-22. ER66-06c: an interior club of the Campeonato Nacional 1969, 1970 (es Wikipedia). | ARG-RIVALS-DATA: rival Belgrano (Clasico cordobes (Cordoba derby)), confidence medium, single source (en Football rivalries in Argentina).",
+    "rivals": [
+      "club-atletico-belgrano"
+    ]
   },
   {
     "id": "talleres-remedios-de-escalada",
@@ -1377,9 +1575,13 @@
     "origin": "other",
     "sources": [
       "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_V%C3%A9lez_Sarsfield",
-      "https://en.wikipedia.org/wiki/1919_Argentine_Primera_Divisi%C3%B3n"
+      "https://en.wikipedia.org/wiki/1919_Argentine_Primera_Divisi%C3%B3n",
+      "https://en.wikipedia.org/wiki/Football_rivalries_in_Argentina"
     ],
-    "notes": "R-99: founded 1 Jan 1910 near the Floresta station, western Buenos Aires, as Club Atlético Argentinos de Vélez Sarsfield (founders Luis Barredo and Alejandro Doldaín; the word Argentinos was dropped in 1913). First colours green and red vertical stripes (first crest 1914). Moved to Villa Luro in 1915. First Primera season 1919 in the dissident AAmF, finishing second (9-2-2, 21-8, 20 points); first official Primera match 6 Jun 1920 (5-0 away v Ferro Carril Oeste, es page); 1920 AAmF sixth, with Santiago Carreras the league top scorer (19)."
+    "notes": "R-99: founded 1 Jan 1910 near the Floresta station, western Buenos Aires, as Club Atlético Argentinos de Vélez Sarsfield (founders Luis Barredo and Alejandro Doldaín; the word Argentinos was dropped in 1913). First colours green and red vertical stripes (first crest 1914). Moved to Villa Luro in 1915. First Primera season 1919 in the dissident AAmF, finishing second (9-2-2, 21-8, 20 points); first official Primera match 6 Jun 1920 (5-0 away v Ferro Carril Oeste, es page); 1920 AAmF sixth, with Santiago Carreras the league top scorer (19). | ARG-RIVALS-DATA: rival Ferro Carril Oeste (Clasico del Oeste (Western derby)), confidence medium, single source (en Football rivalries in Argentina).",
+    "rivals": [
+      "ferro-carril-oeste"
+    ]
   },
   {
     "id": "victoriano-arenas-1965",

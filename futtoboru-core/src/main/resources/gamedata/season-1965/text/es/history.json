@@ -247,6 +247,16 @@
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Los_Andes"
       ]
     },
+    "club-atletico-san-martin-san-juan": {
+      "hook": "El club verdinegro de San Juan, fundado en una peluquería en 1907.",
+      "history": [
+        "San Martín de San Juan se fundó el 27 de septiembre de 1907, en la peluquería de don Octavio Alcota, en la esquina de 25 de Mayo y General Acha, por jóvenes socios del Atlético de la Juventud. Sus colores son el verde y el negro y juega en el Estadio Ingeniero Hilario Sánchez (capacidad 25.000, inaugurado el 9 de septiembre de 1951).",
+        "Ganó su primer título de la Liga Sanjuanina en 1910 y su primer título de la AFA, el Torneo del Interior, en 1995. Llegó a Primera División en 2007, 2011, 2014 y 2024, y goleó 6-1 a Boca Juniors en 2013."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Mart%C3%ADn_(San_Juan)"
+      ]
+    },
     "club-atletico-san-martin-tucuman": {
       "hook": "El Santo de Tucumán, fundado en 1909 por 14 jóvenes del sur de la ciudad, de rojo y blanco.",
       "history": [
@@ -400,6 +410,16 @@
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Ferro_Carril_Oeste",
         "https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_1931_(Argentina)"
+      ]
+    },
+    "gimnasia-y-esgrima-de-jujuy": {
+      "hook": "El club de Jujuy de 1931 que llegó a la primera argentina en 1994.",
+      "history": [
+        "El Club Atlético Gimnasia y Esgrima de Jujuy se fundó en San Salvador de Jujuy el 18 de marzo de 1931, con Thomas Yufra, tres veces presidente, entre sus principales impulsores. Disputó una copa por primera vez en 1945 y ese año ganó la Liga Jujeña.",
+        "Ganó la Primera B Nacional en 1993-94, volvió a primera y se mantuvo hasta descender en 2008-09. Su estadio es el 23 de Agosto, La Tacita de Plata (23.000)."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gimnasia_y_Esgrima_de_Jujuy"
       ]
     },
     "gimnasia-y-esgrima-de-mendoza": {
