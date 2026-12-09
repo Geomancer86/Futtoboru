@@ -1009,3 +1009,14 @@ def test_reuse_generated_drops_the_second_namesake(tmp_path):
     out = bsp.reuse_generated("c", 3, {"players": []}, prev, ppl, set(ppl), set(), set(), pool_of=lambda c: {"decades": [
         {"firstNames": {"Jim": 1, "Jimmy": 1, "Ron": 1}, "lastNames": {"Kemp": 1, "Pye": 1}}]})
     assert out["players"] == ["jim-kemp-1944", "ron-pye-1943"]
+
+
+def test_a_regional_leagues_clubs_stay_names_only(tmp_path):
+    """ARG67-07: a club that sits only in the editions of a `kind: regional` body's competitions gets no generated squad."""
+    (tmp_path / "core").mkdir()
+    carried = {"authorities.json": json.dumps([{"id": "liga-x", "kind": "regional"}, {"id": "afa"}]).encode("utf-8")}
+    comps = {"liga-x-primera": {"authority": "liga-x"}, "afa-primera": {"authority": "afa"}}
+    season = {"editions": [{"competition": "liga-x-primera", "participants": ["only-regional", "also-afa"]},
+                           {"competition": "afa-primera", "participants": ["also-afa", "afa-only"]}]}
+    assert bsp.names_only_clubs(season, comps, tmp_path, carried) == {"only-regional"}
+    assert bsp.names_only_clubs(season, comps, tmp_path, {}) == set()  # no regional body known: nothing is names only
