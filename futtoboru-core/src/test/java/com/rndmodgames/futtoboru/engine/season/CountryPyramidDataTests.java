@@ -28,8 +28,8 @@ class CountryPyramidDataTests {
 
     @Test
     void splitIdsAreTheSplitRows() {
-        assertEquals("argentine-metropolitano", ArgentineSplitYear.metroId(1967));
-        assertEquals("argentine-nacional", ArgentineSplitYear.nacionalId(1968));
-        assertNull(ArgentineSplitYear.nacionalId(1966));
+        assertEquals("argentine-metropolitano", SplitYear.metroId(com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.ARGENTINA, 1967));
+        assertEquals("argentine-nacional", SplitYear.nacionalId(com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.ARGENTINA, 1968));
+        assertNull(SplitYear.nacionalId(com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.ARGENTINA, 1966));
     }
 }
