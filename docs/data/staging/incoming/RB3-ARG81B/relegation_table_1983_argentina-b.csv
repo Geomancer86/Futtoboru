@@ -1,0 +1,23 @@
+season,pos,club_id,pts_1982,pts_1983,pts_1984,pts_total,seasons_played,average,status,source
+1983,1,club-atletico-atlanta,47,53,,100,2,50.00,,SRC:https://www.rsssf.org/tablesa/arg2-83.html
+1983,2,club-almirante-brown,45,47,,92,2,46.00,,SRC:https://www.rsssf.org/tablesa/arg2-83.html
+1983,3,deportivo-italiano-buenos-aires,44,48,,92,2,46.00,,SRC:https://www.rsssf.org/tablesa/arg2-83.html
+1983,4,quilmes-cricket-club,,46,,46,1,46.00,,SRC:https://www.rsssf.org/tablesa/arg2-83.html
+1983,5,chacarita-juniors,48,43,,91,2,45.50,,SRC:https://www.rsssf.org/tablesa/arg2-83.html
+1983,6,club-atletico-los-andes,42,46,,88,2,44.00,,SRC:https://www.rsssf.org/tablesa/arg2-83.html
+1983,7,club-atletico-tigre,37,50,,87,2,43.50,,SRC:https://www.rsssf.org/tablesa/arg2-83.html
+1983,8,banfield-athletic-club,45,41,,86,2,43.00,,SRC:https://www.rsssf.org/tablesa/arg2-83.html
+1983,9,club-atletico-sarmiento-junin,,43,,43,1,43.00,,SRC:https://www.rsssf.org/tablesa/arg2-83.html
+1983,10,estudiantes-buenos-aires,37,46,,83,2,41.50,,SRC:https://www.rsssf.org/tablesa/arg2-83.html
+1983,11,all-boys,36,46,,82,2,41.00,,SRC:https://www.rsssf.org/tablesa/arg2-83.html
+1983,12,deportivo-armenio-ar-unresolved,43,39,,82,2,41.00,,SRC:https://www.rsssf.org/tablesa/arg2-83.html
+1983,13,colon-santa-fe,40,41,,81,2,40.50,,SRC:https://www.rsssf.org/tablesa/arg2-83.html
+1983,14,club-atletico-defensores-de-belgrano,44,37,,81,2,40.50,,SRC:https://www.rsssf.org/tablesa/arg2-83.html
+1983,15,club-el-porvenir,37,44,,81,2,40.50,,SRC:https://www.rsssf.org/tablesa/arg2-83.html
+1983,16,gimnasia-y-esgrima-la-plata,49,31,,80,2,40.00,,SRC:https://www.rsssf.org/tablesa/arg2-83.html
+1983,17,club-atletico-lanus,41,39,,80,2,40.00,,SRC:https://www.rsssf.org/tablesa/arg2-83.html
+1983,18,club-deportivo-moron,37,42,,79,2,39.50,,SRC:https://www.rsssf.org/tablesa/arg2-83.html
+1983,19,arsenal-de-sarandi,42,36,,78,2,39.00,,SRC:https://www.rsssf.org/tablesa/arg2-83.html
+1983,20,deportivo-espanol-buenos-aires,44,32,,76,2,38.00,Relegation Playoff,SRC:https://www.rsssf.org/tablesa/arg2-83.html
+1983,21,central-cordoba-rosario,,38,,38,1,38.00,Relegation Playoff,SRC:https://www.rsssf.org/tablesa/arg2-83.html
+1983,22,villa-dalmine,,36,,36,1,36.00,Relegated,SRC:https://www.rsssf.org/tablesa/arg2-83.html
