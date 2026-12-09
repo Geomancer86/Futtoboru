@@ -178,6 +178,28 @@ def test_per_section_league_place_edge(pack):
     assert errors(pack).count("`perSection` is a `LEAGUE_PLACE` edge's, without `fill`") == 2
 
 
+def test_fixed_and_playoff_edges(pack):
+    """ARG67-12: FIXED and PLAYOFF edges validate; a malformed one is refused."""
+    q = copy.deepcopy(QUALIFICATION)
+    q["edges"] = [{"source": "FIXED", "clubs": ["kilmarnock"]},
+                  {"source": "FIXED", "pyramid": "england-fl", "level": 1, "places": [1]},
+                  {"source": "PLAYOFF", "clubs": ["kilmarnock", "aston-villa"], "tieRule": "EXTRA_TIME",
+                   "venue": "neutral"},
+                  {"source": "PLAYOFF", "pyramid": "england-fl", "level": 2, "places": [3, 4], "tieRule": "GOALS_FOR"}]
+    write(pack, qualification=q)
+    assert errors(pack) == ""
+    q["edges"] = [{"source": "FIXED"}, {"source": "PLAYOFF", "clubs": ["kilmarnock"]},
+                  {"source": "PLAYOFF", "clubs": ["kilmarnock", "aston-villa"], "tieRule": "COIN"},
+                  {"source": "HOLDER", "tieRule": "REPLAY"}]
+    write(pack, qualification=q)
+    out = errors(pack)
+    assert "a `FIXED` edge names `clubs` or one table" in out
+    assert "a `PLAYOFF` edge needs `tieRule`" in out
+    assert "a `PLAYOFF` edge names at least two `clubs`" in out
+    assert "COIN" in out
+    assert "`tieRule` and `venue` are a `PLAYOFF` edge's" in out
+
+
 def test_continental_entry_edges(pack):
     """CONT-05: CHAMPION / RUNNER_UP / WINNER_OF / WITHDRAWAL edges validate, a continental id is a valid `to` and
     `excludeIfIn`; each malformed edge is refused."""

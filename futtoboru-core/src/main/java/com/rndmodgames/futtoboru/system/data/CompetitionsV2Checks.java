@@ -78,7 +78,11 @@ final class CompetitionsV2Checks {
                 // CONT-05 (CONTINENTAL_CUPS 3.1): the continental entry edges
                 "CHAMPION", "RUNNER_UP", "WINNER_OF", "WITHDRAWAL",
                 // CONT-06: the Mitropa Cup's national slots
-                "REGIONAL"));
+                "REGIONAL",
+                // ARG67-12: a fixed place and a deciding match
+                "FIXED", "PLAYOFF"));
+        enums.put("qualification_tie_rule", set("EXTRA_TIME", "REPLAY", "PENALTIES", "GOALS_FOR"));
+        enums.put("qualification_venue", set("home", "neutral"));
         enums.put("qualification_constraint", set("oneClubPerCity", "notAlreadyIn"));
         enums.put("qualification_fallback", set("NEXT_PLACE", "RUNNER_UP", "NONE"));
         enums.put("structure_who", set("holder")); // C2-11
@@ -373,6 +377,24 @@ final class CompetitionsV2Checks {
                 report.error(where, "a `REGIONAL` edge names at most one of `competition` / `pyramid`");
             }
             break;
+        case "FIXED": // ARG67-12: named clubs, or a league's clubs at its places
+            if (!nonEmpty(v, "clubs") && !tableEntrants(v)) {
+                report.error(where, "a `FIXED` edge names `clubs` or one table (`competition` / `pyramid` + `level`) with `places`");
+            }
+            break;
+        case "PLAYOFF": { // ARG67-12: two entrants and a rule for a level match
+            if (!has(v, "tieRule")) {
+                report.error(where, "a `PLAYOFF` edge needs `tieRule`");
+            }
+            JsonValue named = v.get("clubs");
+            JsonValue ranked = v.get("places");
+            boolean namedOk = named != null && named.size >= 2;
+            boolean rankedOk = tableEntrants(v) && ranked.size >= 2;
+            if (!namedOk && !rankedOk) {
+                report.error(where, "a `PLAYOFF` edge names at least two `clubs`, or a table's at least two `places`");
+            }
+            break;
+        }
         case "PYRAMID":
             if (!has(v, "pyramid")) {
                 report.error(where, "a `PYRAMID` edge needs `pyramid`");
@@ -402,5 +424,16 @@ final class CompetitionsV2Checks {
         if (nonEmpty(v, "perSection") && (!"LEAGUE_PLACE".equals(src) || nonEmpty(v, "fill"))) {
             report.error(where + ".perSection", "`perSection` is a `LEAGUE_PLACE` edge's, without `fill`");
         }
+        if ((has(v, "tieRule") || has(v, "venue")) && !"PLAYOFF".equals(src)) {
+            report.error(where + ".tieRule", "`tieRule` and `venue` are a `PLAYOFF` edge's");
+        }
+    }
+
+    /** ARG67-12: an edge that reads one table at its places (a pyramid also names its level). */
+    private static boolean tableEntrants(JsonValue v) {
+        if (!nonEmpty(v, "places") || has(v, "competition") == has(v, "pyramid")) {
+            return false;
+        }
+        return !has(v, "pyramid") || v.get("level") != null;
     }
 }

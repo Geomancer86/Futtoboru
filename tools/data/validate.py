@@ -1031,7 +1031,11 @@ QUALIFICATION_SOURCES = {"LEAGUE_PLACE", "CUP_WINNER", "CUP_RUNNER_UP_IF_DOUBLE"
                          # CONT-05 (CONTINENTAL_CUPS 3.1): the continental entry edges
                          "CHAMPION", "RUNNER_UP", "WINNER_OF", "WITHDRAWAL",
                          # CONT-06: the Mitropa Cup's national slots
-                         "REGIONAL"}
+                         "REGIONAL",
+                         # ARG67-12: a fixed place and a deciding match
+                         "FIXED", "PLAYOFF"}
+QUALIFICATION_TIE_RULES = {"EXTRA_TIME", "REPLAY", "PENALTIES", "GOALS_FOR"}
+QUALIFICATION_VENUES = {"home", "neutral"}
 QUALIFICATION_CONSTRAINTS = {"oneClubPerCity", "notAlreadyIn"}
 QUALIFICATION_FALLBACKS = {"NEXT_PLACE", "RUNNER_UP", "NONE"}
 LEAGUE_DEPTHS = {"full", "quick", "digest"}  # C2-16 (LeagueDepth)
@@ -1042,7 +1046,9 @@ ENUMS.update({"pyramid_move": PYRAMID_MOVES, "tie_rule": TIE_RULES, "table_order
               "table_tie": TABLE_TIES, "stage_kind": STAGE_KINDS, "draw_kind": DRAW_KINDS, "venue_kind": VENUE_KINDS,
               "pairing": PAIRINGS, "playoff_format": PLAYOFF_FORMATS, "assign_by": ASSIGN_BY, "exempt_who": EXEMPT_WHO,
               "qualification_source": QUALIFICATION_SOURCES, "qualification_constraint": QUALIFICATION_CONSTRAINTS,
-              "qualification_fallback": QUALIFICATION_FALLBACKS, "structure_who": {"holder"},
+              "qualification_fallback": QUALIFICATION_FALLBACKS,
+              "qualification_tie_rule": QUALIFICATION_TIE_RULES, "qualification_venue": QUALIFICATION_VENUES,
+              "structure_who": {"holder"},
               "formed_by": {"data", "vote", "replaces"}, "league_depth": LEAGUE_DEPTHS})
 _DATED = {"from": ("seasonkey", True), "until": ("seasonkey", False)}
 _GRADE = {"sources": ("strs", False), "confidence": ("enum:data_confidence", False), "notes": ("str", False)}
@@ -1138,7 +1144,10 @@ SPECS.update({
                            "country": ("ref:country", False), "cities": ("list:qualification_city", False),
                            "league": ("ref:competition", False),
                            # ARG67-01b: a LEAGUE_PLACE edge's places taken in each section (zone) of the table
-                           "perSection": ("bool", False)},
+                           "perSection": ("bool", False),
+                           # ARG67-12: a PLAYOFF edge's tie rule and venue rule
+                           "tieRule": ("enum:qualification_tie_rule", False),
+                           "venue": ("enum:qualification_venue", False)},
     "qualification_city": {"id": ("str", True), "name": ("str", False), "clubs": ("refs?:club", True),
                            "notes": ("str", False)},
 })
@@ -1780,6 +1789,14 @@ def check_competitions_v2(rec: dict, spec_name: str, where: str, rep: Report):
                 rep.error(where, "a `REGIONAL` edge needs `country`")
             if rec.get("competition") is not None and rec.get("pyramid") is not None:
                 rep.error(where, "a `REGIONAL` edge names at most one of `competition` / `pyramid`")
+        elif src == "FIXED":  # ARG67-12: named clubs, or a league's clubs at its places
+            if not rec.get("clubs") and not _table_entrants(rec):
+                rep.error(where, "a `FIXED` edge names `clubs` or one table (`competition` / `pyramid` + `level`) with `places`")
+        elif src == "PLAYOFF":  # ARG67-12: two entrants and a rule for a level match
+            if rec.get("tieRule") is None:
+                rep.error(where, "a `PLAYOFF` edge needs `tieRule`")
+            if len(rec.get("clubs") or []) < 2 and not (_table_entrants(rec) and len(rec.get("places") or []) >= 2):
+                rep.error(where, "a `PLAYOFF` edge names at least two `clubs`, or a table's at least two `places`")
         elif src == "PYRAMID" and rec.get("pyramid") is None:
             rep.error(where, "a `PYRAMID` edge needs `pyramid`")
         elif src == "STAGE" and rec.get("stage") is None:
@@ -1793,6 +1810,15 @@ def check_competitions_v2(rec: dict, spec_name: str, where: str, rep: Report):
             rep.error(f"{where}.fill", "`fill` is a `LEAGUE_PLACE` edge's")
         if rec.get("perSection") and (src != "LEAGUE_PLACE" or rec.get("fill")):
             rep.error(f"{where}.perSection", "`perSection` is a `LEAGUE_PLACE` edge's, without `fill`")
+        if (rec.get("tieRule") is not None or rec.get("venue") is not None) and src != "PLAYOFF":
+            rep.error(f"{where}.tieRule", "`tieRule` and `venue` are a `PLAYOFF` edge's")
+
+
+def _table_entrants(rec) -> bool:
+    """ARG67-12: an edge that reads one table at its places (a pyramid also names its level)."""
+    if not rec.get("places") or (rec.get("competition") is None) == (rec.get("pyramid") is None):
+        return False
+    return rec.get("pyramid") is None or rec.get("level") is not None
 
 
 def check_pyramid_bodies(pyramids, authority_ids: set, rep: Report):
