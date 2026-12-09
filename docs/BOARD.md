@@ -99,10 +99,11 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | RB3-ARG78SQ | Primera squads 1978 (Metropolitano + Nacional clubs) from the AFA Cronicas line-ups (same shapes as RB3-ARG74SQ) | merged (research 75ba5cb86) | redone under the WS rule: 34 clubs, 1,000 new sourced men; 4 fold-order club errors |
 | RB3-ARG67SQR | redo of held RB3-ARG67SQ under the WS B3 HANDOVER rule: 1967-68 Primera squads from the AFA Cronicas, every man a NEW sourced record, reuse only by a printed link, no name matching, no Wikidata | merged (research 6cb64f720) | 33+33 clubs, 1,793 men all new sourced records (no name matching, no Wikidata); validator 0; Huracan (Corrientes) 1968 not staged (club unresolved); same-club spelling variants kept as two records |
 | RB3-ARG-CAP | Argentine ground capacities by period 1965-72 from dated match crowds (AFA Cronicas attendances, RSSSF, club/ground pages; no Wikidata), per ground in the staged grounds | merged (research aaa09ad48) | 20 grounds: 4 derived from dated crowds (River 99,739 1966, Racing 99,148 1967, Boca 65,134 1968 conflict, Independiente 60,000 1972), 1 sourced (Newells ~32,000 from 1973), 15 placeholder; AFA Cronicas print receipts only; interior grounds not reached |
-| RB3-ARG66SQR | redo of held RB3-ARG66SQ (Primera 1966 squads) under the WS identity rule, method of RB3-ARG67SQR | running | `b3/R-RB3-ARG66SQR` |
+| RB3-ARG66SQR | redo of held RB3-ARG66SQ (Primera 1966 squads) under the WS identity rule, method of RB3-ARG67SQR | merged (research ffa3e8839) | 20 clubs, 538 new sourced men, 45 same-club merges (one surname-only: Dieguez into Omar Dieguez, Argentinos), validator 0 |
 | RB3-ARG69SQR | redo of held RB3-ARG69SQ (Primera 1969-70 squads) under the WS identity rule | running | `b3/R-RB3-ARG69SQR` |
 | RB3-ARG71SQR | redo of held RB3-ARG71SQ (Primera 1971-72 squads) under the WS identity rule | running | `b3/R-RB3-ARG71SQR` |
 | RB3-ARG73SQR | redo of RB3-ARG73SQ (Primera 1973 squads; name-matched, treat as held) under the WS identity rule | running | `b3/R-RB3-ARG73SQR` |
+| RB3-ARG74SQR | redo of RB3-ARG74SQ (Primera 1974 squads; name-matched, treat as held) under the WS identity rule, method of RB3-ARG76SQ | running | `b3/R-RB3-ARG74SQR` |
 
 ## Ready to take (2026-12-05 evening, WS PM; either machine, claim above first; D69: no freeze)
 **1965 era (D72/D73), in dependency order; WS pulls 4 at a time, B3 may claim any card whose deps are merged:**
