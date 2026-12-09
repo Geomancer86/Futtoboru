@@ -53,3 +53,7 @@ Unsure pairs for the PM: `juventud-unida-san-miguel-1965` is the 12B id for "Juv
 1. es Wikipedia season articles for Primera Nacional/B/C/D 2021-23 for attendances, scorers, referees and who went up where the RSSSF page prints no line (2021 and the Reducido winners).
 2. The 2019/20 lower levels from `arg2020.html` if the earlier lower-level batch does not cover them.
 3. Federal A / Regional Federal Amateur 2020-23 (same pages) for the interior promotions into Primera B.
+
+## Fold (RB3-ARG20B, 2026-12-09)
+- `incoming/RB3-ARG20B/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.

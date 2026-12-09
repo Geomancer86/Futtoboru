@@ -43,3 +43,7 @@ Dates: month, day and weekday are printed; the year was chosen so the weekday ma
 1. es Wikipedia season articles 2024-25 for scorers, attendances and referees; Primera Nacional 2024-25 Reducido and Primera B Reducido winners' promotion text.
 2. Torneo Federal A and Regional Federal Amateur 2024-25 (same pages) for the interior promotions into Primera B and Nacional.
 3. The 2019/20 lower levels from `arg2020.html` and the 2020 Transición Primera B / C articles for the movements into 2020.
+
+## Fold (RB3-ARG24, 2026-12-09)
+- `incoming/RB3-ARG24/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.

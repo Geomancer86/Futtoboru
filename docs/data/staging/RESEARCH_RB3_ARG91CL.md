@@ -23,3 +23,11 @@ Almirante Brown (Arrecifes) vs the bare Zonal Sureste one (and 97B's `almirante-
 - 10 stubs: `ferrocarril`, `general-san-martin`, `huracan-afa`, `independiente-uaq`, `talleres-ssj`, `union-raf` (bare forms with undecoded RSSSF codes) plus `central-rio-segundo`, `san-martin-el-banado`, `san-martin-monte-coman` (town from the Interior/Argentino pages, no article) and `san-lorenzo-formosa`. Next: the es Torneo Argentino B pages 1995-96 to 2001-02 list town per club; a table of the RSSSF codes (OYO, UAQ, AFA, SSJ, SMa, MCo, Raf) from the RSSSF legend page would settle most of them.
 - Grounds, places and colours are not staged (only founding dates printed in leads, in the notes).
 - The 1991-92/92-93 Interior pages (Torneo Zonal playoffs) were used only to read the town of six ids; their results are not re-checked.
+
+## Fold (RB3-ARG91CL, 2026-12-09)
+- `incoming/RB3-ARG91CL/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 29 new, 0 identical, 1 differing, 0 squads unioned
+- `proposed/club_resolutions_RB3-ARG91CL.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/unsure_pairs_RB3-ARG91CL.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - clubs.json: `rosario-puerto-belgrano` differs from the top-level record (top-level kept, sources/notes merged)

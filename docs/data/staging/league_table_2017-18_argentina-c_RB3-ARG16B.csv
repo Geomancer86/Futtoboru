@@ -18,3 +18,4 @@ season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
 2017-18,17,berazategui-ar-unresolved,38,9,13,16,39,59,40,,SRC:https://www.rsssf.org/tablesa/arg2018.html
 2017-18,18,excursionistas-buenos-aires,38,10,8,20,39,48,38,,SRC:https://www.rsssf.org/tablesa/arg2018.html
 2017-18,19,sportivo-italiano-ar-unresolved,38,8,13,17,37,60,37,,SRC:https://www.rsssf.org/tablesa/arg2018.html
+2017-18,20,sportivo-barracas,38,7,11,20,34,57,32,"CORRECTION RB3-ARG16BQ: the Campeonato table prints 19 rows; Club Sportivo Barracas (20th, relegated) is in the all-season table L3356 as 38 7 11 20 34-57 32, which equals the re-sum of the staged results",SRC:https://www.rsssf.org/tablesa/arg2018.html

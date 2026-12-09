@@ -44,3 +44,7 @@ Statuses from the table lines, promedios statuses, NB lines and playoff outcome 
 
 ## Next ideas
 Movements second pass from the playoff CSVs; es Wikipedia for 2020-21 and 2021 lower levels; scorers and attendances from es Wikipedia match tables.
+
+## Fold (RB3-ARG16B, 2026-12-09)
+- `incoming/RB3-ARG16B/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.

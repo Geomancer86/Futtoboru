@@ -33,3 +33,7 @@ No result is missing, doubled, mis-scored or keyed to a wrong club: all staged r
 - 2019-20: AFA annulled the relegations (27 Apr 2020); none listed. Federal A inner moves and Federal A to BN 2019-20 are outside the staged levels.
 - Penalty winners are read from the bracket numbers on the page (`[4] 1-1 [2]` = shoot-out 4-2).
 - The 2011-12 movements stay in 16B's `movements_2011-12_argentina-cd.csv` (not re-audited here).
+
+## Fold (RB3-ARG16BQ, 2026-12-09)
+- `incoming/RB3-ARG16BQ/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.

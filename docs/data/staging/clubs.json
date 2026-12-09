@@ -89369,9 +89369,13 @@
     "country": "argentina",
     "origin": "other",
     "sources": [
-      "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1970",
+      "https://es.wikipedia.org/wiki/Club_Rosario_Puerto_Belgrano",
+      "https://www.rsssf.org/tablesa/argall.html"
     ],
-    "notes": "ARG67-19: invited interior club of the Copa Argentina 1970 (es Wikipedia, printed 'Rosario Puerto Belgrano', Buenos Aires province flag; no city printed; province Buenos Aires province). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65)."
+    "notes": "ARG67-19: invited interior club of the Copa Argentina 1970 (es Wikipedia, printed 'Rosario Puerto Belgrano', Buenos Aires province flag; no city printed; province Buenos Aires province). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65). RB3-ARG91CL: es Wikipedia club article \"Club Rosario Puerto Belgrano\": founded 3 Apr 1920. Taken because the lead names Punta Alta / the league of the printed form. es Torneo Argentino B 2002-03 lists \"Club Rosario Puerto Belgrano\"; promoted 2003-04, relegated 2004-05 in the movements rows.",
+    "fullName": "Club Rosario Puerto Belgrano",
+    "founded": 1920
   },
   {
     "id": "jorge-newbery-junin",
@@ -94434,5 +94438,372 @@
     "notes": "RB3-ARG85CL: Argentine club of the 1985-88 Interior/Primera B/C/D pages (RSSSF). Town: Villa Lugano, Ciudad Autónoma de Buenos Aires. Es Wikipedia club article \"Club Social y Deportivo Yupanqui\": founded 1935. Taken because the lead names the same town/league as the printed form.",
     "fullName": "Club Social y Deportivo Yupanqui",
     "founded": 1935
+  },
+  {
+    "id": "13-de-junio-pirane",
+    "name": "13 de Junio (Pirané)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Social,_Cultural_y_Deportivo_13_de_Junio",
+      "https://www.rsssf.org/tablesa/argall.html"
+    ],
+    "notes": "RB3-ARG91CL: es Wikipedia club article \"Club Social, Cultural y Deportivo 13 de Junio\": no founding date printed in the lead. Taken because the lead names Pirané / the league of the printed form. Article: Torneo Argentino A 1999/00 to 2003/04 and Argentino B 1995/96, 1996/97, 1998/99, as this id plays; promoted to the Argentino A in 1998-99 (es Torneo Argentino A 1998-99) and relegated in 2003-04 (es Torneo Argentino A 2003-04). No founding date in the lead.",
+    "fullName": "Club Social, Cultural y Deportivo 13 de Junio"
+  },
+  {
+    "id": "almirante-brown-arrecifes",
+    "name": "Almirante Brown (Arrecifes)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Almirante_Brown_(Arrecifes)",
+      "https://www.rsssf.org/tablesa/argall.html",
+      "https://www.rsssf.org/tablesa/arg2-01.html",
+      "https://www.rsssf.org/tablesa/arg2-02.html",
+      "https://www.rsssf.org/tablesa/arg2-03.html"
+    ],
+    "notes": "RB3-ARG91CL: es Wikipedia club article \"Club Atlético Almirante Brown (Arrecifes)\": founded 14 Oct 1917. Taken because the lead names Arrecifes / the league of the printed form. The lead says it played the Primera B Nacional from 1997/98 to 2002/03, as this id does; the es Argentino A 1996-97 page names \"Almirante Brown (A)\" champion and promoted.",
+    "fullName": "Club Atlético Almirante Brown",
+    "founded": 1917
+  },
+  {
+    "id": "belgrano-san-nicolas",
+    "name": "Belgrano (San Nicolás)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Belgrano_(San_Nicol%C3%A1s_de_los_Arroyos)",
+      "https://es.wikipedia.org/wiki/Torneo_del_Interior_1991-92",
+      "https://www.rsssf.org/tablesa/arg3-92.html"
+    ],
+    "notes": "RB3-ARG91CL: es Wikipedia club article \"Club Belgrano (San Nicolás de los Arroyos)\": founded 30 May 1927. Taken because the lead names San Nicolás de los Arroyos / the league of the printed form. es Torneo del Interior 1991-92 prints \"Club Belgrano\" for Buenos Aires province (Zonal Sureste playoff, quarter and semi final).",
+    "fullName": "Club Belgrano",
+    "founded": 1927
+  },
+  {
+    "id": "candelaria-misiones",
+    "name": "Candelaria (Misiones)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Candelaria",
+      "https://www.rsssf.org/tablesa/argall.html"
+    ],
+    "notes": "RB3-ARG91CL: es Wikipedia club article \"Club Atlético Candelaria\": founded 30 Oct 1949. Taken because the lead names Candelaria / the league of the printed form. Article: two seasons in the Torneo Argentino A and then the Argentino B; the es Argentino B 1996-97 and 2001-02 pages list Candelaria (Misiones).",
+    "fullName": "Club Atlético Candelaria",
+    "founded": 1949
+  },
+  {
+    "id": "central-rio-segundo",
+    "name": "Central Río Segundo",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_del_Interior_1991-92",
+      "https://www.rsssf.org/tablesa/arg3-92.html"
+    ],
+    "notes": "RB3-ARG91CL stub: es Torneo del Interior 1991-92 prints \"Club Atlético Central Río Segundo\" (Córdoba flag, link Río Segundo); no club article found. No es Wikipedia club article found for it by search or title guesses; founding year, ground and colours unknown."
+  },
+  {
+    "id": "club-mercedes-mercedes",
+    "name": "Club Mercedes (Mercedes)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Mercedes",
+      "https://es.wikipedia.org/wiki/Torneo_del_Interior_1992-93",
+      "https://www.rsssf.org/tablesa/arg3-93.html"
+    ],
+    "notes": "RB3-ARG91CL: es Wikipedia club article \"Club Mercedes\": founded 12 May 1875. Taken because the lead names Mercedes / the league of the printed form. es Torneo del Interior 1991-92 and 1992-93 print \"Club Mercedes\" with the link \"Mercedes (Buenos Aires)\".",
+    "fullName": "Club Mercedes",
+    "founded": 1875
+  },
+  {
+    "id": "comision-de-actividades-infantiles",
+    "name": "Comisión de Actividades Infantiles (Comodoro Rivadavia)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Comisi%C3%B3n_de_Actividades_Infantiles",
+      "https://www.rsssf.org/tablesa/argall.html",
+      "https://www.rsssf.org/tablesa/arg2-03.html",
+      "https://www.rsssf.org/tablesa/arg2-04.html",
+      "https://www.rsssf.org/tablesa/arg2-05.html"
+    ],
+    "notes": "RB3-ARG91CL: es Wikipedia club article \"Comisión de Actividades Infantiles\": no founding date printed in the lead. Taken because the lead names Comodoro Rivadavia / the league of the printed form. Article: nine Primera B Nacional seasons and ten more in the Argentino A/B (\"La CAI\"). No founding date in the lead.",
+    "fullName": "Comisión de Actividades Infantiles Asociación Mutual, Social y Deportiva"
+  },
+  {
+    "id": "cultural-argentino-general-pico",
+    "name": "Cultural Argentino (General Pico)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_y_Cultural_Argentino_(General_Pico)",
+      "https://www.rsssf.org/tablesa/argall.html"
+    ],
+    "notes": "RB3-ARG91CL: es Wikipedia club article \"Club Atlético y Cultural Argentino (General Pico)\": no founding date printed in the lead. Taken because the lead names General Pico / the league of the printed form. es Torneo Argentino A 1996-97 to 2001-02 pages print \"Cultural Argentino (GP)\"; relegated 2001-02 and withdrew before the 2002 start.",
+    "fullName": "Club Atlético y Cultural Argentino"
+  },
+  {
+    "id": "deportivo-patagones-carmen-de-patagones",
+    "name": "Deportivo Patagones (Carmen de Patagones)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Patagones",
+      "https://www.rsssf.org/tablesa/argall.html"
+    ],
+    "notes": "RB3-ARG91CL: es Wikipedia club article \"Club Social y Deportivo Patagones\": founded 27 Dec 1989. Taken because the lead names Carmen de Patagones / the league of the printed form. es Torneo del Interior 1991-92 and 1993-94 print \"Club Social y Deportivo Patagones\". The RSSSF form is only \"Deportivo Patagones\" (third-level list 1994-95 promoted, 1997-98 relegated), so the match is by name.",
+    "fullName": "Club Social y Deportivo Patagones",
+    "founded": 1989
+  },
+  {
+    "id": "ferrocarril-ar-sin-identificar",
+    "name": "Ferrocarril",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesa/argall.html"
+    ],
+    "notes": "RB3-ARG91CL stub: Printed only \"Ferrocarril\" (third-level list 1994-95 promoted, 1997-98 relegated). Candidates staged: `ferrocarril-sud-tandil`, `ferrocarril-oeste-trenque-lauquen`; no page read ties the bare name to one. No es Wikipedia club article found for it by search or title guesses; founding year, ground and colours unknown."
+  },
+  {
+    "id": "general-paz-juniors",
+    "name": "General Paz Juniors (Córdoba)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_General_Paz_Juniors",
+      "https://www.rsssf.org/tablesa/arg2-92.html",
+      "https://www.rsssf.org/tablesa/argall.html",
+      "https://www.rsssf.org/tablesa/arg2-99.html",
+      "https://www.rsssf.org/tablesa/arg2-01.html"
+    ],
+    "notes": "RB3-ARG91CL: es Wikipedia club article \"Club Atlético General Paz Juniors\": founded 27 Apr 1914. Taken because the lead names Córdoba / the league of the printed form. Played the Primera B Nacional 1999-2000 and 2000-01 in the movements rows; es Torneo Argentino B 2005-06 lists General Paz Juniors among the relegated.",
+    "fullName": "Club Atlético General Paz Juniors",
+    "founded": 1914
+  },
+  {
+    "id": "general-san-martin-ar-sin-identificar",
+    "name": "General San Martín",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesa/argall.html"
+    ],
+    "notes": "RB3-ARG91CL stub: Printed only \"General San Martín\" (promoted 1994-95, relegated 1996-97). The es article \"Club Atlético General San Martín\" is the Gran Buenos Aires club, not an interior one; es Argentino B 1995-96 has \"General San Martín (Villa Mercedes)\" and 1996-97 \"General San Martín (Esquel)\": undecided. No es Wikipedia club article found for it by search or title guesses; founding year, ground and colours unknown."
+  },
+  {
+    "id": "guillermo-brown-puerto-madryn",
+    "name": "Guillermo Brown (Puerto Madryn)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Social_y_Atl%C3%A9tico_Guillermo_Brown",
+      "https://www.rsssf.org/tablesa/argall.html",
+      "https://www.rsssf.org/tablesa/arg2-07.html"
+    ],
+    "notes": "RB3-ARG91CL: es Wikipedia club article \"Club Social y Atlético Guillermo Brown\": founded 14 Jan 1945. Taken because the lead names Puerto Madryn / the league of the printed form. Article: stadium Raúl Conti, Puerto Madryn; listed as Chubut club in es Torneo Argentino B 2000-01.",
+    "fullName": "Club Social y Atlético Guillermo Brown",
+    "founded": 1945
+  },
+  {
+    "id": "huracan-afa-sin-identificar",
+    "name": "Huracán (AFA)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesa/argall.html"
+    ],
+    "notes": "RB3-ARG91CL stub: Printed \"Huracán (AFA)\" (promoted 1994-95, relegated 2001-02). The code AFA is not decoded by any page read; no Huracán of es Argentino A/B 1994-2002 matches by both years. No es Wikipedia club article found for it by search or title guesses; founding year, ground and colours unknown."
+  },
+  {
+    "id": "huracan-san-luis",
+    "name": "Huracán (San Luis)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Hurac%C3%A1n_(San_Luis)",
+      "https://es.wikipedia.org/wiki/Torneo_del_Interior_1991-92",
+      "https://www.rsssf.org/tablesa/arg3-92.html"
+    ],
+    "notes": "RB3-ARG91CL: es Wikipedia club article \"Club Atlético Huracán (San Luis)\": founded 5 Jul 1930. Taken because the lead names San Luis / the league of the printed form. es Torneo del Interior 1991-92 links \"Club Atlético Huracán (San Luis)\" (San Luis province flag).",
+    "fullName": "Club Atlético Huracán",
+    "founded": 1930
+  },
+  {
+    "id": "independiente-uaq-sin-identificar",
+    "name": "Independiente (UAQ)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesa/argall.html"
+    ],
+    "notes": "RB3-ARG91CL stub: Printed \"Independiente (UAQ)\" (promoted 2001-02, relegated 2002-03). The same two years fit `independiente-villa-obrera` (es Argentino A 2002-03 lists Independiente (VO) among the relegated) but \"UAQ\" is not decoded; not folded. No es Wikipedia club article found for it by search or title guesses; founding year, ground and colours unknown."
+  },
+  {
+    "id": "la-florida-tucuman",
+    "name": "La Florida (Tucumán)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_La_Florida",
+      "https://www.rsssf.org/tablesa/argall.html"
+    ],
+    "notes": "RB3-ARG91CL: es Wikipedia club article \"Club Social y Deportivo La Florida\": founded 17 Dec 1917. Taken because the lead names La Florida / the league of the printed form. The lead says it rose to the third division in 2003 (the movements row 2002-03 promoted).",
+    "fullName": "Club Social y Deportivo La Florida",
+    "founded": 1917
+  },
+  {
+    "id": "la-plata-futbol-club",
+    "name": "La Plata Fútbol Club (La Plata)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/La_Plata_F%C3%BAtbol_Club",
+      "https://www.rsssf.org/tablesa/argall.html"
+    ],
+    "notes": "RB3-ARG91CL: es Wikipedia club article \"La Plata Fútbol Club\": founded 19 Nov 2000. Taken because the lead names La Plata / the league of the printed form. es Torneo Argentino B 2005-06 lists \"La Plata FC\" (La Plata); the movements row 2004-05 promoted.",
+    "fullName": "La Plata Fútbol Club",
+    "founded": 2000
+  },
+  {
+    "id": "liniers-bahia-blanca",
+    "name": "Liniers (Bahía Blanca)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Liniers",
+      "https://www.rsssf.org/tablesa/argall.html"
+    ],
+    "notes": "RB3-ARG91CL: es Wikipedia club article \"Club Atlético Liniers\": founded 8 Oct 1908. Taken because the lead names Bahía Blanca / the league of the printed form. es Torneo Argentino B 1997-98 prints \"Liniers (BB)\" runner-up/promoted, the season RSSSF has it promoted (1999-00 row) and relegated 2000-01 (printed \"Liniers (BHI)\"). The staged `liniers-1965` is a different record (see unsure pairs).",
+    "fullName": "Club Atlético Liniers",
+    "founded": 1908
+  },
+  {
+    "id": "lujan-de-cuyo",
+    "name": "Luján de Cuyo (Mendoza)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_Atl%C3%A9tica_Luj%C3%A1n_de_Cuyo",
+      "https://www.rsssf.org/tablesa/argall.html"
+    ],
+    "notes": "RB3-ARG91CL: es Wikipedia club article \"Asociación Atlética Luján de Cuyo\": founded 4 Jul 2000. Taken because the lead names Luján de Cuyo / the league of the printed form. Article: founded 4 Jul 2000 and dissolved in 2010 (merger of Academia Chacras de Coria, Mayor Drummond and Luján Sport Club per es Torneo Argentino A 2000-01); played the Argentino A and B. The RSSSF row (1999-00 promoted) predates the 2000 foundation: the same printed name may be one of its predecessor clubs.",
+    "fullName": "Asociación Atlética Luján de Cuyo",
+    "founded": 2000
+  },
+  {
+    "id": "nunorco-monteros",
+    "name": "Ñuñorco (Monteros)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_%C3%91u%C3%B1orco",
+      "https://www.rsssf.org/tablesa/argall.html"
+    ],
+    "notes": "RB3-ARG91CL: es Wikipedia club article \"Club Atlético Ñuñorco\": founded 22 Jun 1941. Taken because the lead names Monteros / the league of the printed form. es Torneo Argentino B 1996-97 prints \"Ñuñorco (Monteros)\"; promoted 1997-98, relegated 2005-06 (Argentino B 2005-06 page).",
+    "fullName": "Club Atlético Ñuñorco",
+    "founded": 1941
+  },
+  {
+    "id": "real-arroyo-seco",
+    "name": "Real Arroyo Seco (Arroyo Seco)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Real_Arroyo_Seco",
+      "https://www.rsssf.org/tablesa/argall.html"
+    ],
+    "notes": "RB3-ARG91CL: es Wikipedia club article \"Real Arroyo Seco\": founded 6 Jan 2004. Taken because the lead names Arroyo Seco / the league of the printed form. Article: founded 6 Jan 2004 from a split of Arroyo Seco Athletic Club (a different club, staged `arroyo-seco-a-c-santa-fe`); es Torneo Argentino B 2005-06 has Real Arroyo Seco promoted to the Argentino A.",
+    "fullName": "Club Social y Deportivo Real Arroyo Seco",
+    "founded": 2004
+  },
+  {
+    "id": "san-lorenzo-formosa",
+    "name": "San Lorenzo (Formosa)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_del_Interior_1991-92",
+      "https://www.rsssf.org/tablesa/arg3-92.html"
+    ],
+    "notes": "RB3-ARG91CL stub: es Torneo del Interior 1991-92 prints \"Club Atlético Deportivo Social y Cultural San Lorenzo\" (Formosa flag, \"(F)\"); no article. No es Wikipedia club article found for it by search or title guesses; founding year, ground and colours unknown."
+  },
+  {
+    "id": "san-martin-el-banado",
+    "name": "San Martín (El Bañado)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_del_Interior_1992-93",
+      "https://www.rsssf.org/tablesa/arg3-93.html"
+    ],
+    "notes": "RB3-ARG91CL stub: es Torneo del Interior 1992-93 prints \"Club Atlético San Martín\" (EB = El Bañado, Valle Viejo, Catamarca flag); the page link has no article. No es Wikipedia club article found for it by search or title guesses; founding year, ground and colours unknown."
+  },
+  {
+    "id": "san-martin-monte-coman",
+    "name": "San Martín (Monte Comán)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Argentino_A_1998-99",
+      "https://www.rsssf.org/tablesa/argall.html"
+    ],
+    "notes": "RB3-ARG91CL stub: es Torneo Argentino A 1996-97 to 1998-99 print \"San Martín (MC)\" linked \"Club San Martín (Monte Comán)\" (promoted 1996-97, relegated 1998-99); the article title does not exist. Province not printed on the pages read. No es Wikipedia club article found for it by search or title guesses; founding year, ground and colours unknown."
+  },
+  {
+    "id": "sportivo-ben-hur-rafaela",
+    "name": "Sportivo Ben Hur (Rafaela)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Sportivo_Ben_Hur",
+      "https://www.rsssf.org/tablesa/argall.html",
+      "https://www.rsssf.org/tablesa/arg2-06.html",
+      "https://www.rsssf.org/tablesa/arg2-07.html",
+      "https://www.rsssf.org/tablesa/arg2-08.html"
+    ],
+    "notes": "RB3-ARG91CL: es Wikipedia club article \"Club Sportivo Ben Hur\": founded 17 Jun 1940. Taken because the lead names Rafaela / the league of the printed form. Printed forms \"Sportivo Ben Hur\", \"Sportivo Beh Hur\" (typo) and \"Ben Hur\".",
+    "fullName": "Club Sportivo Ben Hur",
+    "founded": 1940
+  },
+  {
+    "id": "talleres-ssj-sin-identificar",
+    "name": "Talleres (SSJ)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesa/argall.html"
+    ],
+    "notes": "RB3-ARG91CL stub: Printed \"Talleres (SSJ)\" (promoted 2001-02). SSJ is not decoded by any page read; the Jujuy candidate is `talleres-perico`, not assumed. No es Wikipedia club article found for it by search or title guesses; founding year, ground and colours unknown."
+  },
+  {
+    "id": "union-raf-sin-identificar",
+    "name": "Unión (Raf)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesa/argall.html"
+    ],
+    "notes": "RB3-ARG91CL stub: Printed \"Unión (Raf)\" (promoted 2002-03). Not decoded; es Argentino B 2003-04 has \"Unión (S)\" (Sunchales, Liga Rafaelina), not assumed. No es Wikipedia club article found for it by search or title guesses; founding year, ground and colours unknown."
+  },
+  {
+    "id": "villa-mitre-bahia-blanca",
+    "name": "Villa Mitre (Bahía Blanca)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Villa_Mitre",
+      "https://www.rsssf.org/tablesa/argall.html",
+      "https://www.rsssf.org/tablesa/arg2-00.html",
+      "https://www.rsssf.org/tablesa/arg2-98.html",
+      "https://www.rsssf.org/tablesa/arg2-99.html"
+    ],
+    "notes": "RB3-ARG91CL: es Wikipedia club article \"Club Villa Mitre\": founded 14 Aug 1924. Taken because the lead names Bahía Blanca / the league of the printed form. es Torneo Argentino A 1998-99 says Villa Mitre was promoted to the Primera B Nacional that season, as this id does; RSSSF prints \"Villa Mitre (Bahía Blanca)\" in 2006-07.",
+    "fullName": "Club Villa Mitre",
+    "founded": 1924
   }
 ]
