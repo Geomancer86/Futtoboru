@@ -23,6 +23,7 @@ import com.rndmodgames.futtoboru.data.TeamSheet;
 import com.rndmodgames.futtoboru.engine.era.EraRules;
 import com.rndmodgames.futtoboru.engine.era.PostwarRules;
 import com.rndmodgames.futtoboru.engine.era.PostwarRules.SubstituteReason;
+import com.rndmodgames.futtoboru.engine.era.PostwarRules.SubstituteWindow;
 import com.rndmodgames.futtoboru.engine.injuries.HurtMen;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.recruitment.ForeignSheet;
@@ -64,8 +65,22 @@ public final class InstantSubstitutes {
     public static final int TACTICAL_SPAN = 21;
 
     /** The rule of a fixture: who may be replaced and how many men may come on. */
-    public record Rule(SubstituteReason reason, int max) {
+    public record Rule(SubstituteReason reason, int max, SubstituteWindow window) {
         public static final Rule NONE = new Rule(SubstituteReason.NONE, 0);
+
+        /** As before ERA-SUBWIN: a change in any minute. */
+        public Rule(SubstituteReason reason, int max) {
+            this(reason, max, SubstituteWindow.ANY);
+        }
+
+        public Rule {
+            window = window != null ? window : SubstituteWindow.ANY;
+        }
+
+        /** ERA-SUBWIN: true when a change at {@code minute} (the interval is minute 45) is inside the window. */
+        public boolean openAt(int minute) {
+            return window != SubstituteWindow.INTERVAL || minute <= HurtMen.HALF;
+        }
 
         public boolean allows() {
             return reason != null && reason != SubstituteReason.NONE && max > 0;
@@ -118,7 +133,8 @@ public final class InstantSubstitutes {
     /** POL-01: as {@link #rule(java.time.LocalDate, String)}; a friendly takes the era default of {@code homeCountry}. */
     public static Rule rule(java.time.LocalDate date, String competition, String homeCountry) {
         com.rndmodgames.futtoboru.system.data.EraProfile.Resolved r = EraRules.matchAt(date, competition, homeCountry);
-        return new Rule(PostwarRules.substituteReason(r), PostwarRules.maxSubstitutes(r));
+        return new Rule(PostwarRules.substituteReason(r), PostwarRules.maxSubstitutes(r),
+                PostwarRules.substituteWindow(r));
     }
 
     /**
@@ -458,6 +474,14 @@ public final class InstantSubstitutes {
             if (minute >= InstantMatchEngine.FULL_TIME) {
                 continue;
             }
+            if (!rule.openAt(minute)) {
+                // ERA-SUBWIN: hurt in the first half, the change waits no later than the interval; hurt in the
+                // second half, the rule gives no change at all
+                if (i.getMinute() != null && i.getMinute() > HurtMen.HALF) {
+                    continue;
+                }
+                minute = HurtMen.HALF;
+            }
             // SUB-05c (6.4): an outfield man for the keeper: the best handler of the eleven takes the gloves
             Long gloves = slot == 0 && on.getPosition() != Position.GOALKEEPER
                     ? gloves(sheet, squad, out, off, hurt, i.getMinute(), offId)
@@ -639,7 +663,7 @@ public final class InstantSubstitutes {
             return subs;
         }
         Rule rule = rule(fixture);
-        if (rule.reason() != SubstituteReason.ANY) {
+        if (rule.reason() != SubstituteReason.ANY || !rule.openAt(minute)) {
             return subs;
         }
         String stream = "tactic-sub:" + (home ? "home" : "away");
@@ -674,7 +698,7 @@ public final class InstantSubstitutes {
             RandomSource booked, int minute) {
         List<Substitution> made = subs != null ? subs : List.of();
         if (rule == null || rule.reason() != SubstituteReason.ANY || sheet == null || club == null
-                || made.size() >= rule.max() || (order != null && order.keep())) {
+                || made.size() >= rule.max() || (order != null && order.keep()) || !rule.openAt(minute)) {
             return made;
         }
         Quota q = quota != null ? quota : Quota.NONE;
@@ -978,7 +1002,7 @@ public final class InstantSubstitutes {
             return TacticalAt.NONE;
         }
         Rule rule = rule(fixture);
-        if (rule.reason() != SubstituteReason.ANY) {
+        if (rule.reason() != SubstituteReason.ANY || !rule.openAt(minute)) {
             return TacticalAt.NONE;
         }
         Club club = home ? fixture.home() : fixture.away();

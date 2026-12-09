@@ -101,6 +101,7 @@ public final class EraProfile {
      */
     public static final Map<String, List<String>> WORDS = Map.of(
             "rules.substituteReason", List.of("NONE", "GOALKEEPER_INJURY", "INJURY", "ANY"),
+            "rules.substituteBefore", List.of("ANY", "INTERVAL"), // ERA-SUBWIN
             "league.titleTie", List.of("TIEBREAK", "PLAYOFF"),
             "league.relegation", List.of("PLACES", "AVERAGES", "NONE"),
             "league.reelection", List.of("VOTE", "NONE"),
