@@ -21,6 +21,7 @@ import com.rndmodgames.futtoboru.engine.AuthorityManager;
 import com.rndmodgames.futtoboru.engine.season.AllianceFounding;
 import com.rndmodgames.futtoboru.engine.season.FoundingRule;
 import com.rndmodgames.futtoboru.engine.season.Leagues;
+import com.rndmodgames.futtoboru.engine.season.ReElectionManager;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.save.LoadResult;
@@ -58,6 +59,8 @@ class AllianceFoundingBotTest extends BaseTest {
         assertTrue(n >= 6 && n <= 12, n + " clubs");
         for (Club c : alliance.getLeagueClubs()) {
             assertFalse(Leagues.lists(Leagues.topOf(g, "england-fl"), c), c.getName() + " is in the League");
+            // FIX-ALLIANCE-AM (D31): no amateur club by stance (Corinthians, the old boys') is a founder
+            assertFalse(ReElectionManager.amateurClub(c, 1889), c.getName() + " is an amateur club by stance");
         }
         assertTrue(Leagues.inTwoLeagues(g).isEmpty(), "a club in two leagues");
 

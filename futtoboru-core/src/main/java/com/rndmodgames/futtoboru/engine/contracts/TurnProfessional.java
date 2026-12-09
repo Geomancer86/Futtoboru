@@ -18,6 +18,8 @@ import com.rndmodgames.futtoboru.engine.recruitment.CandidateSources;
 import com.rndmodgames.futtoboru.engine.recruitment.Registrations;
 import com.rndmodgames.futtoboru.engine.recruitment.Shortlists;
 import com.rndmodgames.futtoboru.engine.recruitment.Signings;
+import com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar;
+import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.localization.LanguageModLoader;
 
@@ -266,6 +268,22 @@ public final class TurnProfessional {
      * its best amateur (by ability): professional when it can carry the season's wage ({@link Signings#affords}),
      * else semi-professional. One man a week at most, by {@link #AI_CHANCE}. The same function as the player's.
      */
+    /**
+     * FIX-ALLIANCE-AM (D31): true when the data's {@code amateur} band of the season being prepared on {@code day}
+     * ({@link SeasonCalendar#dataSeasonOf}: from 1 April in England) lists the club. A club that enters the world with
+     * that season's squad (Oxford University and Corinthians on 1 April 1889) still reads the closing season's band
+     * for April, which does not name it; its committee does not put its amateurs on wages in those weeks.
+     */
+    static boolean amateurNextSeason(Club club, LocalDate day) {
+        if (club == null || club.getDataId() == null || day == null) {
+            return false;
+        }
+        String country = club.getCountry() != null ? club.getCountry().getDataId() : null;
+        int season = SeasonCalendar.dataSeasonOf(day, country);
+        return ContractBand.AMATEUR.equals(ContractBand.forStanding(
+                DatabaseLoader.getInstance().getContractBands(season), club.getDataId(), ContractBand.OTHER).getStanding());
+    }
+
     public static void aiDaily(SaveGame game, LocalDateTime now, RandomSource root) {
         if (game == null || now == null || root == null || now.getDayOfWeek() != DayOfWeek.MONDAY) {
             return;
@@ -278,6 +296,9 @@ public final class TurnProfessional {
             ContractBand band = bandOf(game, club, day);
             if (band.getSeasonWageMax().signum() <= 0) {
                 continue; // a club of amateurs pays nobody
+            }
+            if (amateurNextSeason(club, day)) {
+                continue; // FIX-ALLIANCE-AM: nor does one the season being prepared lists as amateurs
             }
             int men = club.getPlayers().size();
             int paidMen = 0;
