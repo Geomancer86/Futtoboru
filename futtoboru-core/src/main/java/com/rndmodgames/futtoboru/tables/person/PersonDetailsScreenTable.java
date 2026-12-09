@@ -124,7 +124,7 @@ public class PersonDetailsScreenTable extends VisTable {
     /** LINK-02: the player's own full manager page (the committee, the record, the career, the links he uses). */
     private void buildManagerPage(ManagerDetailsData data, SaveGame save, Person person) {
         float gap = UiTheme.space("sm");
-        add(identityCard(data)).top().left().growX().uniformX().padRight(gap).padBottom(gap);
+        add(identityCard(data, save)).top().left().growX().uniformX().padRight(gap).padBottom(gap);
         add(postCard(data, save)).top().left().growX().uniformX().padBottom(gap);
         row();
         add(recordCard(data)).top().left().growX().uniformX().padRight(gap).padBottom(gap);
@@ -173,7 +173,7 @@ public class PersonDetailsScreenTable extends VisTable {
      */
     private void buildGenericPage(ManagerDetailsData data, SaveGame save) {
         float gap = UiTheme.space("sm");
-        add(identityCard(data)).top().left().growX().uniformX().padRight(gap).padBottom(gap);
+        add(identityCard(data, save)).top().left().growX().uniformX().padRight(gap).padBottom(gap);
         add(roleCard(data, save)).top().left().growX().uniformX().padBottom(gap);
         row();
         // CAREER-08: any secretary's profile: his skills, background, five audiences and spells
@@ -226,7 +226,7 @@ public class PersonDetailsScreenTable extends VisTable {
         return card;
     }
 
-    private VisTable identityCard(ManagerDetailsData d) {
+    private VisTable identityCard(ManagerDetailsData d, SaveGame save) {
         Person p = d.person;
         VisTable card = Cards.card("personal_details");
         pair(card, "name", text(joinName(p)));
@@ -243,6 +243,24 @@ public class PersonDetailsScreenTable extends VisTable {
                 ManagerDetailsData.reputationStars(d.reputation,
                         p == owner ? ManagerDetailsData.SELF_SPREAD : ManagerDetailsData.OTHER_SPREAD),
                 GameFormat.integer(d.reputation), false));
+        // SUCC-08 (D46): what the crowd at his club thinks of him, in words and stars, with why
+        Club postClub = save != null && p.getCurrentClubId() != null ? save.getClubById(p.getCurrentClubId()) : null;
+        if (postClub != null && save.getGameDate() != null) {
+            com.rndmodgames.futtoboru.engine.career.ManagerStanding.live(p, postClub.getId(),
+                    com.rndmodgames.futtoboru.engine.country.CountryContext.of(postClub), save.getGameDate().getYear());
+        }
+        String fansWhy = ManagerDetailsData.fanStandingWhy(p, p.getCurrentClubId());
+        if (fansWhy != null) {
+            int fanTier = com.rndmodgames.futtoboru.engine.career.ManagerStanding.tierAt(p, p.getCurrentClubId());
+            Cards.pair(card, LanguageModLoader.getValue("fans_standing"),
+                    com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.verdict(
+                            ManagerDetailsData.fanStandingWord(fanTier), ManagerDetailsData.fanStandingStars(fanTier),
+                            GameFormat.integer((int) Math.round(
+                                    com.rndmodgames.futtoboru.engine.career.ManagerStanding.pointsAt(p, p.getCurrentClubId()))),
+                            false));
+            Cards.paragraph(card, fansWhy, paragraph()).colspan(2);
+            card.row();
+        }
         // CAREER-02: why it moved, the last three lines (words only)
         for (com.rndmodgames.futtoboru.engine.jobs.FameLog.Entry e : ManagerDetailsData.fameWhy(p, FAME_LINES)) {
             Cards.paragraph(card, ManagerDetailsData.fameWhyLine(e), paragraph()).colspan(2);

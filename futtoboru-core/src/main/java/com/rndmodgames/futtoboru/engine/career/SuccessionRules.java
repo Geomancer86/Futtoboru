@@ -58,6 +58,11 @@ public final class SuccessionRules {
         return TABLE.value("legacy-flat", kind + "." + part, country, year, 0);
     }
 
+    /** SUCC-08 (4.4): a fan-standing number: {@code honour}, {@code derby-win}, {@code derby-loss}, {@code year}, {@code band}, {@code ex-player-carry} */
+    public static double fanStanding(String key, String country, int year) {
+        return TABLE.value("fan-standing", key, country, year, 0);
+    }
+
     /** SUCC-02 (4.3): a language number: {@code heir.min-level}, {@code heir.step}, {@code protege.club-years}, ... */
     public static double language(String key, String country, int year) {
         return TABLE.value("language", key, country, year, 0);

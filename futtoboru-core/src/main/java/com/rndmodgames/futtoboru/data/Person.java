@@ -131,6 +131,8 @@ public class Person implements Serializable {
     private Integer legacyTrust;
     /** SUCC-02: the fan standing a predecessor's legacy left him at his club (points, may be negative); optional */
     private Integer legacyFans;
+    /** SUCC-08: his standing with the fans of each club he has held the top post at (club id to standing); optional */
+    private java.util.Map<Long, ManagerFans> managerFans;
     /** CAREER-12: the retirement letters sent to him (1 may retire, 2 asked to); optional */
     private Integer retirementLetter;
     /** CAREER-12: since when he has had no post (first seen); optional */
@@ -205,6 +207,19 @@ public class Person implements Serializable {
 
     public void setLegacyFans(Integer legacyFans) {
         this.legacyFans = legacyFans;
+    }
+
+    /** SUCC-08: his record and standing at this club, or null when he has none yet */
+    public ManagerFans managerFansAt(Long clubId) {
+        return managerFans == null || clubId == null ? null : managerFans.get(clubId);
+    }
+
+    /** SUCC-08: his record and standing at this club, created on first use */
+    public ManagerFans managerFansOrCreate(Long clubId) {
+        if (managerFans == null) {
+            managerFans = new java.util.LinkedHashMap<>();
+        }
+        return managerFans.computeIfAbsent(clubId, k -> new ManagerFans());
     }
 
     public int getRetirementLetter() {
