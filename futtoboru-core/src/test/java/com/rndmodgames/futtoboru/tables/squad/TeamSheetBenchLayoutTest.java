@@ -104,6 +104,7 @@ class TeamSheetBenchLayoutTest extends BaseTest {
     }
 
     private static void inWindow(Actor box) {
+        TeamSheetHost.reveal(box);
         Actor at = box;
         float x = 0;
         float y = 0;
@@ -137,8 +138,7 @@ class TeamSheetBenchLayoutTest extends BaseTest {
         Stage stage = stage();
         try {
             TeamSheetEditor editor = new TeamSheetEditor();
-            editor.setFillParent(true);
-            stage.addActor(editor);
+            TeamSheetHost.host(stage, editor);
             editor.setLawsDate(LocalDate.of(1965, 10, 20));
             editor.setGame(game);
             com.rndmodgames.futtoboru.data.Match tie = new com.rndmodgames.futtoboru.data.Match();
@@ -168,8 +168,7 @@ class TeamSheetBenchLayoutTest extends BaseTest {
         Stage stage = stage();
         try {
             TeamSheetEditor editor = new TeamSheetEditor();
-            editor.setFillParent(true);
-            stage.addActor(editor);
+            TeamSheetHost.host(stage, editor);
             editor.setLawsDate(LocalDate.of(1888, 12, 8));
             editor.setGame(game);
             com.rndmodgames.futtoboru.data.Match next = new com.rndmodgames.futtoboru.data.Match();

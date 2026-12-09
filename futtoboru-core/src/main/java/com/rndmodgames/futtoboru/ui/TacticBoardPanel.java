@@ -225,7 +225,7 @@ public class TacticBoardPanel extends VisTable {
         inspector = new VisTable(); // TB-04
         inspector.setName(INSPECTOR_AREA);
         inspector.top().left();
-        add(inspector).top().left().prefWidth(UiTheme.size("tactics.side.w"))
+        add(inspector).top().left().fillX().prefWidth(UiTheme.size("tactics.side.w"))
                 .minWidth(UiTheme.size("tactics.side.min.w")).padLeft(UiTheme.space("xs"));
         row();
 
