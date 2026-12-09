@@ -1,0 +1,569 @@
+{
+ "note": "Printed names reused on an existing staged id by something less than an exact name at the same club. method: exact-name-otherclub / loose-first-last-otherclub = same first+last name at another club (probable); club-surname = same club and surname, first initial matches (probable); club-surname-multi / +dupes: = several staged ids for one man, the one used in most squads was taken, the others are listed after the colon (dedupe candidates); override = chosen by hand.",
+ "pairs": [
+  {
+   "printed": "Alberto José Poletti",
+   "club": "estudiantes-la-plata",
+   "id": "alberto-jose-poletti-1946",
+   "method": "override"
+  },
+  {
+   "printed": "Ramón Alberto Aguirre Suárez",
+   "club": "estudiantes-la-plata",
+   "id": "ramon-aguirre-suarez-1944",
+   "method": "club-surname"
+  },
+  {
+   "printed": "Hugo Spadaro",
+   "club": "estudiantes-la-plata",
+   "id": "hugo-spadaro-1865",
+   "method": "override"
+  },
+  {
+   "printed": "Oscar Miguel Malbernat",
+   "club": "estudiantes-la-plata",
+   "id": "oscar-malbernat-1944",
+   "method": "club-surname-multi+dupes:oscar-miguel-malbernat-candela-1944"
+  },
+  {
+   "printed": "Carlos Oscar Pachamé",
+   "club": "estudiantes-la-plata",
+   "id": "carlos-pachame-1944",
+   "method": "club-surname-multi+dupes:carlos-pachame-1944-2"
+  },
+  {
+   "printed": "Carlos Salvador Bilardo",
+   "club": "estudiantes-la-plata",
+   "id": "carlos-bilardo-1865",
+   "method": "club-surname-multi+dupes:carlos-salvador-bilardo-digiano-1938"
+  },
+  {
+   "printed": "Marcos Norberto Conigliario",
+   "club": "estudiantes-la-plata",
+   "id": "marcos-conigliaro-1942",
+   "method": "override"
+  },
+  {
+   "printed": "Juan Miguel Echecopar",
+   "club": "estudiantes-la-plata",
+   "id": "juan-echecopar-1946",
+   "method": "club-surname"
+  },
+  {
+   "printed": "Juan Ramón Verón",
+   "club": "estudiantes-la-plata",
+   "id": "juan-ramon-veron-1944",
+   "method": "exact-name+club+dupes:juan-ramon-veron-1944-2"
+  },
+  {
+   "printed": "Antonino Rodolfo Spilinga",
+   "club": "racing-club-avellaneda",
+   "id": "antonino-rodolfo-spilinga-1865",
+   "method": "exact-name-otherclub"
+  },
+  {
+   "printed": "Nelson Pedro Chabay",
+   "club": "racing-club-avellaneda",
+   "id": "nelson-chabay-1865",
+   "method": "club-surname"
+  },
+  {
+   "printed": "Miguel Ángel Mori",
+   "club": "racing-club-avellaneda",
+   "id": "miguel-mori-1943",
+   "method": "club-surname"
+  },
+  {
+   "printed": "João Cardoso Esteves",
+   "club": "racing-club-avellaneda",
+   "id": "joao-cardoso-1865",
+   "method": "club-surname"
+  },
+  {
+   "printed": "Fernando David Parenti",
+   "club": "racing-club-avellaneda",
+   "id": "fernando-parenti-1865",
+   "method": "club-surname"
+  },
+  {
+   "printed": "Norberto Santiago Raffo",
+   "club": "racing-club-avellaneda",
+   "id": "norberto-raffo-1939",
+   "method": "club-surname"
+  },
+  {
+   "printed": "Humberto Dionisio Maschio",
+   "club": "racing-club-avellaneda",
+   "id": "humberto-maschio-1937",
+   "method": "club-surname"
+  },
+  {
+   "printed": "Ricardo Elbio Pavoni",
+   "club": "club-atletico-independiente",
+   "id": "ricardo-pavoni-1943",
+   "method": "club-surname-multi+dupes:ricardo-elbio-pavoni-cuneo-1943"
+  },
+  {
+   "printed": "Roberto Oscar Ferreiro",
+   "club": "club-atletico-independiente",
+   "id": "roberto-ferreiro-1935",
+   "method": "club-surname"
+  },
+  {
+   "printed": "José Omar Pastoriza",
+   "club": "club-atletico-independiente",
+   "id": "jose-pastoriza-1942",
+   "method": "club-surname"
+  },
+  {
+   "printed": "Raúl Emilio Bernao",
+   "club": "club-atletico-independiente",
+   "id": "raul-bernao-1941",
+   "method": "club-surname"
+  },
+  {
+   "printed": "Osvaldo Luis Mura",
+   "club": "club-atletico-independiente",
+   "id": "osvaldo-mura-1942",
+   "method": "club-surname"
+  },
+  {
+   "printed": "Raúl Armando Savoy",
+   "club": "club-atletico-independiente",
+   "id": "raul-savoy-1940",
+   "method": "club-surname-multi+dupes:raul-savoy-club-atletico-independiente-1865"
+  },
+  {
+   "printed": "Roberto Aníbal Tarabini",
+   "club": "club-atletico-independiente",
+   "id": "roberto-tarabini-1865",
+   "method": "club-surname"
+  },
+  {
+   "printed": "Agustín Mario Cejas",
+   "club": "racing-club-avellaneda",
+   "id": "agustin-cejas-1945",
+   "method": "club-surname"
+  },
+  {
+   "printed": "Enrique Ernesto Wolff",
+   "club": "racing-club-avellaneda",
+   "id": "enrique-wolff-1949",
+   "method": "loose-first-last-otherclub"
+  },
+  {
+   "printed": "Oscar Osvaldo Calics",
+   "club": "san-lorenzo-de-almagro",
+   "id": "oscar-calics-1939",
+   "method": "club-surname"
+  },
+  {
+   "printed": "Antonio Rosl",
+   "club": "san-lorenzo-de-almagro",
+   "id": "antonio-rosl-1944",
+   "method": "exact-name-otherclub"
+  },
+  {
+   "printed": "Rafael José Albrecht",
+   "club": "san-lorenzo-de-almagro",
+   "id": "rafael-albrecht-1941",
+   "method": "club-surname"
+  },
+  {
+   "printed": "Pedro Alexis González",
+   "club": "san-lorenzo-de-almagro",
+   "id": "pedro-gonzalez-1865",
+   "method": "club-surname"
+  },
+  {
+   "printed": "Rodolfo José Fischer",
+   "club": "san-lorenzo-de-almagro",
+   "id": "rodolfo-fischer-1944",
+   "method": "club-surname-multi+dupes:rodolfo-jose-fischer-eichler-1944"
+  },
+  {
+   "printed": "Carlos José Veglio",
+   "club": "san-lorenzo-de-almagro",
+   "id": "carlos-veglio-1946",
+   "method": "loose-first-last-otherclub"
+  },
+  {
+   "printed": "Eduardo Raúl Flores",
+   "club": "estudiantes-la-plata",
+   "id": "eduardo-flores-1944",
+   "method": "club-surname"
+  },
+  {
+   "printed": "Roberto Alfredo Perfumo",
+   "club": "racing-club-avellaneda",
+   "id": "roberto-perfumo-1942",
+   "method": "club-surname"
+  },
+  {
+   "printed": "Rubén Osvaldo Díaz",
+   "club": "racing-club-avellaneda",
+   "id": "ruben-oswaldo-diaz-1865",
+   "method": "club-surname-multi+dupes:ruben-osvaldo-diaz-figueras-1946"
+  },
+  {
+   "printed": "Juan Carlos Rulli",
+   "club": "racing-club-avellaneda",
+   "id": "juan-carlos-rulli-1937",
+   "method": "exact-name+club+dupes:juan-carlos-rulli-1865"
+  },
+  {
+   "printed": "Roberto Marcelo Salomone",
+   "club": "racing-club-avellaneda",
+   "id": "roberto-salomone-1865",
+   "method": "loose-first-last-otherclub"
+  },
+  {
+   "printed": "José Miguel Marín",
+   "club": "velez-sarsfield",
+   "id": "jose-marin-1865",
+   "method": "club-surname"
+  },
+  {
+   "printed": "Iselín Santos Ovejero",
+   "club": "velez-sarsfield",
+   "id": "iselin-ovejero-1865",
+   "method": "club-surname-multi+dupes:iselino-santos-ovejero-maya-1945"
+  },
+  {
+   "printed": "Luis María Atela",
+   "club": "velez-sarsfield",
+   "id": "luis-atela-1865",
+   "method": "club-surname"
+  },
+  {
+   "printed": "Luis Gregorio Gallo",
+   "club": "velez-sarsfield",
+   "id": "luis-gallo-1865",
+   "method": "club-surname-multi+dupes:luis-gregorio-gallo-coronel-1945"
+  },
+  {
+   "printed": "José Demetrio Solórzano",
+   "club": "velez-sarsfield",
+   "id": "jose-solorzano-1865",
+   "method": "club-surname"
+  },
+  {
+   "printed": "José Luis Luna",
+   "club": "velez-sarsfield",
+   "id": "jose-luis-luna-1940",
+   "method": "exact-name-otherclub"
+  },
+  {
+   "printed": "Raúl Alberto Poncio",
+   "club": "chacarita-juniors",
+   "id": "raul-poncio-1865",
+   "method": "loose-first-last-otherclub"
+  },
+  {
+   "printed": "Ángel Hugo Bargas",
+   "club": "chacarita-juniors",
+   "id": "angel-bargas-1865",
+   "method": "club-surname"
+  },
+  {
+   "printed": "Ángel Alberto Marcos",
+   "club": "chacarita-juniors",
+   "id": "angel-marcos-1943",
+   "method": "loose-first-last-otherclub"
+  },
+  {
+   "printed": "Juan Carlos Puntorero",
+   "club": "chacarita-juniors",
+   "id": "juan-carlos-puntorero-1942",
+   "method": "exact-name-otherclub"
+  },
+  {
+   "printed": "Hugo Raúl Carballo",
+   "club": "river-plate-buenos-aires",
+   "id": "hugo-raul-carballo-1865",
+   "method": "exact-name-otherclub"
+  },
+  {
+   "printed": "Miguel Ángel López",
+   "club": "river-plate-buenos-aires",
+   "id": "miguel-angel-lopez-1942",
+   "method": "exact-name-otherclub"
+  },
+  {
+   "printed": "Abel Omar Vieytez",
+   "club": "river-plate-buenos-aires",
+   "id": "abel-vieytez-1865",
+   "method": "club-surname"
+  },
+  {
+   "printed": "Roberto Oscar Ferreiro",
+   "club": "river-plate-buenos-aires",
+   "id": "roberto-ferreiro-1935",
+   "method": "loose-first-last-otherclub"
+  },
+  {
+   "printed": "Juan Carlos Trebucq",
+   "club": "river-plate-buenos-aires",
+   "id": "juan-carlos-trebucq-1945",
+   "method": "exact-name-otherclub"
+  },
+  {
+   "printed": "Daniel Germán Onega",
+   "club": "river-plate-buenos-aires",
+   "id": "daniel-onega-1945",
+   "method": "club-surname"
+  },
+  {
+   "printed": "José Alberto Pérez",
+   "club": "river-plate-buenos-aires",
+   "id": "jose-alberto-perez-1947",
+   "method": "exact-name-otherclub"
+  },
+  {
+   "printed": "Reinaldo Carlos Merlo",
+   "club": "river-plate-buenos-aires",
+   "id": "reinaldo-merlo-1950",
+   "method": "club-surname"
+  },
+  {
+   "printed": "Rubén José Suñe",
+   "club": "boca-juniors",
+   "id": "ruben-sune-1947",
+   "method": "club-surname"
+  },
+  {
+   "printed": "Norberto Rubén Madurga",
+   "club": "boca-juniors",
+   "id": "norberto-madurga-1944",
+   "method": "club-surname"
+  },
+  {
+   "printed": "Roberto Domingo Rogel",
+   "club": "boca-juniors",
+   "id": "roberto-domingo-rogel-1944",
+   "method": "exact-name-otherclub"
+  },
+  {
+   "printed": "Ramón Héctor Ponce",
+   "club": "boca-juniors",
+   "id": "ramon-ponce-1948",
+   "method": "club-surname"
+  },
+  {
+   "printed": "Ángel Clemente Rojas",
+   "club": "boca-juniors",
+   "id": "angel-clemente-rojas-1865",
+   "method": "exact-name+club+dupes:angel-clemente-rojas-1944-2"
+  },
+  {
+   "printed": "Raúl Armando Savoy",
+   "club": "boca-juniors",
+   "id": "raul-savoy-1940",
+   "method": "override"
+  },
+  {
+   "printed": "Roberto Rodolfo Aguirre",
+   "club": "racing-club-avellaneda",
+   "id": "roberto-aguirre-1942",
+   "method": "loose-first-last-otherclub"
+  },
+  {
+   "printed": "Carlos Vicente Squeo",
+   "club": "racing-club-avellaneda",
+   "id": "carlos-squeo-1948",
+   "method": "club-surname"
+  },
+  {
+   "printed": "Jorge Domínguez",
+   "club": "racing-club-avellaneda",
+   "id": "jorge-dominguez-1865",
+   "method": "exact-name-otherclub"
+  },
+  {
+   "printed": "Eduardo Alberto Commisso",
+   "club": "club-atletico-independiente",
+   "id": "eduardo-commisso-1948",
+   "method": "club-surname"
+  },
+  {
+   "printed": "Eduardo Andrés Maglioni",
+   "club": "club-atletico-independiente",
+   "id": "eduardo-maglioni-1946",
+   "method": "club-surname"
+  },
+  {
+   "printed": "Héctor Casimiro Yazalde",
+   "club": "club-atletico-independiente",
+   "id": "hector-yazalde-1946",
+   "method": "loose-first-last-otherclub"
+  },
+  {
+   "printed": "Vicente de la Mata II",
+   "club": "club-atletico-independiente",
+   "id": "vicente-de-la-mata-1944",
+   "method": "club-surname"
+  },
+  {
+   "printed": "Alejandro Estanislao Semenewicz",
+   "club": "club-atletico-independiente",
+   "id": "alejandro-semenewicz-1949",
+   "method": "club-surname"
+  },
+  {
+   "printed": "Rubén José Suñé",
+   "club": "boca-juniors",
+   "id": "ruben-sune-1947",
+   "method": "club-surname"
+  },
+  {
+   "printed": "Jorge Antonio Coch",
+   "club": "boca-juniors",
+   "id": "jorge-coch-1865",
+   "method": "loose-first-last-otherclub"
+  },
+  {
+   "printed": "José Rubén Palacios",
+   "club": "boca-juniors",
+   "id": "jose-palacios-1865",
+   "method": "club-surname"
+  },
+  {
+   "printed": "Oscar Antono Pianetti",
+   "club": "boca-juniors",
+   "id": "oscar-pianetti-1942",
+   "method": "club-surname"
+  },
+  {
+   "printed": "Ramón Quiroga",
+   "club": "rosario-central",
+   "id": "ramon-quiroga-1950",
+   "method": "exact-name-otherclub"
+  },
+  {
+   "printed": "Jorge Carrascosa",
+   "club": "rosario-central",
+   "id": "jorge-carrascosa-1948",
+   "method": "exact-name-otherclub"
+  },
+  {
+   "printed": "Ángel Antonio Landucci",
+   "club": "rosario-central",
+   "id": "angel-landucci-1865",
+   "method": "loose-first-last-otherclub"
+  },
+  {
+   "printed": "Agustín Alberto Balbuena",
+   "club": "rosario-central",
+   "id": "agustin-balbuena-1945",
+   "method": "loose-first-last-otherclub"
+  },
+  {
+   "printed": "Norberto Menutti",
+   "club": "rosario-central",
+   "id": "norberto-americo-menutti-1943",
+   "method": "loose-first-last-otherclub"
+  },
+  {
+   "printed": "Ángel Landucci",
+   "club": "rosario-central",
+   "id": "angel-landucci-1865",
+   "method": "exact-name-otherclub"
+  },
+  {
+   "printed": "Agustín Irusta",
+   "club": "san-lorenzo-de-almagro",
+   "id": "agustin-enrique-irusta-1942",
+   "method": "club-surname"
+  },
+  {
+   "printed": "Ramón Heredia",
+   "club": "san-lorenzo-de-almagro",
+   "id": "ramon-heredia-1951",
+   "method": "exact-name-otherclub"
+  },
+  {
+   "printed": "Rubén Ayala",
+   "club": "san-lorenzo-de-almagro",
+   "id": "ruben-ayala-1950",
+   "method": "exact-name-otherclub"
+  },
+  {
+   "printed": "Rubén Oscar Glaría",
+   "club": "san-lorenzo-de-almagro",
+   "id": "ruben-glaria-1948",
+   "method": "club-surname"
+  },
+  {
+   "printed": "Ramón Armando Heredia",
+   "club": "san-lorenzo-de-almagro",
+   "id": "ramon-heredia-1951",
+   "method": "loose-first-last-otherclub"
+  },
+  {
+   "printed": "Enrique Salvador Chazarreta",
+   "club": "san-lorenzo-de-almagro",
+   "id": "enrique-chazarreta-1947",
+   "method": "club-surname"
+  },
+  {
+   "printed": "Rubén Hugo Ayala",
+   "club": "san-lorenzo-de-almagro",
+   "id": "ruben-ayala-1950",
+   "method": "loose-first-last-otherclub"
+  },
+  {
+   "printed": "José Francisco Sanfilippo",
+   "club": "san-lorenzo-de-almagro",
+   "id": "jose-sanfilippo-1935",
+   "method": "club-surname"
+  },
+  {
+   "printed": "Hugo Raúl Carballo",
+   "club": "club-atletico-atlanta",
+   "id": "hugo-raul-carballo-1865",
+   "method": "exact-name-otherclub"
+  },
+  {
+   "printed": "Rubén Andrés Cano",
+   "club": "club-atletico-atlanta",
+   "id": "ruben-cano-1951",
+   "method": "loose-first-last-otherclub"
+  },
+  {
+   "printed": "Enrique Salvadro Chazarreta",
+   "club": "san-lorenzo-de-almagro",
+   "id": "enrique-chazarreta-1947",
+   "method": "club-surname"
+  },
+  {
+   "printed": "Oscar Alberto Ortiz",
+   "club": "san-lorenzo-de-almagro",
+   "id": "oscar-ortiz-1953",
+   "method": "loose-first-last-otherclub"
+  },
+  {
+   "printed": "Osvaldo Alejandro Pérez",
+   "club": "river-plate-buenos-aires",
+   "id": "osvaldo-perez-1942",
+   "method": "loose-first-last-otherclub"
+  },
+  {
+   "printed": "Ernesto Enrique Mastrángelo",
+   "club": "river-plate-buenos-aires",
+   "id": "ernesto-mastrangelo-1948",
+   "method": "loose-first-last-otherclub"
+  },
+  {
+   "printed": "Norberto Osvaldo Alonso",
+   "club": "river-plate-buenos-aires",
+   "id": "norberto-alonso-1953",
+   "method": "club-surname"
+  },
+  {
+   "printed": "Néstor Leonel Scotta",
+   "club": "river-plate-buenos-aires",
+   "id": "nestor-scotta-1948",
+   "method": "loose-first-last-otherclub"
+  }
+ ]
+}
