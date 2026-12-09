@@ -3,6 +3,7 @@ package com.rndmodgames.futtoboru.engine.internationals;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
+import static org.junit.jupiter.api.Assertions.assertNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.time.LocalDate;
@@ -118,6 +119,39 @@ class CallUpSelectionDataTests extends BaseTest {
         NationalData some = withRow("\"perClub\": 3, \"amateurBonus\": 0.2,");
         assertEquals(0.2, CallUps.score(gent, "england", some.selection("england", OVAL).rules())
                 - CallUps.score(gent, "england", none.selection("england", OVAL).rules()), 1e-9);
+    }
+
+    /** NAT-D-DATA (D88): the sourced 1946-1972 rows: who picked, by date. */
+    @Test
+    void theSourcedRowsNameWhoPicked() {
+        NationalData n = shipped();
+        Player p = man(9, "Moore", "england", 15f);
+        CallUps.Fixture f50 = new CallUps.Fixture("c", LocalDate.of(1950, 6, 25), "england", "chile", "Rio", "World Cup");
+        String e50 = CallUps.body(new CallUps.Pick(p, stars(1), f50, "england"), "England", "25 Jun 1950",
+                n.selection("england", f50.date()));
+        assertTrue(e50.contains("committee"), e50);
+        assertTrue(e50.contains("has chosen"), e50);
+        assertFalse(e50.contains("Ramsey"), e50);
+        assertEquals("manager", n.selection("england", LocalDate.of(1963, 5, 1)).mode());
+        assertEquals("committee-manager", n.selection("england", LocalDate.of(1963, 4, 30)).mode());
+
+        assertEquals("committee", n.selection("scotland", LocalDate.of(1964, 5, 1)).mode());
+        assertNull(n.selection("scotland", LocalDate.of(1964, 5, 1)).person());
+        assertEquals("Jock Stein", n.selection("scotland", LocalDate.of(1965, 11, 9)).person());
+        assertEquals("Malky MacDonald", n.selection("scotland", LocalDate.of(1966, 11, 1)).person());
+        NationalData.Selection brown = n.selection("scotland", LocalDate.of(1968, 4, 6));
+        assertEquals("manager", brown.mode());
+        CallUps.Fixture f68 = new CallUps.Fixture("d", LocalDate.of(1968, 4, 6), "scotland", "england", "Hampden", "c");
+        String s68 = CallUps.body(new CallUps.Pick(p, stars(1), f68, "scotland"), "Scotland", "6 Apr 1968", brown);
+        assertTrue(s68.contains("Mr Brown"), s68);
+        assertEquals("Tommy Docherty", n.selection("scotland", LocalDate.of(1971, 9, 12)).person());
+        assertEquals("Tommy Docherty", n.selection("scotland", LocalDate.of(1972, 6, 1)).person());
+
+        assertEquals("Juan Carlos Lorenzo", n.selection("argentina", LocalDate.of(1966, 7, 17)).person());
+        assertFalse(n.selection("argentina", LocalDate.of(1966, 7, 17)).leagueStops(), "AFA Cronicas 1966 pp.30-31");
+        assertFalse(n.selection("argentina", LocalDate.of(1969, 8, 1)).leagueStops());
+        assertEquals("Juan Jose Pizzuti", n.selection("argentina", LocalDate.of(1971, 3, 1)).person());
+        assertEquals("Omar Sivori", n.selection("argentina", LocalDate.of(1973, 3, 1)).person());
     }
 
     @Test

@@ -13,9 +13,10 @@
     "confidence": "placeholder",
     "sources": [
       "https://en.wikipedia.org/wiki/British_Home_Championship",
-      "docs/design/NATIONAL_SIDES.md"
+      "docs/design/NATIONAL_SIDES.md",
+      "docs/data/staging/RESEARCH_RES_NAT_ENGSCO.md (RES-NAT-ENGSCO, D88)"
     ],
-    "notes": "NAT-01 (D30): shape only; the fixtures stay in home_championship.json, which CallUps reads. Round robin of four, title shared on level points (NATIONAL_SIDES 4)."
+    "notes": "NAT-01 (D30): shape only; the fixtures stay in home_championship.json, which CallUps reads. Round robin of four, title shared on level points (NATIONAL_SIDES 4). NAT-D-ENG/SCO (D88): the 1966-67 and 1967-68 editions double as European Nations' Cup qualifying Group 8 (RES-NAT-ENGSCO, two reads); fixtures bunched at the end of the season, sometimes inside a few days."
   },
   {
     "id": "world-cup-1966",
@@ -43,8 +44,19 @@
     "noticeDays": 7,
     "squad": 22,
     "players": 11,
-    "quota": [3, 7, 6, 6],
-    "gain": [8, 6, 4, 3, 2],
+    "quota": [
+      3,
+      7,
+      6,
+      6
+    ],
+    "gain": [
+      8,
+      6,
+      4,
+      3,
+      2
+    ],
     "finalReplay": true,
     "confidence": "placeholder",
     "sources": [
@@ -68,8 +80,31 @@
     "confidence": "placeholder",
     "sources": [
       "https://en.wikipedia.org/wiki/UEFA_Euro_1968",
+      "docs/design/NATIONAL_SIDES.md",
+      "docs/data/staging/RESEARCH_RES_NAT_ENGSCO.md (RES-NAT-ENGSCO, D88)"
+    ],
+    "notes": "NAT-01 (D30): qualifying in 8 groups (the Home Championships 1966-67 and 1967-68 are Group 8), quarter-finals over two legs, finals in Italy (NATIONAL_SIDES 4; verify). NAT-D-ENG/SCO (D88): Group 8 = the results of the 1966-67 and 1967-68 British Home Championships (31 teams in 8 groups; named European Nations' Cup until renamed European Championship in 1968; RES-NAT-ENGSCO, two reads). England won it (P6 W4 D1 L1, 9 pts), beat Spain in the quarter-final and finished third; Scotland second (8 pts)."
+  },
+  {
+    "id": "world-cup-1970",
+    "name": "FIFA World Cup 1970",
+    "kind": "tournament",
+    "from": 1970,
+    "until": 1970,
+    "sides": 16,
+    "groups": 4,
+    "pointsForWin": 2,
+    "tieBreaks": [
+      "goal-average"
+    ],
+    "squad": 22,
+    "players": 11,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup",
+      "docs/data/staging/RESEARCH_RES_NAT_ENGSCO.md (RES-NAT-ENGSCO, D88)",
       "docs/design/NATIONAL_SIDES.md"
     ],
-    "notes": "NAT-01 (D30): qualifying in 8 groups (the Home Championships 1966-67 and 1967-68 are Group 8), quarter-finals over two legs, finals in Italy (NATIONAL_SIDES 4; verify)."
+    "notes": "NAT-D-ENG/SCO (D88): squad limit 22 (RES-NAT-ENGSCO, one read); the first World Cup with substitutes (first used: Puzach), but how many a team may use is not printed (the en World Cup page implies two per team, placeholder; the schema has no substitutes field yet). Shape (16 sides, 4 groups) as 1966, placeholder; England qualified automatically as holders, Scotland finished second in UEFA Group 7 behind West Germany (7 pts from 6). No fixtures: the engine does not play it."
   }
 ]

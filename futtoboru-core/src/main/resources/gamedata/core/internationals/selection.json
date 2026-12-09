@@ -32,12 +32,13 @@
     "clubMustRelease": false,
     "leagueStops": false,
     "picksAbroad": true,
-    "confidence": "placeholder",
+    "confidence": "medium",
     "sources": [
       "https://en.wikipedia.org/wiki/Walter_Winterbottom",
-      "docs/design/NATIONAL_SIDES.md"
+      "https://en.wikipedia.org/wiki/England_national_football_team",
+      "docs/data/staging/RESEARCH_RES_NAT_ENGSCO.md (RES-NAT-ENGSCO, D88)"
     ],
-    "notes": "NAT-01 (D30): placeholder from NATIONAL_SIDES 2 (B-NAT-1 will source it). Winterbottom manager, committee kept the final say (verify). NAT-03: perClub 3, home-championship side 11, England amateurBonus 0.05, Scotland sfaBan: the old Java constants of CallUps, values unchanged (placeholder, D30).",
+    "notes": "NAT-D-ENG/SCO (D88): the FA selection committee picked the squad under manager Walter Winterbottom, 1946-1962 (RES-NAT-ENGSCO, one read each); the letter reads the committee chose, with Mr Winterbottom. Row ends 1 May 1963, when Ramsey's term began. clubMustRelease, leagueStops, picksAbroad, perClub, squads, amateurBonus, sfaBan: not found in the sources read, still the placeholder values (D30). Part-time or full-time not found.",
     "perClub": 3,
     "squads": [
       {
@@ -56,12 +57,13 @@
     "clubMustRelease": true,
     "leagueStops": false,
     "picksAbroad": true,
-    "confidence": "placeholder",
+    "confidence": "medium",
     "sources": [
       "https://en.wikipedia.org/wiki/Alf_Ramsey",
-      "docs/design/NATIONAL_SIDES.md"
+      "https://en.wikipedia.org/wiki/England_national_football_team",
+      "docs/data/staging/RESEARCH_RES_NAT_ENGSCO.md (RES-NAT-ENGSCO, D88)"
     ],
-    "notes": "NAT-01 (D30): placeholder from NATIONAL_SIDES 2 (B-NAT-1 will source it). Ramsey, full selection power (verify). NAT-03: perClub 3, home-championship side 11, England amateurBonus 0.05, Scotland sfaBan: the old Java constants of CallUps, values unchanged (placeholder, D30).",
+    "notes": "NAT-D-ENG/SCO (D88): Ramsey agreed to take charge on 25 Oct 1962 and began formally on 1 May 1963; he demanded complete control of squad selection, previously a committee matter. The word 'sole' is not printed in either article (gap kept); the pages differ on the start year (1962 vs 1963), so the row starts 1 May 1963 and the agreement date lives here. Mode manager: he picks. clubMustRelease, leagueStops, picksAbroad, perClub, squads, amateurBonus, sfaBan: not found in the sources read, still the placeholder values (D30). clubMustRelease true is still the old placeholder.",
     "perClub": 3,
     "squads": [
       {
@@ -81,12 +83,13 @@
     "clubMustRelease": false,
     "leagueStops": false,
     "picksAbroad": false,
-    "confidence": "placeholder",
+    "confidence": "medium",
     "sources": [
       "https://en.wikipedia.org/wiki/Scotland_national_football_team",
-      "docs/design/NATIONAL_SIDES.md"
+      "docs/design/NATIONAL_SIDES.md",
+      "docs/data/staging/RESEARCH_RES_NAT_ENGSCO.md (RES-NAT-ENGSCO, D88)"
     ],
-    "notes": "NAT-01 (D30): placeholder from NATIONAL_SIDES 2 (B-NAT-1 will source it). SFA selectors. The SFA bar on Anglo-Scots (1888 on) is picksAbroad false; its end is to verify (NAT-03 moves the rule to data). NAT-03: perClub 3, home-championship side 11, England amateurBonus 0.05, Scotland sfaBan: the old Java constants of CallUps, values unchanged (placeholder, D30).",
+    "notes": "NAT-01 (D30): placeholder from NATIONAL_SIDES 2 (B-NAT-1 will source it). SFA selectors. The SFA bar on Anglo-Scots (1888 on) is picksAbroad false; its end is to verify (NAT-03 moves the rule to data). NAT-03: perClub 3, home-championship side 11, England amateurBonus 0.05, Scotland sfaBan: the old Java constants of CallUps, values unchanged (placeholder, D30). NAT-D-ENG/SCO: the SFA committee chose the team until Beattie in 1954 (RES-NAT-ENGSCO).",
     "perClub": 3,
     "squads": [
       {
@@ -104,11 +107,13 @@
     "clubMustRelease": false,
     "leagueStops": false,
     "picksAbroad": true,
-    "confidence": "placeholder",
+    "confidence": "medium",
     "sources": [
-      "docs/design/NATIONAL_SIDES.md"
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team",
+      "https://en.wikipedia.org/wiki/List_of_Scotland_national_football_team_managers",
+      "docs/data/staging/RESEARCH_RES_NAT_ENGSCO.md (RES-NAT-ENGSCO, D88)"
     ],
-    "notes": "NAT-01 (D30): placeholder from NATIONAL_SIDES 2 (B-NAT-1 will source it). Part-time managers with the SFA committee still choosing at times (verify). NAT-03: perClub 3, home-championship side 11, England amateurBonus 0.05, Scotland sfaBan: the old Java constants of CallUps, values unchanged (placeholder, D30).",
+    "notes": "NAT-D-ENG/SCO (D88): first manager Andy Beattie 1954, part-time (alongside Huddersfield Town); the SFA committee kept picking after him and between managers (RES-NAT-ENGSCO). Row end 1 Jan 1955 is a placeholder (only 'Beattie 1954' is printed). clubMustRelease, leagueStops, picksAbroad, perClub, squads, amateurBonus, sfaBan: not found in the sources read, still the placeholder values (D30). ",
     "perClub": 3,
     "squads": [
       {
@@ -117,7 +122,184 @@
       }
     ],
     "sfaBan": true,
-    "person": "Andy Beattie"
+    "person": "Andy Beattie",
+    "until": "1955-01-01"
+  },
+  {
+    "id": "selection-scotland-1955",
+    "country": "scotland",
+    "from": "1955-01-01",
+    "until": "1965-03-01",
+    "mode": "committee",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Scotland_national_football_team_managers",
+      "docs/data/staging/RESEARCH_RES_NAT_ENGSCO.md (RES-NAT-ENGSCO, D88)"
+    ],
+    "notes": "NAT-D-ENG/SCO (D88): the SFA committee chose the team before the 1965 managers and between managers (RES-NAT-ENGSCO: 'committee kept picking after' Beattie; Beattie again in 1959-60, other managers of 1955-65 not read in this batch, so no person). Row end is the start of Stein's post, spring 1965 (the month is not printed: 1 Mar 1965 is a placeholder boundary). clubMustRelease, leagueStops, picksAbroad, perClub, squads, sfaBan: not found, still the placeholder values (D30). ",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "sfaBan": true
+  },
+  {
+    "id": "selection-scotland-1965-stein",
+    "country": "scotland",
+    "from": "1965-03-01",
+    "until": "1966-01-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Scotland_national_football_team_managers",
+      "https://en.wikipedia.org/wiki/Bobby_Brown_(footballer,_born_1923)",
+      "docs/data/staging/RESEARCH_RES_NAT_ENGSCO.md (RES-NAT-ENGSCO, D88)"
+    ],
+    "notes": "NAT-D-ENG/SCO (D88): Jock Stein, appointed part-time while managing Celtic, for the 1966 World Cup qualifiers; 7 matches (3 wins, 1 draw, 3 losses), then left to focus on Celtic (RES-NAT-ENGSCO, two reads for the post). Spring 1965 to 1966: the month boundaries are placeholders. The committee still picked: the first manager with full authority to pick was Bobby Brown (1967). clubMustRelease, leagueStops, picksAbroad, perClub, squads, amateurBonus, sfaBan: not found in the sources read, still the placeholder values (D30). ",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "sfaBan": true,
+    "person": "Jock Stein"
+  },
+  {
+    "id": "selection-scotland-1966-prentice",
+    "country": "scotland",
+    "from": "1966-01-01",
+    "until": "1966-10-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Scotland_national_football_team_managers",
+      "https://en.wikipedia.org/wiki/Bobby_Brown_(footballer,_born_1923)",
+      "docs/data/staging/RESEARCH_RES_NAT_ENGSCO.md (RES-NAT-ENGSCO, D88)"
+    ],
+    "notes": "NAT-D-ENG/SCO (D88): John Prentice, 1966, four games, then left for Dundee. CONFLICT kept: the managers list calls him full-time, the Bobby Brown article calls Brown 'the first full-time Scotland manager'; Prentice's own page could not be read (404). The month boundaries are placeholders. clubMustRelease, leagueStops, picksAbroad, perClub, squads, amateurBonus, sfaBan: not found in the sources read, still the placeholder values (D30). ",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "sfaBan": true,
+    "person": "John Prentice"
+  },
+  {
+    "id": "selection-scotland-1966-macdonald",
+    "country": "scotland",
+    "from": "1966-10-01",
+    "until": "1967-01-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Scotland_national_football_team_managers",
+      "https://en.wikipedia.org/wiki/Bobby_Brown_(footballer,_born_1923)",
+      "docs/data/staging/RESEARCH_RES_NAT_ENGSCO.md (RES-NAT-ENGSCO, D88)"
+    ],
+    "notes": "NAT-D-ENG/SCO (D88): Malky MacDonald, caretaker, late 1966: two 1966-67 Home Championship games (1-1 Wales, 2-1 Northern Ireland). The month boundaries are placeholders. clubMustRelease, leagueStops, picksAbroad, perClub, squads, amateurBonus, sfaBan: not found in the sources read, still the placeholder values (D30). ",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "sfaBan": true,
+    "person": "Malky MacDonald"
+  },
+  {
+    "id": "selection-scotland-1967-brown",
+    "country": "scotland",
+    "from": "1967-01-01",
+    "until": "1971-09-12",
+    "mode": "manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Scotland_national_football_team_managers",
+      "https://en.wikipedia.org/wiki/Bobby_Brown_(footballer,_born_1923)",
+      "docs/data/staging/RESEARCH_RES_NAT_ENGSCO.md (RES-NAT-ENGSCO, D88)"
+    ],
+    "notes": "NAT-D-ENG/SCO (D88): Bobby Brown, full-time, 1967-1971: the first manager with full authority to pick the team (the SFA committee did before); first match a 3-2 win at Wembley on 15 Apr 1967 (RES-NAT-ENGSCO, two reads). The 1 Jan 1967 start is a placeholder boundary (only the year is printed). clubMustRelease, leagueStops, picksAbroad, perClub, squads, amateurBonus, sfaBan: not found in the sources read, still the placeholder values (D30). ",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "sfaBan": true,
+    "person": "Bobby Brown"
+  },
+  {
+    "id": "selection-scotland-1971-docherty",
+    "country": "scotland",
+    "from": "1971-09-12",
+    "until": "1972-12-31",
+    "mode": "manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Scotland_national_football_team_managers",
+      "https://en.wikipedia.org/wiki/Bobby_Brown_(footballer,_born_1923)",
+      "docs/data/staging/RESEARCH_RES_NAT_ENGSCO.md (RES-NAT-ENGSCO, D88)"
+    ],
+    "notes": "NAT-D-ENG/SCO (D88): Tommy Docherty: caretaker from 12 Sep 1971, permanent from Nov 1971; last game Nov 1972, left about a month later (end of Dec 1972 is a placeholder). Part-time or full-time not stated; that he picks as Brown did is assumed, no source says it. clubMustRelease, leagueStops, picksAbroad, perClub, squads, amateurBonus, sfaBan: not found in the sources read, still the placeholder values (D30). ",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "sfaBan": true,
+    "person": "Tommy Docherty"
+  },
+  {
+    "id": "selection-scotland-1973",
+    "country": "scotland",
+    "from": "1972-12-31",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "placeholder",
+    "sources": [
+      "docs/design/NATIONAL_SIDES.md"
+    ],
+    "notes": "NAT-D-ENG/SCO: placeholder after Docherty (1973 on is not researched); the old open-ended placeholder values. clubMustRelease, leagueStops, picksAbroad, perClub, squads, amateurBonus, sfaBan: not found in the sources read, still the placeholder values (D30). ",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "sfaBan": true
   },
   {
     "id": "selection-wales-1888",
@@ -176,7 +358,334 @@
       "https://en.wikipedia.org/wiki/Argentina_national_football_team",
       "docs/design/NATIONAL_SIDES.md"
     ],
-    "notes": "NAT-01 (D30): placeholder from NATIONAL_SIDES 2 (B-NAT-1 will source it). AFA commission or coach by tournament (verify; Lorenzo for 1966). NAT-03: perClub 3, home-championship side 11, England amateurBonus 0.05, Scotland sfaBan: the old Java constants of CallUps, values unchanged (placeholder, D30).",
+    "notes": "NAT-01 (D30): placeholder from NATIONAL_SIDES 2 (B-NAT-1 will source it). AFA commission or coach by tournament (verify; Lorenzo for 1966). NAT-03: perClub 3, home-championship side 11, England amateurBonus 0.05, Scotland sfaBan: the old Java constants of CallUps, values unchanged (placeholder, D30). NAT-D-ARG (D88): this row now ends 1 Jan 1964; the 1964-73 coach rows follow.",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "until": "1964-01-01"
+  },
+  {
+    "id": "selection-argentina-1964-minella",
+    "country": "argentina",
+    "from": "1964-01-01",
+    "until": "1965-01-01",
+    "mode": "technical-commission",
+    "clubMustRelease": false,
+    "leagueStops": true,
+    "picksAbroad": true,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Argentina_national_football_team_managers",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_Argentina",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG.md (RES-NAT-ARG, D88)"
+    ],
+    "notes": "NAT-D-ARG (D88): coach and years from the es table and en list (two reads agree); dates inside the named years are placeholders. Powers, part/full-time status and any selection committee: NOT FOUND, so the mode stays the placeholder technical-commission (the AFA decided: it rejected Zubeldia's work plan in 1965). Jose Maria Minella 1964-1965 (designated for the Copa de las Naciones in Brazil); whether his River Plate job (from 1963) ran at once is not stated. leagueStops: the placeholder true (no source read states a stop for this span). ",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Jose Maria Minella"
+  },
+  {
+    "id": "selection-argentina-1965-minella",
+    "country": "argentina",
+    "from": "1965-01-01",
+    "until": "1965-11-01",
+    "mode": "technical-commission",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Argentina_national_football_team_managers",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_Argentina",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG.md (RES-NAT-ARG, D88)",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG2.md (RES-NAT-ARG2, AFA Cronicas)"
+    ],
+    "notes": "NAT-D-ARG (D88): coach and years from the es table and en list (two reads agree); dates inside the named years are placeholders. Powers, part/full-time status and any selection committee: NOT FOUND, so the mode stays the placeholder technical-commission (the AFA decided: it rejected Zubeldia's work plan in 1965). Minella again 1965, who qualified the team for 1966 (Group 3 winners, 2-1 at Bolivia on 29 Aug 1965; the es infobox says 17 Aug: kept). leagueStops false, no stop flag: AFA Cronicas 1965 prints no stop and no round dated August 1965 (printed rounds: 18 Jul, then round 18 on 12 Sep); the gap is listed, no statement says the league stopped. ",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Jose Maria Minella"
+  },
+  {
+    "id": "selection-argentina-1965-zubeldia",
+    "country": "argentina",
+    "from": "1965-11-01",
+    "until": "1966-03-01",
+    "mode": "technical-commission",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Argentina_national_football_team_managers",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_Argentina",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG.md (RES-NAT-ARG, D88)"
+    ],
+    "notes": "NAT-D-ARG (D88): coach and years from the es table and en list (two reads agree); dates inside the named years are placeholders. Powers, part/full-time status and any selection committee: NOT FOUND, so the mode stays the placeholder technical-commission (the AFA decided: it rejected Zubeldia's work plan in 1965). Osvaldo Zubeldia, end 1965 (months are placeholders). CONFLICT kept: the AFA named Zubeldia, Antonio Faldutti and Carmelo Faraone at the end of 1965 (28 men trained from 1 Feb 1966, Faldutti left after a month, Zubeldia resigned on an ethical question; Boca lent its staff, Pedernera ran some sessions), while the Zubeldia article names only Zubeldia and Faldutti. His Estudiantes job (from 1965) overlaps; neither article says he held both at once. leagueStops false: no stop printed (see the 1965 Minella row). ",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Osvaldo Zubeldia"
+  },
+  {
+    "id": "selection-argentina-1966-lorenzo",
+    "country": "argentina",
+    "from": "1966-03-01",
+    "until": "1967-01-01",
+    "mode": "technical-commission",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Argentina_national_football_team_managers",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_Argentina",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG.md (RES-NAT-ARG, D88)",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG2.md (RES-NAT-ARG2, AFA Cronicas)"
+    ],
+    "notes": "NAT-D-ARG (D88): coach and years from the es table and en list (two reads agree); dates inside the named years are placeholders. Powers, part/full-time status and any selection committee: NOT FOUND, so the mode stays the placeholder technical-commission (the AFA decided: it rejected Zubeldia's work plan in 1965). Juan Carlos Lorenzo 1966 (the AFA re-hired him; he named 25 men, 14 already under Zubeldia; River Plate 1966 sits beside this post in his infobox, concurrency not stated). The Europe tour was 'desastrosa' (0-3 v Italy; AFA interventor Valentin Suarez travelled). No man abroad in the 22. leagueStops false, SOURCED: AFA Cronicas 1966 pp.30-31 prints Primera rounds played on 17 and 24 Jul 1966 during the World Cup (Argentina played on 13, 16, 19 and 23 Jul), so the league did not stop. Clubs gave little support (diariodecuyo). ",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Juan Carlos Lorenzo"
+  },
+  {
+    "id": "selection-argentina-1967-lopes",
+    "country": "argentina",
+    "from": "1967-01-01",
+    "until": "1967-05-01",
+    "mode": "technical-commission",
+    "clubMustRelease": false,
+    "leagueStops": true,
+    "picksAbroad": true,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Argentina_national_football_team_managers",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_Argentina",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG.md (RES-NAT-ARG, D88)"
+    ],
+    "notes": "NAT-D-ARG (D88): coach and years from the es table and en list (two reads agree); dates inside the named years are placeholders. Powers, part/full-time status and any selection committee: NOT FOUND, so the mode stays the placeholder technical-commission (the AFA decided: it rejected Zubeldia's work plan in 1965). Jim Lopes 1967 (Sudamericano, Montevideo, 17 Jan-2 Feb 1967: Argentina second with 8 pts; who coached it is not stated). Month boundaries are placeholders. leagueStops: the placeholder true (no source read states a stop for this span). ",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Jim Lopes"
+  },
+  {
+    "id": "selection-argentina-1967-faraone",
+    "country": "argentina",
+    "from": "1967-05-01",
+    "until": "1967-09-01",
+    "mode": "technical-commission",
+    "clubMustRelease": false,
+    "leagueStops": true,
+    "picksAbroad": true,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Argentina_national_football_team_managers",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_Argentina",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG.md (RES-NAT-ARG, D88)"
+    ],
+    "notes": "NAT-D-ARG (D88): coach and years from the es table and en list (two reads agree); dates inside the named years are placeholders. Powers, part/full-time status and any selection committee: NOT FOUND, so the mode stays the placeholder technical-commission (the AFA decided: it rejected Zubeldia's work plan in 1965). Carmelo Faraone 1967 (month boundaries are placeholders). leagueStops: the placeholder true (no source read states a stop for this span). ",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Carmelo Faraone"
+  },
+  {
+    "id": "selection-argentina-1967-cesarini",
+    "country": "argentina",
+    "from": "1967-09-01",
+    "until": "1968-07-01",
+    "mode": "technical-commission",
+    "clubMustRelease": false,
+    "leagueStops": true,
+    "picksAbroad": true,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Argentina_national_football_team_managers",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_Argentina",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG.md (RES-NAT-ARG, D88)"
+    ],
+    "notes": "NAT-D-ARG (D88): coach and years from the es table and en list (two reads agree); dates inside the named years are placeholders. Powers, part/full-time status and any selection committee: NOT FOUND, so the mode stays the placeholder technical-commission (the AFA decided: it rejected Zubeldia's work plan in 1965). Renato Cesarini 1967-1968. CONFLICT kept: the list says 1967-68, the es career table gives 1968 only (Huracan 1967, Argentina 1968); concurrency not stated. Month boundaries are placeholders. leagueStops: the placeholder true (no source read states a stop for this span). ",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Renato Cesarini"
+  },
+  {
+    "id": "selection-argentina-1968-minella",
+    "country": "argentina",
+    "from": "1968-07-01",
+    "until": "1969-01-01",
+    "mode": "technical-commission",
+    "clubMustRelease": false,
+    "leagueStops": true,
+    "picksAbroad": true,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Argentina_national_football_team_managers",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_Argentina",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG.md (RES-NAT-ARG, D88)"
+    ],
+    "notes": "NAT-D-ARG (D88): coach and years from the es table and en list (two reads agree); dates inside the named years are placeholders. Powers, part/full-time status and any selection committee: NOT FOUND, so the mode stays the placeholder technical-commission (the AFA decided: it rejected Zubeldia's work plan in 1965). Minella, second spell 1968; Humberto Maschio co-directed with him in 1968 (two Copa Dittborn matches v Chile and a friendly v Yugoslavia, one read; the es table lists Maschio for 1969 with 1968 as an alternate). Copa Newton 1968 (Montevideo) is listed on one page, a 1968 Copa Lipton on another (not reconciled). leagueStops: the placeholder true (no source read states a stop for this span). ",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Jose Maria Minella"
+  },
+  {
+    "id": "selection-argentina-1969-maschio",
+    "country": "argentina",
+    "from": "1969-01-01",
+    "until": "1969-07-01",
+    "mode": "technical-commission",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Argentina_national_football_team_managers",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_Argentina",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG.md (RES-NAT-ARG, D88)",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG2.md (RES-NAT-ARG2, AFA Cronicas)"
+    ],
+    "notes": "NAT-D-ARG (D88): coach and years from the es table and en list (two reads agree); dates inside the named years are placeholders. Powers, part/full-time status and any selection committee: NOT FOUND, so the mode stays the placeholder technical-commission (the AFA decided: it rejected Zubeldia's work plan in 1965). Humberto Maschio 1969 (alternate 1968 in the es table; month boundaries are placeholders). leagueStops false, no stop flag: AFA Cronicas 1969 prints Metropolitano rounds 21 = 22 Jun and 22 = 29 Jun, then the Reclasificatorio from 10 Aug and the Nacional from 7 Sep, with no round dated July or August; the gap is listed (the 1970 qualifiers ran 6 Jul-31 Aug 1969) but no statement says the league stopped. ",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Humberto Maschio"
+  },
+  {
+    "id": "selection-argentina-1969-pedernera",
+    "country": "argentina",
+    "from": "1969-07-01",
+    "until": "1970-01-01",
+    "mode": "technical-commission",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Argentina_national_football_team_managers",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_Argentina",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG.md (RES-NAT-ARG, D88)"
+    ],
+    "notes": "NAT-D-ARG (D88): coach and years from the es table and en list (two reads agree); dates inside the named years are placeholders. Powers, part/full-time status and any selection committee: NOT FOUND, so the mode stays the placeholder technical-commission (the AFA decided: it rejected Zubeldia's work plan in 1965). Adolfo Pedernera 1969. leagueStops false, no stop flag: see the Maschio row (gap in printed round dates, no statement). Argentina failed to qualify for 1970 (Group 1 with Peru and Bolivia, last on 3 pts). ",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Adolfo Pedernera"
+  },
+  {
+    "id": "selection-argentina-1970-pizzuti",
+    "country": "argentina",
+    "from": "1970-01-01",
+    "until": "1972-08-01",
+    "mode": "technical-commission",
+    "clubMustRelease": false,
+    "leagueStops": true,
+    "picksAbroad": true,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Argentina_national_football_team_managers",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_Argentina",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG.md (RES-NAT-ARG, D88)",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG2.md (RES-NAT-ARG2, AFA Cronicas)"
+    ],
+    "notes": "NAT-D-ARG (D88): coach and years from the es table and en list (two reads agree); dates inside the named years are placeholders. Powers, part/full-time status and any selection committee: NOT FOUND, so the mode stays the placeholder technical-commission (the AFA decided: it rejected Zubeldia's work plan in 1965). Juan Jose Pizzuti 1970-1972, no overlapping club post (Racing to late 1969, Colon from 1973), worked with Ruben Bravo on technical reports; Copa Independencia de Brasil 1972 third (one read; appointer not named). 1970 note, AFA Cronicas 1970 p.3: 'La realizacion del campeonato Mundial de Mexico 1970 condiciono la forma de disputa de los campeonatos organizados por AFA' (Metropolitano one round all-v-all, Nacional in two zones): the league format was shaped by Mexico 1970; no release, camp or suspended round is printed. leagueStops: the placeholder true (no source read states a stop for this span). ",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Juan Jose Pizzuti"
+  },
+  {
+    "id": "selection-argentina-1972-sivori",
+    "country": "argentina",
+    "from": "1972-08-01",
+    "until": "1974-01-01",
+    "mode": "technical-commission",
+    "clubMustRelease": false,
+    "leagueStops": true,
+    "picksAbroad": true,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Argentina_national_football_team_managers",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_Argentina",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG.md (RES-NAT-ARG, D88)"
+    ],
+    "notes": "NAT-D-ARG (D88): coach and years from the es table and en list (two reads agree); dates inside the named years are placeholders. Powers, part/full-time status and any selection committee: NOT FOUND, so the mode stays the placeholder technical-commission (the AFA decided: it rejected Zubeldia's work plan in 1965). Omar Sivori 1972-1973 (the start month is a placeholder, after the Copa Independencia in Jun-Jul 1972). leagueStops: the placeholder true (no source read states a stop for this span). ",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Omar Sivori"
+  },
+  {
+    "id": "selection-argentina-1974",
+    "country": "argentina",
+    "from": "1974-01-01",
+    "mode": "technical-commission",
+    "clubMustRelease": false,
+    "leagueStops": true,
+    "picksAbroad": true,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team",
+      "docs/design/NATIONAL_SIDES.md"
+    ],
+    "notes": "NAT-D-ARG: placeholder after Sivori (1974 on is not researched); the old open-ended values. clubMustRelease, leagueStops, picksAbroad, perClub, squads, amateurBonus, sfaBan: not found in the sources read, still the placeholder values (D30). ",
     "perClub": 3,
     "squads": [
       {
