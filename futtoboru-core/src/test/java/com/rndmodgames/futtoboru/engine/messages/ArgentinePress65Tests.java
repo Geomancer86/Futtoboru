@@ -60,7 +60,9 @@ class ArgentinePress65Tests {
     void a1965ArgentineCareerReadsSpanishPapers() {
         playing(1965);
         Press read = WeeklyPaper.pressOf(club("argentina"), press);
-        assertEquals(List.of("el-grafico", "clarin", "la-nacion", "cronica"), ids(read));
+        List<String> got = ids(read);
+        assertTrue(got.containsAll(List.of("el-grafico", "clarin", "la-nacion", "cronica", "la-razon", "la-prensa")), "" + got);
+        assertFalse(got.contains("the-standard-buenos-aires"), "The Standard closed in 1959");
         Press.Paper own = WeeklyPaper.paperOf(club("argentina"), press);
         assertEquals("el-grafico", own.id());
         assertTrue(own.phrasesWin().get(0).contains("{0}") && !own.phrasesWin().get(0).contains(" won "));
@@ -69,8 +71,9 @@ class ArgentinePress65Tests {
     @Test
     void an1893ArgentineCareerStillReadsTheStandard() {
         playing(1893);
-        assertEquals(List.of("the-standard-buenos-aires", "buenos-aires-herald"),
-                ids(WeeklyPaper.pressOf(club("argentina"), press)));
+        List<String> got = ids(WeeklyPaper.pressOf(club("argentina"), press));
+        assertTrue(got.contains("the-standard-buenos-aires") && got.contains("buenos-aires-herald"), "" + got);
+        assertFalse(got.contains("el-grafico") || got.contains("clarin") || got.contains("cronica"), "" + got);
         assertEquals("the-standard-buenos-aires", WeeklyPaper.paperOf(club("argentina"), press).id());
     }
 

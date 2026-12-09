@@ -156,56 +156,19 @@
       "{0} went down to {2}, {1} goals to {3}."
     ],
     "founded": 1861,
-    "confidence": "placeholder",
+    "confidence": "low",
     "sources": [
-      "https://en.wikipedia.org/wiki/The_Standard_(Argentina)"
+      "https://en.wikipedia.org/wiki/The_Standard_(Buenos_Aires)",
+      "https://webacademicos.udesa.edu.ar/santard/ficha.php?id=402"
     ],
-    "notes": "ARG-PLAY-5 (D71 Q7): the real English-language daily of Buenos Aires, founded in 1861 by the Mulhall brothers; the paper an Argentine career reads (the first paper of its country). Name and founding are sourced; tone, look and phrases are placeholders. A real name by the ARG-PLAY-5 brief (D71 Q7 period-true British press), an exception to D37-2's fictional mastheads. ARGD-06: read to 1959, the year the paper closed (from memory of the Wikipedia article; the RES-ARG-PRESS research file is not in the repo, so the span is placeholder-grade).",
-    "until": 1959
-  },
-  {
-    "id": "buenos-aires-herald",
-    "name": "The Buenos Aires Herald",
-    "tagline": "Shipping, commerce and the British community",
-    "regions": [],
-    "country": "argentina",
-    "tone": "partisan",
-    "palette": "buff",
-    "rule": "heavy",
-    "mastheadScale": "heading",
-    "mastheadAlign": "left",
-    "columns": 1,
-    "headings": "plain",
-    "favours": [],
-    "needles": [],
-    "rumourAppetite": 1,
-    "phrasesWin": [
-      "{0} won {1}-{3} against {2}."
-    ],
-    "phrasesDraw": [
-      "{0} and {2} drew {1}-{3}."
-    ],
-    "phrasesLoss": [
-      "{0} lost {1}-{3} to {2}."
-    ],
-    "phrasesNeedleWin": [
-      "{0} beat {2} {1}-{3}, to the delight of their supporters."
-    ],
-    "phrasesNeedleLoss": [
-      "{0} lost {1}-{3} to {2}, and the Herald says so plainly."
-    ],
-    "founded": 1876,
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Buenos_Aires_Herald"
-    ],
-    "notes": "ARG-PLAY-5 (D71 Q7): the real English-language paper of Buenos Aires, founded in 1876 by William Cathcart as a weekly sheet of shipping news; the second paper of an Argentine career (back numbers). Name and founding are sourced; tone, look and phrases are placeholders. ARGD-06: `until` 1949 is a PLACEHOLDER reading span (the real paper ran on in English to 2017): after it an Argentine career reads the Spanish-language papers.",
-    "until": 1949
+    "notes": "Sourced from the RES-ARG-PRESS research (docs/data/staging/proposed/arg_press_*_RES-ARG-PRESS*.json, RESEARCH_RES_ARG_PRESS_V.md): English daily of Buenos Aires, founded 1861 as a weekly (daily from Dec 1862), last issue 5 Feb 1959; one read, so confidence low; not a 1965 paper (until 1959). Tone, look and phrases are placeholders. A real name by the ARG-PLAY-5 brief (D71 Q7).",
+    "until": 1959,
+    "closed": 1959
   },
   {
     "id": "el-grafico",
     "name": "El Gráfico",
-    "tagline": "La revista del deporte argentino",
+    "tagline": "La Biblia del deporte",
     "regions": [],
     "country": "argentina",
     "tone": "partisan",
@@ -238,16 +201,17 @@
     ],
     "founded": 1919,
     "from": 1919,
-    "confidence": "placeholder",
+    "confidence": "high",
     "sources": [
+      "https://en.wikipedia.org/wiki/El_Gr%C3%A1fico_(Argentina)",
       "https://es.wikipedia.org/wiki/El_Gr%C3%A1fico"
     ],
-    "notes": "ARGD-06 (D87): Spanish-language Argentine paper of the 1965-72 careers. Name and founding year are the sourced part (from memory of the Wikipedia article; the RES-ARG-PRESS research file is not in the repo yet); tone, look, phrases and the `from` span are placeholders (D30). A weekly sports magazine (Buenos Aires, 1919): the Monday paper's natural slot."
+    "notes": "Sourced from the RES-ARG-PRESS research (docs/data/staging/proposed/arg_press_*_RES-ARG-PRESS*.json, RESEARCH_RES_ARG_PRESS_V.md): founded 1919-05-30 (verified); `from` is the founding year. Weekly sports magazine to 2002 (weekly in 1965-72, exclusively sports; verified). Tagline is the sourced epithet 'La Biblia del deporte' (undated). Tone, look, match phrases and `from` start of the game's reading are placeholders (D30): research found no 1965-72 headline."
   },
   {
     "id": "clarin",
     "name": "Clarín",
-    "tagline": "El gran diario argentino",
+    "tagline": "Un toque de atención para la solución argentina de los problemas argentinos",
     "regions": [],
     "country": "argentina",
     "tone": "sober",
@@ -279,11 +243,12 @@
     ],
     "founded": 1945,
     "from": 1945,
-    "confidence": "placeholder",
+    "confidence": "high",
     "sources": [
-      "https://es.wikipedia.org/wiki/Clar%C3%ADn_(peri%C3%B3dico)"
+      "https://es.wikipedia.org/wiki/Clar%C3%ADn_(peri%C3%B3dico)",
+      "https://en.wikipedia.org/wiki/Clar%C3%ADn_(Argentine_newspaper)"
     ],
-    "notes": "ARGD-06 (D87): Spanish-language Argentine paper of the 1965-72 careers. Name and founding year are the sourced part (from memory of the Wikipedia article; the RES-ARG-PRESS research file is not in the repo yet); tone, look, phrases and the `from` span are placeholders (D30)."
+    "notes": "Sourced from the RES-ARG-PRESS research (docs/data/staging/proposed/arg_press_*_RES-ARG-PRESS*.json, RESEARCH_RES_ARG_PRESS_V.md): founded 1945-08-28 (verified); `from` is the founding year. Daily tabloid. Tagline is the masthead motto (undated, not a match phrase). Tone, look, match phrases and `from` start of the game's reading are placeholders (D30): research found no 1965-72 headline."
   },
   {
     "id": "la-nacion",
@@ -317,12 +282,13 @@
       "{0} cedió ante {2}, {1} a {3}."
     ],
     "founded": 1870,
-    "from": 1900,
-    "confidence": "placeholder",
+    "from": 1870,
+    "confidence": "high",
     "sources": [
-      "https://es.wikipedia.org/wiki/La_Naci%C3%B3n_(Argentina)"
+      "https://es.wikipedia.org/wiki/La_Naci%C3%B3n_(Argentina)",
+      "https://en.wikipedia.org/wiki/La_Naci%C3%B3n_(Argentina)"
     ],
-    "notes": "ARGD-06 (D87): Spanish-language Argentine paper of the 1965-72 careers. Name and founding year are the sourced part (from memory of the Wikipedia article; the RES-ARG-PRESS research file is not in the repo yet); tone, look, phrases and the `from` span are placeholders (D30). Founded 1870; `from` 1900 is a placeholder start for its sports pages so the 1890s careers still read The Standard first."
+    "notes": "Sourced from the RES-ARG-PRESS research (docs/data/staging/proposed/arg_press_*_RES-ARG-PRESS*.json, RESEARCH_RES_ARG_PRESS_V.md): founded 1870-01-04 (verified); `from` is the founding year. Broadsheet daily; conservative-liberal. Tone, look, match phrases and `from` start of the game's reading are placeholders (D30): research found no 1965-72 headline."
   },
   {
     "id": "cronica",
@@ -359,10 +325,258 @@
     ],
     "founded": 1963,
     "from": 1963,
-    "confidence": "placeholder",
+    "confidence": "high",
     "sources": [
-      "https://es.wikipedia.org/wiki/Cr%C3%B3nica_(diario)"
+      "https://en.wikipedia.org/wiki/Cr%C3%B3nica_(newspaper)",
+      "https://www.cadena3.com/noticia/sociedad/cronica-63-anos-de-un-diario-que-refleja-el-sentir-del-pueblo-argentino_578231"
     ],
-    "notes": "ARGD-06 (D87): Spanish-language Argentine paper of the 1965-72 careers. Name and founding year are the sourced part (from memory of the Wikipedia article; the RES-ARG-PRESS research file is not in the repo yet); tone, look, phrases and the `from` span are placeholders (D30). Tabloid daily, founded 1963."
+    "notes": "Sourced from the RES-ARG-PRESS research (docs/data/staging/proposed/arg_press_*_RES-ARG-PRESS*.json, RESEARCH_RES_ARG_PRESS_V.md): founded 1963-07-29 (verified); `from` is the founding year. Founded 29 Jul 1963, shut 1975, reopened 1977 (one read): `until` 1975, the 1977 reopening is not modelled. Tone, look, match phrases and `from` start of the game's reading are placeholders (D30): research found no 1965-72 headline.",
+    "until": 1975,
+    "closed": 1975
+  },
+  {
+    "id": "la-razon",
+    "name": "La Razón",
+    "tagline": "El diario de la tarde",
+    "regions": [],
+    "country": "argentina",
+    "tone": "sober",
+    "palette": "newsprint",
+    "rule": "heavy",
+    "mastheadScale": "heading",
+    "mastheadAlign": "left",
+    "columns": 1,
+    "headings": "plain",
+    "favours": [],
+    "needles": [],
+    "rumourAppetite": 1,
+    "phrasesWin": [
+      "{0} venció a {2}, {1} a {3}."
+    ],
+    "phrasesDraw": [
+      "{0} y {2} empataron {1}-{3}."
+    ],
+    "phrasesLoss": [
+      "{0} cayó ante {2}, {1} a {3}."
+    ],
+    "phrasesNeedleWin": [
+      "{0} se impuso a {2}, {1} a {3}."
+    ],
+    "phrasesNeedleLoss": [
+      "{0} no pudo con {2}: {1}-{3}."
+    ],
+    "founded": 1905,
+    "from": 1905,
+    "confidence": "high",
+    "sources": [
+      "https://es.wikipedia.org/wiki/La_Raz%C3%B3n_(Argentina)",
+      "https://en.wikipedia.org/wiki/La_Raz%C3%B3n_(Buenos_Aires)"
+    ],
+    "notes": "Sourced from the RES-ARG-PRESS research (docs/data/staging/proposed/arg_press_*_RES-ARG-PRESS*.json, RESEARCH_RES_ARG_PRESS_V.md): founded 1905-03-01 (verified); `from` is the founding year. Evening daily 1905-1986; close to military sectors in the 1960s-70s (sourced stance). Tone, look, match phrases and `from` start of the game's reading are placeholders (D30): research found no 1965-72 headline."
+  },
+  {
+    "id": "la-prensa",
+    "name": "La Prensa",
+    "tagline": "Liberal y opositora",
+    "regions": [],
+    "country": "argentina",
+    "tone": "sober",
+    "palette": "newsprint",
+    "rule": "double",
+    "mastheadScale": "title",
+    "mastheadAlign": "center",
+    "columns": 1,
+    "headings": "caps",
+    "favours": [],
+    "needles": [],
+    "rumourAppetite": 0,
+    "phrasesWin": [
+      "{0} derrotó a {2} por {1} a {3}."
+    ],
+    "phrasesDraw": [
+      "{0} y {2} igualaron {1}-{3}."
+    ],
+    "phrasesLoss": [
+      "{0} fue superado por {2}, {1} a {3}."
+    ],
+    "phrasesNeedleWin": [
+      "{0} se llevó el partido ante {2}, {1} a {3}."
+    ],
+    "phrasesNeedleLoss": [
+      "{0} cedió ante {2}, {1} a {3}."
+    ],
+    "founded": 1869,
+    "from": 1869,
+    "confidence": "high",
+    "sources": [
+      "https://es.wikipedia.org/wiki/La_Prensa_(Argentina)",
+      "https://en.wikipedia.org/wiki/La_Prensa_(Argentina)"
+    ],
+    "notes": "Sourced from the RES-ARG-PRESS research (docs/data/staging/proposed/arg_press_*_RES-ARG-PRESS*.json, RESEARCH_RES_ARG_PRESS_V.md): founded 1869-10-18 (verified); `from` is the founding year. Daily; expropriated 1951, returned to the Gainza Paz family Feb 1956; anti-Peronist. Tone, look, match phrases and `from` start of the game's reading are placeholders (D30): research found no 1965-72 headline."
+  },
+  {
+    "id": "la-voz-del-interior",
+    "name": "La Voz del Interior",
+    "tagline": "El diario de Córdoba",
+    "regions": [
+      "arg-cordoba"
+    ],
+    "country": "argentina",
+    "tone": "sober",
+    "palette": "newsprint",
+    "rule": "heavy",
+    "mastheadScale": "heading",
+    "mastheadAlign": "left",
+    "columns": 1,
+    "headings": "plain",
+    "favours": [],
+    "needles": [],
+    "rumourAppetite": 1,
+    "phrasesWin": [
+      "{0} venció a {2} por {1} a {3}."
+    ],
+    "phrasesDraw": [
+      "{0} y {2} empataron {1}-{3}."
+    ],
+    "phrasesLoss": [
+      "{0} perdió ante {2}, {1} a {3}."
+    ],
+    "phrasesNeedleWin": [
+      "{0} superó a {2}, {1}-{3}."
+    ],
+    "phrasesNeedleLoss": [
+      "{0} cayó con {2}, {1}-{3}."
+    ],
+    "founded": 1904,
+    "from": 1904,
+    "confidence": "high",
+    "sources": [
+      "https://es.wikipedia.org/wiki/La_Voz_del_Interior",
+      "https://en.wikipedia.org/wiki/La_Voz_del_Interior"
+    ],
+    "notes": "Sourced from the RES-ARG-PRESS research (docs/data/staging/proposed/arg_press_*_RES-ARG-PRESS*.json, RESEARCH_RES_ARG_PRESS_V.md): founded 1904-03-15 (verified); `from` is the founding year. Cordoba daily; covers the pool region arg-cordoba. Tone, look, match phrases and `from` start of the game's reading are placeholders (D30): research found no 1965-72 headline."
+  },
+  {
+    "id": "la-capital-rosario",
+    "name": "La Capital (Rosario)",
+    "tagline": "Las columnas de La Capital pertenecen al pueblo",
+    "regions": [
+      "arg-rosario-santa-fe"
+    ],
+    "country": "argentina",
+    "tone": "sober",
+    "palette": "buff",
+    "rule": "heavy",
+    "mastheadScale": "heading",
+    "mastheadAlign": "left",
+    "columns": 1,
+    "headings": "plain",
+    "favours": [],
+    "needles": [],
+    "rumourAppetite": 1,
+    "phrasesWin": [
+      "{0} venció a {2} por {1} a {3}."
+    ],
+    "phrasesDraw": [
+      "{0} y {2} igualaron {1}-{3}."
+    ],
+    "phrasesLoss": [
+      "{0} perdió con {2}, {1} a {3}."
+    ],
+    "phrasesNeedleWin": [
+      "{0} superó a {2}, {1}-{3}."
+    ],
+    "phrasesNeedleLoss": [
+      "{0} cayó ante {2}, {1}-{3}."
+    ],
+    "founded": 1867,
+    "from": 1867,
+    "confidence": "high",
+    "sources": [
+      "https://es.wikipedia.org/wiki/La_Capital_(Rosario)",
+      "https://www.lacapital.com.ar/la-ciudad/el-diario-la-capital-cumple-158-anos-la-historia-del-periodico-mas-antiguo-argentina-n10229662.html"
+    ],
+    "notes": "Sourced from the RES-ARG-PRESS research (docs/data/staging/proposed/arg_press_*_RES-ARG-PRESS*.json, RESEARCH_RES_ARG_PRESS_V.md): founded 1867-11-15 (verified); `from` is the founding year. Rosario daily; tagline is the founder's motto (1867 origin, not a match phrase). Tone, look, match phrases and `from` start of the game's reading are placeholders (D30): research found no 1965-72 headline."
+  },
+  {
+    "id": "la-gaceta-tucuman",
+    "name": "La Gaceta (Tucumán)",
+    "tagline": "Sí, es verdad. Lo dice La Gaceta.",
+    "regions": [
+      "arg-interior"
+    ],
+    "country": "argentina",
+    "tone": "sober",
+    "palette": "buff",
+    "rule": "heavy",
+    "mastheadScale": "heading",
+    "mastheadAlign": "left",
+    "columns": 1,
+    "headings": "plain",
+    "favours": [],
+    "needles": [],
+    "rumourAppetite": 1,
+    "phrasesWin": [
+      "{0} venció a {2} por {1} a {3}."
+    ],
+    "phrasesDraw": [
+      "{0} y {2} empataron {1}-{3}."
+    ],
+    "phrasesLoss": [
+      "{0} perdió con {2}, {1} a {3}."
+    ],
+    "phrasesNeedleWin": [
+      "{0} superó a {2}, {1}-{3}."
+    ],
+    "phrasesNeedleLoss": [
+      "{0} cayó ante {2}, {1}-{3}."
+    ],
+    "founded": 1912,
+    "from": 1912,
+    "confidence": "high",
+    "sources": [
+      "https://es.wikipedia.org/wiki/La_Gaceta_(Tucum%C3%A1n)",
+      "https://en.wikipedia.org/wiki/La_Gaceta_(Tucum%C3%A1n)"
+    ],
+    "notes": "Sourced from the RES-ARG-PRESS research (docs/data/staging/proposed/arg_press_*_RES-ARG-PRESS*.json, RESEARCH_RES_ARG_PRESS_V.md): founded 1912-08-04 (verified); `from` is the founding year. Tucuman daily; covers the pool region arg-interior (Los Andes of Mendoza, same region, is left out: one paper a region). Tagline is its slogan (undated). Tone, look, match phrases and `from` start of the game's reading are placeholders (D30): research found no 1965-72 headline."
+  },
+  {
+    "id": "buenos-aires-herald",
+    "name": "The Buenos Aires Herald",
+    "tagline": "Shipping, commerce and the British community",
+    "regions": [],
+    "country": "argentina",
+    "tone": "partisan",
+    "palette": "buff",
+    "rule": "heavy",
+    "mastheadScale": "heading",
+    "mastheadAlign": "left",
+    "columns": 1,
+    "headings": "plain",
+    "favours": [],
+    "needles": [],
+    "rumourAppetite": 1,
+    "phrasesWin": [
+      "{0} won {1}-{3} against {2}."
+    ],
+    "phrasesDraw": [
+      "{0} and {2} drew {1}-{3}."
+    ],
+    "phrasesLoss": [
+      "{0} lost {1}-{3} to {2}."
+    ],
+    "phrasesNeedleWin": [
+      "{0} beat {2} {1}-{3}, to the delight of their supporters."
+    ],
+    "phrasesNeedleLoss": [
+      "{0} lost {1}-{3} to {2}, and the Herald says so plainly."
+    ],
+    "founded": 1876,
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Buenos_Aires_Herald",
+      "https://batimes.com.ar/news/opinion-and-analysis/a-little-history-of-the-buenos-aires-herald-pate-brandy-and-bomb-threats.phtml"
+    ],
+    "notes": "Sourced from the RES-ARG-PRESS research (docs/data/staging/proposed/arg_press_*_RES-ARG-PRESS*.json, RESEARCH_RES_ARG_PRESS_V.md): English-language paper founded 15 Sep 1876 as a weekly single sheet by William Cathcart; daily ended 26 Oct 2016, last edition 28 Jul 2017 (sources differ, both kept). Whether it was daily in 1965-72 is not stated, so no `until`: an English paper read through 1965-72 (no language flag in the schema); listed after the Spanish papers so it is never the player's own paper then. Tone, look and phrases are placeholders."
   }
 ]

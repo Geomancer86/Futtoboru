@@ -3,7 +3,7 @@
     1,
     89999
   ],
-  "next": 2009,
+  "next": 2014,
   "ids": {
     "continent": {
       "africa": 38,
@@ -1719,7 +1719,12 @@
       "el-grafico": 2005,
       "clarin": 2006,
       "la-nacion": 2007,
-      "cronica": 2008
+      "cronica": 2008,
+      "la-razon": 2009,
+      "la-prensa": 2010,
+      "la-voz-del-interior": 2011,
+      "la-capital-rosario": 2012,
+      "la-gaceta-tucuman": 2013
     },
     "training-activity": {
       "walking": 1036,
