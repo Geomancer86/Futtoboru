@@ -117,7 +117,7 @@ public final class LeagueStatsView extends VisTable {
         teamHolder.clearChildren();
         float club = UiTheme.size("table.league.club") * 0.65f;
         float scorer = UiTheme.size("table.league.club") * 0.55f;
-        float num = UiTheme.size("table.league.stat") * 0.8f;
+        float num = UiTheme.size("table.league.stat") * 0.65f;
         float gap = UiTheme.space("xs");
         VisTable t = table(TEAMS_NAME);
         VisLabel h0 = CompetitionUi.header(LanguageModLoader.getValue("stats_club"), Align.left);

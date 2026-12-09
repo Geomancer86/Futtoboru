@@ -1691,8 +1691,7 @@ public class MainMenuManager {
         if (navigation.current() != GameScreenId.MATCH_RESULT || matchResultScreenTable.tickerRunning()) {
             return false;
         }
-        GameScreenId back = navigation.beforeMatch();
-        setActiveMainScreen(back == GameScreenId.NONE || back == GameScreenId.MATCH_RESULT ? GameScreenId.HOME : back);
+        setActiveMainScreen(navigation.takeBeforeMatch());
         return true;
     }
     /** KEYS: Space skips the result's minute ticker; @return true when a ticker was running */
@@ -1706,6 +1705,7 @@ public class MainMenuManager {
 
     public void showLatestMatchResult() {
         matchResultScreenTable.setSelectedMatch(null);
+        navigation.noteMatchStarted(); // FIX-SHEET1888-b: every path (play, watch, ticker) leaves to Home or its origin
         setActiveMainScreen(GameScreenId.MATCH_RESULT);
     }
 

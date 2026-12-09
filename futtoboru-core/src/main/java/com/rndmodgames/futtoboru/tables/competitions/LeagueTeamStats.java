@@ -33,7 +33,8 @@ public final class LeagueTeamStats {
         ON_TARGET("stats_t_on_target", MatchStats.Row.ON_TARGET), PASSES("stats_t_passes", MatchStats.Row.PASSES),
         SAVES("stats_t_saves", MatchStats.Row.SAVES), CORNERS("stats_t_corners", MatchStats.Row.CORNERS),
         POSSESSION("stats_t_possession", MatchStats.Row.POSSESSION), FOULS("stats_t_fouls", MatchStats.Row.FOULS),
-        CAUTIONS("stats_t_cautions", null);
+        FREE_KICKS("stats_t_free_kicks", MatchStats.Row.FREE_KICKS), TACKLES("stats_t_tackles", MatchStats.Row.TACKLES),
+        OFFSIDES("stats_t_offsides", MatchStats.Row.OFFSIDES), CAUTIONS("stats_t_cautions", null);
 
         private final String labelKey;
         private final MatchStats.Row stat;

@@ -53,4 +53,22 @@ public final class ScreenNavigation {
             beforeMatch = GameScreenId.HOME;
         }
     }
+
+    /**
+     * FIX-SHEET1888-b: where the match day ends, once: the origin {@link #setBeforeMatch} kept (Home when none, or when
+     * it was only a stop on the way), and forgotten so the next match starts from where the player is then.
+     */
+    public GameScreenId takeBeforeMatch() {
+        GameScreenId back = beforeMatch;
+        beforeMatch = GameScreenId.NONE;
+        return back == GameScreenId.NONE || back == GameScreenId.MATCH_RESULT || back == GameScreenId.MAIN_SQUAD
+                || back == GameScreenId.MATCH_PREVIEW ? GameScreenId.HOME : back;
+    }
+
+    /** the screen shown is where a match just played began (stops on the way are skipped by {@link #setBeforeMatch}) */
+    public void noteMatchStarted() {
+        if (current != GameScreenId.MATCH_RESULT) {
+            setBeforeMatch(current);
+        }
+    }
 }
