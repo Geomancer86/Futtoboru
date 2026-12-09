@@ -26,3 +26,14 @@ UAI Urquiza / Ferrocarril Urquiza (one id or split at the 2009 merger); Real Pil
 - Grounds, places and colours are not staged. "AMd" and the code letters (AFA, UAQ, SSJ, Raf, OYO, SMa) are not expanded by RSSSF.
 - `clubs.json` founding years come from article leads or argclub; Crucero's stadium and capacity were not taken.
 - Next: 1 - a nameHistory field pass for renamed clubs (UAI Urquiza, Barracas Bolívar); 2 - RSSSF club pages of the Torneo Argentino B era for the remaining placeholder stubs of 85CL.
+
+## Fold (RB3-ARG09CL, 2026-12-09)
+- `incoming/RB3-ARG09CL/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 4 new, 0 identical, 4 differing, 0 squads unioned
+- `proposed/club_resolutions_RB3-ARG09CL.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/unsure_pairs_RB3-ARG09CL.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - clubs.json: `san-martin-monte-coman` differs from the top-level record (top-level kept, sources/notes merged)
+  - clubs.json: `san-martin-el-banado` differs from the top-level record (top-level kept, sources/notes merged)
+  - clubs.json: `central-rio-segundo` differs from the top-level record (top-level kept, sources/notes merged)
+  - clubs.json: `san-lorenzo-formosa` differs from the top-level record (top-level kept, sources/notes merged)

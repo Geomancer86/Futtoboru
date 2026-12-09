@@ -94501,9 +94501,12 @@
     "origin": "other",
     "sources": [
       "https://es.wikipedia.org/wiki/Torneo_del_Interior_1991-92",
-      "https://www.rsssf.org/tablesa/arg3-92.html"
+      "https://www.rsssf.org/tablesa/arg3-92.html",
+      "https://www.rsssf.org/tablesa/argclub.html"
     ],
-    "notes": "RB3-ARG91CL stub: es Torneo del Interior 1991-92 prints \"Club Atlético Central Río Segundo\" (Córdoba flag, link Río Segundo); no club article found. No es Wikipedia club article found for it by search or title guesses; founding year, ground and colours unknown."
+    "notes": "RB3-ARG91CL stub: es Torneo del Interior 1991-92 prints \"Club Atlético Central Río Segundo\" (Córdoba flag, link Río Segundo); no club article found. No es Wikipedia club article found for it by search or title guesses; founding year, ground and colours unknown. RB3-ARG09CL: RSSSF argclub \"CENTRAL (Río Segundo)\": complete name Club Atlético Central, founded 11 Jun 1943, Río Segundo (Córdoba), Liga Independiente de Fútbol (Oncativo), Zonal Noroeste (III) 1992; RB3-ARG91CL read es Torneo del Interior 1991-92 \"Club Atlético Central Río Segundo\" (Córdoba). Same town and year, so the stub is that club.",
+    "fullName": "Club Atlético Central",
+    "founded": 1943
   },
   {
     "id": "club-mercedes-mercedes",
@@ -94728,9 +94731,12 @@
     "origin": "other",
     "sources": [
       "https://es.wikipedia.org/wiki/Torneo_del_Interior_1991-92",
-      "https://www.rsssf.org/tablesa/arg3-92.html"
+      "https://www.rsssf.org/tablesa/arg3-92.html",
+      "https://www.rsssf.org/tablesa/argclub.html"
     ],
-    "notes": "RB3-ARG91CL stub: es Torneo del Interior 1991-92 prints \"Club Atlético Deportivo Social y Cultural San Lorenzo\" (Formosa flag, \"(F)\"); no article. No es Wikipedia club article found for it by search or title guesses; founding year, ground and colours unknown."
+    "notes": "RB3-ARG91CL stub: es Torneo del Interior 1991-92 prints \"Club Atlético Deportivo Social y Cultural San Lorenzo\" (Formosa flag, \"(F)\"); no article. No es Wikipedia club article found for it by search or title guesses; founding year, ground and colours unknown. RB3-ARG09CL: RSSSF argclub \"SAN LORENZO (Formosa)\": complete name Club Atlético San Lorenzo, founded 30 Apr 1960, Formosa, Zonal Noroeste (III) 1992 (RB3-ARG91CL read es Torneo del Interior 1991-92 \"San Lorenzo\", Formosa).",
+    "fullName": "Club Atlético San Lorenzo",
+    "founded": 1960
   },
   {
     "id": "san-martin-el-banado",
@@ -94739,9 +94745,12 @@
     "origin": "other",
     "sources": [
       "https://es.wikipedia.org/wiki/Torneo_del_Interior_1992-93",
-      "https://www.rsssf.org/tablesa/arg3-93.html"
+      "https://www.rsssf.org/tablesa/arg3-93.html",
+      "https://www.rsssf.org/tablesa/argclub.html"
     ],
-    "notes": "RB3-ARG91CL stub: es Torneo del Interior 1992-93 prints \"Club Atlético San Martín\" (EB = El Bañado, Valle Viejo, Catamarca flag); the page link has no article. No es Wikipedia club article found for it by search or title guesses; founding year, ground and colours unknown."
+    "notes": "RB3-ARG91CL stub: es Torneo del Interior 1992-93 prints \"Club Atlético San Martín\" (EB = El Bañado, Valle Viejo, Catamarca flag); the page link has no article. No es Wikipedia club article found for it by search or title guesses; founding year, ground and colours unknown. RB3-ARG09CL: RSSSF argclub \"SAN MARTÍN (El Bañado)\": complete name Club Atlético San Martín, founded 3 Apr 1942, El Bañado (Catamarca), Liga Chacarera de Fútbol (Valle Viejo), IV 2004/05, Zonal Noroeste (III) 1993.",
+    "fullName": "Club Atlético San Martín",
+    "founded": 1942
   },
   {
     "id": "san-martin-monte-coman",
@@ -94750,9 +94759,12 @@
     "origin": "other",
     "sources": [
       "https://es.wikipedia.org/wiki/Torneo_Argentino_A_1998-99",
-      "https://www.rsssf.org/tablesa/argall.html"
+      "https://www.rsssf.org/tablesa/argall.html",
+      "https://www.rsssf.org/tablesa/argclub.html"
     ],
-    "notes": "RB3-ARG91CL stub: es Torneo Argentino A 1996-97 to 1998-99 print \"San Martín (MC)\" linked \"Club San Martín (Monte Comán)\" (promoted 1996-97, relegated 1998-99); the article title does not exist. Province not printed on the pages read. No es Wikipedia club article found for it by search or title guesses; founding year, ground and colours unknown."
+    "notes": "RB3-ARG91CL stub: es Torneo Argentino A 1996-97 to 1998-99 print \"San Martín (MC)\" linked \"Club San Martín (Monte Comán)\" (promoted 1996-97, relegated 1998-99); the article title does not exist. Province not printed on the pages read. No es Wikipedia club article found for it by search or title guesses; founding year, ground and colours unknown. RB3-ARG09CL: RSSSF argclub \"SAN MARTÍN (Monte Comán)\": complete name Club San Martín, founded 15 Apr 1921, Monte Comán (Mendoza), Liga Sanrafaelina de Fútbol (San Rafael), III 1997/98-98/99, IV 2013/14, Torneo Argentino A 1996/97 (final stage only). Settles the province left open by RB3-ARG91CL.",
+    "fullName": "Club San Martín",
+    "founded": 1921
   },
   {
     "id": "sportivo-ben-hur-rafaela",
@@ -94805,5 +94817,57 @@
     "notes": "RB3-ARG91CL: es Wikipedia club article \"Club Villa Mitre\": founded 14 Aug 1924. Taken because the lead names Bahía Blanca / the league of the printed form. es Torneo Argentino A 1998-99 says Villa Mitre was promoted to the Primera B Nacional that season, as this id does; RSSSF prints \"Villa Mitre (Bahía Blanca)\" in 2006-07.",
     "fullName": "Club Villa Mitre",
     "founded": 1924
+  },
+  {
+    "id": "real-pilar",
+    "name": "Real Pilar",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Real_Pilar_F%C3%BAtbol_Club",
+      "https://www.rsssf.org/tablesa/arg2020.html"
+    ],
+    "notes": "RB3-ARG09CL: es Wikipedia club article \"Real Pilar Fútbol Club\": founded 17 Feb 2017, Pilar (Buenos Aires), ground Estadio Carlos Barraza; first official match 3 Sep 2017 in the Primera D; promoted to the Primera B after the 2024 Primera C. RSSSF prints \"headquarters printed: Pilar, B\". Not the 1960s `pilar-1965` (a different, older club).",
+    "fullName": "Real Pilar Fútbol Club",
+    "founded": 2017
+  },
+  {
+    "id": "union-mar-del-plata",
+    "name": "Unión (Mar del Plata)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Uni%C3%B3n_(Mar_del_Plata)",
+      "https://www.rsssf.org/tablesa/argclub.html"
+    ],
+    "notes": "RB3-ARG09CL: es Wikipedia club article \"Club Atlético Unión (Mar del Plata)\": founded 1 Dec 1926, 9 de Julio 3749. Won the Zona 5 playoff of the Torneo Federal A 2014 and was promoted to the Primera B Nacional 2015; relegated in 2015; left professional football after the Federal A 2016. RSSSF argclub \"UNIÓN (Mar del Plata)\": II 2015, III 2009/10-14, IV 2008/09 (the same seasons as this id).",
+    "fullName": "Club Atlético Unión",
+    "founded": 1926
+  },
+  {
+    "id": "amd-personal-de-crucero-del-norte",
+    "name": "Crucero del Norte",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Mutual_Crucero_del_Norte",
+      "https://www.rsssf.org/tablesa/argall.html"
+    ],
+    "notes": "RB3-ARG09CL: id as printed in the RB3-ARG12B CSVs (RSSSF \"AMd Personal de Crucero del Norte\"); the 2015 Primera División club had no record. es Wikipedia club article \"Club Mutual Crucero del Norte\": founded 28 Jun 2003 in Garupá (Misiones), from the colectivos company of the same name; ground Estadio Comandante Andrés Guacurarí (opened 2005); promoted to the Primera B Nacional 30 Jun 2012 and to the Primera División on 30 Nov 2014 (infobox: Primera División 1 (2015)). The expansion of \"AMd\" is not printed by any page read, so the full name is the es article title.",
+    "fullName": "Club Mutual Crucero del Norte",
+    "founded": 2003
+  },
+  {
+    "id": "union-sunchales",
+    "name": "Unión (Sunchales)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Uni%C3%B3n_(Sunchales)",
+      "https://www.rsssf.org/tablesa/argclub.html"
+    ],
+    "notes": "RB3-ARG09CL: es Wikipedia club article \"Club Atlético Unión (Sunchales)\": founded 2 Apr 1948, Sunchales (Santa Fe). RSSSF argclub \"UNIÓN (Sunchales) (III)\": III 2003/04-11/12, IV 2012/13-14, III 2015-; the third level from 2003/04 matches \"Unión (Raf)\" promoted 2002-03. Replaces the RB3-ARG91CL stub `union-raf-sin-identificar`.",
+    "fullName": "Club Atlético Unión",
+    "founded": 1948
   }
 ]

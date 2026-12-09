@@ -7,7 +7,7 @@
     "quote1": "This match, played at Hamilton Crescent in Scotland, is viewed as the first official international football match.",
     "source1": "https://en.wikipedia.org/wiki/England_national_football_team",
     "quote2": "30 November 1872, Scotland v England, Hamilton Crescent, Partick (0-0). Note: First official international football match.",
-    "source2": "https://en.wikipedia.org/wiki/List_of_first_association_football_internationals_per_country:_1872–1940",
+    "source2": "https://en.wikipedia.org/wiki/List_of_first_association_football_internationals_per_country:_1872â€“1940",
     "status": "confirmed",
     "note": "Both reads are Wikipedia articles; the England results article also prints 30 Nov 1872, Hamilton Crescent. rsssf.org/tablese/eng-intres1872.html was fetched but starts with the unofficial 1870 Alcock matches."
   },
@@ -19,7 +19,7 @@
     "quote1": "The two countries contested the first official international football match, at Hamilton Crescent in Partick, Scotland, on 30 November 1872.",
     "source1": "https://en.wikipedia.org/wiki/Scotland_national_football_team",
     "quote2": "30 November 1872, Scotland v England, Hamilton Crescent, Partick (0-0). Note: First official international football match.",
-    "source2": "https://en.wikipedia.org/wiki/List_of_first_association_football_internationals_per_country:_1872–1940",
+    "source2": "https://en.wikipedia.org/wiki/List_of_first_association_football_internationals_per_country:_1872â€“1940",
     "status": "confirmed",
     "note": "Both Wikipedia."
   },
@@ -31,7 +31,7 @@
     "quote1": "Wales played its first competitive match on 25 March 1876 against Scotland in Glasgow.",
     "source1": "https://en.wikipedia.org/wiki/Wales_national_football_team",
     "quote2": "25 March 1876, Scotland v Wales, Hamilton Crescent, Partick (4-0). Friendly.",
-    "source2": "https://en.wikipedia.org/wiki/List_of_first_association_football_internationals_per_country:_1872–1940",
+    "source2": "https://en.wikipedia.org/wiki/List_of_first_association_football_internationals_per_country:_1872â€“1940",
     "status": "confirmed",
     "note": "The Wales results article prints 25 March 1876 in its table but 18 March 1876 in its introduction (internal conflict; 25 March is the table and both other reads). RSSSF's England list gives England's first Wales match as 18 Jan 1879 (not Wales' first)."
   },
@@ -53,7 +53,7 @@
     "opponent": "Uruguay",
     "venue": "Albion ground (Paso del Molino), Montevideo",
     "quote1": "20 July 1902, Uruguay v Argentina, Estadio Paso del Molino, Montevideo (0-6). Friendly. Note: First official international match played outside the British Isles.",
-    "source1": "https://en.wikipedia.org/wiki/List_of_first_association_football_internationals_per_country:_1872–1940",
+    "source1": "https://en.wikipedia.org/wiki/List_of_first_association_football_internationals_per_country:_1872â€“1940",
     "quote2": "1 (MN 1) 20 July 1902, Montevideo, Uruguay 0-6 Argentina, friendly; the first international match outside the British Isles. No note on a 1901 match.",
     "source2": "https://rsssf.org/tablesa/argurures.html",
     "status": "confirmed",
@@ -93,22 +93,23 @@
     "quote1": "Portugal played their first ever international game against Spain, losing 3-1 on 18 December 1921 in Madrid.",
     "source1": "https://en.wikipedia.org/wiki/Portugal_national_football_team",
     "quote2": "18 December 1921, Spain v Portugal, Campo de O'Donnell, Madrid (3-1). Friendly.",
-    "source2": "https://en.wikipedia.org/wiki/List_of_first_association_football_internationals_per_country:_1872–1940",
+    "source2": "https://en.wikipedia.org/wiki/List_of_first_association_football_internationals_per_country:_1872â€“1940",
     "status": "confirmed",
     "note": "Both Wikipedia."
   },
   {
     "side": "side-soviet-union",
-    "from": "1924-11-16",
+    "from": null,
     "opponent": "Turkey",
     "venue": "Stadion imeni Vorovskogo, Moscow",
     "quote1": "Soviet Union 3-0 Turkey (Moscow, Soviet Union; 16 November 1924) - first listed international in the infobox, not labelled official or unofficial.",
     "source1": "https://en.wikipedia.org/wiki/Russia_national_football_team",
     "quote2": "16 November 1924, Soviet Union 3-0 Turkey, Stadion Imeni Vorovskogo, Moscow, Friendly.",
-    "source2": "https://en.wikipedia.org/wiki/List_of_first_association_football_internationals_per_country:_1872–1940",
+    "source2": "https://en.wikipedia.org/wiki/List_of_first_association_football_internationals_per_country:_1872â€“1940",
     "status": "differs",
     "alternative": "1952-07-15 Kotka v Bulgaria (RSSSF; first FIFA-era match)",
-    "note": "The placeholder 1952-07-15 is the first match in RSSSF's 1952-59 file (rsssf.org/tablesu/ussr-intres5259.html): 15 July 1952, Kotka, Olympic Games preliminary round v Bulgaria 2-1 aet. That file numbers matches from #11, so ten earlier matches exist (the 1924 series). The 1924 games were before FIFA membership (1946); whether 'official' means FIFA-recognised is a producer call. Russian Empire side: 30 June 1912 Finland 2-1 Russia, Tranebergs, Stockholm (Olympics), a different side."
+    "note": "The placeholder 1952-07-15 is the first match in RSSSF's 1952-59 file (rsssf.org/tablesu/ussr-intres5259.html): 15 July 1952, Kotka, Olympic Games preliminary round v Bulgaria 2-1 aet. That file numbers matches from #11, so ten earlier matches exist (the 1924 series). The 1924 games were before FIFA membership (1946); whether 'official' means FIFA-recognised is a producer call. Russian Empire side: 30 June 1912 Finland 2-1 Russia, Tranebergs, Stockholm (Olympics), a different side. | WS research PM: conflict, neither date set (from_claimed and alternative kept); pick needs a sourced FIFA-recognised vs first-played rule.",
+    "from_claimed": "1924-11-16"
   },
   {
     "side": "side-hungary",
@@ -118,7 +119,7 @@
     "quote1": "1 12-10-1902 Wien Hungary 5-0 (match 1 of Austria's list)",
     "source1": "https://rsssf.org/tableso/oost-intres.html",
     "quote2": "12 October 1902, Austria v Hungary, Wiener A.C. Platz, Vienna (5-0). Friendly. Note: First official international match played in continental Europe.",
-    "source2": "https://en.wikipedia.org/wiki/List_of_first_association_football_internationals_per_country:_1872–1940",
+    "source2": "https://en.wikipedia.org/wiki/List_of_first_association_football_internationals_per_country:_1872â€“1940",
     "status": "confirmed",
     "note": "The Hungary infobox also prints 12 October 1902, Vienna. RSSSF's Hungary list page returned only 2026 fixtures."
   },
@@ -130,7 +131,7 @@
     "quote1": "The team's first official match was held in Milan on 15 May 1910.",
     "source1": "https://en.wikipedia.org/wiki/Italy_national_football_team",
     "quote2": "15 May 1910, Italy v France, Arena Civica, Milan (6-2). Friendly.",
-    "source2": "https://en.wikipedia.org/wiki/List_of_first_association_football_internationals_per_country:_1872–1940",
+    "source2": "https://en.wikipedia.org/wiki/List_of_first_association_football_internationals_per_country:_1872â€“1940",
     "status": "confirmed",
     "note": "Both Wikipedia."
   },
@@ -142,7 +143,7 @@
     "quote1": "Spain made their debut at the tournament on 28 August 1920 against Denmark. Infobox: Forest, Belgium; 28 August 1920.",
     "source1": "https://en.wikipedia.org/wiki/Spain_national_football_team",
     "quote2": "28 August 1920, Denmark v Spain, La Butte, Brussels (0-1). 1920 Olympic Games.",
-    "source2": "https://en.wikipedia.org/wiki/List_of_first_association_football_internationals_per_country:_1872–1940",
+    "source2": "https://en.wikipedia.org/wiki/List_of_first_association_football_internationals_per_country:_1872â€“1940",
     "status": "confirmed",
     "note": "Both Wikipedia; venue spelled Forest vs La Butte, Brussels (Forest is a Brussels commune). The 1921-12-18 Portugal game is Spain's first friendly."
   },
@@ -154,14 +155,14 @@
     "quote1": "20-09-1914 Brazil 0-3 Argentina, Club Gimnasia y Esgrima (Buenos Aires), 'amistoso oficial' (official friendly). Row 1, 21-07-1914 Exeter City, is 'amistoso nao oficial'.",
     "source1": "https://rsssf.org/tablesb/braz-intres191422.html",
     "quote2": "20 September 1914, Argentina v Brazil, Gimnasia, Buenos Aires (3-0). Friendly. (Brazil infobox: Argentina 3-0 Brazil, 20 September 1914, Buenos Aires.)",
-    "source2": "https://en.wikipedia.org/wiki/List_of_first_association_football_internationals_per_country:_1872–1940",
+    "source2": "https://en.wikipedia.org/wiki/List_of_first_association_football_internationals_per_country:_1872â€“1940",
     "status": "confirmed",
     "alternative": "1914-07-21 Rio de Janeiro v Exeter City (unofficial per RSSSF)",
     "note": "Placeholder 1914-07-21 is Brazil 2-0 Exeter City (Estadio das Laranjeiras, Rio): RSSSF marks it unofficial; the Brazil Wikipedia text calls it Brazil's first-ever game."
   },
   {
     "side": "side-mexico",
-    "from": "1923-12-09",
+    "from": null,
     "opponent": "Guatemala",
     "venue": "Parque Espana, Mexico City",
     "quote1": "Sunday, December 9, 1923: Mexico 2-1 Guatemala, Parque Espana III (Reforma), Mexico City. Note: Not recognized as A-match by FIFA. (first of three December games)",
@@ -170,7 +171,8 @@
     "source2": "https://en.wikipedia.org/wiki/Mexico_national_football_team",
     "status": "differs",
     "alternative": "1923-01-01 Guatemala City v Guatemala (Wikipedia first-internationals list only)",
-    "note": "Dec 1923 is the first row of RSSSF's 1920-39 file, flagged not an A-match by FIFA for all three December games; the January 1923 Guatemala games are in the Wikipedia first-internationals list but not in the RSSSF file. The placeholder 1923-10-12 matches no read. The 1 January 1923 claim has one read only."
+    "note": "Dec 1923 is the first row of RSSSF's 1920-39 file, flagged not an A-match by FIFA for all three December games; the January 1923 Guatemala games are in the Wikipedia first-internationals list but not in the RSSSF file. The placeholder 1923-10-12 matches no read. The 1 January 1923 claim has one read only. | WS research PM: conflict, neither date set (from_claimed and alternative kept); pick needs a sourced FIFA-recognised vs first-played rule.",
+    "from_claimed": "1923-12-09"
   },
   {
     "side": "side-france",
@@ -180,7 +182,7 @@
     "quote1": "Belgium 3-3 France ... (Uccle, Belgium; 1 May 1904).",
     "source1": "https://en.wikipedia.org/wiki/France_national_football_team",
     "quote2": "1 May 1904, Belgium v France, Stade du Vivier d'Oie, Brussels (3-3). Evence Coppee Trophy.",
-    "source2": "https://en.wikipedia.org/wiki/List_of_first_association_football_internationals_per_country:_1872–1940",
+    "source2": "https://en.wikipedia.org/wiki/List_of_first_association_football_internationals_per_country:_1872â€“1940",
     "status": "confirmed",
     "note": "Both Wikipedia."
   },
@@ -192,7 +194,7 @@
     "quote1": "Chile's first international was against Argentina on 27 May 1910 ... Buenos Aires, Argentina (3-1 to Argentina).",
     "source1": "https://en.wikipedia.org/wiki/Chile_national_football_team",
     "quote2": "27 May 1910, Argentina v Chile, Belgrano, Buenos Aires (3-1). Friendly.",
-    "source2": "https://en.wikipedia.org/wiki/List_of_first_association_football_internationals_per_country:_1872–1940",
+    "source2": "https://en.wikipedia.org/wiki/List_of_first_association_football_internationals_per_country:_1872â€“1940",
     "status": "confirmed",
     "note": "Both Wikipedia."
   },
@@ -204,13 +206,13 @@
     "quote1": "Paris, France, French Third Republic; 12 February 1905 (France 1-0 Switzerland).",
     "source1": "https://en.wikipedia.org/wiki/Switzerland_national_football_team",
     "quote2": "12 February 1905, France v Switzerland, Parc des Princes, Paris (1-0). Friendly.",
-    "source2": "https://en.wikipedia.org/wiki/List_of_first_association_football_internationals_per_country:_1872–1940",
+    "source2": "https://en.wikipedia.org/wiki/List_of_first_association_football_internationals_per_country:_1872â€“1940",
     "status": "confirmed",
     "note": "Both Wikipedia. RSSSF's Austria list shows an unofficial match, Vienna 8-4-1901, Austria 4-0 Switzerland, marked [-] (official for neither)."
   },
   {
     "side": "side-north-korea",
-    "from": "1964-03-22",
+    "from": null,
     "opponent": "Burma",
     "venue": "Rangoon",
     "quote1": "Mar 22, 1964: Burma 0-0 North Korea in Rangoon, Olympics 1964 qualifier. Page note: not all matches played here are full internationals.",
@@ -219,7 +221,8 @@
     "source2": "https://en.wikipedia.org/wiki/North_Korea_national_football_team",
     "status": "differs",
     "alternative": "1956-10-07 Xiannongtan Stadium, Beijing v China (status unstated)",
-    "note": "Wikipedia prints both dates in one article. RSSSF's Asian Communist tournaments page (rsssf.org/tablesa/asiancommtourn.html): 7 October 1956 v China, Xiannongtan Stadium, Beijing, no official status stated (10 Oct v North Vietnam 3-0). The placeholder 1948-09-09 (founding) has no match behind it. 1964-03-22 is the first official per the history text and RSSSF's A-team list."
+    "note": "Wikipedia prints both dates in one article. RSSSF's Asian Communist tournaments page (rsssf.org/tablesa/asiancommtourn.html): 7 October 1956 v China, Xiannongtan Stadium, Beijing, no official status stated (10 Oct v North Vietnam 3-0). The placeholder 1948-09-09 (founding) has no match behind it. 1964-03-22 is the first official per the history text and RSSSF's A-team list. | WS research PM: conflict, neither date set (from_claimed and alternative kept); pick needs a sourced FIFA-recognised vs first-played rule.",
+    "from_claimed": "1964-03-22"
   },
   {
     "side": "side-bulgaria",
@@ -241,7 +244,7 @@
     "quote1": "On 28 May, at the Stade Olympique, they beat Bulgaria 1-0. Also: the 21 March 1926 away defeat to Italy is widely regarded as the Irish Free State's first official game.",
     "source1": "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team",
     "quote2": "28 May 1924, Irish Free State 1-0 Bulgaria, Stade Olympique de Colombes, 1924 Olympic Games (listed as the team's first match).",
-    "source2": "https://en.wikipedia.org/wiki/List_of_first_association_football_internationals_per_country:_1872–1940",
+    "source2": "https://en.wikipedia.org/wiki/List_of_first_association_football_internationals_per_country:_1872â€“1940",
     "status": "confirmed",
     "alternative": "1926-03-21 Italy v Irish Free State (away) per the Wikipedia article's wording",
     "note": "Both Wikipedia. Whether the 1924 Olympic tie is the first 'official' game is disputed in the main article (21 March 1926 Italy v Irish Free State is the alternative); the date proposed is the first match."
@@ -254,7 +257,7 @@
     "quote1": "the Belgians played their first official match, against France at the Stade du Vivier d'Oie in Uccle (1 May 1904, 3-3)",
     "source1": "https://en.wikipedia.org/wiki/Belgium_national_football_team",
     "quote2": "1 May 1904, Belgium v France, Stade du Vivier d'Oie, Brussels (3-3). Evence Coppee Trophy.",
-    "source2": "https://en.wikipedia.org/wiki/List_of_first_association_football_internationals_per_country:_1872–1940",
+    "source2": "https://en.wikipedia.org/wiki/List_of_first_association_football_internationals_per_country:_1872â€“1940",
     "status": "confirmed",
     "note": "Both Wikipedia."
   },
@@ -266,7 +269,7 @@
     "quote1": "1920 Aug 28 Antwerp (Bel) Yugoslavia v Czechoslovakia, competition OG (Yugoslavia list, first row)",
     "source1": "https://rsssf.org/tablesj/joeg-intres20.html",
     "quote2": "28 August 1920, Czechoslovakia v Yugoslavia, Bosuilstadion, Antwerp (7-0). 1920 Olympic Games.",
-    "source2": "https://en.wikipedia.org/wiki/List_of_first_association_football_internationals_per_country:_1872–1940",
+    "source2": "https://en.wikipedia.org/wiki/List_of_first_association_football_internationals_per_country:_1872â€“1940",
     "status": "confirmed",
     "alternative": "1903-04-05 Budapest v Hungary (Bohemia)",
     "note": "Placeholder 1920-04-05 matches no read. Predecessor Bohemia: 5 April 1903, Hungary 2-1 Bohemia, Millenaris Sporttelep, Budapest (Wikipedia Czech Republic page and list)."
@@ -279,7 +282,7 @@
     "quote1": "a 2-1 win over Yugoslavia in Belgrade (infobox: Kingdom of SCS 1-2 Romania, 8 June 1922, King Alexander's Cup)",
     "source1": "https://en.wikipedia.org/wiki/Romania_national_football_team",
     "quote2": "8 June 1922, Yugoslavia v Romania, Stadion Jugoslavija, Belgrade (1-2). 1922 King Alexander's Cup.",
-    "source2": "https://en.wikipedia.org/wiki/List_of_first_association_football_internationals_per_country:_1872–1940",
+    "source2": "https://en.wikipedia.org/wiki/List_of_first_association_football_internationals_per_country:_1872â€“1940",
     "status": "confirmed",
     "note": "Both Wikipedia."
   },
@@ -291,7 +294,7 @@
     "quote1": "Sweden played its first international game against Norway on 12 July 1908 (11-3; infobox Gothenburg).",
     "source1": "https://en.wikipedia.org/wiki/Sweden_men's_national_football_team",
     "quote2": "12 July 1908, Sweden v Norway, Balders Hage, Gothenburg (11-3). Friendly.",
-    "source2": "https://en.wikipedia.org/wiki/List_of_first_association_football_internationals_per_country:_1872–1940",
+    "source2": "https://en.wikipedia.org/wiki/List_of_first_association_football_internationals_per_country:_1872â€“1940",
     "status": "confirmed",
     "note": "Both Wikipedia; the article body names the ground Idrottsplatsen, the list Balders Hage."
   },
@@ -315,7 +318,7 @@
     "quote1": "Costa Rica 7-0 El Salvador (Guatemala City, Guatemala; 14 September 1921)",
     "source1": "https://en.wikipedia.org/wiki/El_Salvador_national_football_team",
     "quote2": "14 September 1921, Costa Rica v El Salvador, Guatemala City (7-0). Independence Centenary Games.",
-    "source2": "https://en.wikipedia.org/wiki/List_of_first_association_football_internationals_per_country:_1872–1940",
+    "source2": "https://en.wikipedia.org/wiki/List_of_first_association_football_internationals_per_country:_1872â€“1940",
     "status": "confirmed",
     "note": "Both Wikipedia; no RSSSF read. Placeholder 1921-09-15 is one day off."
   },

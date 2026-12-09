@@ -39,3 +39,36 @@ rsssf.org: tablesa/argurures, tablesd/duizwires, tableso/oost-intres, tablesb/br
 1. RSSSF/federation reads for the 14 Wikipedia-pair sides.
 2. Producer rule: FIFA-recognised vs first-played (Soviet Union, Mexico, Israel, Republic of Ireland, North Korea).
 3. Core fixes (`from` for 9 sides) after the rule is chosen.
+
+## Fold (RB3-NAT-FROM, 2026-12-09)
+- `incoming/RB3-NAT-FROM/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/sides_from_RB3-NAT-FROM.json`: 0 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - proposed/sides_from_RB3-NAT-FROM.json: an incoming record has no id (appended unchanged)
+  - proposed/sides_from_RB3-NAT-FROM.json: an incoming record has no id (appended unchanged)
+  - proposed/sides_from_RB3-NAT-FROM.json: an incoming record has no id (appended unchanged)
+  - proposed/sides_from_RB3-NAT-FROM.json: an incoming record has no id (appended unchanged)
+  - proposed/sides_from_RB3-NAT-FROM.json: an incoming record has no id (appended unchanged)
+  - proposed/sides_from_RB3-NAT-FROM.json: an incoming record has no id (appended unchanged)
+  - proposed/sides_from_RB3-NAT-FROM.json: an incoming record has no id (appended unchanged)
+  - proposed/sides_from_RB3-NAT-FROM.json: an incoming record has no id (appended unchanged)
+  - proposed/sides_from_RB3-NAT-FROM.json: an incoming record has no id (appended unchanged)
+  - proposed/sides_from_RB3-NAT-FROM.json: an incoming record has no id (appended unchanged)
+  - proposed/sides_from_RB3-NAT-FROM.json: an incoming record has no id (appended unchanged)
+  - proposed/sides_from_RB3-NAT-FROM.json: an incoming record has no id (appended unchanged)
+  - proposed/sides_from_RB3-NAT-FROM.json: an incoming record has no id (appended unchanged)
+  - proposed/sides_from_RB3-NAT-FROM.json: an incoming record has no id (appended unchanged)
+  - proposed/sides_from_RB3-NAT-FROM.json: an incoming record has no id (appended unchanged)
+  - proposed/sides_from_RB3-NAT-FROM.json: an incoming record has no id (appended unchanged)
+  - proposed/sides_from_RB3-NAT-FROM.json: an incoming record has no id (appended unchanged)
+  - proposed/sides_from_RB3-NAT-FROM.json: an incoming record has no id (appended unchanged)
+  - proposed/sides_from_RB3-NAT-FROM.json: an incoming record has no id (appended unchanged)
+  - proposed/sides_from_RB3-NAT-FROM.json: an incoming record has no id (appended unchanged)
+  - proposed/sides_from_RB3-NAT-FROM.json: an incoming record has no id (appended unchanged)
+  - proposed/sides_from_RB3-NAT-FROM.json: an incoming record has no id (appended unchanged)
+  - proposed/sides_from_RB3-NAT-FROM.json: an incoming record has no id (appended unchanged)
+  - proposed/sides_from_RB3-NAT-FROM.json: an incoming record has no id (appended unchanged)
+  - proposed/sides_from_RB3-NAT-FROM.json: an incoming record has no id (appended unchanged)
+  - proposed/sides_from_RB3-NAT-FROM.json: an incoming record has no id (appended unchanged)
+  - proposed/sides_from_RB3-NAT-FROM.json: an incoming record has no id (appended unchanged)
+  - proposed/sides_from_RB3-NAT-FROM.json: an incoming record has no id (appended unchanged)
