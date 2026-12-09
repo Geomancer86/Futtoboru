@@ -103,9 +103,6 @@ public final class InternationalPlay {
         return new NationalSelection.Squad(men);
     }
 
-<<<<<<< HEAD
-    static List<String> names(NationalSelection.Squad squad, List<Long> personIds) {
-=======
     /** The XI the stand-in fielded: the squad's first men (see {@code NationalStandIn}). */
     private static List<Player> xi(NationalSelection.Squad squad) {
         List<Player> out = new ArrayList<>();
@@ -117,8 +114,7 @@ public final class InternationalPlay {
         return out;
     }
 
-    private static List<String> names(NationalSelection.Squad squad, List<Long> personIds) {
->>>>>>> origin/ws/pm-1965b-b47
+    static List<String> names(NationalSelection.Squad squad, List<Long> personIds) {
         List<String> out = new ArrayList<>();
         for (Long id : personIds) {
             String name = String.valueOf(id);
