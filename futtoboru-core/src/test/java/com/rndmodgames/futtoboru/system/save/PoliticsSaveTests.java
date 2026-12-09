@@ -93,6 +93,9 @@ class PoliticsSaveTests {
         s.casts().put("afa/executive/1968/referees", "yes");
         s.outcomes().put("afa/executive/1968/referees", "yes|1|1|1|player");
         s.sent().put("agenda/afa/executive/1968/0", "1969-02-03");
+        s.visionAnswers().put("afa/wages", "a");
+        s.visions().put("afa/player", "lower,fair");
+        s.visions().put("afa/ai:Don Pedro", "earning");
         String once = SaveCodec.encode(game, "ASM-10", AT);
         LoadResult again = SaveCodec.decode(once);
         assertTrue(again.isLoaded(), again.toString());
@@ -105,6 +108,8 @@ class PoliticsSaveTests {
         assertEquals(s.casts(), back.casts());
         assertEquals(s.outcomes(), back.outcomes());
         assertEquals(s.sent(), back.sent());
+        assertEquals(s.visionAnswers(), back.visionAnswers());
+        assertEquals(s.visions(), back.visions());
         assertEquals(once, SaveCodec.encode(again.getGame(), "ASM-10", AT), "byte for byte");
     }
 
