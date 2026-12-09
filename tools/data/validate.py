@@ -1061,6 +1061,8 @@ SPECS.update({
                 "movesByTable": ("bool", False),  # ER66-06c (D80): auto links move clubs by the table, no votes
                 # DC-06w2 (D80): the national cup its clubs play (the FA Cup for England's): the cup holder of a re-election
                 "nationalCup": ("ref:competition", False),
+                # ARG67-04b: a regional pyramid sits below this national level (default: its country's pyramid depth)
+                "belowLevel": ("int", False),
                 "sources": ("strs", True), "confidence": ("enum:data_confidence", True), "notes": ("str", False)},
     "pyramid_level": {**_DATED, "level": ("int", True), "divisions": ("refs:competition", True),
                       "formedBy": ("obj:division_formation", False), "notes": ("str", False)},

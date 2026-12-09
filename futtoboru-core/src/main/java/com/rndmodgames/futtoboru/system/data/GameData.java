@@ -438,7 +438,7 @@ public class GameData {
                 // ER66-06c (D80): its automatic up/down links move clubs by the final table even with a down link
                 // (no votes; PyramidRollCall), e.g. Argentina's Primera from 1967
                 "movesByTable", "bool",
-                "lapses", "list:division_lapse", "nationalCup", "ref:competition", "sources", "strs!",
+                "lapses", "list:division_lapse", "nationalCup", "ref:competition", "belowLevel", "int", "sources", "strs!",
                 "confidence", "enum:data_confidence!", "notes", "str");
         spec("pyramid_level", "from", "seasonkey!", "until", "seasonkey", "level", "int!",
                 "divisions", "refs:competition!", "formedBy", "obj:division_formation", "notes", "str");

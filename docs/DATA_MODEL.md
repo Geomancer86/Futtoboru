@@ -578,7 +578,7 @@ on the League divisions; `football-league-second` moved into core (number kept v
 - `pyramid` (`pyramids.json`; kind `pyramid`): `id`, `name`, `body` (an authorities.json id: one pyramid per body,
   D73 Q1), `country`, `levels` (`from`, `until`, `level` 1 = top, `divisions` = competition ids; several = regional
   groups), `links` (`from`, `until`, `upper`, `lower`, `up`/`down`/`exit` = ordered move lists, `eraKey`), `feeders`
-  (names), `sources`, `confidence`. A link's levels must be in `levels`; `up`/`down` need `upper`. A move has `kind`
+  (names), `belowLevel` (optional int: a regional pyramid ranks below this national level, default its country's pyramid depth; ARG67-04b), `sources`, `confidence`. A link's levels must be in `levels`; `up`/`down` need `upper`. A move has `kind`
   (`auto` count|perGroup, `testMatches` pairs, `playoff` places, `promocion` upperPlaces+lowerPlaces, `round`
   groupSize+count, `reElection` count+body, `election` body, `averages` seasons, `assign` by, `closed`, `expand`
   targetSize) plus `pairing`, `legs`, `venue`, `tie`, `format`, `qualify`, `minSeasons`, `chairs`, `fillFrom`, `eraKey`.

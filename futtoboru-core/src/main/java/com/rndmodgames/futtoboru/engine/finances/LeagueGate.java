@@ -62,7 +62,7 @@ public final class LeagueGate {
         ClubEconomy economy = ClubEconomies.of(game, home, match.getMatchDateTime().toLocalDate());
         League league = Leagues.ofMatchCompetition(game, match.getCompetitionId());
         double crowd = economy.leagueCrowd(home.getSubscriptions(),
-                Leagues.levelOf(game, league != null ? league : Leagues.of(game, home)));
+                Leagues.effectiveLevelOf(game, league != null ? league : Leagues.of(game, home)));
         if (crowd <= 0) {
             return 0;
         }
