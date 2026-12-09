@@ -55,7 +55,12 @@ public final class TacticKnobs {
         BACK_LINE_M("backLineM"), KEEPER_HOME("keeperHome"), WINGER_WIDTH("wingerWidth"),
         // TAC66-01 (appended likewise): the full backs' duty on an anchored shape, a code (0: the shape's own; 1 stay,
         // 2 push, 3 overlap; Shape.Duty#fullBack). Set by the catalogue's fullBacks steps (TeamTacticsComponent#anchors)
-        FULL_BACK_DUTY("fullBackDuty");
+        FULL_BACK_DUTY("fullBackDuty"),
+        // TAC66-04 (appended likewise): the modern settings' knobs, named by the catalogue's rows (needsEngine until
+        // each ECS card TAC66-05..08 reads them): closing down starts past this depth (m), time on the ball before the
+        // pass (-1 patient, 1 quick), the counter-attack window, keeping the ball when ahead, slower dead balls (s)
+        PRESS_FROM_M("pressFromM"), TEMPO("tempo"), COUNTER_S("counterS"), KEEP_BALL("keepBall"),
+        RESTART_DELAY_S("restartDelayS");
 
         public final String id;
 

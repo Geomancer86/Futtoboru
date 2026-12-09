@@ -4942,7 +4942,7 @@ TACTIC_POSITIONS = ("GOALKEEPER", "FULL_BACK", "HALF_BACK", "RIGHT_WING", "INSID
 TACTIC_SHAPES = ("TWO_THREE_FIVE", "TWO_TWO_SIX", "ONE_TWO_SEVEN", "ONE_THREE_SIX", "W_M",
                  "FOUR_TWO_FOUR", "FOUR_THREE_THREE", "FOUR_FOUR_TWO", "CATENACCIO")  # TAC65-03: Shapes v2
 TACTIC_INSTRUCTIONS = ("PRESS", "KEEP_TIGHT", "WINGS", "BACKS_UP", "STAY_HOME", "LONG_KICKS", "MAN_FOR_MAN")
-TACTIC_CONDITIONS = ("mud", "frost", "wind", "secondHalf")
+TACTIC_CONDITIONS = ("mud", "frost", "wind", "secondHalf", "ahead")
 TACTIC_ECS_PLANS = ("receive-turn-pass", "one-two", "channel-run-cross", "carry-cutback")
 TACTIC_SOURCE_TAGS = ("H", "M", "L")
 

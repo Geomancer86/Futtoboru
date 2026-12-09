@@ -220,6 +220,17 @@ public final class TacticEffect {
         return understood;
     }
 
+    /** TAC66-04: the factors for the second half when the side led at the interval (neutral when none). */
+    public Factors ahead() {
+        return conditions.getOrDefault(TacticCatalogue.AHEAD, Factors.NEUTRAL);
+    }
+
+    /** TAC66-04: {@code f} times the "ahead" factors when {@code led} (the side led at the interval), else {@code f}. */
+    public Factors withAhead(Factors f, boolean led) {
+        Factors a = ahead();
+        return !led || a.neutral() ? f : new Factors(f.attack() * a.attack(), f.defence() * a.defence());
+    }
+
     /** True when the instant engine plays it exactly as today: every multiplier 1, no variance, no condition. */
     public boolean instantNeutral() {
         if (attack != 1.0 || defence != 1.0 || variance != 0.0) {

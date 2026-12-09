@@ -33,7 +33,9 @@ public final class TacticCatalogue {
 
     /** The instant conditions a step may carry factors for. */
     public static final String MUD = "mud", FROST = "frost", WIND = "wind", SECOND_HALF = "secondHalf";
-    public static final List<String> CONDITIONS = List.of(MUD, FROST, WIND, SECOND_HALF);
+    /** TAC66-04: the second half's factors of a side that led at the interval (read by the instant engine only). */
+    public static final String AHEAD = "ahead";
+    public static final List<String> CONDITIONS = List.of(MUD, FROST, WIND, SECOND_HALF, AHEAD);
 
     /** The setting that holds the shape (its steps name a {@link TeamShape}). */
     public static final String SHAPE = "shape";
