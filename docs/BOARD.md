@@ -9,7 +9,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| TB-05..TB-12 | WS, gaffer session (D90/D91 tactics board; producer 9 Dec) | ws/TB-xx | 2026-12-09 |
 | ENG-AI65 + TAC66-DSN + TAC66-01 + SUCC-04..18 | WS | 2026-12-08 | FUT-05 F12 AI 1965 shapes on ECS (works, test only); modern tactics design + fullBacks ECS bug (D31); D83 succession build cards |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | TS-02a/b (B3 next v2; 5.4b): a - August First XI v Reserves trial match, up to 4 trialists, AI too (Opus); b - 1889+ gate (~£19, placeholder) + paper line per trialist | BOOK3PRO | `b3/TS-02a` | 2026-12-07 |
@@ -52,12 +51,13 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | RB3-ARG73CD | Primera C and D 1973-76: tables, results, promotion (es Wikipedia season articles + RSSSF arg3/arg4 pages; same shapes as RB3-ARG67CD) | merged (research 3f0b0ee47) | es Wikipedia: C 1,428 results + 7 tables (2 printed faults), D 12 tables + 2 playoffs (no D results anywhere); RSSSF 1976 agrees; 7 new -ar-unresolved |
 | RB3-ARG77R | Metropolitano and Nacional 1977-80: tables, results, finals, relegation, Regional qualifiers (RSSSF raw HTML, same shapes as RB3-ARG73R) | merged (research 8b5e8821e) | 2,948 results, 42 tables (re-sum; Huracan 1978 +1 printed; 1980 Metro/Nacional computed), 46 qualifiers; champions Metro River 77/79/80 + Quilmes 78, Nacional Independiente 77/78, River 79, Rosario C. 80; 120 -ar-unresolved |
 | RB3-ARG77B | Primera B 1977-80: tables, results, promotion/relegation (RSSSF arg2-77..80 raw HTML, same shapes as RB3-ARG73B) | merged (research f66a4ef58) | 1,334 results, 4 tables, 2 playoffs, 27 movements; 1977/79/80 re-sum exact, 1978 differs by 3 later point awards + 2 unexplained GF/GA |
-| RB3-ARG77CL | resolve the 120 -ar-unresolved clubs of RB3-ARG77R (Nacional guests first), same shapes as RB3-ARG73CL | running | `b3/R-RB3-ARG77CL` |
+| RB3-ARG77CL | resolve the 120 -ar-unresolved clubs of RB3-ARG77R (Nacional guests first), same shapes as RB3-ARG73CL | merged (research 55dca1106 / 4f57b514c) | `b3/R-RB3-ARG77CL` |
 | RB3-ARGBIRTH2 | births for the remaining ~2,640 placeholder men of all B3 incoming people files (65SC 220, 66SQ 217, 67F 36, 67SQ 1056, 67SQ2 63, 69SQ 482, 71SQ 600, minus ARGBIRTH's 201): one Wikidata SPARQL query per club and year (P54 with dates), 429s honoured | merged (research 420a17ca0) | 199 births / 2,364 tried (95 medium, 104 low), 8 conflicts, 16 two-id pairs; Wikidata ceiling reached (few 1965-72 men, almost none for interior/second-tier clubs) |
 | RB3-ARG77CD | Primera C and D 1977-80: tables, results, promotion (es Wikipedia season articles + RSSSF; same shapes as RB3-ARG73CD) | merged (research d2ed89e00) | es Wikipedia: C 1,483 + D 1,475 results, 19 table files, movements, participants (+capacity column); printed faults noted; D 1978 final round 16 PP-PP without scores; 4 new -ar-unresolved |
 | RB3-ARG81R | Metropolitano and Nacional 1981-84: tables, results, finals, relegation (promedios), Regional qualifiers (RSSSF raw HTML, same shapes as RB3-ARG77R) | merged (research 8fd776f7d) | 3,315 results, 463 table rows (printed re-sum bar noted faults; 1981/1983 tables computed), 53 qualifiers, 1984 relegation averages; 183 -ar-unresolved (137 new); 49 Regional table rows contradict their results (kept) |
-| RB3-ARG81B | Primera B 1981-84: tables, results, promotion/relegation (RSSSF arg2-81..84 raw HTML, same shapes as RB3-ARG77B) | running | `b3/R-RB3-ARG81B` |
-| RB3-ARG81CL | resolve the 137 new -ar-unresolved clubs of RB3-ARG81R (Nacional guests first); reuse RB3-ARG73CL/77CL ids | todo | |
+| RB3-ARG81B | Primera B 1981-84: tables, results, promotion/relegation (RSSSF arg2-81..84 raw HTML, same shapes as RB3-ARG77B) | merged (research 55dca1106 / 4f57b514c) | `b3/R-RB3-ARG81B` |
+| RB3-ARG81CL | resolve the 137 new -ar-unresolved clubs of RB3-ARG81R (Nacional guests first); reuse RB3-ARG73CL/77CL ids | merged (research 55dca1106 / 4f57b514c) | |
+| RB3-NAT-FROM | first OFFICIAL international per side of core/internationals/sides.json: date, opponent, venue; two reads (RSSSF / federation / national-team pages; no Wikidata); output proposed/sides_from_RB3-NAT-FROM.json for the WS PM to apply (NAT-24b's 28 `from` dates are placeholders) | todo | |
 
 ## Ready to take (2026-12-05 evening, WS PM; either machine, claim above first; D69: no freeze)
 **1965 era (D72/D73), in dependency order; WS pulls 4 at a time, B3 may claim any card whose deps are merged:**
