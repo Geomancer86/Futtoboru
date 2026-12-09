@@ -46,7 +46,8 @@ import com.rndmodgames.futtoboru.engine.temporal.FriendlyArranger;
 import com.rndmodgames.futtoboru.engine.temporal.GroundCalls;
 import com.rndmodgames.futtoboru.system.Log;
 import com.rndmodgames.futtoboru.system.SaveGame;
-import com.rndmodgames.futtoboru.system.data.DataRecord;
+import com.rndmodgames.futtoboru.system.data.DataRecord;
+
 
 import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
@@ -757,7 +758,7 @@ public final class CraftLearning {
     }
 
     /** the five words cut at 7, 11, 15, 19 (DIFFICULTY.md section 2) */
-    static int band(int level) {
+    public static int band(int level) {
         return level >= 19 ? 5 : level >= 15 ? 4 : level >= 11 ? 3 : level >= 7 ? 2 : 1;
     }
 

@@ -112,6 +112,35 @@ class SuccessionChoiceLayoutTest extends ScreenHarness {
             stage.dispose();
         }
     }
+    /** SUCC-04: the men of the kinds show what passes and what is lost; the whole list fits and scrolls */
+    @Test
+    void theKindedCardsShowWhatPassesAndFit() {
+        for (float[] size : WINDOWS) {
+            Stage stage = stage();
+            try {
+                SuccessionChoiceScreen screen = open(stage, size);
+                String where = where("kinded cards", size);
+                assertFits(stage, screen, where);
+                assertEveryButtonListens(screen, where);
+                int cards = 0;
+                while (named(screen, SuccessionChoiceScreen.CHOOSE_NAME + cards) != null) {
+                    cards++;
+                }
+                assertTrue(cards >= Succession.CANDIDATES + 3, where + ": the committee's men and 3-5 kinds: " + cards);
+                for (String skill : com.rndmodgames.futtoboru.engine.career.CraftLearning.SKILLS) {
+                    assertNotNull(screen.findActor(
+                            com.rndmodgames.futtoboru.tables.person.SuccessionCandidateCard.SKILL_NAME + skill),
+                            where + ": " + skill);
+                }
+                assertNotNull(screen.findActor(
+                        com.rndmodgames.futtoboru.tables.person.SuccessionCandidateCard.LEGACY_NAME + "fame"), where);
+                assertTrue(text(screen).contains(LanguageModLoader.getValue("succession_card_legacy")), where);
+            } finally {
+                stage.dispose();
+            }
+        }
+    }
+
     /** SUCC-07: a hand-over at 55 shows the cost why line and the three fates, fits, and stays on without change */
     @Test
     void aHandoverShowsTheCostLineAndTheFates() {

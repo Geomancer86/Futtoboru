@@ -102,7 +102,7 @@ class SuccessionChoiceTests extends JobGameTestBase {
 
         // the screen's path: a card from the providers, taken by the player
         List<SuccessionChoices.Choice> cards = SuccessionChoices.all(game, root);
-        assertEquals(Succession.CANDIDATES, cards.size());
+        assertTrue(cards.size() >= Succession.CANDIDATES + SuccessionKinds.MIN_MEN, "the committee's men and 3-5 of the kinds: " + cards.size());
         Person man = cards.get(1).take(game, root, null);
         assertNotNull(man);
         assertSame(man, game.getOwner());

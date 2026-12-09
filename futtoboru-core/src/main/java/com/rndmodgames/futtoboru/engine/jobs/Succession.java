@@ -126,6 +126,36 @@ public final class Succession {
         return earlyHandover(game) ? fame * (100 - EARLY_HANDOVER_COST_PERCENT) / 100 : fame;
     }
 
+    /** SUCC-04: the share of the legacy that passes: 100, less the early hand-over cost (SUCC-07) */
+    public static int legacyPercent(SaveGame game) {
+        return earlyHandover(game) ? 100 - EARLY_HANDOVER_COST_PERCENT : 100;
+    }
+
+    /**
+     * SUCC-04: the rules {@link #choose} would hand over by for a man of a kind, for the cards' preview.
+     *
+     * @return the rules, or null when nothing is pending
+     */
+    public static Inheritance.Rules previewRules(SaveGame game, Person man) {
+        SuccessionOffer offer = game == null ? null : game.getSuccession();
+        Person old = game == null ? null : game.getOwner();
+        if (offer == null || offer.isEnded() || old == null) {
+            return null;
+        }
+        Club club = old.getCurrentClubId() != null ? game.getClubById(old.getCurrentClubId()) : null;
+        Predecessor gone = new Predecessor();
+        gone.setReason(offer.getReason());
+        gone.setSeasons(game.careerRecord().getSeasons());
+        return rules(old, gone, club, CommitteeManager.seasonOf(game, game.getGameDate()), man)
+                .withLegacyPercent(legacyPercent(game));
+    }
+
+    /** SUCC-04: exactly what taking {@code man} as {@code kind} would pass and lose (null: nothing pending) */
+    public static Inheritance.Preview preview(SaveGame game, Person man, String kind) {
+        Inheritance.Rules rules = previewRules(game, man);
+        return rules == null || !Inheritance.isKind(kind) ? null : Inheritance.preview(game.getOwner(), man, kind, rules);
+    }
+
     /** SUCC-07: the why line of an early hand-over ("the legacy pays a share"), null when it costs nothing */
     public static String handoverCostLine(SaveGame game) {
         if (!earlyHandover(game)) {
@@ -402,7 +432,7 @@ public final class Succession {
         }
         if (Inheritance.isKind(kind)) {
             // SUCC-02 (D83): the kind's share of the old man's skills, XP and legacy; the same function serves AI clubs
-            Inheritance.apply(old, man, kind, rules(old, gone, club, year, man));
+            Inheritance.apply(old, man, kind, rules(old, gone, club, year, man).withLegacyPercent(legacyPercent(game)));
         }
         // SUCC-07: legacyFor carries the early hand-over cost; a kinded successor takes his legacy through Inheritance
         int fame = successful && !Inheritance.isKind(kind) ? legacyFor(game) : 0;

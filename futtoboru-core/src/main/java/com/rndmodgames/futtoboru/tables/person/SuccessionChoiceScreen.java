@@ -172,6 +172,10 @@ public final class SuccessionChoiceScreen extends VisTable {
     }
 
     private VisTable choiceCard(SuccessionChoices.Choice choice, int index) {
+        if (SuccessionCandidateCard.isKinded(choice)) {
+            // SUCC-04: a man of a kind shows what passes and what is lost
+            return SuccessionCandidateCard.of(save, choice, CHOOSE_NAME + index, () -> take(index));
+        }
         Person man = choice.man();
         VisTable row = Cards.card();
         VisTable text = new VisTable(true);
