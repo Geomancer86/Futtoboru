@@ -294,25 +294,26 @@ class SplitYearTests {
             List<String> old = OLD_INTERIOR.get(year);
             Qualification.Rule row = rows.get(year);
             assertTrue(row != null, "a row for " + year);
-            if (year == 1967) { // ARG67-05a: the interim invitation is gone, the Regional's group winners enter
-                assertTrue(row.edges(Qualification.INVITATION).isEmpty(), "1967 has no invitation edge");
-                assertEquals(REGIONAL, row.edges(Qualification.STAGE).get(0).competition());
-            } else {
-                assertEquals(old, row.edges(Qualification.INVITATION).get(0).clubs(), year + " interior clubs");
-            }
+            // ARG67-05a/05b: the interim invitation is gone, the Regional's group winners enter
+            assertTrue(row.edges(Qualification.INVITATION).isEmpty(), year + " has no invitation edge");
+            assertEquals(REGIONAL, row.edges(Qualification.STAGE).get(0).competition());
+            // 1969: four group winners, then the fifth place (Desamparados) by the play-off edge
+            int[] order = year == 1969 ? new int[] { 1, 2, 3, 4, 0 } : new int[] { 0, 1, 2, 3 };
             int metroPlaces = year == 1969 ? 13 : 12;
             // every interior club in the world, then one missing (its place to the Metropolitano's next best)
             for (int missing = -1; missing < old.size(); missing += old.size()) {
                 Map<String, Long> world = new HashMap<>();
                 List<Long> interior = new ArrayList<>();
-                for (int i = 0; i < old.size(); i++) {
+                for (int i : order) {
                     if (i != missing) {
                         world.put(old.get(i), 900L + i);
                         interior.add(900L + i);
                     }
                 }
                 List<Long> want = oldNacionalClubs(metro, metroPlaces, interior, metroPlaces + old.size());
-                Map<String, List<Long>> winners = year == 1967 ? Map.of(REGIONAL, interior) : Map.of();
+                // 1969: the first four are the Regional's group winners, the fifth comes by the play-off edge
+                List<Long> groupWinners = year == 1969 && missing != 0 ? interior.subList(0, 4) : interior;
+                Map<String, List<Long>> winners = Map.of(REGIONAL, groupWinners);
                 assertEquals(want, SplitYear.nacionalClubs(metro, METRO, row, year, 16, world::get, winners),
                         year + " (missing " + missing + ")");
             }
@@ -347,7 +348,14 @@ class SplitYearTests {
             List<Long> want = new ArrayList<>(ids.subList(0, year == 1970 ? 12 : year == 1971 ? 17 : 18));
             want.addAll(petit);
             want.addAll(interior);
-            List<Long> got = SplitYear.nacionalClubs(metro, METRO, rows.get(year), year, 16, world::get, petit);
+            // ARG67-05b: the plazas fijas by FIXED edges, then the Regional's winners (1972: the repechaje place after them)
+            int winnersEnd = year == 1970 ? 6 : year == 1971 ? 11 : 7;
+            Map<String, List<Long>> winners = Map.of(REGIONAL, interior.subList(4, winnersEnd));
+            Qualification.Rule row = rows.get(year);
+            assertEquals(4, row.edges(Qualification.FIXED).get(0).clubs().size(), year + " plazas fijas");
+            assertTrue(row.edges(Qualification.INVITATION).isEmpty(), year + " has no invitation edge");
+            assertEquals(year == 1972 ? 1 : 0, row.edges(Qualification.PLAYOFF).size(), year + " repechaje edge");
+            List<Long> got = SplitYear.nacionalClubs(metro, METRO, row, year, 16, world::get, petit, winners);
             assertEquals(want, got.subList(0, want.size()), year + " order: table places, the Petit's two, the interior");
         }
     }
@@ -428,12 +436,12 @@ class SplitYearTests {
         return null;
     }
 
-    /** ARG67-05a: the 1967 Nacional names the Regional by its rule (no id in Java); the other years name none */
+    /** ARG67-05a/05b: the 1967-72 Nacional rows name the Regional by their rule (no id in Java) */
     @Test
-    void only1967sNacionalReadsTheRegionalsGroupWinners() {
+    void theNacionalsOf1967To1972ReadTheRegionalsGroupWinners() {
         assertEquals(REGIONAL, SplitYear.regionalId(NACIONAL, 1967));
         for (int year = 1968; year <= 1972; year++) {
-            assertEquals(null, SplitYear.regionalId(NACIONAL, year), year + " is unchanged: no Regional edge yet");
+            assertEquals(REGIONAL, SplitYear.regionalId(NACIONAL, year), year + ": ARG67-05b, the Regional feeds it too");
         }
     }
 

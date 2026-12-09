@@ -199,6 +199,10 @@ def test_fixed_and_playoff_edges(pack):
     assert "COIN" in out
     assert "`tieRule` and `venue` are a `PLAYOFF` edge's" in out
 
+    # ARG67-05b: one named club is enough when `count` says the real match had more entrants (the rest are outside the world)
+    q["edges"] = [{"source": "PLAYOFF", "clubs": ["kilmarnock"], "count": 2, "tieRule": "PENALTIES"}]
+    write(pack, qualification=q)
+    assert errors(pack) == ""
 
 def test_continental_entry_edges(pack):
     """CONT-05: CHAMPION / RUNNER_UP / WINNER_OF / WITHDRAWAL edges validate, a continental id is a valid `to` and

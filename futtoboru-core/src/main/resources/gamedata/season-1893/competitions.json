@@ -148,7 +148,7 @@
       "https://es.wikipedia.org/wiki/Torneo_Regional_(Argentina)",
       "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
     ],
-    "notes": "ARG67-05a (D85, RP-ARG65REG and RP-ARG65REG2): the AFA qualifier for the interior clubs, the route to the Nacional from 1967. 1967: the winners of 21 provincial leagues in 4 groups (A 4 clubs, B 5, C 6, D 6); the four group winners play the 1967 Nacional (Central Cordoba SdE, San Martin Mendoza, Chaco For Ever, San Lorenzo MdP; two reads agree), the losing finalists the Promocional (not built). Its entrants are the qualification.json rows of this id: the sourced clubs that are in the world, by name, each with its group, until the regional leagues are (ARG67-07). A group with one club in the world is won by it; a group with two or more is played, so its winner is whoever wins it. Not sourced for 1967 and placeholder: the legs (home and away as in 1968), the points and tie-break, the dates (Sundays, the last the week before the Nacional qualification day), the venues. 1968-72 formats are ARG67-05b.",
+    "notes": "ARG67-05a (D85, RP-ARG65REG and RP-ARG65REG2): the AFA qualifier for the interior clubs, the route to the Nacional from 1967. 1967: the winners of 21 provincial leagues in 4 groups (A 4 clubs, B 5, C 6, D 6); the four group winners play the 1967 Nacional (Central Cordoba SdE, San Martin Mendoza, Chaco For Ever, San Lorenzo MdP; two reads agree), the losing finalists the Promocional (not built). Its entrants are the qualification.json rows of this id: the sourced clubs that are in the world, by name, each with its group, until the regional leagues are (ARG67-07). A group with one club in the world is won by it; a group with two or more is played, so its winner is whoever wins it. Not sourced for 1967 and placeholder: the legs (home and away as in 1968), the points and tie-break, the dates (Sundays, the last the week before the Nacional qualification day), the venues. ARG67-05b (D85): the 1968-72 formats are the dated stages blocks below, each in its sourced shape; the game plays the LAST `groups` block of the year (its legs, points, order and qualify), the groups formed from the year's qualification.json rows; the earlier stages and the repechaje are data of record (the repechaje and the 1969 fifth place also as PLAYOFF edges of the Nacional rows).",
     "table": [
       {
         "from": "1967",
@@ -193,6 +193,198 @@
         ],
         "confidence": "medium",
         "notes": "21 league winners in 4 groups A-D (4, 5, 6 and 6 clubs, groupSize is the largest); the group winners to the Nacional. The legs (home and away) are a placeholder: the 1967 page prints no fixtures."
+      },
+      {
+        "from": "1968",
+        "until": "1968",
+        "kind": "knockout",
+        "rounds": "Q1",
+        "legs": 2,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Torneo_Regional_1968_(Argentina)"
+        ],
+        "confidence": "medium",
+        "notes": "Etapa preliminar, 1 and 7 July 1968, two-legged (Compania Ferrocarrilera de Petroleo beat Guillermo Brown). Not played: the clubs of this stage are outside the world."
+      },
+      {
+        "from": "1968",
+        "until": "1968",
+        "kind": "knockout",
+        "rounds": "1",
+        "legs": 2,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Torneo_Regional_1968_(Argentina)"
+        ],
+        "confidence": "medium",
+        "notes": "Primera etapa, 14 and 21 July 1968, two-legged. Not played in the game (the clubs of the world enter the groups)."
+      },
+      {
+        "from": "1968",
+        "until": "1968",
+        "kind": "groups",
+        "groups": 4,
+        "groupSize": 4,
+        "qualify": 2,
+        "legs": 2,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Torneo_Regional_1968_(Argentina)"
+        ],
+        "confidence": "medium",
+        "notes": "Segunda etapa, 28 July to 4 August 1968: four groups A-D of four, home and away; the first two of each go to the final stage. Not played in the game: the world's clubs play the final stage's groups directly."
+      },
+      {
+        "from": "1968",
+        "until": "1968",
+        "kind": "groups",
+        "groups": 4,
+        "groupSize": 5,
+        "qualify": 1,
+        "legs": 2,
+        "points": [
+          2,
+          1,
+          0
+        ],
+        "order": [
+          "POINTS",
+          "GOAL_AVERAGE"
+        ],
+        "sources": [
+          "https://es.wikipedia.org/wiki/Torneo_Regional_1968_(Argentina)",
+          "https://es.wikipedia.org/wiki/Torneo_Regional_(Argentina)"
+        ],
+        "confidence": "medium",
+        "notes": "Etapa final, 11-17 August 1968: four groups of two; the group winners (4) go to the Nacional, the losing finalists to the Promocional (es Wikipedia; venues not printed, 'Sede: Argentina'). This is the stage the game plays, the last groups block of the year: the printed groups A-D are filled with the sourced clubs that are in the world (their qualification.json rows), each played home and away, the first going through. Placeholder: the points and tie-break (not printed) are as in 1967."
+      },
+      {
+        "from": "1969",
+        "until": "1969",
+        "kind": "groups",
+        "groups": 4,
+        "groupSize": 6,
+        "qualify": 1,
+        "legs": 2,
+        "points": [
+          2,
+          1,
+          0
+        ],
+        "order": [
+          "POINTS",
+          "GOAL_AVERAGE"
+        ],
+        "sources": [
+          "https://es.wikipedia.org/wiki/Torneo_Regional_1969_(Argentina)",
+          "https://es.wikipedia.org/wiki/Torneo_Regional_(Argentina)"
+        ],
+        "confidence": "medium",
+        "notes": "Torneo Regional 1969: 22 clubs, 4 groups A-D (the printed league groups); phases printed Primera, Segunda, Tercera fase (ligas regionales + fase de grupos), Fase final, Fase por la quinta plaza, Final; the shapes of the earlier phases are not read. This is the stage the game plays, the last groups block: the groups A-D filled with the sourced clubs that are in the world, home and away, the first of each going through (placeholder shape, legs and points not printed)."
+      },
+      {
+        "from": "1969",
+        "until": "1969",
+        "kind": "knockout",
+        "rounds": "F",
+        "legs": 1,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Torneo_Regional_1969_(Argentina)"
+        ],
+        "confidence": "medium",
+        "notes": "Fase por la quinta plaza: the Promocional 'dejo de disputarse', so a fifth Nacional place was played for among the losing finalists (San Martin Tucuman, Talleres, San Martin Mendoza and San Lorenzo took the four group places, Desamparados the fifth). The Nacional row's PLAYOFF edge carries it; the shape (legs, tie) is not printed: placeholder."
+      },
+      {
+        "from": "1970",
+        "until": "1970",
+        "kind": "groups",
+        "groups": 2,
+        "groupSize": 1,
+        "qualify": 1,
+        "legs": 2,
+        "points": [
+          2,
+          1,
+          0
+        ],
+        "order": [
+          "POINTS",
+          "GOAL_AVERAGE"
+        ],
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)",
+          "https://es.wikipedia.org/wiki/Torneo_Regional_(Argentina)"
+        ],
+        "confidence": "placeholder",
+        "notes": "Torneo Regional 1970: no live page for it (404); the Nacional 1970 page prints two winners ('Los 2 equipos ganadores de la edicion 1970'). The game's stand-in: two groups of one club each (the winners as printed), nothing is played. Format, participants, dates not sourced."
+      },
+      {
+        "from": "1971",
+        "until": "1971",
+        "kind": "groups",
+        "groups": 7,
+        "groupSize": 4,
+        "qualify": 1,
+        "legs": 2,
+        "points": [
+          2,
+          1,
+          0
+        ],
+        "order": [
+          "POINTS",
+          "GOAL_AVERAGE"
+        ],
+        "sources": [
+          "https://es.wikipedia.org/wiki/Torneo_Regional_1971"
+        ],
+        "confidence": "medium",
+        "notes": "Torneo Regional 1971: 23 clubs in 7 groups (two of four, five of three), round robin home and away; the 7 group winners go to the Nacional (the 4 plazas fijas of the Cordoba, Tucuman, Gran Mendoza and Mar del Plata champions play it directly). Placeholder: the points and tie-break and the dates are not printed."
+      },
+      {
+        "from": "1972",
+        "until": "1972",
+        "kind": "knockout",
+        "rounds": "QF",
+        "legs": 2,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Torneo_Regional_1972"
+        ],
+        "confidence": "medium",
+        "notes": "Torneo Regional 1972, primera ronda: quarter-finals, two-legged, inside each of the 3 groups of 8 (es Wikipedia Torneo_Regional_1972, read to char 100000 of 205160). The second round and the later ties are not read. Not played as such: the game's stand-in is the groups block below."
+      },
+      {
+        "from": "1972",
+        "until": "1972",
+        "kind": "groups",
+        "groups": 3,
+        "groupSize": 8,
+        "qualify": 1,
+        "legs": 2,
+        "points": [
+          2,
+          1,
+          0
+        ],
+        "order": [
+          "POINTS",
+          "GOAL_AVERAGE"
+        ],
+        "sources": [
+          "https://es.wikipedia.org/wiki/Torneo_Regional_1972"
+        ],
+        "confidence": "placeholder",
+        "notes": "Torneo Regional 1972: 24 league winners in 3 groups of 8, each group's winner promoted directly to the Nacional. The game's stand-in for the group's ties (placeholder): the sourced clubs that are in the world play their printed group home and away and the first goes through. This is the stage the game plays, the last groups block of the year."
+      },
+      {
+        "from": "1972",
+        "until": "1972",
+        "kind": "knockout",
+        "rounds": "F",
+        "legs": 1,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Torneo_Regional_1972"
+        ],
+        "confidence": "placeholder",
+        "notes": "The repechaje: a fourth Nacional place, a final among the groups' repechaje winners and Gimnasia y Esgrima (Mendoza) (entered on its 1971 Nacional performance). The Nacional row's PLAYOFF edge carries it; the shape (legs, tie) is not printed."
       }
     ]
   },

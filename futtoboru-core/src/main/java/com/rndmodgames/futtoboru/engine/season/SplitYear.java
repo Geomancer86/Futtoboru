@@ -493,6 +493,10 @@ public final class SplitYear {
                     || year > seasonYear(b.getString("until", null), Integer.MAX_VALUE)) {
                 continue;
             }
+            // ARG67-05b: the year's LAST groups block is the stage that decides the Nacional places (the earlier
+            // stages of a 1968-72 format are data of record); a later block replaces an earlier one whole
+            points = POINTS;
+            order = ORDER;
             legs = b.getInt("legs", 2) == 1 ? 1 : 2;
             qualify = Math.max(1, b.getInt("qualify", 1));
             JsonValue p = b.get("points");
@@ -513,7 +517,6 @@ public final class SplitYear {
                     order = words;
                 }
             }
-            break;
         }
         return new RegionalStage(legs, points, order, qualify);
     }

@@ -390,7 +390,8 @@ final class CompetitionsV2Checks {
             }
             JsonValue named = v.get("clubs");
             JsonValue ranked = v.get("places");
-            boolean namedOk = named != null && named.size >= 2;
+            // ARG67-05b: one named club is enough when `count` says the real match had more entrants (the rest are outside the world)
+            boolean namedOk = named != null && (named.size >= 2 || (named.size == 1 && whole(v, "count") != null && whole(v, "count") >= 2));
             boolean rankedOk = tableEntrants(v) && ranked.size >= 2;
             if (!namedOk && !rankedOk) {
                 report.error(where, "a `PLAYOFF` edge names at least two `clubs`, or a table's at least two `places`");

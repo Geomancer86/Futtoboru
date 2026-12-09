@@ -1807,7 +1807,7 @@ def check_competitions_v2(rec: dict, spec_name: str, where: str, rep: Report):
         elif src == "PLAYOFF":  # ARG67-12: two entrants and a rule for a level match
             if rec.get("tieRule") is None:
                 rep.error(where, "a `PLAYOFF` edge needs `tieRule`")
-            if len(rec.get("clubs") or []) < 2 and not (_table_entrants(rec) and len(rec.get("places") or []) >= 2):
+            if len(rec.get("clubs") or []) < 2 and not (len(rec.get("clubs") or []) == 1 and isinstance(rec.get("count"), int) and rec["count"] >= 2) and not (_table_entrants(rec) and len(rec.get("places") or []) >= 2):
                 rep.error(where, "a `PLAYOFF` edge names at least two `clubs`, or a table's at least two `places`")
         elif src == "PYRAMID" and rec.get("pyramid") is None:
             rep.error(where, "a `PYRAMID` edge needs `pyramid`")
