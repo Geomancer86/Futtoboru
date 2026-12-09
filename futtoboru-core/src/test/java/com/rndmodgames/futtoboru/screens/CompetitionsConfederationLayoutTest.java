@@ -78,9 +78,9 @@ class CompetitionsConfederationLayoutTest extends SaveScreenHarness {
             assertTrue(y(uefa) > y(italy) && y(italy) > y(conmebol), "Italy under UEFA" + at);
             Label t2 = find(CompetitionsScreenTable.TIER_PREFIX + "italy");
             assertNotNull(t2, "Italy's tier badge" + at);
-            assertEquals("T2", t2.getText().toString());
-            assertEquals("T1", ((Label) find(CompetitionsScreenTable.TIER_PREFIX + "argentina")).getText().toString());
-            assertEquals("T3", ((Label) find(CompetitionsScreenTable.TIER_PREFIX + "mexico")).getText().toString());
+            assertEquals("Tier 2", t2.getText().toString());
+            assertEquals("Tier 1", ((Label) find(CompetitionsScreenTable.TIER_PREFIX + "argentina")).getText().toString());
+            assertEquals("Tier 3", ((Label) find(CompetitionsScreenTable.TIER_PREFIX + "mexico")).getText().toString());
             assertNotNull(find(CompetitionsScreenTable.FILTER_ALL), "the country filter is still there");
             assertSound("Competitions, a 1965 world by confederation" + at);
         }
