@@ -52,7 +52,8 @@ public final class NationalMatchDay {
         if (game == null || day == null || NationalJob.country(game) == null) {
             return null;
         }
-        return today(game, day, CallUps.withAi(game, day, CallUps.current()));
+        CallUps.Fixture f = today(game, day, CallUps.withAi(game, day, CallUps.current()));
+        return f != null ? f : TournamentPlay.nextFor(game, day, NationalJob.country(game)); // NAT-21
     }
 
     /** As above, with the fixtures given (tests). */
@@ -108,6 +109,9 @@ public final class NationalMatchDay {
 
     /** The squads and tactics {@code f} is played with, or null when a side cannot field a team. */
     public static Sides sides(SaveGame game, CallUps.Fixture f) {
+        if (TournamentPlay.isTournament(game, f)) {
+            return tournamentSides(game, f);
+        }
         List<Club> clubs = ContractManager.uniqueClubs(game);
         NationalData nat = CallUps.national();
         NationalManagers.Post hm = NationalManagers.ensure(game, nat, f.home(), f.date());
@@ -120,6 +124,31 @@ public final class NationalMatchDay {
             return null;
         }
         return new Sides(home, away, tacticOf(game, f, f.home(), hm), tacticOf(game, f, f.away(), am));
+    }
+
+    /**
+     * NAT-21: the two squads of a tournament match: the men called up for the finals (the player's in the order he
+     * named his XI, NAT-15); a qualifier, or a side of the player with too few men called, takes his eligible men.
+     * Null when a side cannot field a team (the match is then played by strength in the background).
+     */
+    static Sides tournamentSides(SaveGame game, CallUps.Fixture f) {
+        List<Club> clubs = ContractManager.uniqueClubs(game);
+        NationalData nat = CallUps.national();
+        NationalSelection.Squad home = tournamentSquad(game, clubs, f.home(), f.date());
+        NationalSelection.Squad away = tournamentSquad(game, clubs, f.away(), f.date());
+        if (home.men().size() < CallUps.SIDE || away.men().size() < CallUps.SIDE) {
+            return null;
+        }
+        return new Sides(home, away, tacticOf(game, f, f.home(), NationalManagers.ensure(game, nat, f.home(), f.date())),
+                tacticOf(game, f, f.away(), NationalManagers.ensure(game, nat, f.away(), f.date())));
+    }
+
+    private static NationalSelection.Squad tournamentSquad(SaveGame game, List<Club> clubs, String country, LocalDate day) {
+        NationalSelection.Squad squad = TournamentPlay.squad(clubs, country, day);
+        if (squad.men().size() < CallUps.SIDE && country.equals(NationalJob.country(game))) {
+            squad = new NationalSelection.Squad(NationalPool.eligible(game, country, day));
+        }
+        return NationalPool.order(game, country, squad);
     }
 
     /** The player's own tactic for his side (NAT-19), else the manager's style, else null (the era's pick). */
@@ -138,7 +167,7 @@ public final class NationalMatchDay {
         return InternationalMatch.stage(game, root, f.id(), f.date().atTime(InternationalMatch.KICK_OFF),
                 new InternationalMatch.Side(f.home(), CallUps.countryName(f.home()), s.home(), s.homeTactic()),
                 new InternationalMatch.Side(f.away(), CallUps.countryName(f.away()), s.away(), s.awayTactic()),
-                f.venue(), false);
+                f.venue(), TournamentPlay.neutral(game, f));
     }
 
     /** Plays the match unwatched on the game's engine (or {@code engine}) and records it. */
@@ -149,8 +178,10 @@ public final class NationalMatchDay {
             return null;
         }
         MatchEngine e = engine != null ? engine : MatchEngines.forGame(game);
-        InternationalMatch.Result r = InternationalMatch.play(game, root, e, f, s.home(), s.away(), s.homeTactic(),
-                s.awayTactic());
+        InternationalMatch.Result r = InternationalMatch.play(game, root, e, f.id(), f.date().atTime(InternationalMatch.KICK_OFF),
+                new InternationalMatch.Side(f.home(), CallUps.countryName(f.home()), s.home(), s.homeTactic()),
+                new InternationalMatch.Side(f.away(), CallUps.countryName(f.away()), s.away(), s.awayTactic()),
+                f.venue(), TournamentPlay.neutral(game, f));
         return finish(game, root, messages, f, s, r);
     }
 
@@ -158,8 +189,14 @@ public final class NationalMatchDay {
     public static NationalRecord.Entry finish(SaveGame game, RandomSource root, MessageManager messages,
             CallUps.Fixture f, Sides s, InternationalMatch.Result r) {
         NationalRecord.Entry e = InternationalPlay.record(game, root, f, s.home(), s.away(), r, messages);
+        TournamentState.Match tie = TournamentPlay.settle(game, root, f, s, r); // NAT-21: the table and the draw advance
         if (messages != null) {
-            messages.deliverMessage(report(game, f, e));
+            Message m = report(game, f, e);
+            if (tie != null && TournamentPlay.knockout(game, f) && tie.winner() != null) {
+                m.setPlainTextMessage(m.getPlainTextMessage() + " " + LanguageModLoader.getValue(
+                        tie.winner().equals(NationalJob.country(game)) ? "nat21_ko_through" : "nat21_ko_out"));
+            }
+            messages.deliverMessage(m);
         }
         return e;
     }
