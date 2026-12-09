@@ -559,13 +559,14 @@
     "floodlights": true,
     "balance": 12938000,
     "wageBill": 37737000,
-    "socios": 64700,
+    "socios": 60000,
     "confidence": "placeholder",
     "generated": true,
     "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
+      "https://www.rsssf.org/tablesa/arg65.html",
+      "https://www.magicasruinas.com.ar/revistero/argentinas/futbol-y-politica.htm"
     ],
-    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py ARG65-WAGE: band-1 wageBill x35/45 so the wage band x club scale stays inside the 1965 stars' pay (74,000 m$n a week)."
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py ARG65-WAGE: band-1 wageBill x35/45 so the wage band x club scale stays inside the 1965 stars' pay (74,000 m$n a week). RP-ARG65MONEY: socios 60,000 is sourced (Panorama, Oct 1965, 'los dirigentes de River Plate, que cuentan con 60.000 socios'; read twice; replaces the generated 64,700); the other money figures stay placeholders."
   },
   {
     "club": "rosario-central",
