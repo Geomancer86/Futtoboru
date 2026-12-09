@@ -45,6 +45,8 @@ public final class OfficeHolders {
     static final int BALLOTS = 10;
     private static final int CHALLENGERS = 2;
     private static final int MAX_CATCH_UP = 40;
+    /** ASM-05: the saved last vote of an office, {@code vote/<body>/<office>} in the blocs map */
+    static final String VOTE = "vote/";
 
     /** A holder as saved: his Person's id, his name for display and the office state. */
     public record Holder(Long personId, String name, LocalDate since, LocalDate termEnd, boolean generated) {
@@ -249,30 +251,74 @@ public final class OfficeHolders {
         if (electorate == null || electorate.voters().isEmpty()) {
             return new Holder(h.personId(), h.name(), day, end, h.generated());
         }
+        List<Candidate> candidates = candidates(data, body, office, h, day, rng);
+        RandomSource votes = rng.fork("pol:" + body.id() + ":" + office.id() + ":" + day);
+        String country = AuthorityOverview.countryOf(data, body, day, c -> DatabaseLoader.getInstance().getCountryByDataId(c));
+        List<BlocVote.Option> options = options(candidates, rng, day);
+        // ASM-05: the electorate votes through the meetings' weighted electorate vote (blocs: needs + trust + favours)
+        BlocVote.Result result = Meetings.electorateVote(game, body.id(), country, electorate, day, options, votes);
+        int win = result.winner();
+        game.getBlocs().put(VOTE + key(body, office), BlocVote.encode(day, result, options));
+        if (win != 0 || candidates.get(0).incumbent() == null) {
+            BlocVote.newChair(game, body.id());
+        }
+        Candidate winner = candidates.get(win);
+        news.add(newsLine(body, office, day, winner.name(), h.name(), winner.name().equals(h.name()), term.years()));
+        return crown(game, data, body, winner, day, end);
+    }
+
+    /** the men standing at the end of {@code h}'s term: the incumbent (or a generated man for a sourced one) and two challengers */
+    private static List<Candidate> candidates(LivingHistoryData data, Body body, Office office, Holder h, LocalDate day,
+            RandomSource rng) {
         List<Candidate> candidates = new ArrayList<>();
         // a sourced man whose row ended does not stand again (history says he left): a generated man takes his place
         candidates.add(h.generated() ? new Candidate(h, null, null, 0) : generated(data, body, office, day, 0, rng));
         for (int i = 1; i <= CHALLENGERS; i++) {
             candidates.add(generated(data, body, office, day, i, rng));
         }
-        RandomSource votes = rng.fork("pol:" + body.id() + ":" + office.id() + ":" + day);
-        String country = AuthorityOverview.countryOf(data, body, day, c -> DatabaseLoader.getInstance().getCountryByDataId(c));
-        List<java.util.Map<String, Double>> stances = new ArrayList<>();
+        return candidates;
+    }
+
+    /** each candidate as an option of the vote: his name, his generated stance as the offer, chair or newcomer */
+    private static List<BlocVote.Option> options(List<Candidate> candidates, RandomSource rng, LocalDate day) {
+        List<BlocVote.Option> out = new ArrayList<>();
         for (Candidate c : candidates) {
-            stances.add(Needs.stance(rng, c.name(), day));
+            out.add(new BlocVote.Option(c.name(), c.name(), BlocVote.offerOf(Needs.stance(rng, c.name(), day)),
+                    c.incumbent() != null ? BlocVote.Backer.CHAIR : BlocVote.Backer.NEWCOMER));
         }
-        double[] tally = tally(electorate, candidates.size(), votes,
-                v -> "bloc".equals(v.kind()) ? Blocs.members(game, country, v.of(), day).size() : 1,
-                v -> Needs.ofVoter(game, country, v.kind(), v.of(), day), stances);
-        int win = 0;
-        for (int i = 1; i < tally.length; i++) {
-            if (tally[i] > tally[win]) {
-                win = i;
-            }
+        return out;
+    }
+
+    /** ASM-05: the next election of an office as the page forecasts it: its day, the candidates and each group's stance. */
+    public record Forecast(LocalDate day, List<BlocVote.Option> options, List<BlocVote.Stance> stances) {
+    }
+
+    /**
+     * ASM-05: the forecast of the next election of an office (no draw, nothing saved but the holder brought to the
+     * day), or null when no vote is due: no dated term or electorate on the day his term ends, or a sourced holder
+     * covers the next term (D17).
+     */
+    public static Forecast forecast(SaveGame game, LivingHistoryData data, Body body, Office office, LocalDate today,
+            RandomSource rng) {
+        Holder h = holderOf(game, data, body, office, today, rng);
+        if (h == null) {
+            return null;
         }
-        Candidate winner = candidates.get(win);
-        news.add(newsLine(body, office, day, winner.name(), h.name(), winner.name().equals(h.name()), term.years()));
-        return crown(game, data, body, winner, day, end);
+        LocalDate day = h.termEnd();
+        Term term = office.termOn(day);
+        Electorate electorate = office.electorateOn(day);
+        if (term == null || term.from() == null || term.years() <= 0 || office.holderOn(day) != null
+                || electorate == null || electorate.voters().isEmpty()) {
+            return null;
+        }
+        List<BlocVote.Option> options = options(candidates(data, body, office, h, day, rng), rng, day);
+        String country = AuthorityOverview.countryOf(data, body, day, c -> DatabaseLoader.getInstance().getCountryByDataId(c));
+        return new Forecast(day, options, Meetings.electorateForecast(game, body.id(), country, electorate, today, options));
+    }
+
+    /** ASM-05: the last election of an office as saved (each group's ballots and why), or null */
+    public static BlocVote.Saved lastVote(SaveGame game, Body body, Office office) {
+        return game == null ? null : BlocVote.decode(game.getBlocs().get(VOTE + key(body, office)));
     }
 
     /**

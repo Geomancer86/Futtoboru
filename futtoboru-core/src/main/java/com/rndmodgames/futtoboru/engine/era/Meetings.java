@@ -240,7 +240,33 @@ public final class Meetings {
             List<String> why = new ArrayList<>();
             Delegate.Choice seatChoice = null;
             boolean isTabled = id.equals(tabledId);
-            for (Voter v : voters) {
+            LivingHistoryData.Electorate assembly = BlocVote.assembly(body, date);
+            if (assembly != null) {
+                // ASM-05: a body with a bloc electorate votes as weighted blocs; the club's delegate adds his own seat
+                String country = com.rndmodgames.futtoboru.tables.authority.AuthorityOverview.countryOf(data, body, date,
+                        x -> DatabaseLoader.getInstance().getCountryByDataId(x));
+                List<BlocVote.Option> options = BlocVote.motion(id, BlocVote.effect(cand.event.pressure()));
+                BlocVote.Result r = electorateVote(game, body.id(), country, assembly, date, options,
+                        rng.fork("pol:" + body.id() + ":" + date));
+                forWeight = r.tally()[0];
+                cast = r.cast();
+                for (BlocVote.GroupResult g : r.groups()) {
+                    if (g.cast() > 0) {
+                        why.add("bloc:" + g.stance().group().id() + " " + fmt(g.ballots()[0]) + "/" + fmt(g.cast())
+                                + " for, lean " + Stances.label(g.stance().lean()[0]));
+                    }
+                }
+                if (mine != null) {
+                    seatChoice = isTabled ? Delegate.Choice.FOR : Delegate.choice(game, body.id(), date.getYear(), id);
+                    if (seatChoice != Delegate.Choice.ABSTAIN) {
+                        cast += 1;
+                        forWeight += seatChoice == Delegate.Choice.FOR ? 1 : 0;
+                        why.add("club:" + mine.getId() + (seatChoice == Delegate.Choice.FOR ? " for " : " against ")
+                                + "(your delegate)");
+                    }
+                }
+            }
+            for (Voter v : assembly != null ? List.<Voter>of() : voters) {
                 Stances.Stance st = stance(v, cand.event.pressure(), c, states, meanInjury, data);
                 double support = cand.pressure + st.value() - c.conservatism() * carried
                         + (rng.nextDouble() * 2 - 1) * c.voteBand();
@@ -283,6 +309,22 @@ public final class Meetings {
         }
         log(game, body, date, motions);
         return new Meeting(body.id(), date, motions);
+    }
+
+    /**
+     * ASM-05: the weighted electorate vote of {@code bodyId} on {@code day}: the electorate's groups (blocs by member
+     * clubs, needs, trust and favours toward the chair; the stakeholders who move votes) vote the options with ballots
+     * drawn from {@code votes} ({@link BlocVote}). Office elections and bloc-assembly motions both come here.
+     */
+    public static BlocVote.Result electorateVote(SaveGame game, String bodyId, String country,
+            LivingHistoryData.Electorate electorate, LocalDate day, List<BlocVote.Option> options, RandomSource votes) {
+        return BlocVote.vote(BlocVote.groups(game, bodyId, country, electorate, day), options, votes);
+    }
+
+    /** ASM-05: the forecast of {@link #electorateVote}: each group's stance on the options, no draw. */
+    public static List<BlocVote.Stance> electorateForecast(SaveGame game, String bodyId, String country,
+            LivingHistoryData.Electorate electorate, LocalDate day, List<BlocVote.Option> options) {
+        return BlocVote.stances(BlocVote.groups(game, bodyId, country, electorate, day), options);
     }
 
     /** GBH-04: whether {@code body} decides {@code e} on {@code date} (the power router, authority as fallback). */

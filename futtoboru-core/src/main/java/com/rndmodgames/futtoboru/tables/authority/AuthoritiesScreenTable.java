@@ -72,14 +72,61 @@ public class AuthoritiesScreenTable extends VisTable {
                     (club, text) -> EntityLink.toClub(menuManager, club, text),
                     (body, office) -> com.rndmodgames.futtoboru.engine.era.OfficeHolders.holderOf(save, Meetings.data(),
                             body, office, today, Futtoboru.randomOf((Futtoboru) game)),
-                    body -> blocLines(save, body, today))).left().padLeft(UiTheme.space("sm"))
+                    body -> blocLines(save, body, today, Futtoboru.randomOf((Futtoboru) game)))).left().padLeft(UiTheme.space("sm"))
                 .padTop(UiTheme.space("sm")).row();
         }
         content.add(page(db.getAuthorities(), db.getCompetitions(), selected, menuManager,
                 (competition, text) -> competitionLink(menuManager, save, competition, text))).grow().left();
     }
 
-    /** ASM-03: one "bloc id|text" line per bloc of the body's country that has member clubs ("The big clubs: 5 clubs"). */
+    /**
+     * ASM-03: one "bloc id|text" line per bloc of the body's country that has member clubs ("The big clubs: 5 clubs");
+     * ASM-05: then, per office with a vote due, the forecast per bloc, and the last vote's result per bloc with its why.
+     */
+    static java.util.List<String> blocLines(SaveGame save,
+            com.rndmodgames.futtoboru.system.data.LivingHistoryData.Body body, java.time.LocalDate day,
+            com.rndmodgames.futtoboru.engine.random.RandomSource rng) {
+        java.util.List<String> out = blocLines(save, body, day);
+        if (save != null && rng != null) {
+            for (com.rndmodgames.futtoboru.system.data.LivingHistoryData.Office o : body.offices()) {
+                out.addAll(voteLines(save, Meetings.data(), body, o, day, rng));
+            }
+        }
+        return out;
+    }
+
+    /** ASM-05: the forecast of an office's next vote per group, then its last vote per group with the why ("id|text"). */
+    static java.util.List<String> voteLines(SaveGame save, com.rndmodgames.futtoboru.system.data.LivingHistoryData data,
+            com.rndmodgames.futtoboru.system.data.LivingHistoryData.Body body,
+            com.rndmodgames.futtoboru.system.data.LivingHistoryData.Office office, java.time.LocalDate day,
+            com.rndmodgames.futtoboru.engine.random.RandomSource rng) {
+        java.util.List<String> out = new java.util.ArrayList<>();
+        String post = com.rndmodgames.futtoboru.engine.era.OfficeHolders.word("gbh_office_", office.id());
+        com.rndmodgames.futtoboru.engine.era.OfficeHolders.Forecast f = com.rndmodgames.futtoboru.engine.era.OfficeHolders
+                .forecast(save, data, body, office, day, rng);
+        if (f != null && !f.stances().isEmpty()) {
+            out.add("forecast-" + office.id() + "|" + LanguageModLoader.format("asm_forecast_head", post,
+                    GameFormat.mediumDate(f.day())));
+            for (com.rndmodgames.futtoboru.engine.era.BlocVote.Stance st : f.stances()) {
+                double known = com.rndmodgames.futtoboru.engine.era.Needs.knowledge(save, st.group().id(), day);
+                out.add("forecast-" + office.id() + "-" + st.group().id() + "|"
+                        + com.rndmodgames.futtoboru.engine.era.BlocVote.forecastText(st, f.options(), known));
+            }
+        }
+        com.rndmodgames.futtoboru.engine.era.BlocVote.Saved last = com.rndmodgames.futtoboru.engine.era.OfficeHolders
+                .lastVote(save, body, office);
+        if (last != null) {
+            out.add("vote-" + office.id() + "|" + LanguageModLoader.format("asm_vote_head", post,
+                    GameFormat.mediumDate(last.day()), last.winner()));
+            for (com.rndmodgames.futtoboru.engine.era.BlocVote.SavedGroup g : last.groups()) {
+                out.add("vote-" + office.id() + "-" + g.id() + "|"
+                        + com.rndmodgames.futtoboru.engine.era.BlocVote.whyText(g, last.winner()));
+            }
+        }
+        return out;
+    }
+
+    /** ASM-03/04: the bloc lines alone. */
     static java.util.List<String> blocLines(SaveGame save,
             com.rndmodgames.futtoboru.system.data.LivingHistoryData.Body body, java.time.LocalDate day) {
         java.util.List<String> out = new java.util.ArrayList<>();
