@@ -454,7 +454,8 @@ def thinnest(squads: list, start: datetime.date, until: datetime.date) -> dict:
 
 def other_packs_people(root: Path, pack: str) -> set:
     ids = set()
-    for p in earlier_packs(root, pack):
+    # ARG67-17: the later packs' men too (a generated man must not take an id a later pack's squads already hold)
+    for p in earlier_packs(root, pack) + later_packs(root, pack):
         for r in _read(p / "people.json") or []:
             ids.add(r.get("id"))
     return ids
@@ -824,15 +825,17 @@ def carry_unowned(season_rec: dict, prev: dict | None) -> set:
 
 # ARG65-04: a start season's club setup (director tecnico, comision president, balance in the country's money, wage
 # bill, socios) by season, from staging/proposed
-SETUP_FILES = {"1965": ["club_setup_ARG65-03.json", "club_setup_ER66-06c.json", "club_setup_ARG67-19.json"],
-               "1967": ["club_setup_ARG67-08.json", "club_setup_ER66-06c.json", "club_setup_ARG67-19.json"],  # ARG67-08
+SETUP_FILES = {"1965": ["club_setup_ARG65-03.json", "club_setup_ER66-06c.json", "club_setup_ARG67-19.json",
+                        "club_setup_ARG67-17.json"],
+               "1967": ["club_setup_ARG67-08.json", "club_setup_ER66-06c.json", "club_setup_ARG67-19.json",
+                        "club_setup_ARG67-17.json"],  # ARG67-08, ARG67-17
                # START65-07: managers + chairmen (START65-04) and money in pounds (START65-06), merged by club
                "1965-66": ["club_setup_START65-04.json", "club_setup_START65-06.json"]}
 SETUP_FIELDS = ("currency", "balance", "wageBill", "subscriptions", "foreignGuarantee", "socios")  # ECO65-PH2: members' money
 # ER66-06c: proposed files whose clubs join a start season's world in no league, with a squad (generated men) and a
 # ground: the Argentine Nacional's interior clubs of 1967-72 (ArgentineSplitYear.INTERIOR), money from the same rows
-WORLD_FILES = {"1965": ["club_setup_ER66-06c.json", "club_setup_ARG67-19.json"],
-               "1967": ["club_setup_ER66-06c.json", "club_setup_ARG67-19.json"]}  # ARG67-08
+WORLD_FILES = {"1965": ["club_setup_ER66-06c.json", "club_setup_ARG67-19.json", "club_setup_ARG67-17.json"],
+               "1967": ["club_setup_ER66-06c.json", "club_setup_ARG67-19.json", "club_setup_ARG67-17.json"]}  # ARG67-08, ARG67-17
 # ARG67-19: a competition the pack always carries although no staged edition names it (the Copa Argentina of 1969-70:
 # its editions are played in the game, never data editions, D17)
 WORLD_COMPETITIONS = {"1965": ["copa-argentina"], "1967": ["copa-argentina"]}

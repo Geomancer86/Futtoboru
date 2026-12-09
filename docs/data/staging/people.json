@@ -6859,6 +6859,19 @@
     "notes": "R-215: 1986 FIFA World Cup squad of Paraguay (shirt 10, club Cruz Azul, Mexico; birth date as printed on the squads page). Country = the national team."
   },
   {
+    "id": "adolfo-alberti-1918",
+    "firstName": "Adolfo",
+    "lastName": "Alberti",
+    "born": "1918",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1972"
+    ],
+    "notes": "Generated director tecnico of juventud-unida-universitario-san-luis (ARG67-17, D30): not a real man; no source names the coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "adolfo-alberto-bielli-1940",
     "firstName": "Adolfo Alberto",
     "lastName": "Bielli",
@@ -20202,6 +20215,19 @@
     "notes": "R-199: printed in Copa Libertadores 1976 final, play-off (River Plate); no birth printed on the pages read and Wikidata gave no usable match (no exact label, no match with a club list holding River Plate, or two men), so a placeholder. Country = argentina (the club's country; nationality not read on the pages)."
   },
   {
+    "id": "alberto-vacca-1915",
+    "firstName": "Alberto",
+    "lastName": "Vacca",
+    "born": "1915",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1969_(Argentina)"
+    ],
+    "notes": "Generated director tecnico of talleres-juniors-comodoro-rivadavia (ARG67-17, D30): not a real man; no source names the coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "alberto-valdez-1947",
     "firstName": "Alberto",
     "lastName": "Valdez",
@@ -22932,6 +22958,19 @@
       "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1912"
     ],
     "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "alejandro-sosa-1917",
+    "firstName": "Alejandro",
+    "lastName": "Sosa",
+    "born": "1917",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1972"
+    ],
+    "notes": "Generated president of atletico-parana (ARG67-17, D30): not a real man; no source names the president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   },
   {
     "id": "alejandro-trujillo-1952",
@@ -36955,6 +36994,19 @@
     "notes": "Generated filler for juventud-unida-san-miguel-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 20.3 (START65-02)."
   },
   {
+    "id": "alfredo-laferrara-1910",
+    "firstName": "Alfredo",
+    "lastName": "Laferrara",
+    "born": "1910",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1968_(Argentina)"
+    ],
+    "notes": "Generated director tecnico of sarmiento-catamarca (ARG67-17, D30): not a real man; no source names the coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "alfredo-laginestra-1945",
     "firstName": "Alfredo",
     "lastName": "Laginestra",
@@ -37636,6 +37688,19 @@
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
     ],
     "notes": "R-164: birth 1937-02-20 from Wikidata Q972193 (exact English label, footballer, club in his Wikidata club list); Lanús (1958, 22 goals). ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (boca-juniors, printed 'Alfredo Rojas', 32 starts and 0 substitute appearances as printed; PDF pages 3, 4, 6, 7, 9, 11; RP-ARG65S)."
+  },
+  {
+    "id": "alfredo-rotili-1925",
+    "firstName": "Alfredo",
+    "lastName": "Rotili",
+    "born": "1925",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1972"
+    ],
+    "notes": "Generated director tecnico of comunicaciones-paso-de-los-libres (ARG67-17, D30): not a real man; no source names the coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   },
   {
     "id": "alfredo-sanchez-1904",
@@ -53252,6 +53317,19 @@
     "notes": "R-108: named in the es.wikipedia XI / league page for Athletic Club de Madrid 1921 (as printed). No birth read (no unique Wikidata footballer match with his club): 1865 placeholder."
   },
   {
+    "id": "angel-devincenzi-1913",
+    "firstName": "Ángel",
+    "lastName": "Devincenzi",
+    "born": "1913",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1972"
+    ],
+    "notes": "Generated president of comunicaciones-paso-de-los-libres (ARG67-17, D30): not a real man; no source names the president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "angel-di-maria-1988",
     "firstName": "Angel",
     "lastName": "Di Maria",
@@ -54298,6 +54376,19 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for club-atletico-independiente 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 82.3 (START65-02)."
+  },
+  {
+    "id": "angel-walter-1929",
+    "firstName": "Ángel",
+    "lastName": "Walter",
+    "born": "1929",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1969_(Argentina)"
+    ],
+    "notes": "Generated director tecnico of rioja-juniors-la-rioja (ARG67-17, D30): not a real man; no source names the coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   },
   {
     "id": "angel-zaldivar-1994",
@@ -59989,6 +60080,19 @@
     "notes": "Generated filler for defensores-de-cambaceres-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 45.6 (START65-02)."
   },
   {
+    "id": "antonio-pelegrina-1918",
+    "firstName": "Antonio",
+    "lastName": "Pelegrina",
+    "born": "1918",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1971"
+    ],
+    "notes": "Generated director tecnico of coronel-aguirre-rosario (ARG67-17, D30): not a real man; no source names the coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "antonio-pereyra-1940",
     "firstName": "Antonio",
     "lastName": "Pereyra",
@@ -61300,6 +61404,19 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated director tecnico of chacarita-juniors 1967 (ARG67-08, D30): not a real man; no source names the 1967 coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "arcadio-fazio-1919",
+    "firstName": "Arcadio",
+    "lastName": "Fazio",
+    "born": "1919",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1971"
+    ],
+    "notes": "Generated president of defensores-del-oeste-san-luis (ARG67-17, D30): not a real man; no source names the president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
     "generated": true
   },
   {
@@ -64366,6 +64483,19 @@
     "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Panathinaikos). Country = greece (the club's country, or the nationality the page prints). Printed in Intercontinental Cup 1971, second leg. R-194: named in the XI/substitutes of panathinaikos 1970-71 (the XI of the 1971 European Cup final (manager Ferenc Puskas, captain Mimis Domazos) plus the five substitutes the page prints). Birth 1939-03-02 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding Panathinaikos (the club a page read places him at). Country = the club's (or national team's) country: nationality is not printed on the match pages."
   },
   {
+    "id": "aristobulo-canteli-1916",
+    "firstName": "Aristóbulo",
+    "lastName": "Canteli",
+    "born": "1916",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1969_(Argentina)"
+    ],
+    "notes": "Generated president of racing-trelew (ARG67-17, D30): not a real man; no source names the president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "aristobulo-deambrossi-1917",
     "firstName": "Aristóbulo",
     "lastName": "Deambrossi",
@@ -65160,6 +65290,19 @@
     "notes": "Estudiantes then Newell's Old Boys; 5 caps 1907-1910. Birth year not found (1865 placeholder, Burnley precedent)."
   },
   {
+    "id": "armando-heredia-1924",
+    "firstName": "Armando",
+    "lastName": "Heredia",
+    "born": "1924",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1967_(Argentina)"
+    ],
+    "notes": "Generated director tecnico of racing-cordoba-1965 (ARG67-17, D30): not a real man; no source names the coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "armando-herrera-1945",
     "firstName": "Armando",
     "lastName": "Herrera",
@@ -65898,6 +66041,19 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated director tecnico of victoriano-arenas-1965 1967 (ARG67-08, D30): not a real man; no source names the 1967 coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "arnaldo-perez-1922",
+    "firstName": "Arnaldo",
+    "lastName": "Pérez",
+    "born": "1922",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1972"
+    ],
+    "notes": "Generated director tecnico of juventud-unida-concordia (ARG67-17, D30): not a real man; no source names the coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
     "generated": true
   },
   {
@@ -78764,6 +78920,19 @@
     "notes": "Generated filler for general-san-martin-avellaneda-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
   },
   {
+    "id": "bartolome-cardoso-1914",
+    "firstName": "Bartolomé",
+    "lastName": "Cardoso",
+    "born": "1914",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1971"
+    ],
+    "notes": "Generated president of rivadavia-estacion-america (ARG67-17, D30): not a real man; no source names the president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "bartolome-caruso-1943",
     "firstName": "Bartolomé",
     "lastName": "Caruso",
@@ -82872,6 +83041,19 @@
       "https://query.wikidata.org/sparql"
     ],
     "notes": "R-343: first-team squad of 2025 printed on the season page (club santos-futebol-clube), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (ARG)."
+  },
+  {
+    "id": "benjamin-sande-1921",
+    "firstName": "Benjamín",
+    "lastName": "Sande",
+    "born": "1921",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1968_(Argentina)"
+    ],
+    "notes": "Generated president of sarmiento-resistencia (ARG67-17, D30): not a real man; no source names the president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   },
   {
     "id": "benjamin-santos-1924",
@@ -126285,6 +126467,20 @@
     "notes": "R-177: printed in the XI/substitutes of the Taça Brasil 1965 final; no birth printed on the pages read (placeholder)."
   },
   {
+    "id": "celio-1865-2",
+    "firstName": "",
+    "lastName": "Célio",
+    "born": "1865-01-01",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1967_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1967"
+    ],
+    "notes": "R-184: printed in Copa Libertadores 1967 final, first leg; no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
+  },
+  {
     "id": "celma-espanyol-1865",
     "firstName": "",
     "lastName": "Celma",
@@ -139096,6 +139292,19 @@
       "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_squads"
     ],
     "notes": "R-220: 1990 FIFA World Cup squad of Costa Rica (club Herediano (Costa Rica); birth date as printed on the squads page, read through the fetch tool). Country = the national team."
+  },
+  {
+    "id": "claudio-laferrara-1915",
+    "firstName": "Claudio",
+    "lastName": "Laferrara",
+    "born": "1915",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1972"
+    ],
+    "notes": "Generated director tecnico of ferrocarril-ycf-rio-gallegos (ARG67-17, D30): not a real man; no source names the coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   },
   {
     "id": "claudio-lezcano-1865",
@@ -172591,6 +172800,19 @@
     "notes": "R-344: named in the 2025-26 squad table of levante-ud (https://en.wikipedia.org/wiki/2025%E2%80%9326_Levante_UD_season). Birth is a placeholder (1865, Burnley precedent): no Wikidata footballer with this exact English label had a club list holding the club (or the label matched several men, or none). Country = the nation of the club (nationality not read)."
   },
   {
+    "id": "diego-paternoster-1907",
+    "firstName": "Diego",
+    "lastName": "Paternoster",
+    "born": "1907",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1971"
+    ],
+    "notes": "Generated president of cipolletti (ARG67-17, D30): not a real man; no source names the president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "diego-perducca-1908",
     "firstName": "Diego",
     "lastName": "Perducca",
@@ -189240,6 +189462,19 @@
     "notes": "R-99: Porteño; Argentina XI 13, 18 May 1919 and 12, 20 Sep 1920. Year only. Wikidata gives only the year (1 Jan placeholder), so the day is not used."
   },
   {
+    "id": "eduardo-vacca-1918",
+    "firstName": "Eduardo",
+    "lastName": "Vacca",
+    "born": "1918",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1967_(Argentina)"
+    ],
+    "notes": "Generated director tecnico of atletico-policial-catamarca (ARG67-17, D30): not a real man; no source names the coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "eduardo-vargas-1989",
     "firstName": "Eduardo",
     "lastName": "Vargas",
@@ -201322,6 +201557,19 @@
     "notes": "R-165: Sevilla half-back (the Wikidata Enrique Romero born 1971 is not him) in the 1955 Copa del Generalísimo final XI (Helenio Herrera's side lost 1-0 to Athletic). No birth read: 1865 placeholder (Burnley precedent)."
   },
   {
+    "id": "enrique-rua-1918",
+    "firstName": "Enrique",
+    "lastName": "Rúa",
+    "born": "1918",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1972"
+    ],
+    "notes": "Generated director tecnico of deportivo-mandiyu (ARG67-17, D30): not a real man; no source names the coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "enrique-salomon-1916",
     "firstName": "Enrique",
     "lastName": "Salomón",
@@ -206917,6 +207165,19 @@
       "https://albicelestes.com/1921/argentina-brazil"
     ],
     "notes": "1921 XI v Argentina (printed Ernesto Duarte Machado; Machado scored twice v Paraguay on 12 Oct 1921). No birth found: placeholder year."
+  },
+  {
+    "id": "ernesto-fernandez-1920",
+    "firstName": "Ernesto",
+    "lastName": "Fernández",
+    "born": "1920",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1971"
+    ],
+    "notes": "Generated president of talleres-canadon-seco-santa-cruz (ARG67-17, D30): not a real man; no source names the president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   },
   {
     "id": "ernesto-fernandez-1940",
@@ -212840,6 +213101,19 @@
     "knownAs": "Evaristo"
   },
   {
+    "id": "evaristo-acosta-1913",
+    "firstName": "Evaristo",
+    "lastName": "Acosta",
+    "born": "1913",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1969_(Argentina)"
+    ],
+    "notes": "Generated president of talleres-juniors-comodoro-rivadavia (ARG67-17, D30): not a real man; no source names the president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "evaristo-barrera-1911",
     "firstName": "Evaristo",
     "lastName": "Barrera",
@@ -218059,6 +218333,19 @@
     "notes": "R-172: birth 1936-08-21 from Wikidata Q1363074 (exact English label 'Feliciano Rivilla', occupation footballer, birth year 1906 to 1944; club list not checked, namesakes excluded only by the year window). Printed in the XI as Feliciano Rivilla. Country as the team's country (nationality not read). R-173: 1962 World Cup squad of Spain (shirt 11), club as printed Atlético Madrid; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
   },
   {
+    "id": "feliciano-stabile-1909",
+    "firstName": "Feliciano",
+    "lastName": "Stábile",
+    "born": "1909",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1968_(Argentina)"
+    ],
+    "notes": "Generated president of 1-de-mayo-formosa (ARG67-17, D30): not a real man; no source names the president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "felip-ortiz-1977",
     "firstName": "Felip",
     "lastName": "Ortiz",
@@ -221076,6 +221363,19 @@
     "notes": "R-375: named in the XI/substitutes of a staged final (press-20180417-concacaf-cl-2018-final-first-leg-toronto-fc-guadalajara). Birth and country from Wikidata (query.wikidata.org through the fetch tool: exact English label, footballer, club statements p:P54/ps:P54 include a club matching Guadalajara); copied by a small model, unverified."
   },
   {
+    "id": "fernando-bruzzone-1904",
+    "firstName": "Fernando",
+    "lastName": "Bruzzone",
+    "born": "1904",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1971"
+    ],
+    "notes": "Generated president of atletico-uruguay-concepcion-del-uruguay (ARG67-17, D30): not a real man; no source names the president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "fernando-bulnes-1946",
     "firstName": "Fernando",
     "lastName": "Bulnes",
@@ -221886,6 +222186,20 @@
       "https://es.wikipedia.org/wiki/Copa_Libertadores_2000"
     ],
     "notes": "R-241: in the XI or bench printed for copa-libertadores-2000-final-first-leg-boca-juniors-v-palmei (2000-06-14) (Palmeiras). Birth not sourced yet: placeholder; nationality not printed (country of his club). Other staged men with this exact name were not merged (fernando-1906, fernando-1965)."
+  },
+  {
+    "id": "fernando-parenti-1865",
+    "firstName": "Fernando",
+    "lastName": "Parenti",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1967_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1967"
+    ],
+    "notes": "R-184: printed in Copa Libertadores 1967 final, play-off (substitute); no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
   },
   {
     "id": "fernando-pasquinelli-1865",
@@ -225629,6 +225943,19 @@
     "generated": true
   },
   {
+    "id": "francisco-barrera-1910",
+    "firstName": "Francisco",
+    "lastName": "Barrera",
+    "born": "1910",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1967_(Argentina)"
+    ],
+    "notes": "Generated director tecnico of villa-congreso-viedma (ARG67-17, D30): not a real man; no source names the coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "francisco-bayo-1865",
     "firstName": "Francisco",
     "lastName": "Bayo",
@@ -227602,6 +227929,19 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for velez-sarsfield 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 97.5 (START65-02)."
+  },
+  {
+    "id": "francisco-sastre-1917",
+    "firstName": "Francisco",
+    "lastName": "Sastre",
+    "born": "1917",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1971"
+    ],
+    "notes": "Generated director tecnico of estrella-berisso (ARG67-17, D30): not a real man; no source names the coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   },
   {
     "id": "francisco-sequeira-1939",
@@ -246809,6 +247149,19 @@
       "https://en.wikipedia.org/wiki/Gabriel_Slonina"
     ],
     "notes": "R-339: named in the line-up (XI, substitutes or printed bench) of event press-20250713-fifa-club-world-cup-2025-final-chelsea-v-paris-saint-germain. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club the event places him at (or the label matched two men, or none). Country = the nation of the club (nationality not read)."
+  },
+  {
+    "id": "gabriel-sola-1922",
+    "firstName": "Gabriel",
+    "lastName": "Sola",
+    "born": "1922",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1972"
+    ],
+    "notes": "Generated president of juventud-unida-universitario-san-luis (ARG67-17, D30): not a real man; no source names the president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   },
   {
     "id": "gabriel-souza-esporte-clube-bahia-1865",
@@ -277262,6 +277615,19 @@
     "notes": "Generated filler for central-cordoba-rosario 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 41.8 (START65-02)."
   },
   {
+    "id": "gregorio-damico-1911",
+    "firstName": "Gregorio",
+    "lastName": "D'Amico",
+    "born": "1911",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1967_(Argentina)"
+    ],
+    "notes": "Generated president of huracan-corrientes (ARG67-17, D30): not a real man; no source names the president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "gregorio-dominguez-1938",
     "firstName": "Gregorio",
     "lastName": "Domínguez",
@@ -277526,6 +277892,19 @@
       "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1920"
     ],
     "notes": "R-87: Printed in an es.wikipedia Copa XI (red link or no article); no birth read, 1865 placeholder."
+  },
+  {
+    "id": "gregorio-tossoni-1914",
+    "firstName": "Gregorio",
+    "lastName": "Tossoni",
+    "born": "1914",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1969_(Argentina)"
+    ],
+    "notes": "Generated director tecnico of independiente-jujuy (ARG67-17, D30): not a real man; no source names the coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   },
   {
     "id": "gregorio-vera-1940",
@@ -296223,6 +296602,19 @@
     "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Universitario). Country = peru (the club's country, or the nationality the page prints). Printed in Copa Libertadores 1972 final, first leg; Copa Libertadores 1972 final, second leg."
   },
   {
+    "id": "hector-balay-1920",
+    "firstName": "Héctor",
+    "lastName": "Balay",
+    "born": "1920",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1967_(Argentina)"
+    ],
+    "notes": "Generated president of estudiantes-san-luis (ARG67-17, D30): not a real man; no source names the president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "hector-balbuena-1946",
     "firstName": "Héctor",
     "lastName": "Balbuena",
@@ -305146,6 +305538,19 @@
     "generated": true
   },
   {
+    "id": "herminio-marotta-1913",
+    "firstName": "Herminio",
+    "lastName": "Marotta",
+    "born": "1913",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1968_(Argentina)"
+    ],
+    "notes": "Generated president of union-la-rioja (ARG67-17, D30): not a real man; no source names the president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "herminio-masantonio-1910",
     "firstName": "Herminio",
     "lastName": "Masantonio",
@@ -305196,6 +305601,19 @@
       "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atlético_Independiente"
     ],
     "notes": "President of the comision directiva of club-atletico-independiente at the 1965 start as printed by https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atlético_Independiente ('Herminio Sande', 1964 to 1966); new person by name as printed, never matched to an existing man on name + year (PR-01a). Birth year estimated 1922: placeholder (D30). Source note: Single es Wikipedia list; years only."
+  },
+  {
+    "id": "herminio-sbarra-1912",
+    "firstName": "Herminio",
+    "lastName": "Sbarra",
+    "born": "1912",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1967_(Argentina)"
+    ],
+    "notes": "Generated director tecnico of estudiantes-san-luis (ARG67-17, D30): not a real man; no source names the coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   },
   {
     "id": "hermogenes-1908",
@@ -341886,6 +342304,20 @@
     "notes": "R-146: country is the country of his club career (nationality not read on the pages). In the XI printed for the Coupe de France final of 1940-41 (fr Wikipedia season pages)."
   },
   {
+    "id": "jaime-martinoli-1865",
+    "firstName": "Jaime",
+    "lastName": "Martinoli",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1967_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1967"
+    ],
+    "notes": "R-184: printed in Copa Libertadores 1967 final, first leg; no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
+  },
+  {
     "id": "jaime-meza-1865",
     "firstName": "Jaime",
     "lastName": "Meza",
@@ -377429,6 +377861,18 @@
       "https://en.wikipedia.org/wiki/Jo%C3%A3o_Cancelo"
     ],
     "notes": "R-304: birth 1994-05-27 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2021-0425-efl-cup-final-manchester-city-tottenham-hotspur and 1 other staged line-up(s). R-310: 2022 FIFA World Cup squad of Portugal (shirt 20, DF; club Manchester City (ENG) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). Reused staged id (name+birth). Country in this record is as first staged."
+  },
+  {
+    "id": "joao-cardoso-1865",
+    "firstName": "João",
+    "lastName": "Cardoso",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_Intercontinental_Cup"
+    ],
+    "notes": "R-184: printed in Intercontinental Cup 1967, second leg; no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
   },
   {
     "id": "joao-cardoso-1865-2",
@@ -414196,6 +414640,19 @@
     "notes": "Born year unknown (1865 placeholder, Burnley precedent). Lanus 1897, English High School 1900; the Alumni page's Jorge Brown (captain 1903-06 and from 1910, Alumni; Argentina) is probably him, unsure."
   },
   {
+    "id": "jorge-gimenez-1921",
+    "firstName": "Jorge",
+    "lastName": "Giménez",
+    "born": "1921",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1972"
+    ],
+    "notes": "Generated director tecnico of rosario-puerto-belgrano-punta-alta (ARG67-17, D30): not a real man; no source names the coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "jorge-ginarte-1940",
     "firstName": "Jorge",
     "lastName": "Ginarte",
@@ -414648,6 +415105,19 @@
     "notes": "Generated filler for victoriano-arenas-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
   },
   {
+    "id": "jorge-loustau-1924",
+    "firstName": "Jorge",
+    "lastName": "Loustau",
+    "born": "1924",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1967_(Argentina)"
+    ],
+    "notes": "Generated president of sportivo-guzman-1965 (ARG67-17, D30): not a real man; no source names the president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "jorge-luis-campos-1970",
     "firstName": "Jorge Luis",
     "lastName": "Campos",
@@ -414817,6 +415287,19 @@
       "https://en.wikipedia.org/wiki/2001_Intercontinental_Cup"
     ],
     "notes": "R-241: in the XI or bench printed for intercontinental-cup-2001-bayern-munich-v-boca-juniors (2001-11-27) (Boca Juniors). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "jorge-martino-1929",
+    "firstName": "Jorge",
+    "lastName": "Martino",
+    "born": "1929",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1967_(Argentina)"
+    ],
+    "notes": "Generated director tecnico of independiente-neuquen (ARG67-17, D30): not a real man; no source names the coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   },
   {
     "id": "jorge-masalis-1945",
@@ -417154,6 +417637,19 @@
     "notes": "Generated filler for club-atletico-independiente 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 82.3 (START65-02)."
   },
   {
+    "id": "jose-bidoglio-1902",
+    "firstName": "José",
+    "lastName": "Bidoglio",
+    "born": "1902",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1967_(Argentina)"
+    ],
+    "notes": "Generated president of germinal-rawson (ARG67-17, D30): not a real man; no source names the president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "jose-bireben-1865",
     "firstName": "José",
     "lastName": "Birebén",
@@ -418113,6 +418609,19 @@
     "notes": "R-288: in the XI or bench printed for the FIFA Club World Cup final 2014 (San Lorenzo as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
   },
   {
+    "id": "jose-diano-1912",
+    "firstName": "José",
+    "lastName": "Diano",
+    "born": "1912",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1971"
+    ],
+    "notes": "Generated director tecnico of cipolletti (ARG67-17, D30): not a real man; no source names the coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "jose-diano-1916",
     "firstName": "José",
     "lastName": "Diano",
@@ -418647,6 +419156,19 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for club-atletico-san-telmo 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 65.8 (START65-02)."
+  },
+  {
+    "id": "jose-gainzarain-1909",
+    "firstName": "Jose",
+    "lastName": "Gainzarain",
+    "born": "1909",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1971"
+    ],
+    "notes": "Generated president of del-progreso-mercedes (ARG67-17, D30): not a real man; no source names the president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   },
   {
     "id": "jose-garcia-1926",
@@ -421005,6 +421527,19 @@
     "generated": true
   },
   {
+    "id": "jose-mellone-1915",
+    "firstName": "José",
+    "lastName": "Mellone",
+    "born": "1915",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1972"
+    ],
+    "notes": "Generated director tecnico of estudiantes-la-rioja (ARG67-17, D30): not a real man; no source names the coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "jose-mendoza-1865",
     "firstName": "José",
     "lastName": "Mendoza",
@@ -421162,6 +421697,19 @@
       "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1944-1945"
     ],
     "notes": "R-146: country is the country of his club career (nationality not read on the pages). In the XI printed for the Coupe de France final of 1944-45 (fr Wikipedia season pages). No Wikidata footballer with this exact English label was found; birth year is the 1865 placeholder."
+  },
+  {
+    "id": "jose-montanes-1910",
+    "firstName": "José",
+    "lastName": "Montañés",
+    "born": "1910",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1971"
+    ],
+    "notes": "Generated director tecnico of defensores-del-oeste-san-luis (ARG67-17, D30): not a real man; no source names the coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   },
   {
     "id": "jose-montiel-1988",
@@ -422331,6 +422879,19 @@
     "notes": "R-112: 1930 World Cup squad of Mexico (FW, club printed 'Necaxa'); only the birth year is printed. Birth from the en.wikipedia squads page."
   },
   {
+    "id": "jose-ruiz-1910",
+    "firstName": "José",
+    "lastName": "Ruiz",
+    "born": "1910",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1969_(Argentina)"
+    ],
+    "notes": "Generated director tecnico of villa-cubas-catamarca (ARG67-17, D30): not a real man; no source names the coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "jose-russo-1945",
     "firstName": "José",
     "lastName": "Russo",
@@ -422713,6 +423274,19 @@
       "https://en.wikipedia.org/wiki/1963_European_Cup_final"
     ],
     "notes": "R-176: José Torres in an XI printed on a source page (sport-lisboa-e-benfica); no Wikidata footballer with this exact label, a birth in 1906-1944 and a club list holding a club a staged page places him at was returned: 1865 placeholder (Burnley precedent). Country as the team's country (nationality not read)."
+  },
+  {
+    "id": "jose-tossoni-1910",
+    "firstName": "José",
+    "lastName": "Tossoni",
+    "born": "1910",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1972"
+    ],
+    "notes": "Generated president of ferrocarril-ycf-rio-gallegos (ARG67-17, D30): not a real man; no source names the president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   },
   {
     "id": "jose-travassos-1926",
@@ -423140,6 +423714,19 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for club-deportivo-moron 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 87.3 (START65-02)."
+  },
+  {
+    "id": "jose-yacono-1917",
+    "firstName": "José",
+    "lastName": "Yácono",
+    "born": "1917",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1967_(Argentina)"
+    ],
+    "notes": "Generated director tecnico of sportivo-patria-formosa (ARG67-17, D30): not a real man; no source names the coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   },
   {
     "id": "jose-yubatti-1941",
@@ -431274,6 +431861,18 @@
     "notes": "R-214: birth 1959-11-17 from Wikidata Q5572968 (exact English label \"Juan Carlos Rojo\", footballer, club list holds a club the page places him at: fc-barcelona). Country is the nation of his club (nationality not read). Seen at: fc-barcelona 1983-84."
   },
   {
+    "id": "juan-carlos-rulli-1865",
+    "firstName": "Juan Carlos",
+    "lastName": "Rulli",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_Intercontinental_Cup"
+    ],
+    "notes": "R-184: printed in Intercontinental Cup 1967, first leg; no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
+  },
+  {
     "id": "juan-carlos-rulli-1937",
     "firstName": "Juan Carlos",
     "lastName": "Rulli",
@@ -431494,6 +432093,19 @@
     "notes": "R-220: 1990 FIFA World Cup squad of Costa Rica (club Saprissa (Costa Rica); birth date as printed on the squads page, read through the fetch tool). Country = the national team."
   },
   {
+    "id": "juan-cervino-1920",
+    "firstName": "Juan",
+    "lastName": "Cerviño",
+    "born": "1920",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1967_(Argentina)"
+    ],
+    "notes": "Generated president of sportivo-patria-formosa (ARG67-17, D30): not a real man; no source names the president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "juan-cervino-1925",
     "firstName": "Juan",
     "lastName": "Cerviño",
@@ -431531,6 +432143,19 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for central-cordoba-rosario 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 41.8 (START65-02)."
+  },
+  {
+    "id": "juan-colombo-1912",
+    "firstName": "Juan",
+    "lastName": "Colombo",
+    "born": "1912",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1972"
+    ],
+    "notes": "Generated president of j-m-estrada-formosa (ARG67-17, D30): not a real man; no source names the president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   },
   {
     "id": "juan-colombo-1941",
@@ -432216,6 +432841,19 @@
     "notes": "R-343: first-team squad of 2025 printed on the season page (club fluminense-football-club), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (ARG)."
   },
   {
+    "id": "juan-galan-1914",
+    "firstName": "Juan",
+    "lastName": "Galán",
+    "born": "1914",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1971"
+    ],
+    "notes": "Generated director tecnico of talleres-canadon-seco-santa-cruz (ARG67-17, D30): not a real man; no source names the coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "juan-galeano-1942",
     "firstName": "Juan",
     "lastName": "Galeano",
@@ -432601,6 +433239,19 @@
       "https://query.wikidata.org/sparql"
     ],
     "notes": "R-343: first-team squad of 2025 printed on the season page (club platense), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (ARG)."
+  },
+  {
+    "id": "juan-imbelloni-1922",
+    "firstName": "Juan",
+    "lastName": "Imbelloni",
+    "born": "1922",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1969_(Argentina)"
+    ],
+    "notes": "Generated president of villa-cubas-catamarca (ARG67-17, D30): not a real man; no source names the president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   },
   {
     "id": "juan-iraneta-1916",
@@ -433061,6 +433712,19 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for all-boys 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 81.0 (START65-02)."
+  },
+  {
+    "id": "juan-loustau-1921",
+    "firstName": "Juan",
+    "lastName": "Loustau",
+    "born": "1921",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1968_(Argentina)"
+    ],
+    "notes": "Generated director tecnico of 1-de-mayo-formosa (ARG67-17, D30): not a real man; no source names the coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   },
   {
     "id": "juan-lozano-1955",
@@ -433623,6 +434287,19 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for deportivo-espanol-buenos-aires 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 55.7 (START65-02)."
+  },
+  {
+    "id": "juan-montanes-1912",
+    "firstName": "Juan",
+    "lastName": "Montañés",
+    "born": "1912",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1967_(Argentina)"
+    ],
+    "notes": "Generated director tecnico of atletico-de-la-juventud-alianza-san-juan (ARG67-17, D30): not a real man; no source names the coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   },
   {
     "id": "juan-montero-1865",
@@ -437724,6 +438401,19 @@
     "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (ferro-carril-oeste, printed 'Julio Etchevest', 32 starts and 0 substitute appearances as printed; PDF pages 3, 5, 6, 9, 12, 13; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed. BIRTH65-ID: identity tied by two independent sourced records at the same club in 1965 (his record's own sources: https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf; the AFA 1965 line-ups + his article, club span quoted 'Campañas table: 1965 | Primera División | 34 | 0; debut 28 oct 1962, last match 13 mar 1966'), the same printed name in that squad, not by a sourced birth on the old record; birth 1939-07-13 (one full date) from his own article https://laferropedia.com/persona/julio-alfredo-etchevest/, unverified; replaces the placeholder '1865'."
   },
   {
+    "id": "julio-evaristo-1904",
+    "firstName": "Julio",
+    "lastName": "Evaristo",
+    "born": "1904",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1972"
+    ],
+    "notes": "Generated president of juventud-unida-concordia (ARG67-17, D30): not a real man; no source names the president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "julio-fabbri-1941",
     "firstName": "Julio",
     "lastName": "Fabbri",
@@ -437748,6 +438438,19 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for porteno-ac-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 21.5 (START65-02)."
+  },
+  {
+    "id": "julio-garcia-perez-1921",
+    "firstName": "Julio",
+    "lastName": "García Pérez",
+    "born": "1921",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1972"
+    ],
+    "notes": "Generated president of rosario-puerto-belgrano-punta-alta (ARG67-17, D30): not a real man; no source names the president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   },
   {
     "id": "julio-gonzalez-1981",
@@ -438363,6 +439066,19 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for la-paternal-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 17.7 (START65-02)."
+  },
+  {
+    "id": "julio-walter-1922",
+    "firstName": "Julio",
+    "lastName": "Walter",
+    "born": "1922",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1968_(Argentina)"
+    ],
+    "notes": "Generated president of el-ciclon-carmen-de-patagones (ARG67-17, D30): not a real man; no source names the president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   },
   {
     "id": "julio-zamora-1865",
@@ -461046,6 +461762,19 @@
     "notes": "R-197: named in the XI/substitutes of standard-liege 1971-72 (1972 Belgian Cup final; event press-1972-0528-belgian-cup-final-anderlecht-standard-liege); country is the nation of his club (nationality not read). Birth 1945-04-06 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding Standard Liège (the club the page places him at)."
   },
   {
+    "id": "leon-estrada-1915",
+    "firstName": "León",
+    "lastName": "Estrada",
+    "born": "1915",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1968_(Argentina)"
+    ],
+    "notes": "Generated director tecnico of el-ciclon-carmen-de-patagones (ARG67-17, D30): not a real man; no source names the coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "leon-flach-2001",
     "firstName": "Leon",
     "lastName": "Flach",
@@ -461182,6 +461911,19 @@
       "https://query.wikidata.org/sparql"
     ],
     "notes": "R-262: birth 1981-05-17 from Wikidata (Q276178 SPARQL, exact English label, footballer, full club statements p:P54/ps:P54; the club list holds Everton F.C., the club a page places him at: press-2009-0530-fa-cup-final-chelsea-everton); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = his Wikidata national team or the nation of his club (nationality not otherwise read; Northern Ireland sides are recorded as ireland)."
+  },
+  {
+    "id": "leon-pedevilla-1905",
+    "firstName": "León",
+    "lastName": "Pedevilla",
+    "born": "1905",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1969_(Argentina)"
+    ],
+    "notes": "Generated president of independiente-jujuy (ARG67-17, D30): not a real man; no source names the president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   },
   {
     "id": "leon-semmeling-1940",
@@ -475239,6 +475981,19 @@
     "generated": true
   },
   {
+    "id": "luis-cucchiaroni-1925",
+    "firstName": "Luis",
+    "lastName": "Cucchiaroni",
+    "born": "1925",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1971"
+    ],
+    "notes": "Generated director tecnico of rivadavia-estacion-america (ARG67-17, D30): not a real man; no source names the coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "luis-de-la-fuente-1961",
     "firstName": "Luis",
     "lastName": "de la Fuente",
@@ -476372,6 +477127,19 @@
     "notes": "Generated filler for all-boys 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 81.0 (START65-02)."
   },
   {
+    "id": "luis-loizo-1902",
+    "firstName": "Luis",
+    "lastName": "Loizo",
+    "born": "1902",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1968_(Argentina)"
+    ],
+    "notes": "Generated president of conferpet-chubut (ARG67-17, D30): not a real man; no source names the president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "luis-lopez-1924",
     "firstName": "Luis",
     "lastName": "López",
@@ -476928,6 +477696,19 @@
     "notes": "Generated filler for club-atletico-temperley 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 64.6 (START65-02)."
   },
   {
+    "id": "luis-mourino-1925",
+    "firstName": "Luis",
+    "lastName": "Mouriño",
+    "born": "1925",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1967_(Argentina)"
+    ],
+    "notes": "Generated president of atletico-policial-catamarca (ARG67-17, D30): not a real man; no source names the president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "luis-muriel-1991",
     "firstName": "Luis",
     "lastName": "Muriel",
@@ -477052,6 +477833,19 @@
       "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads"
     ],
     "notes": "R-239: 1998 FIFA World Cup squad of Belgium, shirt 8 (club Fiorentina as printed; birth date as printed on the squads page, read through the fetch tool via the page wikitext or text, summarised by a small model). Country = the national team."
+  },
+  {
+    "id": "luis-onzari-1909",
+    "firstName": "Luis",
+    "lastName": "Onzari",
+    "born": "1909",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1971"
+    ],
+    "notes": "Generated director tecnico of del-progreso-mercedes (ARG67-17, D30): not a real man; no source names the coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   },
   {
     "id": "luis-osorio-sao-paulo-futebol-clube-1865",
@@ -483158,6 +483952,19 @@
     "notes": "R-191: Manuel Bueno in an XI printed on https://en.wikipedia.org/wiki/1971_European_Cup_Winners%27_Cup_final (Real Madrid); no Wikidata footballer with this exact label and a club list holding the club the page places him at was returned: 1865 placeholder (Burnley precedent). Country as the team's country (nationality not read). Seen at: Real Madrid 1970-71."
   },
   {
+    "id": "manuel-cabillon-1917",
+    "firstName": "Manuel",
+    "lastName": "Cabillón",
+    "born": "1917",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1967_(Argentina)"
+    ],
+    "notes": "Generated director tecnico of club-atletico-olimpo (ARG67-17, D30): not a real man; no source names the coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "manuel-camacho-1929",
     "firstName": "Manuel",
     "lastName": "Camacho",
@@ -486434,6 +487241,19 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for deportivo-paraguayo-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "marcelo-kolbowski-1904",
+    "firstName": "Marcelo",
+    "lastName": "Kolbowski",
+    "born": "1904",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1972"
+    ],
+    "notes": "Generated president of deportivo-mandiyu (ARG67-17, D30): not a real man; no source names the president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   },
   {
     "id": "marcelo-lamas-1937",
@@ -491069,6 +491889,19 @@
     "notes": "R-170: 1959 South American Championship (Argentina) squad of chile (club printed 'Colo Colo'). Birth as printed on the squads page (en.wikipedia)."
   },
   {
+    "id": "mario-mourino-1928",
+    "firstName": "Mario",
+    "lastName": "Mouriño",
+    "born": "1928",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1972"
+    ],
+    "notes": "Generated director tecnico of j-m-estrada-formosa (ARG67-17, D30): not a real man; no source names the coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "mario-nehin-1908",
     "firstName": "Mario",
     "lastName": "Nehin",
@@ -491944,6 +492777,19 @@
       "https://query.wikidata.org/sparql"
     ],
     "notes": "R-213: birth 1962-01-28 from Wikidata Q6765011 (exact English label, footballer, the club list holds Argentinos Juniors, the club the match page places him at; date as printed). Country = the club's country (nationality not read on the pages). Name as printed on the match pages. Printed in: Intercontinental Cup 1985; Copa Libertadores 1985 final, first leg; Copa Libertadores 1985 final, second leg; Copa Libertadores 1985 final play-off."
+  },
+  {
+    "id": "mario-yacono-1918",
+    "firstName": "Mario",
+    "lastName": "Yácono",
+    "born": "1918",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1968_(Argentina)"
+    ],
+    "notes": "Generated president of sarmiento-catamarca (ARG67-17, D30): not a real man; no source names the president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   },
   {
     "id": "mario-yepes-1865",
@@ -524470,6 +525316,19 @@
     "notes": "R-70: 1899-1900 Small Heath squad table (Second Division, 3rd, 46 points; chairman Walter W. Hart, secretary Alf Jones; no nationality column, club country used). Name as printed; birth not given, placeholder 1865; nationality from the page flag where shown, otherwise club country."
   },
   {
+    "id": "natalio-griffa-1924",
+    "firstName": "Natalio",
+    "lastName": "Griffa",
+    "born": "1924",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1971"
+    ],
+    "notes": "Generated president of estrella-berisso (ARG67-17, D30): not a real man; no source names the president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "natalio-perinetti-1900",
     "firstName": "Natalio",
     "lastName": "Perinetti",
@@ -527389,6 +528248,18 @@
       "https://en.wikipedia.org/wiki/1952_Panamerican_Championship_squads"
     ],
     "notes": "R-156: 1952 Panamerican Championship squad of panama (club printed 'Doma Colón'). Birth as printed on the squads page (en.wikipedia). No birth date printed on the page: 1865 placeholder."
+  },
+  {
+    "id": "nelson-chabay-1865",
+    "firstName": "Nelson",
+    "lastName": "Chabay",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_Intercontinental_Cup"
+    ],
+    "notes": "R-184: printed in Intercontinental Cup 1967, second leg; no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
   },
   {
     "id": "nelson-conti-1940",
@@ -531902,6 +532773,19 @@
     "notes": "R-249: 2002 FIFA World Cup squad of Uruguay (shirt 15, FW; club Sevilla (ESP) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). Country = the national team."
   },
   {
+    "id": "nicolas-ongaro-1912",
+    "firstName": "Nicolás",
+    "lastName": "Ongaro",
+    "born": "1912",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1968_(Argentina)"
+    ],
+    "notes": "Generated director tecnico of conferpet-chubut (ARG67-17, D30): not a real man; no source names the coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "nicolas-oroz-argentinos-juniors-1865",
     "firstName": "Nicolás",
     "lastName": "Oroz",
@@ -532290,6 +533174,19 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for nueva-chicago 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 68.4 (START65-02)."
+  },
+  {
+    "id": "nicolas-yacono-1913",
+    "firstName": "Nicolás",
+    "lastName": "Yácono",
+    "born": "1913",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1967_(Argentina)"
+    ],
+    "notes": "Generated president of club-atletico-olimpo (ARG67-17, D30): not a real man; no source names the president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   },
   {
     "id": "nicolau-gordo-1865",
@@ -542906,6 +543803,19 @@
     "notes": "Generated filler for san-lorenzo-de-almagro 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 88.6 (START65-02)."
   },
   {
+    "id": "oscar-belloni-1914",
+    "firstName": "Oscar",
+    "lastName": "Belloni",
+    "born": "1914",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1969_(Argentina)"
+    ],
+    "notes": "Generated president of club-atletico-patronato (ARG67-17, D30): not a real man; no source names the president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "oscar-benitez-1993",
     "firstName": "Oscar",
     "lastName": "Benítez",
@@ -543879,6 +544789,18 @@
     "notes": "Generated filler for club-atletico-ferrocarril-midland 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 22.8 (START65-02)."
   },
   {
+    "id": "oscar-martin-1865",
+    "firstName": "Oscar",
+    "lastName": "Martín",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_Intercontinental_Cup"
+    ],
+    "notes": "R-184: printed in Intercontinental Cup 1967, first leg; no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
+  },
+  {
     "id": "oscar-martinoli-1944",
     "firstName": "Oscar",
     "lastName": "Martinoli",
@@ -544222,6 +545144,19 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for club-atletico-san-telmo 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 65.8 (START65-02)."
+  },
+  {
+    "id": "oscar-pedevilla-1908",
+    "firstName": "Oscar",
+    "lastName": "Pedevilla",
+    "born": "1908",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1972"
+    ],
+    "notes": "Generated president of estudiantes-de-rio-cuarto (ARG67-17, D30): not a real man; no source names the president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   },
   {
     "id": "oscar-peralta-1946",
@@ -546045,6 +546980,19 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for club-atletico-central-norte-salta 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
+  },
+  {
+    "id": "osvaldo-marapodi-1922",
+    "firstName": "Osvaldo",
+    "lastName": "Marapodi",
+    "born": "1922",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1967_(Argentina)"
+    ],
+    "notes": "Generated director tecnico of germinal-rawson (ARG67-17, D30): not a real man; no source names the coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   },
   {
     "id": "osvaldo-mariani-1938",
@@ -551570,6 +552518,19 @@
       "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_squads"
     ],
     "notes": "R-262: birth 1971-01-08 from Wikidata (Q315324 SPARQL, exact English label, footballer, full club statements p:P54/ps:P54; the club list holds Fulham F.C., the club a page places him at: press-2010-0512-europa-league-final-atletico-madrid-fulham); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = his Wikidata national team or the nation of his club (nationality not otherwise read; Northern Ireland sides are recorded as ireland). R-261: 2006 FIFA World Cup squad of Switzerland (shirt 1, GK; club Basel (SUI) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "pascasio-giorgi-1921",
+    "firstName": "Pascasio",
+    "lastName": "Giorgi",
+    "born": "1921",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1968_(Argentina)"
+    ],
+    "notes": "Generated director tecnico of sarmiento-resistencia (ARG67-17, D30): not a real man; no source names the coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   },
   {
     "id": "pascasio-sola-1928",
@@ -559427,6 +560388,19 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated director tecnico of club-atletico-atlanta 1967 (ARG67-08, D30): not a real man; no source names the 1967 coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "pedro-conti-1905",
+    "firstName": "Pedro",
+    "lastName": "Conti",
+    "born": "1905",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1967_(Argentina)"
+    ],
+    "notes": "Generated president of racing-cordoba-1965 (ARG67-17, D30): not a real man; no source names the president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
     "generated": true
   },
   {
@@ -576506,6 +577480,19 @@
     "notes": "R-138: 1947 South American Championship squad of chile (club printed 'Universidad Católica'). Birth as printed on the squads page (en.wikipedia)."
   },
   {
+    "id": "raimundo-iribarren-1908",
+    "firstName": "Raimundo",
+    "lastName": "Iribarren",
+    "born": "1908",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1967_(Argentina)"
+    ],
+    "notes": "Generated president of atletico-de-la-juventud-alianza-san-juan (ARG67-17, D30): not a real man; no source names the president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "raimundo-moreno-1865",
     "firstName": "Raimundo",
     "lastName": "Moreno",
@@ -587299,6 +588286,19 @@
     "notes": "R-297: 2018 FIFA World Cup squad of Peru (shirt 13, MF; club Feyenoord (NED) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). Country = the national team."
   },
   {
+    "id": "renato-varallo-1913",
+    "firstName": "Renato",
+    "lastName": "Varallo",
+    "born": "1913",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1967_(Argentina)"
+    ],
+    "notes": "Generated director tecnico of huracan-corrientes (ARG67-17, D30): not a real man; no source names the coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "renato-veiga-1865",
     "firstName": "Renato",
     "lastName": "Veiga",
@@ -590108,6 +591108,19 @@
     "notes": "R-129: Peru squad at the 1937 South American Championship (no club printed). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
   },
   {
+    "id": "ricardo-di-stefano-1920",
+    "firstName": "Ricardo",
+    "lastName": "Di Stéfano",
+    "born": "1920",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1969_(Argentina)"
+    ],
+    "notes": "Generated president of rioja-juniors-la-rioja (ARG67-17, D30): not a real man; no source names the president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "ricardo-di-stefano-1921",
     "firstName": "Ricardo",
     "lastName": "Di Stéfano",
@@ -590381,6 +591394,19 @@
     "notes": "R-138: 1947 South American Championship squad of colombia (club printed 'Millonarios'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
   },
   {
+    "id": "ricardo-heredia-1923",
+    "firstName": "Ricardo",
+    "lastName": "Heredia",
+    "born": "1923",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1972"
+    ],
+    "notes": "Generated president of el-chocon-neuquen (ARG67-17, D30): not a real man; no source names the president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "ricardo-hipolito-1865",
     "firstName": "Ricardo",
     "lastName": "Hipólito",
@@ -590613,6 +591639,19 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for club-atletico-sarmiento-junin 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 53.2 (START65-02)."
+  },
+  {
+    "id": "ricardo-martino-1929",
+    "firstName": "Ricardo",
+    "lastName": "Martino",
+    "born": "1929",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1968_(Argentina)"
+    ],
+    "notes": "Generated director tecnico of union-la-rioja (ARG67-17, D30): not a real man; no source names the coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   },
   {
     "id": "ricardo-mas-1943",
@@ -590942,6 +591981,19 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for jj-urquiza-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 27.8 (START65-02)."
+  },
+  {
+    "id": "ricardo-prado-1925",
+    "firstName": "Ricardo",
+    "lastName": "Prado",
+    "born": "1925",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1972"
+    ],
+    "notes": "Generated director tecnico of estudiantes-de-rio-cuarto (ARG67-17, D30): not a real man; no source names the coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   },
   {
     "id": "ricardo-quaresma-1983",
@@ -591294,6 +592346,19 @@
       "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads"
     ],
     "notes": "R-164: 1955 South American Championship squad of ecuador (club printed none). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "ricardo-valussi-1919",
+    "firstName": "Ricardo",
+    "lastName": "Valussi",
+    "born": "1919",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1967_(Argentina)"
+    ],
+    "notes": "Generated director tecnico of sportivo-guzman-1965 (ARG67-17, D30): not a real man; no source names the coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   },
   {
     "id": "ricardo-vega-1945",
@@ -594166,6 +595231,19 @@
       "https://en.wikipedia.org/wiki/1968_Copa_Libertadores"
     ],
     "notes": "R-184: printed in Copa Libertadores 1968 final, first leg; no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "rinaldo-cervino-1923",
+    "firstName": "Rinaldo",
+    "lastName": "Cerviño",
+    "born": "1923",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1971"
+    ],
+    "notes": "Generated president of coronel-aguirre-rosario (ARG67-17, D30): not a real man; no source names the president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   },
   {
     "id": "rinaldo-cozzi-1922",
@@ -602176,6 +603254,19 @@
     "notes": "R-220: 1990 FIFA World Cup squad of Italy (club Fiorentina (Italy); birth date as printed on the squads page, read through the fetch tool). Country = the national team."
   },
   {
+    "id": "roberto-bagnulo-1910",
+    "firstName": "Roberto",
+    "lastName": "Bagnulo",
+    "born": "1910",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1969_(Argentina)"
+    ],
+    "notes": "Generated director tecnico of racing-trelew (ARG67-17, D30): not a real man; no source names the coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "roberto-bailey-1952",
     "firstName": "Roberto",
     "lastName": "Bailey",
@@ -602309,6 +603400,19 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for comunicaciones-buenos-aires-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 34.2 (START65-02)."
+  },
+  {
+    "id": "roberto-brennan-1904",
+    "firstName": "Roberto",
+    "lastName": "Brennan",
+    "born": "1904",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1967_(Argentina)"
+    ],
+    "notes": "Generated president of villa-congreso-viedma (ARG67-17, D30): not a real man; no source names the president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   },
   {
     "id": "roberto-brookes-1865",
@@ -603226,6 +604330,19 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for club-almagro 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 70.9 (START65-02)."
+  },
+  {
+    "id": "roberto-gimenez-1928",
+    "firstName": "Roberto",
+    "lastName": "Giménez",
+    "born": "1928",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1972"
+    ],
+    "notes": "Generated director tecnico of el-chocon-neuquen (ARG67-17, D30): not a real man; no source names the coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   },
   {
     "id": "roberto-gomez-1940",
@@ -606287,6 +607404,19 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for central-argentino-san-martin-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "rodolfo-castoldi-1905",
+    "firstName": "Rodolfo",
+    "lastName": "Castoldi",
+    "born": "1905",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1972"
+    ],
+    "notes": "Generated president of estudiantes-la-rioja (ARG67-17, D30): not a real man; no source names the president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   },
   {
     "id": "rodolfo-cheves-1945",
@@ -613960,6 +615090,19 @@
     "notes": "Generated filler for sportivo-dock-sud 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 38.0 (START65-02)."
   },
   {
+    "id": "roque-diano-1917",
+    "firstName": "Roqué",
+    "lastName": "Diano",
+    "born": "1917",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1967_(Argentina)"
+    ],
+    "notes": "Generated president of independiente-neuquen (ARG67-17, D30): not a real man; no source names the president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "roque-diaz-1940",
     "firstName": "Roque",
     "lastName": "Díaz",
@@ -614220,6 +615363,32 @@
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
     ],
     "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (rosario-central, printed 'Roque Palacios', 3 starts and 0 substitute appearances as printed; PDF pages 12, 13, 17; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed."
+  },
+  {
+    "id": "roque-pelegrina-1912",
+    "firstName": "Roqué",
+    "lastName": "Pelegrina",
+    "born": "1912",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1969_(Argentina)"
+    ],
+    "notes": "Generated president of luis-jorge-fontana-formosa (ARG67-17, D30): not a real man; no source names the president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "roque-pelegrina-1913",
+    "firstName": "Roqué",
+    "lastName": "Pelegrina",
+    "born": "1913",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1972"
+    ],
+    "notes": "Generated director tecnico of atletico-parana (ARG67-17, D30): not a real man; no source names the coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   },
   {
     "id": "roque-pizzuti-1922",
@@ -630730,6 +631899,19 @@
     "notes": "R-112: 1928 Olympic squad of Argentina (club printed 'Estudiantes (LP)'). Birth from the en.wikipedia squads page."
   },
   {
+    "id": "saul-garibaldi-1911",
+    "firstName": "Saúl",
+    "lastName": "Garibaldi",
+    "born": "1911",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1972"
+    ],
+    "notes": "Generated president of velez-sarsfield-catamarca (ARG67-17, D30): not a real man; no source names the president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "saul-malatrasi-1938",
     "firstName": "Saul",
     "lastName": "Malatrasi",
@@ -632518,6 +633700,19 @@
     "notes": "Born year unknown (1865 placeholder, Burnley precedent). No Wikidata footballer match for this name in 1861-1895 births."
   },
   {
+    "id": "sebastian-ramos-1917",
+    "firstName": "Sebastián",
+    "lastName": "Ramos",
+    "born": "1917",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1969_(Argentina)"
+    ],
+    "notes": "Generated director tecnico of luis-jorge-fontana-formosa (ARG67-17, D30): not a real man; no source names the coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "sebastian-rode-1990",
     "firstName": "Sebastian",
     "lastName": "Rode",
@@ -632711,6 +633906,19 @@
       "https://query.wikidata.org/sparql"
     ],
     "notes": "R-343: first-team squad of 2025 printed on the season page (club club-atletico-independiente), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (ARG)."
+  },
+  {
+    "id": "sebastian-varallo-1914",
+    "firstName": "Sebastián",
+    "lastName": "Varallo",
+    "born": "1914",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1969_(Argentina)"
+    ],
+    "notes": "Generated director tecnico of club-atletico-patronato (ARG67-17, D30): not a real man; no source names the coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   },
   {
     "id": "sebastian-vegas-1996",
@@ -689413,6 +690621,19 @@
     "notes": "Generated filler for macabi-buenos-aires-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
   },
   {
+    "id": "vicente-garcia-1915",
+    "firstName": "Vicente",
+    "lastName": "García",
+    "born": "1915",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1971"
+    ],
+    "notes": "Generated director tecnico of atletico-uruguay-concepcion-del-uruguay (ARG67-17, D30): not a real man; no source names the coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "vicente-giordano-1939",
     "firstName": "Vicente",
     "lastName": "Giordano",
@@ -689996,6 +691217,19 @@
       "https://en.wikipedia.org/wiki/Football_at_the_2008_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
     ],
     "notes": "R-267: Beijing 2008 Olympic squad of Nigeria (shirt 16, FW; club Everton as printed); birth date as printed on the squads page, read through the fetch tool (a small model summarised the page)."
+  },
+  {
+    "id": "victor-areso-1912",
+    "firstName": "Víctor",
+    "lastName": "Areso",
+    "born": "1912",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1972"
+    ],
+    "notes": "Generated director tecnico of velez-sarsfield-catamarca (ARG67-17, D30): not a real man; no source names the coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   },
   {
     "id": "victor-aristizabal-1971",
@@ -728294,95 +729528,5 @@
       "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_squads"
     ],
     "notes": "R-196: 1972 Munich Olympic football squad of Poland (shirt 6, midfielder), club as printed 'Ruch Chorzów'; birth date as printed on the en.wikipedia squads page. Started in the 1972 Olympic gold-medal match, Poland 2-1 Hungary, Munich, 10 September 1972 (line-up from the en.wikipedia tournament page). Country is the team he played for. No Wikidata query: the squads page prints the birth date and club; no birthplace staged. R-195: 1974 FIFA World Cup squad of Poland (shirt 14), club as printed 'Ruch Chorzów'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for. Name order as printed on the page."
-  },
-  {
-    "id": "celio-1865-2",
-    "firstName": "",
-    "lastName": "Célio",
-    "born": "1865-01-01",
-    "country": "uruguay",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1967_Copa_Libertadores_Finals",
-      "https://en.wikipedia.org/wiki/1967_Copa_Libertadores",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1967"
-    ],
-    "notes": "R-184: printed in Copa Libertadores 1967 final, first leg; no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
-  },
-  {
-    "id": "fernando-parenti-1865",
-    "firstName": "Fernando",
-    "lastName": "Parenti",
-    "born": "1865-01-01",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1967_Copa_Libertadores_Finals",
-      "https://en.wikipedia.org/wiki/1967_Copa_Libertadores",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1967"
-    ],
-    "notes": "R-184: printed in Copa Libertadores 1967 final, play-off (substitute); no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
-  },
-  {
-    "id": "jaime-martinoli-1865",
-    "firstName": "Jaime",
-    "lastName": "Martinoli",
-    "born": "1865-01-01",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1967_Copa_Libertadores_Finals",
-      "https://en.wikipedia.org/wiki/1967_Copa_Libertadores",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1967"
-    ],
-    "notes": "R-184: printed in Copa Libertadores 1967 final, first leg; no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
-  },
-  {
-    "id": "joao-cardoso-1865",
-    "firstName": "João",
-    "lastName": "Cardoso",
-    "born": "1865-01-01",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1967_Intercontinental_Cup"
-    ],
-    "notes": "R-184: printed in Intercontinental Cup 1967, second leg; no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
-  },
-  {
-    "id": "juan-carlos-rulli-1865",
-    "firstName": "Juan Carlos",
-    "lastName": "Rulli",
-    "born": "1865-01-01",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1967_Intercontinental_Cup"
-    ],
-    "notes": "R-184: printed in Intercontinental Cup 1967, first leg; no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
-  },
-  {
-    "id": "nelson-chabay-1865",
-    "firstName": "Nelson",
-    "lastName": "Chabay",
-    "born": "1865-01-01",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1967_Intercontinental_Cup"
-    ],
-    "notes": "R-184: printed in Intercontinental Cup 1967, second leg; no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
-  },
-  {
-    "id": "oscar-martin-1865",
-    "firstName": "Oscar",
-    "lastName": "Martín",
-    "born": "1865-01-01",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1967_Intercontinental_Cup"
-    ],
-    "notes": "R-184: printed in Intercontinental Cup 1967, first leg; no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
   }
 ]

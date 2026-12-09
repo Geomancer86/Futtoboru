@@ -1,5 +1,19 @@
 [
   {
+    "id": "1-de-mayo-formosa",
+    "name": "1° de Mayo",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_1.%C2%BA_de_Mayo",
+      "https://www.rsssf.org/tablesa/arg71.html",
+      "https://www.rsssf.org/tablesa/argint71.html"
+    ],
+    "notes": "RB3-ARG67F: Argentine Regional/Nacional club (RSSSF argint pages 1971). Town: Formosa, Formosa. Founded 11 Nov 1937 (es Wikipedia club article).",
+    "fullName": "Club Atlético 1.º de Mayo",
+    "founded": 1937
+  },
+  {
     "id": "9-de-julio-merlo-1965",
     "name": "9 de Julio",
     "fullName": "9 de Julio",
@@ -157,6 +171,20 @@
     "notes": "RP-11: Primera D (Primera Aficionados) 1965; Primera D (Primera Aficionados) 1966 participant, city Buenos Aires (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
   },
   {
+    "id": "atletico-de-la-juventud-alianza-san-juan",
+    "name": "Atlético de la Juventud Alianza (San Juan)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_de_la_Juventud_Alianza",
+      "https://www.rsssf.org/tablesa/argint83.html",
+      "https://www.rsssf.org/tablesa/argint84.html"
+    ],
+    "notes": "RB3-ARG81CL: Argentine Regional/Nacional club (RSSSF argint83, argint84). Town: Santa Lucía, San Juan. Es Wikipedia club article \"Club Atlético de la Juventud Alianza\": founded 14 Jun 1905. Infobox founding date; the article places the seat in Santa Lucía (San Juan); RSSSF brackets San Juan.",
+    "fullName": "Club Atlético de la Juventud Alianza",
+    "founded": 1905
+  },
+  {
     "id": "atletico-palmira-mendoza",
     "name": "Atletico Palmira",
     "country": "argentina",
@@ -165,6 +193,46 @@
       "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
     ],
     "notes": "ARG67-19: invited interior club of the Copa Argentina 1970 (es Wikipedia, printed 'Atletico Palmira', province Mendoza; province Mendoza). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65)."
+  },
+  {
+    "id": "atletico-parana",
+    "name": "Atlético Paraná",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Paran%C3%A1",
+      "https://www.rsssf.org/tablesa/argint72.html"
+    ],
+    "notes": "RB3-ARG67F: Argentine Regional/Nacional club (RSSSF argint pages 1972). Town: Paraná, Entre Ríos. Founded 16 Jun 1907 (es Wikipedia club article).",
+    "fullName": "Club Atlético Paraná",
+    "founded": 1907
+  },
+  {
+    "id": "atletico-policial-catamarca",
+    "name": "Atlético Policial (San Fernando del Valle de Catamarca)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Policial",
+      "https://www.rsssf.org/tablesa/argint77.html"
+    ],
+    "notes": "RB3-ARG77CL: Argentine Regional/Nacional club (RSSSF argint77.html). Town: San Fernando del Valle de Catamarca, Catamarca. Founded 31 Mar 1945 (es Wikipedia club article).",
+    "fullName": "Club Atlético Policial",
+    "founded": 1945
+  },
+  {
+    "id": "atletico-uruguay-concepcion-del-uruguay",
+    "name": "Atlético Uruguay",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Uruguay",
+      "https://www.rsssf.org/tablesa/arg71.html",
+      "https://www.rsssf.org/tablesa/argint71.html"
+    ],
+    "notes": "RB3-ARG67F: Argentine Regional/Nacional club (RSSSF argint pages 1971). Town: Concepción del Uruguay, Entre Ríos. Founded 1 Sep 1904 (es Wikipedia club article). RSSSF prints \"Atletico Uruguay (Entre Rios)\": the es Wikipedia club of Concepcion del Uruguay is the only Club Atletico Uruguay found; match by name and province, not confirmed by a page naming the 1971 Regional.",
+    "fullName": "Club Atlético Uruguay",
+    "founded": 1904
   },
   {
     "id": "banfield-athletic-club",
@@ -342,6 +410,21 @@
     ],
     "notes": "R-357: es Wikipedia: Resistencia, Chaco; founded 27 July 1913 by Alfredo López Lotero, Humberto Brignole and Justino Soto as main promoters, splitting from Club Atlético Sarmiento (the name For Ever was chosen over San Fernando); black and white; Albinegro, Negro. Ground Estadio Juan Alberto García, Avenida 9 de Julio 2222, capacity 25,000, opened 18 October 1986 (infobox; the history section says 1960, inconsistent). Primera División 1989-90 and 1990-91; Nacional B 1988-89; Argentino A 1995-96; promotion to the Primera B Nacional December 2021 (final v Gimnasia y Tiro, 1-0). First 100,000 of 149,843 characters read. ER66-06c: an interior club of the Campeonato Nacional 1967 (es Wikipedia).",
     "founded": 1913
+  },
+  {
+    "id": "cipolletti",
+    "name": "Cipolletti",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Cipolletti",
+      "https://www.rsssf.org/tablesa/arg71.html",
+      "https://www.rsssf.org/tablesa/argint71.html",
+      "https://www.rsssf.org/tablesa/argint72.html"
+    ],
+    "notes": "RB3-ARG67F: Argentine Regional/Nacional club (RSSSF argint pages 1971, 1972). Town: Cipolletti, Río Negro. Founded 15 Oct 1926 (es Wikipedia club article).",
+    "fullName": "Club Cipolletti",
+    "founded": 1926
   },
   {
     "id": "club-almagro",
@@ -695,6 +778,18 @@
     ],
     "notes": "R-258: club of Bahía Blanca; founded 15 October 1910 in a modest house on the first street of Sarmiento by Emilio Cabral, Natalio Reynoso, Nicolás Pezzutti, Silverio Granda and others (named on the page). Yellow and black; Aurinegro. Ground Estadio Roberto Carminatti, capacity 14,067, opened 22 January 1942. First Primera División season 1984 (Torneo Nacional, out in the round of 16); Liga del Sur 28 titles; Primera B Nacional 2001-02, 2006-07, 2009-10. 2002-03: 10th in the aggregate, Clausura 2003 fifth with 31 points; Apertura 2003 18th with 20. First 100,000 of 373,528 characters read.",
     "founded": 1910
+  },
+  {
+    "id": "club-atletico-patronato",
+    "name": "Patronato",
+    "fullName": "Club Atlético Patronato de la Juventud Católica",
+    "founded": 1914,
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Patronato_de_la_Juventud_Cat%C3%B3lica"
+    ],
+    "notes": "R-325: es Wikipedia: founded 1 February 1914 (place not printed) by Father Bartolomé Grella. Red and black; Negro, Patrón, Rojinegro, El Santo. Ground Estadio Presbítero Bartolomé Grella, Paraná, Entre Ríos, capacity 22,000, opened 30 May 1956. Undefeated Liga Paranaense champion 1927; Torneo Regional 1978 (to Primera); Argentino B 2007-08; promoted to Primera after the 2015 Primera B Nacional playoffs; Copa Argentina 2022 (30 October 2022) and Copa Libertadores 2023. Rivals Paraná (Clásico Paranaense) and Gimnasia de Concepción del Uruguay. First 100,000 of 268,110 characters read. 9 seasons in the 2011-25 Argentine tables."
   },
   {
     "id": "club-atletico-san-martin-mendoza",
@@ -1071,6 +1166,37 @@
     "notes": "RP-11: Primera C 1965; Primera C 1966 participant, city Buenos Aires (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
   },
   {
+    "id": "comunicaciones-paso-de-los-libres",
+    "name": "Comunicaciones (Paso de los Libres)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint72.html"
+    ],
+    "notes": "RB3-ARG67F: Argentine Regional/Nacional club (RSSSF argint pages 1972). Town: Paso de los Libres, Corrientes. Founding year not found: RSSSF prints only the name and the place in brackets; no es Wikipedia article found for it by title guess and search (not read), so founding year, ground and colours are unknown."
+  },
+  {
+    "id": "conferpet-chubut",
+    "name": "Comferpet / Conferpet",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint70.html"
+    ],
+    "notes": "RB3-ARG67F: Argentine Regional/Nacional club (RSSSF argint pages 1970). Town: Chubut. Founding year not found: RSSSF prints only the name and the place in brackets; no es Wikipedia article found for it by title guess and search (not read), so founding year, ground and colours are unknown. RSSSF 1968 prints Comferpet (Chubut); the id keeps the sister spelling Conferpet."
+  },
+  {
+    "id": "coronel-aguirre-rosario",
+    "name": "Coronel Aguirre",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg71.html",
+      "https://www.rsssf.org/tablesa/argint71.html"
+    ],
+    "notes": "RB3-ARG67F: Argentine Regional/Nacional club (RSSSF argint pages 1971). Town: Rosario. Founding year not found: RSSSF prints only the name and the place in brackets; no es Wikipedia article found for it by title guess and search (not read), so founding year, ground and colours are unknown."
+  },
+  {
     "id": "defensores-de-almagro-1965",
     "name": "Defensores de Almagro",
     "fullName": "Defensores de Almagro",
@@ -1107,6 +1233,28 @@
     "notes": "RP-11: Primera D (Primera Aficionados) 1965; Primera D (Primera Aficionados) 1966 participant, city Buenos Aires (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
   },
   {
+    "id": "defensores-del-oeste-san-luis",
+    "name": "Defensores del Oeste",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg71.html",
+      "https://www.rsssf.org/tablesa/argint71.html"
+    ],
+    "notes": "RB3-ARG67F: Argentine Regional/Nacional club (RSSSF argint pages 1971). Town: San Luis (SL), San Luis. Founding year not found: RSSSF prints only the name and the place in brackets; no es Wikipedia article found for it by title guess and search (not read), so founding year, ground and colours are unknown. RSSSF prints 'Defensores del Oeste (SL)' / '(San Luis)'."
+  },
+  {
+    "id": "del-progreso-mercedes",
+    "name": "Del Progreso",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg71.html",
+      "https://www.rsssf.org/tablesa/argint71.html"
+    ],
+    "notes": "RB3-ARG67F: Argentine Regional/Nacional club (RSSSF argint pages 1971). Town: Mercedes. Founding year not found: RSSSF prints only the name and the place in brackets; no es Wikipedia article found for it by title guess and search (not read), so founding year, ground and colours are unknown."
+  },
+  {
     "id": "deportivo-espanol-buenos-aires",
     "name": "Deportivo Español",
     "fullName": "Club Deportivo Español",
@@ -1127,6 +1275,19 @@
       "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_B_1965_(Argentina)"
     ],
     "notes": "RP-10: Primera B 1965 (printed 'Italiano') and 1966 ('Deportivo Italiano'), city Buenos Aires as printed; read as one club (same city, same league). Nothing else read."
+  },
+  {
+    "id": "deportivo-mandiyu",
+    "name": "Deportivo Mandiyú",
+    "fullName": "Club Deportivo Mandiyú",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Deportivo_Mandiyú",
+      "https://en.wikipedia.org/wiki/1989%E2%80%9390_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-398: Corrientes; the page prints founded 14 December 1952 by textile workers of the Tipoiti factory as Club Deportivo Tipoiti, renamed Mandiyú because the AFA would not accept commercial names (year not printed); nicknames Algo and Algodonero; colours not printed. Primera B Nacional 1987-88, Torneo del Interior 1986, Liga Correntina 13 titles (1958 ... 2021). Primera División: promoted 1987-88, 3rd in the 1991 Clausura, 6th in the 1991 Apertura, relegated after the 1995 Clausura; disaffiliated from the Liga Correntina after the 1995 sale, returned 2010. The page's hatnote: this is the original club; the 1998-2016 Textil Mandiyú is another club. The 1989-90 league page links the table to Textil_Mandiyú and the scorers table to Deportivo_Mandiyú; the Primera years above are the original club. Ground José Antonio Romero Feris, capacity 15,700. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "founded": 1952
   },
   {
     "id": "deportivo-paraguayo-1965",
@@ -1174,6 +1335,42 @@
     "notes": "ARG67-NAC-DATA: interior club of the Campeonato Nacional 1971 (es Wikipedia, printed 'Don Orione', city Barranqueras; RP-ARG65REG2, two pages agree). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65)."
   },
   {
+    "id": "el-chocon-neuquen",
+    "name": "El Chocón",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint72.html"
+    ],
+    "notes": "RB3-ARG67F: Argentine Regional/Nacional club (RSSSF argint pages 1972). Town: Neuquén (El Chocón), Neuquén. Founding year not found: RSSSF prints only the name and the place in brackets; no es Wikipedia article found for it by title guess and search (not read), so founding year, ground and colours are unknown."
+  },
+  {
+    "id": "el-ciclon-carmen-de-patagones",
+    "name": "El Ciclón (Carmen de Patagones)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_74",
+      "https://es.wikipedia.org/wiki/Torneo_Regional_75",
+      "https://es.wikipedia.org/wiki/Torneo_Regional_76",
+      "https://www.rsssf.org/tablesa/argint74.html",
+      "https://www.rsssf.org/tablesa/argint76.html"
+    ],
+    "notes": "RB3-ARG73CL: Argentine Regional/Nacional club (RSSSF argint pages 1974, 1976). Town: Carmen de Patagones, Buenos Aires. Founding year not found: no es Wikipedia club article read for it (search and prefix search tried), so founding, ground and colours are unknown. es Wikipedia Regional 1975/76 tables: 'Club El Ciclón, Carmen de Patagones, Buenos Aires', league printed Liga Rionegrina de Fútbol. The 1989 club 'Club Social y Deportivo Patagones' is a different (later) club. No article for El Ciclón found.",
+    "fullName": "Club El Ciclón"
+  },
+  {
+    "id": "estrella-berisso",
+    "name": "Estrella (Berisso)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg71.html",
+      "https://www.rsssf.org/tablesa/argint71.html"
+    ],
+    "notes": "RB3-ARG67F: Argentine Regional/Nacional club (RSSSF argint pages 1971). Town: Berisso, Buenos Aires. Founding year not found: RSSSF prints only the name and the place in brackets; no es Wikipedia article found for it by title guess and search (not read), so founding year, ground and colours are unknown."
+  },
+  {
     "id": "estudiantes-buenos-aires",
     "name": "Estudiantes (Buenos Aires)",
     "fullName": "Club Atletico Estudiantes",
@@ -1198,6 +1395,36 @@
     "notes": "Founded 15 Aug 1898 by students of the Colegio Mariano Moreno and the Colegio Nacional de Buenos Aires; the English residents Hansen, McCarthy and Fitz Simon helped; first called Colegio Nacional Sur, Club de los Estudiantes from 1899 (es Wikipedia). Colours white and black (stripes linked to a 1903 exchange with Montevideo Wanderers). Segunda runner-up 1902, promoted 1903, Primera debut 1904; 1905 third, 1907 runner-up, 1914 runner-up; Copa de Competencia El Diario 1904 and Jockey Club 1910. RSSSF names it 'Atletico Estudiantes' in 1905. Not the Estudiantes of La Plata. R-357: es Wikipedia: Caseros, Tres de Febrero; founded 15 August 1898 in the city of Buenos Aires by students of the Colegio Mariano Moreno and the Colegio Nacional de Buenos Aires (the Englishmen Hansen, McCarthy and Fitz Simon guided it; no founder list), first ground on Avenida Blandengues and Calle Oro, Palermo; originally Colegio Nacional Sur (1898), Club de los Estudiantes in 1899; black and white; El Pincha de Caseros. Ground Estadio Ciudad de Caseros, capacity 16,740, opened 11 May 1963. Primera División debut 1904 and 1977-78; Copa de Competencia El Diario 1904; Jockey Club cup 1910; Primera B champion 1977; Primera Nacional. First 100,000 of 340,370 characters read. Not estudiantes-de-rio-cuarto nor estudiantes-la-plata. PM: merged parallel-lane duplicate `club-atletico-estudiantes-buenos-aires`."
   },
   {
+    "id": "estudiantes-de-rio-cuarto",
+    "name": "Estudiantes de Río Cuarto",
+    "fullName": "Asociación Atlética Estudiantes",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Estudiantes_de_R%C3%ADo_Cuarto"
+    ],
+    "notes": "R-357: es Wikipedia: founded 21 September 1912 in Río Cuarto, Córdoba, by students of the Colegio Nacional N.º 1 as Centro de Estudiantes y Biblioteca Bernardino Rivadavia (founder names not printed; Juan Francisco Remedi first president of the Centro); the sports section split off on 27 August 1918 as Centro Sportivo Estudiantes and was renamed Asociación Atlética Estudiantes on 30 September 1918; celeste adopted in 1917, black as the alternate; Celeste, León del Imperio. Ground Estadio Ciudad de Río Cuarto Antonio Candini, Avenida España 251, capacity 12,000 (infobox; the text says 11,000), opened 12 October 1938. Champion of the first Río Cuarto federation tournament 1917; Nacional tournaments 1983-85; Torneo Federal A champion 5 May 2019 (promoted to the second tier); Primera Nacional promotion play-off won 30 November 2025 (to the Primera División). Honours section not read: first 100,000 of 184,144 characters.",
+    "founded": 1912,
+    "nameHistory": [
+      {
+        "name": "Centro de Estudiantes y Biblioteca Bernardino Rivadavia",
+        "from": 1912,
+        "to": 1918,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Estudiantes_de_R%C3%ADo_Cuarto"
+        ]
+      },
+      {
+        "name": "Centro Sportivo Estudiantes",
+        "from": 1918,
+        "to": 1918,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Estudiantes_de_R%C3%ADo_Cuarto"
+        ]
+      }
+    ]
+  },
+  {
     "id": "estudiantes-la-plata",
     "name": "Estudiantes (La Plata)",
     "fullName": "Club Estudiantes de La Plata",
@@ -1220,6 +1447,29 @@
         "name": "Clásico platense"
       }
     ]
+  },
+  {
+    "id": "estudiantes-la-rioja",
+    "name": "Estudiantes (La Rioja)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint82.html"
+    ],
+    "notes": "RB3-ARG81CL stub (RSSSF argint82). Town: La Rioja, La Rioja. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+  },
+  {
+    "id": "estudiantes-san-luis",
+    "name": "Estudiantes (San Luis)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Sportivo_Estudiantes",
+      "https://www.rsssf.org/tablesa/argint70.html"
+    ],
+    "notes": "RB3-ARG67F: Argentine Regional/Nacional club (RSSSF argint pages 1970). Town: San Luis, San Luis. Founded 20 Jun 1920 (es Wikipedia club article).",
+    "fullName": "Club Sportivo Estudiantes",
+    "founded": 1920
   },
   {
     "id": "excursionistas-buenos-aires",
@@ -1264,6 +1514,16 @@
         "name": "Clásico del Oeste"
       }
     ]
+  },
+  {
+    "id": "ferrocarril-ycf-rio-gallegos",
+    "name": "Ferrocarril Yacimientos Carboníferos Fiscales",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint72.html"
+    ],
+    "notes": "RB3-ARG67F: Argentine Regional/Nacional club (RSSSF argint pages 1972). Town: Río Gallegos, Santa Cruz. Founding year not found: RSSSF prints only the name and the place in brackets; no es Wikipedia article found for it by title guess and search (not read), so founding year, ground and colours are unknown."
   },
   {
     "id": "flandria-1965",
@@ -1312,6 +1572,20 @@
       "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1966"
     ],
     "notes": "RP-11: Primera D (Primera Aficionados) 1965; Primera D (Primera Aficionados) 1966 participant, city Avellaneda (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "germinal-rawson",
+    "name": "Germinal (Rawson)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Germinal",
+      "https://es.wikipedia.org/wiki/Torneo_Regional_73",
+      "https://www.rsssf.org/tablesa/argint73.html"
+    ],
+    "notes": "RB3-ARG73CL: Argentine Regional/Nacional club (RSSSF argint pages 1973). Town: Rawson, Chubut. Founded 3 Sep 1922 (es Wikipedia club article). Ground El Fortín.",
+    "fullName": "Club Atlético Germinal",
+    "founded": 1922
   },
   {
     "id": "gimnasia-y-esgrima-de-jujuy",
@@ -1418,6 +1692,44 @@
     "notes": "ARG67-NAC-DATA: interior club of the Campeonato Nacional 1971 (es Wikipedia, printed 'Huracan', city Comodoro Rivadavia; RP-ARG65REG2, two pages agree). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65)."
   },
   {
+    "id": "huracan-corrientes",
+    "name": "Huracan (Corrientes)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Hurac%C3%A1n_Corrientes",
+      "https://www.rsssf.org/tablesa/arg68.html",
+      "https://www.rsssf.org/tablesa/argint68.html",
+      "https://www.rsssf.org/tablesa/argint69.html"
+    ],
+    "notes": "RB3-ARG67F: Argentine Regional/Nacional club (RSSSF argint pages 1968). Town: Corrientes, Corrientes. Founded 28 May 1918 (es Wikipedia club article). RSSSF code CNQ is the IATA code of Corrientes airport; RSSSF argint67/argint68 print 'Huracan (Corrientes)' as the Regional side that is 'Huracan (CNQ)' in the 1967/1968 Metropolitano pages (Promocional). Same club as huracan-corrientes-ar-unresolved.",
+    "fullName": "Club Atlético Huracán Corrientes",
+    "founded": 1918
+  },
+  {
+    "id": "independiente-jujuy",
+    "name": "Independiente (Jujuy)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint69.html"
+    ],
+    "notes": "RB3-ARG67F: Argentine Regional/Nacional club (RSSSF argint pages 1969). Town: Jujuy, Jujuy. Founding year not found: RSSSF prints only the name and the place in brackets; no es Wikipedia article found for it by title guess and search (not read), so founding year, ground and colours are unknown."
+  },
+  {
+    "id": "independiente-neuquen",
+    "name": "Independiente (Neuquén)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Independiente_(Neuqu%C3%A9n)",
+      "https://www.rsssf.org/tablesa/argint70.html"
+    ],
+    "notes": "RB3-ARG67F: Argentine Regional/Nacional club (RSSSF argint pages 1970). Town: Neuquén, Neuquén. Founded 27 Feb 1921 (es Wikipedia club article).",
+    "fullName": "Club Atlético Independiente (Neuquén)",
+    "founded": 1921
+  },
+  {
     "id": "independiente-trelew",
     "name": "Independiente (Trelew)",
     "country": "argentina",
@@ -1463,6 +1775,16 @@
     "notes": "RP-11: Primera D (Primera Aficionados) 1965; Primera D (Primera Aficionados) 1966 participant, city Ituzaingo (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
   },
   {
+    "id": "j-m-estrada-formosa",
+    "name": "J. M. Estrada (Formosa)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint83.html"
+    ],
+    "notes": "RB3-ARG81CL stub (RSSSF argint83). Town: Formosa, Formosa. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+  },
+  {
     "id": "jj-urquiza-1965",
     "name": "J.J. Urquiza",
     "fullName": "J.J. Urquiza",
@@ -1498,6 +1820,16 @@
     "notes": "RP-11: Primera D (Primera Aficionados) 1965; Primera D (Primera Aficionados) 1966 participant, city Bernal (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
   },
   {
+    "id": "juventud-unida-concordia",
+    "name": "Juventud Unida (Concordia)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint72.html"
+    ],
+    "notes": "RB3-ARG67F: Argentine Regional/Nacional club (RSSSF argint pages 1972). Town: Concordia, Entre Ríos. Founding year not found: RSSSF prints only the name and the place in brackets; no es Wikipedia article found for it by title guess and search (not read), so founding year, ground and colours are unknown. Not the Juventud Unida of Gualeguaychu (founded 1907, Club Deportivo Juventud Unida), which es Wikipedia has."
+  },
+  {
     "id": "juventud-unida-san-luis",
     "name": "Juventud Unida (San Luis)",
     "country": "argentina",
@@ -1518,6 +1850,20 @@
       "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1966"
     ],
     "notes": "RP-11: Primera D (Primera Aficionados) 1965; Primera D (Primera Aficionados) 1966 participant, city San Miguel (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "juventud-unida-universitario-san-luis",
+    "name": "Juventud Unida Universitario",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Juventud_Unida_Universitario",
+      "https://www.rsssf.org/tablesa/argint69.html",
+      "https://www.rsssf.org/tablesa/argint72.html"
+    ],
+    "notes": "RB3-ARG67F: Argentine Regional/Nacional club (RSSSF argint pages 1972). Town: San Luis, San Luis. Founded 8 Nov 1920 (es Wikipedia club article).",
+    "fullName": "Club Atlético Juventud Unida Universitario",
+    "founded": 1920
   },
   {
     "id": "kimberley-mar-del-plata",
@@ -1582,9 +1928,23 @@
     "country": "argentina",
     "origin": "other",
     "sources": [
-      "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1969",
+      "https://www.rsssf.org/tablesa/arg77.html",
+      "https://www.rsssf.org/tablesa/argint77.html"
     ],
-    "notes": "ARG67-19: invited interior club of the Copa Argentina 1969 (es Wikipedia, printed 'Los Andes (San Juan)'; not the Lomas de Zamora Los Andes (club-atletico-los-andes); city San Juan, province San Juan). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65)."
+    "notes": "ARG67-19: invited interior club of the Copa Argentina 1969 (es Wikipedia, printed 'Los Andes (San Juan)'; not the Lomas de Zamora Los Andes (club-atletico-los-andes); city San Juan, province San Juan). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65). RB3-ARG77CL stub (RSSSF arg77.html, argint77.html). Town: San Juan, San Juan. RSSSF prints only the name and the town in brackets. No es Wikipedia article found for it by the MediaWiki search and by about eight title guesses (Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + (town)); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+  },
+  {
+    "id": "luis-jorge-fontana-formosa",
+    "name": "Luis Jorge Fontana",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Comandante_Luis_Jorge_Fontana",
+      "https://www.rsssf.org/tablesa/argint69.html"
+    ],
+    "notes": "RB3-ARG67F: Argentine Regional/Nacional club (RSSSF argint pages 1969). Town: Formosa, Formosa. Founded 14 Jun 1914 in the infobox, 14 Jun 1916 in the text (es Wikipedia conflicts with itself): year left open (es Wikipedia club article).",
+    "fullName": "Club Social y Deportivo Comandante Luis Jorge Fontana"
   },
   {
     "id": "lujan-1965",
@@ -1771,9 +2131,13 @@
     "country": "argentina",
     "origin": "other",
     "sources": [
-      "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1970",
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Quilmes_(Mar_del_Plata)",
+      "https://www.rsssf.org/tablesa/argint78.html"
     ],
-    "notes": "ARG67-19: invited interior club of the Copa Argentina 1970 (es Wikipedia, printed 'Quilmes (Mar del Plata)'; not Quilmes Cricket Club; city Mar del Plata, province Buenos Aires province). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65)."
+    "notes": "ARG67-19: invited interior club of the Copa Argentina 1970 (es Wikipedia, printed 'Quilmes (Mar del Plata)'; not Quilmes Cricket Club; city Mar del Plata, province Buenos Aires province). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65). RB3-ARG77CL: Argentine Regional/Nacional club (RSSSF argint78.html). Town: Mar del Plata, Buenos Aires. Founded 12 Apr 1922 (es Wikipedia club article). Colours (infobox): red, white and black. Not Quilmes (Buenos Aires province, `quilmes-cricket-club`).",
+    "fullName": "Club Atlético Quilmes (Mar del Plata)",
+    "founded": 1922
   },
   {
     "id": "racing-club-avellaneda",
@@ -1817,6 +2181,44 @@
       "https://es.wikipedia.org/wiki/Liga_Cordobesa_de_F%C3%BAtbol"
     ],
     "notes": "RP-12: champion of Liga Cordobesa 1965 (printed 'Club Atlético Racing'); city Córdoba (as printed on the league page). Nothing else read; not matched to any other staged record (Argentine names repeat across cities)."
+  },
+  {
+    "id": "racing-trelew",
+    "name": "Racing (Trelew)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_Civil_Racing_Club",
+      "https://www.rsssf.org/tablesa/argint69.html",
+      "https://www.rsssf.org/tablesa/argint70.html"
+    ],
+    "notes": "RB3-ARG67F: Argentine Regional/Nacional club (RSSSF argint pages 1969, 1970). Town: Trelew, Chubut. Founded 27 Oct 1920 (es Wikipedia club article). Not Racing Club of Avellaneda.",
+    "fullName": "Asociación Civil Racing Club (Trelew)",
+    "founded": 1920
+  },
+  {
+    "id": "rioja-juniors-la-rioja",
+    "name": "Rioja Juniors",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Rioja_Juniors",
+      "https://www.rsssf.org/tablesa/argint69.html"
+    ],
+    "notes": "RB3-ARG67F: Argentine Regional/Nacional club (RSSSF argint pages 1969). Town: La Rioja, La Rioja. Founded 4 Aug 1928 (es Wikipedia club article).",
+    "fullName": "Rioja Juniors Fútbol Club",
+    "founded": 1928
+  },
+  {
+    "id": "rivadavia-estacion-america",
+    "name": "Rivadavia (Estación América)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg71.html",
+      "https://www.rsssf.org/tablesa/argint71.html"
+    ],
+    "notes": "RB3-ARG67F: Argentine Regional/Nacional club (RSSSF argint pages 1971). Town: Estación América. Founding year not found: RSSSF prints only the name and the place in brackets; no es Wikipedia article found for it by title guess and search (not read), so founding year, ground and colours are unknown."
   },
   {
     "id": "river-plate-buenos-aires",
@@ -1870,9 +2272,27 @@
     "country": "argentina",
     "origin": "other",
     "sources": [
-      "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1970",
+      "https://es.wikipedia.org/wiki/Club_Rosario_Puerto_Belgrano",
+      "https://www.rsssf.org/tablesa/argall.html"
     ],
-    "notes": "ARG67-19: invited interior club of the Copa Argentina 1970 (es Wikipedia, printed 'Rosario Puerto Belgrano', Buenos Aires province flag; no city printed; province Buenos Aires province). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65)."
+    "notes": "ARG67-19: invited interior club of the Copa Argentina 1970 (es Wikipedia, printed 'Rosario Puerto Belgrano', Buenos Aires province flag; no city printed; province Buenos Aires province). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65). RB3-ARG91CL: es Wikipedia club article \"Club Rosario Puerto Belgrano\": founded 3 Apr 1920. Taken because the lead names Punta Alta / the league of the printed form. es Torneo Argentino B 2002-03 lists \"Club Rosario Puerto Belgrano\"; promoted 2003-04, relegated 2004-05 in the movements rows.",
+    "fullName": "Club Rosario Puerto Belgrano",
+    "founded": 1920
+  },
+  {
+    "id": "rosario-puerto-belgrano-punta-alta",
+    "name": "Rosario Puerto Belgrano",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Rosario_Puerto_Belgrano",
+      "https://www.rsssf.org/tablesa/argint70.html",
+      "https://www.rsssf.org/tablesa/argint72.html"
+    ],
+    "notes": "RB3-ARG67F: Argentine Regional/Nacional club (RSSSF argint pages 1970, 1972). Town: Punta Alta, Buenos Aires. Founded 3 Apr 1920 (es Wikipedia club article).",
+    "fullName": "Club Rosario Puerto Belgrano",
+    "founded": 1920
   },
   {
     "id": "sacachispas-1965",
@@ -1923,6 +2343,37 @@
     "notes": "RP-12: champion of Liga Marplatense 1965 and 1966 (printed 'San Lorenzo'); city Mar del Plata (as printed on the league page). Nothing else read; not matched to any other staged record (Argentine names repeat across cities). ER66-06c: an interior club of the Campeonato Nacional 1967, 1969, 1972 (es Wikipedia)."
   },
   {
+    "id": "sarmiento-catamarca",
+    "name": "Sarmiento (Catamarca)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Sarmiento_(Catamarca)",
+      "https://www.rsssf.org/tablesa/arg71.html",
+      "https://www.rsssf.org/tablesa/argint70.html",
+      "https://www.rsssf.org/tablesa/argint71.html"
+    ],
+    "notes": "RB3-ARG67F: Argentine Regional/Nacional club (RSSSF argint pages 1970, 1971). Town: San Fernando del Valle de Catamarca, Catamarca. Founded 12 Jun 1912 (es Wikipedia club article).",
+    "fullName": "Club Atlético Sarmiento (Catamarca)",
+    "founded": 1912
+  },
+  {
+    "id": "sarmiento-resistencia",
+    "name": "Sarmiento (Resistencia)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Sarmiento_(Resistencia)",
+      "https://es.wikipedia.org/wiki/Torneo_Regional_75",
+      "https://es.wikipedia.org/wiki/Torneo_Regional_76",
+      "https://www.rsssf.org/tablesa/argint75.html",
+      "https://www.rsssf.org/tablesa/argint76.html"
+    ],
+    "notes": "RB3-ARG73CL: Argentine Regional/Nacional club (RSSSF argint pages 1975, 1976). Town: Resistencia, Chaco. Founded 24 Sep 1910 (es Wikipedia club article). Liga Chaqueña de Fútbol. Not Sarmiento of Catamarca (staged `sarmiento-catamarca`) or Junín.",
+    "fullName": "Club Atlético Sarmiento",
+    "founded": 1910
+  },
+  {
     "id": "sarmiento-santiago-del-estero",
     "name": "Sarmiento (Santiago del Estero)",
     "country": "argentina",
@@ -1948,9 +2399,14 @@
     "country": "argentina",
     "origin": "other",
     "sources": [
-      "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1969",
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Sporting",
+      "https://es.wikipedia.org/wiki/Torneo_Regional_75",
+      "https://www.rsssf.org/tablesa/argint75.html"
     ],
-    "notes": "ARG67-19: invited interior club of the Copa Argentina 1969 (es Wikipedia, printed 'Sporting (PA)' with the Buenos Aires province flag; the page does not spell the city out (Punta Alta is the likely reading, unverified); province Buenos Aires province). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65)."
+    "notes": "ARG67-19: invited interior club of the Copa Argentina 1969 (es Wikipedia, printed 'Sporting (PA)' with the Buenos Aires province flag; the page does not spell the city out (Punta Alta is the likely reading, unverified); province Buenos Aires province). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65). RB3-ARG73CL: Argentine Regional/Nacional club (RSSSF argint pages 1975). Town: Punta Alta (Coronel Rosales), Buenos Aires. Founded 25 Feb 1925 (es Wikipedia club article). Red and black; ground Enrique Mendizabal; Liga del Sur. Distinct from the staged `rosario-puerto-belgrano-punta-alta`.",
+    "fullName": "Club Atlético Sporting",
+    "founded": 1925
   },
   {
     "id": "sportivo-belgrano-san-francisco",
@@ -2014,6 +2470,30 @@
     "notes": "RP-11: Primera C 1965; Primera C 1966 participant, city Villa Lynch (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
   },
   {
+    "id": "sportivo-patria-formosa",
+    "name": "Sportivo Patria",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Sportivo_Patria",
+      "https://www.rsssf.org/tablesa/argint70.html"
+    ],
+    "notes": "RB3-ARG67F: Argentine Regional/Nacional club (RSSSF argint pages 1970). Town: Formosa, Formosa. Founded 14 Oct 1911 (es Wikipedia club article).",
+    "fullName": "Club Sportivo Patria",
+    "founded": 1911
+  },
+  {
+    "id": "talleres-canadon-seco-santa-cruz",
+    "name": "Talleres de Cañadón Seco",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg71.html",
+      "https://www.rsssf.org/tablesa/argint71.html"
+    ],
+    "notes": "RB3-ARG67F: Argentine Regional/Nacional club (RSSSF argint pages 1971). Town: Cañadón Seco, Santa Cruz. Founding year not found: RSSSF prints only the name and the place in brackets; no es Wikipedia article found for it by title guess and search (not read), so founding year, ground and colours are unknown."
+  },
+  {
     "id": "talleres-cordoba",
     "name": "Talleres (Córdoba)",
     "fullName": "Club Atlético Talleres",
@@ -2038,6 +2518,16 @@
     ]
   },
   {
+    "id": "talleres-juniors-comodoro-rivadavia",
+    "name": "Talleres Juniors",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint69.html"
+    ],
+    "notes": "RB3-ARG67F: Argentine Regional/Nacional club (RSSSF argint pages 1969). Town: Comodoro Rivadavia, Chubut. Founding year not found: RSSSF prints only the name and the place in brackets; no es Wikipedia article found for it by title guess and search (not read), so founding year, ground and colours are unknown."
+  },
+  {
     "id": "talleres-remedios-de-escalada",
     "name": "Talleres (RdE)",
     "fullName": "Club Atlético Talleres (Remedios de Escalada)",
@@ -2048,6 +2538,20 @@
       "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Talleres_(Remedios_de_Escalada)"
     ],
     "notes": "R-113: founded 1 June 1906 (act of 17 May at Enrique Félix Tait's house) as Talleres United Football Club by merging General Paz and Los Talleres; first board Jorge Rezzoagli (president), Agustín Yraizoz, Diego Mac Lennan, captain Juan Perinetti; red and white stripes taken from Alumni. 1910 joined the AAF; 1919 left for the Amateurs; 1925 promoted to the Amateurs' first division and bought the present ground; 1926 the ward was named Remedios de Escalada. Fifth in the 1930 league (51 points); goalkeeper Ángel Bossio in the Argentina XI of 1927 and 1929."
+  },
+  {
+    "id": "union-la-rioja",
+    "name": "Unión (La Rioja)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Uni%C3%B3n_(La_Rioja)",
+      "https://www.rsssf.org/tablesa/arg71.html",
+      "https://www.rsssf.org/tablesa/argint71.html"
+    ],
+    "notes": "RB3-ARG67F: Argentine Regional/Nacional club (RSSSF argint pages 1971). Town: La Rioja, La Rioja. Founded 1964 (merger of Tiro Federal and another club, es Wikipedia) (es Wikipedia club article). Founded 1964 after a merger: a 1970-71 Regional appearance is possible; a name match only.",
+    "fullName": "Club Atlético Unión (La Rioja)",
+    "founded": 1964
   },
   {
     "id": "velez-sarsfield",
@@ -2073,6 +2577,19 @@
     ]
   },
   {
+    "id": "velez-sarsfield-catamarca",
+    "name": "Vélez Sarsfield (Catamarca)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_V%C3%A9lez_Sarsfield_(Catamarca)",
+      "https://www.rsssf.org/tablesa/argint72.html"
+    ],
+    "notes": "RB3-ARG67F: Argentine Regional/Nacional club (RSSSF argint pages 1972). Town: San Fernando del Valle de Catamarca, Catamarca. Founded 12 Sep 1928 (es Wikipedia club article). Not the Buenos Aires club.",
+    "fullName": "Club Atlético Vélez Sarsfield (Catamarca)",
+    "founded": 1928
+  },
+  {
     "id": "victoriano-arenas-1965",
     "name": "Victoriano Arenas",
     "fullName": "Victoriano Arenas",
@@ -2083,6 +2600,30 @@
       "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1966"
     ],
     "notes": "RP-11: Primera D (Primera Aficionados) 1965; Primera D (Primera Aficionados) 1966 participant, city Valentin Alsina (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "villa-congreso-viedma",
+    "name": "Villa Congreso",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint69.html",
+      "https://www.rsssf.org/tablesa/argint72.html"
+    ],
+    "notes": "RB3-ARG67F: Argentine Regional/Nacional club (RSSSF argint pages 1969, 1972). Town: Viedma, Río Negro. Founding year not found: RSSSF prints only the name and the place in brackets; no es Wikipedia article found for it by title guess and search (not read), so founding year, ground and colours are unknown."
+  },
+  {
+    "id": "villa-cubas-catamarca",
+    "name": "Villa Cubas",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Sportivo_Villa_Cubas",
+      "https://www.rsssf.org/tablesa/argint69.html"
+    ],
+    "notes": "RB3-ARG67F: Argentine Regional/Nacional club (RSSSF argint pages 1969). Town: San Fernando del Valle de Catamarca area (Villa Cubas), Catamarca. Founded 25 Aug 1932 (es Wikipedia club article). Town taken as Catamarca valley; the page excerpt read does not print the barrio line.",
+    "fullName": "Club Sportivo Villa Cubas",
+    "founded": 1932
   },
   {
     "id": "villa-dalmine",
