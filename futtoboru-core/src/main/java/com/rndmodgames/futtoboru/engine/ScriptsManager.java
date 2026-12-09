@@ -63,8 +63,7 @@ public class ScriptsManager {
      * otherwise or for a league whose competition is not in the data (D80 DC-03a2: no League assumed).
      */
     static com.rndmodgames.futtoboru.data.CompetitionRules rulesFor(java.time.LocalDateTime startDate, String scope) {
-        if (scope != null && startDate != null && !com.rndmodgames.futtoboru.engine.era.EraRules.onFor(startDate.toLocalDate(), scope,
-                com.rndmodgames.futtoboru.engine.era.TableRules.MODERN_POINTS)) {
+        if (scope != null && startDate != null && !com.rndmodgames.futtoboru.engine.era.TableRules.modern(startDate.toLocalDate(), scope)) {
             Log.info(Log.ENGINE_SCRIPTS, "Assigned HISTORICAL competition rules to league (" + scope + ", "
                     + startDate.getYear() + ")");
             // C2-06: the competition's dated `table` block (era-led for the League), the era's rules without one

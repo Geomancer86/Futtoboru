@@ -449,6 +449,8 @@ SPECS = {
                   "notes": ("str", False),
                   # ARG-PLAY-3 (D71 Q4): the body allows no professionals (wages, fees, retain) before this day
                   "amateurUntil": ("datetime", False),
+                  # FIX-ARG-BODIES-PTS: the leagues the body ran (words)
+                  "ran": ("strs", False),
                   # SCOT-PLAY-1: the amateur rule holds only in a career whose start season plays the body's country
                   "amateurStartOnly": ("bool", False)},
     "club": {"id": ("str", True), "name": ("str", True), "fullName": ("str", False),

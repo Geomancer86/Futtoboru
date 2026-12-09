@@ -518,6 +518,8 @@ public class GameData {
                 "enum:confidence", "notes", "str",
                 // ARG-PLAY-3 (D71 Q4): strict amateurism: no wages, fees or retain and transfer before this day
                 "amateurUntil", "datetime",
+                // FIX-ARG-BODIES-PTS: the leagues the body ran (words, the data holds no competition for some)
+                "ran", "strs",
                 // SCOT-PLAY-1: the amateur rule holds only in a career whose start season plays the body's country
                 "amateurStartOnly", "bool");
         // H-05: origin, nicknames, rivals, nameHistory (the prose is in text/<lang>/history.json)

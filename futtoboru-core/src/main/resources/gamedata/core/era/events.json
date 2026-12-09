@@ -4193,6 +4193,99 @@
     "notes": "ER66-05 placeholder (D30, unverified): Italy reopens in 1980-81 with one foreigner a club (market-italy-1980 QUOTA 1)."
   },
   {
+    "id": "league-england-points-3",
+    "kind": "rule",
+    "authority": "football-league",
+    "announced": "1981-07-01",
+    "effective": "1981-07-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.pointsWin",
+        "op": "set",
+        "value": 3
+      }
+    ],
+    "message": {
+      "key": "era.league-england-points-3",
+      "newsOnly": true
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Three_points_for_a_win"
+    ],
+    "notes": "FIX-ARG-BODIES-PTS (D31, D80): three points for a win from 1981-82 in England (sourced season; the day is the placeholder start of the summer). A league whose country has pointsWin 3 takes the modern defaults 3-1-0 with goal difference (TableRules.modern). Replaces the one league-1981-modern-points row that gave every country 1981."
+  },
+  {
+    "id": "league-scotland-points-3",
+    "kind": "rule",
+    "authority": "football-league",
+    "announced": "1994-07-01",
+    "effective": "1994-07-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.pointsWin",
+        "op": "set",
+        "value": 3
+      }
+    ],
+    "message": {
+      "key": "era.league-scotland-points-3",
+      "newsOnly": true
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Three_points_for_a_win"
+    ],
+    "notes": "FIX-ARG-BODIES-PTS: three points for a win from 1994-95 in Scotland (RES-GOVBODY-PTS: the list and the 1994-95 Premier Division page agree; the day is a placeholder before the season)."
+  },
+  {
+    "id": "league-argentina-points-3",
+    "kind": "rule",
+    "authority": "football-league",
+    "announced": "1994-07-01",
+    "effective": "1994-07-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.pointsWin",
+        "op": "set",
+        "value": 3
+      }
+    ],
+    "message": {
+      "key": "era.league-argentina-points-3",
+      "newsOnly": true
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Three_points_for_a_win"
+    ],
+    "notes": "FIX-ARG-BODIES-PTS: three points for a win from the 1994 Apertura in Argentina (RES-GOVBODY-PTS: the 1995-96 Primera Division page says 'The 1994 Apertura was the first season in which the league implemented a system awarding 3 points per match won'; the en list 'Three points for a win' prints 1995 and the 1994-95 page prints no rule: both kept, the league page used). The day is a placeholder (1 July before the season); before it the 2-1-0 historical rule holds."
+  },
+  {
     "id": "league-1981-modern-points",
     "kind": "rule",
     "authority": "football-league",
@@ -4201,18 +4294,15 @@
     "dateCertainty": "day",
     "scope": {
       "countries": [
-        "england",
-        "scotland",
         "wales",
-        "ireland",
-        "argentina"
+        "ireland"
       ]
     },
     "effects": [
       {
-        "param": "league.modernPoints",
+        "param": "league.pointsWin",
         "op": "set",
-        "value": true
+        "value": 3
       }
     ],
     "message": {
@@ -4225,7 +4315,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Three_points_for_a_win"
     ],
-    "notes": "DC-04a: from 1981 (England's three points for a win, 1981-82) a league takes the modern defaults 3-1-0 with goal difference; placeholder (D30) for the other four countries, as before."
+    "notes": "DC-04a / FIX-ARG-BODIES-PTS: Wales and Ireland keep the 1981 day as a placeholder (D30) until their dates are sourced; England, Scotland and Argentina have their own rows (league-england-points-3, league-scotland-points-3, league-argentina-points-3)."
   },
   {
     "id": "ifab-1993-technical-area",
