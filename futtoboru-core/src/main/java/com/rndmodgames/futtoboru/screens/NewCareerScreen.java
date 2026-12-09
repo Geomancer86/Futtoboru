@@ -481,7 +481,7 @@ public class NewCareerScreen implements Screen {
             card.add(head).growX().row();
             for (SeasonOption option : group.options()) {
                 final SeasonOption row = option;
-                Button line = card(option.season(), () -> {
+                Button line = card(option.season(), true, () -> {
                     if (row.season() != choices.season()) {
                         pickSeasonLoading(row.season(), this::refresh); // a new season: its countries again (FIX-LOADING)
                     } else {
@@ -2005,7 +2005,15 @@ public class NewCareerScreen implements Screen {
 
     /** a selectable card: {@code onPick} on a click (the checks follow the choices afterwards) */
     private Button card(Object item, Runnable onPick) {
-        Button card = new Button(skin.cardStyle);
+        return card(item, false, onPick);
+    }
+
+    /**
+     * A card whose lines wrap: {@code shrinkable} makes its minimum width the cells' own minimums, not its preferred
+     * width (libGDX's Button reports the preferred width as its minimum, which pinned a season row wider than its card).
+     */
+    private Button card(Object item, boolean shrinkable, Runnable onPick) {
+        Button card = shrinkable ? new ShrinkableButton(skin.cardStyle) : new Button(skin.cardStyle);
         card.setProgrammaticChangeEvents(false);
         card.addListener(new ChangeListener() {
             @Override
@@ -2019,6 +2027,27 @@ public class NewCareerScreen implements Screen {
         cards.add(card);
         cardItems.add(item);
         return card;
+    }
+
+    /** a button whose minimum width is what its cells ask for at the least (their minWidth values), not its preferred width */
+    private static final class ShrinkableButton extends Button {
+        ShrinkableButton(Button.ButtonStyle style) {
+            super(style);
+        }
+
+        @Override
+        public float getMinWidth() {
+            float w = 0f;
+            for (com.badlogic.gdx.scenes.scene2d.ui.Cell<?> cell : getCells()) {
+                Actor a = cell.getActor();
+                if (a == null) {
+                    continue;
+                }
+                float min = cell.getMinWidthValue().get(a);
+                w = Math.max(w, min + cell.getPadLeftValue().get(a) + cell.getPadRightValue().get(a));
+            }
+            return w + getPadLeft() + getPadRight();
+        }
     }
 
     /** every card checked as the choices say (a click toggled the one clicked) */
