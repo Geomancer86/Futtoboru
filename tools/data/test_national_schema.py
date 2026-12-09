@@ -62,14 +62,6 @@ def pack(tmp_path):
     write(dst, "posts", POSTS)
     comps = json.loads((dst / "core" / "internationals" / "competitions.json").read_text(encoding="utf-8"))
     write(dst, "competitions", comps + [COMPETITION])
-    # core papers may name regions a season pack defines (ARGD-06: the Argentine provincial papers read
-    # season-1965 pools); this core-only copy keeps just the regions core itself defines
-    core_regions = {r["id"] for r in json.loads((dst / "core" / "recruitment" / "pools.json").read_text(encoding="utf-8"))}
-    papers_path = dst / "core" / "press" / "papers.json"
-    papers = json.loads(papers_path.read_text(encoding="utf-8"))
-    for paper in papers:
-        paper["regions"] = [r for r in paper.get("regions", []) if r in core_regions]
-    papers_path.write_text(json.dumps(papers, ensure_ascii=False), encoding="utf-8")
     return dst
 
 

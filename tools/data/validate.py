@@ -767,7 +767,7 @@ SPECS = {
     # NP-04: a regional paper: the pool regions it covers (none = the fallback), its voice (tone, house phrases, the
     # clubs it favours and needles, how much gossip it prints) and its look (palette, rule, masthead, columns)
     "press_paper": {"id": ("str", True), "name": ("str", True), "tagline": ("str", True),
-                    "regions": ("refs:pool-region", True), "tone": ("enum:paper_tone", True),
+                    "regions": ("refs?:pool-region", True), "tone": ("enum:paper_tone", True),  # ARGD-06: a season pack may define them (soft)
                     "palette": ("enum:paper_palette", True), "rule": ("enum:paper_rule", True),
                     "mastheadScale": ("enum:paper_masthead_scale", True), "mastheadAlign": ("enum:paper_align", True),
                     "columns": ("int", True), "headings": ("enum:paper_headings", True),
