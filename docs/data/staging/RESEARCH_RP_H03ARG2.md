@@ -9,3 +9,8 @@ Attendance is not capacity: every capacity stays null.
 - Boca, San Lorenzo: nothing found (not venues in the pages read).
 - Velez: no formal name before Jose Amalfitani (7 Dec 1968) printed; only the descriptive caption "Estadio de Liniers". One read.
 - Not done: Argentina national-team matches at the Monumental 1960-66, club history pages, press archives; Intercontinental 1962 has no Argentine match.
+
+## Fold (RP-H03ARG2, 2026-12-08)
+- `incoming/RP-H03ARG2/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/grounds_1965_RP-H03ARG2.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
