@@ -59,6 +59,24 @@ public final class NationalCups {
     }
 
     /**
+     * ARG67-19: the dated note of a cup edition abandoned after a stage, or null. The competition's data
+     * {@code abandoned} rows ({@code season} start year, {@code after} the stage reached: {@code final-first-leg}) say
+     * which edition was never finished (the 1970 Copa Argentina: the final's return leg was never played).
+     */
+    public static String abandonedAfter(Competition cup, int startYear, String stage) {
+        com.rndmodgames.futtoboru.system.data.GameData data = DatabaseLoader.getInstance().getGameData();
+        com.rndmodgames.futtoboru.system.data.DataRecord rec = cup != null && cup.getDataId() != null && data != null
+                ? data.get(com.rndmodgames.futtoboru.system.data.GameData.COMPETITION, cup.getDataId()) : null;
+        com.badlogic.gdx.utils.JsonValue rows = rec != null ? rec.raw("abandoned") : null;
+        for (com.badlogic.gdx.utils.JsonValue r = rows != null ? rows.child : null; r != null; r = r.next) {
+            if (r.getInt("season", Integer.MIN_VALUE) == startYear && stage.equals(r.getString("after", null))) {
+                return r.getString("note", "abandoned");
+            }
+        }
+        return null;
+    }
+
+    /**
      * C2-18a: true when the cup engine may open an edition of the cup for the season starting in {@code startYear}.
      * A competition with {@code pyramidStage} (the 1893-98 test matches: the pyramid's moves play them) never; one
      * with {@code openFrom} only from that season (the League Cup, the Charity Shield: listed in every English career,

@@ -20,6 +20,7 @@
   "files": [
     "aliases.json",
     "clubs.json",
+    "competitions.json",
     "grounds.json",
     "people.json",
     "qualification.json",

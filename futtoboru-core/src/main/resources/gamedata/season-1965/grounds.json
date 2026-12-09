@@ -22,6 +22,33 @@
     "notes": "Generated ground for all-boys 1965 (ARG65-03, D30): capacity 61000 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
   },
   {
+    "id": "all-boys-santa-rosa-ground",
+    "name": "All Boys (Santa Rosa) ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
+    ],
+    "notes": "START-89: generated ground for all-boys-santa-rosa 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "altos-hornos-zapla-ground",
+    "name": "Altos Hornos Zapla ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
+    ],
+    "notes": "START-89: generated ground for altos-hornos-zapla 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "americo-tesorieri-catamarca-ground",
+    "name": "Americo Tesorieri (Catamarca) ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
+    ],
+    "notes": "START-89: generated ground for americo-tesorieri-catamarca 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
     "id": "argentino-de-quilmes-ground",
     "name": "Argentino de Quilmes ground",
     "capacity": 6000,
@@ -29,6 +56,15 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated ground for argentino-de-quilmes 1965 (ARG65-03, D30): capacity 6000 by strength band 4, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "argentinos-del-norte-tucuman-ground",
+    "name": "Argentinos del Norte ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+    ],
+    "notes": "START-89: generated ground for argentinos-del-norte-tucuman 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   },
   {
     "id": "argentinos-juniors-ground",
@@ -70,6 +106,15 @@
     "notes": "Generated ground for arsenal-de-sarandi 1965 (ARG65-03, D30): capacity 35500 by strength band 2, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
   },
   {
+    "id": "atenas-santo-tome-ground",
+    "name": "Atenas (Santo Tome) ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+    ],
+    "notes": "START-89: generated ground for atenas-santo-tome 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
     "id": "atlas-buenos-aires-1965-ground",
     "name": "Atlas ground",
     "capacity": 5500,
@@ -77,6 +122,15 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated ground for atlas-buenos-aires-1965 1965 (ARG65-03, D30): capacity 5500 by strength band 4, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "atletico-palmira-mendoza-ground",
+    "name": "Atletico Palmira ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+    ],
+    "notes": "START-89: generated ground for atletico-palmira-mendoza 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   },
   {
     "id": "banfield-athletic-club-ground",
@@ -154,6 +208,15 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated ground for central-cordoba-rosario 1965 (ARG65-03, D30): capacity 14000 by strength band 3, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "central-norte-argentino-chaco-ground",
+    "name": "Central Norte Argentino ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+    ],
+    "notes": "START-89: generated ground for central-norte-argentino-chaco 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   },
   {
     "id": "centro-espanol-villa-sarmiento-1965-ground",
@@ -257,6 +320,15 @@
     "notes": "START-89: generated ground for club-atletico-central-cordoba-santiago-del-estero 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   },
   {
+    "id": "club-atletico-central-norte-salta-ground",
+    "name": "Central Norte ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Central_Norte_(Salta)"
+    ],
+    "notes": "START-89: generated ground for club-atletico-central-norte-salta 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
     "id": "club-atletico-colegiales-argentina-ground",
     "name": "Colegiales ground",
     "capacity": 30500,
@@ -354,6 +426,15 @@
     "notes": "Generated ground for club-atletico-los-andes 1965 (ARG65-03, D30): capacity 59500 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
   },
   {
+    "id": "club-atletico-mitre-santiago-del-estero-ground",
+    "name": "Mitre ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Mitre_(Santiago_del_Estero)"
+    ],
+    "notes": "START-89: generated ground for club-atletico-mitre-santiago-del-estero 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
     "id": "club-atletico-san-martin-mendoza-ground",
     "name": "San Martin (Mendoza) ground",
     "capacity": 3000,
@@ -429,6 +510,15 @@
     "notes": "Generated ground for club-atletico-tigre 1965 (ARG65-03, D30): capacity 13500 by strength band 3, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
   },
   {
+    "id": "club-atletico-tucuman-ground",
+    "name": "Atlético Tucumán ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Tucum%C3%A1n"
+    ],
+    "notes": "START-89: generated ground for club-atletico-tucuman 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
     "id": "club-atletico-union-santa-fe-ground",
     "name": "Unión de Santa Fe ground",
     "capacity": 29000,
@@ -498,6 +588,15 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated ground for club-tristan-suarez 1965 (ARG65-03, D30): capacity 6000 by strength band 4, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "colon-juniors-san-juan-ground",
+    "name": "Colon Juniors ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+    ],
+    "notes": "START-89: generated ground for colon-juniors-san-juan 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   },
   {
     "id": "colon-santa-fe-ground",
@@ -742,6 +841,15 @@
     "notes": "Generated ground for gimnasia-y-esgrima-la-plata 1965 (ARG65-03, D30): capacity 35000 by strength band 2, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
   },
   {
+    "id": "godoy-cruz-antonio-tomba-ground",
+    "name": "Godoy Cruz ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Deportivo_Godoy_Cruz_Antonio_Tomba"
+    ],
+    "notes": "START-89: generated ground for godoy-cruz-antonio-tomba 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
     "id": "guarani-antonio-franco-posadas-ground",
     "name": "Guarani Antonio Franco ground",
     "capacity": 3000,
@@ -767,6 +875,15 @@
       "https://es.wikipedia.org/wiki/Campeonato_Nacional_1972_(Argentina)"
     ],
     "notes": "START-89: generated ground for independiente-trelew 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "instituto-atletico-central-cordoba-ground",
+    "name": "Instituto ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Instituto_Atl%C3%A9tico_Central_C%C3%B3rdoba"
+    ],
+    "notes": "START-89: generated ground for instituto-atletico-central-cordoba 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   },
   {
     "id": "ituzaingo-1965-ground",
@@ -803,6 +920,15 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated ground for juventud-de-bernal-1965 1965 (ARG65-03, D30): capacity 6000 by strength band 4, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "juventud-unida-san-luis-ground",
+    "name": "Juventud Unida (San Luis) ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+    ],
+    "notes": "START-89: generated ground for juventud-unida-san-luis 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   },
   {
     "id": "juventud-unida-san-miguel-1965-ground",
@@ -856,6 +982,24 @@
       "confidence": "placeholder"
     },
     "notes": "Generated ground for liniers-1965 1965 (ARG65-03, D30): capacity 13000 by strength band 3, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "lipton-corrientes-ground",
+    "name": "Lipton ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
+    ],
+    "notes": "START-89: generated ground for lipton-corrientes 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "los-andes-san-juan-ground",
+    "name": "Los Andes (San Juan) ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
+    ],
+    "notes": "START-89: generated ground for los-andes-san-juan 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   },
   {
     "id": "lujan-1965-ground",
@@ -972,6 +1116,15 @@
     "notes": "Generated ground for quilmes-cricket-club 1965 (ARG65-03, D30): capacity 51500 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
   },
   {
+    "id": "quilmes-mar-del-plata-ground",
+    "name": "Quilmes (Mar del Plata) ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+    ],
+    "notes": "START-89: generated ground for quilmes-mar-del-plata 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
     "id": "racing-club-avellaneda-ground",
     "name": "Racing Club ground",
     "capacity": 48000,
@@ -1012,6 +1165,15 @@
     "notes": "Generated ground for rosario-central 1965 (ARG65-03, D30): capacity 60500 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
   },
   {
+    "id": "rosario-puerto-belgrano-ground",
+    "name": "Rosario Puerto Belgrano ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+    ],
+    "notes": "START-89: generated ground for rosario-puerto-belgrano 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
     "id": "sacachispas-1965-ground",
     "name": "Sacachispas ground",
     "capacity": 15500,
@@ -1041,6 +1203,33 @@
       "https://es.wikipedia.org/wiki/Liga_Marplatense_de_F%C3%BAtbol"
     ],
     "notes": "START-89: generated ground for san-lorenzo-mar-del-plata-1965 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "sarmiento-santiago-del-estero-ground",
+    "name": "Sarmiento (Santiago del Estero) ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
+    ],
+    "notes": "START-89: generated ground for sarmiento-santiago-del-estero 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "sporting-punta-alta-ground",
+    "name": "Sporting (PA) ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
+    ],
+    "notes": "START-89: generated ground for sporting-punta-alta 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "sportivo-belgrano-san-francisco-ground",
+    "name": "Sportivo Belgrano (San Francisco) ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
+    ],
+    "notes": "START-89: generated ground for sportivo-belgrano-san-francisco 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   },
   {
     "id": "sportivo-dock-sud-ground",

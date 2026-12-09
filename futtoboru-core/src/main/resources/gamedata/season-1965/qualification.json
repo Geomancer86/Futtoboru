@@ -422,5 +422,128 @@
     ],
     "confidence": "medium",
     "notes": "ARG67-NAC-DATA (RP-ARG65REG2, two pages agree per club). Interior entrants 1972 Nacional + Anexo plazas fijas + Torneo Regional 1972 agree on the set: plazas fijas Belgrano, San Lorenzo (Mar del Plata), San Martin (Tucuman), San Martin (Mendoza); Regional Desamparados (San Juan, group 1 winner), Bartolome Mitre (Posadas), Independiente (Trelew), Gimnasia y Esgrima (Mendoza, listed as the Repechaje participant). RSSSF arg72 lists the same eight. Confidence medium for the route detail: the Regional 1972 page was read to char 100000 of 205160, so the group 2/3 results and the repechaje match were not read (the route of Bartolome Mitre, Independiente and Gimnasia Mendoza rests on the infobox and participants table). Plaza-fija club is not the Liga champion in Mendoza 1972 (San Martin vs Independiente Rivadavia). Routes (mechanical, one per club): club-atletico-belgrano: route: plaza fija; san-lorenzo-mar-del-plata-1965: route: plaza fija; club-atletico-san-martin-tucuman: route: plaza fija; club-atletico-san-martin-mendoza: route: plaza fija; club-sportivo-desamparados: route: Regional group winner; bartolome-mitre-posadas: route: Regional group winner; independiente-trelew: route: Regional group winner; gimnasia-y-esgrima-de-mendoza: route: repechaje. Metropolitano places remain single-source (RSSSF arg72, derived from table labels): placeholder until a second source. The 1972 format (zones, knock-out) is not modelled."
+  },
+  {
+    "to": "copa-argentina",
+    "from": "1969",
+    "until": "1969",
+    "count": 32,
+    "closed": true,
+    "edges": [
+      {
+        "source": "INVITATION",
+        "clubs": [
+          "club-almagro",
+          "all-boys-santa-rosa",
+          "altos-hornos-zapla",
+          "americo-tesorieri-catamarca",
+          "club-atletico-tucuman",
+          "club-atletico-central-norte-salta",
+          "godoy-cruz-antonio-tomba",
+          "guarani-antonio-franco-posadas",
+          "lipton-corrientes",
+          "los-andes-san-juan",
+          "sarmiento-santiago-del-estero",
+          "sportivo-belgrano-san-francisco",
+          "sporting-punta-alta"
+        ],
+        "fallback": "NONE",
+        "notes": "the club or clubs of the lower divisions and the invited interior clubs, as the year's page prints them"
+      },
+      {
+        "source": "LEAGUE_PLACE",
+        "competition": "argentine-primera-division",
+        "places": [
+          1
+        ],
+        "fill": true,
+        "fallback": "NONE",
+        "notes": "every Primera club of the year, best placed first, until the 32 are filled; the Libertadores clubs are out (excludeIfIn)"
+      },
+      {
+        "source": "LEAGUE_PLACE",
+        "competition": "argentine-primera-b",
+        "places": [
+          1
+        ],
+        "fill": true,
+        "fallback": "NONE",
+        "notes": "placeholder (D30): a game whose Primera is smaller than the real year's (22 clubs in 1969) fills the 32 with the best of the Primera B; nobody in a world with enough Primera clubs"
+      }
+    ],
+    "constraints": [
+      "notAlreadyIn"
+    ],
+    "excludeIfIn": [
+      "copa-libertadores"
+    ],
+    "fallback": "NONE",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
+    ],
+    "confidence": "medium",
+    "notes": "ARG67-19: Copa Argentina 1969, 32 clubs: the Primera clubs except the three in the Copa Libertadores (Estudiantes, Velez Sarsfield, River Plate), Almagro (Primera B 1968 champion) and twelve invited interior clubs. The Primera's clubs are the game's own (the 19 of the real year are not copied, D17); the Libertadores three are the clubs in the game's Libertadores edition of the year. 'Sporting (PA)' is printed with the Buenos Aires province flag only: the club is a generated stand-in (D65)."
+  },
+  {
+    "to": "copa-argentina",
+    "from": "1970",
+    "until": "1970",
+    "count": 32,
+    "closed": true,
+    "edges": [
+      {
+        "source": "INVITATION",
+        "clubs": [
+          "ferro-carril-oeste",
+          "all-boys-santa-rosa",
+          "atenas-santo-tome",
+          "argentinos-del-norte-tucuman",
+          "bartolome-mitre-posadas",
+          "club-atletico-central-norte-salta",
+          "central-norte-argentino-chaco",
+          "colon-juniors-san-juan",
+          "instituto-atletico-central-cordoba",
+          "juventud-unida-san-luis",
+          "club-atletico-mitre-santiago-del-estero",
+          "atletico-palmira-mendoza",
+          "quilmes-mar-del-plata",
+          "rosario-puerto-belgrano"
+        ],
+        "fallback": "NONE",
+        "notes": "the club or clubs of the lower divisions and the invited interior clubs, as the year's page prints them"
+      },
+      {
+        "source": "LEAGUE_PLACE",
+        "competition": "argentine-primera-division",
+        "places": [
+          1
+        ],
+        "fill": true,
+        "fallback": "NONE",
+        "notes": "every Primera club of the year, best placed first, until the 32 are filled; the Libertadores clubs are out (excludeIfIn)"
+      },
+      {
+        "source": "LEAGUE_PLACE",
+        "competition": "argentine-primera-b",
+        "places": [
+          1
+        ],
+        "fill": true,
+        "fallback": "NONE",
+        "notes": "placeholder (D30): a game whose Primera is smaller than the real year's (22 clubs in 1969) fills the 32 with the best of the Primera B; nobody in a world with enough Primera clubs"
+      }
+    ],
+    "constraints": [
+      "notAlreadyIn"
+    ],
+    "excludeIfIn": [
+      "copa-libertadores"
+    ],
+    "fallback": "NONE",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+    ],
+    "confidence": "medium",
+    "notes": "ARG67-19: Copa Argentina 1970, 32 clubs: the Primera clubs except those in the Copa Libertadores (Estudiantes, Boca Juniors, River Plate), Ferro Carril Oeste (Primera B) and thirteen invited provincial clubs from the interior leagues."
   }
 ]

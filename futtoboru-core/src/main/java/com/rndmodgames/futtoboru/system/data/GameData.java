@@ -408,7 +408,11 @@ public class GameData {
                 // C2-11: dated cup structure (stages' draws, exemptRound, optIn), read by CupStructure
                 "structure", "list:cup_structure",
                 // C2-16: dated simulation depth (full, quick, digest), read by LeagueDepth
-                "depth", "list:depth_block");
+                "depth", "list:depth_block",
+                // ARG67-19: an edition never finished (the 1970 Copa Argentina): season, stage, dated note
+                "abandoned", "list:cup_abandoned");
+        spec("cup_abandoned", "season", "int!", "after", "str!", "note", "str!", "sources", "strs!",
+                "confidence", "enum:confidence");
         spec("depth_block", "from", "seasonkey!", "until", "seasonkey", "depth", "enum:league_depth!",
                 "sources", "strs", "confidence", "enum:data_confidence", "notes", "str");
         // MGR-01 (D73, MANAGER_CAREER §2-§5): the role ladder; same specs as tools/data/validate.py, rules in Ladder.check

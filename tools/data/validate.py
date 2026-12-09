@@ -439,7 +439,12 @@ SPECS = {
                     # C2-11: dated cup structure (stages' draws, exemptRound, optIn), read by CupStructure
                     "structure": ("list:cup_structure", False),
                     # C2-16: dated simulation depth (full, quick, digest), read by LeagueDepth
-                    "depth": ("list:depth_block", False)},
+                    "depth": ("list:depth_block", False),
+                    # ARG67-19: an edition that was never finished (the 1970 Copa Argentina): season start year, the stage
+                    # after which it stopped, a dated note
+                    "abandoned": ("list:cup_abandoned", False)},
+    "cup_abandoned": {"season": ("int", True), "after": ("str", True), "note": ("str", True),
+                      "sources": ("strs", True), "confidence": ("enum:confidence", False)},
     "authority": {"id": ("str", True), "name": ("str", True), "shortName": ("str", False),
                   "country": ("ref:country", True), "parent": ("str", False), "level": ("int", False),
                   "founded": ("datetime", True), "sources": ("strs", True),
