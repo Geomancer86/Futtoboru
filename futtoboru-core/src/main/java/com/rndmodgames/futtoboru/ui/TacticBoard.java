@@ -31,7 +31,7 @@ public class TacticBoard extends WidgetGroup {
 
     /** Actor names for the headless tests. */
     public static final String NAME = "tactic-board", DISC = "tactic-disc-", PLACE = "tactic-place-",
-            MAN = "tactic-man-", ROLE = "tactic-role-", FIT = "tactic-fit-", MARK = "tactic-mark-";
+            FOE = "tactic-foe-", MAN = "tactic-man-", ROLE = "tactic-role-", FIT = "tactic-fit-", MARK = "tactic-mark-";
 
     /** One place of the shape: where it stands and what to write on its disc (all text is read from the model). */
     public record Slot(int index, double depth, double lateral, String place, String man, String role, Long manId,
@@ -107,6 +107,30 @@ public class TacticBoard extends WidgetGroup {
             boolean marks) {
     }
 
+    /**
+     * TB-09: one man of the next opponent's expected eleven: where he stands in HIS frame (depth 0 = his own goal),
+     * the name as the player knows him, his stars as the club's scouts see them (unseen: no stars, never a number) and
+     * whether the scout report names him a danger man.
+     */
+    public record Foe(int slot, double depth, double lateral, String name, PerceptionStars.Rating stars,
+            boolean danger) {
+    }
+
+    /** TB-09: the opposition overlay: the men, or (when {@code why} is set) the muted line saying why there is none */
+    public record Opposition(List<Foe> men, String why) {
+        public Opposition {
+            men = men == null ? List.of() : List.copyOf(men);
+        }
+
+        public static Opposition none(String why) {
+            return new Opposition(List.of(), why);
+        }
+
+        public boolean available() {
+            return why == null && !men.isEmpty();
+        }
+    }
+
     /** TB-07: what the board shows: the shape's own spots, or the spots of a phase of play. */
     public enum View { SHAPE, ATTACK, DEFEND }
 
@@ -149,6 +173,9 @@ public class TacticBoard extends WidgetGroup {
     private final List<VisTable> markRows = new ArrayList<>();
     private Man focus;
     private View view = View.SHAPE;
+    private final List<VisTable> foes = new ArrayList<>();
+    private final List<VisLabel> foeLabels = new ArrayList<>();
+    private Opposition opposition;
 
     public TacticBoard(Model model) {
         this.model = model;
@@ -214,12 +241,63 @@ public class TacticBoard extends WidgetGroup {
         l.setEllipsis(true);
         l.setAlignment(Align.center);
         l.setColor(UiTheme.color(color));
-        labels.add(l);
+        if (!name.startsWith(FOE)) {
+            labels.add(l);
+        }
         return l;
     }
 
     public Model model() {
         return model;
+    }
+
+    /**
+     * TB-09: draws the next opponent's eleven as faint discs mirrored on the far half (their goal at the top, their
+     * front line at the middle of the board); null or an unavailable overlay removes them. Read only: they take no touch.
+     */
+    public void setOpposition(Opposition o) {
+        for (VisTable f : foes) {
+            f.remove();
+        }
+        foes.clear();
+        foeLabels.clear();
+        opposition = o != null && o.available() ? o : null;
+        if (opposition != null) {
+            for (Foe m : opposition.men()) {
+                VisTable d = new VisTable();
+                d.setName(FOE + m.slot());
+                d.setTouchable(com.badlogic.gdx.scenes.scene2d.Touchable.disabled);
+                d.setBackground(CompetitionUi.card(UiTheme.color(m.danger() ? "state.warning" : "text.muted")));
+                d.pad(UiTheme.space("xxs"));
+                d.getColor().a = 0.5f;
+                VisLabel name = label(FOE + "name-" + m.slot(),
+                        (m.danger() ? LanguageModLoader.getValue("tb_opp_danger_g") + " " : "") + m.name(),
+                        m.danger() ? "state.warning" : "text.secondary");
+                foeLabels.add(name);
+                d.add(name).row();
+                Actor stars = m.stars().seen()
+                        ? com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.stars(m.stars())
+                        : label(FOE + "stars-" + m.slot(), LanguageModLoader.getValue("tb_opp_unseen"), "text.muted");
+                d.add(stars).row();
+                foes.add(d);
+                addActor(d);
+            }
+        }
+        invalidateHierarchy();
+    }
+
+    public Opposition opposition() {
+        return opposition;
+    }
+
+    /** TB-09: the ghost disc of the opponent's man in {@code slot} (null when the overlay is off) */
+    public Actor foe(int slot) {
+        for (VisTable f : foes) {
+            if (f.getName().equals(FOE + slot)) {
+                return f;
+            }
+        }
+        return null;
     }
 
     /** TB-02: the disc of place {@code index} (the drag source and target of the editing panel) */
@@ -351,6 +429,27 @@ public class TacticBoard extends WidgetGroup {
             float x = Math.max(0, Math.min(w - dw, centreX(s) - dw / 2f));
             float y = Math.max(0, Math.min(h - d.getHeight(), centreY(s) - d.getHeight() / 2f));
             d.setPosition(x, y);
+        }
+        layoutFoes(w, h, pad);
+    }
+
+    /** TB-09: the ghosts stand mirrored in the upper half: their goal line at the top, their front at mid-board */
+    private void layoutFoes(float w, float h, float pad) {
+        if (opposition == null) {
+            return;
+        }
+        float dw = Math.max(1f, w / 6f);
+        for (int i = 0; i < foes.size(); i++) {
+            Foe m = opposition.men().get(i);
+            VisTable d = foes.get(i);
+            d.getCell(foeLabels.get(i)).width(dw - 2 * pad);
+            d.invalidate();
+            d.setSize(dw, d.getPrefHeight());
+            d.validate();
+            float cx = xAt(-m.lateral());
+            float cy = yAt(0.5 + 0.5 * (1 - m.depth()));
+            d.setPosition(Math.max(0, Math.min(w - dw, cx - dw / 2f)),
+                    Math.max(0, Math.min(h - d.getHeight(), cy - d.getHeight() / 2f)));
         }
     }
 

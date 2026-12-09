@@ -212,7 +212,7 @@ public class TacticSheetScreenTable extends VisTable {
     private TacticBoardEdit boardEdit() {
         if (boardEdit == null || !boardEdit.isFor(club, save)) {
             boardEdit = new TacticBoardEdit(club, this::sheet, this::editing, save,
-                    TeamSheets.isManaged(club, save));
+                    TeamSheets.isManaged(club, save)).withRandom(game == null ? null : game.random());
         }
         return boardEdit;
     }
