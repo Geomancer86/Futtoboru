@@ -430,29 +430,53 @@ public final class Seat {
         if (body == null) {
             return sent;
         }
-        {
-            int season = Committee.season(today);
-            for (int i = 0; i < questions.size(); i++) {
-                Question q = questions.get(i);
-                if (today.getMonthValue() == q.month() && today.getDayOfMonth() == q.day()
-                        && !game.getDelegateBook().containsKey(questionKey + "question " + season + " " + q.id())) {
-                    Club club = subject(game, data, season, i);
-                    if (club == null) {
-                        continue;
-                    }
-                    game.getDelegateBook().put(questionKey + "question " + season + " " + q.id(), "sent");
-                    String p = prefix + "_q_" + q.id();
-                    Message m = letter(msgQuestion(), LanguageModLoader.getValue(p + "_title"),
-                            LanguageModLoader.format(p + "_text", club.getName()) + "\n\n"
-                                    + LanguageModLoader.getValue(prefix
-                                            + (Delegate.ceremonial(game) ? "_q_ask_historical" : "_q_ask")),
-                            q.id() + "|" + season + "|" + club.getId(), today);
-                    ReplyMarks.mark(m, today.plusDays(Committee.REPLY_DAYS));
-                    deliver(messages, m, sent);
+        for (int i = 0; i < questions.size(); i++) {
+            Question q = questions.get(i);
+            if (today.getMonthValue() == q.month() && today.getDayOfMonth() == q.day()) {
+                Message m = questionLetter(game, today, messages, data, i);
+                if (m != null) {
+                    sent.add(m);
                 }
             }
         }
         return sent;
+    }
+
+    /** ASM-10: true once question {@code questionId} of {@code season} went out to the seat */
+    public boolean asked(SaveGame game, int season, String questionId) {
+        return game != null && game.getDelegateBook().containsKey(questionKey + "question " + season + " " + questionId);
+    }
+
+    /**
+     * ASM-10: the letter of question {@code index} today (the president's agenda may put it on any meeting day), once a
+     * season while he sits; null when it went out already or no club is its subject.
+     */
+    public Message questionLetter(SaveGame game, LocalDate today, MessageManager messages, LivingHistoryData data,
+            int index) {
+        if (game == null || today == null || !seated(game) || index < 0 || index >= questions.size()) {
+            return null;
+        }
+        int season = Committee.season(today);
+        Question q = questions.get(index);
+        if (asked(game, season, q.id())) {
+            return null;
+        }
+        Club club = subject(game, data, season, index);
+        if (club == null) {
+            return null;
+        }
+        game.getDelegateBook().put(questionKey + "question " + season + " " + q.id(), "sent");
+        String p = prefix + "_q_" + q.id();
+        Message m = letter(msgQuestion(), LanguageModLoader.getValue(p + "_title"),
+                LanguageModLoader.format(p + "_text", club.getName()) + "\n\n"
+                        + LanguageModLoader.getValue(prefix
+                                + (Delegate.ceremonial(game) ? "_q_ask_historical" : "_q_ask")),
+                q.id() + "|" + season + "|" + club.getId(), today);
+        ReplyMarks.mark(m, today.plusDays(Committee.REPLY_DAYS));
+        if (messages != null) {
+            messages.deliverMessage(m);
+        }
+        return m;
     }
 
     private static void deliver(MessageManager messages, Message m, List<Message> sent) {

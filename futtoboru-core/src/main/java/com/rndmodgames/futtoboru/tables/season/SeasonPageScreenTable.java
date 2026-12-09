@@ -60,7 +60,7 @@ public class SeasonPageScreenTable extends VisTable {
             this.add(new WrapLabel(text("season_page_none"))).pad(UiTheme.space("lg"));
             return;
         }
-        VisLabel title = new WrapLabel(LanguageModLoader.format("season_page_heading", Season.label(page.seasonYear)));
+        VisLabel title = new WrapLabel(LanguageModLoader.format("season_page_heading", Season.shown(page.seasonYear)));
         title.setFontScale(UiTheme.fontScale("heading"));
         title.setColor(UiTheme.color("text.heading"));
         this.add(title).left().pad(UiTheme.space("sm")).row();

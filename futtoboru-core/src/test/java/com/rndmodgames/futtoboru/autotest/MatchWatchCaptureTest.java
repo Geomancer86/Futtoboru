@@ -454,6 +454,14 @@ class MatchWatchCaptureTest extends BaseTest {
             String header) throws Exception {
         frames(view, 1500); // 50 s of play: the ring (the last 20 s) no longer reaches back to the first tick
         assertTrue(!view.replayIncident(-1), "a negative tick starts nothing");
+        // the feed plays clips (Extended): a click, like the R key, only replays from live play, never while the world
+        // runs ahead or a lead-in waits on its minute card; where frame 1500 lands depends on the seeded match's events
+        com.rndmodgames.futtoboru.match.watch.ClipPlayback playback =
+                (com.rndmodgames.futtoboru.match.watch.ClipPlayback) field(view, "playback");
+        for (int i = 0; i < 3000 && (playback.phase() != com.rndmodgames.futtoboru.match.watch.ClipPlayback.Phase.LIVE
+                || view.replaying()); i++) {
+            frames(view, 1);
+        }
         if (view.replaying()) {
             view.toggleReplay();
         }
@@ -463,7 +471,8 @@ class MatchWatchCaptureTest extends BaseTest {
         assertTrue(ring.size() >= 2, "the ring holds frames");
         long inRing = ring.tickAt(ring.size() / 2);
         assertTrue(view.replayIncident(inRing), "an incident tick in the ring replays (ring " + ring.size() + " frames, from "
-                + ring.tickAt(0) + ", replaying " + view.replaying() + ", skipping " + view.skipping() + ")");
+                + ring.tickAt(0) + ", replaying " + view.replaying() + ", skipping " + view.skipping() + ", phase "
+                + playback.phase() + ", level " + playback.level() + ", world tick " + live.world().tickCount() + ")");
         assertTrue(view.replaying(), "the replay runs");
         frames(view, 5);
         written.addAll(capture(view, stageOf(view), live, "1c_replay", header));

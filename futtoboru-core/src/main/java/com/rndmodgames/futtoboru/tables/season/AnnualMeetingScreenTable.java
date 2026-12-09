@@ -71,7 +71,7 @@ public class AnnualMeetingScreenTable extends VisTable {
             return;
         }
 
-        VisLabel title = new WrapLabel(LanguageModLoader.format("agm_heading", Season.label(page.seasonYear)));
+        VisLabel title = new WrapLabel(LanguageModLoader.format("agm_heading", Season.shown(page.seasonYear)));
         title.setFontScale(UiTheme.fontScale("heading"));
         com.rndmodgames.futtoboru.ui.UiTooltips.term(title, "agm_heading"); // QOL-06
         this.add(title).left().row();

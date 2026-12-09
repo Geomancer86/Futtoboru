@@ -6557,7 +6557,10 @@ def check_engine_brains(data, where: str, rep: Report):
     # TAC65-05: markingModern, same form; TAC65-06: markingSweeper, same form plus the libero/stopper knobs
     sweeper_knobs = {"sweeperBehindM": (0, 30), "sweeperBallPull": (0, 1), "sweeperGoalSideM": (0, 20),
                      "stopperRadiusGain": (0.5, 4), "stopperWeight": (0, 1), "blockDropM": (0, 20),
-                     "stopperGoalSideM": (0, 10), "stopperLeadShare": (0, 2)}
+                     "stopperGoalSideM": (0, 10), "stopperLeadShare": (0, 2),
+                     # TAC66-23: the libero's claim behind the line and his carry into midfield
+                     "sweeperClaimS": (0, 2), "sweeperClaimLeadS": (0, 3), "sweeperCarryUtility": (0, 3),
+                     "sweeperCarryToM": (-30, 40)}
     for block in ("marking", "markingThirdBack", "markingModern", "markingSweeper"):
         marking = data.get(block)
         if marking is not None:
@@ -6569,6 +6572,21 @@ def check_engine_brains(data, where: str, rep: Report):
                 for k in marking:
                     if k in extra:
                         num(marking[k], *extra[k], w, k)
+                    elif k == "sweeperCarry" and block == "markingSweeper":
+                        rows = marking[k]
+                        last = None
+                        if not isinstance(rows, list):
+                            rep.error(w, "`sweeperCarry` must be a list of {from, freeM}")
+                            rows = []
+                        for j, row in enumerate(rows):
+                            if not isinstance(row, dict) or set(row) != {"from", "freeM"}:
+                                rep.error(f"{w}.sweeperCarry[{j}]", "a row is {from: season year, freeM}")
+                                continue
+                            if not isinstance(row["from"], int) or (last is not None and row["from"] <= last):
+                                rep.error(f"{w}.sweeperCarry[{j}]", "`from` must be a year, ascending")
+                            else:
+                                last = row["from"]
+                            num(row["freeM"], 0, 40, f"{w}.sweeperCarry[{j}]", "freeM")
                     elif k not in ("lateralShare", "duties", "confidence", "sources", "notes"):
                         rep.error(w, f"unknown field `{k}`")
                 if "lateralShare" in marking:

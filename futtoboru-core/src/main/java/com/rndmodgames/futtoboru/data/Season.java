@@ -146,6 +146,17 @@ public class Season implements Serializable {
         return startYear + "-" + String.format(java.util.Locale.ROOT, "%02d", (startYear + 1) % 100);
     }
 
+    /**
+     * The label of a season as the career's country writes it (ARGREV-05): "1965" when the career's calendar (data,
+     * {@code inverted}) is a calendar-year season, else {@link #label(int)}. For text shown to the player.
+     */
+    public static String shown(int startYear) {
+        String country = com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.careerCalendarYearCountry();
+        return country == null ? label(startYear)
+                : com.rndmodgames.futtoboru.engine.temporal.CalendarRules.forSeasonOrFirst(startYear, country)
+                        .label(startYear);
+    }
+
     public String getDataId() {
         return dataId;
     }

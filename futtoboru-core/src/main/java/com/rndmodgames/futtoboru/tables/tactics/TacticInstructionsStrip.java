@@ -19,6 +19,7 @@ import com.rndmodgames.futtoboru.tables.competitions.CompetitionUi;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.futtoboru.ui.UiTooltips;
 import com.rndmodgames.futtoboru.ui.WrapLabel;
+import com.rndmodgames.futtoboru.ui.WrapRow;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /**
@@ -54,10 +55,9 @@ public class TacticInstructionsStrip extends VisTable {
                 VisLabel label = new WrapLabel(TacticWords.text(s.labelKey(), modern));
                 label.setWrap(false);
                 label.setColor(UiTheme.color("text.secondary"));
-                VisTable row = new VisTable(true);
-                row.add(label).left().padRight(gap);
+                WrapRow row = new WrapRow(gap, UiTheme.space("xxs")); // REV65-12: wraps at the width it is given
+                row.addActor(label);
                 StringBuilder why = new StringBuilder();
-                float width = 0;
                 for (Step step : s.steps()) {
                     if (!TacticWords.shown(step, modern, country, anachronism, step == current)) {
                         continue;
@@ -90,16 +90,9 @@ public class TacticInstructionsStrip extends VisTable {
                             }
                         }
                     });
-                    float w = b.getPrefWidth();
-                    if (width > 0 && width + gap + w > maxRow) {
-                        group.add(row).left().row();
-                        row = new VisTable(true);
-                        width = 0;
-                    }
-                    row.add(b).left();
-                    width += (width > 0 ? gap : 0) + w;
+                    row.addActor(b);
                 }
-                group.add(row).left().row();
+                group.add(row).left().maxWidth(maxRow).row();
                 if (why.length() > 0) {
                     VisLabel line = new WrapLabel(why.toString());
                     line.setName(WHY + s.id());

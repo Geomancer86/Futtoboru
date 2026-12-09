@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| TAC66-23 (ECS libero/sweeper), FIX-ARGREV-07 (1967 split-year leagues), ASM-09 (executive seat), REV65-12 (1965 sweep: watch, New Career, full-XI tactics), REV65-14+15 (fixtures why, watch overlay) | WS (gaffer session, PM since 10 Dec) | `ws/TAC66-23`, `ws/FIX-ARGREV-07`, `ws/ASM-09`, `ws/REV65-12`, `ws/REV65-14` | 2026-12-10 |
+| FIX-RED-LAYOUT (Finances/FitPaneCheck/Preview1965/ScreenSweep red), FIX-UXWALKER (262 findings), FIX-WATCH-CAPTURE (replay test), FIX-ARGREV-01 (Argentine names, trades, player staff), TAC66-24 (ECS man-marking) | WS (gaffer session, PM since 10 Dec) | `ws/FIX-RED-LAYOUT`, `ws/FIX-UXWALKER`, `ws/FIX-WATCH-CAPTURE`, `ws/FIX-ARGREV-01`, `ws/TAC66-24` | 2026-12-10 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | TS-02a/b (B3 next v2; 5.4b): a - August First XI v Reserves trial match, up to 4 trialists, AI too (Opus); b - 1889+ gate (~£19, placeholder) + paper line per trialist | BOOK3PRO | `b3/TS-02a` | 2026-12-07 |
 
@@ -107,23 +107,27 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | RB3-ARG75SQR | redo of RB3-ARG75SQ (Primera 1975 squads; name-matched, treat as held) under the WS identity rule, method of RB3-ARG76SQ | merged (research 1fbffa7f2) | 32 clubs, 1,047 new sourced men, 25 same-club merges; 2 fold-order club errors |
 | RB3-ARG77SQR | redo of RB3-ARG77SQ (Primera 1977 squads; name-matched, treat as held) under the WS identity rule, method of RB3-ARG76SQ | merged (research 7bffc04eb) | 35 clubs, 1,071 new sourced men, 19 same-club merges; 1 fold-order club error (cipolletti); ids re-keyed in research 1223dd174 |
 | RB3-ARG79SQ | Primera squads 1979 (Metropolitano + Nacional clubs) from the AFA Cronicas line-ups under the WS identity rule, method of RB3-ARG76SQ | merged (research 543ba46fa) | 32 clubs, 830 new sourced men, 14 same-club prefix merges; validator run not finished (WS fold validates) |
-| RB3-ARG80SQ | Primera squads 1980 (Metropolitano + Nacional clubs) from the AFA Cronicas line-ups under the WS identity rule, method of RB3-ARG79SQ | running | `b3/R-RB3-ARG80SQ` |
+| RB3-ARG80SQ | Primera squads 1980 (Metropolitano + Nacional clubs) from the AFA Cronicas line-ups under the WS identity rule, method of RB3-ARG79SQ | merged (research 9857aa98c) | 30 clubs, 820 new sourced men, 7 same-club merges; validator 0; Atl. Concepcion uses the probable 77CL fold |
 | RB3-ARG81SQ | Primera squads 1981 (Metropolitano + Nacional clubs) from the AFA Cronicas line-ups under the WS identity rule, method of RB3-ARG79SQ | merged (research 337838b7f) | 29 clubs, 817 new sourced men, 14 same-club merges; validator no errors |
 | RB3-ARG82SQ | Primera squads 1982 (Metropolitano + Nacional clubs) from the AFA Cronicas line-ups under the WS identity rule, method of RB3-ARG79SQ | merged (research 79c101cb8) | 32 clubs, 887 new sourced men, 8 same-club merges; 6 fold-order club errors (81CL) |
-| RB3-ARG83SQ | Primera squads 1983 (Metropolitano + Nacional clubs) from the AFA Cronicas line-ups under the WS identity rule, ids <name>-<club>-1983 | running | `b3/R-RB3-ARG83SQ` |
-| RB3-ARG84SQ | Primera squads 1984 (Metropolitano + Nacional clubs) from the AFA Cronicas line-ups under the WS identity rule, ids <name>-<club>-1984 | running | `b3/R-RB3-ARG84SQ` |
-| RB3-ARG85SQ | Primera squads 1985 Nacional + 1985-86 (first European-calendar season) from the AFA Cronicas line-ups under the WS identity rule, ids <name>-<club>-<year> | running | `b3/R-RB3-ARG85SQ` |
+| RB3-ARG83SQ | Primera squads 1983 (Metropolitano + Nacional clubs) from the AFA Cronicas line-ups under the WS identity rule, ids <name>-<club>-1983 | merged (research 48866f556) | 32 clubs, 857 new sourced men, 7 same-club merges; validator 0 |
+| RB3-ARG84SQ | Primera squads 1984 (Metropolitano + Nacional clubs) from the AFA Cronicas line-ups under the WS identity rule, ids <name>-<club>-1984 | merged (research fdb59789c) | 32 clubs, 794 new sourced men, 2 same-club merges; validator 5 = 5 squads on raw 81R -ar-unresolved club ids (fold-order, 81CL maps them) |
+| RB3-ARG85SQ | Primera squads 1985 Nacional + 1985-86 (first European-calendar season) from the AFA Cronicas line-ups under the WS identity rule, ids <name>-<club>-<year> | merged (research 15f50b42e) | Nacional 1985 32 clubs + 1985-86 25 clubs (incl. Liguilla), 1,476 new sourced men, 44 accent merges; validator no errors; Circulo Deportivo id is Mar del Plata vs printed Cdte. Nicanor Otamendi: promotion-gate check |
+| RB3-ARG86SQ | Primera squads 1986-87 from the AFA Cronicas line-ups under the WS identity rule, ids <name>-<club>-1986-87 | merged (research 3e6818226) | 23 clubs (20 + 3 Liguilla), 599 new sourced men, 1 merge; validator 1 = deportivo-armenio-ar-unresolved (fold-order) |
+| RB3-ARG87SQ | Primera squads 1987-88 from the AFA Cronicas line-ups under the WS identity rule, ids <name>-<club>-1987-88 | running | `b3/R-RB3-ARG87SQ` |
+| RB3-ARG88SQ | Primera squads 1988-89 from the AFA Cronicas line-ups under the WS identity rule, ids <name>-<club>-1988-89 | running | `b3/R-RB3-ARG88SQ` |
+| RB3-ARG89SQ | Primera squads 1989-90 from the AFA Cronicas line-ups under the WS identity rule, ids <name>-<club>-1989-90 | null (no source) | historical-lineups.com has no 1989-90 volume (404 on every name/folder tried; 1988-89.pdf ends at the 1989 Liguilla); needs another printed line-up source |
+| RB3-ARG90SQ | Primera squads 1990-91 from the AFA Cronicas line-ups under the WS identity rule, ids <name>-<club>-1990-91 | null (no source) | historical-lineups.com lists Argentina only to 1988-89 (1990-91 and all season pages after 404): Primera squads from 1989-90 need another printed source |
+| RB3-ARG67BIRTH | births for the RB3-ARG67SQR 1967-68 men: only from non-Wikidata pages (es/en Wikipedia player articles, club histories) that print a FULL date AND tie the man to that club and season; output proposed/births file keyed by person id with quote + source | running | `b3/R-RB3-ARG67BIRTH` |
+| RB3-ARG-REG67 | regional leagues 1967-72 (D85): per league (Cordoba, Tucuman, Mendoza, Santa Fe, Salta, Parana, Bahia Blanca, Mar del Plata, San Juan... as printed) the member clubs per season and the champion, aligned to the regional bodies ARG67-07 put in gamedata; RSSSF + es Wikipedia, no Wikidata | running | `b3/R-RB3-ARG-REG67` |
 
 ## WS bug queue: Argentine career review (ARG-REV, 2026-12-10; D31 bugs first; cards in futtoboru-private/review-arg)
 | Card | What | Size |
 |---|---|---|
-| ARGREV-06/07/08 | 1967 split-year leagues: Metropolitano 0 clubs, "Unnamed League", founding letters for existing leagues, no Nacional route line for interior clubs | M (claimed: FIX-ARGREV-07) |
-| ARGREV-09 | Liga Cordobesa table 2 points after a defeat; AI friendlies pick far provinces | S |
-| ARGREV-05 | calendar-year seasons labelled "1965-66" (Season.label) | M |
-| ARGREV-01 | generated committee/staff/referees with English names and trades in Argentina | M |
+| ARGREV-01 | generated committee/staff/referees with English names and trades in Argentina | M (claimed: FIX-ARGREV-01, with 12) |
 | ARGREV-12 | player club starts with 6 empty staff posts while AI clubs have trainers | M |
 | ARGREV-02/03/04 | English rules timeline, "1893 amateur" body text, History opens on England 1925-26 | M |
-| ARGREV-10/11/19/20 | 300+ trainer-change letters, duplicate papers + "August trials" in January, inbox count, advert cost | S |
+| ARGREV-11 | duplicate papers + "August trials" in January (10/19/20 merged) | S |
 | ARGREV-13/14/15/16/17 | wage limits contradict, £/gold line on Finances, Club Info blanks, "Boys worth watching" header, English address forms | S |
 
 ## Ready to take (2026-12-05 evening, WS PM; either machine, claim above first; D69: no freeze)

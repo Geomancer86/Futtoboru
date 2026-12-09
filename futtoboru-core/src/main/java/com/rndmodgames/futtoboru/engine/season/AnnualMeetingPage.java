@@ -170,7 +170,7 @@ public final class AnnualMeetingPage {
         }
         if (ticketBand != null) { // DEPTH-TICKETS: the band, the perks' price, the summer sale
             return com.rndmodgames.localization.LanguageModLoader.format("agm_tickets_sale_line",
-                    com.rndmodgames.futtoboru.data.Season.label(seasonYear + 1),
+                    com.rndmodgames.futtoboru.data.Season.shown(seasonYear + 1),
                     com.rndmodgames.futtoboru.engine.finances.Money.format(
                             com.rndmodgames.futtoboru.data.ClubEconomy.pounds(ticketPrice)),
                     com.rndmodgames.futtoboru.engine.finances.SeasonTickets.bandWord(ticketBand),
@@ -184,7 +184,7 @@ public final class AnnualMeetingPage {
                             : "ticket_perk_charity_off"));
         }
         return com.rndmodgames.localization.LanguageModLoader.format("agm_tickets_line",
-                com.rndmodgames.futtoboru.data.Season.label(seasonYear + 1),
+                com.rndmodgames.futtoboru.data.Season.shown(seasonYear + 1),
                 com.rndmodgames.futtoboru.engine.finances.Money.format(
                         com.rndmodgames.futtoboru.data.ClubEconomy.pounds(ticketPence)),
                 com.rndmodgames.localization.LanguageModLoader.getValue(ticketWhy != null ? ticketWhy

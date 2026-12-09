@@ -63,7 +63,10 @@ public final class ResultStrip {
         String gap = null;
         String stake = null;
         League league = Leagues.of(save, me);
-        List<LeagueTableData.Row> rows = league == null ? List.of() : LeagueTableData.rows(league, me);
+        // FIX-ARGREV-07b: in a division in sections the table is the club's own zone
+        com.rndmodgames.futtoboru.engine.season.LeagueSections.Zone zone = com.rndmodgames.futtoboru.engine.season.LeagueSections.zoneOf(league, me, save.getGameDate());
+        List<LeagueTableData.Row> rows = league == null ? List.of()
+                : LeagueTableData.rows(zone != null ? zone.view() : league, me);
         int mine = -1;
         for (int i = 0; i < rows.size(); i++) {
             if (rows.get(i).own()) {
@@ -76,8 +79,10 @@ public final class ResultStrip {
             int whole = starsOf(row.position(), clubs);
             PerceptionStars.Rating stars = PerceptionStars.whole(whole);
             String word = LanguageModLoader.getValue(STANDING_KEYS[5 - whole]);
-            place = LanguageModLoader.format("result_strip_place", row.position(), clubs,
-                    PerceptionStars.withText(word, stars));
+            place = zone == null ? LanguageModLoader.format("result_strip_place", row.position(), clubs,
+                    PerceptionStars.withText(word, stars))
+                    : LanguageModLoader.format("result_strip_place_zone", row.position(), clubs,
+                            PerceptionStars.withText(word, stars), zone.name());
             gap = gapLine(rows, mine);
             stake = stakeLine(save, league, rows, mine);
         }

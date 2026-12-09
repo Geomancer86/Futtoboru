@@ -92,7 +92,7 @@ class CountrySaveTests {
         JsonValue climbed = SaveMigrations.migrate(new JsonReader().parse("{saveVersion:12,leagues:[{id:1}]}"), 12, 13);
         assertEquals(13, climbed.getInt("saveVersion"));
         assertEquals("england", climbed.get("leagues").get(0).getString("country"));
-        assertEquals(14, SaveCodec.SAVE_VERSION);
+        assertTrue(SaveCodec.SAVE_VERSION >= 14, "v14 or later (v15 NAT-08, v16 NAT-14a, v17 ASM-10)");
     }
 
     @Test

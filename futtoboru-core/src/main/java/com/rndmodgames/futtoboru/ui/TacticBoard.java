@@ -267,7 +267,7 @@ public class TacticBoard extends WidgetGroup {
     }
 
     private VisLabel label(String name, String text, String color) {
-        VisLabel l = new WrapLabel(text == null ? "" : text);
+        VisLabel l = new DiscLabel(text == null ? "" : text);
         l.setWrap(false);
         l.setName(name);
         l.setEllipsis(true);
@@ -445,7 +445,9 @@ public class TacticBoard extends WidgetGroup {
             VisTable d = discs.get(i);
             Slot s = model.slots().get(i);
             for (int k = 0; k < LABELS; k++) {
-                d.getCell(labels.get(i * LABELS + k)).width(dw - 2 * pad);
+                VisLabel lb = labels.get(i * LABELS + k);
+                d.getCell(lb).width(dw - 2 * pad);
+                ((DiscLabel) lb).fit(dw - 2 * pad);
             }
             int n = s.marks().size();
             if (n > 0) { // the marks share the disc's width; their glyphs ellipsise before they cross its edge
@@ -464,6 +466,53 @@ public class TacticBoard extends WidgetGroup {
             d.setPosition(x, y);
         }
         layoutFoes(w, h, pad);
+    }
+
+    /** FIX-UXWALKER: the font floor of a disc word on a narrow board (below it the word ellipsises) */
+    private static final float MIN_FONT = 0.3f; // at 2560 the font is twice its 1280 size on the same logical board, so 0.5 was too high
+
+    /**
+     * FIX-UXWALKER: a disc word that shrinks its font to the cell it was given (down to {@link #MIN_FONT}) instead of
+     * ending in "..."; it works from the unscaled width, so it holds when the font's own scale changes later.
+     */
+    private static final class DiscLabel extends WrapLabel {
+        private float cell = -1f;
+
+        DiscLabel(CharSequence text) {
+            super(text);
+        }
+
+        void fit(float width) {
+            if (width != cell) {
+                cell = width;
+                invalidate();
+            }
+        }
+
+        private float natural() {
+            float sx = getFontScaleX();
+            return sx == 0f ? 0f : super.getPrefWidth() / sx;
+        }
+
+        private float target() {
+            float nat = natural();
+            return cell > 0f && nat > cell ? Math.max(MIN_FONT, (cell - 1f) / nat) : 1f;
+        }
+
+        @Override
+        public float getPrefWidth() {
+            float t = target();
+            return natural() * t;
+        }
+
+        @Override
+        public void layout() {
+            float t = target();
+            if (Math.abs(t - getFontScaleX()) > 0.001f) {
+                setFontScale(t);
+            }
+            super.layout();
+        }
     }
 
     /** TB-09: the ghosts stand mirrored in the upper half: their goal line at the top, their front at mid-board */

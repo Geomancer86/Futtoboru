@@ -1,0 +1,88 @@
+package com.rndmodgames.futtoboru.engine.era;
+
+import java.io.Serializable;
+import java.util.Map;
+import java.util.TreeMap;
+
+/**
+ * ASM-10 (D89, AUTHORITY_POLITICS 11): the authority politics of a world that the presidency needs, kept on the save
+ * ({@code game.politics}, save v17). Null in an older save and in a career whose player never stood for a presidency:
+ * {@link #of} makes it on the first write. The keys name bodies and offices by their data ids, never by a literal
+ * (D80). The ASM-05..09 keys in {@code game.getBlocs()} stay where they are and load as before.
+ * <ul>
+ * <li>{@code candidacies}: {@code body/office/electionDay} = the platform's need, or {@link #DECLINED}</li>
+ * <li>{@code presidencies}: {@code body/office} = the day the player took the chair</li>
+ * <li>{@code agenda}: {@code body/office/season/slot} = the question the president put on that meeting</li>
+ * <li>{@code motions}: {@code body/office/season/question} = {@code putDay|member votes|AI president's cast|slot}</li>
+ * <li>{@code outcomes}: {@code body/office/season/question} = {@code option|yes|no|abstain|caster}</li>
+ * <li>{@code casts}: {@code body/office/season/question} = the player-president's casting vote</li>
+ * <li>{@code sent}: the letters sent once ({@code invite/...}, {@code agenda/...}, {@code casting/...})</li>
+ * </ul>
+ */
+public final class PoliticsState implements Serializable {
+
+    private static final long serialVersionUID = 1L;
+
+    /** the candidacy value of a declined invitation */
+    public static final String DECLINED = "-";
+
+    private TreeMap<String, String> candidacies = new TreeMap<>();
+    private TreeMap<String, String> presidencies = new TreeMap<>();
+    private TreeMap<String, String> agenda = new TreeMap<>();
+    private TreeMap<String, String> motions = new TreeMap<>();
+    private TreeMap<String, String> outcomes = new TreeMap<>();
+    private TreeMap<String, String> casts = new TreeMap<>();
+    private TreeMap<String, String> sent = new TreeMap<>();
+
+    /** For the save codec. */
+    public PoliticsState() {
+    }
+
+    /** @return the game's state, made on first use (never null for a non-null game) */
+    public static PoliticsState of(com.rndmodgames.futtoboru.system.SaveGame game) {
+        PoliticsState s = game.getPolitics();
+        if (s == null) {
+            s = new PoliticsState();
+            game.setPolitics(s);
+        }
+        return s;
+    }
+
+    /** @return the game's state, or an empty one that is not kept (reads never create it) */
+    public static PoliticsState read(com.rndmodgames.futtoboru.system.SaveGame game) {
+        PoliticsState s = game == null ? null : game.getPolitics();
+        return s == null ? new PoliticsState() : s;
+    }
+
+    private static TreeMap<String, String> safe(TreeMap<String, String> m) {
+        return m == null ? new TreeMap<>() : m;
+    }
+
+    public Map<String, String> candidacies() {
+        return candidacies = safe(candidacies);
+    }
+
+    public Map<String, String> presidencies() {
+        return presidencies = safe(presidencies);
+    }
+
+    public Map<String, String> agenda() {
+        return agenda = safe(agenda);
+    }
+
+    public Map<String, String> motions() {
+        return motions = safe(motions);
+    }
+
+    public Map<String, String> outcomes() {
+        return outcomes = safe(outcomes);
+    }
+
+    public Map<String, String> casts() {
+        return casts = safe(casts);
+    }
+
+    public Map<String, String> sent() {
+        return sent = safe(sent);
+    }
+}

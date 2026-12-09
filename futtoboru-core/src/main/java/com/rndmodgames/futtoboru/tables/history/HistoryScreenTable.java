@@ -378,7 +378,7 @@ public class HistoryScreenTable extends VisTable {
         heading(t("season_page_history"));
         VisTable lines = new VisTable(true);
         for (Integer year : years) {
-            VisTextButton open = new VisTextButton(LanguageModLoader.format("season_page_link", Season.label(year)));
+            VisTextButton open = new VisTextButton(LanguageModLoader.format("season_page_link", Season.shown(year)));
             open.addListener(new ClickListener() {
                 @Override
                 public void clicked(InputEvent event, float x, float y) {
