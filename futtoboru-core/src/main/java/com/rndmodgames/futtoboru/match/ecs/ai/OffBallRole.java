@@ -62,6 +62,9 @@ final class OffBallRole {
             c.go(i, br.planTx, br.planTy, c.athlete[i].stamina > 0.4 ? 0.9 * c.athlete[i].topSpeed : c.cruise(i));
             return;
         }
+        if (overlapRun(i, tc)) {
+            return; // TAC66-25: the overlapping full back and the holding man who covers him
+        }
         anchor(i, slot, true, pc.ballX, pc.ballY);
         int s = tc.attackSign;
         Position.Line line = c.lineOf(c.side[i], slot); // ERA-25: a third back stays home like the backs
@@ -108,6 +111,56 @@ final class OffBallRole {
         tx = c.clampX(tx);
         double far = AiGeometry.dist(b.x, b.y, tx, ty);
         c.go(i, tx, ty, far > 12 && c.athlete[i].stamina > 0.5 ? 0.85 * c.athlete[i].topSpeed : c.cruise(i));
+    }
+
+    /**
+     * TAC66-25: when his side's overlap is on ({@link AiContext#overlapRunner}) the full back runs past the man on the
+     * ball on the outside: {@code aheadM} x strength beyond him, no further than a metre short of the onside line as he
+     * reads it (never behind the carrier), {@code outsideM} nearer the touchline than him, at a sprint. The holding man
+     * ({@link AiContext#overlapCover}) drops into the space the full back left: his back line's mean depth less
+     * {@code coverDropM}, at the full back's own width. True when player i did either. No draws.
+     */
+    private boolean overlapRun(int i, TeamTacticsComponent tc) {
+        int t = c.side[i];
+        int runner = c.overlapRunner(t);
+        if (runner < 0 || runner != i && c.overlapCover(t) != i) {
+            return false;
+        }
+        com.rndmodgames.futtoboru.match.ecs.ai.brain.OverlapKnobs k = p.brains.overlap();
+        int s = tc.attackSign;
+        PerceptionComponent pc = c.perception[i];
+        BodyComponent b = c.body[i];
+        if (i == runner) {
+            int carrier = c.overlapCarrier(t);
+            double cx = s * pc.x(carrier);
+            double cy = s * pc.y(carrier);
+            double x = Math.max(cx, Math.min(cx + k.aheadM() * c.overlapStrength(), c.onside - 1));
+            x = Math.min(x, c.hl - 6);
+            double side = cy >= 0 ? 1 : -1;
+            double y = side * Math.min(c.hw - 2, Math.abs(cy) + k.outsideM());
+            c.go(i, c.clampX(s * x), c.clampY(s * y), c.athlete[i].stamina > 0.4 ? c.sprint(i) : c.cruise(i));
+            return true;
+        }
+        Shape.Slot rs = tc.slot(tc.slotOf[c.body[runner].slot]);
+        double sum = 0;
+        int n = 0;
+        for (int q = 0; q < c.cached; q++) {
+            if (q == runner || q == i || c.side[q] != t || !c.onField(q) || c.athlete[q].isKeeper()) {
+                continue;
+            }
+            int sq = tc.slotOf[c.body[q].slot];
+            if (sq != TeamTacticsComponent.NO_SLOT && c.lineOf(t, sq) == Position.Line.BACK) {
+                sum += s * pc.x(q);
+                n++;
+            }
+        }
+        double x = (n > 0 ? sum / n : s * b.x) - k.coverDropM();
+        double y = rs.lateral() * c.hw * 0.9;
+        double tx = c.clampX(s * x);
+        double ty = c.clampY(s * y);
+        double far = AiGeometry.dist(b.x, b.y, tx, ty);
+        c.go(i, tx, ty, far > 6 && c.athlete[i].stamina > 0.4 ? 0.85 * c.athlete[i].topSpeed : c.cruise(i));
+        return true;
     }
 
     /**
