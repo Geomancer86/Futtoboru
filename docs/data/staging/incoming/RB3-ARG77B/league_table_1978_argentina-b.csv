@@ -1,0 +1,19 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1978,1,ferro-carril-oeste,34,19,12,3,64,28,50,Promoted to First Division,SRC:https://www.rsssf.org/tablesa/arg2-78.html
+1978,2,club-almirante-brown,34,17,12,5,52,37,46,"printed P W D L GF GA Pts 34-17-12-5-52-37-46 differ from results re-sum 34-16-12-6-51-38-44: page note on Nueva Chicago 1-0 Almirante Brown (r11, 15 Apr): ""Later Almirante Brown won points""; table is after the award",SRC:https://www.rsssf.org/tablesa/arg2-78.html
+1978,3,club-atletico-los-andes,34,13,15,6,63,46,41,,SRC:https://www.rsssf.org/tablesa/arg2-78.html
+1978,4,club-atletico-tigre,34,13,12,9,55,45,38,,SRC:https://www.rsssf.org/tablesa/arg2-78.html
+1978,5,club-atletico-defensores-de-belgrano,34,11,12,11,41,47,34,,SRC:https://www.rsssf.org/tablesa/arg2-78.html
+1978,6,club-atletico-temperley,34,11,11,12,54,51,33,,SRC:https://www.rsssf.org/tablesa/arg2-78.html
+1978,7,club-atletico-sarmiento-junin,34,11,11,12,50,50,33,,SRC:https://www.rsssf.org/tablesa/arg2-78.html
+1978,8,deportivo-italiano-buenos-aires,34,10,13,11,47,47,33,"printed P W D L GF GA Pts 34-10-13-11-47-47-33 differ from results re-sum 34-9-13-12-47-52-31: page note on Nueva Chicago 5-2 Deportivo Italiano (r15, 13 May): ""Later Deportivo Italiano won points""; table is after the award",SRC:https://www.rsssf.org/tablesa/arg2-78.html
+1978,9,club-el-porvenir,34,12,8,14,46,55,32,printed P W D L GF GA Pts 34-12-8-14-46-55-32 differ from results re-sum 34-12-8-14-44-55-32: GF printed 46 vs 44 from results; not located (page prints no reason),SRC:https://www.rsssf.org/tablesa/arg2-78.html
+1978,10,nueva-chicago,34,9,14,11,45,49,32,"printed P W D L GF GA Pts 34-9-14-11-45-49-32 differ from results re-sum 34-11-14-9-51-48-36: page notes on Nueva Chicago 1-0 Almirante Brown (r11) and 5-2 Deportivo Italiano (r15): ""Later ... won points""; table is after the awards",SRC:https://www.rsssf.org/tablesa/arg2-78.html
+1978,11,club-almagro,34,8,16,10,42,50,32,"printed P W D L GF GA Pts 34-8-16-10-42-50-32 differ from results re-sum 34-8-17-9-43-50-33: page note on San Telmo 1-1 Almagro (r33, 21 Oct): ""Later San Telmo won points""; table is after the award",SRC:https://www.rsssf.org/tablesa/arg2-78.html
+1978,12,deportivo-armenio-ar-unresolved,34,9,14,11,40,49,32,,SRC:https://www.rsssf.org/tablesa/arg2-78.html
+1978,13,arsenal-de-sarandi,34,8,15,11,44,47,31,printed P W D L GF GA Pts 34-8-15-11-44-47-31 differ from results re-sum 34-8-15-11-44-45-31: GA printed 47 vs 45 from results; not located (page prints no reason),SRC:https://www.rsssf.org/tablesa/arg2-78.html
+1978,14,argentino-de-quilmes,34,9,12,13,44,55,30,,SRC:https://www.rsssf.org/tablesa/arg2-78.html
+1978,15,flandria-1965,34,9,12,13,39,48,30,,SRC:https://www.rsssf.org/tablesa/arg2-78.html
+1978,16,villa-dalmine,34,9,11,14,45,47,29,Relegation Playoff,SRC:https://www.rsssf.org/tablesa/arg2-78.html
+1978,17,club-atletico-lanus,34,10,9,15,39,47,29,Relegation Playoff,SRC:https://www.rsssf.org/tablesa/arg2-78.html
+1978,18,club-atletico-san-telmo,34,11,5,18,52,64,27,"Relegated; printed P W D L GF GA Pts 34-11-5-18-52-64-27 differ from results re-sum 34-10-6-18-52-65-26: page note on San Telmo 1-1 Almagro (r33, 21 Oct): ""Later San Telmo won points""; table is after the award",SRC:https://www.rsssf.org/tablesa/arg2-78.html
