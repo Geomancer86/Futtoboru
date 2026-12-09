@@ -45,7 +45,9 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | RB3-ARG67SQ2 | 1967-68 follow-up: the 3 clubs RB3-ARG67SQ left out (San Martin Mendoza 67, Huracan Corrientes 68, Huracan Ingeniero White 68, using RB3-ARG67F's club ids) + Primera B 1967-68 line-ups from the same AFA chronicle PDFs where printed | merged (research 61a385b67) | 3 clubs, 68 entries, 63 new men (Sa 1945 the only birth); no Primera B chronicles exist on the site; validator 5 errors = refs into 67SQ/67F (fold those first) |
 | RB3-ARG71SQ | Primera squads and men 1971-72 (Metro + Nacional clubs) from the AFA chronicle PDFs, same method as RB3-ARG69SQ | running | `b3/R-RB3-ARG71SQ` |
 | RB3-ARGBIRTH | births for the 1865-placeholder men of RB3-ARG66SQ/67SQ/69SQ, most-used first (es Wikipedia -> Wikidata, honouring 429s) | running | `b3/R-RB3-ARGBIRTH` |
-| RB3-ARG73R | Metropolitano and Nacional 1973-76: tables, results, finals, relegation, Regional qualifiers (RSSSF raw HTML, same shapes as RB3-ARG69R) | running | `b3/R-RB3-ARG73R` |
+| RB3-ARG73R | Metropolitano and Nacional 1973-76: tables, results, finals, relegation, Regional qualifiers (RSSSF raw HTML, same shapes as RB3-ARG69R) | merged (research 525385799) | 2,789 results, 28 tables (24 printed re-sum, 1973 computed), qualifiers; champions Huracan/Rosario C. 73, Newells/San Lorenzo 74, River 75 x2, Boca 76 x2; 84 -ar-unresolved Regional clubs; 1973 Tucuman derby printed twice |
+| RB3-ARG73B | Primera B 1973-76: tables, results, promotion/relegation (RSSSF arg2-73..76 raw HTML, same shapes as RB3-ARG66B) | running | `b3/R-RB3-ARG73B` |
+| RB3-ARG73CL | resolve the 84 -ar-unresolved Regional/Nacional guest clubs of RB3-ARG73R (es Wikipedia club pages, RSSSF argint73..76), same file shape as RB3-ARG67F's club_resolutions | todo | |
 
 ## Ready to take (2026-12-05 evening, WS PM; either machine, claim above first; D69: no freeze)
 **1965 era (D72/D73), in dependency order; WS pulls 4 at a time, B3 may claim any card whose deps are merged:**
