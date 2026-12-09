@@ -657,6 +657,10 @@ TRF-08: `signingOnMax` (pounds; absent = offers carry no signing-on term, 0 = no
 man's share of a transfer fee, paid by the buyer), read by `TransferTerms`.
 TRF-15: `defectorBarMonths` (only with `exitAllowed` `NONE`/`AGE`; absent = 18, placeholder): how long a man who
 leaves the body without its leave may not play, read by `StateFootball`.
+ARGD-07: `closedDuring` (competition ids: no signing, approach or loan while one of their editions is in play, its
+own first to last day; `TransferWindow`), `libreBy` (MM-DD: an engagement not registered by then leaves the man free)
+and `libreCompensation` (times the offered annual pay a rival pays for a man held by his registered offer;
+`engine/contracts/Libre`), `loanMaxMonths`/`loansPerSeason` (`Loans`), `playerSharePaidBy` (`BUYER`/`SELLER`).
 
 H-10a (Q-9): dated moves are `transfer_anchor` rows (TRF-16), in `core/transfers/anchors.json` or a season pack's own
 `transfers/anchors.json` (`person`, `from`, `to`, `date`, optional `fee`+`currency`+`feeText` in the seller's money, `sources`);

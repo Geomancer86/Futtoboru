@@ -166,6 +166,9 @@ public final class OpenBid {
             return reply(game, buyer, seller, man, now, name, new Answer(Outcome.WILL_NOT_SELL, null, null, ask.why()));
         }
         String gate = TransferGates.refusal(man, seller, buyer, day);
+        if (gate == null && TransferWindow.closed(game, buyer, seller, day)) {
+            gate = LanguageModLoader.getValue(Signings.WHY_WINDOW); // ARGD-07: no signing while the window is closed
+        }
         if (gate != null) {
             return reply(game, buyer, seller, man, now, name, new Answer(Outcome.BARRED, null, null, gate));
         }
