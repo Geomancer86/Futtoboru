@@ -414,6 +414,9 @@ public final class Succession {
         if (handover && SuccessionOffer.FATE_COMMITTEE.equals(fate)) {
             man.setLegacyTrust(man.getLegacyTrust() + COMMITTEE_SEAT_TRUST);
         }
+        if (SuccessionOffer.FATE_COMMITTEE.equals(fate)) {
+            SuccessionCare.backing(game, old, man, club, kind, year); // SUCC-11: the old man backs (or harms) his successor
+        }
         game.setOwner(man);
         game.setSuccession(null);
         letter(game, messages, "succession_done_title", LanguageModLoader.format("succession_done_text",
@@ -598,6 +601,24 @@ public final class Succession {
         return true;
     }
 
+    /** the monthly chance of his death at this age (zero below {@link #MAY_RETIRE_AT}) */
+    static double deathChance(int age) {
+        return age < MAY_RETIRE_AT ? 0 : DEATH_PER_YEAR * (age - (MAY_RETIRE_AT - 1));
+    }
+
+    /**
+     * SUCC-11: the player's man's seeded death draw of the month of {@code day}: a named fork of the root, which
+     * depends on nothing drawn before, so reading it ahead (the doctor's letter) leaves the date where it was.
+     */
+    static boolean deathDraw(RandomSource root, Person owner, LocalDateTime day) {
+        int age = age(owner, day);
+        if (age < MAY_RETIRE_AT) {
+            return false;
+        }
+        RandomSource rng = root.fork("succession-death:" + owner.getId() + ":" + day.getYear() + "-" + day.getMonthValue());
+        return rng.nextDouble() < deathChance(age);
+    }
+
     private static void player(SaveGame game, Person owner, LocalDateTime today, RandomSource root,
             MessageManager messages) {
         SuccessionOffer pending = game.getSuccession();
@@ -618,12 +639,12 @@ public final class Succession {
         } else {
             owner.setJoblessSince(null);
         }
+        SuccessionCare.doctor(game, owner, today, root, messages); // SUCC-11: the doctor writes a season ahead
         int age = age(owner, today);
         if (age < MAY_RETIRE_AT) {
             return;
         }
-        RandomSource rng = root.fork("succession-death:" + owner.getId() + ":" + today.getYear() + "-" + today.getMonthValue());
-        if (rng.nextDouble() < DEATH_PER_YEAR * (age - (MAY_RETIRE_AT - 1))) {
+        if (deathDraw(root, owner, today)) {
             offer(game, SuccessionOffer.DIED, true, messages);
         } else if (age >= FORCED_AT) {
             offer(game, SuccessionOffer.RETIRED, true, messages);
@@ -640,7 +661,7 @@ public final class Succession {
 
     // ------------------------------------------------------------------------------------------------ letters
 
-    static String fullName(Person p) {
+    public static String fullName(Person p) {
         return ((p.getName() != null ? p.getName() : "") + " " + (p.getLastname() != null ? p.getLastname() : "")).trim();
     }
 
@@ -650,12 +671,17 @@ public final class Succession {
      */
     private static void letter(SaveGame game, MessageManager messages, String titleKey, String text,
             MessagePriority priority) {
+        letter(game, messages, titleKey, text, priority, MSG_TYPE);
+    }
+
+    static void letter(SaveGame game, MessageManager messages, String titleKey, String text,
+            MessagePriority priority, String type) {
         Message message = new Message();
         message.setId(game.nextLetterId());
         message.setMessageTime(game.getGameDate());
         message.setCategory(MessageCategory.JOB);
         message.setPriority(priority);
-        message.setMessageType(MSG_TYPE);
+        message.setMessageType(type);
         Person owner = game.getOwner();
         String title = LanguageModLoader.getValue(titleKey);
         message.setTitle(owner != null ? title + " (" + fullName(owner) + ")" : title);

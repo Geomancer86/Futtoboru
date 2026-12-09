@@ -1040,6 +1040,12 @@ public class InboxScreenTable extends VisTable {
             replyBox.add(family).left().growX().pad(UiTheme.space("xs")).row();
         }
 
+        // SUCC-11: the doctor's letter (Hand over early)
+        VisTable doctor = DoctorLetterActions.of(currentGame, message, () -> displayMessageDetail(message));
+        if (doctor != null) {
+            replyBox.add(doctor).left().growX().pad(UiTheme.space("xs")).row();
+        }
+
         // ER66-08: the creditors' letter when the player's club faces the winding-up (Pay the price / Let it go)
         VisTable rescue = ClubRescueActions.of(currentGame, ((Futtoboru) game).getGameEngine().era(), message,
                 ((Futtoboru) game).getClubStaffManager(), () -> displayMessageDetail(message));
