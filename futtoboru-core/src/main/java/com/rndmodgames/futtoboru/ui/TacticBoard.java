@@ -176,15 +176,19 @@ public class TacticBoard extends WidgetGroup {
     private final List<VisTable> foes = new ArrayList<>();
     private final List<VisLabel> foeLabels = new ArrayList<>();
     private Opposition opposition;
+    private TacticBoardSkins.Skin skin;
 
     public TacticBoard(Model model) {
         this.model = model;
+        TacticBoardSkins looks = TacticBoardSkins.shipped();
+        this.skin = looks.choose(TacticBoardSkins.savedPick(),
+                com.rndmodgames.futtoboru.engine.positions.PlaceWords.today());
         setName(NAME);
         setTransform(false);
         for (Slot s : model.slots()) {
             VisTable disc = new VisTable();
             disc.setName(DISC + s.index());
-            disc.setBackground(CompetitionUi.card(UiTheme.color("pitch.line")));
+            disc.setBackground(discLook(skin.discRim().color()));
             disc.pad(UiTheme.space("xxs"));
             disc.add(label(PLACE + s.index(), s.place(), "text.muted")).row();
             disc.add(label(MAN + s.index(), s.man(), "text.primary")).row();
@@ -211,6 +215,7 @@ public class TacticBoard extends WidgetGroup {
             discs.add(disc);
             addActor(disc);
         }
+        setSkin(skin);
         focus(null);
     }
 
@@ -232,6 +237,33 @@ public class TacticBoard extends WidgetGroup {
             w.setColor(band >= 1 ? UiTheme.color("fit." + band) : UiTheme.color("text.primary"));
         }
         invalidateHierarchy();
+    }
+
+    /** TB-11: the look of the board now */
+    public TacticBoardSkins.Skin skin() {
+        return skin;
+    }
+
+    /** TB-11: shows the board in another skin (colours only; nothing moves) */
+    public void setSkin(TacticBoardSkins.Skin next) {
+        if (next == null) {
+            return;
+        }
+        skin = next;
+        mark(cursorSlot, heldSlot);
+        for (VisLabel l : labels) {
+            String n = l.getName();
+            TacticBoardSkins.Tone t = n.startsWith(PLACE) ? skin.labelPlace()
+                    : n.startsWith(MAN) ? skin.labelMan() : n.startsWith(ROLE) ? skin.labelRole() : null;
+            if (t != null) {
+                l.setColor(t.color());
+            }
+        }
+    }
+
+    private com.badlogic.gdx.scenes.scene2d.utils.Drawable discLook(Color rim) {
+        return skin.discFill() == null ? CompetitionUi.card(rim)
+                : CompetitionUi.card(skin.discFill().color(), rim, skin.discRounded());
     }
 
     private VisLabel label(String name, String text, String color) {
@@ -310,8 +342,9 @@ public class TacticBoard extends WidgetGroup {
         cursorSlot = cursor;
         heldSlot = held;
         for (int i = 0; i < discs.size(); i++) {
-            String key = i == held ? "state.warning" : i == cursor ? "text.heading" : "pitch.line";
-            discs.get(i).setBackground(CompetitionUi.card(UiTheme.color(key)));
+            Color rim = i == held ? UiTheme.color("state.warning")
+                    : i == cursor ? UiTheme.color("text.heading") : skin.discRim().color();
+            discs.get(i).setBackground(discLook(rim));
         }
     }
 
@@ -459,12 +492,22 @@ public class TacticBoard extends WidgetGroup {
         float saved = batch.getPackedColor();
         Drawable white = VisUI.getSkin().getDrawable("white");
         float a = getColor().a * parentAlpha;
-        Color grass = UiTheme.color("pitch.grass");
-        batch.setColor(grass.r * 0.55f, grass.g * 0.55f, grass.b * 0.55f, a);
+        Color grass = skin.ground().color();
+        float gs = skin.groundScale();
+        batch.setColor(grass.r * gs, grass.g * gs, grass.b * gs, a);
         white.draw(batch, getX(), getY(), getWidth(), getHeight());
-        Color line = UiTheme.color("pitch.line");
-        batch.setColor(line.r, line.g, line.b, a * 0.6f);
-        float t = Math.max(1f, getHeight() / 240f);
+        TacticBoardSkins.Stripes st = skin.stripes();
+        if (st != null) { // faint bands across the board, every other one
+            Color sc = st.color().color();
+            batch.setColor(sc.r, sc.g, sc.b, a * st.alpha());
+            float bandH = getHeight() / st.count();
+            for (int b = 0; b < st.count(); b += 2) {
+                white.draw(batch, getX(), getY() + b * bandH, getWidth(), bandH);
+            }
+        }
+        Color line = skin.line().color();
+        batch.setColor(line.r, line.g, line.b, a * skin.lineAlpha());
+        float t = Math.max(1f, getHeight() / 240f * skin.lineWidth());
         float top = getY() + getHeight() * (FRONT + 0.05f);
         white.draw(batch, getX() + 2, getY() + 2, getWidth() - 4, t); // own goal line
         white.draw(batch, getX() + 2, top, getWidth() - 4, t); // halfway line

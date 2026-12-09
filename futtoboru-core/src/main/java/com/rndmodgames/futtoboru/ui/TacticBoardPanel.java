@@ -122,6 +122,7 @@ public class TacticBoardPanel extends VisTable {
     private final Runnable onChange;
     private final DragAndDrop dnd = new DragAndDrop();
     private Content content;
+    public static final String SKINS = "tactic-skins", SKIN = "tactic-skin-", SKIN_LABEL = "tactic-skin-label";
     private TacticBoard board;
     private final List<VisTable> rows = new ArrayList<>();
     private VisScrollPane squadPane;
@@ -231,6 +232,7 @@ public class TacticBoardPanel extends VisTable {
 
         add(phaseRow()).left().colspan(3).growX().padTop(UiTheme.space("xxs")).row(); // TB-07
         board.setView(view);
+        add(skinRow()).left().colspan(3).growX().padTop(UiTheme.space("xxs")).row(); // TB-11
 
         VisTable foot = new VisTable(true);
         status = new WrapLabel(statusText);
@@ -264,6 +266,33 @@ public class TacticBoardPanel extends VisTable {
         }
         clampCursor();
         showMarks();
+    }
+
+    /** TB-11: the look of the board: one toggle per skin of the data; the pick is kept in the preferences */
+    private VisTable skinRow() {
+        VisTable r = new VisTable(true);
+        r.setName(SKINS);
+        r.add(wrap(LanguageModLoader.getValue("tb_skin_label"), "text.muted", SKIN_LABEL)).left()
+                .minWidth(WrapLabel.narrowest());
+        com.badlogic.gdx.scenes.scene2d.ui.ButtonGroup<VisTextButton> group =
+                new com.badlogic.gdx.scenes.scene2d.ui.ButtonGroup<>();
+        for (TacticBoardSkins.Skin sk : TacticBoardSkins.shipped().all()) {
+            VisTextButton b = new VisTextButton(LanguageModLoader.getValue(sk.nameKey()), UiTheme.style("button.toggle"));
+            b.setName(SKIN + sk.id());
+            group.add(b);
+            b.setChecked(sk.id().equals(board.skin().id()));
+            b.addListener(new ChangeListener() {
+                @Override
+                public void changed(ChangeEvent event, Actor actor) {
+                    if (b.isChecked()) {
+                        TacticBoardSkins.savePick(sk.id());
+                        board.setSkin(sk);
+                    }
+                }
+            });
+            r.add(b);
+        }
+        return r;
     }
 
     /** TB-07: Shape / With the ball / Without the ball; a shape without anchors says so instead */

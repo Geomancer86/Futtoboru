@@ -217,6 +217,7 @@ class UiThemeTest {
      */
     private static final java.util.Map<String, String> LITERAL_ALLOW_LIST = java.util.Map.of(
             "com/rndmodgames/futtoboru/ui/UiTheme.java", "the token accessor itself",
+            "com/rndmodgames/futtoboru/ui/TacticBoardSkins.java", "TB-11: board skin colours read from board_skins.json",
             // U-20a: the front-end shell's own token accessor and rasteriser (the same role as UiTheme for the
             // ui/themes/*.json tokens: hex to Color, colours and sizes painted into the code-drawn drawables)
             "com/rndmodgames/futtoboru/ui/shell/ShellTheme.java", "the shell theme token accessor",

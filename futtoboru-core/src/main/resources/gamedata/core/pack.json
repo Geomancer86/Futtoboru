@@ -217,6 +217,7 @@
     "transfers/anchors.json",
     "travel/tuning.json",
     "orders/tuning.json",
+    "ui/board_skins.json",
     "youth/intake.json"
   ]
 }
