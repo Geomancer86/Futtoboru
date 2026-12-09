@@ -18,3 +18,8 @@ Output: `proposed/grounds_period_capacity_RB3-ARG-CAP.json` (20 grounds keyed by
 1. Gate receipts give a crowd only with a ticket price per season: not sourced.
 2. Newspaper archives (El Grafico, La Nacion) for Superclasico/Nacional crowds by ground.
 3. Interior grounds (Talleres, Belgrano, San Martin de Tucuman) for the 1967 Nacional.
+
+## Fold (RB3-ARG-CAP, 2026-12-09)
+- `incoming/RB3-ARG-CAP/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/grounds_period_capacity_RB3-ARG-CAP.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
