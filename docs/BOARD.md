@@ -58,7 +58,8 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | RB3-ARG81R | Metropolitano and Nacional 1981-84: tables, results, finals, relegation (promedios), Regional qualifiers (RSSSF raw HTML, same shapes as RB3-ARG77R) | merged (research 8fd776f7d) | 3,315 results, 463 table rows (printed re-sum bar noted faults; 1981/1983 tables computed), 53 qualifiers, 1984 relegation averages; 183 -ar-unresolved (137 new); 49 Regional table rows contradict their results (kept) |
 | RB3-ARG81B | Primera B 1981-84: tables, results, promotion/relegation (RSSSF arg2-81..84 raw HTML, same shapes as RB3-ARG77B) | merged (research d3837cbba) | 1,848 league results (22 clubs x 42 rounds a year), 45 playoff rows, promedios 1983-84, 32 movements; 1984 re-sums exact, other years differ by awards/suspensions/unexplained printed faults (noted) |
 | RB3-ARG81CL | resolve the 137 new -ar-unresolved clubs of RB3-ARG81R (Nacional guests first); reuse RB3-ARG73CL/77CL ids | running | `b3/R-RB3-ARG81CL` |
-| RB3-ARG81CD | Primera C and D 1981-84: tables, results, promotion (es Wikipedia season articles + RSSSF; same shapes as RB3-ARG77CD) | running | `b3/R-RB3-ARG81CD` |
+| RB3-ARG81CD | Primera C and D 1981-84: tables, results, promotion (es Wikipedia season articles + RSSSF; same shapes as RB3-ARG77CD) | merged (research 99cad12c7) | es Wikipedia: 2,032 results (C 1,562 incl. Reducido; D 1981 433, D 1983-84 playoffs only, D 1982 none printed), 26 table files, C promedios 1983-84; 2 printed faults noted |
+| RB3-ARG85R | Primera 1985-86 to 1987-88 (first European-calendar seasons) + Nacional 1985: tables, results, Liguilla/pre-Libertadores, promedios, relegation (RSSSF raw HTML, same shapes as RB3-ARG81R) | running | `b3/R-RB3-ARG85R` |
 
 ## Ready to take (2026-12-05 evening, WS PM; either machine, claim above first; D69: no freeze)
 **1965 era (D72/D73), in dependency order; WS pulls 4 at a time, B3 may claim any card whose deps are merged:**
