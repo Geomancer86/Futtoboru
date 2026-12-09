@@ -89,6 +89,15 @@ class MatchEngineCalibrationContractTest extends BaseTest {
      */
     static final long[] ECS_SEEDS = { 1888, 1889, 1890, 1891 };
 
+    /**
+     * FIX-CAL-SIGHT: the season-grown case plays eight seasons (1056 matches). Each match there feeds the books of every
+     * later one, so any change to play reshuffles the rest of the season: over four seasons the home share moved by
+     * about 2.2 points (one SD) between engine variants that leave the plain, paired case unchanged (ENG-SIGHT-c's dusk
+     * adaptation: plain 59.1 -> 58.3, season seeds 1888-91 59.8 -> 64.6, seeds 1892-95 59.5 -> 60.8), so one draw of
+     * noise flipped the 5-point home band. Same bands, half the variance.
+     */
+    static final long[] ECS_SEASON_SEEDS = { 1888, 1889, 1890, 1891, 1892, 1893, 1894, 1895 };
+
     private static void assertInsideBands(MatchEngineCalibration.Pooled p) {
         System.out.println(p);
         assertInsideBands(p.pooled());
@@ -105,14 +114,15 @@ class MatchEngineCalibrationContractTest extends BaseTest {
     }
 
     /**
-     * TAC-08 / TAC-CAL (slow, about 8 min: a date's matches run together, the dates one after another): the ECS seasons
-     * with familiarity and cohesion grown match by match, each seed one season in date order: still inside the bands.
+     * TAC-08 / TAC-CAL (slow, about 23 min for eight seasons: a date's matches run together, the dates one after
+     * another): the ECS seasons with familiarity and cohesion grown match by match, each seed one season in date order
+     * ({@link #ECS_SEASON_SEEDS}): still inside the bands.
      */
     @Test
     @Tag("slow")
     void ecsAdapterWithFamiliarityAndCohesionLandsInsideTheBands() throws Exception {
         MatchEngineCalibration.Pooled p = MatchEngineCalibration.runSeedsSeason(new EcsMatchEngineAdapter(),
-                ECS_SEEDS, 1);
+                ECS_SEASON_SEEDS, 1);
         System.out.println("TAC-CAL ECS, readings grown over the season: " + p);
         assertInsideBands(p);
     }

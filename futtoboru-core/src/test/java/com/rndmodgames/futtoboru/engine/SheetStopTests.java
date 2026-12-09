@@ -106,4 +106,27 @@ class SheetStopTests extends BaseTest {
         game.setGameDate(game.getGameDate().minusDays(1));
         assertNull(stop());
     }
+
+    /** QOL-B3a: the "already stopped for this match" memory is saved with the career, so a load does not stop twice. */
+    @Test
+    void theStopMemorySurvivesASaveAndLoad() {
+        dayBefore();
+        assertEquals(AutoAdvanceStop.Kind.SHEET_UNPICKED, stop().kind());
+        assertNull(stop(), "once per match");
+        assertTrue(game.getSheetStoppedMatches().contains(match.getId()));
+
+        String text = com.rndmodgames.futtoboru.system.save.SaveCodec.encode(game, "Sheet stop",
+                java.time.LocalDateTime.of(2026, 12, 9, 12, 0));
+        com.rndmodgames.futtoboru.system.save.LoadResult back = com.rndmodgames.futtoboru.system.save.SaveCodec
+                .decode(text);
+        assertTrue(back.isLoaded(), back.toString());
+        assertTrue(back.getGame().getSheetStoppedMatches().contains(match.getId()), "saved with the career");
+        application.setCurrentGame(back.getGame());
+        assertNull(stop(), "no second stop after the load");
+    }
+
+    @Test
+    void anOldSaveWithoutTheFieldStartsEmpty() {
+        assertTrue(new SaveGame().getSheetStoppedMatches().isEmpty());
+    }
 }

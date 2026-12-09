@@ -690,7 +690,8 @@ SPECS = {
                         "confidence": ("enum:data_confidence", True), "sources": ("strs", True),
                         "notes": ("str", False)},
     # GP-16: the one-time help line of a letter kind (`letter` = the message type, `text` = a bundle key)
-    "letter_help": {"id": ("str", True), "letter": ("str", True), "text": ("str", True),
+    "letter_help": {"id": ("str", True), "letter": ("str", False), "kindPrefix": ("str", False),
+                    "kindSuffix": ("str", False), "text": ("str", True),
                     "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
     # DEL-01a: a delegation scorer's placeholder weights (discipline; supporters' petition)
     "delegation_weights": {"absence": ("num", False), "lateTrain": ("num", False), "drink": ("num", False),
@@ -2630,6 +2631,34 @@ def letter_kinds(root: Path) -> set[str]:
     return found
 
 
+def java_text(root: Path) -> str:
+    """The main Java sources joined (for the prefix-form checks of check_letter_help)."""
+    java = root.parent.parent / "java"
+    if not java.is_dir():
+        return ""
+    return "\n".join(f.read_text(encoding="utf-8", errors="replace") for f in java.rglob("*.java"))
+
+
+def check_letter_prefix(rec: dict, w: str, rep: Report, text: str):
+    """QOL-B3a: the prefix form of a letter-help row, for kinds built at runtime (PRESEASON_ + id, <seat>_INVITE).
+    `kindPrefix` (ends in `_`) must be a literal of the main Java ("PRESEASON_"), or its lower-case stem ("council",
+    a seat's bundle prefix that the engine upper-cases); `kindSuffix` (optional, starts with `_`) must be a literal too."""
+    prefix = rec.get("kindPrefix")
+    if not (isinstance(prefix, str) and re.fullmatch(r"[A-Z][A-Z0-9]*_", prefix)):
+        rep.error(w, "`kindPrefix` must be UPPER_CASE ending in `_`")
+        return
+    if text:
+        stem = prefix[:-1].lower()
+        if f'"{prefix}"' not in text and f'"{stem}"' not in text:
+            rep.error(w, f"`kindPrefix` `{prefix}` is not a prefix constant in the main Java")
+    suffix = rec.get("kindSuffix")
+    if suffix is not None:
+        if not (isinstance(suffix, str) and re.fullmatch(r"_[A-Z][A-Z0-9_]*", suffix)):
+            rep.error(w, "`kindSuffix` must be UPPER_CASE starting with `_`")
+        elif text and f'"{suffix}"' not in text:
+            rep.error(w, f"`kindSuffix` `{suffix}` is not a literal in the main Java")
+
+
 def check_letter_help(data, where: str, rep: Report, root: Path | None):
     """GP-16: one help line per letter kind: unique id and kind, `letter` a message-type constant of the main Java,
     `text` a key present in the en_uk bundles (fragments included) whose line says what the game does if the letter
@@ -2639,6 +2668,7 @@ def check_letter_help(data, where: str, rep: Report, root: Path | None):
     bundles = read_bundle_values(root) if root is not None else None
     english = bundles.get("BaseBundle_en_uk") if bundles else None
     kinds = letter_kinds(root) if root is not None else set()
+    jtext = java_text(root) if root is not None else ""
     seen_ids: set = set()
     seen_kinds: set = set()
     for i, rec in enumerate(data):
@@ -2649,10 +2679,15 @@ def check_letter_help(data, where: str, rep: Report, root: Path | None):
             rep.error(w, f"duplicate id `{rec.get('id')}`")
         seen_ids.add(rec.get("id"))
         kind = rec.get("letter")
+        if (kind is None) == (rec.get("kindPrefix") is None):
+            rep.error(w, "exactly one of `letter` (a kind) and `kindPrefix` (a runtime-built family) is needed")
+        elif kind is None:
+            check_letter_prefix(rec, w, rep, jtext)
+            kind = f"{rec.get('kindPrefix')}*{rec.get('kindSuffix') or ''}"
         if kind in seen_kinds:
             rep.error(w, f"letter kind `{kind}` has two help lines")
         seen_kinds.add(kind)
-        if kinds and isinstance(kind, str) and kind not in kinds:
+        if kinds and isinstance(rec.get("letter"), str) and kind not in kinds:
             rep.error(w, f"`letter` `{kind}` is not a message type in the main Java")
         key = rec.get("text")
         if english is not None and isinstance(key, str):
