@@ -1,0 +1,59 @@
+[
+  {
+    "club": "huracan-corrientes",
+    "players": [
+      "pedro-oscar-cabrera-1865",
+      "marcelo-ramon-meza-1865",
+      "francisco-fernandez-1865",
+      "francisco-sa-1945",
+      "carmelo-enrique-luque-1865",
+      "rafael-caballero-1865",
+      "juan-ramon-fernandez-1865",
+      "ausberto-gonzalez-1865",
+      "aparicio-acosta-1865",
+      "antonio-barreto-1865",
+      "omar-alcides-melis-1865",
+      "felix-c-ojeda-1865",
+      "sergio-romero-1865",
+      "argentino-de-jesus-segovia-1865",
+      "raul-oscar-martinez-1865",
+      "armando-antonio-riveira-1865",
+      "oscar-rubi-melis-1865",
+      "miguel-angel-franco-1865",
+      "carlos-humberto-esquenon-1865",
+      "antonio-aguirre-1865-2",
+      "ramon-victor-acosta-1865",
+      "bernabe-ferreyra-1865",
+      "marcial-acosta-1865",
+      "hugo-mansilla-1865"
+    ],
+    "notes": "RB3-ARG67SQ2: calendar-year season 1968. 14 line-ups of this club parsed from https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf (11 men each, plus bench goalkeeper/suplentes and men printed as substitutes). Starts as printed: Pedro Oscar CABRERA 7 (bench 5); Marcelo Ramón MEZA 7; Francisco FERNANDEZ 14; Francisco Pedro Manuel SA 12; Carmelo Enrique LUQUE 14; Rafael CABALLERO 7; Juan Ramón FERNANDEZ 3 (+1 sub); Ausberto GONZALEZ 14; Aparicio ACOSTA 5 (+2 sub); Antonio BARRETO 11; Omar Alcides MELIS 1 (+1 sub); Félix C. OJEDA 0 (bench 6); Sergio ROMERO 3; Argentino de Jesús SEGOVIA 8 (+2 sub); Raúl Oscar MARTINEZ 11; Armando Antonio RIVEIRA 2 (+2 sub); Oscar Rubí MELIS 9; Miguel Angel FRANCO 7 (+1 sub) (bench 2); Carlos Humberto ESQUENON 2 (+1 sub); Antonio AGUIRRE 4; Ramón Victor ACOSTA 1; Bernabé FERREYRA 3; Marcial ACOSTA 6; Hugo MANSILLA 3 (+1 sub). Spellings merged by the club's own roster page of the same PDF (jugador list with PJ). Francisco Pedro Manuel Sa = staged id francisco-sa-1945 (birth 1945-10-25 per Wikidata Q677135 and en Wikipedia Francisco_Sa, which lists Huracan (C) 1968, 12 apps; the PDF roster also gives 12 PJ). Roster PJ differ by one for Aparicio Acosta and Marcial Acosta (6/7 printed in the roster vs line-up counts). \"Oscar Alcides MELIS\" (1 line-up) read as Oscar Rubi MELIS and \"Omar MELIS\" (sub) as Omar Alcides MELIS by the roster page (two Melis: Omar Alcides 2 PJ, Oscar Rubi 9 PJ). Bench men with no match played: Felix C. Ojeda."
+  },
+  {
+    "club": "club-huracan-ingeniero-white",
+    "players": [
+      "carlos-arturo-azcoitia-1865",
+      "juan-carlos-fiore-1865",
+      "ruben-becchio-1865",
+      "roberto-omar-ginder-1865",
+      "vicente-cayetano-rodriguez-1865",
+      "celso-tomas-lucero-1865",
+      "jorge-edgardo-solis-1865",
+      "mario-alberto-de-napoli-1865",
+      "hugo-alberto-rosales-1865-2",
+      "bartolome-lliteras-1865",
+      "enrique-antonio-magagna-1865",
+      "oscar-norberto-correa-1865",
+      "raul-luis-tassara-1865",
+      "ricardo-ovidio-ferlich-1865",
+      "manuel-jesus-pincheira-1865",
+      "cesar-enrique-giustini-1865",
+      "a-pericana-1865",
+      "n-miconi-1865",
+      "manuel-jesus-pincheira-1865-2",
+      "osvaldo-adalberto-pellegrini-1865",
+      "mario-jacobo-redel-1865"
+    ],
+    "notes": "RB3-ARG67SQ2: calendar-year season 1968. 15 line-ups of this club parsed from https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf (11 men each, plus bench goalkeeper/suplentes and men printed as substitutes). Starts as printed: Carlos Arturo AZCOITIA 8 (bench 5); Juan Carlos FIORE 13 (+1 sub); Rubén BECCHIO 13; Roberto Omar GINDER 15; Vicente Cayetano RODRIGUEZ 14; Celso Tomás LUCERO 11; Jorge Edgardo SOLIS 15; Mario Alberto DE NAPOLI 4; Hugo Alberto ROSALES 13; Bartolomé LLITERAS 14; Enrique Antonio MAGAGNA 14; Oscar Norberto CORREA 0 (+6 sub) (bench 1); Raúl Luis TASSARA 7 (bench 8); Ricardo Ovidio FERLICH 14; Manuel Jesús PINCHEIRA 1 (+1 sub); César Enrique GIUSTINI 6 (+1 sub) (bench 1); A. PERICANA 0 (bench 1); N. MICONI 0 (bench 2); Manuel Jesús Pincheira 0 (bench 1); Osvaldo Adalberto PELLEGRINI 1 (+1 sub); Mario Jacobo REDEL 2. Spellings merged by the club's own roster page of the same PDF (jugador list with PJ). Printed as suplentes who never played (roster PJ 0): N. Miconi, A. Pericana (roster: \"PERICANA, A.\", under SUPLENTES DE CAMPO QUE NO INGRESARON)."
+  }
+]
