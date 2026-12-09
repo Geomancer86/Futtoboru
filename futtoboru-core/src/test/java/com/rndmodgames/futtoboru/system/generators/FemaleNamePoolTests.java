@@ -63,6 +63,11 @@ class FemaleNamePoolTests {
             for (JsonValue d = r.raw("female") == null ? null : r.raw("female").child; d != null; d = d.next) {
                 assertTrue(!d.getString("source").isEmpty());
                 String c = d.getString("confidence");
+                if (c.equals("verified")) { // NAMESF-DATA: England and Wales 1900s-1960s, read from the ONS list
+                    assertTrue(d.getString("source").startsWith("ONS"));
+                    assertTrue(d.getString("notes").startsWith("ONS single-year sample: 19"));
+                    continue;
+                }
                 assertEquals("placeholder", c);
                 assertTrue(d.getString("source").startsWith("compiled from general knowledge"));
             }

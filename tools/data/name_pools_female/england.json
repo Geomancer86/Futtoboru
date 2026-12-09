@@ -171,7 +171,46 @@
       "Helen",
       "Diane",
       "Sharon",
-      "Alison"
+      "Alison",
+      "Tracy",
+      "Angela",
+      "Sarah",
+      "Caroline",
+      "Amanda",
+      "Sandra",
+      "Linda",
+      "Catherine",
+      "Elizabeth"
     ]
+  },
+  "sourced": {
+    "1900": {
+      "source": "ONS, Top 100 baby names in England and Wales 1904 to 2024 (historicalnames2024.xlsx, Table_1 girls)",
+      "note": "ONS single-year sample: 1904"
+    },
+    "1910": {
+      "source": "ONS, Top 100 baby names in England and Wales 1904 to 2024 (historicalnames2024.xlsx, Table_1 girls)",
+      "note": "ONS single-year sample: 1914"
+    },
+    "1920": {
+      "source": "ONS, Top 100 baby names in England and Wales 1904 to 2024 (historicalnames2024.xlsx, Table_1 girls)",
+      "note": "ONS single-year sample: 1924"
+    },
+    "1930": {
+      "source": "ONS, Top 100 baby names in England and Wales 1904 to 2024 (historicalnames2024.xlsx, Table_1 girls)",
+      "note": "ONS single-year sample: 1934"
+    },
+    "1940": {
+      "source": "ONS, Top 100 baby names in England and Wales 1904 to 2024 (historicalnames2024.xlsx, Table_1 girls)",
+      "note": "ONS single-year sample: 1944"
+    },
+    "1950": {
+      "source": "ONS, Top 100 baby names in England and Wales 1904 to 2024 (historicalnames2024.xlsx, Table_1 girls)",
+      "note": "ONS single-year sample: 1954"
+    },
+    "1960": {
+      "source": "ONS, Top 100 baby names in England and Wales 1904 to 2024 (historicalnames2024.xlsx, Table_1 girls)",
+      "note": "ONS single-year sample: 1964"
+    }
   }
 }
