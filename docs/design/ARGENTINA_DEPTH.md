@@ -71,6 +71,8 @@ rule, transfer window; **RES-ARG-MONEY** 1965 wages, star transfer fees, socio d
 
 ## 4. Producer questions (one round; recommended first)
 
+**Answered 9 Dec (D87):** Q-1 B (English default; Spanish later in settings), Q-2 A, Q-3 A amended by history (no cap printed in the AFA Crónicas 1961-72; soft labelled placeholder, ARG-QUOTA-SOFT; a per-match limit is researched), Q-4 A. Grounds research comes before presidents (producer).
+
 1. **Language of an Argentine career (ARGD-01, L2).** A: Spanish by default when the career starts in Argentina, English one click
    away. B: English by default (D71 Q7), Spanish through the language setting. C: ask on New Game.
 2. **Clasicos (ARGD-04/05).** A: data-only `rivals`, Primera A first, then B and the interior as sourced. B: Primera A only for the
