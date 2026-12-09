@@ -3,7 +3,7 @@
     1,
     89999
   ],
-  "next": 2005,
+  "next": 2009,
   "ids": {
     "continent": {
       "africa": 38,
@@ -1715,7 +1715,11 @@
       "midland-football-argus": 1166,
       "metropolitan-football-review": 1167,
       "the-standard-buenos-aires": 1956,
-      "buenos-aires-herald": 1957
+      "buenos-aires-herald": 1957,
+      "el-grafico": 2005,
+      "clarin": 2006,
+      "la-nacion": 2007,
+      "cronica": 2008
     },
     "training-activity": {
       "walking": 1036,

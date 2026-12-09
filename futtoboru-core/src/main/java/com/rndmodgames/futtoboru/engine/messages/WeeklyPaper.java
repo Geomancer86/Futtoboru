@@ -136,12 +136,12 @@ public final class WeeklyPaper {
      */
     public static Press.Paper paperOf(Club club, Press press) {
         PoolRegion r = club == null ? null : CandidatePools.regionOf(club);
-        return press.forPlace(countryOf(club), r == null ? null : r.dataId());
+        return press.forCountry(countryOf(club)).during(currentYear()).forRegion(r == null ? null : r.dataId());
     }
 
     /** ARG-PLAY-5: the papers a club's place reads (its country's press, else the default press) */
     public static Press pressOf(Club club, Press press) {
-        return inEra(press.forCountry(countryOf(club)));
+        return inEra(press.forCountry(countryOf(club)).during(currentYear()));
     }
 
     /**
@@ -173,6 +173,12 @@ public final class WeeklyPaper {
             }
         }
         return keep.size() == press.all().size() ? press : Press.of(keep);
+    }
+
+    /** ARGD-06: the calendar year of the current game's date, null with no game (no paper is dated out) */
+    static Integer currentYear() {
+        SaveGame game = com.rndmodgames.futtoboru.engine.era.EraRules.currentGame();
+        return game == null || game.getGameDate() == null ? null : game.getGameDate().getYear();
     }
 
     /** @return the data id of the club's country, or null */

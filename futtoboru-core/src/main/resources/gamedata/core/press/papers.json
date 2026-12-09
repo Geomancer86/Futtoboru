@@ -140,15 +140,28 @@
     "favours": [],
     "needles": [],
     "rumourAppetite": 0,
-    "phrasesWin": ["{0} beat {2} by {1} goals to {3}."],
-    "phrasesDraw": ["{0} and {2} drew, {1} goals to {3}."],
-    "phrasesLoss": ["{0} were beaten by {2}, {1} goals to {3}."],
-    "phrasesNeedleWin": ["{0} got the better of {2}, {1} goals to {3}."],
-    "phrasesNeedleLoss": ["{0} went down to {2}, {1} goals to {3}."],
+    "phrasesWin": [
+      "{0} beat {2} by {1} goals to {3}."
+    ],
+    "phrasesDraw": [
+      "{0} and {2} drew, {1} goals to {3}."
+    ],
+    "phrasesLoss": [
+      "{0} were beaten by {2}, {1} goals to {3}."
+    ],
+    "phrasesNeedleWin": [
+      "{0} got the better of {2}, {1} goals to {3}."
+    ],
+    "phrasesNeedleLoss": [
+      "{0} went down to {2}, {1} goals to {3}."
+    ],
     "founded": 1861,
     "confidence": "placeholder",
-    "sources": ["https://en.wikipedia.org/wiki/The_Standard_(Argentina)"],
-    "notes": "ARG-PLAY-5 (D71 Q7): the real English-language daily of Buenos Aires, founded in 1861 by the Mulhall brothers; the paper an Argentine career reads (the first paper of its country). Name and founding are sourced; tone, look and phrases are placeholders. A real name by the ARG-PLAY-5 brief (D71 Q7 period-true British press), an exception to D37-2's fictional mastheads."
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Standard_(Argentina)"
+    ],
+    "notes": "ARG-PLAY-5 (D71 Q7): the real English-language daily of Buenos Aires, founded in 1861 by the Mulhall brothers; the paper an Argentine career reads (the first paper of its country). Name and founding are sourced; tone, look and phrases are placeholders. A real name by the ARG-PLAY-5 brief (D71 Q7 period-true British press), an exception to D37-2's fictional mastheads. ARGD-06: read to 1959, the year the paper closed (from memory of the Wikipedia article; the RES-ARG-PRESS research file is not in the repo, so the span is placeholder-grade).",
+    "until": 1959
   },
   {
     "id": "buenos-aires-herald",
@@ -166,14 +179,190 @@
     "favours": [],
     "needles": [],
     "rumourAppetite": 1,
-    "phrasesWin": ["{0} won {1}-{3} against {2}."],
-    "phrasesDraw": ["{0} and {2} drew {1}-{3}."],
-    "phrasesLoss": ["{0} lost {1}-{3} to {2}."],
-    "phrasesNeedleWin": ["{0} beat {2} {1}-{3}, to the delight of their supporters."],
-    "phrasesNeedleLoss": ["{0} lost {1}-{3} to {2}, and the Herald says so plainly."],
+    "phrasesWin": [
+      "{0} won {1}-{3} against {2}."
+    ],
+    "phrasesDraw": [
+      "{0} and {2} drew {1}-{3}."
+    ],
+    "phrasesLoss": [
+      "{0} lost {1}-{3} to {2}."
+    ],
+    "phrasesNeedleWin": [
+      "{0} beat {2} {1}-{3}, to the delight of their supporters."
+    ],
+    "phrasesNeedleLoss": [
+      "{0} lost {1}-{3} to {2}, and the Herald says so plainly."
+    ],
     "founded": 1876,
     "confidence": "placeholder",
-    "sources": ["https://en.wikipedia.org/wiki/Buenos_Aires_Herald"],
-    "notes": "ARG-PLAY-5 (D71 Q7): the real English-language paper of Buenos Aires, founded in 1876 by William Cathcart as a weekly sheet of shipping news; the second paper of an Argentine career (back numbers). Name and founding are sourced; tone, look and phrases are placeholders."
+    "sources": [
+      "https://en.wikipedia.org/wiki/Buenos_Aires_Herald"
+    ],
+    "notes": "ARG-PLAY-5 (D71 Q7): the real English-language paper of Buenos Aires, founded in 1876 by William Cathcart as a weekly sheet of shipping news; the second paper of an Argentine career (back numbers). Name and founding are sourced; tone, look and phrases are placeholders. ARGD-06: `until` 1949 is a PLACEHOLDER reading span (the real paper ran on in English to 2017): after it an Argentine career reads the Spanish-language papers.",
+    "until": 1949
+  },
+  {
+    "id": "el-grafico",
+    "name": "El Gráfico",
+    "tagline": "La revista del deporte argentino",
+    "regions": [],
+    "country": "argentina",
+    "tone": "partisan",
+    "palette": "buff",
+    "rule": "double",
+    "mastheadScale": "title",
+    "mastheadAlign": "center",
+    "columns": 2,
+    "headings": "caps",
+    "favours": [],
+    "needles": [],
+    "rumourAppetite": 2,
+    "phrasesWin": [
+      "{0} se impuso por {1} a {3} ante {2}.",
+      "{0} ganó {1}-{3} frente a {2} y sumó.",
+      "Triunfo de {0} sobre {2}: {1}-{3}."
+    ],
+    "phrasesDraw": [
+      "{0} y {2} igualaron {1}-{3}."
+    ],
+    "phrasesLoss": [
+      "{0} cayó {1}-{3} ante {2}.",
+      "Derrota de {0} frente a {2}, {1}-{3}."
+    ],
+    "phrasesNeedleWin": [
+      "{0} se llevó el clásico ante {2}, {1}-{3}, y los hinchas lo festejan."
+    ],
+    "phrasesNeedleLoss": [
+      "{0} perdió {1}-{3} con {2}, y el golpe duele."
+    ],
+    "founded": 1919,
+    "from": 1919,
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/El_Gr%C3%A1fico"
+    ],
+    "notes": "ARGD-06 (D87): Spanish-language Argentine paper of the 1965-72 careers. Name and founding year are the sourced part (from memory of the Wikipedia article; the RES-ARG-PRESS research file is not in the repo yet); tone, look, phrases and the `from` span are placeholders (D30). A weekly sports magazine (Buenos Aires, 1919): the Monday paper's natural slot."
+  },
+  {
+    "id": "clarin",
+    "name": "Clarín",
+    "tagline": "El gran diario argentino",
+    "regions": [],
+    "country": "argentina",
+    "tone": "sober",
+    "palette": "newsprint",
+    "rule": "heavy",
+    "mastheadScale": "heading",
+    "mastheadAlign": "left",
+    "columns": 2,
+    "headings": "plain",
+    "favours": [],
+    "needles": [],
+    "rumourAppetite": 1,
+    "phrasesWin": [
+      "{0} venció a {2} por {1} a {3}.",
+      "{0} ganó {1}-{3} contra {2}."
+    ],
+    "phrasesDraw": [
+      "{0} y {2} empataron {1}-{3}."
+    ],
+    "phrasesLoss": [
+      "{0} perdió {1}-{3} ante {2}.",
+      "{0} cayó por {1} a {3} frente a {2}."
+    ],
+    "phrasesNeedleWin": [
+      "{0} superó a {2}, {1}-{3}."
+    ],
+    "phrasesNeedleLoss": [
+      "{0} no pudo con {2} y cayó {1}-{3}."
+    ],
+    "founded": 1945,
+    "from": 1945,
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Clar%C3%ADn_(peri%C3%B3dico)"
+    ],
+    "notes": "ARGD-06 (D87): Spanish-language Argentine paper of the 1965-72 careers. Name and founding year are the sourced part (from memory of the Wikipedia article; the RES-ARG-PRESS research file is not in the repo yet); tone, look, phrases and the `from` span are placeholders (D30)."
+  },
+  {
+    "id": "la-nacion",
+    "name": "La Nación",
+    "tagline": "Tribuna de doctrina",
+    "regions": [],
+    "country": "argentina",
+    "tone": "sober",
+    "palette": "newsprint",
+    "rule": "double",
+    "mastheadScale": "title",
+    "mastheadAlign": "center",
+    "columns": 1,
+    "headings": "caps",
+    "favours": [],
+    "needles": [],
+    "rumourAppetite": 0,
+    "phrasesWin": [
+      "{0} derrotó a {2} por {1} a {3}."
+    ],
+    "phrasesDraw": [
+      "{0} y {2} igualaron en {1} tantos."
+    ],
+    "phrasesLoss": [
+      "{0} fue vencido por {2}, {1} a {3}."
+    ],
+    "phrasesNeedleWin": [
+      "{0} obtuvo una victoria sobre {2}, {1} a {3}."
+    ],
+    "phrasesNeedleLoss": [
+      "{0} cedió ante {2}, {1} a {3}."
+    ],
+    "founded": 1870,
+    "from": 1900,
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/La_Naci%C3%B3n_(Argentina)"
+    ],
+    "notes": "ARGD-06 (D87): Spanish-language Argentine paper of the 1965-72 careers. Name and founding year are the sourced part (from memory of the Wikipedia article; the RES-ARG-PRESS research file is not in the repo yet); tone, look, phrases and the `from` span are placeholders (D30). Founded 1870; `from` 1900 is a placeholder start for its sports pages so the 1890s careers still read The Standard first."
+  },
+  {
+    "id": "cronica",
+    "name": "Crónica",
+    "tagline": "El diario de la gente",
+    "regions": [],
+    "country": "argentina",
+    "tone": "sensational",
+    "palette": "rose",
+    "rule": "heavy",
+    "mastheadScale": "display",
+    "mastheadAlign": "center",
+    "columns": 1,
+    "headings": "caps",
+    "favours": [],
+    "needles": [],
+    "rumourAppetite": 3,
+    "phrasesWin": [
+      "¡{0} goleó a {2}! {1}-{3}.",
+      "¡Gran triunfo de {0} sobre {2}: {1}-{3}!"
+    ],
+    "phrasesDraw": [
+      "{0} y {2} repartieron puntos, {1}-{3}."
+    ],
+    "phrasesLoss": [
+      "¡Papelón de {0}! Perdió {1}-{3} con {2}.",
+      "{0} se hundió ante {2}: {1}-{3}."
+    ],
+    "phrasesNeedleWin": [
+      "{0} le ganó a {2}, {1}-{3}, y es una fiesta."
+    ],
+    "phrasesNeedleLoss": [
+      "{0} perdió {1}-{3} con {2}: bronca en la tribuna."
+    ],
+    "founded": 1963,
+    "from": 1963,
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Cr%C3%B3nica_(diario)"
+    ],
+    "notes": "ARGD-06 (D87): Spanish-language Argentine paper of the 1965-72 careers. Name and founding year are the sourced part (from memory of the Wikipedia article; the RES-ARG-PRESS research file is not in the repo yet); tone, look, phrases and the `from` span are placeholders (D30). Tabloid daily, founded 1963."
   }
 ]

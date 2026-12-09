@@ -737,8 +737,8 @@ public class GameData {
                 "enum:paper_masthead_scale!", "mastheadAlign", "enum:paper_align!", "columns", "int!", "headings",
                 "enum:paper_headings!", "favours", "refs:club!", "needles", "refs:club!", "rumourAppetite", "int!",
                 "phrasesWin", "strs!", "phrasesDraw", "strs!", "phrasesLoss", "strs!", "phrasesNeedleWin", "strs!",
-                "phrasesNeedleLoss", "strs!", "founded", "int", "closed", "int", "country", "ref:country", "confidence",
-                "enum:data_confidence!", "sources", "strs!", "notes", "str");
+                "phrasesNeedleLoss", "strs!", "founded", "int", "closed", "int", "country", "ref:country", "from", "int",
+                "until", "int", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
         spec("agent", "id", "str!", "name", "str!", "place", "str!", "region", "ref:pool-region!", "feePence",
                 "int!", "names", "int!", "inflate", "int!", "from", "int", "until", "int", "clubCountries",
                 "refs:country", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");

@@ -26,7 +26,23 @@ public final class Press {
             String rule, String mastheadScale, String mastheadAlign, int columns, String headings,
             List<String> favours, List<String> needles, int rumourAppetite, List<String> phrasesWin,
             List<String> phrasesDraw, List<String> phrasesLoss, List<String> phrasesNeedleWin,
-            List<String> phrasesNeedleLoss, String country) {
+            List<String> phrasesNeedleLoss, String country, Integer from, Integer until) {
+
+        /** a paper of a country's press with no dated span (always in print) */
+        public Paper(String id, String name, String tagline, List<String> regions, String tone, String palette,
+                String rule, String mastheadScale, String mastheadAlign, int columns, String headings,
+                List<String> favours, List<String> needles, int rumourAppetite, List<String> phrasesWin,
+                List<String> phrasesDraw, List<String> phrasesLoss, List<String> phrasesNeedleWin,
+                List<String> phrasesNeedleLoss, String country) {
+            this(id, name, tagline, regions, tone, palette, rule, mastheadScale, mastheadAlign, columns, headings,
+                    favours, needles, rumourAppetite, phrasesWin, phrasesDraw, phrasesLoss, phrasesNeedleWin,
+                    phrasesNeedleLoss, country, null, null);
+        }
+
+        /** ARGD-06: true when the paper is read in this calendar year ({@code from}/{@code until} are data, inclusive) */
+        public boolean readIn(int year) {
+            return (from == null || year >= from) && (until == null || year <= until);
+        }
 
         /** a paper of the default (English) press, no country of its own */
         public Paper(String id, String name, String tagline, List<String> regions, String tone, String palette,
@@ -118,7 +134,7 @@ public final class Press {
                     r.str("palette"), r.str("rule"), r.str("mastheadScale"), r.str("mastheadAlign"),
                     r.integer("columns"), r.str("headings"), r.refs("favours"), r.refs("needles"),
                     r.integer("rumourAppetite"), r.strs("phrasesWin"), r.strs("phrasesDraw"), r.strs("phrasesLoss"),
-                    r.strs("phrasesNeedleWin"), r.strs("phrasesNeedleLoss"), r.ref("country")));
+                    r.strs("phrasesNeedleWin"), r.strs("phrasesNeedleLoss"), r.ref("country"), r.integer("from"), r.integer("until")));
         }
         // DC-03c: the default press is the country of the file's first paper (England's, said in the data)
         String first = out.isEmpty() || !out.get(0).hasCountry() ? null : out.get(0).country();
@@ -157,6 +173,23 @@ public final class Press {
             }
         }
         return own.isEmpty() ? (plain.size() == papers.size() ? this : of(plain, defaults)) : of(own, defaults);
+    }
+
+    /**
+     * ARGD-06: the papers of this press that are read in a calendar year (data {@code from}/{@code until}); a null year
+     * keeps all, and a press none of whose papers is in print that year is kept whole (never an empty press).
+     */
+    public Press during(Integer year) {
+        if (year == null) {
+            return this;
+        }
+        List<Paper> keep = new ArrayList<>();
+        for (Paper p : papers.values()) {
+            if (p.readIn(year)) {
+                keep.add(p);
+            }
+        }
+        return keep.isEmpty() || keep.size() == papers.size() ? this : of(keep, defaults);
     }
 
     /** ARG-PLAY-5: the paper of a place: {@link #forCountry} then {@link #forRegion} */
