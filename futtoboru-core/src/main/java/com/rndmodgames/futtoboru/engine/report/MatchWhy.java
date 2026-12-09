@@ -85,6 +85,8 @@ public final class MatchWhy {
     static final String MURK_GROUND = "ground", MURK_USUAL = "usual";
     /** ENG-SIGHT-c: the least shift, in thousandths, that makes a side's adaptation a cause (D30: placeholder). */
     public static final int SIGHT_MIN_PERMILLE = 250;
+    /** TAC66-18: {@code step:<setting>:<step>}, the instruction in force when late goals were given away. */
+    public static final String STEP = "step";
     /** The first code of an ECS match's list (no words): its other causes are told "on paper". */
     public static final String PLAYED = "played";
     /** The kinds read from the played match; every other code is "on paper". */
@@ -185,8 +187,19 @@ public final class MatchWhy {
             homeWhy = withPlayed(played(match, log, stats, true), homeWhy);
             awayWhy = withPlayed(played(match, log, stats, false), awayWhy);
         }
+        homeWhy = withStep(homeWhy, StepRecords.lateBlame(match.getHomeSheet(), match.getAwayGoalMinutes()));
+        awayWhy = withStep(awayWhy, StepRecords.lateBlame(match.getAwaySheet(), match.getHomeGoalMinutes()));
         match.setHomeWhy(homeWhy);
         match.setAwayWhy(awayWhy);
+    }
+
+    private static List<String> withStep(List<String> why, String step) {
+        if (step == null) {
+            return why;
+        }
+        List<String> out = new ArrayList<>(why);
+        out.add(step);
+        return out;
     }
 
     /**
@@ -601,6 +614,12 @@ public final class MatchWhy {
             String name = nameOf != null ? nameOf.apply(parse(arg)) : null;
             return name != null ? LanguageModLoader.format("match_why_regular_missing", name)
                     : LanguageModLoader.getValue("match_why_regular_missing_unnamed");
+        case STEP: {
+            String[] sp = arg == null ? new String[0] : arg.split(":");
+            String key = sp.length < 2 ? null : StepRecords.labelKey(sp[0], sp[1]);
+            return key == null ? null
+                    : LanguageModLoader.format("match_why_step_late", LanguageModLoader.getValue(key));
+        }
         case BOLD_SHAPE:
             return LanguageModLoader.getValue("match_why_bold_shape");
         case LOST_PLACES:

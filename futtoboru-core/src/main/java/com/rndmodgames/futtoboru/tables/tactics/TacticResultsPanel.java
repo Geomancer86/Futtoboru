@@ -8,6 +8,7 @@ import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Tactic;
 import com.rndmodgames.futtoboru.data.TeamSheet;
 import com.rndmodgames.futtoboru.engine.report.ShapeRecords;
+import com.rndmodgames.futtoboru.engine.report.StepRecords;
 import com.rndmodgames.futtoboru.engine.report.TacticLedger;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard;
@@ -27,6 +28,8 @@ public class TacticResultsPanel extends VisTable {
     public static final String NAME = "tac-results";
     public static final String SHAPE = "tac-results-shape";
     public static final String PASSING = "tac-results-passing";
+    /** TAC66-18: a step's line is named this plus its setting id */
+    public static final String STEP_PREFIX = "tac-results-step-";
 
     private static final String[] WORD_KEYS = { "ledger_word_1", "ledger_word_2", "ledger_word_3", "ledger_word_4",
             "ledger_word_5" };
@@ -70,7 +73,15 @@ public class TacticResultsPanel extends VisTable {
             line(PASSING, LanguageModLoader.format("tacres_passing",
                     key == null ? passing : LanguageModLoader.getValue(key)), sum);
         }
-        VisLabel note = new WrapLabel(LanguageModLoader.getValue("tacres_note"));
+        if (tactic != null) { // TAC66-18: one line per instruction step set
+            StepRecords.recordedSteps(tactic).forEach((setting, step) -> {
+                String key = StepRecords.labelKey(setting, step);
+                String what = LanguageModLoader.format("tacres_step",
+                        key == null ? step : LanguageModLoader.getValue(key));
+                line(STEP_PREFIX + setting, what, StepRecords.of(save, club, season, setting, step));
+            });
+        }
+        VisLabel note = new WrapLabel(LanguageModLoader.getValue("tacres_note_steps"));
         note.setColor(UiTheme.color("text.muted"));
         add(note).left().growX().row();
     }

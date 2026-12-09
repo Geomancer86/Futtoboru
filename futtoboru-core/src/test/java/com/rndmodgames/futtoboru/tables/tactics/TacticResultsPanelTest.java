@@ -117,6 +117,19 @@ class TacticResultsPanelTest extends BaseTest {
     }
 
     @Test
+    void aSetInstructionShowsItsOwnLine() {
+        SaveGame game = NewGameFixture.newGame(application);
+        Club club = game.getCurrentClub();
+        TeamSheet sheet = TeamSheets.standing(club);
+        Tactic t = new Tactic("t", null, sheet.getShape(), null);
+        t.setStep("closing", "pressHigh");
+        TacticResultsPanel p = new TacticResultsPanel(game, club, sheet, t, 1888);
+        Label step = p.findActor(TacticResultsPanel.STEP_PREFIX + "closing");
+        assertNotNull(step);
+        assertTrue(step.getText().toString().contains(LanguageModLoader.getValue("tacres_none_yet")));
+    }
+
+    @Test
     void thePanelFitsBothWindows(@TempDir Path dir) {
         SaveGame game = NewGameFixture.newGame(application);
         Club club = game.getCurrentClub();
