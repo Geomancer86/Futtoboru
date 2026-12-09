@@ -120,7 +120,8 @@ public class LeagueDetailScreenTable extends VisTable {
         float pad = UiTheme.space("sm");
 
         // U-20 lane C: title, one info line (country, clubs), then the standings as the main element
-        contentTable.add(CompetitionUi.title(selectedLeague.getName() != null ? selectedLeague.getName()
+        contentTable.add(CompetitionUi.title(selectedLeague.getName() != null
+                ? com.rndmodgames.futtoboru.engine.season.Leagues.shownTitle(currentGame, selectedLeague) // FIX-ARGREV-07
                 : LanguageModLoader.getValue("competitions_unnamed_league"))).padLeft(pad).padTop(pad).row();
         int clubCount = (selectedLeague.getLeagueClubs() != null) ? selectedLeague.getLeagueClubs().size() : 0;
         StringBuilder info = new StringBuilder();

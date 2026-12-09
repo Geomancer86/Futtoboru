@@ -402,7 +402,9 @@ public final class CommitteeManager {
             c.setTargetPosition(target(game, club, league, n, base, sizeRank));
             c.setLeagueSize(n);
             c.setStanding(standingIn(game, league, club));
-            c.setCupTiesExpected("leading".equals(c.getStanding()) ? 1 : 0);
+            // FIX-ARGREV-07: no cup tie asked in a season with no cup of the club's country (Copa Argentina 1965-68)
+            c.setCupTiesExpected("leading".equals(c.getStanding())
+                    && !com.rndmodgames.futtoboru.engine.cup.NationalCups.noneOpen(game, club, year) ? 1 : 0);
         }
         // ECO-11: the club's country's own bands (in its money) first, else the default country's (data)
         WageRecord band = DatabaseLoader.getInstance().getRecruitmentData() != null
@@ -1103,6 +1105,7 @@ public final class CommitteeManager {
             lines.add(LanguageModLoader.getValue("committee_exp_apply_league"));
         }
         lines.addAll(RouteGoals.lines(game, c)); // ARG67-10
+        lines.addAll(RouteGoals.feederLines(game, club, c, c.getSeasonYear())); // FIX-ARGREV-07: the league's road on
         lines.add(LanguageModLoader.format("committee_exp_wage_band",
                 com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, Committee.bandWeekly(club)))); // FIX-WAGEBAND65: club money, not pounds
         if (ours(game, club) && c.getTargetPosition() != null) {

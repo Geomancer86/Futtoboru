@@ -87,6 +87,79 @@ public final class RouteGoals {
         return out;
     }
 
+    /**
+     * FIX-ARGREV-07 (D31, D80): the route line of a club with no objective of its own whose league sends clubs on by
+     * name (an interior club: the Liga Cordobesa's entrants to the Torneo Regional, whose group winners play the
+     * Nacional): where the league's road goes and who takes it this season. Read from the season's rows only: the
+     * rows naming a club of the club's league by an invitation, and the row that reads that competition onward. Empty
+     * when the club has an objective, plays in no league, or no row names its league's clubs.
+     */
+    public static List<String> feederLines(SaveGame game, Club club, ClubCommittee c, int year) {
+        return feederLines(game, club, c, Qualification.rulesAt(year));
+    }
+
+    static List<String> feederLines(SaveGame game, Club club, ClubCommittee c, List<Qualification.Rule> rules) {
+        List<String> out = new ArrayList<>();
+        League league = club != null ? CommitteeManager.leagueOf(game, club) : null;
+        if (league == null || league.getLeagueClubs() == null || (c != null && c.getRoute() != null)
+                || club.getDataId() == null) {
+            return out;
+        }
+        java.util.Set<String> members = new java.util.HashSet<>();
+        for (Club m : league.getLeagueClubs()) {
+            if (m != null && m.getDataId() != null && !m.getDataId().equals(club.getDataId())) {
+                members.add(m.getDataId());
+            }
+        }
+        for (Qualification.Rule r : rules) {
+            List<String> sent = new ArrayList<>();
+            boolean us = false;
+            for (Qualification.Edge e : r.edges()) {
+                boolean named = Qualification.INVITATION.equals(e.source())
+                        || Qualification.NOMINEE.equals(e.source());
+                us |= named && e.clubs() != null && e.clubs().contains(club.getDataId());
+                for (String id : named && e.clubs() != null ? e.clubs() : List.<String>of()) {
+                    if (members.contains(id) && !sent.contains(id)) {
+                        sent.add(id);
+                    }
+                }
+            }
+            if (sent.isEmpty() || us) {
+                continue; // the club is entered itself: its own objective speaks for it
+            }
+            List<String> names = new ArrayList<>();
+            for (String id : sent) {
+                Club m = clubOf(league, id);
+                names.add(m != null && m.getName() != null ? m.getName() : id);
+            }
+            String onward = null;
+            for (Qualification.Rule next : rules) {
+                for (Qualification.Edge e : next.edges()) {
+                    if (r.to().equals(e.competition()) && !next.to().equals(r.to())) {
+                        onward = next.to();
+                    }
+                }
+            }
+            if (onward == null) {
+                continue; // an invitation that leads nowhere further (a city's place in a fairs cup) is no road
+            }
+            out.add(LanguageModLoader.format("route_feeder", league.getName(), name(game, r.to()),
+                    name(game, onward), String.join(", ", names)));
+            out.add(LanguageModLoader.format("route_feeder_not_us", club.getName(), name(game, r.to())));
+            return out;
+        }
+        return out;
+    }
+
+    private static Club clubOf(League league, String dataId) {
+        for (Club m : league.getLeagueClubs()) {
+            if (m != null && dataId.equals(m.getDataId())) {
+                return m;
+            }
+        }
+        return null;
+    }
+
     static String goalText(SaveGame game, RouteGoalState s) {
         String target = name(game, s.target);
         String via = s.via != null ? name(game, s.via) : "";
@@ -220,6 +293,9 @@ public final class RouteGoals {
                 }
             }
         }
-        return dataId;
+        // FIX-ARGREV-07: a competition the save does not hold yet (the Torneo Regional) goes by its record's name
+        com.rndmodgames.futtoboru.system.DatabaseLoader db = com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance();
+        Competition data = db != null ? db.getCompetitionByDataId(dataId) : null;
+        return data != null && data.getName() != null ? data.getName() : dataId;
     }
 }

@@ -326,7 +326,8 @@ public final class HomeDashboard {
         if (position == 0) {
             return null;
         }
-        return new LeaguePosition(league.getName(), position, table.size(),
+        return new LeaguePosition(com.rndmodgames.futtoboru.engine.season.Leagues.shownName(game, league), position,
+                table.size(), // FIX-ARGREV-07: the split tournament being played (the Metropolitano)
                 club.getMatchesPlayed() != null ? club.getMatchesPlayed() : 0,
                 club.getPoints() != null ? club.getPoints() : 0);
     }
@@ -360,7 +361,8 @@ public final class HomeDashboard {
             rows.add(new TableRow(i + 1, c.getName(), c.getMatchesPlayed() != null ? c.getMatchesPlayed() : 0,
                     c.getPoints() != null ? c.getPoints() : 0, Objects.equals(c.getId(), club.getId())));
         }
-        return new LeagueSlice(league.getName(), rows, table.size());
+        return new LeagueSlice(com.rndmodgames.futtoboru.engine.season.Leagues.shownName(game, league), rows,
+                table.size());
     }
 
     /** FIX-HOME-TABLE: the league the Home widget shows (the club's own), so its button can open that table. */

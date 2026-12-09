@@ -127,6 +127,28 @@ public final class Leagues {
         return null;
     }
 
+    /**
+     * FIX-ARGREV-07 (D31): the name the league's table goes by on the game's day: in a split year the tournament it is
+     * playing ({@link SplitYear#playingName}: the Metropolitano, then the Nacional), else the league's own name.
+     */
+    public static String shownName(SaveGame game, League league) {
+        if (league == null) {
+            return null;
+        }
+        String playing = SplitYear.playingName(game, league,
+                game != null && game.getGameDate() != null ? game.getGameDate().toLocalDate() : null);
+        return playing != null ? playing : league.getName();
+    }
+
+    /** FIX-ARGREV-07: the page title of a league: "Metropolitano (Argentine Primera Division)" in a split year */
+    public static String shownTitle(SaveGame game, League league) {
+        String shown = shownName(game, league);
+        if (shown == null || league.getName() == null || shown.equals(league.getName())) {
+            return shown;
+        }
+        return com.rndmodgames.localization.LanguageModLoader.format("split_league_title", shown, league.getName());
+    }
+
     /** @return the league the game declares with this data id ({@link #declaredIdOf}), or null */
     public static League byDataId(SaveGame game, String dataId) {
         if (dataId == null) {
