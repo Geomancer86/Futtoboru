@@ -1,0 +1,21 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1991-92,1,newells-old-boys,19,11,7,1,27,8,29,printed note: Champion,SRC:https://www.rsssf.org/tablesa/arg92.html
+1991-92,2,velez-sarsfield,19,10,7,2,29,16,27,,SRC:https://www.rsssf.org/tablesa/arg92.html
+1991-92,3,deportivo-espanol-buenos-aires,19,9,9,1,24,11,27,printed note: to Octogonal Tournament,SRC:https://www.rsssf.org/tablesa/arg92.html
+1991-92,4,boca-juniors,19,10,6,3,20,11,26,,SRC:https://www.rsssf.org/tablesa/arg92.html
+1991-92,5,river-plate-buenos-aires,19,8,8,3,31,22,24,,SRC:https://www.rsssf.org/tablesa/arg92.html
+1991-92,6,platense,19,8,6,5,23,16,22,printed note: to Octogonal Tournament,SRC:https://www.rsssf.org/tablesa/arg92.html
+1991-92,7,racing-club-avellaneda,19,5,11,3,12,9,21,printed note: to Octogonal Tournament,SRC:https://www.rsssf.org/tablesa/arg92.html
+1991-92,8,gimnasia-y-esgrima-la-plata,19,6,8,5,25,20,20,,SRC:https://www.rsssf.org/tablesa/arg92.html
+1991-92,9,club-atletico-huracan,19,5,9,5,18,19,19,printed note: to Octogonal Tournament,SRC:https://www.rsssf.org/tablesa/arg92.html
+1991-92,10,club-atletico-belgrano,19,6,6,7,18,18,18,,SRC:https://www.rsssf.org/tablesa/arg92.html
+1991-92,11,ferro-carril-oeste,19,5,8,6,13,14,18,,SRC:https://www.rsssf.org/tablesa/arg92.html
+1991-92,12,club-atletico-independiente,19,4,9,6,16,16,17,,SRC:https://www.rsssf.org/tablesa/arg92.html
+1991-92,13,talleres-cordoba,19,4,9,6,14,17,17,,SRC:https://www.rsssf.org/tablesa/arg92.html
+1991-92,14,rosario-central,19,8,1,10,19,24,17,,SRC:https://www.rsssf.org/tablesa/arg92.html
+1991-92,15,argentinos-juniors,19,5,6,8,16,19,16,,SRC:https://www.rsssf.org/tablesa/arg92.html
+1991-92,16,club-atletico-union-santa-fe,19,2,9,8,11,18,13,printed note: Relegated; worst average,SRC:https://www.rsssf.org/tablesa/arg92.html
+1991-92,17,estudiantes-la-plata,19,2,9,8,14,26,13,,SRC:https://www.rsssf.org/tablesa/arg92.html
+1991-92,18,deportivo-mandiyu,19,3,7,9,16,30,13,,SRC:https://www.rsssf.org/tablesa/arg92.html
+1991-92,19,san-lorenzo-de-almagro,19,3,6,10,11,25,12,,SRC:https://www.rsssf.org/tablesa/arg92.html
+1991-92,20,quilmes-cricket-club,19,4,3,12,14,32,9,printed note: Relegated; worst average; printed note: 2 points deducted (the printed table has them applied),SRC:https://www.rsssf.org/tablesa/arg92.html

@@ -1,0 +1,4 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+1992-07-12,newells-old-boys,river-plate-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg92.html,Rosario Central,championship-playoff,leg1,"printed heading ""Champions"": Apertura 1991 champion River Plate v Clausura 1992 champion Newell's Old Boys, three legs"
+1992-07-19,river-plate-buenos-aires,newells-old-boys,1,0,,SRC:https://www.rsssf.org/tablesa/arg92.html,,championship-playoff,leg2,
+1992-07-26,river-plate-buenos-aires,newells-old-boys,3,2,,SRC:https://www.rsssf.org/tablesa/arg92.html,Córdoba,championship-playoff,leg3,"River Plate won the three-leg playoff (0-0, 1-0, 3-2) and the Primera title; both finalists to the Libertadores 1993 (printed)"
