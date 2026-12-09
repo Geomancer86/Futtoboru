@@ -15,6 +15,7 @@ import com.rndmodgames.futtoboru.data.CupSection;
 import com.rndmodgames.futtoboru.data.League;
 import com.rndmodgames.futtoboru.data.LeagueStandingRow;
 import com.rndmodgames.futtoboru.data.Match;
+import com.rndmodgames.futtoboru.engine.era.FormatProposal;
 import com.rndmodgames.futtoboru.engine.simulation.LeagueStandingsManager;
 import com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
@@ -111,6 +112,42 @@ public final class LeagueSections {
             }
         }
         return NONE;
+    }
+
+    /**
+     * ASM-17b: the plan a passed format row gives the league's season starting in {@code year} (a body voted its
+     * sections): the league's clubs dealt in a snake over the row's sections, the champion by a play-off for two
+     * sections, each section's own for more. Null when no row covers the season (the data's plan holds); an empty
+     * plan (one table) when the row has a single section.
+     */
+    public static Plan fromFormat(SaveGame game, League league, int year) {
+        FormatProposal.Proposal row = league == null || league.getDataId() == null ? null
+                : FormatProposal.row(game, league.getDataId(), year);
+        if (row == null || league.getLeagueClubs() == null) {
+            return null;
+        }
+        int n = row.sections();
+        if (n < 2) {
+            return NONE;
+        }
+        List<List<String>> deal = new ArrayList<>();
+        for (int k = 0; k < n; k++) {
+            deal.add(new ArrayList<>());
+        }
+        int i = 0;
+        for (Club c : league.getLeagueClubs()) {
+            if (c == null || c.getDataId() == null) {
+                continue;
+            }
+            int at = i % n;
+            deal.get((i / n) % 2 == 0 ? at : n - 1 - at).add(c.getDataId()); // the snake: 1 A, 2 B, 3 B, 4 A...
+            i++;
+        }
+        List<Spec> specs = new ArrayList<>();
+        for (int k = 0; k < n; k++) {
+            specs.add(new Spec("format-" + (k + 1), null, deal.get(k)));
+        }
+        return new Plan(specs, n == 2 ? PLAY_OFF : OWN);
     }
 
     /**
