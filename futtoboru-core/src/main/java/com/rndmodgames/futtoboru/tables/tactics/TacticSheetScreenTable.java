@@ -39,8 +39,6 @@ import com.rndmodgames.futtoboru.menu.MainMenuManager;
 import com.rndmodgames.futtoboru.system.Log;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.tables.competitions.CompetitionUi;
-import com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard;
-import com.rndmodgames.futtoboru.tables.squad.FamiliarityLine;
 import com.rndmodgames.futtoboru.tables.squad.TacticLedgerView;
 import com.rndmodgames.futtoboru.ui.SideBySide;
 import com.rndmodgames.futtoboru.ui.UiDialogs;
@@ -207,6 +205,18 @@ public class TacticSheetScreenTable extends VisTable {
 
     // -------------------------------------------------------------------------------------------- the screen
 
+    private com.rndmodgames.futtoboru.ui.TacticBoardPanel boardPanel;
+    private TacticBoardEdit boardEdit;
+
+    /** TB-02: the rules side of the board (one per club and game, so its undo outlives a rebuild) */
+    private TacticBoardEdit boardEdit() {
+        if (boardEdit == null || !boardEdit.isFor(club, save)) {
+            boardEdit = new TacticBoardEdit(club, this::sheet, this::editing, save,
+                    TeamSheets.isManaged(club, save));
+        }
+        return boardEdit;
+    }
+
     private void rebuild() {
         clearChildren();
         top().left();
@@ -219,6 +229,22 @@ public class TacticSheetScreenTable extends VisTable {
         title.setColor(UiTheme.color("text.heading"));
         add(title).left().colspan(2).row();
         add(libraryBar(t)).left().colspan(2).row();
+        // TB-01 (D90): the eleven on a pitch in the shape being edited (read-only), above the controls
+        add(CompetitionUi.dim(LanguageModLoader.getValue("tac_board_title"))).left().colspan(2).row();
+        // TB-05: the gauges and the captain's comment right above the pitch, rebuilt after every board move
+        add(new TacticGaugesBar(save, club, sheet(), t, catalogue)).left().colspan(2).growX()
+                .padBottom(UiTheme.space("xxs")).row();
+        // TB-02: the board is editable: drag or keyboard moves write the standing team sheet
+        com.rndmodgames.futtoboru.ui.TacticBoardPanel old = boardPanel;
+        boolean hadFocus = old != null && old.getStage() != null && old.getStage().getKeyboardFocus() == old;
+        boardPanel = new com.rndmodgames.futtoboru.ui.TacticBoardPanel(boardEdit(), this::rebuild);
+        if (old != null) {
+            boardPanel.adopt(old);
+        }
+        add(boardPanel).left().colspan(2).padBottom(UiTheme.space("xs")).row();
+        if (hadFocus && getStage() != null) {
+            getStage().setKeyboardFocus(boardPanel);
+        }
         // FIX-SPILL: the side column goes under the settings when the panel is too narrow for both (960x540)
         add(new SideBySide(settings(t), side(t), UiTheme.space("sm"), 0f, false)).top().left().colspan(2);
         row();
@@ -525,34 +551,7 @@ public class TacticSheetScreenTable extends VisTable {
         VisTable col = new VisTable(true);
         col.setName(SIDE);
         float w = UiTheme.size("tactics.side.w");
-        TeamSheet sheet = sheet();
-        if (save != null) { // TAC-06: the familiarity line (word, stars, the layers on hover)
-            FamiliarityLine fam = new FamiliarityLine(save, club, t);
-            fam.setName(FAMILIARITY);
-            col.add(fam).left().row();
-        } else {
-            rated(col, "tac_sheet_familiarity", LanguageModLoader.getValue("tac_sheet_no_value"), null, FAMILIARITY,
-                    "tip_tac_sheet_familiarity");
-        }
-        TacticSheetView.Rated fit = TacticSheetView.fit(club, sheet, t, catalogue);
-        rated(col, "tac_sheet_fit", LanguageModLoader.getValue(fit.wordKey()), fit, FIT, "tip_tac_sheet_fit");
-        TacticSheetView.Rated cx = TacticSheetView.complexityRating(t, catalogue);
-        rated(col, "tac_sheet_complexity", LanguageModLoader.format(cx.wordKey(), (int) cx.value()), cx, COMPLEXITY,
-                "tip_tac_sheet_complexity");
-
-        StringBuilder says = new StringBuilder();
-        for (TacticSheetView.Line l : TacticSheetView.captainSays(save, club, sheet, t, catalogue)) {
-            if (says.length() > 0) {
-                says.append(' ');
-            }
-            says.append(LanguageModLoader.format(l.key(), l.args().toArray()));
-        }
-        VisLabel captainHead = CompetitionUi.dim(LanguageModLoader.getValue("tac_sheet_captain_says"));
-        col.add(captainHead).left().padTop(UiTheme.space("xs")).row();
-        VisLabel captain = new WrapLabel(says.toString());
-        captain.setName(CAPTAIN);
-        captain.setWrap(true);
-        col.add(captain).left().width(w).row();
+        // TB-05: familiarity, Fit, Complexity and the captain's comment moved to TacticGaugesBar above the board
 
         VisTable detail = new VisTable();
         detail.setName(DETAIL);
@@ -596,20 +595,6 @@ public class TacticSheetScreenTable extends VisTable {
             col.add(CompetitionUi.dim(LanguageModLoader.getValue("tac_sheet_no_notes"))).left().row();
         }
         return col;
-    }
-
-    private void rated(VisTable col, String labelKey, String word, TacticSheetView.Rated rated, String name,
-            String tipKey) {
-        VisTable row = new VisTable(true);
-        row.add(UiTooltips.tip(CompetitionUi.dim(LanguageModLoader.getValue(labelKey)), tipKey)).left()
-                .width(UiTheme.size("col.number"));
-        VisLabel value = new WrapLabel(word);
-        value.setName(name);
-        row.add(value).left();
-        if (rated != null && rated.stars().seen()) {
-            row.add(PerceptionCard.stars(rated.stars())).left();
-        }
-        col.add(row).left().row();
     }
 
     /** the eleven places in their lines, forwards at the top; a press cycles the note of that kind of place */
