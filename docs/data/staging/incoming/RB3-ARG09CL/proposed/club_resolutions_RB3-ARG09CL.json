@@ -1,0 +1,314 @@
+{
+  "batch": "RB3-ARG09CL",
+  "note": "Resolves the -ar-unresolved ids of RB3-ARG09R/09B/12R/12B/16R/16B/20R/20B not resolved by RB3-ARG73CL/77CL/81CL/85CL/91CL (or 67F), plus the decodes of the RSSSF town codes left open by RB3-ARG91CL. action: absent = new resolution; replace = replaces the stub named in replacesClubId; confirm = a 91CL fold kept with the code evidence; enrich = a 91CL stub kept with more data in clubs.json. uses = rows carrying the id in the CSVs; seasons = the season labels (a year, or Y-YY).",
+  "resolutions": [
+    {
+      "unresolvedId": "atletico-parana-ar-unresolved",
+      "uses": 114,
+      "seasons": [
+        "2015",
+        "2016",
+        "2016-17"
+      ],
+      "resolution": "same club as an existing id",
+      "clubId": "atletico-parana",
+      "confidence": "probable",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Paran%C3%A1",
+        "https://www.rsssf.org/tablesa/argall.html"
+      ],
+      "notes": "RB3-ARG09CL: printed \"Atlético Paraná\" (Primera B Nacional 2015, 2016, 2016-17 in RB3-ARG12B / 16B). es Wikipedia \"Club Atlético Paraná\" (Paraná, Entre Ríos; founded 16 Jun 1907): Federal A 2014 and \"Primera B Nacional 2015, 2016 y 2016/17\", the same seasons. Target `atletico-parana` is in the incoming folder of RB3-ARG67F: fold that batch first. Not `atletico-parana-san-nicolas` nor `atletico-parana-zarate`."
+    },
+    {
+      "unresolvedId": "mercedes-buenos-aires-ar-unresolved",
+      "uses": 57,
+      "seasons": [
+        "2022",
+        "2023"
+      ],
+      "resolution": "same club as an existing id",
+      "clubId": "club-mercedes-mercedes",
+      "confidence": "probable",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Mercedes",
+        "https://www.rsssf.org/tablesa/arg2022.html"
+      ],
+      "notes": "RB3-ARG09CL: printed \"Mercedes\" with \"headquarters printed: Mercedes, B\" in the Primera D 2022 and 2023 (RB3-ARG20B). es Wikipedia \"Club Mercedes\" (Mercedes, Buenos Aires; founded 12 May 1875): \"En abril de 2022, fue invitado a disputar los torneos de la AFA ... Primera D\", Primera C from 2024. Same club RB3-ARG91CL staged as `club-mercedes-mercedes` (its incoming folder: fold it first). Not `atletico-mercedes` (a 1988 Mercedes club) nor `del-progreso-mercedes`."
+    },
+    {
+      "unresolvedId": "uai-urquiza-ar-unresolved",
+      "uses": 563,
+      "seasons": [
+        "2009-10",
+        "2010-11",
+        "2011-12",
+        "2012-13",
+        "2013-14",
+        "2014",
+        "2015",
+        "2016",
+        "2016-17",
+        "2017-18",
+        "2018-19",
+        "2019-20",
+        "2020",
+        "2021",
+        "2022",
+        "2023"
+      ],
+      "resolution": "same club as an existing id",
+      "clubId": "ferrocarril-urquiza",
+      "confidence": "probable",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Deportivo_UAI_Urquiza",
+        "https://www.rsssf.org/tablesa/argclub.html"
+      ],
+      "notes": "RB3-ARG09CL: printed \"UAI Urquiza\" (Primera D 2009-10 champion, Primera C 2010-13, B Metro, 2009-10 to 2023). es Wikipedia \"Club Deportivo UAI Urquiza\": founded 21 May 1950 as \"Club Deportivo Social y Cultural Ferrocarril Urquiza\" (Villa Lynch), in AFA since 1970 (Primera D); in Aug 2009 it merged with Club Deportivo UAI to form UAI Urquiza. The RB3-ARG85CL stub `ferrocarril-urquiza` (Villa Lynch, Primera D 1986-88) is that club under its earlier name: the PM adds a nameHistory entry \"UAI Urquiza\" from 2009 (year printed: Aug 2009 merger). Not `jj-urquiza-1965` (Caseros)."
+    },
+    {
+      "unresolvedId": "real-pilar-ar-unresolved",
+      "uses": 213,
+      "seasons": [
+        "2017-18",
+        "2018-19",
+        "2019-20",
+        "2020",
+        "2021",
+        "2022",
+        "2023"
+      ],
+      "resolution": "new club",
+      "clubId": "real-pilar",
+      "name": "Real Pilar",
+      "town": "Pilar",
+      "province": "Buenos Aires",
+      "founded": 2017,
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Real_Pilar_F%C3%BAtbol_Club",
+        "https://www.rsssf.org/tablesa/arg2020.html"
+      ],
+      "notes": "RB3-ARG09CL: es Wikipedia club article \"Real Pilar Fútbol Club\": founded 17 Feb 2017; RSSSF prints \"headquarters printed: Pilar, B\"; debut in the Primera D on 3 Sep 2017 (RB3-ARG16B/20B rows from 2017-18). New record, not `pilar-1965`."
+    },
+    {
+      "unresolvedId": "union-mar-del-plata-ar-unresolved",
+      "uses": 45,
+      "seasons": [
+        "2015"
+      ],
+      "resolution": "new club",
+      "clubId": "union-mar-del-plata",
+      "name": "Unión (Mar del Plata)",
+      "town": "Mar del Plata",
+      "province": "Buenos Aires",
+      "founded": 1926,
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Uni%C3%B3n_(Mar_del_Plata)",
+        "https://www.rsssf.org/tablesa/argclub.html"
+      ],
+      "notes": "RB3-ARG09CL: es Wikipedia club article \"Club Atlético Unión (Mar del Plata)\": founded 1 Dec 1926; Primera B Nacional 2015 and relegated (RB3-ARG12B 2015 promedios \"Relegated\"). Printed \"Unión (MdP)\"."
+    },
+    {
+      "unresolvedId": "ferrocarril-ar-unresolved",
+      "uses": 2,
+      "seasons": [
+        "1994-95",
+        "1997-98"
+      ],
+      "action": "replace",
+      "replacesClubId": "ferrocarril-ar-sin-identificar",
+      "resolution": "same club as an existing id",
+      "clubId": "ferrocarril-concordia",
+      "confidence": "probable",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argclub.html",
+        "https://www.rsssf.org/tablesa/argall.html"
+      ],
+      "notes": "RB3-ARG09CL: printed bare \"Ferrocarril\" (promoted 1994-95, relegated 1997-98). argclub has one bare \"FERROCARRIL\": Concordia (Entre Ríos), founded 28 Sep 1942, III 1995/96-97/98: the exact span. RSSSF argclub (https://www.rsssf.org/tablesa/argclub.html), which lists every club with its seasons per level, is the only RSSSF page that decodes the town codes; no RSSSF page prints a legend of the codes themselves, so each code is settled by the club whose printed span matches the printed promotion and relegation years."
+    },
+    {
+      "unresolvedId": "general-san-martin-ar-unresolved",
+      "uses": 2,
+      "seasons": [
+        "1994-95"
+      ],
+      "action": "replace",
+      "replacesClubId": "general-san-martin-ar-sin-identificar",
+      "resolution": "same club as an existing id",
+      "clubId": "sportivo-general-san-martin-formosa",
+      "confidence": "probable",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argclub.html",
+        "https://www.rsssf.org/tablesa/argall.html"
+      ],
+      "notes": "RB3-ARG09CL: printed bare \"General San Martín\" (promoted 1994-95, relegated 1996-97). argclub \"GENERAL SAN MARTÍN (Formosa) (III)\": Club Sportivo General San Martín, founded 8 Apr 1941, III 1995/96-96/97 (then 2018/19-19/20, 22): the exact span; the founding date equals the staged `sportivo-general-san-martin-formosa` (RB3-ARG73CL). The Gran Buenos Aires club of the same name has no third-level seasons then. RSSSF argclub (https://www.rsssf.org/tablesa/argclub.html), which lists every club with its seasons per level, is the only RSSSF page that decodes the town codes; no RSSSF page prints a legend of the codes themselves, so each code is settled by the club whose printed span matches the printed promotion and relegation years."
+    },
+    {
+      "unresolvedId": "huracan-afa-ar-unresolved",
+      "uses": 2,
+      "seasons": [
+        "1994-95",
+        "2000-01"
+      ],
+      "action": "replace",
+      "replacesClubId": "huracan-afa-sin-identificar",
+      "resolution": "same club as an existing id",
+      "clubId": "huracan-san-rafael",
+      "confidence": "probable",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argclub.html",
+        "https://www.rsssf.org/tablesa/argall.html"
+      ],
+      "notes": "RB3-ARG09CL: printed \"Huracán (AFA)\" (promoted 1994-95, relegated 2001-02). argclub \"HURACÁN (San Rafael)\": Club Atlético Huracán, founded 25 Nov 1925, Liga Sanrafaelina, III 1995/96-2001/02: the exact span; no other Huracán has it (Tres Arroyos III 1999/2000-2000/01, Comodoro Rivadavia III 2005/06, Corrientes III 1999/2000-2001/02). The letters AFA are not expanded by any page read. RSSSF argclub (https://www.rsssf.org/tablesa/argclub.html), which lists every club with its seasons per level, is the only RSSSF page that decodes the town codes; no RSSSF page prints a legend of the codes themselves, so each code is settled by the club whose printed span matches the printed promotion and relegation years."
+    },
+    {
+      "unresolvedId": "independiente-uaq-ar-unresolved",
+      "uses": 2,
+      "seasons": [
+        "2000-01"
+      ],
+      "action": "replace",
+      "replacesClubId": "independiente-uaq-sin-identificar",
+      "resolution": "same club as an existing id",
+      "clubId": "independiente-villa-obrera",
+      "confidence": "probable",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argclub.html",
+        "https://www.rsssf.org/tablesa/argall.html"
+      ],
+      "notes": "RB3-ARG09CL: printed \"Independiente (UAQ)\" (promoted 2001-02, relegated 2002-03). argclub \"INDEPENDIENTE VILLA OBRERA\": Chimbas (San Juan), founded 11 Sep 1935, III 2002/03 only: the exact span; the other Independientes of argclub have no third-level season in 2002/03 (Rivadavia II then; Neuquén III from 2014). The letters UAQ are not expanded by any page read. RSSSF argclub (https://www.rsssf.org/tablesa/argclub.html), which lists every club with its seasons per level, is the only RSSSF page that decodes the town codes; no RSSSF page prints a legend of the codes themselves, so each code is settled by the club whose printed span matches the printed promotion and relegation years."
+    },
+    {
+      "unresolvedId": "talleres-ssj-ar-unresolved",
+      "uses": 1,
+      "seasons": [
+        "2000-01"
+      ],
+      "action": "replace",
+      "replacesClubId": "talleres-ssj-sin-identificar",
+      "resolution": "same club as an existing id",
+      "clubId": "talleres-perico",
+      "confidence": "probable",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argclub.html",
+        "https://www.rsssf.org/tablesa/argall.html"
+      ],
+      "notes": "RB3-ARG09CL: printed \"Talleres (SSJ)\" (promoted 2001-02). argclub \"TALLERES (Perico)\": Club Atlético Talleres, Perico (Jujuy), founded 4 Apr 1944, III 2002/03-08/09: the third level starts 2002/03, i.e. promoted 2001-02; the other Talleres with third-level seasons are Remedios de Escalada (III 1995/96-2008/09) and Córdoba (III 2009/10 on). The letters SSJ are not expanded by any page read (RSSSF prints \"Gimnasia y Esgrima SSJ\" for San Salvador de Jujuy, the capital of the same province). RSSSF argclub (https://www.rsssf.org/tablesa/argclub.html), which lists every club with its seasons per level, is the only RSSSF page that decodes the town codes; no RSSSF page prints a legend of the codes themselves, so each code is settled by the club whose printed span matches the printed promotion and relegation years."
+    },
+    {
+      "unresolvedId": "union-raf-ar-unresolved",
+      "uses": 1,
+      "seasons": [
+        "2000-01"
+      ],
+      "action": "replace",
+      "replacesClubId": "union-raf-sin-identificar",
+      "resolution": "same club as an existing id",
+      "clubId": "union-sunchales",
+      "confidence": "probable",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argclub.html",
+        "https://www.rsssf.org/tablesa/argall.html",
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Uni%C3%B3n_(Sunchales)"
+      ],
+      "notes": "RB3-ARG09CL: printed \"Unión (Raf)\" (promoted 2002-03). argclub \"UNIÓN (Sunchales) (III)\": III 2003/04-11/12: the third level starts 2003/04, i.e. promoted 2002-03; no other Unión has it (Santiago del Estero III 1995/96-96/97, Villa Krause III 2014-). Sunchales is in the Liga Rafaelina (the es article of RB3-ARG91CL: \"Unión (S)\"), so \"Raf\" is probably the league; that reading is not printed by RSSSF. New record `union-sunchales`. RSSSF argclub (https://www.rsssf.org/tablesa/argclub.html), which lists every club with its seasons per level, is the only RSSSF page that decodes the town codes; no RSSSF page prints a legend of the codes themselves, so each code is settled by the club whose printed span matches the printed promotion and relegation years."
+    },
+    {
+      "unresolvedId": "huracan-oyo-ar-unresolved",
+      "uses": 2,
+      "seasons": [
+        "1997-98",
+        "2000-01"
+      ],
+      "action": "confirm",
+      "resolution": "same club as an existing id",
+      "clubId": "huracan-tres-arroyos",
+      "confidence": "probable",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argclub.html",
+        "https://www.rsssf.org/tablesa/argall.html"
+      ],
+      "notes": "RB3-ARG09CL: kept. argclub \"HURACÁN (Tres Arroyos)\": III 1999/2000-2000/01 (promoted 1998-99), II 2001/02-03/04 and 05/06-06/07, I 2004/05: the printed promotions 1998-99 and 2000-01 and the \"Huracán (OYO)\" relegations in the second-level list all fit; no other Huracán does. \"OYO\" is the end of \"arrOYOs\" (Tres Arroyos); that reading is mine, not printed."
+    },
+    {
+      "unresolvedId": "san-martin-sma-ar-unresolved",
+      "uses": 3,
+      "seasons": [
+        "1994-95",
+        "2003-04"
+      ],
+      "action": "confirm",
+      "resolution": "same club as an existing id",
+      "clubId": "club-atletico-san-martin-mendoza",
+      "confidence": "probable",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argclub.html",
+        "https://www.rsssf.org/tablesa/argall.html"
+      ],
+      "notes": "RB3-ARG09CL: kept. argclub \"SAN MARTÍN (San Martín - Mendoza)\": Club Atlético San Martín, founded 22 Oct 1927, San Martín (Mendoza), III 1995/96-96/97 and 2006/07, II 1997/98-2005/06: promoted 1996-97 and relegated 2005-06 exactly as printed. \"SMa\" is probably the town San Martín (printed town of the club page), not expanded by RSSSF."
+    },
+    {
+      "unresolvedId": "san-martin-mco-ar-unresolved",
+      "uses": 2,
+      "seasons": [
+        "1994-95",
+        "1997-98"
+      ],
+      "action": "confirm",
+      "resolution": "same club as an existing id",
+      "clubId": "san-martin-monte-coman",
+      "confidence": "probable",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argclub.html",
+        "https://www.rsssf.org/tablesa/argall.html"
+      ],
+      "notes": "RB3-ARG09CL: kept, now with province. argclub \"SAN MARTÍN (Monte Comán)\": Monte Comán (Mendoza), III 1997/98-98/99, Torneo Argentino A 1996/97 (final stage): promoted 1996-97, relegated 1998-99 as printed. \"MCo\" = Monte Comán."
+    },
+    {
+      "unresolvedId": "central-rio-segundo-ar-unresolved",
+      "uses": 2,
+      "seasons": [
+        "1991-92"
+      ],
+      "action": "enrich",
+      "resolution": "new club",
+      "clubId": "central-rio-segundo",
+      "confidence": "unverified",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argclub.html"
+      ],
+      "notes": "RB3-ARG09CL: stub kept, argclub founding date and league added to the stub (clubs.json)."
+    },
+    {
+      "unresolvedId": "san-martin-el-banado-ar-unresolved",
+      "uses": 4,
+      "seasons": [
+        "1992-93"
+      ],
+      "action": "enrich",
+      "resolution": "new club",
+      "clubId": "san-martin-el-banado",
+      "confidence": "unverified",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argclub.html"
+      ],
+      "notes": "RB3-ARG09CL: stub kept, argclub: Catamarca, founded 3 Apr 1942 (clubs.json)."
+    },
+    {
+      "unresolvedId": "san-lorenzo-formosa-ar-unresolved",
+      "uses": 2,
+      "seasons": [
+        "1991-92"
+      ],
+      "action": "enrich",
+      "resolution": "new club",
+      "clubId": "san-lorenzo-formosa",
+      "confidence": "unverified",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argclub.html"
+      ],
+      "notes": "RB3-ARG09CL: stub kept, argclub: Formosa, founded 30 Apr 1960 (clubs.json)."
+    }
+  ]
+}
