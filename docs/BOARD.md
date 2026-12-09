@@ -85,7 +85,8 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | RB3-ARG09B | lower levels 2009-10 to 2011-12: Nacional B, B Metropolitana, Primera C and D (RSSSF arg2..arg5-2010..2012; same shapes as RB3-ARG06B) | merged (research a1a901439) | 4,382 rows: B Nacional + B Metro 2009-12, C + D 2009-11 (C/D 2011-12 not on RSSSF), 62 movements; printed faults noted |
 | RB3-ARG91CL | resolve the -ar-unresolved clubs of RB3-ARG91B, 94B, 97B, 97B2, 00R, 00B, 03B, 06B not resolved by 73CL/77CL/81CL/85CL (same method as RB3-ARG85CL) | running | `b3/R-RB3-ARG91CL` |
 | RB3-ARG12B | lower levels 2012-13 to 2015: Nacional B, B Metropolitana, Primera C and D (RSSSF; same shapes as RB3-ARG06B/09B) | running | `b3/R-RB3-ARG12B` |
-| RB3-ARG20R | Primera 2020 Copa de la LPF, 2021, 2022, 2023 (Copa de la Liga + league): tables, results, promedios, relegation, finals (RSSSF arg2021.., same shapes as RB3-ARG16R) | running | `b3/R-RB3-ARG20R` |
+| RB3-ARG20R | Primera 2020 Copa de la LPF, 2021, 2022, 2023 (Copa de la Liga + league): tables, results, promedios, relegation, finals (RSSSF arg2021.., same shapes as RB3-ARG16R) | merged (research cfe431d09) | 1,806 results, 399 table rows all re-sum, promedios 2022 + 2023, qualification; Copa Boca 20, Colon 21, Boca 22, Rosario Central 23; Liga River 21, Boca 22, River 23 |
+| RB3-ARG16B | lower levels 2016 to 2019-20 (Primera Nacional, B Metro, C, D) + Primera C/D 2011-12 from es Wikipedia (RSSSF; same shapes as RB3-ARG09B/12B) | running | `b3/R-RB3-ARG16B` |
 | RB3-NAT-FROM | first OFFICIAL international per side of core/internationals/sides.json: date, opponent, venue; two reads (RSSSF / federation / national-team pages; no Wikidata); output proposed/sides_from_RB3-NAT-FROM.json for the WS PM to apply (NAT-24b's 28 `from` dates are placeholders) | todo | |
 
 ## Ready to take (2026-12-05 evening, WS PM; either machine, claim above first; D69: no freeze)
