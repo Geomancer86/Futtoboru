@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| FIX-RED-LAYOUT (Finances/FitPaneCheck/Preview1965/ScreenSweep red), FIX-UXWALKER (262 findings), FIX-WATCH-CAPTURE (replay test), FIX-ARGREV-01 (Argentine names, trades, player staff), TAC66-24 (ECS man-marking) | WS (gaffer session, PM since 10 Dec) | `ws/FIX-RED-LAYOUT`, `ws/FIX-UXWALKER`, `ws/FIX-WATCH-CAPTURE`, `ws/FIX-ARGREV-01`, `ws/TAC66-24` | 2026-12-10 |
+| WS paused (weekly usage 94%, producer 10 Dec): no WS lanes until the reset; parked WIP branches `ws/ASM-19` (plan only), `ws/ASM-22` (WIP, never compiled), `ws/ASM-25` (bases only), `ws/TAC66-26` (WIP, interchange not working: see WS log) | WS (gaffer session, PM) | parked | 2026-12-10 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | TS-02a/b (B3 next v2; 5.4b): a - August First XI v Reserves trial match, up to 4 trialists, AI too (Opus); b - 1889+ gate (~£19, placeholder) + paper line per trialist | BOOK3PRO | `b3/TS-02a` | 2026-12-07 |
 
@@ -149,14 +149,17 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | RB3-NAT-ARG3 | Argentina national side 1973-80 (D88): match list (date, opponent, venue, competition as named then, score) and line-ups (XI + subs) as printed, two reads where possible; appearances linked only where the page prints the mans club for that match and that club-season squad holds exactly one man of that name, else new records; no Wikidata | running | `b3/R-RB3-NAT-ARG3` |
 | RB3-ARG-CLUBIDS2 | settle the 193 unsure name-subset club pairs of RB3-ARG-CLUBIDS (town-less id vs town-qualified id) by printed town/league per season, most-used first; plus the Americo Tesorieri Catamarca-vs-La Rioja source conflict; no Wikidata, no edits outside its folder | running | `b3/R-RB3-ARG-CLUBIDS2` |
 
-## WS bug queue: Argentine career review (ARG-REV, 2026-12-10; D31 bugs first; cards in futtoboru-private/review-arg)
+## WS bug queue: England 1965 career review (ENG-REV, 2026-12-10; D31 bugs first; after the reset)
 | Card | What | Size |
 |---|---|---|
-| ARGREV-01 | generated committee/staff/referees with English names and trades in Argentina | M (claimed: FIX-ARGREV-01, with 12) |
-| ARGREV-12 | player club starts with 6 empty staff posts while AI clubs have trainers | M |
-| ARGREV-02/03/04 | English rules timeline, "1893 amateur" body text, History opens on England 1925-26 | M |
-| ARGREV-11 | duplicate papers + "August trials" in January (10/19/20 merged) | S |
-| ARGREV-13/14/15/16/17 | wage limits contradict, £/gold line on Finances, Club Info blanks, "Boys worth watching" header, English address forms | S |
+| ENGREV-07 | 282 "a rival changes its trainer" letters in 91 days (TrainerHiring.java:99): player's league or a digest | S |
+| ENGREV-08/09/10/11 | History opens on 1925-26; Rules list shows 1874-91 laws; Laws screen prints raw sources; Competitions lists 1898 test matches, "Unknown"/"UEFA T1" | M |
+| ENGREV-12 | 1888 committee/secretary words on 1965 screens (Home, Candidates, Personal Details, recruit tips, chairman/president, HYPE_STAFF, secretary's desk) | M |
+| ENGREV-13/21 | Liverpool 1965 ground rented £100/yr, "Vast", stand £600 / floodlights £12,000, "Mr Duckworth" lease; £100 wage band and cup-tie aim are 1888 scale | M |
+| ENGREV-14/15/16 | "Seasons served 0"; Celtic "only 20 men, short of a side"; other country's draw/fixture letters | S |
+| ENGREV-17/18/19/20 | Finances "Ruinous" beside "Wealthy", friendly gate mismatch; US date order in en_uk; place/form before the season; "young Young ... Ian Young" | S |
+| ARG67-08c | sourced Primera line-ups replace carried-forward 1967 squads (research HOLD 70 club-seasons) | M |
+| ASM-23/24, TAC66-27/29, CAL-66 | next politics/tactics cards once the parked WIP lands | - |
 
 ## Ready to take (2026-12-05 evening, WS PM; either machine, claim above first; D69: no freeze)
 **1965 era (D72/D73), in dependency order; WS pulls 4 at a time, B3 may claim any card whose deps are merged:**
