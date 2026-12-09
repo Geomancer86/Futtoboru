@@ -48,3 +48,7 @@ Unsure pairs for the PM: `germinal-rawson` vs the existing `germinal-trelew-ar-u
 1. Primera C/D 1991-94 league results from Biblioteca del Futbol Argentino; Primera C/D 1994-95 onward from the same es article series.
 2. Nacional B / B Metro 1994-95 to 1996-97 (arg2-95.., arg3-95..) with the same scripts.
 3. Resolve the new and older `-ar-unresolved` ids with club pages (es Wikipedia), starting with the unsure pairs above.
+
+## Fold (RB3-ARG91B, 2026-12-09)
+- `incoming/RB3-ARG91B/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.

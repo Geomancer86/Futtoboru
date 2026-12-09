@@ -68,3 +68,7 @@ Rule: 3 for a win, 1 a draw, printed deductions subtracted. W/D/L, gf, ga and po
 - The pages also print the Nacional B (second level) and lower tables; only the promotion playoffs (1997-98) and the third/fourth promotion-relegation playoff (1999-2000) are staged. The 1999-2000 second-level finals (First and Second Promotion finals, whose losers Quilmes and Belgrano played) are on a separate RSSSF page not read.
 - Second source (es Wikipedia, El Grafico) not read; the printed typos listed above are therefore flagged, not corrected.
 - Not staged: the 1999 Copa Libertadores 2000 slot rule behind the Gimnasia LP v River Plate match (the page prints no rule).
+
+## Fold (RB3-ARG97R, 2026-12-09)
+- `incoming/RB3-ARG97R/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.
