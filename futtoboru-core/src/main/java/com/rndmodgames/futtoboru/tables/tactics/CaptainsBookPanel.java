@@ -105,7 +105,7 @@ public class CaptainsBookPanel extends VisTable {
         } else {
             adherence.setColor(UiTheme.color("state.critical"));
         }
-        head.add(adherence).left();
+        head.add(adherence).left().minWidth(WrapLabel.narrowest()); // REV65-12: a long captain name ends in "..."
         if (rated.stars().seen()) {
             head.add(PerceptionCard.stars(rated.stars())).left();
         }

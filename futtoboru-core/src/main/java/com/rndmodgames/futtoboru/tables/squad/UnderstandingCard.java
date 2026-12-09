@@ -57,7 +57,8 @@ public class UnderstandingCard extends VisTable {
                         name(squad, p.b())));
                 pair.setName("cohesionPair" + shown);
                 pair.setColor(UiTheme.color("text.muted"));
-                add(pair).left().colspan(2);
+                pair.setWrap(true); // REV65-12: two long names wrap instead of pinning the screen wider than its pane
+                add(pair).left().colspan(2).growX().minWidth(WrapLabel.narrowest());
                 row();
                 shown++;
             }
