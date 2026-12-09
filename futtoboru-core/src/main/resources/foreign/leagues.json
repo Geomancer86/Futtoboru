@@ -323,10 +323,16 @@
                 ]
               },
               {
-                "kind": "semi-finals"
+                "kind": "semi-finals",
+                "pairs": ["A1-B2", "B1-A2"],
+                "venue": "neutral",
+                "tie": "penalties"
               },
               {
-                "kind": "final"
+                "kind": "final",
+                "pairs": ["SF1-SF2"],
+                "venue": "neutral",
+                "tie": "penalties"
               }
             ],
             "sources": [
@@ -351,10 +357,16 @@
                 ]
               },
               {
-                "kind": "semi-finals"
+                "kind": "semi-finals",
+                "pairs": ["A1-B2", "B1-A2"],
+                "venue": "neutral",
+                "tie": "penalties"
               },
               {
-                "kind": "final"
+                "kind": "final",
+                "pairs": ["SF1-SF2"],
+                "venue": "neutral",
+                "tie": "penalties"
               }
             ],
             "sources": [
@@ -379,10 +391,16 @@
                 ]
               },
               {
-                "kind": "semi-final"
+                "kind": "semi-final",
+                "pairs": ["A2-B1"],
+                "venue": "neutral",
+                "tie": "penalties"
               },
               {
-                "kind": "final"
+                "kind": "final",
+                "pairs": ["A1-SF1"],
+                "venue": "neutral",
+                "tie": "penalties"
               }
             ],
             "sources": [

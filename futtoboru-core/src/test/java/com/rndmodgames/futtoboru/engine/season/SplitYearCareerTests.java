@@ -330,6 +330,62 @@ class SplitYearCareerTests extends BaseTest {
         }
     }
 
+    /** ARG67-16: the knock-out is the printed pairings read from the zone places and the data, a champion is crowned */
+    @Test
+    void theNacionalKnockOutPairsTheZonePlacesAsTheDataPrintsAndCrownsTheChampion() {
+        for (int year = 1970; year <= 1972; year++) {
+            ForeignLeagues.Split split = ForeignLeagues.split(ForeignLeagues.ARGENTINA, year);
+            ForeignLeagues.Split.Stage semiStage = split.second(year, ForeignLeagues.Split.SEMI_FINALS) != null
+                    ? split.second(year, ForeignLeagues.Split.SEMI_FINALS)
+                    : split.second(year, ForeignLeagues.Split.SEMI_FINAL);
+            ForeignLeagues.Split.Stage finalStage = split.second(year, ForeignLeagues.Split.FINAL);
+            assertFalse(semiStage.pairs().isEmpty(), year + ": the semi-finals print their pairings");
+            assertEquals(ForeignLeagues.Split.TIE_PENALTIES, semiStage.tie(), year + ": the tie rule is read from data");
+            CompetitionEdition nac = SplitYear.nacionalOf(game, ForeignLeagues.ARGENTINA, year);
+            List<List<Long>> places = SplitYear.zonePlaces(nac);
+            Map<String, Match> ko = new LinkedHashMap<>();
+            for (CupSection sec : nac.getSections()) {
+                for (Long id : sec.getClubIds()) {
+                    Club c = game.getClubById(id);
+                    for (Match m : c.getPlayedMatches()) {
+                        if (m.getBracketPath() != null && m.getCompetitionEditionId().equals(nac.getId())
+                                && (m.getBracketPath().startsWith(SplitYear.NAC_SEMI)
+                                        || m.getBracketPath().equals(SplitYear.NAC_FINAL))) {
+                            ko.put(m.getBracketPath(), m);
+                        }
+                    }
+                }
+            }
+            int n = 1;
+            for (String pair : semiStage.pairs()) {
+                Match m = ko.get(SplitYear.NAC_SEMI + n++);
+                assertNotNull(m, year + " semi-final " + pair);
+                assertEquals(place(places, pair.split("-")[0]), m.getHomeClubId(), year + " " + pair + " home");
+                assertEquals(place(places, pair.split("-")[1]), m.getAwayClubId(), year + " " + pair + " away");
+                assertNotNull(m.getVenue(), year + ": the semi-final is on a neutral ground");
+            }
+            Match fin = ko.get(SplitYear.NAC_FINAL);
+            assertNotNull(fin, year + " final");
+            String fp = finalStage.pairs().get(0);
+            for (int side = 0; side < 2; side++) {
+                String t = fp.split("-")[side];
+                Long expected = t.startsWith("SF")
+                        ? SplitYear.knockOutWinner(ko.get(SplitYear.NAC_SEMI + t.substring(2)), null,
+                                ForeignLeagues.Split.TIE_PENALTIES)
+                        : place(places, t);
+                assertEquals(expected, side == 0 ? fin.getHomeClubId() : fin.getAwayClubId(), year + " final " + fp);
+            }
+            assertNotNull(fin.getVenue(), year + ": the final is on a neutral ground");
+            assertEquals(SplitYear.knockOutWinner(fin, null, ForeignLeagues.Split.TIE_PENALTIES), nac.getChampionsId(),
+                    year + ": the final's winner is the champion");
+            assertEquals(nac.getChampionsId(), late.get(year).nacChampion());
+        }
+    }
+
+    private static Long place(List<List<Long>> places, String token) {
+        return places.get(token.charAt(0) - 'A').get(Integer.parseInt(token.substring(1)) - 1);
+    }
+
     @Test
     void the1970PetitTorneoFeedsTheNacionalAndTheTableCrownsTheMetropolitano() {
         Late y = late.get(1970);

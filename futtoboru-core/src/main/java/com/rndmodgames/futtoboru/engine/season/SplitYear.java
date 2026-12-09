@@ -1090,6 +1090,39 @@ public final class SplitYear {
         return out;
     }
 
+    /** ARG67-16: the tie rule a knock-out stage prints ({@code table} when none) */
+    private static String tieOf(ForeignLeagues.Split.Stage st) {
+        return st != null && st.tie() != null ? st.tie() : ForeignLeagues.Split.TIE_TABLE;
+    }
+
+    /**
+     * ARG67-16: the club a printed pairing token names: {@code A1} the first zone's winner, {@code B2} the second
+     * zone's runner-up, {@code SF1} the first semi-final's winner; {@code side} 0 is the home club of "X-Y"
+     */
+    private static Long pairClub(List<CupSection> sections, List<Match> semis, List<LeagueStandingRow> merged,
+            String pair, int side, String semiTie) {
+        String token = pair.split("-")[side];
+        if (token.startsWith("SF")) {
+            return knockOutWinner(semis.get(Integer.parseInt(token.substring(2)) - 1), merged, semiTie);
+        }
+        int zone = Math.min(token.charAt(0) - 'A', sections.size() - 1);
+        int place = Integer.parseInt(token.substring(1));
+        return top(sections.get(zone), place).get(place - 1);
+    }
+
+    /**
+     * ARG67-16: the winner of a one-match knock-out tie under the stage's printed tie rule: a draw goes to
+     * penalties (a fixed coin of the match, so a replay of the day decides alike) or to the club higher in the table
+     * (placeholder, D30)
+     */
+    static Long knockOutWinner(Match m, List<LeagueStandingRow> table, String tie) {
+        if (ForeignLeagues.Split.TIE_PENALTIES.equals(tie) && n(m.getHomeGoals()) == n(m.getAwayGoals())) {
+            boolean home = ((m.getId() * 0x9E3779B97F4A7C15L) >>> 63) == 0;
+            return home ? m.getHomeClubId() : m.getAwayClubId();
+        }
+        return winner(m, table);
+    }
+
     /** ARG67-14: the zoned Nacional's days: zone tables, the semi-final(s), the final, the champion */
     private static void stepZonedNacional(SaveGame game, League primera, CompetitionEdition nac,
             ForeignLeagues.Split split, int year, MessageManager messages) {
@@ -1115,19 +1148,29 @@ public final class SplitYear {
             }
         }
         semis.sort(Comparator.comparing(Match::getBracketPath));
-        boolean two = split.second(year, ForeignLeagues.Split.SEMI_FINALS) != null;
-        boolean one = split.second(year, ForeignLeagues.Split.SEMI_FINAL) != null;
+        ForeignLeagues.Split.Stage semiStage = split.second(year, ForeignLeagues.Split.SEMI_FINALS);
+        boolean two = semiStage != null;
+        if (!two) {
+            semiStage = split.second(year, ForeignLeagues.Split.SEMI_FINAL);
+        }
+        boolean one = !two && semiStage != null;
+        ForeignLeagues.Split.Stage finalStage = split.second(year, ForeignLeagues.Split.FINAL);
+        String semiTie = tieOf(semiStage);
+        String finalTie = tieOf(finalStage);
         LocalDate lastZoneDay = lastDay(zone);
-        CupSection a = sections.get(0);
-        CupSection b = sections.get(sections.size() - 1);
         if ((two || one) && semis.isEmpty()) {
             List<Match> made = new ArrayList<>();
             LocalDate day = lastZoneDay.plusDays(7);
-            if (two) {
-                made.add(match(game, top(a, 2).get(0), top(b, 2).get(1), day, competition, nac.getId(), NAC_SEMI + "1"));
-                made.add(match(game, top(b, 2).get(0), top(a, 2).get(1), day, competition, nac.getId(), NAC_SEMI + "2"));
-            } else { // the first zone's winner waits in the final: its runner-up v the second zone's winner
-                made.add(match(game, top(a, 2).get(1), top(b, 1).get(0), day, competition, nac.getId(), NAC_SEMI + "1"));
+            List<String> pairs = !semiStage.pairs().isEmpty() ? semiStage.pairs()
+                    : two ? List.of("A1-B2", "B1-A2") : List.of("A2-B1"); // the default shapes when no pairs are printed
+            int n = 1;
+            for (String p : pairs) {
+                Match sm = match(game, pairClub(sections, semis, merged, p, 0, semiTie),
+                        pairClub(sections, semis, merged, p, 1, semiTie), day, competition, nac.getId(), NAC_SEMI + n++);
+                if (ForeignLeagues.Split.VENUE_NEUTRAL.equals(semiStage.venue())) {
+                    sm.setVenue(neutralGround(game, merged, sm.getHomeClubId(), sm.getAwayClubId(), null));
+                }
+                made.add(sm);
             }
             schedule(game, made);
             return;
@@ -1136,21 +1179,16 @@ public final class SplitYear {
             return;
         }
         if (fin == null) {
-            Long w1;
-            Long w2;
             LocalDate when = lastZoneDay.plusDays((two || one) ? 10 : 7);
-            if (two) {
-                w1 = winner(semis.get(0), merged);
-                w2 = winner(semis.get(1), merged);
-            } else if (one) {
-                w1 = top(a, 1).get(0);
-                w2 = winner(semis.get(0), merged);
-            } else {
-                w1 = top(a, 1).get(0);
-                w2 = top(b, 1).get(0);
-            }
+            String pair = finalStage != null && !finalStage.pairs().isEmpty() ? finalStage.pairs().get(0)
+                    : two ? "SF1-SF2" : one ? "A1-SF1" : "A1-B1";
+            Long w1 = pairClub(sections, semis, merged, pair, 0, semiTie);
+            Long w2 = pairClub(sections, semis, merged, pair, 1, semiTie);
             Match f = match(game, w1, w2, when, competition, nac.getId(), NAC_FINAL);
-            f.setVenue(neutralGround(game, merged, w1, w2, null));
+            if (finalStage == null || ForeignLeagues.Split.VENUE_NEUTRAL.equals(finalStage.venue())
+                    || finalStage.venue() == null) {
+                f.setVenue(neutralGround(game, merged, w1, w2, null));
+            }
             schedule(game, List.of(f));
             nac.setEndDate(when.atTime(23, 0));
             return;
@@ -1158,11 +1196,11 @@ public final class SplitYear {
         if (!Boolean.TRUE.equals(fin.getIsPlayed())) {
             return;
         }
-        Long champion = winner(fin, merged);
+        Long champion = knockOutWinner(fin, merged, finalTie);
         Long runnerUp = champion.equals(fin.getHomeClubId()) ? fin.getAwayClubId() : fin.getHomeClubId();
         List<Long> first = new ArrayList<>(List.of(champion, runnerUp));
         for (Match s : semis) {
-            first.add(winner(s, merged).equals(s.getHomeClubId()) ? s.getAwayClubId() : s.getHomeClubId());
+            first.add(knockOutWinner(s, merged, semiTie).equals(s.getHomeClubId()) ? s.getAwayClubId() : s.getHomeClubId());
         }
         List<LeagueStandingRow> rows = reorder(merged, first);
         nac.setFinalStandings(rows);

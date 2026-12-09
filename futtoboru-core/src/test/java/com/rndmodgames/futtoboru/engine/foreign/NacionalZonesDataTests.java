@@ -44,6 +44,22 @@ class NacionalZonesDataTests {
         }
     }
 
+    /** ARG67-16: each year's knock-out prints its pairings, tie rule and venue as data */
+    @Test
+    void theKnockOutOf1970To1972PrintsItsPairingsTieRuleAndVenue() {
+        List<List<String>> semis = List.of(List.of("A1-B2", "B1-A2"), List.of("A1-B2", "B1-A2"), List.of("A2-B1"));
+        List<String> finals = List.of("SF1-SF2", "SF1-SF2", "A1-SF1");
+        for (int year = 1970; year <= 1972; year++) {
+            ForeignLeagues.Split split = ForeignLeagues.split(ForeignLeagues.ARGENTINA, year);
+            ForeignLeagues.Split.Stage s = split.second(year, year == 1972 ? ForeignLeagues.Split.SEMI_FINAL
+                    : ForeignLeagues.Split.SEMI_FINALS);
+            assertEquals(semis.get(year - 1970), s.pairs(), year + " semi-final pairings");
+            assertEquals(List.of(finals.get(year - 1970)), split.second(year, ForeignLeagues.Split.FINAL).pairs());
+            assertEquals(ForeignLeagues.Split.TIE_PENALTIES, s.tie());
+            assertEquals(ForeignLeagues.Split.VENUE_NEUTRAL, s.venue());
+        }
+    }
+
     @Test
     void aYearWithNoListedMembersKeepsTheEmptyList() {
         ForeignLeagues.Split.Stage s = new ForeignLeagues.Split.Stage(ForeignLeagues.Split.ZONES, 2, 2, 0, 0, 0);

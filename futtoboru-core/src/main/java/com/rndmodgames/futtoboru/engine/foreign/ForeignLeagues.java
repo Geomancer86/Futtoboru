@@ -942,13 +942,29 @@ public final class ForeignLeagues {
          * @param legs     playoff, round-robin, zones: matches between each two clubs (1, or 2 home and away)
          * @param members  zones (ARG67-15): the club data ids of each zone as printed (one list per zone; empty: dealt
          *                 in a snake by entry order); a listed club outside the world or the field is skipped
+         * @param pairs    semi-finals/semi-final/final (ARG67-16): the printed pairings, home first, as "A1-B2" (zone
+         *                 letter and final place) or "SF1" (the winner of the first semi-final); empty: the default shape
+         * @param tie      semi-finals/semi-final/final: {@link #TIE_TABLE} (default) or {@link #TIE_PENALTIES}
+         * @param venue    semi-finals/semi-final/final: {@link #VENUE_NEUTRAL}, or null for the first club's ground
          */
         public record Stage(String kind, int zones, int qualify, int clubs, int position, int legs,
-                List<List<String>> members) {
+                List<List<String>> members, List<String> pairs, String tie, String venue) {
+            public Stage(String kind, int zones, int qualify, int clubs, int position, int legs,
+                    List<List<String>> members) {
+                this(kind, zones, qualify, clubs, position, legs, members, List.of(), null, null);
+            }
+
             public Stage(String kind, int zones, int qualify, int clubs, int position, int legs) {
                 this(kind, zones, qualify, clubs, position, legs, List.of());
             }
         }
+
+        /** ARG67-16 tie rule: a drawn match goes to the club higher in the table (the default, placeholder) */
+        public static final String TIE_TABLE = "table";
+        /** ARG67-16 tie rule: a drawn match is settled by penalties (after extra time where printed) */
+        public static final String TIE_PENALTIES = "penalties";
+        /** ARG67-16 venue: the knock-out match is played on a neutral ground */
+        public static final String VENUE_NEUTRAL = "neutral";
 
         /** the stages of the years {@code from}..{@code until} */
         public record StageBlock(int from, int until, List<Stage> stages) {

@@ -277,7 +277,8 @@ public final class ForeignLeagueManifest {
             List<ForeignLeagues.Split.Stage> stages = new ArrayList<>();
             for (JsonValue st = c.get("stages") == null ? null : c.get("stages").child; st != null; st = st.next) {
                 stages.add(new ForeignLeagues.Split.Stage(st.getString("kind"), st.getInt("zones", 0),
-                        st.getInt("qualify", 0), st.getInt("clubs", 0), st.getInt("position", 0), st.getInt("legs", 1), members(st.get("members"))));
+                        st.getInt("qualify", 0), st.getInt("clubs", 0), st.getInt("position", 0), st.getInt("legs", 1), members(st.get("members")), strings(st.get("pairs")),
+                        st.getString("tie", null), st.getString("venue", null)));
             }
             out.add(new ForeignLeagues.Split.StageBlock(from, Integer.parseInt(c.getString("until", c.getString("from"))),
                     Collections.unmodifiableList(stages)));
@@ -287,6 +288,15 @@ public final class ForeignLeagueManifest {
                     new ForeignLeagues.Split.Stage(ForeignLeagues.Split.ZONES, legacyZones, 2, 0, 0, 0),
                     new ForeignLeagues.Split.Stage(ForeignLeagues.Split.SEMI_FINALS, 0, 0, 0, 0, 0),
                     new ForeignLeagues.Split.Stage(ForeignLeagues.Split.FINAL, 0, 0, 0, 0, 0))));
+        }
+        return Collections.unmodifiableList(out);
+    }
+
+    /** ARG67-16: a knock-out stage's printed {@code pairs} (empty: none given) */
+    private static List<String> strings(JsonValue list) {
+        List<String> out = new ArrayList<>();
+        for (JsonValue c = list == null ? null : list.child; c != null; c = c.next) {
+            out.add(c.asString());
         }
         return Collections.unmodifiableList(out);
     }
