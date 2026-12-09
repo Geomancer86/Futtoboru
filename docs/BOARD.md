@@ -39,8 +39,8 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | RB3-ARG65CD | Primera C and D 1965-66: results where printed, squads where printed | merged (research 1d2ba798f) | es Wikipedia: C 1965+66 306+306 results, D 1965 228 + playoff 3, D 1966 248; D zone tables; re-sum = develop's C/D tables; 6 GP-PP awards without score; C 1965 Reducido winner not printed |
 | RB3-ARG66B | Primera B 1967-72 (+ check of develop's 1966 B files): club lists, tables, results, promotion (RSSSF second-level sections) | merged (research 85b918764) | RSSSF arg2-66..72: 17 tables, 1,821 results 1967-72 + 1966 dates overlay/promedios/playoff; 13/17 re-sum (4 printed-table faults noted); develop 1966 B Tigre v Central Cordoba 10 Dec: RSSSF 1-1 vs es Wikipedia 3-0 |
 | RB3-ARG67F | finals and deciders 1967-68: scorers, line-ups, referees (RSSSF arg67/arg68); es Wikipedia season pages as second source (attendances, venues); resolve Huracan (CNQ) and Atletico de la Juventud via argint67/68 | running | `b3/R-RB3-ARG67F` |
-| RB3-ARG67CD | Primera C and D 1967-72: tables, results, promotion (es Wikipedia season articles, RSSSF arg2/arg3 pages; same shapes as RB3-ARG65CD) | running | `b3/R-RB3-ARG67CD` |
-| RB3-ARG65SC | top scorers and referees 1965-72, all four levels, as printed (RSSSF + es Wikipedia) | todo | |
+| RB3-ARG67CD | Primera C and D 1967-72: tables, results, promotion (es Wikipedia season articles, RSSSF arg2/arg3 pages; same shapes as RB3-ARG65CD) | merged (research 77138884d) | es Wikipedia: C 2,070 results + 26 tables, D 16 tables + brackets (no D results printed), movements, participants; printed-table faults noted; 6 -ar-unresolved clubs; Talleres RE id duplicate in staging |
+| RB3-ARG65SC | top scorers and referees 1965-72, all four levels, as printed (RSSSF + es Wikipedia) | running | `b3/R-RB3-ARG65SC` |
 | RB3-ARG69SQ | Primera squads and men 1969-70 (Metro + Nacional clubs), ids reused, AFA chronicle PDFs first | todo | |
 
 ## Ready to take (2026-12-05 evening, WS PM; either machine, claim above first; D69: no freeze)
