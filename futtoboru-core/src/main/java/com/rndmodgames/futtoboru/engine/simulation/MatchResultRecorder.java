@@ -173,6 +173,8 @@ public class MatchResultRecorder {
                         homeClub));
         // GP-05a: results per shape and book, both clubs (data only)
         com.rndmodgames.futtoboru.engine.report.ShapeRecords.afterMatch(game, match);
+        // TAC66-18: results per instruction step, both clubs (data only)
+        com.rndmodgames.futtoboru.engine.report.StepRecords.afterMatch(game, match);
         // TAC-07: both sides' men learn each other (data only, no draw: results unchanged)
         com.rndmodgames.futtoboru.engine.team.Cohesion.afterMatch(game, match);
         // TAC-06: both clubs learn the tactics they played, by minutes in force (data only, no draw)
