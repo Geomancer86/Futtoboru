@@ -1,0 +1,314 @@
+[
+  {
+    "id": "posts-football-association-1900",
+    "body": "football-association",
+    "from": "1900-01-01",
+    "until": "1950-01-01",
+    "posts": [
+      {
+        "id": "trainer",
+        "count": 1,
+        "appointedBy": "committee"
+      }
+    ],
+    "dualRole": "forbidden",
+    "friendlyRule": "body-arranges",
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-16 (D30): placeholder. A national trainer from 1900 (the earliest era this side kept one is not yet researched); no physio, doctor, assistant or scouts before 1950. Dual role 'forbidden' keeps the current behaviour (a national post leaves the club) until researched."
+  },
+  {
+    "id": "posts-football-association-1950",
+    "body": "football-association",
+    "from": "1950-01-01",
+    "posts": [
+      {
+        "id": "trainer",
+        "count": 1,
+        "appointedBy": "committee"
+      },
+      {
+        "id": "assistant",
+        "count": 1,
+        "appointedBy": "committee"
+      },
+      {
+        "id": "physio",
+        "count": 1,
+        "appointedBy": "committee"
+      },
+      {
+        "id": "doctor",
+        "count": 1,
+        "appointedBy": "committee"
+      },
+      {
+        "id": "scout",
+        "count": 2,
+        "appointedBy": "committee"
+      }
+    ],
+    "dualRole": "forbidden",
+    "friendlyRule": "body-arranges",
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-16 (D30): placeholder staff posts for this side from 1950 (trainer, assistant, physio, doctor, two scouts), not yet dated by research. No budget row (NAT-17). Dual role 'forbidden' keeps the current behaviour until researched."
+  },
+  {
+    "id": "posts-scottish-fa-1900",
+    "body": "scottish-fa",
+    "from": "1900-01-01",
+    "until": "1950-01-01",
+    "posts": [
+      {
+        "id": "trainer",
+        "count": 1,
+        "appointedBy": "committee"
+      }
+    ],
+    "dualRole": "forbidden",
+    "friendlyRule": "body-arranges",
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-16 (D30): placeholder. A national trainer from 1900 (the earliest era this side kept one is not yet researched); no physio, doctor, assistant or scouts before 1950. Dual role 'forbidden' keeps the current behaviour (a national post leaves the club) until researched."
+  },
+  {
+    "id": "posts-scottish-fa-1950",
+    "body": "scottish-fa",
+    "from": "1950-01-01",
+    "posts": [
+      {
+        "id": "trainer",
+        "count": 1,
+        "appointedBy": "committee"
+      },
+      {
+        "id": "assistant",
+        "count": 1,
+        "appointedBy": "committee"
+      },
+      {
+        "id": "physio",
+        "count": 1,
+        "appointedBy": "committee"
+      },
+      {
+        "id": "doctor",
+        "count": 1,
+        "appointedBy": "committee"
+      },
+      {
+        "id": "scout",
+        "count": 2,
+        "appointedBy": "committee"
+      }
+    ],
+    "dualRole": "forbidden",
+    "friendlyRule": "body-arranges",
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-16 (D30): placeholder staff posts for this side from 1950 (trainer, assistant, physio, doctor, two scouts), not yet dated by research. No budget row (NAT-17). Dual role 'forbidden' keeps the current behaviour until researched."
+  },
+  {
+    "id": "posts-fa-wales-1900",
+    "body": "fa-wales",
+    "from": "1900-01-01",
+    "until": "1950-01-01",
+    "posts": [
+      {
+        "id": "trainer",
+        "count": 1,
+        "appointedBy": "committee"
+      }
+    ],
+    "dualRole": "forbidden",
+    "friendlyRule": "body-arranges",
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-16 (D30): placeholder. A national trainer from 1900 (the earliest era this side kept one is not yet researched); no physio, doctor, assistant or scouts before 1950. Dual role 'forbidden' keeps the current behaviour (a national post leaves the club) until researched."
+  },
+  {
+    "id": "posts-fa-wales-1950",
+    "body": "fa-wales",
+    "from": "1950-01-01",
+    "posts": [
+      {
+        "id": "trainer",
+        "count": 1,
+        "appointedBy": "committee"
+      },
+      {
+        "id": "assistant",
+        "count": 1,
+        "appointedBy": "committee"
+      },
+      {
+        "id": "physio",
+        "count": 1,
+        "appointedBy": "committee"
+      },
+      {
+        "id": "doctor",
+        "count": 1,
+        "appointedBy": "committee"
+      },
+      {
+        "id": "scout",
+        "count": 2,
+        "appointedBy": "committee"
+      }
+    ],
+    "dualRole": "forbidden",
+    "friendlyRule": "body-arranges",
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-16 (D30): placeholder staff posts for this side from 1950 (trainer, assistant, physio, doctor, two scouts), not yet dated by research. No budget row (NAT-17). Dual role 'forbidden' keeps the current behaviour until researched."
+  },
+  {
+    "id": "posts-irish-fa-1900",
+    "body": "irish-fa",
+    "from": "1900-01-01",
+    "until": "1950-01-01",
+    "posts": [
+      {
+        "id": "trainer",
+        "count": 1,
+        "appointedBy": "committee"
+      }
+    ],
+    "dualRole": "forbidden",
+    "friendlyRule": "body-arranges",
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-16 (D30): placeholder. A national trainer from 1900 (the earliest era this side kept one is not yet researched); no physio, doctor, assistant or scouts before 1950. Dual role 'forbidden' keeps the current behaviour (a national post leaves the club) until researched."
+  },
+  {
+    "id": "posts-irish-fa-1950",
+    "body": "irish-fa",
+    "from": "1950-01-01",
+    "posts": [
+      {
+        "id": "trainer",
+        "count": 1,
+        "appointedBy": "committee"
+      },
+      {
+        "id": "assistant",
+        "count": 1,
+        "appointedBy": "committee"
+      },
+      {
+        "id": "physio",
+        "count": 1,
+        "appointedBy": "committee"
+      },
+      {
+        "id": "doctor",
+        "count": 1,
+        "appointedBy": "committee"
+      },
+      {
+        "id": "scout",
+        "count": 2,
+        "appointedBy": "committee"
+      }
+    ],
+    "dualRole": "forbidden",
+    "friendlyRule": "body-arranges",
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-16 (D30): placeholder staff posts for this side from 1950 (trainer, assistant, physio, doctor, two scouts), not yet dated by research. No budget row (NAT-17). Dual role 'forbidden' keeps the current behaviour until researched."
+  },
+  {
+    "id": "posts-afa-1900",
+    "body": "argentine-association-football-league",
+    "from": "1900-01-01",
+    "until": "1950-01-01",
+    "posts": [
+      {
+        "id": "trainer",
+        "count": 1,
+        "appointedBy": "committee"
+      }
+    ],
+    "dualRole": "forbidden",
+    "friendlyRule": "body-arranges",
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-16 (D30): placeholder. A national trainer from 1900 (the earliest era this side kept one is not yet researched); no physio, doctor, assistant or scouts before 1950. Dual role 'forbidden' keeps the current behaviour (a national post leaves the club) until researched."
+  },
+  {
+    "id": "posts-afa-1950",
+    "body": "argentine-association-football-league",
+    "from": "1950-01-01",
+    "posts": [
+      {
+        "id": "trainer",
+        "count": 1,
+        "appointedBy": "committee"
+      },
+      {
+        "id": "assistant",
+        "count": 1,
+        "appointedBy": "committee"
+      },
+      {
+        "id": "physio",
+        "count": 1,
+        "appointedBy": "committee"
+      },
+      {
+        "id": "doctor",
+        "count": 1,
+        "appointedBy": "committee"
+      },
+      {
+        "id": "scout",
+        "count": 2,
+        "appointedBy": "committee"
+      }
+    ],
+    "dualRole": "forbidden",
+    "friendlyRule": "body-arranges",
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-16 (D30): placeholder staff posts for this side from 1950 (trainer, assistant, physio, doctor, two scouts), not yet dated by research. No budget row (NAT-17). Dual role 'forbidden' keeps the current behaviour until researched."
+  },
+  {
+    "id": "posts-fai-1950",
+    "body": "fai",
+    "from": "1950-01-01",
+    "posts": [
+      {
+        "id": "trainer",
+        "count": 1,
+        "appointedBy": "committee"
+      },
+      {
+        "id": "assistant",
+        "count": 1,
+        "appointedBy": "committee"
+      },
+      {
+        "id": "physio",
+        "count": 1,
+        "appointedBy": "committee"
+      },
+      {
+        "id": "doctor",
+        "count": 1,
+        "appointedBy": "committee"
+      },
+      {
+        "id": "scout",
+        "count": 2,
+        "appointedBy": "committee"
+      }
+    ],
+    "dualRole": "forbidden",
+    "friendlyRule": "body-arranges",
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-16 (D30): placeholder staff posts for this side from 1950 (trainer, assistant, physio, doctor, two scouts), not yet dated by research. No budget row (NAT-17). Dual role 'forbidden' keeps the current behaviour until researched."
+  }
+]

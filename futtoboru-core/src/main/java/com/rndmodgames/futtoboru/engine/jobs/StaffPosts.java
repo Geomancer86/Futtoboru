@@ -146,6 +146,11 @@ public final class StaffPosts {
         return Math.max(0, Math.min(1, f));
     }
 
+    /** NAT-16: @return the share of a post's effect this man gives ({@link #FLOOR} to 1; 0 for no man) */
+    public static double shareOfEffect(Person man, String post) {
+        return man == null ? 0 : FLOOR + (1 - FLOOR) * share(man, post);
+    }
+
     /** @return the share of the post's effect the club's man gives (0 with the post empty) */
     static double strength(SaveGame game, Club club, String post) {
         Person man = game != null && club != null ? holderOf(game, club, post) : null;

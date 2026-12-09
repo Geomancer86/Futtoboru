@@ -52,6 +52,13 @@ public class NationalDeskScreenTable extends VisTable {
     public static final String ARRANGE_REPLY_NAME = "nat-desk-arrange-reply";
     /** the last answer to an offer, kept across the rebuild */
     private String reply;
+    /** NAT-16: the staff card and its pieces (a post's card, its short list button, a man, his Hire button) */
+    public static final String STAFF_NAME = NationalStaffCard.CARD_NAME;
+    public static final String STAFF_NONE_NAME = NationalStaffCard.NONE_NAME;
+    public static final String STAFF_SLOT_NAME = NationalStaffCard.SLOT_NAME;
+    public static final String STAFF_SHOW_NAME = NationalStaffCard.SHOW_NAME;
+    public static final String STAFF_MAN_NAME = NationalStaffCard.CANDIDATE_NAME;
+    public static final String STAFF_HIRE_NAME = NationalStaffCard.HIRE_NAME;
 
     /** the words of the standing bands 1..5 (D46: a word with its stars) */
     private static final String[] CONFIDENCE_KEYS = { "nat_conf_1", "nat_conf_2", "nat_conf_3", "nat_conf_4",
@@ -65,6 +72,7 @@ public class NationalDeskScreenTable extends VisTable {
     public void setMenuManager(com.rndmodgames.futtoboru.menu.MainMenuManager menuManager) {
         this.menuManager = menuManager;
     }
+    private final NationalStaffCard staffCard = new NationalStaffCard();
 
     public NationalDeskScreenTable(Game parent) {
         super(true);
@@ -101,6 +109,10 @@ public class NationalDeskScreenTable extends VisTable {
         line(post, club != null ? LanguageModLoader.format("nat_desk_club_too", club.getName())
                 : LanguageModLoader.getValue("nat_desk_no_club"), "text.secondary");
         content.add(post).padLeft(pad).padTop(UiTheme.space("md")).left().row();
+
+        VisTable staff = staffCard.build(save, desk.country(), Futtoboru.randomOf((Futtoboru) game),
+                this::updateDynamicComponents); // NAT-16
+        content.add(staff).padLeft(pad).padTop(UiTheme.space("md")).left().row();
 
         VisTable standing = card(STANDING_NAME, LanguageModLoader.getValue("nat_desk_standing"));
         String word = LanguageModLoader.getValue(CONFIDENCE_KEYS[desk.confidenceBand() - 1]);

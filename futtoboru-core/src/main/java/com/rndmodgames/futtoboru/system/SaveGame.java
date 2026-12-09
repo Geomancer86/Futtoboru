@@ -344,6 +344,8 @@ public class SaveGame implements Serializable {
     private List<com.rndmodgames.futtoboru.engine.internationals.NationalManagers.News> nationalManagerNews;
     /** NAT-15 (D88): the player's watch list, named squad and XI for his national side (optional; absent in older saves). */
     private List<com.rndmodgames.futtoboru.engine.internationals.NationalSideState> nationalSides;
+    /** NAT-16: the national staff posts, optional (null in older saves) */
+    private List<com.rndmodgames.futtoboru.engine.internationals.NationalStaff.Slot> nationalStaff;
     /** NAT-14a (D88): the national post the player holds, with or without a club (saveVersion 16; null: none). */
     private com.rndmodgames.futtoboru.engine.internationals.NationalPost nationalPost;
     /** NAT-18 (D88): the friendlies and tour matches the player's national manager arranged (optional; absent in older saves). */
@@ -1094,6 +1096,14 @@ public class SaveGame implements Serializable {
             nationalManagers = new ArrayList<>();
         }
         return nationalManagers;
+    }
+
+    /** @return the national staff slots (never null, live list) */
+    public List<com.rndmodgames.futtoboru.engine.internationals.NationalStaff.Slot> getNationalStaff() {
+        if (nationalStaff == null) {
+            nationalStaff = new ArrayList<>();
+        }
+        return nationalStaff;
     }
 
     /** @return the national managers' appointments and dismissals, oldest first (never null, live list) */
