@@ -48,7 +48,8 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | RB3-ARG73R | Metropolitano and Nacional 1973-76: tables, results, finals, relegation, Regional qualifiers (RSSSF raw HTML, same shapes as RB3-ARG69R) | merged (research 525385799) | 2,789 results, 28 tables (24 printed re-sum, 1973 computed), qualifiers; champions Huracan/Rosario C. 73, Newells/San Lorenzo 74, River 75 x2, Boca 76 x2; 84 -ar-unresolved Regional clubs; 1973 Tucuman derby printed twice |
 | RB3-ARG73B | Primera B 1973-76: tables, results, promotion/relegation (RSSSF arg2-73..76 raw HTML, same shapes as RB3-ARG66B) | merged (research 23e114742) | RSSSF arg2-73..76: 1,524 results, 24 tables (re-sum; printed faults noted), playoffs, promotion tournaments, 22 movements; 1 unresolved (Deportivo Armenio) |
 | RB3-ARG73CL | resolve the 84 -ar-unresolved Regional/Nacional guest clubs of RB3-ARG73R (es Wikipedia club pages, RSSSF argint73..76), same file shape as RB3-ARG67F's club_resolutions | running | `b3/R-RB3-ARG73CL` |
-| RB3-ARG73CD | Primera C and D 1973-76: tables, results, promotion (es Wikipedia season articles + RSSSF arg3/arg4 pages; same shapes as RB3-ARG67CD) | running | `b3/R-RB3-ARG73CD` |
+| RB3-ARG73CD | Primera C and D 1973-76: tables, results, promotion (es Wikipedia season articles + RSSSF arg3/arg4 pages; same shapes as RB3-ARG67CD) | merged (research 3f0b0ee47) | es Wikipedia: C 1,428 results + 7 tables (2 printed faults), D 12 tables + 2 playoffs (no D results anywhere); RSSSF 1976 agrees; 7 new -ar-unresolved |
+| RB3-ARG77R | Metropolitano and Nacional 1977-80: tables, results, finals, relegation, Regional qualifiers (RSSSF raw HTML, same shapes as RB3-ARG73R) | running | `b3/R-RB3-ARG77R` |
 
 ## Ready to take (2026-12-05 evening, WS PM; either machine, claim above first; D69: no freeze)
 **1965 era (D72/D73), in dependency order; WS pulls 4 at a time, B3 may claim any card whose deps are merged:**
