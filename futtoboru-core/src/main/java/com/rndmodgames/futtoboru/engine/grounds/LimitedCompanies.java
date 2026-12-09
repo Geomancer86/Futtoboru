@@ -270,7 +270,7 @@ public final class LimitedCompanies {
         }
         if ((GroundLease.BREWER.equals(lease.getLandlordKind()) || GroundLease.LANDOWNER.equals(lease.getLandlordKind()))
                 && lease.getLandlordName() != null) {
-            return "Mr " + lease.getLandlordName();
+            return LanguageModLoader.getValue("form_of_address_title") + " " + lease.getLandlordName();
         }
         return null;
     }
@@ -284,7 +284,7 @@ public final class LimitedCompanies {
         }
         CommitteeMember m = new CommitteeMember();
         String[] parts = name.split(" ", 2);
-        m.setName(parts.length > 1 ? parts[0] : "Mr");
+        m.setName(parts.length > 1 ? parts[0] : LanguageModLoader.getValue("form_of_address_title"));
         m.setLastname(parts.length > 1 ? parts[1] : name);
         m.setRole(CommitteeMember.MEMBER);
         m.setOccupation("merchant");

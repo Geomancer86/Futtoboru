@@ -105,6 +105,25 @@ class FixArgrev01Tests extends BaseTest {
     }
 
     @Test
+    void anArgentineLandlordIsSrAndAnEnglishOneStaysMr() {
+        com.rndmodgames.futtoboru.data.GroundLease lease = new com.rndmodgames.futtoboru.data.GroundLease();
+        lease.setLandlordKind(com.rndmodgames.futtoboru.data.GroundLease.BREWER);
+        lease.setLandlordName("Ashworth");
+        try {
+            LanguageModLoader.useCountry("argentina");
+            String text = com.rndmodgames.futtoboru.engine.grounds.GroundLeases.landlordText(lease);
+            assertFalse(text.contains("Mr"), text);
+            assertTrue(text.startsWith("Sr. Ashworth"), text);
+            assertEquals("Sr.", LanguageModLoader.getValue("form_of_address_title"));
+            LanguageModLoader.useCountry("england");
+            assertTrue(com.rndmodgames.futtoboru.engine.grounds.GroundLeases.landlordText(lease).startsWith("Mr Ashworth"));
+            assertEquals("Mr", LanguageModLoader.getValue("form_of_address_title"));
+        } finally {
+            LanguageModLoader.useCountry(null);
+        }
+    }
+
+    @Test
     void englandKeepsItsOwnNamesAndTrades() {
         assertTrue(CommitteeTrades.tradesOf("england", 1888).isEmpty(), "England keeps the built-in trades");
         Country england = DatabaseLoader.getInstance().getCountryByDataId("england");

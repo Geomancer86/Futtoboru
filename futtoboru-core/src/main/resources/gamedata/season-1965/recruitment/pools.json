@@ -217,7 +217,8 @@
       "rosario-central",
       "club-atletico-union-santa-fe",
       "colon-santa-fe",
-      "atenas-santo-tome"
+      "atenas-santo-tome",
+      "coronel-aguirre-rosario"
     ],
     "size": 24,
     "monthly": 2,
@@ -280,7 +281,8 @@
       "sportivo-belgrano-san-francisco",
       "instituto-atletico-central-cordoba",
       "club-atletico-general-paz-juniors",
-      "racing-cordoba-1965"
+      "racing-cordoba-1965",
+      "estudiantes-de-rio-cuarto"
     ],
     "size": 14,
     "monthly": 1,
@@ -391,7 +393,46 @@
       "club-atletico-olimpo",
       "penarol-san-juan-1965",
       "sporting-bahia-blanca-1965",
-      "sportivo-guzman-1965"
+      "sportivo-guzman-1965",
+      "1-de-mayo-formosa",
+      "atletico-de-la-juventud-alianza-san-juan",
+      "atletico-parana",
+      "atletico-policial-catamarca",
+      "atletico-uruguay-concepcion-del-uruguay",
+      "cipolletti",
+      "club-atletico-patronato",
+      "comunicaciones-paso-de-los-libres",
+      "conferpet-chubut",
+      "defensores-del-oeste-san-luis",
+      "del-progreso-mercedes",
+      "deportivo-mandiyu",
+      "el-chocon-neuquen",
+      "el-ciclon-carmen-de-patagones",
+      "estrella-berisso",
+      "estudiantes-la-rioja",
+      "estudiantes-san-luis",
+      "ferrocarril-ycf-rio-gallegos",
+      "germinal-rawson",
+      "huracan-corrientes",
+      "independiente-jujuy",
+      "independiente-neuquen",
+      "j-m-estrada-formosa",
+      "juventud-unida-concordia",
+      "juventud-unida-universitario-san-luis",
+      "luis-jorge-fontana-formosa",
+      "racing-trelew",
+      "rioja-juniors-la-rioja",
+      "rivadavia-estacion-america",
+      "rosario-puerto-belgrano-punta-alta",
+      "sarmiento-catamarca",
+      "sarmiento-resistencia",
+      "sportivo-patria-formosa",
+      "talleres-canadon-seco-santa-cruz",
+      "talleres-juniors-comodoro-rivadavia",
+      "union-la-rioja",
+      "velez-sarsfield-catamarca",
+      "villa-congreso-viedma",
+      "villa-cubas-catamarca"
     ],
     "size": 18,
     "monthly": 1,
@@ -433,6 +474,6 @@
       "https://www.rsssf.org/tablesa/arg65.html",
       "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1965_(Argentina)"
     ],
-    "notes": "FIX-ARG65-POOLS: an Argentine pool region of the professional era (from 1931, placeholder): men born here take Argentine names of their birth decade (no community); born abroad in Italy, Spain, Uruguay or Paraguay at placeholder shares. Size, arrivals, kinds, club patterns and shares are placeholders (D30). ER66-06c: the Nacional interior clubs of 1967-72 that sit in the 1965 world in no league join their region (Belgrano and Talleres to Córdoba; Santiago del Estero, Chaco, San Juan, Mendoza, Tucumán, Mar del Plata and Ingeniero White here). Batch 46: the eight interior clubs added by ARG67-04/04b (Posadas, Barranqueras, Salta, Comodoro Rivadavia, Trelew, Jujuy, San Juan) join arg-interior. Batch 47: ARG67-19's invited 1969-70 Copa Argentina clubs join by their province (Córdoba province to arg-cordoba, Santo Tomé to arg-rosario-santa-fe, the rest, Buenos Aires province outside the capital area included, to arg-interior)."
+    "notes": "FIX-ARG65-POOLS: an Argentine pool region of the professional era (from 1931, placeholder): men born here take Argentine names of their birth decade (no community); born abroad in Italy, Spain, Uruguay or Paraguay at placeholder shares. Size, arrivals, kinds, club patterns and shares are placeholders (D30). ER66-06c: the Nacional interior clubs of 1967-72 that sit in the 1965 world in no league join their region (Belgrano and Talleres to Córdoba; Santiago del Estero, Chaco, San Juan, Mendoza, Tucumán, Mar del Plata and Ingeniero White here). Batch 46: the eight interior clubs added by ARG67-04/04b (Posadas, Barranqueras, Salta, Comodoro Rivadavia, Trelew, Jujuy, San Juan) join arg-interior. Batch 47: ARG67-19's invited 1969-70 Copa Argentina clubs join by their province (Córdoba province to arg-cordoba, Santo Tomé to arg-rosario-santa-fe, the rest, Buenos Aires province outside the capital area included, to arg-interior). FIX-ARGREV-01: the 41 interior clubs of the RB3-ARG67F batch (regional leagues and Nacional invitations) join their province region (Rio Cuarto to arg-cordoba, Rosario to arg-rosario-santa-fe, the rest here); placeholder per D30."
   }
 ]

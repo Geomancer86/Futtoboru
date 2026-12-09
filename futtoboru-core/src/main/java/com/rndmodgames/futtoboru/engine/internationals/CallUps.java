@@ -336,7 +336,7 @@ public final class CallUps {
         String person = row == null ? null : row.person();
         String man = fullName(pick.player());
         if (person != null && !person.isBlank()) {
-            String mr = "Mr " + person.substring(person.lastIndexOf(' ') + 1);
+            String mr = LanguageModLoader.getValue("form_of_address_title") + " " + person.substring(person.lastIndexOf(' ') + 1);
             if ("manager".equals(mode)) {
                 return LanguageModLoader.format("msg_callup_text_manager", country, pick.fixture().competition(), man,
                         date, mr);
