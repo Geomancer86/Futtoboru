@@ -1,0 +1,2288 @@
+[
+  {
+    "club": "club-atletico-independiente",
+    "printed": "Osvaldo Alejandro PEREZ",
+    "id": "(new man)",
+    "kind": "same-id-at-two-clubs",
+    "keptFor": "all-boys",
+    "keptId": "osvaldo-alejandro-perez-1865",
+    "note": "the same existing id matched this printed name at two 1977 clubs; the weaker match is staged as a new man"
+  },
+  {
+    "club": "racing-club-avellaneda",
+    "printed": "Roque Alberto AVALLAY",
+    "id": "(new man)",
+    "kind": "same-id-at-two-clubs",
+    "keptFor": "chacarita-juniors",
+    "keptId": "roque-alberto-avallay-1865",
+    "note": "the same existing id matched this printed name at two 1977 clubs; the weaker match is staged as a new man"
+  },
+  {
+    "club": "talleres-cordoba",
+    "printed": "Miguel Ángel BORDON",
+    "id": "(new man)",
+    "kind": "same-id-at-two-clubs",
+    "keptFor": "chacarita-juniors",
+    "keptId": "miguel-angel-bordon-1865",
+    "note": "the same existing id matched this printed name at two 1977 clubs; the weaker match is staged as a new man"
+  },
+  {
+    "club": "racing-club-avellaneda",
+    "printed": "Jorge Amadeo ROSSI",
+    "id": "(new man)",
+    "kind": "same-id-at-two-clubs",
+    "keptFor": "club-atletico-atlanta",
+    "keptId": "jorge-amadeo-rossi-1865",
+    "note": "the same existing id matched this printed name at two 1977 clubs; the weaker match is staged as a new man"
+  },
+  {
+    "club": "club-atletico-belgrano",
+    "printed": "Carlos Alberto DEMARTA",
+    "id": "(new man)",
+    "kind": "same-id-at-two-clubs",
+    "keptFor": "club-atletico-temperley",
+    "keptId": "carlos-alberto-demarta-1865",
+    "note": "the same existing id matched this printed name at two 1977 clubs; the weaker match is staged as a new man"
+  },
+  {
+    "club": "club-atletico-belgrano",
+    "printed": "Juan Carlos GARCIA SANGENIS",
+    "id": "(new man)",
+    "kind": "same-id-at-two-clubs",
+    "keptFor": "club-atletico-temperley",
+    "keptId": "juan-carlos-garcia-sangenis-1865",
+    "note": "the same existing id matched this printed name at two 1977 clubs; the weaker match is staged as a new man"
+  },
+  {
+    "club": "quilmes-cricket-club",
+    "printed": "Carlos Oscar PACHAME",
+    "id": "(new man)",
+    "kind": "same-id-at-two-clubs",
+    "keptFor": "club-atletico-lanus",
+    "keptId": "carlos-oscar-pachame-1865",
+    "note": "the same existing id matched this printed name at two 1977 clubs; the weaker match is staged as a new man"
+  },
+  {
+    "club": "club-atletico-san-martin-tucuman",
+    "printed": "Arsenio Julio RIBECA",
+    "id": "(new man)",
+    "kind": "same-id-at-two-clubs",
+    "keptFor": "club-atletico-lanus",
+    "keptId": "arsenio-julio-ribeca-1865",
+    "note": "the same existing id matched this printed name at two 1977 clubs; the weaker match is staged as a new man"
+  },
+  {
+    "club": "racing-club-avellaneda",
+    "printed": "Daniel Horacio MARANGONI",
+    "id": "(new man)",
+    "kind": "same-id-at-two-clubs",
+    "keptFor": "club-atletico-san-martin-tucuman",
+    "keptId": "daniel-horacio-marangoni-1865",
+    "note": "the same existing id matched this printed name at two 1977 clubs; the weaker match is staged as a new man"
+  },
+  {
+    "club": "talleres-cordoba",
+    "printed": "Rubén Ángel GUIBAUDO",
+    "id": "(new man)",
+    "kind": "same-id-at-two-clubs",
+    "keptFor": "club-atletico-temperley",
+    "keptId": "ruben-angel-guibaudo-1865",
+    "note": "the same existing id matched this printed name at two 1977 clubs; the weaker match is staged as a new man"
+  },
+  {
+    "club": "gimnasia-y-esgrima-la-plata",
+    "printed": "Luis Norberto BELVEDERE",
+    "id": "(new man)",
+    "kind": "same-id-at-two-clubs",
+    "keptFor": "club-atletico-temperley",
+    "keptId": "luis-norberto-belvedere-1865",
+    "note": "the same existing id matched this printed name at two 1977 clubs; the weaker match is staged as a new man"
+  },
+  {
+    "club": "estudiantes-la-plata",
+    "printed": "Miguel Ángel REGUERA",
+    "id": "(new man)",
+    "kind": "same-id-at-two-clubs",
+    "keptFor": "quilmes-cricket-club",
+    "keptId": "miguel-angel-reguera-1865",
+    "note": "the same existing id matched this printed name at two 1977 clubs; the weaker match is staged as a new man"
+  },
+  {
+    "club": "all-boys",
+    "printed": "Marcelino Eduardo BRITAPAJA",
+    "id": "marcelino-eduardo-britapaja-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Marcelino Eduardo Britapaja"
+  },
+  {
+    "club": "all-boys",
+    "printed": "Daniel José TAGLIANI",
+    "id": "daniel-jose-tagliani-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865-01-01",
+    "stagedName": "Daniel José Tagliani"
+  },
+  {
+    "club": "all-boys",
+    "printed": "Rubén Oscar PERACCA",
+    "id": "ruben-oscar-peracca-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Rubén Oscar Peracca"
+  },
+  {
+    "club": "all-boys",
+    "printed": "Antonino Rodolfo SPILINGA",
+    "id": "antonino-rodolfo-spilinga-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Antonino Rodolfo Spilinga"
+  },
+  {
+    "club": "all-boys",
+    "printed": "Osvaldo Alejandro PEREZ",
+    "id": "osvaldo-alejandro-perez-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Osvaldo Alejandro Perez"
+  },
+  {
+    "club": "all-boys",
+    "printed": "Jorge Antonio COCH",
+    "id": "jorge-antonio-coch-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865-01-01",
+    "stagedName": "Jorge Antonio Coch"
+  },
+  {
+    "club": "all-boys",
+    "printed": "Horacio Luis AGOSTINELLI",
+    "id": "horacio-luis-agostinelli-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Horacio Luis Agostinelli"
+  },
+  {
+    "club": "all-boys",
+    "printed": "Roberto Jaime ZYWICA",
+    "id": "roberto-jaime-zywica-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Roberto Jaime Zywica"
+  },
+  {
+    "club": "all-boys",
+    "printed": "Héctor Mario BENTRON",
+    "id": "hector-mario-bentron-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865-01-01",
+    "stagedName": "Héctor Mario Bentron"
+  },
+  {
+    "club": "all-boys",
+    "printed": "Adolfo Ricardo MONTERO",
+    "id": "adolfo-ricardo-montero-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Adolfo Ricardo Montero"
+  },
+  {
+    "club": "all-boys",
+    "printed": "Juan Carlos GOMEZ",
+    "id": "juan-carlos-gomez-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Juan Carlos Gomez"
+  },
+  {
+    "club": "argentinos-juniors",
+    "printed": "Hilario Armando BRAVI",
+    "id": "hilario-armando-bravi-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Hilario Armando Bravi"
+  },
+  {
+    "club": "argentinos-juniors",
+    "printed": "Alfonso Dante ROMA",
+    "id": "alfonso-dante-roma-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Alfonso Dante Roma"
+  },
+  {
+    "club": "argentinos-juniors",
+    "printed": "Carlos Roque LIZONDO",
+    "id": "carlos-roque-lizondo-1865",
+    "kind": "probable",
+    "candidates": 2,
+    "born": "1865-01-01",
+    "stagedName": "Carlos Roque Lizondo"
+  },
+  {
+    "club": "argentinos-juniors",
+    "printed": "Pedro Vicente PATTI",
+    "id": "pedro-vicente-patti-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Pedro Vicente Patti"
+  },
+  {
+    "club": "atletico-ledesma-libertador-general-san-martin",
+    "printed": "Carlos Alberto ROLDAN",
+    "id": "carlos-alberto-roldan-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Carlos Alberto Roldan"
+  },
+  {
+    "club": "atletico-ledesma-libertador-general-san-martin",
+    "printed": "Jorge Evaristo AUGIER",
+    "id": "jorge-evaristo-augier-1865",
+    "kind": "probable",
+    "candidates": 2,
+    "born": "1865",
+    "stagedName": "Jorge Evaristo Augier"
+  },
+  {
+    "club": "atletico-ledesma-libertador-general-san-martin",
+    "printed": "Rubén Délfor BEDOGNI",
+    "id": "ruben-delfor-bedogni-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865-01-01",
+    "stagedName": "Rubén Délfor Bedogni"
+  },
+  {
+    "club": "atletico-ledesma-libertador-general-san-martin",
+    "printed": "Pedro Evaristo FARIAS",
+    "id": "pedro-evaristo-farias-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Pedro Evaristo Farias"
+  },
+  {
+    "club": "atletico-ledesma-libertador-general-san-martin",
+    "printed": "Juan Carlos RICO",
+    "id": "juan-carlos-rico-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Juan Carlos Rico"
+  },
+  {
+    "club": "atletico-ledesma-libertador-general-san-martin",
+    "printed": "Armando Andrés GARRIDO",
+    "id": "armando-andres-garrido-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Armando Andrés Garrido"
+  },
+  {
+    "club": "atletico-ledesma-libertador-general-san-martin",
+    "printed": "Jorge Rubén IMAN",
+    "id": "jorge-ruben-iman-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Jorge Rubén Iman"
+  },
+  {
+    "club": "atletico-ledesma-libertador-general-san-martin",
+    "printed": "José Luis GIUSTI",
+    "id": "jose-luis-giusti-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "José Luis Giusti"
+  },
+  {
+    "club": "banfield-athletic-club",
+    "printed": "Alfredo Ricardo ANHIELO",
+    "id": "alfredo-ricardo-anhielo-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865-01-01",
+    "stagedName": "Alfredo Ricardo Anhielo"
+  },
+  {
+    "club": "banfield-athletic-club",
+    "printed": "Norberto Horacio D'ANGELO",
+    "id": "norberto-horacio-d-angelo-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Norberto Horacio D'Ángelo"
+  },
+  {
+    "club": "banfield-athletic-club",
+    "printed": "Pedro Raúl GOMEZ",
+    "id": "pedro-raul-gomez-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Pedro Raúl Gomez"
+  },
+  {
+    "club": "banfield-athletic-club",
+    "printed": "Rubén Antonio SACCONI",
+    "id": "ruben-sacconi-1865",
+    "kind": "probable",
+    "candidates": 2,
+    "born": "1865",
+    "stagedName": "Rubén Antonio Sacconi"
+  },
+  {
+    "club": "banfield-athletic-club",
+    "printed": "Toribio Ramón ADORNO",
+    "id": "toribio-ramon-adorno-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865-01-01",
+    "stagedName": "Toribio Ramón Adorno"
+  },
+  {
+    "club": "banfield-athletic-club",
+    "printed": "Ricardo Ovidio FERLICH",
+    "id": "ricardo-ovidio-ferlich-1865",
+    "kind": "probable",
+    "candidates": 2,
+    "born": "1865-01-01",
+    "stagedName": "Ricardo Ovidio Ferlich"
+  },
+  {
+    "club": "boca-juniors",
+    "printed": "Mario Nicasio ZANABRIA",
+    "id": "mario-zanabria-1948",
+    "kind": "exact-prefix",
+    "candidates": 1,
+    "born": "1948-10-01",
+    "stagedName": "Mario Zanabria"
+  },
+  {
+    "club": "boca-juniors",
+    "printed": "Rubén José SUÑE",
+    "id": "ruben-sune-1947",
+    "kind": "exact-prefix",
+    "candidates": 1,
+    "born": "1947-03-07",
+    "stagedName": "Rubén Suñé"
+  },
+  {
+    "club": "boca-juniors",
+    "printed": "Francisco Pedro Manuel SA",
+    "id": "francisco-sa-1945",
+    "kind": "exact-prefix",
+    "candidates": 1,
+    "born": "1945-10-25",
+    "stagedName": "Francisco Sá"
+  },
+  {
+    "club": "boca-juniors",
+    "printed": "Ernesto Enrique MASTRANGELO",
+    "id": "ernesto-mastrangelo-1948",
+    "kind": "exact-prefix",
+    "candidates": 1,
+    "born": "1948-07-05",
+    "stagedName": "Ernesto Mastrángelo"
+  },
+  {
+    "club": "boca-juniors",
+    "printed": "Hugo Osmar PEROTTI",
+    "id": "hugo-perotti-1865",
+    "kind": "exact-prefix",
+    "candidates": 1,
+    "born": "1865-01-01",
+    "stagedName": "Hugo Perotti"
+  },
+  {
+    "club": "boca-juniors",
+    "printed": "Hugo Orlando GATTI",
+    "id": "hugo-gatti-1944",
+    "kind": "exact-prefix",
+    "candidates": 1,
+    "born": "1944-08-19",
+    "stagedName": "Hugo Gatti"
+  },
+  {
+    "club": "boca-juniors",
+    "printed": "Vicente Alberto PERNIA",
+    "id": "vicente-pernia-1949",
+    "kind": "exact-prefix",
+    "candidates": 1,
+    "born": "1949-04-25",
+    "stagedName": "Vicente Pernía"
+  },
+  {
+    "club": "boca-juniors",
+    "printed": "Carlos José VEGLIO",
+    "id": "carlos-veglio-1946",
+    "kind": "exact-prefix",
+    "candidates": 1,
+    "born": "1946-08-27",
+    "stagedName": "Carlos Veglio"
+  },
+  {
+    "club": "boca-juniors",
+    "printed": "Héctor Oscar BERNABITTI",
+    "id": "hector-bernabitti-1865",
+    "kind": "exact-prefix",
+    "candidates": 1,
+    "born": "1865-01-01",
+    "stagedName": "Héctor Bernabitti"
+  },
+  {
+    "club": "boca-juniors",
+    "printed": "Carlos Alberto RODRIGUEZ",
+    "id": "carlos-rodriguez-1865",
+    "kind": "exact-prefix",
+    "candidates": 1,
+    "born": "1865-01-01",
+    "stagedName": "Carlos Rodríguez"
+  },
+  {
+    "club": "boca-juniors",
+    "printed": "Alberto César TARANTINI",
+    "id": "alberto-tarantini-1955",
+    "kind": "exact-prefix",
+    "candidates": 1,
+    "born": "1955-12-03",
+    "stagedName": "Alberto Tarantini"
+  },
+  {
+    "club": "boca-juniors",
+    "printed": "Jorge José BENITEZ",
+    "id": "jorge-benitez-1865",
+    "kind": "exact-prefix",
+    "candidates": 1,
+    "born": "1865-01-01",
+    "stagedName": "Jorge Benítez"
+  },
+  {
+    "club": "boca-juniors",
+    "printed": "Carlos Enrique ORTIZ",
+    "id": "carlos-ortiz-1865",
+    "kind": "exact-prefix",
+    "candidates": 1,
+    "born": "1865-01-01",
+    "stagedName": "Carlos Ortíz"
+  },
+  {
+    "club": "boca-juniors",
+    "printed": "Aníbal Francisco CIBEYRA",
+    "id": "anibal-francisco-cibeyra-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Aníbal Francisco Cibeyra"
+  },
+  {
+    "club": "boca-juniors",
+    "printed": "Mario Roberto CARBALLO",
+    "id": "mario-roberto-carballo-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865-01-01",
+    "stagedName": "Mario Roberto Carballo"
+  },
+  {
+    "club": "boca-juniors",
+    "printed": "Darío Luis FELMAN",
+    "id": "dario-felman-1951",
+    "kind": "exact-prefix",
+    "candidates": 1,
+    "born": "1951-10-25",
+    "stagedName": "Darío Felman"
+  },
+  {
+    "club": "boca-juniors",
+    "printed": "Jorge Daniel RIBOLZI",
+    "id": "jorge-ribolzi-1865",
+    "kind": "exact-prefix",
+    "candidates": 1,
+    "born": "1865-01-01",
+    "stagedName": "Jorge Ribolzi"
+  },
+  {
+    "club": "boca-juniors",
+    "printed": "Daniel Juan Tomás SILGUERO",
+    "id": "daniel-silguero-1865",
+    "kind": "probable",
+    "candidates": 2,
+    "born": "1865",
+    "stagedName": "Daniel Juan Tomás Silguero"
+  },
+  {
+    "club": "boca-juniors",
+    "printed": "Carlos Roberto SALGUERO",
+    "id": "carlos-salguero-1955",
+    "kind": "exact-prefix",
+    "candidates": 1,
+    "born": "1955-05-10",
+    "stagedName": "Carlos Salguero"
+  },
+  {
+    "club": "chacarita-juniors",
+    "printed": "Carlos Horacio SALINAS",
+    "id": "carlos-horacio-salinas-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865-01-01",
+    "stagedName": "Carlos Horacio Salinas"
+  },
+  {
+    "club": "chacarita-juniors",
+    "printed": "Claudio Darío CASARES",
+    "id": "claudio-dario-casares-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Claudio Darío Casares"
+  },
+  {
+    "club": "chacarita-juniors",
+    "printed": "Hugo Osvaldo PENA",
+    "id": "hugo-osvaldo-pena-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Hugo Osvaldo Pena"
+  },
+  {
+    "club": "chacarita-juniors",
+    "printed": "Roque Alberto AVALLAY",
+    "id": "roque-alberto-avallay-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865-01-01",
+    "stagedName": "Roque Alberto Avallay"
+  },
+  {
+    "club": "chacarita-juniors",
+    "printed": "Miguel Ángel BORDON",
+    "id": "miguel-angel-bordon-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Miguel Ángel Bordon"
+  },
+  {
+    "club": "chacarita-juniors",
+    "printed": "Raúl de la Cruz CHAPARRO",
+    "id": "raul-de-la-cruz-chaparro-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Raúl de la Cruz Chaparro"
+  },
+  {
+    "club": "chacarita-juniors",
+    "printed": "Miguel Ángel ONZARI",
+    "id": "miguel-angel-onzari-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865-01-01",
+    "stagedName": "Miguel Ángel Onzari"
+  },
+  {
+    "club": "cipolletti",
+    "printed": "Carlos Alberto MONTENEGRO",
+    "id": "carlos-alberto-montenegro-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Carlos Alberto Montenegro"
+  },
+  {
+    "club": "cipolletti",
+    "printed": "Norberto Omar ERESUMA",
+    "id": "norberto-omar-eresuma-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865-01-01",
+    "stagedName": "Norberto Omar Eresuma"
+  },
+  {
+    "club": "cipolletti",
+    "printed": "Rodolfo Alfredo JUAREZ",
+    "id": "rodolfo-alfredo-juarez-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865-01-01",
+    "stagedName": "Rodolfo Alfredo Juarez"
+  },
+  {
+    "club": "cipolletti",
+    "printed": "Rubén Alberto FLORES",
+    "id": "ruben-alberto-flores-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865-01-01",
+    "stagedName": "Rubén Alberto Flores"
+  },
+  {
+    "club": "cipolletti",
+    "printed": "Juan Enrique STRAK",
+    "id": "juan-enrique-strak-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Juan Enrique Strak"
+  },
+  {
+    "club": "cipolletti",
+    "printed": "Ramón Gerardo LEDESMA",
+    "id": "ramon-gerardo-ledesma-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Ramón Gerardo Ledesma"
+  },
+  {
+    "club": "circulo-deportivo-mar-del-plata",
+    "printed": "Alejandro Edelmiro MASCAREÑO",
+    "id": "alejandro-edelmiro-mascareno-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Alejandro Edelmiro Mascareño"
+  },
+  {
+    "club": "circulo-deportivo-mar-del-plata",
+    "printed": "Francisco Pablo GALAY",
+    "id": "francisco-pablo-galay-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865-01-01",
+    "stagedName": "Francisco Pablo Galay"
+  },
+  {
+    "club": "circulo-deportivo-mar-del-plata",
+    "printed": "Daniel Osvaldo CUIÑA",
+    "id": "daniel-osvaldo-cuina-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Daniel Osvaldo Cuiña"
+  },
+  {
+    "club": "club-atletico-atlanta",
+    "printed": "Enrique Juan REGGI",
+    "id": "enrique-juan-reggi-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865-01-01",
+    "stagedName": "Enrique Juan Reggi"
+  },
+  {
+    "club": "club-atletico-atlanta",
+    "printed": "Ricardo Roberto MALETTI",
+    "id": "ricardo-roberto-maletti-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Ricardo Roberto Maletti"
+  },
+  {
+    "club": "club-atletico-atlanta",
+    "printed": "Raúl Armando GUEREÑO",
+    "id": "raul-armando-guereno-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Raúl Armando Guereño"
+  },
+  {
+    "club": "club-atletico-atlanta",
+    "printed": "Victorio Nicolás COCCO",
+    "id": "victorio-nicolas-cocco-1946",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1946-03-23",
+    "stagedName": "Victorio Nicolás Cocco"
+  },
+  {
+    "club": "club-atletico-atlanta",
+    "printed": "Juan Domingo Ramón FIERRO",
+    "id": "juan-domingo-ramon-fierro-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Juan Domingo Ramón Fierro"
+  },
+  {
+    "club": "club-atletico-atlanta",
+    "printed": "Jorge Amadeo ROSSI",
+    "id": "jorge-amadeo-rossi-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Jorge Amadeo Rossi"
+  },
+  {
+    "club": "club-atletico-atlanta",
+    "printed": "Luis Manuel BLANCO",
+    "id": "luis-manuel-blanco-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Luis Manuel Blanco"
+  },
+  {
+    "club": "club-atletico-central-norte-salta",
+    "printed": "Néstor Santiago COLQUE",
+    "id": "nestor-santiago-colque-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Néstor Santiago Colque"
+  },
+  {
+    "club": "club-atletico-central-norte-salta",
+    "printed": "Mario Oscar PALAVECINO",
+    "id": "mario-oscar-palavecino-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Mario Oscar Palavecino"
+  },
+  {
+    "club": "club-atletico-central-norte-salta",
+    "printed": "Miguel Ángel Salvador PAPPALARDO",
+    "id": "miguel-angel-salvador-pappalardo-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Miguel Ángel Salvador Pappalardo"
+  },
+  {
+    "club": "club-atletico-central-norte-salta",
+    "printed": "Celso Benjamín FERNANDEZ",
+    "id": "celso-benjamin-fernandez-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Celso Benjamín Fernandez"
+  },
+  {
+    "club": "club-atletico-huracan",
+    "printed": "Osvaldo César ARDILES",
+    "id": "osvaldo-ardiles-1952",
+    "kind": "exact-prefix",
+    "candidates": 1,
+    "born": "1952-08-03",
+    "stagedName": "Osvaldo Ardiles"
+  },
+  {
+    "club": "club-atletico-huracan",
+    "printed": "Héctor Rodolfo BALEY",
+    "id": "hector-baley-1950",
+    "kind": "exact-prefix",
+    "candidates": 1,
+    "born": "1950-11-16",
+    "stagedName": "Héctor Baley"
+  },
+  {
+    "club": "club-atletico-huracan",
+    "printed": "René Orlando HOUSEMAN",
+    "id": "rene-houseman-1953",
+    "kind": "exact-prefix",
+    "candidates": 1,
+    "born": "1953-07-19",
+    "stagedName": "René Houseman"
+  },
+  {
+    "club": "club-atletico-huracan",
+    "printed": "Ernesto Juan ALVAREZ",
+    "id": "ernesto-juan-alvarez-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865-01-01",
+    "stagedName": "Ernesto Juan Alvarez"
+  },
+  {
+    "club": "club-atletico-independiente",
+    "printed": "Omar Rubén LARROSA",
+    "id": "omar-larrosa-1947",
+    "kind": "exact-prefix",
+    "candidates": 1,
+    "born": "1947-11-18",
+    "stagedName": "Omar Larrosa"
+  },
+  {
+    "club": "club-atletico-independiente",
+    "printed": "Enzo Héctor TROSSERO",
+    "id": "enzo-trossero-1953",
+    "kind": "exact-prefix",
+    "candidates": 1,
+    "born": "1953-05-23",
+    "stagedName": "Enzo Trossero"
+  },
+  {
+    "club": "club-atletico-independiente",
+    "printed": "Ricardo Enrique BOCHINI",
+    "id": "ricardo-bochini-1954",
+    "kind": "exact-prefix",
+    "candidates": 1,
+    "born": "1954-01-25",
+    "stagedName": "Ricardo Bochini"
+  },
+  {
+    "club": "club-atletico-independiente",
+    "printed": "Hugo Eduardo VILLAVERDE",
+    "id": "hugo-villaverde-1954",
+    "kind": "exact-prefix",
+    "candidates": 1,
+    "born": "1954-01-27",
+    "stagedName": "Hugo Villaverde"
+  },
+  {
+    "club": "club-atletico-independiente",
+    "printed": "César Oscar BRITEZ",
+    "id": "cesar-oscar-britez-1865",
+    "kind": "probable",
+    "candidates": 2,
+    "born": "1865",
+    "stagedName": "César Oscar Britez"
+  },
+  {
+    "club": "club-atletico-independiente",
+    "printed": "Carlos Alfredo GAY",
+    "id": "carlos-gay-1865",
+    "kind": "exact-prefix",
+    "candidates": 1,
+    "born": "1865-01-01",
+    "stagedName": "Carlos Gay"
+  },
+  {
+    "club": "club-atletico-independiente",
+    "printed": "Rubén Oscar PAGNANINI",
+    "id": "ruben-pagnanini-1949",
+    "kind": "exact-prefix",
+    "candidates": 1,
+    "born": "1949-01-31",
+    "stagedName": "Rubén Pagnanini"
+  },
+  {
+    "club": "club-atletico-independiente",
+    "printed": "Miguel Ángel ARIGONI",
+    "id": "miguel-angel-arigoni-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Miguel Ángel Arigoni"
+  },
+  {
+    "club": "club-atletico-independiente",
+    "printed": "Daniel Ricardo ASTEGIANO",
+    "id": "daniel-astegiano-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Daniel Ricardo Astegiano"
+  },
+  {
+    "club": "club-atletico-independiente",
+    "printed": "Hugo José SAGGIORATTO",
+    "id": "hugo-saggioratto-1865",
+    "kind": "exact-prefix",
+    "candidates": 1,
+    "born": "1865-01-01",
+    "stagedName": "Hugo Saggioratto"
+  },
+  {
+    "club": "club-atletico-independiente",
+    "printed": "Osvaldo Miguel CARRICA",
+    "id": "osvaldo-carrica-1865",
+    "kind": "exact-prefix",
+    "candidates": 1,
+    "born": "1865-01-01",
+    "stagedName": "Osvaldo Carrica"
+  },
+  {
+    "club": "club-atletico-lanus",
+    "printed": "Rubén Omar SANCHEZ",
+    "id": "ruben-omar-sanchez-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Rubén Omar Sánchez"
+  },
+  {
+    "club": "club-atletico-lanus",
+    "printed": "Carlos Oscar PACHAME",
+    "id": "carlos-oscar-pachame-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Carlos Oscar Pachame"
+  },
+  {
+    "club": "club-atletico-lanus",
+    "printed": "Osvaldo Horacio CLAUSI",
+    "id": "osvaldo-horacio-clausi-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Osvaldo Horacio Clausi"
+  },
+  {
+    "club": "club-atletico-lanus",
+    "printed": "Arsenio Julio RIBECA",
+    "id": "arsenio-julio-ribeca-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Arsenio Julio Ribeca"
+  },
+  {
+    "club": "club-atletico-lanus",
+    "printed": "Enrique Abel FIGUEROA",
+    "id": "enrique-abel-figueroa-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Enrique Abel Figueroa"
+  },
+  {
+    "club": "club-atletico-lanus",
+    "printed": "Luis Alberto NAPOLI",
+    "id": "luis-alberto-napoli-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Luis Alberto Napoli"
+  },
+  {
+    "club": "club-atletico-lanus",
+    "printed": "Ángel Clemente ROJAS",
+    "id": "angel-clemente-rojas-1944-2",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1944-08-28",
+    "stagedName": "Ángel Clemente Rojas"
+  },
+  {
+    "club": "club-atletico-lanus",
+    "printed": "Humberto Hugo EPIFANIO",
+    "id": "humberto-hugo-epifanio-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Humberto Hugo Epifanio"
+  },
+  {
+    "club": "club-atletico-lanus",
+    "printed": "Walter Horacio DURSO",
+    "id": "walter-horacio-durso-1865",
+    "kind": "probable",
+    "candidates": 2,
+    "born": "1865-01-01",
+    "stagedName": "Walter Horacio Durso"
+  },
+  {
+    "club": "club-atletico-san-martin-tucuman",
+    "printed": "José Antonio SALINAS",
+    "id": "jose-antonio-salinas-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "José Antonio Salinas"
+  },
+  {
+    "club": "club-atletico-san-martin-tucuman",
+    "printed": "Daniel Horacio MARANGONI",
+    "id": "daniel-horacio-marangoni-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865-01-01",
+    "stagedName": "Daniel Horacio Marangoni"
+  },
+  {
+    "club": "club-atletico-san-martin-tucuman",
+    "printed": "Omar Ángel MARCHESE",
+    "id": "omar-angel-marchese-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Omar Ángel Marchese"
+  },
+  {
+    "club": "club-atletico-san-martin-tucuman",
+    "printed": "Roberto Marcelo SALOMONE",
+    "id": "roberto-marcelo-salomone-1865",
+    "kind": "probable",
+    "candidates": 2,
+    "born": "1865-01-01",
+    "stagedName": "Roberto Marcelo Salomone"
+  },
+  {
+    "club": "club-atletico-san-martin-tucuman",
+    "printed": "Juan de Dios LAGUNA",
+    "id": "juan-de-dios-laguna-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Juan de Dios Laguna"
+  },
+  {
+    "club": "club-atletico-san-martin-tucuman",
+    "printed": "Orlando Antonio ESPECHE",
+    "id": "orlando-antonio-espeche-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865-01-01",
+    "stagedName": "Orlando Antonio Espeche"
+  },
+  {
+    "club": "club-atletico-san-martin-tucuman",
+    "printed": "Daniel Joaquín GURUCIAGA",
+    "id": "daniel-joaquin-guruciaga-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Daniel Joaquín Guruciaga"
+  },
+  {
+    "club": "club-atletico-san-martin-tucuman",
+    "printed": "José Luis KOHLI",
+    "id": "jose-luis-kohli-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "José Luis Kohli"
+  },
+  {
+    "club": "club-atletico-temperley",
+    "printed": "Rubén Ángel GUIBAUDO",
+    "id": "ruben-angel-guibaudo-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865-01-01",
+    "stagedName": "Rubén Ángel Guibaudo"
+  },
+  {
+    "club": "club-atletico-temperley",
+    "printed": "Ramón Roberto NOGUERA",
+    "id": "ramon-roberto-noguera-1865",
+    "kind": "probable",
+    "candidates": 2,
+    "born": "1865",
+    "stagedName": "Ramón Roberto Noguera"
+  },
+  {
+    "club": "club-atletico-temperley",
+    "printed": "Fernando Carlos DONAIRES",
+    "id": "fernando-carlos-donaires-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Fernando Carlos Donaires"
+  },
+  {
+    "club": "club-atletico-temperley",
+    "printed": "Luis Norberto BELVEDERE",
+    "id": "luis-norberto-belvedere-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865-01-01",
+    "stagedName": "Luis Norberto Belvedere"
+  },
+  {
+    "club": "club-atletico-temperley",
+    "printed": "Juan Carlos GARCIA SANGENIS",
+    "id": "juan-carlos-garcia-sangenis-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Juan Carlos García Sangenis"
+  },
+  {
+    "club": "club-atletico-temperley",
+    "printed": "Carlos Alberto DEMARTA",
+    "id": "carlos-alberto-demarta-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Carlos Alberto Demarta"
+  },
+  {
+    "club": "club-atletico-temperley",
+    "printed": "Carlos Raúl PANIZO",
+    "id": "carlos-raul-panizo-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865-01-01",
+    "stagedName": "Carlos Raúl Panizo"
+  },
+  {
+    "club": "club-atletico-union-santa-fe",
+    "printed": "Carlos Alberto TRULLET",
+    "id": "carlos-alberto-trullet-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Carlos Alberto Trullet"
+  },
+  {
+    "club": "club-atletico-union-santa-fe",
+    "printed": "José Alberto PEREZ",
+    "id": "jose-alberto-perez-1947",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1947-08-03",
+    "stagedName": "José Alberto Pérez"
+  },
+  {
+    "club": "club-atletico-union-santa-fe",
+    "printed": "Eduardo Roberto MARASCO",
+    "id": "eduardo-roberto-marasco-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865-01-01",
+    "stagedName": "Eduardo Roberto Marasco"
+  },
+  {
+    "club": "club-atletico-union-santa-fe",
+    "printed": "Oscar Victor TROSSERO",
+    "id": "oscar-victor-trossero-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Oscar Victor Trossero"
+  },
+  {
+    "club": "club-atletico-union-santa-fe",
+    "printed": "Rafael Domingo MORENO",
+    "id": "rafael-domingo-moreno-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865-01-01",
+    "stagedName": "Rafael Domingo Moreno"
+  },
+  {
+    "club": "club-atletico-union-santa-fe",
+    "printed": "Horacio Oscar BONGIOVANNI",
+    "id": "horacio-oscar-bongiovanni-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Horacio Oscar Bongiovanni"
+  },
+  {
+    "club": "club-atletico-union-santa-fe",
+    "printed": "Mario Ricardo OLIVERA",
+    "id": "mario-ricardo-olivera-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Mario Ricardo Olivera"
+  },
+  {
+    "club": "club-atletico-union-santa-fe",
+    "printed": "Carlos María GARCIA CAMBON",
+    "id": "carlos-maria-garcia-cambon-chacarita-juniors-1865",
+    "kind": "probable",
+    "candidates": 2,
+    "born": "1865-01-01",
+    "stagedName": "Carlos María Garcia Cambon"
+  },
+  {
+    "club": "club-atletico-union-santa-fe",
+    "printed": "José María MARTINEZ",
+    "id": "jose-maria-martinez-1947",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1947-07-03",
+    "stagedName": "José María Martínez"
+  },
+  {
+    "club": "club-atletico-union-santa-fe",
+    "printed": "Agustín Enrique IRUSTA",
+    "id": "agustin-enrique-irusta-1942",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1942-07-19",
+    "stagedName": "Agustín Enrique Irusta"
+  },
+  {
+    "club": "club-atletico-union-santa-fe",
+    "printed": "Julio César DI MEOLA",
+    "id": "julio-cesar-di-meola-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Julio César Di Meola"
+  },
+  {
+    "club": "club-sportivo-independiente-rivadavia",
+    "printed": "Eduardo Daniel MONTILLA",
+    "id": "eduardo-daniel-montilla-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865-01-01",
+    "stagedName": "Eduardo Daniel Montilla"
+  },
+  {
+    "club": "club-sportivo-independiente-rivadavia",
+    "printed": "Francisco Nicolás MONARDEZ",
+    "id": "francisco-nicolas-monardez-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865-01-01",
+    "stagedName": "Francisco Nicolás Monardez"
+  },
+  {
+    "club": "club-sportivo-independiente-rivadavia",
+    "printed": "Miguel Ángel VILLEGAS",
+    "id": "miguel-angel-villegas-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865-01-01",
+    "stagedName": "Miguel Ángel Villegas"
+  },
+  {
+    "club": "club-sportivo-independiente-rivadavia",
+    "printed": "Eduardo Felipe VELAZQUEZ",
+    "id": "eduardo-felipe-velazquez-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Eduardo Felipe Velazquez"
+  },
+  {
+    "club": "colon-santa-fe",
+    "printed": "Ricardo Aniceto ROLDAN",
+    "id": "ricardo-aniceto-roldan-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865-01-01",
+    "stagedName": "Ricardo Aniceto Roldan"
+  },
+  {
+    "club": "colon-santa-fe",
+    "printed": "Daniel Vicente ARICO",
+    "id": "daniel-vicente-arico-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Daniel Vicente Arico"
+  },
+  {
+    "club": "colon-santa-fe",
+    "printed": "Roberto Omar DI PLACIDO",
+    "id": "roberto-omar-di-placido-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865-01-01",
+    "stagedName": "Roberto Omar Di Placido"
+  },
+  {
+    "club": "colon-santa-fe",
+    "printed": "José Artemio LUÑIZ",
+    "id": "jose-artemio-luniz-1865",
+    "kind": "probable",
+    "candidates": 2,
+    "born": "1865-01-01",
+    "stagedName": "José Artemio Luñiz"
+  },
+  {
+    "club": "colon-santa-fe",
+    "printed": "Edgardo Norberto ANDRADA",
+    "id": "edgardo-norberto-andrada-1939",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1939-01-02",
+    "stagedName": "Edgardo Norberto Andrada"
+  },
+  {
+    "club": "colon-santa-fe",
+    "printed": "Juan Carlos LOPEZ",
+    "id": "juan-carlos-lopez-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Juan Carlos Lopez"
+  },
+  {
+    "club": "colon-santa-fe",
+    "printed": "Tomás Felipe CARLOVICH",
+    "id": "tomas-felipe-carlovich-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Tomás Felipe Carlovich"
+  },
+  {
+    "club": "estudiantes-buenos-aires",
+    "printed": "Eduardo Daniel CICCARELLO",
+    "id": "eduardo-daniel-ciccarello-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865-01-01",
+    "stagedName": "Eduardo Daniel Ciccarello"
+  },
+  {
+    "club": "estudiantes-buenos-aires",
+    "printed": "Juan Carlos BRAVO",
+    "id": "juan-carlos-bravo-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865-01-01",
+    "stagedName": "Juan Carlos Bravo"
+  },
+  {
+    "club": "estudiantes-buenos-aires",
+    "printed": "Daniel Darío VASSOLO",
+    "id": "daniel-dario-vassolo-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Daniel Darío Vassolo"
+  },
+  {
+    "club": "estudiantes-la-plata",
+    "printed": "Oscar PEZZANO",
+    "id": "oscar-pezzano-1865",
+    "kind": "exact",
+    "candidates": 2,
+    "born": "1865-01-01",
+    "stagedName": "Oscar Pezzano"
+  },
+  {
+    "club": "estudiantes-la-plata",
+    "printed": "Jorge Oscar SANTECCHIA",
+    "id": "jorge-oscar-santecchia-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Jorge Oscar Santecchia"
+  },
+  {
+    "club": "estudiantes-la-plata",
+    "printed": "Alejandro Juan ONNIS",
+    "id": "alejandro-juan-onnis-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865-01-01",
+    "stagedName": "Alejandro Juan Onnis"
+  },
+  {
+    "club": "estudiantes-la-plata",
+    "printed": "Carlos Ángel LOPEZ",
+    "id": "carlos-angel-lopez-1952",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1952-07-17",
+    "stagedName": "Carlos Ángel López"
+  },
+  {
+    "club": "estudiantes-la-plata",
+    "printed": "Alfredo Raúl LETANU",
+    "id": "alfredo-raul-letanu-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Alfredo Raúl Letanu"
+  },
+  {
+    "club": "estudiantes-la-plata",
+    "printed": "Héctor Oscar MILANO",
+    "id": "hector-oscar-milano-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Héctor Oscar Milano"
+  },
+  {
+    "club": "estudiantes-la-plata",
+    "printed": "José Luis BROWN",
+    "id": "jose-luis-brown-1956",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1956-11-10",
+    "stagedName": "José Luis Brown"
+  },
+  {
+    "club": "estudiantes-la-plata",
+    "printed": "Patricio José HERNANDEZ",
+    "id": "patricio-hernandez-1956",
+    "kind": "exact-prefix",
+    "candidates": 1,
+    "born": "1956-08-16",
+    "stagedName": "Patricio Hernández"
+  },
+  {
+    "club": "estudiantes-la-plata",
+    "printed": "Luis Alberto BARBIERI",
+    "id": "luis-alberto-barbieri-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Luis Alberto Barbieri"
+  },
+  {
+    "club": "estudiantes-la-plata",
+    "printed": "Hugo Rubén PEDRAZA",
+    "id": "hugo-ruben-pedraza-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865-01-01",
+    "stagedName": "Hugo Rubén Pedraza"
+  },
+  {
+    "club": "ferro-carril-oeste",
+    "printed": "Héctor Ángel ARREGUI",
+    "id": "hector-arregui-1950",
+    "kind": "exact-prefix",
+    "candidates": 1,
+    "born": "1950-09-05",
+    "stagedName": "Héctor Arregui"
+  },
+  {
+    "club": "ferro-carril-oeste",
+    "printed": "Oscar Alfredo GARRE",
+    "id": "oscar-garre-1956",
+    "kind": "exact-prefix",
+    "candidates": 1,
+    "born": "1956-12-09",
+    "stagedName": "Oscar Garré"
+  },
+  {
+    "club": "ferro-carril-oeste",
+    "printed": "Juan Domingo Antonio ROCCHIA",
+    "id": "juan-domingo-antonio-rocchia-1951",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1951-06-13",
+    "stagedName": "Juan Domingo Antonio Rocchia"
+  },
+  {
+    "club": "ferro-carril-oeste",
+    "printed": "Néstor Manuel HERNANDORENA",
+    "id": "nestor-manuel-hernandorena-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865-01-01",
+    "stagedName": "Néstor Manuel Hernandorena"
+  },
+  {
+    "club": "ferro-carril-oeste",
+    "printed": "Oscar Orlando MEDINA",
+    "id": "oscar-orlando-medina-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Oscar Orlando Medina"
+  },
+  {
+    "club": "gimnasia-y-esgrima-de-jujuy",
+    "printed": "Roberto Oscar GONZALO",
+    "id": "roberto-oscar-gonzalo-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865-01-01",
+    "stagedName": "Roberto Oscar Gonzalo"
+  },
+  {
+    "club": "gimnasia-y-esgrima-de-jujuy",
+    "printed": "Oscar Ángel GILE",
+    "id": "oscar-angel-gile-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Oscar Ángel Gile"
+  },
+  {
+    "club": "gimnasia-y-esgrima-la-plata",
+    "printed": "Oscar Ramón FORNARI",
+    "id": "oscar-ramon-fornari-1865",
+    "kind": "probable",
+    "candidates": 2,
+    "born": "1865-01-01",
+    "stagedName": "Oscar Ramón Fornari"
+  },
+  {
+    "club": "gimnasia-y-esgrima-la-plata",
+    "printed": "Juan Alberto TAVERNA",
+    "id": "juan-alberto-taverna-1948",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1948-04-13",
+    "stagedName": "Juan Alberto Taverna"
+  },
+  {
+    "club": "gimnasia-y-esgrima-la-plata",
+    "printed": "Domingo Ángel SOLIA",
+    "id": "domingo-angel-solia-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Domingo Ángel Solia"
+  },
+  {
+    "club": "gimnasia-y-esgrima-la-plata",
+    "printed": "Daniel Rubén BORGNA",
+    "id": "daniel-ruben-borgna-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865-01-01",
+    "stagedName": "Daniel Rubén Borgna"
+  },
+  {
+    "club": "gimnasia-y-esgrima-la-plata",
+    "printed": "Enrique Bernardo VIDALLE",
+    "id": "enrique-bernardo-vidalle-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Enrique Bernardo Vidalle"
+  },
+  {
+    "club": "gimnasia-y-esgrima-la-plata",
+    "printed": "Julio César BON",
+    "id": "julio-cesar-bon-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Julio César Bon"
+  },
+  {
+    "club": "los-andes-san-juan",
+    "printed": "Juan Carlos SOTO",
+    "id": "juan-carlos-soto-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Juan Carlos Soto"
+  },
+  {
+    "club": "los-andes-san-juan",
+    "printed": "Eduardo Miguel MENDEZ",
+    "id": "eduardo-miguel-mendez-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Eduardo Miguel Mendez"
+  },
+  {
+    "club": "los-andes-san-juan",
+    "printed": "Héctor Osvaldo PEDONE",
+    "id": "hector-osvaldo-pedone-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Héctor Osvaldo Pedone"
+  },
+  {
+    "club": "los-andes-san-juan",
+    "printed": "Francisco José VICINO",
+    "id": "francisco-jose-vicino-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Francisco José Vicino"
+  },
+  {
+    "club": "los-andes-san-juan",
+    "printed": "Vicente Ernesto VEGA",
+    "id": "vicente-ernesto-vega-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Vicente Ernesto Vega"
+  },
+  {
+    "club": "newells-old-boys",
+    "printed": "Américo Rubén GALLEGO",
+    "id": "americo-gallego-1955",
+    "kind": "exact-prefix",
+    "candidates": 1,
+    "born": "1955-04-25",
+    "stagedName": "Américo Gallego"
+  },
+  {
+    "club": "newells-old-boys",
+    "printed": "José Luis PAVONI",
+    "id": "jose-luis-pavoni-1954",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1954-05-23",
+    "stagedName": "José Luis Pavoni"
+  },
+  {
+    "club": "newells-old-boys",
+    "printed": "Héctor Casimiro YAZALDE",
+    "id": "hector-casimiro-yazalde-1946",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1946-05-29",
+    "stagedName": "Héctor Casimiro Yazalde"
+  },
+  {
+    "club": "newells-old-boys",
+    "printed": "Juan José IRIGOYEN",
+    "id": "juan-jose-irigoyen-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Juan José Irigoyen"
+  },
+  {
+    "club": "newells-old-boys",
+    "printed": "Sergio Omar ALMIRON",
+    "id": "sergio-almiron-1958",
+    "kind": "exact-prefix",
+    "candidates": 1,
+    "born": "1958-11-18",
+    "stagedName": "Sergio Almirón"
+  },
+  {
+    "club": "platense",
+    "printed": "Pedro Jorge MASTROMAURO",
+    "id": "pedro-jorge-mastromauro-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Pedro Jorge Mastromauro"
+  },
+  {
+    "club": "platense",
+    "printed": "Osmar Abel MIGUELUCCI",
+    "id": "osmar-abel-miguelucci-1941",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1941-11-15",
+    "stagedName": "Osmar Abel Miguelucci"
+  },
+  {
+    "club": "platense",
+    "printed": "Aníbal Alberto TORTORIELLO",
+    "id": "anibal-tortoriello-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Aníbal Alberto Tortoriello"
+  },
+  {
+    "club": "platense",
+    "printed": "Ernesto Raúl HERRERA",
+    "id": "ernesto-raul-herrera-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Ernesto Raúl Herrera"
+  },
+  {
+    "club": "platense",
+    "printed": "Carlos Alberto COLMAN",
+    "id": "carlos-alberto-colman-1865",
+    "kind": "probable",
+    "candidates": 2,
+    "born": "1865-01-01",
+    "stagedName": "Carlos Alberto Colman"
+  },
+  {
+    "club": "quilmes-cricket-club",
+    "printed": "Horacio Oscar SALINAS",
+    "id": "horacio-oscar-salinas-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Horacio Oscar Salinas"
+  },
+  {
+    "club": "quilmes-cricket-club",
+    "printed": "Bernabé Adolfo PALACIOS",
+    "id": "bernabe-adolfo-palacios-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Bernabé Adolfo Palacios"
+  },
+  {
+    "club": "quilmes-cricket-club",
+    "printed": "Heriberto Oscar RECAVARREN",
+    "id": "heriberto-oscar-recavarren-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Heriberto Oscar Recavarren"
+  },
+  {
+    "club": "quilmes-cricket-club",
+    "printed": "José Hugo MEDINA",
+    "id": "jose-hugo-medina-1865",
+    "kind": "probable",
+    "candidates": 2,
+    "born": "1865-01-01",
+    "stagedName": "José Hugo Medina"
+  },
+  {
+    "club": "quilmes-cricket-club",
+    "printed": "Ricardo Osvaldo PELLERANO",
+    "id": "ricardo-osvaldo-pellerano-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Ricardo Osvaldo Pellerano"
+  },
+  {
+    "club": "quilmes-cricket-club",
+    "printed": "Héctor Luis RANDO",
+    "id": "hector-luis-rando-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Héctor Luis Rando"
+  },
+  {
+    "club": "quilmes-cricket-club",
+    "printed": "Jorge Néstor KALISZUK",
+    "id": "jorge-nestor-kaliszuk-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Jorge Néstor Kaliszuk"
+  },
+  {
+    "club": "quilmes-cricket-club",
+    "printed": "Jorge Adrián CALDERON",
+    "id": "jorge-adrian-calderon-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Jorge Adrián Calderon"
+  },
+  {
+    "club": "quilmes-cricket-club",
+    "printed": "Timoteo Pedro GAÑO",
+    "id": "timoteo-pedro-gano-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Timoteo Pedro Gaño"
+  },
+  {
+    "club": "quilmes-cricket-club",
+    "printed": "René Enrique MANCEDA",
+    "id": "rene-enrique-manceda-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "René Enrique Manceda"
+  },
+  {
+    "club": "racing-club-avellaneda",
+    "printed": "Pablo de las Mercedes CARDENAS",
+    "id": "pablo-de-las-mercedes-cardenas-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Pablo de las Mercedes Cardenas"
+  },
+  {
+    "club": "racing-club-avellaneda",
+    "printed": "Agustín Mario CEJAS",
+    "id": "agustin-cejas-1945",
+    "kind": "exact-prefix",
+    "candidates": 1,
+    "born": "1945-03-22",
+    "stagedName": "Agustín Cejas"
+  },
+  {
+    "club": "racing-club-avellaneda",
+    "printed": "Guillermo José TRAMA",
+    "id": "guillermo-jose-trama-1865",
+    "kind": "probable",
+    "candidates": 2,
+    "born": "1865",
+    "stagedName": "Guillermo José Trama"
+  },
+  {
+    "club": "racing-club-avellaneda",
+    "printed": "Ricardo Julio VILLA",
+    "id": "ricardo-villa-1952",
+    "kind": "exact-prefix",
+    "candidates": 1,
+    "born": "1952-08-18",
+    "stagedName": "Ricardo Villa"
+  },
+  {
+    "club": "racing-club-avellaneda",
+    "printed": "Daniel Pedro KILLER",
+    "id": "daniel-killer-1949",
+    "kind": "exact-prefix",
+    "candidates": 1,
+    "born": "1949-12-21",
+    "stagedName": "Daniel Killer"
+  },
+  {
+    "club": "racing-club-avellaneda",
+    "printed": "Rubén Oscar GLARIA",
+    "id": "ruben-oscar-glaria-1948",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1948-03-10",
+    "stagedName": "Rubén Oscar Glaria"
+  },
+  {
+    "club": "racing-club-avellaneda",
+    "printed": "Roberto Osvaldo DIAZ",
+    "id": "roberto-osvaldo-diaz-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Roberto Osvaldo Diaz"
+  },
+  {
+    "club": "racing-club-avellaneda",
+    "printed": "Carlos Vicente SQUEO",
+    "id": "carlos-squeo-1948",
+    "kind": "exact-prefix",
+    "candidates": 1,
+    "born": "1948-06-04",
+    "stagedName": "Carlos Squeo"
+  },
+  {
+    "club": "racing-club-avellaneda",
+    "printed": "Horacio Raúl CORDERO",
+    "id": "horacio-raul-cordero-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865-01-01",
+    "stagedName": "Horacio Raúl Cordero"
+  },
+  {
+    "club": "racing-club-avellaneda",
+    "printed": "Julio Jorge OLARTICOECHEA",
+    "id": "julio-olarticoechea-1958",
+    "kind": "exact-prefix",
+    "candidates": 1,
+    "born": "1958-10-18",
+    "stagedName": "Julio Olarticoechea"
+  },
+  {
+    "club": "racing-club-avellaneda",
+    "printed": "Juan Alberto BARBAS",
+    "id": "juan-barbas-1959",
+    "kind": "exact-prefix",
+    "candidates": 1,
+    "born": "1959-08-23",
+    "stagedName": "Juan Barbas"
+  },
+  {
+    "club": "racing-club-avellaneda",
+    "printed": "Juan Carlos MERLO",
+    "id": "juan-carlos-merlo-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865-01-01",
+    "stagedName": "Juan Carlos Merlo"
+  },
+  {
+    "club": "river-plate-buenos-aires",
+    "printed": "Ubaldo Matildo FILLOL",
+    "id": "ubaldo-fillol-1950",
+    "kind": "exact-prefix",
+    "candidates": 1,
+    "born": "1950-07-21",
+    "stagedName": "Ubaldo Fillol"
+  },
+  {
+    "club": "river-plate-buenos-aires",
+    "printed": "Héctor Osvaldo LOPEZ",
+    "id": "hector-lopez-1865",
+    "kind": "exact-prefix",
+    "candidates": 1,
+    "born": "1865-01-01",
+    "stagedName": "Héctor López"
+  },
+  {
+    "club": "river-plate-buenos-aires",
+    "printed": "Daniel Luján LONARDI",
+    "id": "daniel-lonardi-1865",
+    "kind": "exact-prefix",
+    "candidates": 1,
+    "born": "1865-01-01",
+    "stagedName": "Daniel Lonardi"
+  },
+  {
+    "club": "river-plate-buenos-aires",
+    "printed": "Reinaldo Carlos MERLO",
+    "id": "reinaldo-merlo-1950",
+    "kind": "exact-prefix",
+    "candidates": 1,
+    "born": "1950-05-20",
+    "stagedName": "Reinaldo Merlo"
+  },
+  {
+    "club": "river-plate-buenos-aires",
+    "printed": "Daniel Alberto PASSARELLA",
+    "id": "daniel-passarella-1953",
+    "kind": "exact-prefix",
+    "candidates": 1,
+    "born": "1953-05-25",
+    "stagedName": "Daniel Passarella"
+  },
+  {
+    "club": "river-plate-buenos-aires",
+    "printed": "Leopoldo Jacinto LUQUE",
+    "id": "leopoldo-luque-1949",
+    "kind": "exact-prefix",
+    "candidates": 1,
+    "born": "1949-05-03",
+    "stagedName": "Leopoldo Luque"
+  },
+  {
+    "club": "river-plate-buenos-aires",
+    "printed": "Oscar Alberto ORTIZ",
+    "id": "oscar-ortiz-1953",
+    "kind": "exact-prefix",
+    "candidates": 1,
+    "born": "1953-04-08",
+    "stagedName": "Oscar Ortiz"
+  },
+  {
+    "club": "river-plate-buenos-aires",
+    "printed": "Héctor Oscar ARTICO",
+    "id": "hector-artico-1865",
+    "kind": "exact-prefix",
+    "candidates": 1,
+    "born": "1865-01-01",
+    "stagedName": "Héctor Ártico"
+  },
+  {
+    "club": "river-plate-buenos-aires",
+    "printed": "Pedro Alexi GONZALEZ",
+    "id": "pedro-alexi-gonzalez-1865",
+    "kind": "probable",
+    "candidates": 2,
+    "born": "1865-01-01",
+    "stagedName": "Pedro Alexi González"
+  },
+  {
+    "club": "river-plate-buenos-aires",
+    "printed": "Héctor Osvaldo PITARCH",
+    "id": "hector-osvaldo-pitarch-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Héctor Osvaldo Pitarch"
+  },
+  {
+    "club": "river-plate-buenos-aires",
+    "printed": "Roberto Alfredo PERFUMO",
+    "id": "roberto-perfumo-1942",
+    "kind": "exact-prefix",
+    "candidates": 1,
+    "born": "1942-10-03",
+    "stagedName": "Roberto Perfumo"
+  },
+  {
+    "club": "river-plate-buenos-aires",
+    "printed": "Norberto Osvaldo ALONSO",
+    "id": "norberto-alonso-1953",
+    "kind": "exact-prefix",
+    "candidates": 1,
+    "born": "1953-01-04",
+    "stagedName": "Norberto Alonso"
+  },
+  {
+    "club": "river-plate-buenos-aires",
+    "printed": "Hugo Oscar COSCIA",
+    "id": "hugo-oscar-coscia-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865-01-01",
+    "stagedName": "Hugo Oscar Coscia"
+  },
+  {
+    "club": "river-plate-buenos-aires",
+    "printed": "Pablo Agustín COMELLES",
+    "id": "pablo-comelles-1865",
+    "kind": "exact-prefix",
+    "candidates": 1,
+    "born": "1865-01-01",
+    "stagedName": "Pablo Comelles"
+  },
+  {
+    "club": "river-plate-buenos-aires",
+    "printed": "Luis Alberto LANDABURU",
+    "id": "luis-landaburu-1953",
+    "kind": "exact-prefix",
+    "candidates": 1,
+    "born": "1953-09-22",
+    "stagedName": "Luís Landaburu"
+  },
+  {
+    "club": "rosario-central",
+    "printed": "Jorge Alberto GARCIA",
+    "id": "jorge-alberto-garcia-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865-01-01",
+    "stagedName": "Jorge Alberto Garcia"
+  },
+  {
+    "club": "rosario-central",
+    "printed": "José Jorge GONZALEZ",
+    "id": "jose-jorge-gonzalez-1865",
+    "kind": "exact",
+    "candidates": 3,
+    "born": "1865-01-01",
+    "stagedName": "José Jorge González"
+  },
+  {
+    "club": "rosario-central",
+    "printed": "Carlos Daniel AIMAR",
+    "id": "carlos-aimar-1950",
+    "kind": "exact-prefix",
+    "candidates": 1,
+    "born": "1950-07-21",
+    "stagedName": "Carlos Aimar"
+  },
+  {
+    "club": "rosario-central",
+    "printed": "Miguel Ángel Alfredo BENITO",
+    "id": "miguel-angel-alfredo-benito-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865-01-01",
+    "stagedName": "Miguel Angel Alfredo Benito"
+  },
+  {
+    "club": "rosario-central",
+    "printed": "Osvaldo Rubén POTENTE",
+    "id": "osvaldo-ruben-potente-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865-01-01",
+    "stagedName": "Osvaldo Rubén Potente"
+  },
+  {
+    "club": "san-lorenzo-de-almagro",
+    "printed": "Ricardo Antonio LAVOLPE",
+    "id": "ricardo-la-volpe-1952",
+    "kind": "exact-prefix",
+    "candidates": 1,
+    "born": "1952-02-06",
+    "stagedName": "Ricardo La Volpe"
+  },
+  {
+    "club": "san-lorenzo-de-almagro",
+    "printed": "Ricardo Daniel LUPO",
+    "id": "ricardo-daniel-lupo-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Ricardo Daniel Lupo"
+  },
+  {
+    "club": "san-lorenzo-de-almagro",
+    "printed": "Jorge Mario OLGUIN",
+    "id": "jorge-olguin-1952",
+    "kind": "exact-prefix",
+    "candidates": 1,
+    "born": "1952-05-17",
+    "stagedName": "Jorge Olguín"
+  },
+  {
+    "club": "san-lorenzo-de-almagro",
+    "printed": "Horacio Norberto PALMIERI",
+    "id": "horacio-norberto-palmieri-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Horacio Norberto Palmieri"
+  },
+  {
+    "club": "san-lorenzo-de-almagro",
+    "printed": "Rodolfo José FISCHER",
+    "id": "rodolfo-fischer-1944",
+    "kind": "exact-prefix",
+    "candidates": 1,
+    "born": "1944-07-16",
+    "stagedName": "Rodolfo Fischer"
+  },
+  {
+    "club": "san-lorenzo-de-almagro",
+    "printed": "Daniel Ernesto OLIVARES",
+    "id": "daniel-ernesto-olivares-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Daniel Ernesto Olivares"
+  },
+  {
+    "club": "san-lorenzo-de-almagro",
+    "printed": "Miguel Alberto NICOLAU",
+    "id": "miguel-alberto-nicolau-1865",
+    "kind": "probable",
+    "candidates": 2,
+    "born": "1865-01-01",
+    "stagedName": "Miguel Alberto Nicolau"
+  },
+  {
+    "club": "san-lorenzo-de-almagro",
+    "printed": "Mario Rubén MENDOZA",
+    "id": "mario-ruben-mendoza-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865-01-01",
+    "stagedName": "Mario Rubén Mendoza"
+  },
+  {
+    "club": "san-lorenzo-de-almagro",
+    "printed": "Guillermo Ramón ARAMAYO",
+    "id": "guillermo-ramon-aramayo-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865-01-01",
+    "stagedName": "Guillermo Ramón Aramayo"
+  },
+  {
+    "club": "sarmiento-resistencia",
+    "printed": "José Eduardo DUARTE",
+    "id": "jose-eduardo-duarte-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "José Eduardo Duarte"
+  },
+  {
+    "club": "talleres-cordoba",
+    "printed": "Humberto Rafael BRAVO",
+    "id": "humberto-rafael-bravo-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Humberto Rafael Bravo"
+  },
+  {
+    "club": "talleres-cordoba",
+    "printed": "José Omar REINALDI",
+    "id": "jose-omar-reinaldi-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865-01-01",
+    "stagedName": "José Omar Reinaldi"
+  },
+  {
+    "club": "talleres-cordoba",
+    "printed": "Miguel Ángel OVIEDO",
+    "id": "miguel-oviedo-1950",
+    "kind": "exact-prefix",
+    "candidates": 1,
+    "born": "1950-10-12",
+    "stagedName": "Miguel Oviedo"
+  },
+  {
+    "club": "talleres-cordoba",
+    "printed": "Francisco Faustino RUSSO",
+    "id": "francisco-faustino-russo-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865-01-01",
+    "stagedName": "Francisco Faustino Russo"
+  },
+  {
+    "club": "velez-sarsfield",
+    "printed": "Omar Pedro ROLDAN",
+    "id": "omar-pedro-roldan-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Omar Pedro Roldan"
+  },
+  {
+    "club": "velez-sarsfield",
+    "printed": "Julio César FALCIONI",
+    "id": "julio-cesar-falcioni-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Julio César Falcioni"
+  },
+  {
+    "club": "velez-sarsfield",
+    "printed": "José Antonio CASTRO",
+    "id": "jose-antonio-castro-1955",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1955-10-15",
+    "stagedName": "José Antonio Castro"
+  },
+  {
+    "club": "velez-sarsfield",
+    "printed": "Osvaldo Edmundo GUTIERREZ",
+    "id": "osvaldo-edmundo-gutierrez-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865-01-01",
+    "stagedName": "Osvaldo Edmundo Gutierrez"
+  },
+  {
+    "club": "velez-sarsfield",
+    "printed": "Armando Oscar OVIDE",
+    "id": "armando-oscar-ovide-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865-01-01",
+    "stagedName": "Armando Oscar Ovide"
+  },
+  {
+    "club": "velez-sarsfield",
+    "printed": "Aldo Fernando RODRIGUEZ",
+    "id": "aldo-fernando-rodriguez-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Aldo Fernando Rodríguez"
+  },
+  {
+    "club": "velez-sarsfield",
+    "printed": "Victoriano Gerardo DOMINE",
+    "id": "victoriano-gerardo-domine-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Victoriano Gerardo Domine"
+  },
+  {
+    "club": "velez-sarsfield",
+    "printed": "Horacio Ricardo CARDONE",
+    "id": "horacio-ricardo-cardone-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Horacio Ricardo Cardone"
+  },
+  {
+    "club": "velez-sarsfield",
+    "printed": "Daniel Osvaldo ACEVEDO",
+    "id": "daniel-osvaldo-acevedo-1865",
+    "kind": "probable",
+    "candidates": 1,
+    "born": "1865",
+    "stagedName": "Daniel Osvaldo Acevedo"
+  }
+]

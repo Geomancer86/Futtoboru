@@ -1,0 +1,31 @@
+[
+  {
+    "kind": "person",
+    "id": "carlos-jose-barisio-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1951-01-03",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Carlos_Barisio",
+      "https://www.wikidata.org/wiki/Q3660023"
+    ],
+    "notes": "RB3-ARG77SQ: staged \"Carlos José Barisio\" (all-boys, 1977 Primera line-ups of the AFA chronicle); Wikidata Q3660023 \"Carlos Barisio\" (SPARQL: P569 1951-01-03 at day precision, a P54 statement for this club, P19 San Fernando), es Wikipedia sitelink Carlos_Barisio. The article was not opened; the club tie is the Wikidata P54 statement.",
+    "confidence": "medium",
+    "applied": false,
+    "place": "San Fernando"
+  },
+  {
+    "kind": "person",
+    "id": "hugo-angel-tedesco-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1947-02-20",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5934531"
+    ],
+    "notes": "RB3-ARG77SQ: staged \"Hugo Ángel Tedesco\" (all-boys, 1977 Primera line-ups of the AFA chronicle); Wikidata Q5934531 \"Hugo Tedesco\" (SPARQL: P569 1947-02-20 at day precision, a P54 statement for this club, P19 Argentina), no es Wikipedia sitelink. The article was not opened; the club tie is the Wikidata P54 statement.",
+    "confidence": "low",
+    "applied": false,
+    "place": "Argentina"
+  }
+]
