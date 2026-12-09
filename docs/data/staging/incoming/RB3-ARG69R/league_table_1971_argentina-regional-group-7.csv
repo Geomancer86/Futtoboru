@@ -1,0 +1,5 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1971,1,huracan-bahia-blanca-ar-unresolved,6,4,2,0,11,3,10,Qualified; Torneo Regional 1971 GROUP 7,SRC:https://www.rsssf.org/tablesa/argint71.html
+1971,2,rivadavia-estacion-america-ar-unresolved,6,2,3,1,9,8,7,Torneo Regional 1971 GROUP 7,SRC:https://www.rsssf.org/tablesa/argint71.html
+1971,3,estrella-berisso-ar-unresolved,6,1,2,3,13,8,4,"Torneo Regional 1971 GROUP 7; RSSSF prints GA 8 but the six printed results give GA 9 (page table does not balance: GF 37, GA 36)",SRC:https://www.rsssf.org/tablesa/argint71.html
+1971,4,del-progreso-mercedes-ar-unresolved,6,1,1,4,4,17,3,Torneo Regional 1971 GROUP 7,SRC:https://www.rsssf.org/tablesa/argint71.html

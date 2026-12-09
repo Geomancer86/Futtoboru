@@ -1,0 +1,2901 @@
+[
+  {
+    "id": "alberto-saldico-1865",
+    "firstName": "Alberto",
+    "lastName": "Sáldico",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Alberto Sáldico\" in the AFA 1966 1a Division line-ups (argentinos-juniors, 1 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "hector-notaris-1865",
+    "firstName": "Héctor",
+    "lastName": "Notaris",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Héctor Notaris\" in the AFA 1966 1a Division line-ups (argentinos-juniors, 38 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "omar-dieguez-1865",
+    "firstName": "Omar",
+    "lastName": "Diéguez",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Omar Diéguez\" in the AFA 1966 1a Division line-ups (argentinos-juniors, 36 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "jorge-coch-1865",
+    "firstName": "Jorge",
+    "lastName": "Coch",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Jorge Coch\" in the AFA 1966 1a Division line-ups (argentinos-juniors, 10 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "pedro-ornad-1865",
+    "firstName": "Pedro",
+    "lastName": "Ornad",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Pedro Ornad\" in the AFA 1966 1a Division line-ups (argentinos-juniors, 23 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "osvaldo-sosa-1948",
+    "firstName": "Osvaldo",
+    "lastName": "Sosa",
+    "born": "1948-01-26",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf",
+      "https://es.wikipedia.org/wiki/Osvaldo_Sosa",
+      "https://query.wikidata.org/sparql",
+      "https://www.wikidata.org/wiki/Q7108079"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Osvaldo Sosa\" in the AFA 1966 1a Division line-ups (argentinos-juniors, 29 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth 1948-01-26 from Wikidata Q7108079 (SPARQL: exact name, the man's club list holds this club; label read in es). UNSURE: he would be 17-18 in 1966 with 29 starts printed; same name + club on Wikidata only. Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "julio-matos-1865",
+    "firstName": "Julio",
+    "lastName": "Matos",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Julio Matos\" in the AFA 1966 1a Division line-ups (argentinos-juniors, 26 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "carlos-medero-1865",
+    "firstName": "Carlos",
+    "lastName": "Medero",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Carlos Medero\" in the AFA 1966 1a Division line-ups (argentinos-juniors, 6 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "antonio-rojas-1865",
+    "firstName": "Antonio",
+    "lastName": "Rojas",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Antonio Rojas\" in the AFA 1966 1a Division line-ups (argentinos-juniors, 2 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "pedro-gomez-1865",
+    "firstName": "Pedro",
+    "lastName": "Gómez",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Pedro Gómez\" in the AFA 1966 1a Division line-ups (argentinos-juniors, 2 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "alberto-deluca-1865",
+    "firstName": "Alberto",
+    "lastName": "Deluca",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Alberto Deluca\" in the AFA 1966 1a Division line-ups (argentinos-juniors, 1 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "luis-geronimo-lopez-1865",
+    "firstName": "Luis Gerónimo",
+    "lastName": "López",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Luis Gerónimo López\" in the AFA 1966 1a Division line-ups (argentinos-juniors, 1 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "jose-ubaldo-cordero-1865",
+    "firstName": "José Ubaldo",
+    "lastName": "Cordero",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"José Ubaldo Cordero\" in the AFA 1966 1a Division line-ups (argentinos-juniors, 0 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "hugo-jorge-piazza-1865",
+    "firstName": "Hugo Jorge",
+    "lastName": "Piazza",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Hugo Jorge Piazza\" in the AFA 1966 1a Division line-ups (argentinos-juniors, 0 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "raul-ramon-navarro-1942",
+    "firstName": "Raúl Ramón",
+    "lastName": "Navarro",
+    "born": "1942-02-22",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf",
+      "https://es.wikipedia.org/wiki/Ra%C3%BAl_Navarro",
+      "https://query.wikidata.org/sparql",
+      "https://www.wikidata.org/wiki/Q6101337"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Raúl Ramón Navarro\" in the AFA 1966 1a Division line-ups (club-atletico-huracan, 23 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth 1942-02-22 from Wikidata Q6101337 (SPARQL: exact name, the man's club list holds this club; label read in es). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "eduardo-tarchini-1865",
+    "firstName": "Eduardo",
+    "lastName": "Tarchini",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Eduardo Tarchini\" in the AFA 1966 1a Division line-ups (club-atletico-huracan, 12 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "sebastian-viberti-1944",
+    "firstName": "Sebastián",
+    "lastName": "Viberti",
+    "born": "1944-05-25",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf",
+      "https://es.wikipedia.org/wiki/Sebasti%C3%A1n_Viberti",
+      "https://query.wikidata.org/sparql",
+      "https://www.wikidata.org/wiki/Q137287"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Sebastián Viberti\" in the AFA 1966 1a Division line-ups (club-atletico-huracan, 33 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth 1944-05-25 from Wikidata Q137287 (SPARQL: exact name, the man's club list holds this club; label read in es). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "salvador-catalano-1865",
+    "firstName": "Salvador",
+    "lastName": "Catalano",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Salvador Catalano\" in the AFA 1966 1a Division line-ups (club-atletico-huracan, 5 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "julio-bordatto-1865",
+    "firstName": "Julio",
+    "lastName": "Bordatto",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Julio Bordatto\" in the AFA 1966 1a Division line-ups (club-atletico-huracan, 13 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "damian-impembo-1865",
+    "firstName": "Damián",
+    "lastName": "Impembo",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Damián Impembo\" in the AFA 1966 1a Division line-ups (club-atletico-huracan, 10 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "luis-suarez-club-atletico-huracan-1865",
+    "firstName": "Luis",
+    "lastName": "Suárez",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Luis Suárez\" in the AFA 1966 1a Division line-ups (club-atletico-huracan, 2 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "julio-buitrago-1865",
+    "firstName": "Julio",
+    "lastName": "Buitrago",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Julio Buitrago\" in the AFA 1966 1a Division line-ups (club-atletico-huracan, 2 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "luis-nogara-1865",
+    "firstName": "Luis",
+    "lastName": "Nogara",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Luis Nogara\" in the AFA 1966 1a Division line-ups (club-atletico-huracan, 2 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "ricardo-clark-1865",
+    "firstName": "Ricardo",
+    "lastName": "Clark",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Ricardo Clark\" in the AFA 1966 1a Division line-ups (club-atletico-huracan, 10 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "norberto-gimenez-1865",
+    "firstName": "Norberto",
+    "lastName": "Giménez",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Norberto Giménez\" in the AFA 1966 1a Division line-ups (club-atletico-huracan, 4 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "francisco-angel-di-meglio-1865",
+    "firstName": "Francisco Angel",
+    "lastName": "Di Meglio",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Francisco Angel Di Meglio\" in the AFA 1966 1a Division line-ups (club-atletico-huracan, 0 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "hector-jorge-roganti-1948",
+    "firstName": "Héctor Jorge",
+    "lastName": "Roganti",
+    "born": "1948-06-22",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf",
+      "https://es.wikipedia.org/wiki/H%C3%A9ctor_Roganti",
+      "https://query.wikidata.org/sparql",
+      "https://www.wikidata.org/wiki/Q5906394"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Héctor Jorge Roganti\" in the AFA 1966 1a Division line-ups (club-atletico-huracan, 0 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth 1948-06-22 from Wikidata Q5906394 (SPARQL: exact name, the man's club list holds this club; label read in es). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "jorge-sufraniciuk-1865",
+    "firstName": "Jorge",
+    "lastName": "Sufraniciuk",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Jorge Sufraniciuk\" in the AFA 1966 1a Division line-ups (boca-juniors, 1 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "jose-pla-1865",
+    "firstName": "José",
+    "lastName": "Plá",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"José Plá\" in the AFA 1966 1a Division line-ups (boca-juniors, 4 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "oscar-lopez-1865",
+    "firstName": "Oscar",
+    "lastName": "López",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Oscar López\" in the AFA 1966 1a Division line-ups (boca-juniors, 3 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "mario-ditro-1865",
+    "firstName": "Mario",
+    "lastName": "Ditro",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Mario Ditro\" in the AFA 1966 1a Division line-ups (boca-juniors, 3 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "nicolas-novello-1946",
+    "firstName": "Nicolás",
+    "lastName": "Novello",
+    "born": "1946-05-20",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf",
+      "https://es.wikipedia.org/wiki/Nicol%C3%A1s_Novello",
+      "https://query.wikidata.org/sparql",
+      "https://www.wikidata.org/wiki/Q7030402"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Nicolás Novello\" in the AFA 1966 1a Division line-ups (boca-juniors, 4 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth 1946-05-20 from Wikidata Q7030402 (SPARQL: exact name, the man's club list holds this club; label read in es). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "armando-ovide-1865",
+    "firstName": "Armando",
+    "lastName": "Ovide",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Armando Ovide\" in the AFA 1966 1a Division line-ups (boca-juniors, 3 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "ruben-omar-sanchez-1865",
+    "firstName": "Rubén Omar",
+    "lastName": "Sánchez",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Rubén Omar Sánchez\" in the AFA 1966 1a Division line-ups (boca-juniors, 1 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "luis-raspo-1865",
+    "firstName": "Luis",
+    "lastName": "Raspo",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Luis Raspo\" in the AFA 1966 1a Division line-ups (boca-juniors, 1 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "abel-perez-1865",
+    "firstName": "Abel",
+    "lastName": "Pérez",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Abel Pérez\" in the AFA 1966 1a Division line-ups (boca-juniors, 1 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "elvio-oviedo-1865",
+    "firstName": "Elvio",
+    "lastName": "Oviedo",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Elvio Oviedo\" in the AFA 1966 1a Division line-ups (boca-juniors, 1 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "jose-luis-calvo-1865",
+    "firstName": "José Luis",
+    "lastName": "Calvo",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"José Luis Calvo\" in the AFA 1966 1a Division line-ups (boca-juniors, 0 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "juan-sarrachini-1946",
+    "firstName": "Juan",
+    "lastName": "Sarrachini",
+    "born": "1946-01-29",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf",
+      "https://es.wikipedia.org/wiki/Juan_Sarrachini",
+      "https://query.wikidata.org/sparql",
+      "https://www.wikidata.org/wiki/Q6300982"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Juan Sarrachini\" in the AFA 1966 1a Division line-ups (newells-old-boys, 33 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth 1946-01-29 from Wikidata Q6300982 (SPARQL: exact name, the man's club list holds this club; label read in es). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "carlos-cabrera-1865",
+    "firstName": "Carlos",
+    "lastName": "Cabrera",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Carlos Cabrera\" in the AFA 1966 1a Division line-ups (newells-old-boys, 5 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "enrique-hazan-1865",
+    "firstName": "Enrique",
+    "lastName": "Hazán",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Enrique Hazán\" in the AFA 1966 1a Division line-ups (newells-old-boys, 1 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "juan-ibanez-1865",
+    "firstName": "Juan",
+    "lastName": "Ibáñez",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Juan Ibáñez\" in the AFA 1966 1a Division line-ups (newells-old-boys, 20 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "jose-romero-1865",
+    "firstName": "José",
+    "lastName": "Romero",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"José Romero\" in the AFA 1966 1a Division line-ups (newells-old-boys, 18 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "eduardo-anibal-tazare-1865",
+    "firstName": "Eduardo Aníbal",
+    "lastName": "Tazare",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Eduardo Aníbal Tazare\" in the AFA 1966 1a Division line-ups (newells-old-boys, 3 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "mario-zanotti-1865",
+    "firstName": "Mario",
+    "lastName": "Zanotti",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Mario Zanotti\" in the AFA 1966 1a Division line-ups (newells-old-boys, 31 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "antonio-alcibar-1865",
+    "firstName": "Antonio",
+    "lastName": "Alcíbar",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Antonio Alcíbar\" in the AFA 1966 1a Division line-ups (newells-old-boys, 3 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "juan-gustich-1865",
+    "firstName": "Juan",
+    "lastName": "Gustich",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Juan Gustich\" in the AFA 1966 1a Division line-ups (newells-old-boys, 11 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "enrique-hazam-1865",
+    "firstName": "Enrique",
+    "lastName": "Hazam",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Enrique Hazam\" in the AFA 1966 1a Division line-ups (newells-old-boys, 1 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "roberto-miretto-1865",
+    "firstName": "Roberto",
+    "lastName": "Miretto",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Roberto Miretto\" in the AFA 1966 1a Division line-ups (newells-old-boys, 1 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "hector-pedro-eugenio-tocalli-1865",
+    "firstName": "Héctor Pedro Eugenio",
+    "lastName": "Tocalli",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Héctor Pedro Eugenio Tocalli\" in the AFA 1966 1a Division line-ups (newells-old-boys, 0 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "francisco-pascual-giulietti-1865",
+    "firstName": "Francisco Pascual",
+    "lastName": "Giulietti",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Francisco Pascual Giulietti\" in the AFA 1966 1a Division line-ups (newells-old-boys, 0 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "julio-roberto-acosta-1865",
+    "firstName": "Julio Roberto",
+    "lastName": "Acosta",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Julio Roberto Acosta\" in the AFA 1966 1a Division line-ups (newells-old-boys, 0 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "jose-luis-mincheli-1865",
+    "firstName": "José Luis",
+    "lastName": "Mincheli",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"José Luis Mincheli\" in the AFA 1966 1a Division line-ups (colon-santa-fe, 5 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "jorge-sanita-1865",
+    "firstName": "Jorge",
+    "lastName": "Sanitá",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Jorge Sanitá\" in the AFA 1966 1a Division line-ups (colon-santa-fe, 38 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "gisleno-medina-1865",
+    "firstName": "Gisleno",
+    "lastName": "Medina",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Gisleno Medina\" in the AFA 1966 1a Division line-ups (colon-santa-fe, 21 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "sebastian-garcia-1865",
+    "firstName": "Sebastián",
+    "lastName": "García",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Sebastián García\" in the AFA 1966 1a Division line-ups (colon-santa-fe, 15 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "nestor-canevari-1865",
+    "firstName": "Néstor",
+    "lastName": "Canevari",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Néstor Canevari\" in the AFA 1966 1a Division line-ups (colon-santa-fe, 2 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "orlando-medina-1865",
+    "firstName": "Orlando",
+    "lastName": "Medina",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Orlando Medina\" in the AFA 1966 1a Division line-ups (colon-santa-fe, 35 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "pedro-medina-1865",
+    "firstName": "Pedro",
+    "lastName": "Medina",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Pedro Medina\" in the AFA 1966 1a Division line-ups (colon-santa-fe, 16 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "carlos-larpin-1865",
+    "firstName": "Carlos",
+    "lastName": "Larpín",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Carlos Larpín\" in the AFA 1966 1a Division line-ups (colon-santa-fe, 24 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "jose-dumas-rodriguez-1865",
+    "firstName": "José",
+    "lastName": "Dumas Rodríguez",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"José Dumas Rodríguez\" in the AFA 1966 1a Division line-ups (colon-santa-fe, 4 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "avelino-carou-1865",
+    "firstName": "Avelino",
+    "lastName": "Carou",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Avelino Carou\" in the AFA 1966 1a Division line-ups (colon-santa-fe, 19 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "ramon-moreira-1865",
+    "firstName": "Ramón",
+    "lastName": "Moreira",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Ramón Moreira\" in the AFA 1966 1a Division line-ups (colon-santa-fe, 19 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "jose-broggi-1865",
+    "firstName": "José",
+    "lastName": "Broggi",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"José Broggi\" in the AFA 1966 1a Division line-ups (colon-santa-fe, 14 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "antonio-perez-delledone-1865",
+    "firstName": "Antonio",
+    "lastName": "Pérez Delledone",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Antonio Pérez Delledone\" in the AFA 1966 1a Division line-ups (colon-santa-fe, 15 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "carlos-colman-1865",
+    "firstName": "Carlos",
+    "lastName": "Colman",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Carlos Colman\" in the AFA 1966 1a Division line-ups (colon-santa-fe, 4 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "antonio-leonardo-sanguinetto-1865",
+    "firstName": "Antonio Leonardo",
+    "lastName": "Sanguinetto",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Antonio Leonardo Sanguinetto\" in the AFA 1966 1a Division line-ups (colon-santa-fe, 1 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "osvaldo-angiolini-1865",
+    "firstName": "Osvaldo",
+    "lastName": "Angiolini",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Osvaldo Angiolini\" in the AFA 1966 1a Division line-ups (colon-santa-fe, 3 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "julio-giombi-1865",
+    "firstName": "Julio",
+    "lastName": "Giombi",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Julio Giombi\" in the AFA 1966 1a Division line-ups (colon-santa-fe, 12 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "jorge-alberto-drago-1865",
+    "firstName": "Jorge Alberto",
+    "lastName": "Drago",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Jorge Alberto Drago\" in the AFA 1966 1a Division line-ups (colon-santa-fe, 0 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "alberto-tardivo-1946",
+    "firstName": "Alberto",
+    "lastName": "Tardivo",
+    "born": "1946-01-13",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf",
+      "https://query.wikidata.org/sparql",
+      "https://www.wikidata.org/wiki/Q16943716"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Alberto Tardivo\" in the AFA 1966 1a Division line-ups (colon-santa-fe, 13 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth 1946-01-13 from Wikidata Q16943716 (SPARQL: exact name, the man's club list holds this club; label read in es). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "jose-luis-burtovoy-1946",
+    "firstName": "José Luis",
+    "lastName": "Burtovoy",
+    "born": "1946-03-03",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf",
+      "https://query.wikidata.org/sparql",
+      "https://www.wikidata.org/wiki/Q137972100"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"José Luis Burtovoy\" in the AFA 1966 1a Division line-ups (colon-santa-fe, 1 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth 1946-03-03 from Wikidata Q137972100 (SPARQL: exact name, the man's club list holds this club; label read in es). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "ruben-grilli-1865",
+    "firstName": "Rubén",
+    "lastName": "Grilli",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Rubén Grilli\" in the AFA 1966 1a Division line-ups (colon-santa-fe, 1 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "edison-saldivia-1865",
+    "firstName": "Edison",
+    "lastName": "Saldivia",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Edison Saldivia\" in the AFA 1966 1a Division line-ups (chacarita-juniors, 16 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "jorge-olmedo-1865",
+    "firstName": "Jorge",
+    "lastName": "Olmedo",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Jorge Olmedo\" in the AFA 1966 1a Division line-ups (chacarita-juniors, 37 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "juan-c-diaz-1865",
+    "firstName": "Juan C.",
+    "lastName": "Díaz",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Juan C. Díaz\" in the AFA 1966 1a Division line-ups (chacarita-juniors, 34 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "francisco-ferraro-1865",
+    "firstName": "Francisco",
+    "lastName": "Ferraro",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Francisco Ferraro\" in the AFA 1966 1a Division line-ups (chacarita-juniors, 14 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "juan-abraham-1865",
+    "firstName": "Juan",
+    "lastName": "Abraham",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Juan Abraham\" in the AFA 1966 1a Division line-ups (chacarita-juniors, 1 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "casiano-suarez-1865",
+    "firstName": "Casiano",
+    "lastName": "Suárez",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Casiano Suárez\" in the AFA 1966 1a Division line-ups (chacarita-juniors, 1 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "angel-bargas-1865",
+    "firstName": "Angel",
+    "lastName": "Bargas",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Angel Bargas\" in the AFA 1966 1a Division line-ups (chacarita-juniors, 11 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "jose-barreiro-1865",
+    "firstName": "José",
+    "lastName": "Barreiro",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"José Barreiro\" in the AFA 1966 1a Division line-ups (chacarita-juniors, 2 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "jesus-pretto-1865",
+    "firstName": "Jesús",
+    "lastName": "Pretto",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Jesús Pretto\" in the AFA 1966 1a Division line-ups (chacarita-juniors, 9 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "leonardo-cajal-1865",
+    "firstName": "Leonardo",
+    "lastName": "Cajal",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Leonardo Cajal\" in the AFA 1966 1a Division line-ups (chacarita-juniors, 1 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "ricardo-codina-1865",
+    "firstName": "Ricardo",
+    "lastName": "Codina",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Ricardo Codina\" in the AFA 1966 1a Division line-ups (chacarita-juniors, 1 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "juan-garmendia-1865",
+    "firstName": "Juan",
+    "lastName": "Garmendia",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Juan Garmendia\" in the AFA 1966 1a Division line-ups (chacarita-juniors, 7 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "horacio-neumann-1946",
+    "firstName": "Horacio",
+    "lastName": "Neumann",
+    "born": "1946-07-12",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf",
+      "https://query.wikidata.org/sparql",
+      "https://www.wikidata.org/wiki/Q281612"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Horacio Neumann\" in the AFA 1966 1a Division line-ups (chacarita-juniors, 10 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth 1946-07-12 from Wikidata Q281612 (SPARQL: exact name, the man's club list holds this club; label read in es). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "pascual-freytes-1865",
+    "firstName": "Pascual",
+    "lastName": "Freytes",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Pascual Freytes\" in the AFA 1966 1a Division line-ups (chacarita-juniors, 4 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "alfredo-bisio-1865",
+    "firstName": "Alfredo",
+    "lastName": "Bisio",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Alfredo Bisio\" in the AFA 1966 1a Division line-ups (chacarita-juniors, 9 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "dionisio-neumann-1865",
+    "firstName": "Dionisio",
+    "lastName": "Neumann",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Dionisio Neumann\" in the AFA 1966 1a Division line-ups (chacarita-juniors, 1 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "ernesto-alonso-1865",
+    "firstName": "Ernesto",
+    "lastName": "Alonso",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Ernesto Alonso\" in the AFA 1966 1a Division line-ups (chacarita-juniors, 1 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "manuel-zurita-1865",
+    "firstName": "Manuel",
+    "lastName": "Zurita",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Manuel Zurita\" in the AFA 1966 1a Division line-ups (chacarita-juniors, 1 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "eliseo-jorge-petrocelli-1865",
+    "firstName": "Eliseo Jorge",
+    "lastName": "Petrocelli",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Eliseo Jorge Petrocelli\" in the AFA 1966 1a Division line-ups (chacarita-juniors, 0 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "jose-ubaldo-cordero-1865-2",
+    "firstName": "José Ubaldo",
+    "lastName": "Cordero",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"José Ubaldo Cordero\" in the AFA 1966 1a Division line-ups (chacarita-juniors, 0 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "oscar-hector-musso-1865",
+    "firstName": "Oscar Héctor",
+    "lastName": "Musso",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Oscar Héctor Musso\" in the AFA 1966 1a Division line-ups (chacarita-juniors, 0 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "horacio-oscar-kobelinsky-1865",
+    "firstName": "Horacio Oscar",
+    "lastName": "Kobelinsky",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Horacio Oscar Kobelinsky\" in the AFA 1966 1a Division line-ups (chacarita-juniors, 0 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "raul-deluchi-1865",
+    "firstName": "Raúl",
+    "lastName": "Deluchi",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Raúl Deluchi\" in the AFA 1966 1a Division line-ups (ferro-carril-oeste, 13 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "pedro-sartirana-1865",
+    "firstName": "Pedro",
+    "lastName": "Sartirana",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Pedro Sartirana\" in the AFA 1966 1a Division line-ups (ferro-carril-oeste, 28 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "juan-cattaneo-1865",
+    "firstName": "Juan",
+    "lastName": "Cattáneo",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Juan Cattáneo\" in the AFA 1966 1a Division line-ups (ferro-carril-oeste, 7 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "raul-noguera-1865",
+    "firstName": "Raúl",
+    "lastName": "Noguera",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Raúl Noguera\" in the AFA 1966 1a Division line-ups (ferro-carril-oeste, 13 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "hugo-lencinas-1865",
+    "firstName": "Hugo",
+    "lastName": "Lencinas",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Hugo Lencinas\" in the AFA 1966 1a Division line-ups (ferro-carril-oeste, 5 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "eduardo-ravano-1865",
+    "firstName": "Eduardo",
+    "lastName": "Ravano",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Eduardo Ravano\" in the AFA 1966 1a Division line-ups (ferro-carril-oeste, 10 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "roberto-roman-larrubia-1865",
+    "firstName": "Roberto Román",
+    "lastName": "Larrubia",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Roberto Román Larrubia\" in the AFA 1966 1a Division line-ups (ferro-carril-oeste, 2 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "juan-yuliano-1865",
+    "firstName": "Juan",
+    "lastName": "Yuliano",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Juan Yuliano\" in the AFA 1966 1a Division line-ups (ferro-carril-oeste, 5 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "norberto-etcheverry-1865",
+    "firstName": "Norberto",
+    "lastName": "Etcheverry",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Norberto Etcheverry\" in the AFA 1966 1a Division line-ups (ferro-carril-oeste, 3 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "daniel-califano-1865",
+    "firstName": "Daniel",
+    "lastName": "Califano",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Daniel Califano\" in the AFA 1966 1a Division line-ups (ferro-carril-oeste, 3 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "angel-paz-1865",
+    "firstName": "Angel",
+    "lastName": "Paz",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Angel Paz\" in the AFA 1966 1a Division line-ups (ferro-carril-oeste, 20 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "hugo-martinez-1865",
+    "firstName": "Hugo",
+    "lastName": "Martínez",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Hugo Martínez\" in the AFA 1966 1a Division line-ups (ferro-carril-oeste, 10 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "omar-ricardo-settembrino-1865",
+    "firstName": "Omar Ricardo",
+    "lastName": "Settembrino",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Omar Ricardo Settembrino\" in the AFA 1966 1a Division line-ups (ferro-carril-oeste, 0 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "horacio-espinosa-1865",
+    "firstName": "Horacio",
+    "lastName": "Espinosa",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Horacio Espinosa\" in the AFA 1966 1a Division line-ups (estudiantes-la-plata, 0 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "ricardo-bernabe-romera-1865",
+    "firstName": "Ricardo Bernabé",
+    "lastName": "Romera",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Ricardo Bernabé Romera\" in the AFA 1966 1a Division line-ups (gimnasia-y-esgrima-la-plata, 32 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "oscar-lopez-1865-2",
+    "firstName": "Oscar",
+    "lastName": "López",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Oscar López\" in the AFA 1966 1a Division line-ups (gimnasia-y-esgrima-la-plata, 11 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "juan-varela-1865",
+    "firstName": "Juan",
+    "lastName": "Varela",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Juan Varela\" in the AFA 1966 1a Division line-ups (gimnasia-y-esgrima-la-plata, 2 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "carlos-conde-mendez-1865",
+    "firstName": "Carlos",
+    "lastName": "Conde Méndez",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Carlos Conde Méndez\" in the AFA 1966 1a Division line-ups (gimnasia-y-esgrima-la-plata, 18 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "antonio-ros-1865",
+    "firstName": "Antonio",
+    "lastName": "Ros",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Antonio Ros\" in the AFA 1966 1a Division line-ups (gimnasia-y-esgrima-la-plata, 1 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "hector-marinelli-1865",
+    "firstName": "Héctor",
+    "lastName": "Marinelli",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Héctor Marinelli\" in the AFA 1966 1a Division line-ups (gimnasia-y-esgrima-la-plata, 7 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "arnoldo-antonio-labella-1865",
+    "firstName": "Arnoldo Antonio",
+    "lastName": "Labella",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Arnoldo Antonio Labella\" in the AFA 1966 1a Division line-ups (gimnasia-y-esgrima-la-plata, 2 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "hugo-raul-carballo-1865",
+    "firstName": "Hugo Raúl",
+    "lastName": "Carballo",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Hugo Raúl Carballo\" in the AFA 1966 1a Division line-ups (gimnasia-y-esgrima-la-plata, 4 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "nestor-segovia-1865",
+    "firstName": "Néstor",
+    "lastName": "Segovia",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Néstor Segovia\" in the AFA 1966 1a Division line-ups (gimnasia-y-esgrima-la-plata, 1 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "juan-noack-1865",
+    "firstName": "Juan",
+    "lastName": "Noack",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Juan Noack\" in the AFA 1966 1a Division line-ups (gimnasia-y-esgrima-la-plata, 1 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "helvio-geist-1865",
+    "firstName": "Helvio",
+    "lastName": "Geist",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Helvio Geist\" in the AFA 1966 1a Division line-ups (gimnasia-y-esgrima-la-plata, 2 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "ramon-saul-campagnale-1865",
+    "firstName": "Ramón Saúl",
+    "lastName": "Campagnale",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Ramón Saúl Campagnale\" in the AFA 1966 1a Division line-ups (gimnasia-y-esgrima-la-plata, 0 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "miguel-marin-1865",
+    "firstName": "Miguel",
+    "lastName": "Marín",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Miguel Marín\" in the AFA 1966 1a Division line-ups (velez-sarsfield, 35 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "luis-gallo-1865",
+    "firstName": "Luis",
+    "lastName": "Gallo",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Luis Gallo\" in the AFA 1966 1a Division line-ups (velez-sarsfield, 36 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "alberto-rios-1865",
+    "firstName": "Alberto",
+    "lastName": "Ríos",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Alberto Ríos\" in the AFA 1966 1a Division line-ups (velez-sarsfield, 38 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "cesar-repetto-1865",
+    "firstName": "César",
+    "lastName": "Repetto",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"César Repetto\" in the AFA 1966 1a Division line-ups (velez-sarsfield, 3 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "aldo-villagra-1865",
+    "firstName": "Aldo",
+    "lastName": "Villagra",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Aldo Villagra\" in the AFA 1966 1a Division line-ups (velez-sarsfield, 4 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "iselin-ovejero-1865",
+    "firstName": "Iselín",
+    "lastName": "Ovejero",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Iselín Ovejero\" in the AFA 1966 1a Division line-ups (velez-sarsfield, 20 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "nestor-canevari-1865-2",
+    "firstName": "Néstor",
+    "lastName": "Canevari",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Néstor Canevari\" in the AFA 1966 1a Division line-ups (velez-sarsfield, 11 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "carlos-rafael-caballero-1865",
+    "firstName": "Carlos Rafael",
+    "lastName": "Caballero",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Carlos Rafael Caballero\" in the AFA 1966 1a Division line-ups (velez-sarsfield, 3 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "carlos-zeballos-1865",
+    "firstName": "Carlos",
+    "lastName": "Zeballos",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Carlos Zeballos\" in the AFA 1966 1a Division line-ups (velez-sarsfield, 2 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "jose-solorzano-1865",
+    "firstName": "José",
+    "lastName": "Solórzano",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"José Solórzano\" in the AFA 1966 1a Division line-ups (velez-sarsfield, 13 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "orlando-espeche-1865",
+    "firstName": "Orlando",
+    "lastName": "Espeche",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Orlando Espeche\" in the AFA 1966 1a Division line-ups (velez-sarsfield, 1 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "eduardo-rolando-ucha-1865",
+    "firstName": "Eduardo Rolando",
+    "lastName": "Ucha",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Eduardo Rolando Ucha\" in the AFA 1966 1a Division line-ups (velez-sarsfield, 0 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "alberto-colaciatti-1865",
+    "firstName": "Alberto",
+    "lastName": "Colaciatti",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Alberto Colaciatti\" in the AFA 1966 1a Division line-ups (club-atletico-lanus, 13 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "bernardo-acosta-1944",
+    "firstName": "Bernardo",
+    "lastName": "Acosta",
+    "born": "1944-08-02",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf",
+      "https://es.wikipedia.org/wiki/Bernardo_Acosta",
+      "https://query.wikidata.org/sparql",
+      "https://www.wikidata.org/wiki/Q5726666"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Bernardo Acosta\" in the AFA 1966 1a Division line-ups (club-atletico-lanus, 27 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth 1944-08-02 from Wikidata Q5726666 (SPARQL: exact name, the man's club list holds this club; label read in es). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "roberto-lopez-1865",
+    "firstName": "Roberto",
+    "lastName": "López",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Roberto López\" in the AFA 1966 1a Division line-ups (club-atletico-lanus, 7 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "luis-pereyra-1865",
+    "firstName": "Luis",
+    "lastName": "Pereyra",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Luis Pereyra\" in the AFA 1966 1a Division line-ups (club-atletico-lanus, 20 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "ramon-echenausi-1865",
+    "firstName": "Ramón",
+    "lastName": "Echenausi",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Ramón Echenausi\" in the AFA 1966 1a Division line-ups (club-atletico-lanus, 22 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "carlos-lopez-1865",
+    "firstName": "Carlos",
+    "lastName": "López",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Carlos López\" in the AFA 1966 1a Division line-ups (club-atletico-lanus, 1 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "odilio-reynoso-1865",
+    "firstName": "Odilio",
+    "lastName": "Reynoso",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Odilio Reynoso\" in the AFA 1966 1a Division line-ups (club-atletico-lanus, 9 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "osvaldo-lorenzatto-1865",
+    "firstName": "Osvaldo",
+    "lastName": "Lorenzatto",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Osvaldo Lorenzatto\" in the AFA 1966 1a Division line-ups (club-atletico-lanus, 24 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "felipe-unzue-1865",
+    "firstName": "Felipe",
+    "lastName": "Unzué",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Felipe Unzué\" in the AFA 1966 1a Division line-ups (club-atletico-lanus, 14 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "jorge-alberti-1865",
+    "firstName": "Jorge",
+    "lastName": "Alberti",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Jorge Alberti\" in the AFA 1966 1a Division line-ups (club-atletico-lanus, 1 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "hugo-jorge-piazza-1865-2",
+    "firstName": "Hugo Jorge",
+    "lastName": "Piazza",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Hugo Jorge Piazza\" in the AFA 1966 1a Division line-ups (club-atletico-lanus, 9 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "hector-ostua-1865",
+    "firstName": "Héctor",
+    "lastName": "Ostúa",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Héctor Ostúa\" in the AFA 1966 1a Division line-ups (club-atletico-lanus, 19 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "ramon-cabrero-1947",
+    "firstName": "Ramón",
+    "lastName": "Cabrero",
+    "born": "1947-11-11",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf",
+      "https://es.wikipedia.org/wiki/Ram%C3%B3n_Cabrero",
+      "https://query.wikidata.org/sparql",
+      "https://www.wikidata.org/wiki/Q7290453"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Ramón Cabrero\" in the AFA 1966 1a Division line-ups (club-atletico-lanus, 2 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth 1947-11-11 from Wikidata Q7290453 (SPARQL: exact name, the man's club list holds this club; label read in es). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "roberto-armando-hernandez-1865",
+    "firstName": "Roberto Armando",
+    "lastName": "Hernández",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Roberto Armando Hernández\" in the AFA 1966 1a Division line-ups (club-atletico-lanus, 0 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "luis-geronimo-lopez-1865-2",
+    "firstName": "Luis Gerónimo",
+    "lastName": "López",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Luis Gerónimo López\" in the AFA 1966 1a Division line-ups (club-atletico-lanus, 0 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "pedro-slasko-1865",
+    "firstName": "Pedro",
+    "lastName": "Slasko",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Pedro Slasko\" in the AFA 1966 1a Division line-ups (club-atletico-lanus, 0 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "ruben-bertulessi-1865",
+    "firstName": "Rubén",
+    "lastName": "Bertulessi",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Rubén Bertulessi\" in the AFA 1966 1a Division line-ups (banfield-athletic-club, 20 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "oscar-armando-cavallero-1865",
+    "firstName": "Oscar Armando",
+    "lastName": "Cavallero",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Oscar Armando Cavallero\" in the AFA 1966 1a Division line-ups (banfield-athletic-club, 3 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "oscar-haack-1865",
+    "firstName": "Oscar",
+    "lastName": "Haack",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Oscar Haack\" in the AFA 1966 1a Division line-ups (banfield-athletic-club, 4 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "claudio-miguel-enriori-1865",
+    "firstName": "Claudio Miguel",
+    "lastName": "Enriori",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Claudio Miguel Enriori\" in the AFA 1966 1a Division line-ups (banfield-athletic-club, 0 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "enrique-sciarra-1865",
+    "firstName": "Enrique",
+    "lastName": "Sciarra",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Enrique Sciarra\" in the AFA 1966 1a Division line-ups (platense, 1 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "ramon-ramayo-1865",
+    "firstName": "Ramón",
+    "lastName": "Ramayo",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Ramón Ramayo\" in the AFA 1966 1a Division line-ups (platense, 2 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "alfredo-cuervo-1865",
+    "firstName": "Alfredo",
+    "lastName": "Cuervo",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Alfredo Cuervo\" in the AFA 1966 1a Division line-ups (platense, 1 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "julio-cuello-1865",
+    "firstName": "Julio",
+    "lastName": "Cuello",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Julio Cuello\" in the AFA 1966 1a Division line-ups (platense, 2 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "roberto-fiquepron-1865",
+    "firstName": "Roberto",
+    "lastName": "Fiqueprón",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Roberto Fiqueprón\" in the AFA 1966 1a Division line-ups (platense, 2 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "jorge-weber-1865",
+    "firstName": "Jorge",
+    "lastName": "Weber",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Jorge Weber\" in the AFA 1966 1a Division line-ups (platense, 3 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "miguel-rodriguez-1865",
+    "firstName": "Miguel",
+    "lastName": "Rodríguez",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Miguel Rodríguez\" in the AFA 1966 1a Division line-ups (platense, 14 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "armando-martin-1865",
+    "firstName": "Armando",
+    "lastName": "Martín",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Armando Martín\" in the AFA 1966 1a Division line-ups (platense, 10 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "norberto-ravecca-1865",
+    "firstName": "Norberto",
+    "lastName": "Ravecca",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Norberto Ravecca\" in the AFA 1966 1a Division line-ups (platense, 1 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "amadeo-alejandro-barsi-1865",
+    "firstName": "Amadeo Alejandro",
+    "lastName": "Barsi",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Amadeo Alejandro Barsi\" in the AFA 1966 1a Division line-ups (platense, 0 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "enrique-hector-malbernat-1865",
+    "firstName": "Enrique Héctor",
+    "lastName": "Malbernat",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Enrique Héctor Malbernat\" in the AFA 1966 1a Division line-ups (platense, 0 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "alfonso-luis-palminteri-1865",
+    "firstName": "Alfonso Luis",
+    "lastName": "Palminteri",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Alfonso Luis Palminteri\" in the AFA 1966 1a Division line-ups (quilmes-cricket-club, 30 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "vicente-lombardo-1865",
+    "firstName": "Vicente",
+    "lastName": "Lombardo",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Vicente Lombardo\" in the AFA 1966 1a Division line-ups (quilmes-cricket-club, 4 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "francisco-casal-1865",
+    "firstName": "Francisco",
+    "lastName": "Casal",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Francisco Casal\" in the AFA 1966 1a Division line-ups (quilmes-cricket-club, 17 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "miguel-sernia-1865",
+    "firstName": "Miguel",
+    "lastName": "Sernia",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Miguel Sernia\" in the AFA 1966 1a Division line-ups (quilmes-cricket-club, 25 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "ernesto-lencina-1865",
+    "firstName": "Ernesto",
+    "lastName": "Lencina",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Ernesto Lencina\" in the AFA 1966 1a Division line-ups (quilmes-cricket-club, 26 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "pedro-espindola-1865",
+    "firstName": "Pedro",
+    "lastName": "Espíndola",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Pedro Espíndola\" in the AFA 1966 1a Division line-ups (quilmes-cricket-club, 36 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "roberto-mammoli-1865",
+    "firstName": "Roberto",
+    "lastName": "Mammoli",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Roberto Mammoli\" in the AFA 1966 1a Division line-ups (quilmes-cricket-club, 7 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "julio-bavastro-1865",
+    "firstName": "Julio",
+    "lastName": "Bavastro",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Julio Bavastro\" in the AFA 1966 1a Division line-ups (quilmes-cricket-club, 33 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "alberto-d-errico-1865",
+    "firstName": "Alberto D'",
+    "lastName": "Errico",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Alberto D' Errico\" in the AFA 1966 1a Division line-ups (quilmes-cricket-club, 28 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "hector-vitale-1865",
+    "firstName": "Héctor",
+    "lastName": "Vitale",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Héctor Vitale\" in the AFA 1966 1a Division line-ups (quilmes-cricket-club, 33 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "carlos-ramirez-1865",
+    "firstName": "Carlos",
+    "lastName": "Ramírez",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Carlos Ramírez\" in the AFA 1966 1a Division line-ups (quilmes-cricket-club, 32 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "rodolfo-delmenico-1865",
+    "firstName": "Rodolfo",
+    "lastName": "Delménico",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Rodolfo Delménico\" in the AFA 1966 1a Division line-ups (quilmes-cricket-club, 3 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "carlos-tomas-michelena-1865",
+    "firstName": "Carlos Tomás",
+    "lastName": "Michelena",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Carlos Tomás Michelena\" in the AFA 1966 1a Division line-ups (quilmes-cricket-club, 3 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "francisco-toledo-1865",
+    "firstName": "Francisco",
+    "lastName": "Toledo",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Francisco Toledo\" in the AFA 1966 1a Division line-ups (quilmes-cricket-club, 14 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "hugo-chaves-1865",
+    "firstName": "Hugo",
+    "lastName": "Chaves",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Hugo Chaves\" in the AFA 1966 1a Division line-ups (quilmes-cricket-club, 5 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "miguel-basilico-1865",
+    "firstName": "Miguel",
+    "lastName": "Basílico",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Miguel Basílico\" in the AFA 1966 1a Division line-ups (quilmes-cricket-club, 34 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "alberto-d-errico-1865-2",
+    "firstName": "Alberto",
+    "lastName": "D’Errico",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Alberto D’Errico\" in the AFA 1966 1a Division line-ups (quilmes-cricket-club, 1 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "ireneo-casco-1865",
+    "firstName": "Ireneo",
+    "lastName": "Casco",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Ireneo Casco\" in the AFA 1966 1a Division line-ups (quilmes-cricket-club, 5 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "juan-tourino-1865",
+    "firstName": "Juan",
+    "lastName": "Touriño",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Juan Touriño\" in the AFA 1966 1a Division line-ups (quilmes-cricket-club, 10 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "daniel-sosa-1865",
+    "firstName": "Daniel",
+    "lastName": "Sosa",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Daniel Sosa\" in the AFA 1966 1a Division line-ups (quilmes-cricket-club, 1 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "yamandu-albarracin-1865",
+    "firstName": "Yamandú",
+    "lastName": "Albarracín",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Yamandú Albarracín\" in the AFA 1966 1a Division line-ups (quilmes-cricket-club, 6 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "miguel-cotton-1865",
+    "firstName": "Miguel",
+    "lastName": "Cottón",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Miguel Cottón\" in the AFA 1966 1a Division line-ups (quilmes-cricket-club, 2 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "edelmiro-torres-1865",
+    "firstName": "Edelmiro",
+    "lastName": "Torres",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Edelmiro Torres\" in the AFA 1966 1a Division line-ups (quilmes-cricket-club, 1 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "carlos-della-savia-1946",
+    "firstName": "Carlos",
+    "lastName": "Della Savia",
+    "born": "1946-02-14",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf",
+      "https://es.wikipedia.org/wiki/Carlos_Della_Savia",
+      "https://query.wikidata.org/sparql",
+      "https://www.wikidata.org/wiki/Q5750138"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Carlos Della Savia\" in the AFA 1966 1a Division line-ups (quilmes-cricket-club, 3 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth 1946-02-14 from Wikidata Q5750138 (SPARQL: exact name, the man's club list holds this club; label read in es). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "osvaldo-canadell-1865",
+    "firstName": "Osvaldo",
+    "lastName": "Canadell",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Osvaldo Canadell\" in the AFA 1966 1a Division line-ups (racing-club-avellaneda, 1 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "rodolfo-vicente-1946",
+    "firstName": "Rodolfo",
+    "lastName": "Vicente",
+    "born": "1946-07-21",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf",
+      "https://es.wikipedia.org/wiki/Rodolfo_Vicente",
+      "https://query.wikidata.org/sparql",
+      "https://www.wikidata.org/wiki/Q7357206"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Rodolfo Vicente\" in the AFA 1966 1a Division line-ups (racing-club-avellaneda, 5 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth 1946-07-21 from Wikidata Q7357206 (SPARQL: exact name, the man's club list holds this club; label read in es). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "rodolfo-vilanova-1948",
+    "firstName": "Rodolfo",
+    "lastName": "Vilanova",
+    "born": "1948-05-19",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf",
+      "https://es.wikipedia.org/wiki/Rodolfo_Vilanova_Rumano",
+      "https://query.wikidata.org/sparql",
+      "https://www.wikidata.org/wiki/Q6110606"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Rodolfo Vilanova\" in the AFA 1966 1a Division line-ups (racing-club-avellaneda, 1 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth 1948-05-19 from Wikidata Q6110606 (SPARQL: exact name, the man's club list holds this club; label read in es). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "jose-maria-tormo-1865",
+    "firstName": "José María",
+    "lastName": "Tormo",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"José María Tormo\" in the AFA 1966 1a Division line-ups (racing-club-avellaneda, 0 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "miguel-raimondo-1865",
+    "firstName": "Miguel",
+    "lastName": "Raimondo",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Miguel Raimondo\" in the AFA 1966 1a Division line-ups (club-atletico-atlanta, 35 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "hector-ochoa-1942",
+    "firstName": "Héctor",
+    "lastName": "Ochoa",
+    "born": "1942-07-05",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf",
+      "https://query.wikidata.org/sparql",
+      "https://www.wikidata.org/wiki/Q5963991"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Héctor Ochoa\" in the AFA 1966 1a Division line-ups (club-atletico-atlanta, 29 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth 1942-07-05 from Wikidata Q5963991 (SPARQL: exact name, the man's club list holds this club; label read in es). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "roberto-salomone-1865",
+    "firstName": "Roberto",
+    "lastName": "Salomone",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Roberto Salomone\" in the AFA 1966 1a Division line-ups (club-atletico-atlanta, 38 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "carlos-de-la-iglesia-1865",
+    "firstName": "Carlos De",
+    "lastName": "la Iglesia",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Carlos De la Iglesia\" in the AFA 1966 1a Division line-ups (club-atletico-atlanta, 8 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "juan-de-la-cruz-kairuz-1865",
+    "firstName": "Juan de la Cruz",
+    "lastName": "Kairuz",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Juan de la Cruz Kairuz\" in the AFA 1966 1a Division line-ups (club-atletico-atlanta, 36 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "carlos-maguna-1865",
+    "firstName": "Carlos",
+    "lastName": "Maguna",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Carlos Maguna\" in the AFA 1966 1a Division line-ups (club-atletico-atlanta, 33 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "carlos-pazos-1865",
+    "firstName": "Carlos",
+    "lastName": "Pazos",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Carlos Pazos\" in the AFA 1966 1a Division line-ups (club-atletico-atlanta, 3 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "eduardo-lendoiro-1865",
+    "firstName": "Eduardo",
+    "lastName": "Lendoiro",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Eduardo Lendoiro\" in the AFA 1966 1a Division line-ups (club-atletico-atlanta, 2 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "armando-castellano-1865",
+    "firstName": "Armando",
+    "lastName": "Castellano",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Armando Castellano\" in the AFA 1966 1a Division line-ups (club-atletico-atlanta, 0 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "antonino-rodolfo-spilinga-1865",
+    "firstName": "Antonino Rodolfo",
+    "lastName": "Spilinga",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Antonino Rodolfo Spilinga\" in the AFA 1966 1a Division line-ups (rosario-central, 15 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "jorge-ainsa-1945",
+    "firstName": "Jorge",
+    "lastName": "Ainsa",
+    "born": "1945-10-22",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf",
+      "https://es.wikipedia.org/wiki/Jorge_Ainsa",
+      "https://query.wikidata.org/sparql",
+      "https://www.wikidata.org/wiki/Q20012956"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Jorge Ainsa\" in the AFA 1966 1a Division line-ups (rosario-central, 22 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth 1945-10-22 from Wikidata Q20012956 (SPARQL: exact name, the man's club list holds this club; label read in es). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "carlos-griguol-1865",
+    "firstName": "Carlos",
+    "lastName": "Griguol",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Carlos Griguol\" in the AFA 1966 1a Division line-ups (rosario-central, 34 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "hector-pignani-1945",
+    "firstName": "Héctor",
+    "lastName": "Pignani",
+    "born": "1945-03-09",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf",
+      "https://es.wikipedia.org/wiki/H%C3%A9ctor_Pignani",
+      "https://query.wikidata.org/sparql",
+      "https://www.wikidata.org/wiki/Q5790444"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Héctor Pignani\" in the AFA 1966 1a Division line-ups (rosario-central, 19 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth 1945-03-09 from Wikidata Q5790444 (SPARQL: exact name, the man's club list holds this club; label read in es). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "carlos-caruso-1865",
+    "firstName": "Carlos",
+    "lastName": "Caruso",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Carlos Caruso\" in the AFA 1966 1a Division line-ups (rosario-central, 1 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "ricardo-videla-1865",
+    "firstName": "Ricardo",
+    "lastName": "Videla",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Ricardo Videla\" in the AFA 1966 1a Division line-ups (rosario-central, 11 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "rogelio-poncini-1865",
+    "firstName": "Rogelio",
+    "lastName": "Poncini",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Rogelio Poncini\" in the AFA 1966 1a Division line-ups (rosario-central, 2 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "aurelio-pascuttini-1865",
+    "firstName": "Aurelio",
+    "lastName": "Pascuttini",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Aurelio Pascuttini\" in the AFA 1966 1a Division line-ups (rosario-central, 6 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "joaquin-r-martinez-1865",
+    "firstName": "Joaquín R.",
+    "lastName": "Martínez",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Joaquín R. Martínez\" in the AFA 1966 1a Division line-ups (rosario-central, 6 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "jorge-sarmiento-1865",
+    "firstName": "Jorge",
+    "lastName": "Sarmiento",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Jorge Sarmiento\" in the AFA 1966 1a Division line-ups (rosario-central, 1 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "juan-bordon-1865",
+    "firstName": "Juan",
+    "lastName": "Bordón",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Juan Bordón\" in the AFA 1966 1a Division line-ups (river-plate-buenos-aires, 9 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "ruben-paira-1865",
+    "firstName": "Rubén",
+    "lastName": "Paira",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Rubén Paira\" in the AFA 1966 1a Division line-ups (river-plate-buenos-aires, 1 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "jose-minore-1865",
+    "firstName": "José",
+    "lastName": "Minore",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"José Minore\" in the AFA 1966 1a Division line-ups (river-plate-buenos-aires, 1 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "roberto-morcillo-1865",
+    "firstName": "Roberto",
+    "lastName": "Morcillo",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Roberto Morcillo\" in the AFA 1966 1a Division line-ups (river-plate-buenos-aires, 1 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "ricardo-perez-1865-2",
+    "firstName": "Ricardo",
+    "lastName": "Pérez",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Ricardo Pérez\" in the AFA 1966 1a Division line-ups (river-plate-buenos-aires, 1 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "miguel-rivarola-1865",
+    "firstName": "Miguel",
+    "lastName": "Rivarola",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Miguel Rivarola\" in the AFA 1966 1a Division line-ups (river-plate-buenos-aires, 5 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "roberto-zywica-1947",
+    "firstName": "Roberto",
+    "lastName": "Zywica",
+    "born": "1947-01-21",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf",
+      "https://es.wikipedia.org/wiki/Roberto_Zywica",
+      "https://query.wikidata.org/sparql",
+      "https://www.wikidata.org/wiki/Q3436998"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Roberto Zywica\" in the AFA 1966 1a Division line-ups (river-plate-buenos-aires, 9 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth 1947-01-21 from Wikidata Q3436998 (SPARQL: exact name, the man's club list holds this club; label read in es). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "carlos-panizo-1865",
+    "firstName": "Carlos",
+    "lastName": "Panizo",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Carlos Panizo\" in the AFA 1966 1a Division line-ups (river-plate-buenos-aires, 2 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "romualdo-angel-oderigo-1865",
+    "firstName": "Romualdo Angel",
+    "lastName": "Oderigo",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Romualdo Angel Oderigo\" in the AFA 1966 1a Division line-ups (river-plate-buenos-aires, 0 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "rodolfo-fischer-1944",
+    "firstName": "Rodolfo",
+    "lastName": "Fischer",
+    "born": "1944-07-16",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf",
+      "https://es.wikipedia.org/wiki/Rodolfo_Fischer",
+      "https://query.wikidata.org/sparql",
+      "https://www.wikidata.org/wiki/Q1885698"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Rodolfo Fischer\" in the AFA 1966 1a Division line-ups (san-lorenzo-de-almagro, 17 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth 1944-07-16 from Wikidata Q1885698 (SPARQL: exact name, the man's club list holds this club; label read in es). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "juan-facio-1865",
+    "firstName": "Juan",
+    "lastName": "Facio",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Juan Facio\" in the AFA 1966 1a Division line-ups (san-lorenzo-de-almagro, 19 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "oscar-posenatto-1865",
+    "firstName": "Oscar",
+    "lastName": "Posenatto",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Oscar Posenatto\" in the AFA 1966 1a Division line-ups (san-lorenzo-de-almagro, 1 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "oscar-ochoaizpur-1865",
+    "firstName": "Oscar",
+    "lastName": "Ochoaizpur",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Oscar Ochoaizpur\" in the AFA 1966 1a Division line-ups (san-lorenzo-de-almagro, 4 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "luis-silvero-1943",
+    "firstName": "Luis",
+    "lastName": "Silvero",
+    "born": "1943-11-10",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf",
+      "https://query.wikidata.org/sparql",
+      "https://www.wikidata.org/wiki/Q84603251"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Luis Silvero\" in the AFA 1966 1a Division line-ups (san-lorenzo-de-almagro, 9 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth 1943-11-10 from Wikidata Q84603251 (SPARQL: exact name, the man's club list holds this club; label read in es). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "antonio-garabal-1865",
+    "firstName": "Antonio",
+    "lastName": "Garabal",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Antonio Garabal\" in the AFA 1966 1a Division line-ups (san-lorenzo-de-almagro, 2 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "pedro-gonzalez-1865",
+    "firstName": "Pedro",
+    "lastName": "González",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Pedro González\" in the AFA 1966 1a Division line-ups (san-lorenzo-de-almagro, 1 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "horacio-luis-rodriguez-1865",
+    "firstName": "Horacio Luis",
+    "lastName": "Rodríguez",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Horacio Luis Rodríguez\" in the AFA 1966 1a Division line-ups (san-lorenzo-de-almagro, 0 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "roberto-tarabini-1865",
+    "firstName": "Roberto",
+    "lastName": "Tarabini",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Roberto Tarabini\" in the AFA 1966 1a Division line-ups (club-atletico-independiente, 26 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "hector-zerillo-1865",
+    "firstName": "Héctor",
+    "lastName": "Zerillo",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Héctor Zerillo\" in the AFA 1966 1a Division line-ups (club-atletico-independiente, 6 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "enrique-esclavo-1865",
+    "firstName": "Enrique",
+    "lastName": "Esclavo",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Enrique Esclavo\" in the AFA 1966 1a Division line-ups (club-atletico-independiente, 1 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "joao-cardoso-1865-3",
+    "firstName": "Joao",
+    "lastName": "Cardoso",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Joao Cardoso\" in the AFA 1966 1a Division line-ups (club-atletico-independiente, 9 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "hugo-trucchia-1865",
+    "firstName": "Hugo",
+    "lastName": "Trucchia",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Hugo Trucchia\" in the AFA 1966 1a Division line-ups (club-atletico-independiente, 2 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "eleazar-tercilla-1865",
+    "firstName": "Eleazar",
+    "lastName": "Tercilla",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Eleazar Tercilla\" in the AFA 1966 1a Division line-ups (club-atletico-independiente, 4 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "salvador-somma-1865",
+    "firstName": "Salvador",
+    "lastName": "Somma",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Salvador Somma\" in the AFA 1966 1a Division line-ups (club-atletico-independiente, 2 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "raul-salvio-1865",
+    "firstName": "Raúl",
+    "lastName": "Salvio",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Raúl Salvio\" in the AFA 1966 1a Division line-ups (club-atletico-independiente, 1 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "julio-larrosa-1865",
+    "firstName": "Julio",
+    "lastName": "Larrosa",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Julio Larrosa\" in the AFA 1966 1a Division line-ups (club-atletico-independiente, 1 starts as printed; Futbol Argentino: Cronicas y Estadisticas 1966 PDF). Birth unprinted: year 1865 is the staging placeholder (Burnley precedent, D30). Country = the club's country (nationality not printed)."
+  }
+]

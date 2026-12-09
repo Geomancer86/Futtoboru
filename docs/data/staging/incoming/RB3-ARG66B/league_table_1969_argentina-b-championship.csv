@@ -1,0 +1,10 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1969,1,ferro-carril-oeste,16,9,6,1,28,14,24,to Primera A Reclassification,SRC:https://www.rsssf.org/tablesa/arg2-69.html
+1969,2,club-atletico-san-telmo,16,9,4,3,29,18,22,to Primera A Reclassification,SRC:https://www.rsssf.org/tablesa/arg2-69.html
+1969,3,arsenal-de-sarandi,16,7,7,2,29,24,21,,SRC:https://www.rsssf.org/tablesa/arg2-69.html
+1969,4,club-atletico-defensores-de-belgrano,16,4,7,5,28,25,15,,SRC:https://www.rsssf.org/tablesa/arg2-69.html
+1969,5,deportivo-espanol-buenos-aires,16,4,7,5,19,19,15,,SRC:https://www.rsssf.org/tablesa/arg2-69.html
+1969,6,nueva-chicago,16,5,4,7,24,29,14,,SRC:https://www.rsssf.org/tablesa/arg2-69.html
+1969,7,excursionistas-buenos-aires,16,5,4,7,20,22,14,,SRC:https://www.rsssf.org/tablesa/arg2-69.html
+1969,8,club-atletico-temperley,16,3,5,8,21,27,11,,SRC:https://www.rsssf.org/tablesa/arg2-69.html
+1969,9,estudiantes-buenos-aires,16,2,4,10,15,35,8,,SRC:https://www.rsssf.org/tablesa/arg2-69.html

@@ -1,0 +1,4 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1965,1,general-mitre-sarandi-1965,2,2,0,0,6,2,4,champions; promoted to Primera C,SRC:https://es.wikipedia.org/wiki/Campeonato_de_División_Superior_de_Fútbol_Aficionado_1965
+1965,2,pirana-buenos-aires-1965,2,1,0,1,6,5,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_División_Superior_de_Fútbol_Aficionado_1965
+1965,3,centro-espanol-villa-sarmiento-1965,2,0,0,2,2,7,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_División_Superior_de_Fútbol_Aficionado_1965
