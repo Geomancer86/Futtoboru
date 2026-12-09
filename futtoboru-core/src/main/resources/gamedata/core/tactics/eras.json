@@ -1,0 +1,259 @@
+{
+  "version": 1,
+  "confidence": "placeholder",
+  "notes": "TAC66-20 (D84/D86, TACTICS_MODERN.md section 10.1): the shape-and-role timeline by country. A row says the first season (start year) a shape step of options.json (kind shape, ref = step id) or a role of roles.json (kind role, ref = role id) is known and available in a country (data id of core countries.json); it replaces that country's own start (the step's or role's countryFrom, else its eraFrom/fromSeason), read by TacticCatalogue and RoleCatalogue through TacticTimeline. A country with no row keeps the general gate. `date` is the day or span in the source; placeholder rows are unsourced (listed for review, D30); the others cite the TAC-R2 and TAC-R2b-ARG research.",
+  "rows": [
+    {
+      "id": "shape-fourtwofour-brazil",
+      "kind": "shape",
+      "ref": "fourTwoFour",
+      "country": "brazil",
+      "fromSeason": 1958,
+      "date": "1950s (developed); World Cup 1958",
+      "confidence": "medium",
+      "source": {
+        "tag": "M",
+        "ref": "https://en.wikipedia.org/wiki/Formation_(association_football)"
+      },
+      "note": "TAC-R2: 4-2-4 developed by Brazilian sides in the 1950s"
+    },
+    {
+      "id": "shape-fourthreethree-brazil",
+      "kind": "shape",
+      "ref": "fourThreeThree",
+      "country": "brazil",
+      "fromSeason": 1962,
+      "date": "1962",
+      "confidence": "medium",
+      "source": {
+        "tag": "M",
+        "ref": "https://en.wikipedia.org/wiki/Formation_(association_football)"
+      },
+      "note": "TAC-R2: Brazil 1962 moves to 4-3-3"
+    },
+    {
+      "id": "shape-fourtwofour-argentina",
+      "kind": "shape",
+      "ref": "fourTwoFour",
+      "country": "argentina",
+      "fromSeason": 1964,
+      "date": "1964",
+      "confidence": "placeholder",
+      "source": {
+        "tag": "L",
+        "ref": "TACTICS_MODERN.md 10.1 placeholder, to be sourced"
+      },
+      "note": "River and Boca keep a creative 10; Independiente 1964-65"
+    },
+    {
+      "id": "shape-fourthreethree-argentina",
+      "kind": "shape",
+      "ref": "fourThreeThree",
+      "country": "argentina",
+      "fromSeason": 1964,
+      "date": "1964",
+      "confidence": "placeholder",
+      "source": {
+        "tag": "L",
+        "ref": "TACTICS_MODERN.md 10.1 placeholder, to be sourced"
+      },
+      "note": "4-3-3 beside the 4-2-4; Racing 1966 (TAC-R2b-ARG) is the first sourced side"
+    },
+    {
+      "id": "shape-fourfourtwo-england",
+      "kind": "shape",
+      "ref": "fourFourTwo",
+      "country": "england",
+      "fromSeason": 1966,
+      "date": "1966-67",
+      "confidence": "placeholder",
+      "source": {
+        "tag": "L",
+        "ref": "TACTICS_MODERN.md 10.1 placeholder, to be sourced"
+      },
+      "note": "wingless 4-4-2 after Ramsey 1966; spreads from 1966-67"
+    },
+    {
+      "id": "shape-fourfourtwo-argentina",
+      "kind": "shape",
+      "ref": "fourFourTwo",
+      "country": "argentina",
+      "fromSeason": 1967,
+      "date": "1967",
+      "confidence": "placeholder",
+      "source": {
+        "tag": "L",
+        "ref": "TACTICS_MODERN.md 10.1 placeholder, to be sourced"
+      },
+      "note": "Zubeldia's Estudiantes 1967-70: 4-4-2 / 4-3-3"
+    },
+    {
+      "id": "shape-catenaccio-italy",
+      "kind": "shape",
+      "ref": "catenaccio",
+      "country": "italy",
+      "fromSeason": 1960,
+      "date": "1960-07-09",
+      "confidence": "medium",
+      "source": {
+        "tag": "M",
+        "ref": "https://en.wikipedia.org/wiki/Helenio_Herrera"
+      },
+      "note": "Herrera at Inter 1960-68, catenaccio with a sweeper"
+    },
+    {
+      "id": "role-sweeper-italy",
+      "kind": "role",
+      "ref": "sweeper",
+      "country": "italy",
+      "fromSeason": 1946,
+      "date": "1946",
+      "confidence": "medium",
+      "source": {
+        "tag": "M",
+        "ref": "https://en.wikipedia.org/wiki/Catenaccio"
+      },
+      "note": "sweeper introduced to Italian football at Genoa (Ottavio Barbieri)"
+    },
+    {
+      "id": "role-sweeper-west-germany",
+      "kind": "role",
+      "ref": "sweeper",
+      "country": "west-germany",
+      "fromSeason": 1968,
+      "date": "1968-69",
+      "confidence": "medium",
+      "source": {
+        "tag": "M",
+        "ref": "https://en.wikipedia.org/wiki/Franz_Beckenbauer"
+      },
+      "note": "TAC-R2b-EUR: Beckenbauer sweeper experiments at Bayern 1968-69 (single read); sweeper at the 1972 Euros and 1974 World Cup; a midfielder at the 1966 and 1970 World Cups"
+    },
+    {
+      "id": "role-overlap-brazil",
+      "kind": "role",
+      "ref": "overlap",
+      "country": "brazil",
+      "fromSeason": 1950,
+      "date": "1950s",
+      "confidence": "medium",
+      "source": {
+        "tag": "M",
+        "ref": "https://en.wikipedia.org/wiki/Full-back_(association_football)"
+      },
+      "note": "attacking full backs Djalma Santos and Nilton Santos"
+    },
+    {
+      "id": "role-overlap-argentina",
+      "kind": "role",
+      "ref": "overlap",
+      "country": "argentina",
+      "fromSeason": 1966,
+      "date": "1966",
+      "confidence": "medium",
+      "source": {
+        "tag": "M",
+        "ref": "https://es.wikipedia.org/wiki/Juan_Jos%C3%A9_Pizzuti"
+      },
+      "note": "Racing 1966: full backs and centre backs 'se proyectaban de a dos a la vez' (TAC-R2b-ARG)"
+    },
+    {
+      "id": "role-free-role-brazil",
+      "kind": "role",
+      "ref": "free-role",
+      "country": "brazil",
+      "fromSeason": 1970,
+      "date": "1970",
+      "confidence": "medium",
+      "source": {
+        "tag": "M",
+        "ref": "https://en.wikipedia.org/wiki/M%C3%A1rio_Zagallo"
+      },
+      "note": "1970 side: five number tens, Pele and Tostao dropping deep"
+    },
+    {
+      "id": "role-link-england",
+      "kind": "role",
+      "ref": "link",
+      "country": "england",
+      "fromSeason": 1961,
+      "date": "1961-62",
+      "confidence": "medium",
+      "source": {
+        "tag": "M",
+        "ref": "https://en.wikipedia.org/wiki/Alf_Ramsey"
+      },
+      "note": "Ipswich 1961-62: left-winger Leadbetter as a deep-lying midfielder"
+    },
+    {
+      "id": "role-ball-winner-argentina",
+      "kind": "role",
+      "ref": "ball-winner",
+      "country": "argentina",
+      "fromSeason": 1962,
+      "date": "1962-63",
+      "confidence": "low",
+      "source": {
+        "tag": "L",
+        "ref": "https://es.wikipedia.org/wiki/Osvaldo_Zubeld%C3%ADa"
+      },
+      "note": "Atlanta 1962-63 midfield marking and barredor (TAC-R2b-ARG, low); Estudiantes 1967-70 Bilardo is the medium read"
+    },
+    {
+      "id": "role-stopper-england",
+      "kind": "role",
+      "ref": "stopper",
+      "country": "england",
+      "fromSeason": 1958,
+      "date": "1958",
+      "confidence": "placeholder",
+      "source": {
+        "tag": "L",
+        "ref": "TACTICS_MODERN.md 10.1 placeholder, to be sourced"
+      },
+      "note": "centre half stopper to cover, W-M holdover"
+    },
+    {
+      "id": "role-free-role-netherlands",
+      "kind": "role",
+      "ref": "free-role",
+      "country": "netherlands",
+      "fromSeason": 1971,
+      "date": "after 1970 (Ajax 1971-72 under Kovacs continues)",
+      "confidence": "medium",
+      "source": {
+        "tag": "M",
+        "ref": "https://en.wikipedia.org/wiki/Total_Football"
+      },
+      "note": "TAC-R2b-EUR: Ajax Total Football, regular positional interchange (undated on the page: no earlier start); Netherlands 1974"
+    },
+    {
+      "id": "role-overlap-england",
+      "kind": "role",
+      "ref": "overlap",
+      "country": "england",
+      "fromSeason": 1966,
+      "date": "1966 World Cup semi-final",
+      "confidence": "medium",
+      "source": {
+        "tag": "M",
+        "ref": "https://en.wikipedia.org/wiki/George_Cohen"
+      },
+      "note": "TAC-R2b-EUR: Cohen overlapping full back at the 1966 World Cup"
+    },
+    {
+      "id": "role-overlap-scotland",
+      "kind": "role",
+      "ref": "overlap",
+      "country": "scotland",
+      "fromSeason": 1967,
+      "date": "1967 European Cup final",
+      "confidence": "medium",
+      "source": {
+        "tag": "M",
+        "ref": "https://en.wikipedia.org/wiki/Tommy_Gemmell"
+      },
+      "note": "TAC-R2b-EUR: Celtic (Stein) overlapping left back Gemmell; full backs forward despite orders"
+    }
+  ]
+}

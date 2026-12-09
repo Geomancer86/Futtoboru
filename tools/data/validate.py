@@ -6110,6 +6110,83 @@ def check_tactics_roles(data, where: str, rep: Report, root: Path | None = None)
                              f"(season {era_seasons[ev]}: expected {era_seasons[ev] + delta})")
 
 
+def check_tactics_eras(data, where: str, rep: Report, root: Path | None = None):
+    """TAC66-20 (D84/D86): tactics/eras.json, the shape-and-role timeline by country. Each row: a unique kebab `id`,
+    `kind` shape|role, `ref` an existing step of the shape setting of options.json or a role id of roles.json
+    (same pack), `country` a core country id, `fromSeason` a season start year, a `date` text, a `confidence`, a
+    source {tag H|M|L, ref} and a `note`. A `placeholder` row is unsourced; a row of another confidence needs a real
+    reference. One row per kind, ref and country. Same reading as TacticTimeline.java."""
+    if not isinstance(data, dict):
+        rep.error(where, "expected an object")
+        return
+    for k in data:
+        if k not in ("version", "confidence", "notes", "rows"):
+            rep.error(where, f"unknown field `{k}`")
+    if data.get("version") != 1:
+        rep.error(where, "`version` must be 1")
+    if data.get("confidence") not in DATA_CONFIDENCE:
+        rep.error(where, f"`confidence` must be one of {sorted(DATA_CONFIDENCE)}")
+    rows = data.get("rows")
+    if not isinstance(rows, list) or not rows:
+        rep.error(where, "`rows` must be a non-empty list")
+        return
+    countries = tactic_country_ids(root)
+    refs = {"shape": None, "role": None}
+    if root is not None:
+        try:
+            of = root / "core" / "tactics" / "options.json"
+            if of.is_file():
+                for st in json.loads(of.read_text(encoding="utf-8")).get("settings", []):
+                    if st.get("id") == "shape":
+                        refs["shape"] = {x.get("id") for x in st.get("steps", [])}
+            rf = root / "core" / "tactics" / "roles.json"
+            if rf.is_file():
+                refs["role"] = {x.get("id") for x in json.loads(rf.read_text(encoding="utf-8")).get("roles", [])}
+        except (ValueError, AttributeError):
+            pass
+    seen, keys = set(), set()
+    for i, r in enumerate(rows):
+        w = f"{where}.rows[{i}]"
+        if not isinstance(r, dict):
+            rep.error(w, "a row must be an object")
+            continue
+        rid = r.get("id")
+        if not isinstance(rid, str) or not re.fullmatch(r"[a-z][a-z0-9-]*", rid):
+            rep.error(w, "`id` must be lower-case kebab text")
+        elif rid in seen:
+            rep.error(w, f"duplicate row `{rid}`")
+        else:
+            seen.add(rid)
+            w = f"{w} `{rid}`"
+        for k in r:
+            if k not in ("id", "kind", "ref", "country", "fromSeason", "date", "confidence", "source", "note"):
+                rep.error(w, f"unknown field `{k}`")
+        kind, ref, country = r.get("kind"), r.get("ref"), r.get("country")
+        if kind not in ("shape", "role"):
+            rep.error(w, "`kind` must be shape or role")
+        elif not isinstance(ref, str) or (refs[kind] is not None and ref not in refs[kind]):
+            rep.error(w, f"`ref` `{ref}` is not a {kind} of the pack's tactics files")
+        if not isinstance(country, str) or (countries is not None and country not in countries):
+            rep.error(w, f"`country` `{country}` is not a country id (core countries.json)")
+        if (kind, ref, country) in keys:
+            rep.error(w, "a second row for the same kind, ref and country")
+        keys.add((kind, ref, country))
+        fs = r.get("fromSeason")
+        if not is_int(fs) or not 1888 <= fs <= 2100:
+            rep.error(w, "`fromSeason` must be a season start year within the data range (1888 on)")
+        if not isinstance(r.get("date"), str) or not r["date"].strip():
+            rep.error(w, "`date` must be text")
+        if r.get("confidence") not in DATA_CONFIDENCE:
+            rep.error(w, f"`confidence` must be one of {sorted(DATA_CONFIDENCE)}")
+        if not isinstance(r.get("note"), str) or not r["note"].strip():
+            rep.error(w, "`note` must be text")
+        s = r.get("source")
+        if not isinstance(s, dict) or s.get("tag") not in TACTIC_SOURCE_TAGS                 or not isinstance(s.get("ref"), str) or not s["ref"].strip():
+            rep.error(w, "`source` must be {tag: H|M|L, ref: text}")
+        elif r.get("confidence") != "placeholder" and "placeholder" in s["ref"]:
+            rep.error(w, "a sourced row cannot cite a placeholder: set `confidence` placeholder")
+
+
 def check_tactics_presets(data, where: str, rep: Report, options, root: Path | None = None):
     """TAC-09 (Tactics Core section 10): tactics/presets.json, the sourced period presets. Each preset has a unique id,
     a name and a description text key, a shape step of the catalogue's `shape` setting, steps naming real
@@ -6658,6 +6735,8 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
                     check_tactics_options(data, where, rep, root)
                 elif f == "tactics/roles.json":
                     check_tactics_roles(data, where, rep, root)
+                elif f == "tactics/eras.json":
+                    check_tactics_eras(data, where, rep, root)
                 elif f == "tactics/identities.json":
                     options = pdir / "tactics" / "options.json"
                     opts = json.loads(options.read_text(encoding="utf-8")) if options.exists() else None
@@ -6677,7 +6756,7 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
                     check_tactics_modern_identities(data, where, rep, pdir)
                 else:
                     rep.error(where, "unknown tactics file (options.json, presets.json, identities.json, roles.json, "
-                                     "leanings.json, modern_identities.json)")
+                                     "leanings.json, modern_identities.json, eras.json)")
                 continue
             if parts[0] == "youth":
                 if f == "youth/intake.json":
