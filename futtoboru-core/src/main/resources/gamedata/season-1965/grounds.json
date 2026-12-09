@@ -383,7 +383,15 @@
     ],
     "notes": "START-89: generated ground for club-atletico-central-cordoba-santiago-del-estero 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches. GROUNDS-ARG-DATA1: Estadio Alfredo Terrera, opened 21 Oct 1946; modified when the club went up to the first division (year not printed). Source: grounds_arg_interior_1965_72_RES-ARG-GROUNDS-B.json (RES-ARG-GROUNDS). START-89: capacity generated (placeholder, D67); no source gave one.",
     "opened": 1946,
-    "description": "El Oeste (Santiago del Estero)."
+    "description": "El Oeste (Santiago del Estero).",
+    "floodlights": {
+      "date": "1967-12",
+      "confidence": "medium",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Estadio_Alfredo_Terrera"
+      ],
+      "notes": "first used 6 Dec 1967 (stadium section, 0-0 v Racing, Nacional md 7) vs 5 Dec 1967 (history section): day conflict kept (https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Central_C%C3%B3rdoba_(Santiago_del_Estero))"
+    }
   },
   {
     "id": "club-atletico-colegiales-argentina-ground",
@@ -530,7 +538,7 @@
       "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Mart%C3%ADn_(San_Juan)",
       "https://es.wikipedia.org/wiki/Estadio_Ingeniero_Hilario_Sánchez"
     ],
-    "notes": "START-89: generated ground for club-atletico-san-martin-san-juan 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches. GROUNDS-ARG-DATA1: Estadio Ingeniero Hilario Sánchez, opened 9 Sep 1951. 13,000 'before the 2007 remodel' is undated: unused. Source: grounds_arg_interior_1965_72_RES-ARG-GROUNDS-B.json (RES-ARG-GROUNDS). START-89: capacity generated (placeholder, D67); no source gave one.",
+    "notes": "START-89: generated ground for club-atletico-san-martin-san-juan 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches. GROUNDS-ARG-DATA1: Estadio Ingeniero Hilario Sánchez: name given at opening (9 Sep 1951); no dated span printed, so not a name (https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Mart%C3%ADn_(San_Juan)). Opened 9 Sep 1951. 13,000 'before the 2007 remodel' is undated: unused. Source: grounds_arg_interior_1965_72_RES-ARG-GROUNDS-B.json (RES-ARG-GROUNDS). START-89: capacity generated (placeholder, D67); no source gave one.",
     "opened": 1951
   },
   {
@@ -1270,7 +1278,7 @@
       "https://es.wikipedia.org/wiki/Estadio_Víctor_Antonio_Legrotaglie",
       "https://en.wikipedia.org/wiki/Estadio_V%C3%ADctor_Legrotaglie"
     ],
-    "notes": "START-89: generated ground for gimnasia-y-esgrima-de-mendoza 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches. GROUNDS-ARG-DATA1: Estadio Víctor Antonio Legrotaglie (no official name 1934-75 per the infobox). 21,000 in 1934 (es) and 11,000 undated (en) conflict: unused. Source: grounds_arg_interior_1965_72_RES-ARG-GROUNDS-B.json (RES-ARG-GROUNDS). START-89: capacity generated (placeholder, D67); no source gave one.",
+    "notes": "START-89: generated ground for gimnasia-y-esgrima-de-mendoza 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches. GROUNDS-ARG-DATA1: No official name until 1975 (named Víctor Legrotaglie in 1975; es infobox 'Sin nombre oficial (1934-1975)', en wp agrees; https://es.wikipedia.org/wiki/Estadio_V%C3%ADctor_Antonio_Legrotaglie, https://en.wikipedia.org/wiki/Estadio_V%C3%ADctor_Legrotaglie); the generated descriptive name stays. 21,000 in 1934 (es) and 11,000 undated (en) conflict: unused. Source: grounds_arg_interior_1965_72_RES-ARG-GROUNDS-B.json (RES-ARG-GROUNDS). START-89: capacity generated (placeholder, D67); no source gave one.",
     "opened": 1934,
     "description": "Parque General San Martín (Mendoza).",
     "floodlights": {
@@ -1330,7 +1338,7 @@
       "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)",
       "https://es.wikipedia.org/wiki/Club_Guaraní_Antonio_Franco"
     ],
-    "notes": "START-89: generated ground for guarani-antonio-franco-posadas 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches. GROUNDS-ARG-DATA1: Estadio Clemente Fernández de Oliveira: opened 15 Aug 1963 (infobox, and 'officially 1963') against 1961 in the Estadio section. 12,000 undated: unused. Source: grounds_arg_interior_1965_72_RES-ARG-GROUNDS-B.json (RES-ARG-GROUNDS). START-89: capacity generated (placeholder, D67); no source gave one.",
+    "notes": "START-89: generated ground for guarani-antonio-franco-posadas 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches. GROUNDS-ARG-DATA1: Estadio Clemente Argentino Fernández de Oliveira: name given at opening; no dated span printed, so not a name (https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Guaran%C3%AD_Antonio_Franco). Opened 15 Aug 1963 (infobox, and 'officially 1963') against 1961 in the Estadio section. 12,000 undated: unused. Source: grounds_arg_interior_1965_72_RES-ARG-GROUNDS-B.json (RES-ARG-GROUNDS). START-89: capacity generated (placeholder, D67); no source gave one.",
     "opened": 1963,
     "description": "Villa Sarita (Posadas)."
   },
@@ -1378,13 +1386,13 @@
   },
   {
     "id": "juventud-antoniana-salta-ground",
-    "name": "Juventud Antoniana ground",
+    "name": "Basílica Mayor",
     "capacity": 3000,
     "sources": [
       "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)",
       "https://es.wikipedia.org/wiki/Estadio_Fray_Honorato_Pistoia"
     ],
-    "notes": "START-89: generated ground for juventud-antoniana-salta 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches. GROUNDS-ARG-DATA1: Basílica Mayor before Nov 1987 (start of that name undated: not proven for 1965-72); Fray Honorato Pistoia after Nov 1987. Part of the platea and the dressing rooms built in the 1970s. Source: grounds_arg_interior_1965_72_RES-ARG-GROUNDS-B.json (RES-ARG-GROUNDS). START-89: capacity generated (placeholder, D67); no source gave one.",
+    "notes": "START-89: generated ground for juventud-antoniana-salta 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches. GROUNDS-ARG-DATA1: Basílica Mayor from the opening on 24 May 1931 until the renaming after Fray Honorato Pistoia's death in Nov 1987 (two reads; https://es.wikipedia.org/wiki/Estadio_Fray_Honorato_Pistoia). Part of the platea and the dressing rooms built in the 1970s. Source: grounds_arg_interior_1965_72_RES-ARG-GROUNDS-B.json (RES-ARG-GROUNDS). START-89: capacity generated (placeholder, D67); no source gave one.",
     "opened": 1931
   },
   {

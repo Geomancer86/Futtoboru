@@ -75,7 +75,8 @@
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Central_C%C3%B3rdoba_(Santiago_del_Estero)"
       ],
       "opened": null,
-      "description": null
+      "description": null,
+      "floodlights": null
     },
     "club-atletico-huracan-ground": {
       "sources": [
@@ -254,7 +255,8 @@
       "sources": [
         "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)"
       ],
-      "opened": null
+      "opened": null,
+      "name": "Juventud Antoniana ground"
     },
     "kimberley-mar-del-plata-ground": {
       "sources": [
