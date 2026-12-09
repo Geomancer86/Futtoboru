@@ -18,6 +18,7 @@ import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.utils.JsonReader;
 import com.rndmodgames.futtoboru.engine.cup.Qualification;
+import com.rndmodgames.futtoboru.system.data.DataRecord;
 import com.rndmodgames.futtoboru.system.data.GameData;
 
 /**
@@ -41,17 +42,39 @@ class RegionalLeaguesTests {
     }
 
     @Test
-    void theShippedDataHasNoRegionalPyramid() {
+    void theShippedDataHoldsTheArgentineRegionalLeaguesNamesOnly() {
+        // ARG67-07 (D85): nine provincial bodies of the season-1965 pack, each its own pyramid; no source prints a
+        // club list for 1965-66, so no edition may list only clubs that have squads (it would play as a full league)
         GameData shipped = GameData.loadDefault();
-        assertEquals(Set.of(), RegionalLeagues.bodies(shipped));
-        assertEquals(List.of(), RegionalLeagues.divisions(shipped));
+        assertEquals(9, RegionalLeagues.bodies(shipped).size());
+        assertTrue(RegionalLeagues.bodies(shipped).contains("liga-cordobesa-de-futbol"));
+        List<RegionalLeagues.Division> divisions = RegionalLeagues.divisions(shipped, 1965);
+        assertEquals(9, divisions.size());
+        assertTrue(divisions.stream().allMatch(d -> d.country().equals("argentina") && d.level() == 1));
         assertFalse(RegionalLeagues.isRegionalDivision(shipped, "argentine-primera-division"));
+        java.util.Set<String> withSquads = new java.util.HashSet<>();
+        for (DataRecord sq : shipped.records("squad", "1965")) {
+            withSquads.add(sq.str("club"));
+        }
+        int editions = 0;
+        for (RegionalLeagues.Division d : divisions) {
+            assertTrue(RegionalLeagues.namesOnly(shipped, d.competition(), 1965, withSquads::contains),
+                    d.competition() + " is names only");
+            assertTrue(RegionalLeagues.namesOnly(shipped, d.competition(), 1966, withSquads::contains),
+                    d.competition() + " is names only in 1966");
+            if (RegionalLeagues.editionFor(shipped, d.competition(), 1965) != null) {
+                editions++;
+            }
+        }
+        assertEquals(6, editions, "Santa Fe, Rosario and Mar del Plata name no club that is not already an AFA club");
+        assertEquals(List.of("club-atletico-tucuman"), shipped.get("club", "club-atletico-san-martin-tucuman").refs("rivals"));
     }
 
     @Test
     void theFixturesRegionalPyramidsLoadByTheBodysKind() {
         assertEquals("", fixture.getReport().errorsText());
-        assertEquals(Set.of("testland-north-fa", "testland-south-fa"), RegionalLeagues.bodies(fixture));
+        assertEquals(Set.of("testland-north-fa", "testland-south-fa"), RegionalLeagues.bodies(fixture).stream()
+                .filter(b -> b.startsWith("testland")).collect(java.util.stream.Collectors.toSet()));
         List<RegionalLeagues.Division> divisions = RegionalLeagues.divisions(fixture, 1900);
         assertEquals(List.of(NORTH, SOUTH), divisions.stream().map(RegionalLeagues.Division::competition).toList());
         assertEquals("testland", divisions.get(0).country());

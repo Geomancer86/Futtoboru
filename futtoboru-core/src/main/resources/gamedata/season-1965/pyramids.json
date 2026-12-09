@@ -1,0 +1,191 @@
+[
+  {
+    "id": "argentina-liga-cordobesa",
+    "name": "Liga Cordobesa pyramid",
+    "body": "liga-cordobesa-de-futbol",
+    "country": "argentina",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Cordobesa_de_F%C3%BAtbol"
+    ],
+    "confidence": "low",
+    "levels": [
+      {
+        "from": "1965",
+        "level": 1,
+        "divisions": [
+          "liga-cordobesa-primera"
+        ],
+        "notes": "ARG67-07: the first division of Liga Cordobesa (Córdoba); no lower division is sourced."
+      }
+    ],
+    "notes": "ARG67-07 (D85): a regional pyramid of its own (names only, ARG67-04); no link to the AFA pyramid or to the Nacional yet (ARG67-05a). Window 1965 on: the data begins at the 1965 start."
+  },
+  {
+    "id": "argentina-federacion-tucumana",
+    "name": "Federación Tucumana pyramid",
+    "body": "federacion-tucumana-de-futbol",
+    "country": "argentina",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Tucumana_de_F%C3%BAtbol"
+    ],
+    "confidence": "low",
+    "levels": [
+      {
+        "from": "1965",
+        "level": 1,
+        "divisions": [
+          "federacion-tucumana-primera"
+        ],
+        "notes": "ARG67-07: the first division of Federación Tucumana (Tucumán); no lower division is sourced."
+      }
+    ],
+    "notes": "ARG67-07 (D85): a regional pyramid of its own (names only, ARG67-04); no link to the AFA pyramid or to the Nacional yet (ARG67-05a). Window 1965 on: the data begins at the 1965 start."
+  },
+  {
+    "id": "argentina-liga-mendocina",
+    "name": "Liga Mendocina pyramid",
+    "body": "liga-mendocina-de-futbol",
+    "country": "argentina",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Mendocina_de_F%C3%BAtbol"
+    ],
+    "confidence": "low",
+    "levels": [
+      {
+        "from": "1965",
+        "level": 1,
+        "divisions": [
+          "liga-mendocina-primera"
+        ],
+        "notes": "ARG67-07: the first division of Liga Mendocina (Mendoza); no lower division is sourced."
+      }
+    ],
+    "notes": "ARG67-07 (D85): a regional pyramid of its own (names only, ARG67-04); no link to the AFA pyramid or to the Nacional yet (ARG67-05a). Window 1965 on: the data begins at the 1965 start."
+  },
+  {
+    "id": "argentina-liga-del-sur",
+    "name": "Liga del Sur pyramid",
+    "body": "liga-del-sur",
+    "country": "argentina",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_del_Sur_(Bah%C3%ADa_Blanca)"
+    ],
+    "confidence": "low",
+    "levels": [
+      {
+        "from": "1965",
+        "level": 1,
+        "divisions": [
+          "liga-del-sur-primera"
+        ],
+        "notes": "ARG67-07: the first division of Liga del Sur (Bahía Blanca); no lower division is sourced."
+      }
+    ],
+    "notes": "ARG67-07 (D85): a regional pyramid of its own (names only, ARG67-04); no link to the AFA pyramid or to the Nacional yet (ARG67-05a). Window 1965 on: the data begins at the 1965 start."
+  },
+  {
+    "id": "argentina-liga-santafesina",
+    "name": "Liga Santafesina pyramid",
+    "body": "liga-santafesina-de-futbol",
+    "country": "argentina",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Santafesina_de_F%C3%BAtbol"
+    ],
+    "confidence": "low",
+    "levels": [
+      {
+        "from": "1965",
+        "level": 1,
+        "divisions": [
+          "liga-santafesina-primera"
+        ],
+        "notes": "ARG67-07: the first division of Liga Santafesina (Santa Fe); no lower division is sourced."
+      }
+    ],
+    "notes": "ARG67-07 (D85): a regional pyramid of its own (names only, ARG67-04); no link to the AFA pyramid or to the Nacional yet (ARG67-05a). Window 1965 on: the data begins at the 1965 start."
+  },
+  {
+    "id": "argentina-asociacion-rosarina",
+    "name": "Asociación Rosarina pyramid",
+    "body": "asociacion-rosarina-de-futbol",
+    "country": "argentina",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_Rosarina_de_F%C3%BAtbol"
+    ],
+    "confidence": "low",
+    "levels": [
+      {
+        "from": "1965",
+        "level": 1,
+        "divisions": [
+          "asociacion-rosarina-primera"
+        ],
+        "notes": "ARG67-07: the first division of Asociación Rosarina (Rosario); no lower division is sourced."
+      }
+    ],
+    "notes": "ARG67-07 (D85): a regional pyramid of its own (names only, ARG67-04); no link to the AFA pyramid or to the Nacional yet (ARG67-05a). Window 1965 on: the data begins at the 1965 start."
+  },
+  {
+    "id": "argentina-liga-marplatense",
+    "name": "Liga Marplatense pyramid",
+    "body": "liga-marplatense-de-futbol",
+    "country": "argentina",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Marplatense_de_F%C3%BAtbol"
+    ],
+    "confidence": "low",
+    "levels": [
+      {
+        "from": "1965",
+        "level": 1,
+        "divisions": [
+          "liga-marplatense-primera"
+        ],
+        "notes": "ARG67-07: the first division of Liga Marplatense (Mar del Plata); no lower division is sourced."
+      }
+    ],
+    "notes": "ARG67-07 (D85): a regional pyramid of its own (names only, ARG67-04); no link to the AFA pyramid or to the Nacional yet (ARG67-05a). Window 1965 on: the data begins at the 1965 start."
+  },
+  {
+    "id": "argentina-liga-saltena",
+    "name": "Liga Salteña pyramid",
+    "body": "liga-saltena-de-futbol",
+    "country": "argentina",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Salte%C3%B1a_de_F%C3%BAtbol"
+    ],
+    "confidence": "low",
+    "levels": [
+      {
+        "from": "1965",
+        "level": 1,
+        "divisions": [
+          "liga-saltena-primera"
+        ],
+        "notes": "ARG67-07: the first division of Liga Salteña (Salta); no lower division is sourced."
+      }
+    ],
+    "notes": "ARG67-07 (D85): a regional pyramid of its own (names only, ARG67-04); no link to the AFA pyramid or to the Nacional yet (ARG67-05a). Window 1965 on: the data begins at the 1965 start."
+  },
+  {
+    "id": "argentina-liga-sanjuanina",
+    "name": "Liga Sanjuanina pyramid",
+    "body": "liga-sanjuanina-de-futbol",
+    "country": "argentina",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Sanjuanina_de_F%C3%BAtbol"
+    ],
+    "confidence": "low",
+    "levels": [
+      {
+        "from": "1965",
+        "level": 1,
+        "divisions": [
+          "liga-sanjuanina-primera"
+        ],
+        "notes": "ARG67-07: the first division of Liga Sanjuanina (San Juan); no lower division is sourced."
+      }
+    ],
+    "notes": "ARG67-07 (D85): a regional pyramid of its own (names only, ARG67-04); no link to the AFA pyramid or to the Nacional yet (ARG67-05a). Window 1965 on: the data begins at the 1965 start."
+  }
+]

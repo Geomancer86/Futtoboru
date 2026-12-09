@@ -165,6 +165,16 @@
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Central_C%C3%B3rdoba_(Santiago_del_Estero)"
       ]
     },
+    "club-atletico-central-norte-salta": {
+      "hook": "El Cuervo of Salta, in black since 1921 and a regular of the Liga Salteña.",
+      "history": [
+        "Club Atlético Central Norte was founded on 9 March 1921 in Salta; Pedro Pastore, a soft-drink businessman and official of Gimnasia y Tiro, started the team and offered his house as headquarters. It plays in black and is nicknamed El Cuervo, at the Estadio Doctor Luis Güemes (6,500, opened 1955).",
+        "It won the Liga Salteña many times, the first in 1923-24, the Torneo del Interior in 1986 and the Torneo Argentino B in 2005-06 and 2009-10."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Central_Norte_(Salta)"
+      ]
+    },
     "club-atletico-colegiales-argentina": {
       "hook": "A Buenos Aires club founded by anarchists in 1908 that played the 1920s as Sportivo del Norte.",
       "history": [
@@ -247,6 +257,16 @@
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Los_Andes"
       ]
     },
+    "club-atletico-olimpo": {
+      "hook": "The Aurinegro of Bahía Blanca, founded in 1910.",
+      "history": [
+        "Olimpo was founded on 15 October 1910 in Bahía Blanca by Emilio Cabral, Natalio Reynoso and others, and wears yellow and black. It plays at the Estadio Roberto Carminatti, opened in 1942.",
+        "It first played in the national first division in 1984, won the Primera B Nacional in 2001-02 and was fifth in the Clausura 2003."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Olimpo"
+      ]
+    },
     "club-atletico-san-martin-san-juan": {
       "hook": "The green-and-black club of San Juan, founded in a barber's shop in 1907.",
       "history": [
@@ -305,6 +325,16 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Tigre"
+      ]
+    },
+    "club-atletico-tucuman": {
+      "hook": "The Decano of the north, founded by English and local families in Tucumán in 1902.",
+      "history": [
+        "Atlético Tucumán was founded on 27 September 1902 in a house in calle Rivadavia, in the centre of San Miguel de Tucumán, with Agenor Albornoz as first president and Cecil Hill as vice-president. It wears sky-blue and white vertical stripes and plays at the Monumental José Fierro, opened on 21 May 1922 as the Grand Stadium. Its rival is San Martín, in the Clásico tucumano.",
+        "It won the Campeonato de Campeones in 1960 and the Primera B Nacional in 2008-09 and 2015, and played the Copa Libertadores in 2017. It lost the 2016-17 Copa Argentina final 2-1 to River."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Tucum%C3%A1n"
       ]
     },
     "club-atletico-union-santa-fe": {
@@ -441,6 +471,26 @@
       "sources": [
         "https://es.wikipedia.org/wiki/Club_de_Gimnasia_y_Esgrima_La_Plata",
         "https://en.wikipedia.org/wiki/1916_Argentine_Primera_Divisi%C3%B3n"
+      ]
+    },
+    "godoy-cruz-antonio-tomba": {
+      "hook": "The Tomba of Mendoza, promoted to the top flight in 2006.",
+      "history": [
+        "Godoy Cruz was founded on 1 June 1921 as Club Sportivo Godoy Cruz and later merged with the club of the Bodega Antonio Tomba. It plays in blue and white at the Estadio Feliciano Gambarte, opened in 1959.",
+        "It won the 2005 Apertura of the Primera B Nacional and beat Nueva Chicago in the promotion final on 20 May 2006 to reach the Primera División for the first time."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Deportivo_Godoy_Cruz_Antonio_Tomba"
+      ]
+    },
+    "instituto-atletico-central-cordoba": {
+      "hook": "La Gloria of Córdoba, a railway club of 1918.",
+      "history": [
+        "Instituto was founded on 8 August 1918 at an assembly of employees of the Ferrocarril Central Córdoba, as Instituto Ferrocarril Central Córdoba, and took its present name in 1924. It plays in red and white at the Estadio Monumental Presidente Perón.",
+        "It won the Primera B Nacional in 1998-99 and 2003-04, played the 2004-05 and 2005-06 first division seasons and went down in 2006."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Instituto_Atl%C3%A9tico_Central_C%C3%B3rdoba"
       ]
     },
     "newells-old-boys": {

@@ -1774,5 +1774,122 @@
         "notes": "One round robin of 16: 12 from the Metropolitano, 4 from the Torneo Regional."
       }
     ]
+  },
+  {
+    "id": "liga-cordobesa-primera",
+    "name": "Liga Cordobesa",
+    "longName": "First division of the Liga Cordobesa de Fútbol (Córdoba)",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "level": 1,
+    "authority": "liga-cordobesa-de-futbol",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Cordobesa_de_F%C3%BAtbol"
+    ],
+    "notes": "ARG67-07 (D85, RP-ARG65REG2, es Wikipedia): the provincial first division of Córdoba, a regional league of its own pyramid argentina-liga-cordobesa. Champions 1965: Club Atlético Racing (3 reads); 1966: Instituto Atlético Central Córdoba (3 reads). Names only (ARG67-04): no source prints a first-division club list of 1965 or 1966 for this league (RP-ARG65REG2: none found on any es Wikipedia league page or RSSSF), so the clubs below are those sourced as members of the league in 1963-72, never a full list."
+  },
+  {
+    "id": "federacion-tucumana-primera",
+    "name": "Federación Tucumana",
+    "longName": "First division of the Federación Tucumana de Fútbol (Tucumán)",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "level": 1,
+    "authority": "federacion-tucumana-de-futbol",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Tucumana_de_F%C3%BAtbol"
+    ],
+    "notes": "ARG67-07 (D85, RP-ARG65REG2, es Wikipedia): the provincial first division of Tucumán, a regional league of its own pyramid argentina-federacion-tucumana. Champions 1965: Sportivo Guzmán (3 reads); 1966: San Martín de Tucumán in the champions list, 'Desierto' (no title played) in the palmarés: the page differs, both kept. Names only (ARG67-04): no source prints a first-division club list of 1965 or 1966 for this league (RP-ARG65REG2: none found on any es Wikipedia league page or RSSSF), so the clubs below are those sourced as members of the league in 1963-72, never a full list."
+  },
+  {
+    "id": "liga-mendocina-primera",
+    "name": "Liga Mendocina",
+    "longName": "First division of the Liga Mendocina de Fútbol (Mendoza)",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "level": 1,
+    "authority": "liga-mendocina-de-futbol",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Mendocina_de_F%C3%BAtbol"
+    ],
+    "notes": "ARG67-07 (D85, RP-ARG65REG2, es Wikipedia): the provincial first division of Mendoza, a regional league of its own pyramid argentina-liga-mendocina. Champions 1965: Independiente Rivadavia (3 reads); 1966: San Martín (3 reads). Names only (ARG67-04): no source prints a first-division club list of 1965 or 1966 for this league (RP-ARG65REG2: none found on any es Wikipedia league page or RSSSF), so the clubs below are those sourced as members of the league in 1963-72, never a full list."
+  },
+  {
+    "id": "liga-del-sur-primera",
+    "name": "Liga del Sur",
+    "longName": "First division of the Liga del Sur (Bahía Blanca)",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "level": 1,
+    "authority": "liga-del-sur",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_del_Sur_(Bah%C3%ADa_Blanca)"
+    ],
+    "notes": "ARG67-07 (D85, RP-ARG65REG2, es Wikipedia): the provincial first division of Bahía Blanca, a regional league of its own pyramid argentina-liga-del-sur. Champions 1965: Olimpo (2 reads); 1966: Olimpo (2 reads). Names only (ARG67-04): no source prints a first-division club list of 1965 or 1966 for this league (RP-ARG65REG2: none found on any es Wikipedia league page or RSSSF), so the clubs below are those sourced as members of the league in 1963-72, never a full list."
+  },
+  {
+    "id": "liga-santafesina-primera",
+    "name": "Liga Santafesina",
+    "longName": "First division of the Liga Santafesina de Fútbol (Santa Fe)",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "level": 1,
+    "authority": "liga-santafesina-de-futbol",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Santafesina_de_F%C3%BAtbol"
+    ],
+    "notes": "ARG67-07 (D85, RP-ARG65REG2, es Wikipedia): the provincial first division of Santa Fe, a regional league of its own pyramid argentina-liga-santafesina. Champions 1965: Unión (Reserva), title no. 19: the reserve side of the AFA club Unión (2 reads); 1966: Unión (Reserva), title no. 20 (2 reads). No edition: no non-AFA club of the league is sourced; its sourced champions stand here, and the league is a names-only shell until a club list is sourced."
+  },
+  {
+    "id": "asociacion-rosarina-primera",
+    "name": "Asociación Rosarina",
+    "longName": "First division of the Asociación Rosarina de Fútbol (Rosario)",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "level": 1,
+    "authority": "asociacion-rosarina-de-futbol",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_Rosarina_de_F%C3%BAtbol"
+    ],
+    "notes": "ARG67-07 (D85, RP-ARG65REG2, es Wikipedia): the provincial first division of Rosario, a regional league of its own pyramid argentina-asociacion-rosarina. Champions 1965: Newell's Old Boys, title no. 10 (an AFA club playing the ARF with amateur sides); 1966: Newell's Old Boys, title no. 11. No edition: the sourced champions are AFA clubs (Newell's, Central) and Central Córdoba (an AFA Primera B club); its sourced champions stand here, and the league is a names-only shell until a club list is sourced."
+  },
+  {
+    "id": "liga-marplatense-primera",
+    "name": "Liga Marplatense",
+    "longName": "First division of the Liga Marplatense de Fútbol (Mar del Plata)",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "level": 1,
+    "authority": "liga-marplatense-de-futbol",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Marplatense_de_F%C3%BAtbol"
+    ],
+    "notes": "ARG67-07 (D85, RP-ARG65REG2, es Wikipedia): the provincial first division of Mar del Plata, a regional league of its own pyramid argentina-liga-marplatense. Champions 1965: San Lorenzo (2 reads); 1966: San Lorenzo (2 reads). No edition: the only sourced clubs (San Lorenzo, Kimberley) already have squads: a list of two would play as a full league; its sourced champions stand here, and the league is a names-only shell until a club list is sourced."
+  },
+  {
+    "id": "liga-saltena-primera",
+    "name": "Liga Salteña",
+    "longName": "First division of the Liga Salteña de Fútbol (Salta)",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "level": 1,
+    "authority": "liga-saltena-de-futbol",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Salte%C3%B1a_de_F%C3%BAtbol"
+    ],
+    "notes": "ARG67-07 (D85, RP-ARG65REG2, es Wikipedia): the provincial first division of Salta, a regional league of its own pyramid argentina-liga-saltena. Champions 1965: Central Norte, title no. 15 (2 reads); 1966: Central Norte, title no. 16 (2 reads). Names only (ARG67-04): no source prints a first-division club list of 1965 or 1966 for this league (RP-ARG65REG2: none found on any es Wikipedia league page or RSSSF), so the clubs below are those sourced as members of the league in 1963-72, never a full list."
+  },
+  {
+    "id": "liga-sanjuanina-primera",
+    "name": "Liga Sanjuanina",
+    "longName": "First division of the Liga Sanjuanina de Fútbol (San Juan)",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "level": 1,
+    "authority": "liga-sanjuanina-de-futbol",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Sanjuanina_de_F%C3%BAtbol"
+    ],
+    "notes": "ARG67-07 (D85, RP-ARG65REG2, es Wikipedia): the provincial first division of San Juan, a regional league of its own pyramid argentina-liga-sanjuanina. Champions 1965: Peñarol (2 reads); 1966: Desamparados (2 reads; the page also prints Independiente). Names only (ARG67-04): no source prints a first-division club list of 1965 or 1966 for this league (RP-ARG65REG2: none found on any es Wikipedia league page or RSSSF), so the clubs below are those sourced as members of the league in 1963-72, never a full list."
   }
 ]

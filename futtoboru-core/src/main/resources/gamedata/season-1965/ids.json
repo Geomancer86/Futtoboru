@@ -3,13 +3,23 @@
     210000,
     219999
   ],
-  "next": 212894,
+  "next": 212935,
   "ids": {
     "continent": {},
     "country": {},
     "profession": {},
     "occupation": {},
-    "competition": {},
+    "competition": {
+      "asociacion-rosarina-primera": 212905,
+      "federacion-tucumana-primera": 212906,
+      "liga-cordobesa-primera": 212907,
+      "liga-del-sur-primera": 212908,
+      "liga-marplatense-primera": 212909,
+      "liga-mendocina-primera": 212910,
+      "liga-saltena-primera": 212911,
+      "liga-sanjuanina-primera": 212912,
+      "liga-santafesina-primera": 212913
+    },
     "club": {
       "9-de-julio-merlo-1965": 210000,
       "all-boys": 210001,
@@ -112,7 +122,18 @@
       "guarani-antonio-franco-posadas": 212706,
       "huracan-comodoro-rivadavia": 212707,
       "independiente-trelew": 212708,
-      "juventud-antoniana-salta": 212709
+      "juventud-antoniana-salta": 212709,
+      "argentinos-del-norte-salta-1965": 212894,
+      "club-atletico-central-norte-salta": 212895,
+      "club-atletico-general-paz-juniors": 212896,
+      "club-atletico-olimpo": 212897,
+      "club-atletico-tucuman": 212898,
+      "godoy-cruz-antonio-tomba": 212899,
+      "instituto-atletico-central-cordoba": 212900,
+      "penarol-san-juan-1965": 212901,
+      "racing-cordoba-1965": 212902,
+      "sporting-bahia-blanca-1965": 212903,
+      "sportivo-guzman-1965": 212904
     },
     "ground": {
       "9-de-julio-merlo-1965-ground": 210080,
@@ -2904,7 +2925,19 @@
       "argentine-primera-division-1966": 212009,
       "argentine-primera-b-1966": 212010,
       "argentine-primera-c-1966": 212011,
-      "argentine-primera-d-1966": 212012
+      "argentine-primera-d-1966": 212012,
+      "liga-cordobesa-primera-1965": 212923,
+      "federacion-tucumana-primera-1965": 212924,
+      "liga-mendocina-primera-1965": 212925,
+      "liga-del-sur-primera-1965": 212926,
+      "liga-saltena-primera-1965": 212927,
+      "liga-sanjuanina-primera-1965": 212928,
+      "liga-cordobesa-primera-1966": 212929,
+      "federacion-tucumana-primera-1966": 212930,
+      "liga-mendocina-primera-1966": 212931,
+      "liga-del-sur-primera-1966": 212932,
+      "liga-saltena-primera-1966": 212933,
+      "liga-sanjuanina-primera-1966": 212934
     },
     "rule": {},
     "wage": {},
@@ -2945,7 +2978,17 @@
     "place": {},
     "match-official": {},
     "official-season": {},
-    "pyramid": {},
+    "pyramid": {
+      "argentina-liga-cordobesa": 212914,
+      "argentina-federacion-tucumana": 212915,
+      "argentina-liga-mendocina": 212916,
+      "argentina-liga-del-sur": 212917,
+      "argentina-liga-santafesina": 212918,
+      "argentina-asociacion-rosarina": 212919,
+      "argentina-liga-marplatense": 212920,
+      "argentina-liga-saltena": 212921,
+      "argentina-liga-sanjuanina": 212922
+    },
     "currency": {}
   },
   "retired": {

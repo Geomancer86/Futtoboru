@@ -450,11 +450,11 @@ def test_the_shipped_1965_pack_carries_the_setup_in_pesos():
     manifest = json.loads((pack / "pack.json").read_text(encoding="utf-8"))
     assert manifest["startSeasons"] == ["1965"] and manifest["squadTarget"] == 20 and manifest["level"] == "L1"
     squads = json.loads((pack / "seasons/1965/squads.json").read_text(encoding="utf-8"))
-    # ARG65-07b: 80 + the 2 Primera D 1966 entrants; ER66-06c: + the 12 interior clubs of the 1967-72 Nacional
-    assert len(squads) == 94 and all(len(s["players"]) >= 20 for s in squads)
+    # ARG65-07b: 80 + the 2 Primera D 1966 entrants; ER66-06c, ARG67-NAC-DATA: + the 20 interior clubs of the 1967-72 Nacional
+    assert len(squads) == 102 and all(len(s["players"]) >= 20 for s in squads)
     interior = {r["club"] for r in json.loads((validate.DEFAULT_ROOT.parents[4] / "docs/data/staging/proposed/"
                                                "club_setup_ER66-06c.json").read_text(encoding="utf-8"))}
-    assert len(interior) == 12 and interior <= {s["club"] for s in squads}
+    assert len(interior) == 20 and interior <= {s["club"] for s in squads}
     assert "1966" in manifest["seasons"] and (pack / "seasons/1966/season.json").exists()
     assert all(s["currency"] == "ars-mn" and s["balance"] > 0 and s["manager"] and s["president"] for s in squads)
 
@@ -1007,3 +1007,14 @@ def test_reuse_generated_drops_the_second_namesake(tmp_path):
     out = bsp.reuse_generated("c", 3, {"players": []}, prev, ppl, set(ppl), set(), set(), pool_of=lambda c: {"decades": [
         {"firstNames": {"Jim": 1, "Jimmy": 1, "Ron": 1}, "lastNames": {"Kemp": 1, "Pye": 1}}]})
     assert out["players"] == ["jim-kemp-1944", "ron-pye-1943"]
+
+
+def test_a_regional_leagues_clubs_stay_names_only(tmp_path):
+    """ARG67-07: a club that sits only in the editions of a `kind: regional` body's competitions gets no generated squad."""
+    (tmp_path / "core").mkdir()
+    carried = {"authorities.json": json.dumps([{"id": "liga-x", "kind": "regional"}, {"id": "afa"}]).encode("utf-8")}
+    comps = {"liga-x-primera": {"authority": "liga-x"}, "afa-primera": {"authority": "afa"}}
+    season = {"editions": [{"competition": "liga-x-primera", "participants": ["only-regional", "also-afa"]},
+                           {"competition": "afa-primera", "participants": ["also-afa", "afa-only"]}]}
+    assert bsp.names_only_clubs(season, comps, tmp_path, carried) == {"only-regional"}
+    assert bsp.names_only_clubs(season, comps, tmp_path, {}) == set()  # no regional body known: nothing is names only

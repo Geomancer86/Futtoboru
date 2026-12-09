@@ -165,6 +165,16 @@
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Central_C%C3%B3rdoba_(Santiago_del_Estero)"
       ]
     },
+    "club-atletico-central-norte-salta": {
+      "hook": "El Cuervo de Salta, de negro desde 1921 y habitual campeón de la Liga Salteña.",
+      "history": [
+        "El Club Atlético Central Norte se fundó el 9 de marzo de 1921 en Salta; Pedro Pastore, empresario de bebidas gaseosas y dirigente de Gimnasia y Tiro, puso en marcha el equipo y ofreció su casa como sede. Viste de negro, es apodado El Cuervo y juega en el Estadio Doctor Luis Güemes (6.500 espectadores, inaugurado en 1955).",
+        "Ganó la Liga Salteña en muchas ocasiones, la primera en 1923-24, el Torneo del Interior en 1986 y el Torneo Argentino B en 2005-06 y 2009-10."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Central_Norte_(Salta)"
+      ]
+    },
     "club-atletico-colegiales-argentina": {
       "hook": "Un club de Buenos Aires fundado por anarquistas en 1908 que jugó en los años veinte como Sportivo del Norte.",
       "history": [
@@ -247,6 +257,16 @@
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Los_Andes"
       ]
     },
+    "club-atletico-olimpo": {
+      "hook": "El Aurinegro de Bahía Blanca, fundado en 1910.",
+      "history": [
+        "Olimpo se fundó el 15 de octubre de 1910 en Bahía Blanca por Emilio Cabral, Natalio Reynoso y otros, y viste de amarillo y negro. Juega en el Estadio Roberto Carminatti, inaugurado en 1942.",
+        "Jugó por primera vez en la primera división nacional en 1984, ganó la Primera B Nacional en 2001-02 y fue quinto en el Clausura 2003."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Olimpo"
+      ]
+    },
     "club-atletico-san-martin-san-juan": {
       "hook": "El club verdinegro de San Juan, fundado en una peluquería en 1907.",
       "history": [
@@ -305,6 +325,16 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Tigre"
+      ]
+    },
+    "club-atletico-tucuman": {
+      "hook": "El Decano del norte, fundado en Tucumán en 1902 por familias inglesas y locales.",
+      "history": [
+        "Atlético Tucumán se fundó el 27 de septiembre de 1902 en una casona de la calle Rivadavia, en pleno centro de San Miguel de Tucumán, con Agenor Albornoz como primer presidente y Cecil Hill como vicepresidente. Viste camiseta de franjas verticales celestes y blancas y juega en el Monumental José Fierro, inaugurado el 21 de mayo de 1922 como Grand Stadium. Su rival es San Martín, en el Clásico tucumano.",
+        "Ganó el Campeonato de Campeones en 1960 y la Primera B Nacional en 2008-09 y 2015, y jugó la Copa Libertadores en 2017. Perdió 2-1 con River la final de la Copa Argentina 2016-17."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Tucum%C3%A1n"
       ]
     },
     "club-atletico-union-santa-fe": {
@@ -441,6 +471,26 @@
       "sources": [
         "https://es.wikipedia.org/wiki/Club_de_Gimnasia_y_Esgrima_La_Plata",
         "https://en.wikipedia.org/wiki/1916_Argentine_Primera_Divisi%C3%B3n"
+      ]
+    },
+    "godoy-cruz-antonio-tomba": {
+      "hook": "El Tomba de Mendoza, ascendido a primera en 2006.",
+      "history": [
+        "Godoy Cruz se fundó el 1 de junio de 1921 como Club Sportivo Godoy Cruz y más tarde se fusionó con el club de la Bodega Antonio Tomba. Juega de azul y blanco en el Estadio Feliciano Gambarte, inaugurado en 1959.",
+        "Ganó el Apertura 2005 de la Primera B Nacional y venció a Nueva Chicago en la final del ascenso el 20 de mayo de 2006 para llegar por primera vez a Primera División."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Deportivo_Godoy_Cruz_Antonio_Tomba"
+      ]
+    },
+    "instituto-atletico-central-cordoba": {
+      "hook": "La Gloria de Córdoba, un club ferroviario de 1918.",
+      "history": [
+        "Instituto se fundó el 8 de agosto de 1918 en una asamblea de empleados del Ferrocarril Central Córdoba, como Instituto Ferrocarril Central Córdoba, y adoptó su nombre actual en 1924. Juega de rojo y blanco en el Estadio Monumental Presidente Perón.",
+        "Ganó la Primera B Nacional en 1998-99 y 2003-04, jugó en Primera las temporadas 2004-05 y 2005-06 y descendió en 2006."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Instituto_Atl%C3%A9tico_Central_C%C3%B3rdoba"
       ]
     },
     "newells-old-boys": {

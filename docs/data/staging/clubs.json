@@ -30786,7 +30786,10 @@
     "sources": [
       "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Tucum%C3%A1n"
     ],
-    "notes": "R-325: es Wikipedia: founded 27 September 1902 at an old house in calle Rivadavia 139, San Miguel de Tucumán, by Agenor Albornoz (first president), Cecil Hill (vice-president), José Fierro (secretary), Tomás Barber, Manuel Pérez (treasurer), Percy Hill, J. A. Beaumont and Claude Hill. Shirt of vertical sky-blue and white stripes (albiceleste); Decano, Gigante del Norte. Ground Estadio Monumental José Fierro (first Grand Stadium), capacity 35,000 (infobox; 35,200 in the lead), opened 21 May 1922. Campeonato de Campeones 1960; Liga Tucumana eight in a row 1957-64; Torneo Argentino A 2007-08; Primera B Nacional 2008-09 and 2015; third in the 1979 Nacional; Copa Libertadores 2017 (qualified 14 Oct 2016); Copa Argentina 2016-17 runner-up (1-2 v River). Rival San Martín (Clásico tucumano). First 100,000 of 333,759 characters read. 15 seasons in the 2011-25 Argentine tables (as Atlético Tucumán)."
+    "notes": "R-325: es Wikipedia: founded 27 September 1902 at an old house in calle Rivadavia 139, San Miguel de Tucumán, by Agenor Albornoz (first president), Cecil Hill (vice-president), José Fierro (secretary), Tomás Barber, Manuel Pérez (treasurer), Percy Hill, J. A. Beaumont and Claude Hill. Shirt of vertical sky-blue and white stripes (albiceleste); Decano, Gigante del Norte. Ground Estadio Monumental José Fierro (first Grand Stadium), capacity 35,000 (infobox; 35,200 in the lead), opened 21 May 1922. Campeonato de Campeones 1960; Liga Tucumana eight in a row 1957-64; Torneo Argentino A 2007-08; Primera B Nacional 2008-09 and 2015; third in the 1979 Nacional; Copa Libertadores 2017 (qualified 14 Oct 2016); Copa Argentina 2016-17 runner-up (1-2 v River). Rival San Martín (Clásico tucumano). First 100,000 of 333,759 characters read. 15 seasons in the 2011-25 Argentine tables (as Atlético Tucumán). | ARG-RIVALS-DATA / ARG67-07: rival San Martín de Tucumán (Clasico tucumano (Tucuman derby)), tier interior, confidence medium, single source (en Football rivalries in Argentina): 'widely considered the most important derby in Northern Argentina'; match 8 June 1913, 10-0 to Atlético Tucumán (read 2: not stated as the first match). ARG67-07: champion of the Federación Tucumana in 1964 and 1972 (RP-ARG65REG2, 2 reads), a member of its league, names only (no squad).",
+    "rivals": [
+      "club-atletico-san-martin-tucuman"
+    ]
   },
   {
     "id": "club-atletico-central-cordoba-santiago-del-estero",
@@ -51173,8 +51176,11 @@
       "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)",
       "https://es.wikipedia.org/wiki/Campeonato_Nacional_1972_(Argentina)"
     ],
-    "notes": "R-357: es Wikipedia: San Miguel de Tucumán; founding act signed 2 November 1909 by 14 young men of the south of the city (Romelio Castro, Ezequiel Riquelme, Secundino Torossi, Medardo Figueroa, Ramón Méndez, Zacarías Robles, Segundo Medina, Manuel Reynoso, Justo González, Alberto Muruaga, Segundo Rivero, Amado Pereyra, Ángel Suárez, Ramón Romano); red and white; El Santo, El Ciruja. Ground La Ciudadela, Bolívar 1960, capacity 30,250, opened 24 March 1932. Copa de la República 1944 (AFA recognition 2013 or 2014, both printed); Torneo Argentino B 2004-05; Primera B Nacional 2007-08; four Primera División spells (1988-89, 1992-93, 2008-09, 2018-19 printed). The tables call it San Martín (T). First 100,000 of 307,065 characters read. ER66-06c: an interior club of the Campeonato Nacional 1968, 1969, 1970, 1971, 1972 (es Wikipedia).",
-    "founded": 1909
+    "notes": "R-357: es Wikipedia: San Miguel de Tucumán; founding act signed 2 November 1909 by 14 young men of the south of the city (Romelio Castro, Ezequiel Riquelme, Secundino Torossi, Medardo Figueroa, Ramón Méndez, Zacarías Robles, Segundo Medina, Manuel Reynoso, Justo González, Alberto Muruaga, Segundo Rivero, Amado Pereyra, Ángel Suárez, Ramón Romano); red and white; El Santo, El Ciruja. Ground La Ciudadela, Bolívar 1960, capacity 30,250, opened 24 March 1932. Copa de la República 1944 (AFA recognition 2013 or 2014, both printed); Torneo Argentino B 2004-05; Primera B Nacional 2007-08; four Primera División spells (1988-89, 1992-93, 2008-09, 2018-19 printed). The tables call it San Martín (T). First 100,000 of 307,065 characters read. ER66-06c: an interior club of the Campeonato Nacional 1968, 1969, 1970, 1971, 1972 (es Wikipedia). | ARG-RIVALS-DATA / ARG67-07: rival Atlético Tucumán (Clasico tucumano (Tucuman derby)), tier interior, confidence medium, single source (en Football rivalries in Argentina): 'widely considered the most important derby in Northern Argentina'; match 8 June 1913, 10-0 to Atlético Tucumán (read 2: not stated as the first match).",
+    "founded": 1909,
+    "rivals": [
+      "club-atletico-tucuman"
+    ]
   },
   {
     "id": "club-atletico-san-telmo",
@@ -89194,5 +89200,48 @@
       "https://es.wikipedia.org/wiki/Torneo_Regional_(Argentina)"
     ],
     "notes": "ARG67-NAC-DATA: interior club of the Campeonato Nacional 1972 (es Wikipedia, printed 'Independiente', city Trelew; RP-ARG65REG2, two pages agree). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65)."
+  },
+  {
+    "id": "club-atletico-general-paz-juniors",
+    "name": "General Paz Juniors",
+    "fullName": "Club Atlético General Paz Juniors",
+    "founded": 1914,
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_General_Paz_Juniors",
+      "https://es.wikipedia.org/wiki/Liga_Cordobesa_de_F%C3%BAtbol"
+    ],
+    "notes": "RP-ARG65REG: club of Córdoba, founded 27 April 1914 (es Wikipedia, one read); ground Estadio Carlos 'Lalo' Lacasia, opened 16 July 1948, capacity 11,000 in the body and 12,000 in the lead (no year printed). Champion of the Liga Cordobesa in 1964 (champions table, two reads). ARG67-07: member of the Liga Cordobesa, names only (no squad)."
+  },
+  {
+    "id": "sporting-bahia-blanca-1965",
+    "name": "Sporting",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_del_Sur_(Bah%C3%ADa_Blanca)"
+    ],
+    "notes": "RP-ARG65REG: champion of the Liga del Sur in 1963 and 1964 (printed 'Sporting', two reads); city Bahía Blanca (as printed on the league page). Nothing else read; not matched to any other staged record (Argentine names repeat across cities). ARG67-07: member of the Liga del Sur, names only (no squad)."
+  },
+  {
+    "id": "argentinos-del-norte-salta-1965",
+    "name": "Argentinos del Norte",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Salte%C3%B1a_de_F%C3%BAtbol"
+    ],
+    "notes": "RP-ARG65REG: champion of the Liga Salteña in 1964 (printed 'Argentinos del Norte', one read); city Salta (as printed on the league page). Nothing else read; not matched to any other staged record (Argentine names repeat across cities). ARG67-07: member of the Liga Salteña, names only (no squad)."
+  },
+  {
+    "id": "penarol-san-juan-1965",
+    "name": "Peñarol",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Sanjuanina_de_F%C3%BAtbol"
+    ],
+    "notes": "RP-ARG65REG: champion of the Liga Sanjuanina in 1965 (printed 'Peñarol', year list without headers, RP-ARG65REG2 second read agrees); the league is of San Juan province. Nothing else read; not matched to any other staged record (Argentine names repeat across cities). ARG67-07: member of the Liga Sanjuanina, names only (no squad)."
   }
 ]

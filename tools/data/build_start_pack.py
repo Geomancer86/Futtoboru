@@ -71,6 +71,23 @@ def league_clubs(season_rec: dict, competitions: dict) -> set:
 STRIP = ("amateurDual", "namePool")  # validate.py knows it, the Java loader's schema does not (promote_season.JAVA_UNKNOWN)
 
 
+def names_only_clubs(season_rec: dict, comps: dict, root: Path, carried: dict) -> set:
+    """ARG67-07: the clubs that sit only in the editions of regional leagues (a competition whose `authority` is an
+    authorities.json body of `kind: regional`, in core, a pack or this pack's own carried file): names only
+    (ARG67-04), so the builder gives them no generated squad. A club that is also in any other edition keeps its
+    squad."""
+    files = [q / "authorities.json" for q in [root / "core", *(d for d in root.iterdir() if d.is_dir())]]
+    rows = [a for f in files for a in _read(f) or []]
+    if carried.get("authorities.json"):
+        rows += json.loads(carried["authorities.json"].decode("utf-8"))
+    bodies = {a.get("id") for a in rows if isinstance(a, dict) and a.get("kind") == "regional"}
+    regional, other = set(), set()
+    for ed in season_rec.get("editions", []):
+        target = regional if (comps.get(str(ed.get("competition"))) or {}).get("authority") in bodies else other
+        target |= set(ed.get("participants") or [])
+    return regional - other
+
+
 def _read(path: Path):
     return json.loads(path.read_text(encoding="utf-8")) if path.exists() else None
 
@@ -1238,6 +1255,10 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     # levels 2-4 and the 1967 Metropolitano and Nacional are no 1893 edition's competition; a rebuild dropped them)
     staged_comps = {r.get("id") for r in _read(staging / "competitions.json") or [] if isinstance(r, dict)}
     need["competition"] |= {c for c in held_comps if c in staged_comps}
+    # ARG67-07: a division the pack's own pyramids.json names (a regional league with no edition yet) is the pack's too
+    for pyr in json.loads(carried.get("pyramids.json", b"[]").decode("utf-8")):
+        for lv in pyr.get("levels") or []:
+            need["competition"] |= {c for c in lv.get("divisions") or [] if c in staged_comps}
     # PACK-92: the staged seasons between the last season a loaded pack holds and this one come along as history
     # (season.json without rules, history.json, real results: reference only, D17), so the history screens have no gap
     hist_recs = {}
@@ -1329,7 +1350,13 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     participants = []
     for ed in season_rec.get("editions", []):
         participants += [c for c in ed.get("participants") or [] if c not in participants]
+    names_only = names_only_clubs(season_rec, {**{r["id"]: r for r in _read(staging / "competitions.json") or []
+                                                   if isinstance(r, dict) and r.get("id")},
+                                               **{r["id"]: r for r in _read(core / "competitions.json") or []
+                                                  if isinstance(r, dict) and r.get("id")}}, root, carried)
     for club in participants if not follow_on else []:  # PACK-90: a follow-on season adds no generated men
+        if club in names_only:
+            continue  # ARG67-07: a regional league club with no sourced squad stays names only (ARG67-04)
         if not any(sq["club"] == club for sq in squads):
             squads.append({"club": club, "players": [], "notes": "START-89: no sourced squad; generated men (D65)."})
     on_start = registered(squads, start)

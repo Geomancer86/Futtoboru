@@ -1,0 +1,178 @@
+[
+  {
+    "id": "liga-cordobesa-de-futbol",
+    "name": "Liga Cordobesa de Fútbol",
+    "shortName": "Liga Cordobesa",
+    "country": "argentina",
+    "kind": "regional",
+    "founded": "1913-07-29T00:00:00",
+    "nameHistory": [
+      {
+        "from": "1913",
+        "name": "Liga Cordobesa de Fútbol"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Cordobesa_de_F%C3%BAtbol"
+    ],
+    "notes": "ARG67-07 (D85): the provincial league body of Córdoba, run as its own pyramid beside the AFA's (COMPETITIONS_V2 section 3). Founding date from the league page (RP-ARG65REG)."
+  },
+  {
+    "id": "federacion-tucumana-de-futbol",
+    "name": "Federación Tucumana de Fútbol",
+    "shortName": "Federación Tucumana",
+    "country": "argentina",
+    "kind": "regional",
+    "founded": "1919-01-01T00:00:00",
+    "nameHistory": [
+      {
+        "from": "1919",
+        "name": "Federación Tucumana de Fútbol"
+      }
+    ],
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Tucumana_de_F%C3%BAtbol"
+    ],
+    "notes": "ARG67-07 (D85): the provincial league body of Tucumán in 1965-66 was the Federación Tucumana; the Liga Tucumana de Fútbol only dates from 5 February 1977 (a merger of the three leagues of the province, RP-ARG65REG). The year 1919 is where the page's champions list begins, not a printed founding date (placeholder)."
+  },
+  {
+    "id": "liga-mendocina-de-futbol",
+    "name": "Liga Mendocina de Fútbol",
+    "shortName": "Liga Mendocina",
+    "country": "argentina",
+    "kind": "regional",
+    "founded": "1921-10-03T00:00:00",
+    "nameHistory": [
+      {
+        "from": "1921",
+        "name": "Liga Mendocina de Fútbol"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Mendocina_de_F%C3%BAtbol"
+    ],
+    "notes": "ARG67-07 (D85): the provincial league body of Mendoza, run as its own pyramid beside the AFA's (COMPETITIONS_V2 section 3). Founding date from the league page (RP-ARG65REG)."
+  },
+  {
+    "id": "liga-del-sur",
+    "name": "Liga del Sur",
+    "shortName": "Liga del Sur",
+    "country": "argentina",
+    "kind": "regional",
+    "founded": "1908-06-18T00:00:00",
+    "nameHistory": [
+      {
+        "from": "1908",
+        "name": "Liga del Sur"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_del_Sur_(Bah%C3%ADa_Blanca)"
+    ],
+    "notes": "ARG67-07 (D85): the provincial league body of Bahía Blanca, run as its own pyramid beside the AFA's (COMPETITIONS_V2 section 3). Founding date from the league page (RP-ARG65REG)."
+  },
+  {
+    "id": "liga-santafesina-de-futbol",
+    "name": "Liga Santafesina de Fútbol",
+    "shortName": "Liga Santafesina",
+    "country": "argentina",
+    "kind": "regional",
+    "founded": "1931-06-24T00:00:00",
+    "nameHistory": [
+      {
+        "from": "1931",
+        "name": "Liga Santafesina de Fútbol"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Santafesina_de_F%C3%BAtbol"
+    ],
+    "notes": "ARG67-07 (D85): the provincial league body of Santa Fe, run as its own pyramid beside the AFA's (COMPETITIONS_V2 section 3). Founding date from the league page (RP-ARG65REG)."
+  },
+  {
+    "id": "asociacion-rosarina-de-futbol",
+    "name": "Asociación Rosarina de Fútbol",
+    "shortName": "Asociación Rosarina",
+    "country": "argentina",
+    "kind": "regional",
+    "founded": "1905-01-01T00:00:00",
+    "nameHistory": [
+      {
+        "from": "1905",
+        "name": "Liga Rosarina de Fútbol",
+        "until": "1930"
+      },
+      {
+        "from": "1931",
+        "name": "Asociación Rosarina de Fútbol"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_Rosarina_de_F%C3%BAtbol"
+    ],
+    "notes": "ARG67-07 (D85): Rosario's body: the page for the Liga Rosarina de Fútbol covers 1905-1930 (its champions end in 1930) and the Asociación Rosarina's own text says its creation dates from 1931; the infobox founding year 1905 is used for the body (one read, RP-ARG65REG)."
+  },
+  {
+    "id": "liga-marplatense-de-futbol",
+    "name": "Liga Marplatense de Fútbol",
+    "shortName": "Liga Marplatense",
+    "country": "argentina",
+    "kind": "regional",
+    "founded": "1913-06-26T00:00:00",
+    "nameHistory": [
+      {
+        "from": "1913",
+        "name": "Liga Marplatense de Fútbol"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Marplatense_de_F%C3%BAtbol"
+    ],
+    "notes": "ARG67-07 (D85): the provincial league body of Mar del Plata, run as its own pyramid beside the AFA's (COMPETITIONS_V2 section 3). Founding date from the league page (RP-ARG65REG)."
+  },
+  {
+    "id": "liga-saltena-de-futbol",
+    "name": "Liga Salteña de Fútbol",
+    "shortName": "Liga Salteña",
+    "country": "argentina",
+    "kind": "regional",
+    "founded": "1921-04-16T00:00:00",
+    "nameHistory": [
+      {
+        "from": "1921",
+        "name": "Liga Salteña de Fútbol"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Salte%C3%B1a_de_F%C3%BAtbol"
+    ],
+    "notes": "ARG67-07 (D85): the provincial league body of Salta, run as its own pyramid beside the AFA's (COMPETITIONS_V2 section 3). Founding date from the league page (RP-ARG65REG)."
+  },
+  {
+    "id": "liga-sanjuanina-de-futbol",
+    "name": "Liga Sanjuanina de Fútbol",
+    "shortName": "Liga Sanjuanina",
+    "country": "argentina",
+    "kind": "regional",
+    "founded": "1921-01-31T00:00:00",
+    "nameHistory": [
+      {
+        "from": "1921",
+        "name": "Liga Sanjuanina de Fútbol"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Sanjuanina_de_F%C3%BAtbol"
+    ],
+    "notes": "ARG67-07 (D85): the provincial league body of San Juan, run as its own pyramid beside the AFA's (COMPETITIONS_V2 section 3). Founding date from the league page (RP-ARG65REG)."
+  }
+]

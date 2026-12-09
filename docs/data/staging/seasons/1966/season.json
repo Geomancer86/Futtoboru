@@ -753,6 +753,93 @@
         "https://www.rsssf.org/sacups/copa66.html"
       ],
       "notes": "RP-26b: 17 clubs, 95 match rows in copalibertadores_1966.csv (G1-G3 groups, G2-PO second-place play-off, SF-A/SF-B semi-final groups, SF-A-PO first-place play-off, F two legs, F-PO play-off). Peñarol (curcc) winners, 4-2 a.e.t. over River Plate in the play-off. The edition id follows the RP-26a season-folder rule (<competition>-<season> of the season folder that holds the calendar year: 1966 is in 1966-67); the cup was played January to May 1966. PM at fold: calendar-year competition, moved from season 1966-67 (copa-libertadores-1966-67)."
+    },
+    {
+      "id": "liga-cordobesa-primera-1966",
+      "competition": "liga-cordobesa-primera",
+      "name": "1966 Liga Cordobesa (Córdoba), names only",
+      "participants": [
+        "racing-cordoba-1965",
+        "instituto-atletico-central-cordoba",
+        "club-atletico-general-paz-juniors",
+        "talleres-cordoba",
+        "club-atletico-belgrano"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Liga_Cordobesa_de_F%C3%BAtbol"
+      ],
+      "notes": "ARG67-07 (D85, RP-ARG65REG + RP-ARG65REG2): champion 1966: Instituto Atlético Central Córdoba (3 reads). Names only (ARG67-04): no source prints a first-division club list of 1965 or 1966 for this league (RP-ARG65REG2: none found on any es Wikipedia league page or RSSSF), so the clubs below are those sourced as members of the league in 1963-72, never a full list. Listed: Racing and Instituto (champions 1965, 1966), General Paz Juniors and Talleres (champions 1964), Belgrano (the Liga Cordobesa side that went to the Nacional 1968)."
+    },
+    {
+      "id": "federacion-tucumana-primera-1966",
+      "competition": "federacion-tucumana-primera",
+      "name": "1966 Federación Tucumana (Tucumán), names only",
+      "participants": [
+        "club-atletico-tucuman",
+        "sportivo-guzman-1965",
+        "club-atletico-san-martin-tucuman"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Liga_Tucumana_de_F%C3%BAtbol"
+      ],
+      "notes": "ARG67-07 (D85, RP-ARG65REG + RP-ARG65REG2): champion 1966: San Martín de Tucumán in the champions list, 'Desierto' (no title played) in the palmarés: the page differs, both kept. Names only (ARG67-04): no source prints a first-division club list of 1965 or 1966 for this league (RP-ARG65REG2: none found on any es Wikipedia league page or RSSSF), so the clubs below are those sourced as members of the league in 1963-72, never a full list. Listed: Atlético Tucumán (champion 1964), Sportivo Guzmán (champion 1965) and San Martín (champion list 1966)."
+    },
+    {
+      "id": "liga-mendocina-primera-1966",
+      "competition": "liga-mendocina-primera",
+      "name": "1966 Liga Mendocina (Mendoza), names only",
+      "participants": [
+        "club-sportivo-independiente-rivadavia",
+        "club-atletico-san-martin-mendoza",
+        "gimnasia-y-esgrima-de-mendoza",
+        "godoy-cruz-antonio-tomba"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Liga_Mendocina_de_F%C3%BAtbol"
+      ],
+      "notes": "ARG67-07 (D85, RP-ARG65REG + RP-ARG65REG2): champion 1966: San Martín (3 reads). Names only (ARG67-04): no source prints a first-division club list of 1965 or 1966 for this league (RP-ARG65REG2: none found on any es Wikipedia league page or RSSSF), so the clubs below are those sourced as members of the league in 1963-72, never a full list. Listed: Independiente Rivadavia (champion 1965), San Martín (1966), Gimnasia y Esgrima (champion 1969, Nacional 1970) and Godoy Cruz (champion 1968), from the clubs' own \"Años\" cells."
+    },
+    {
+      "id": "liga-del-sur-primera-1966",
+      "competition": "liga-del-sur-primera",
+      "name": "1966 Liga del Sur (Bahía Blanca), names only",
+      "participants": [
+        "club-atletico-olimpo",
+        "sporting-bahia-blanca-1965",
+        "club-huracan-ingeniero-white"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Liga_del_Sur_(Bah%C3%ADa_Blanca)"
+      ],
+      "notes": "ARG67-07 (D85, RP-ARG65REG + RP-ARG65REG2): champion 1966: Olimpo (2 reads). Names only (ARG67-04): no source prints a first-division club list of 1965 or 1966 for this league (RP-ARG65REG2: none found on any es Wikipedia league page or RSSSF), so the clubs below are those sourced as members of the league in 1963-72, never a full list. Listed: Sporting (champion 1963, 1964), Olimpo (1965, 1966) and Huracán of Ingeniero White (champion 1967, Nacional 1968)."
+    },
+    {
+      "id": "liga-saltena-primera-1966",
+      "competition": "liga-saltena-primera",
+      "name": "1966 Liga Salteña (Salta), names only",
+      "participants": [
+        "club-atletico-central-norte-salta",
+        "argentinos-del-norte-salta-1965",
+        "juventud-antoniana-salta"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Liga_Salte%C3%B1a_de_F%C3%BAtbol"
+      ],
+      "notes": "ARG67-07 (D85, RP-ARG65REG + RP-ARG65REG2): champion 1966: Central Norte, title no. 16 (2 reads). Names only (ARG67-04): no source prints a first-division club list of 1965 or 1966 for this league (RP-ARG65REG2: none found on any es Wikipedia league page or RSSSF), so the clubs below are those sourced as members of the league in 1963-72, never a full list. Listed: Argentinos del Norte (champion 1964), Central Norte (1965, 1966) and Juventud Antoniana (champion 1967, the league's Regional side of 1968)."
+    },
+    {
+      "id": "liga-sanjuanina-primera-1966",
+      "competition": "liga-sanjuanina-primera",
+      "name": "1966 Liga Sanjuanina (San Juan), names only",
+      "participants": [
+        "penarol-san-juan-1965",
+        "club-sportivo-desamparados",
+        "club-atletico-san-martin-san-juan"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Liga_Sanjuanina_de_F%C3%BAtbol"
+      ],
+      "notes": "ARG67-07 (D85, RP-ARG65REG + RP-ARG65REG2): champion 1966: Desamparados (2 reads; the page also prints Independiente). Names only (ARG67-04): no source prints a first-division club list of 1965 or 1966 for this league (RP-ARG65REG2: none found on any es Wikipedia league page or RSSSF), so the clubs below are those sourced as members of the league in 1963-72, never a full list. Listed: San Martín (champion 1964), Peñarol (1965) and Desamparados (1966)."
     }
   ]
 }
