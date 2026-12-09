@@ -496,7 +496,9 @@ public class DatabaseLoader {
             db.buildSteps(db.gameData, null, () -> db.random, steps);
         } else if (!db.loaded || db.gameData != null) {
             GameData[] read = new GameData[1];
-            steps.add("load_step_read", () -> {
+            // FIX-SPLASH-ASYNC: the read (every pack, ~20 s) runs on a background thread so the splash keeps drawing
+            // its bar; it only builds a new GameData that nothing else holds until the next (render-thread) step
+            steps.addBackground("load_step_read", () -> {
                 synchronized (DatabaseLoader.class) {
                     db.loading = true;
                     try {

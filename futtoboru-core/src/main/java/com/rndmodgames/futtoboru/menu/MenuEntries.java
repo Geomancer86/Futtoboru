@@ -63,6 +63,7 @@ public final class MenuEntries {
             new MenuEntry("home", GameScreenId.HOME, Audience.ALL, GROUP_MAIN),
             new MenuEntry("inbox", GameScreenId.INBOX, Audience.ALL, GROUP_MAIN),
             new MenuEntry("squad", GameScreenId.MAIN_SQUAD, Audience.MANAGER, GROUP_MAIN),
+            new MenuEntry("tactics_menu", GameScreenId.TACTICS, Audience.MANAGER, GROUP_MAIN), // TB-10: the board one click away
 
             new MenuEntry("fixtures_menu", GameScreenId.SCHEDULE, Audience.MANAGER, GROUP_MATCHES),
             new MenuEntry("match_history", GameScreenId.MATCH_HISTORY, Audience.MANAGER, GROUP_MATCHES),
@@ -95,7 +96,6 @@ public final class MenuEntries {
             Map.entry(GameScreenId.WORLD_CUP, GameScreenId.COMPETITIONS),
             Map.entry(GameScreenId.PLAYER_DETAIL, GameScreenId.MAIN_SQUAD),
             Map.entry(GameScreenId.RETAINED_LIST, GameScreenId.MAIN_SQUAD),
-            Map.entry(GameScreenId.TACTICS, GameScreenId.MAIN_SQUAD),
             Map.entry(GameScreenId.SIGNING_PROPOSAL, GameScreenId.MAIN_SQUAD),
             Map.entry(GameScreenId.ANNUAL_MEETING, GameScreenId.INBOX),
             Map.entry(GameScreenId.SEASON_PAGE, GameScreenId.HISTORY),

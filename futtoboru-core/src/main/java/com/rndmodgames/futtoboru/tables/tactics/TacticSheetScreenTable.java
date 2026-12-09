@@ -218,6 +218,9 @@ public class TacticSheetScreenTable extends VisTable {
     }
 
     private void rebuild() {
+        // TB-10 (D31): read before clearChildren takes the board off the stage (after it, focus was always lost)
+        boolean boardHadFocus = boardPanel != null && getStage() != null
+                && getStage().getKeyboardFocus() == boardPanel;
         clearChildren();
         top().left();
         if (club == null) {
@@ -236,7 +239,7 @@ public class TacticSheetScreenTable extends VisTable {
                 .padBottom(UiTheme.space("xxs")).row();
         // TB-02: the board is editable: drag or keyboard moves write the standing team sheet
         com.rndmodgames.futtoboru.ui.TacticBoardPanel old = boardPanel;
-        boolean hadFocus = old != null && old.getStage() != null && old.getStage().getKeyboardFocus() == old;
+        boolean hadFocus = boardHadFocus;
         boardPanel = new com.rndmodgames.futtoboru.ui.TacticBoardPanel(boardEdit(), this::rebuild);
         if (old != null) {
             boardPanel.adopt(old);
