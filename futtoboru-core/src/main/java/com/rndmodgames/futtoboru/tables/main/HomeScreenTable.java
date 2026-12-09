@@ -90,7 +90,7 @@ public class HomeScreenTable extends VisTable {
             // QOL2-U7: three columns and two rows under the desk card, so every widget shows above the fold at 1280x720
             cards.add(businessCard(dashboard)).colspan(3); // QOL-01: the first card, across the columns
             cards.row();
-            VisTable week = managerWeekCard(dashboard); // GP-06: the manager rung only; 1888 keeps its layout
+            VisTable week = managerWeekCard(dashboard); // GP-06 / REV65-10: every era, period words
             if (week != null) {
                 cards.add(week).colspan(3);
                 cards.row();
@@ -171,8 +171,7 @@ public class HomeScreenTable extends VisTable {
     private VisTable managerWeekCard(HomeDashboard dashboard) {
         com.rndmodgames.futtoboru.system.SaveGame save = ((Futtoboru) game).getSession().getGame();
         com.rndmodgames.futtoboru.data.Club club = save.getCurrentClub();
-        if (club == null || dashboard.getDate() == null || !com.rndmodgames.futtoboru.engine.club.ClubRoles
-                .isManager(com.rndmodgames.futtoboru.engine.club.TopPost.rungToday(save, club))) {
+        if (club == null || dashboard.getDate() == null) {
             return null;
         }
         HomeDashboard.Fixture next = dashboard.getNextFixture();
