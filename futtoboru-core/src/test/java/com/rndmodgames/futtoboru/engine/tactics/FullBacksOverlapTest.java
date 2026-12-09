@@ -44,7 +44,7 @@ class FullBacksOverlapTest {
         TacticEffect stay = compile(TeamShape.FOUR_TWO_FOUR, "stay", 1965);
         TacticEffect overlap = compile(TeamShape.FOUR_TWO_FOUR, "overlap", 1965);
         assertEquals("asShape", base.step("fullBacks")); // TAC66-01
-        assertEquals(base.attack(), stay.attack(), 1e-12);
+        assertTrue(stay.attack() < base.attack() && stay.defence() > base.defence()); // FIX-INSTANT-STEPS65: stay is wired on the instant engine
         assertEquals("overlap", overlap.step("fullBacks"));
         assertTrue(overlap.plays("fullBacks:overlap"));
         assertTrue(overlap.attack() > base.attack(), "more attack");

@@ -966,10 +966,10 @@
           },
           "fromSeason": 1958,
           "gateKey": "tac_why_fullbacks_stay",
-          "note": "TAC66-01: placeholder (D30) until RP-40. The full backs stay home on the wingers whatever the formation (ECS fullBackDuty 1 = Shape.Duty.STAY); instant neutral, the old default.",
+          "note": "TAC66-01: placeholder (D30) until RP-40. The full backs stay home on the wingers whatever the formation (ECS fullBackDuty 1 = Shape.Duty.STAY); FIX-INSTANT-STEPS65: instant 0.99/1.01, the mirror of push, placeholder (D30).",
           "instant": {
-            "attack": 1.0,
-            "defence": 1.0,
+            "attack": 0.99,
+            "defence": 1.01,
             "variance": 0.0
           },
           "ecs": {
@@ -1325,6 +1325,7 @@
           "labelKey": "tac_step_toss_windfirst",
           "doesKey": "tac_does_toss_windfirst",
           "counterKey": "tac_counter_toss_windfirst",
+          "note": "FIX-INSTANT-STEPS65: instant-neutral by design: the toss is played by MatchToss.draw (the captain's order picks ends/kick-off and the wind edge), not by attack/defence multipliers",
           "source": {
             "tag": "H",
             "ref": "Laws of the Game 1873 (choice of ends); 1888-89 match reports"
@@ -1345,6 +1346,7 @@
           "labelKey": "tac_step_toss_windlater",
           "doesKey": "tac_does_toss_windlater",
           "counterKey": "tac_counter_toss_windlater",
+          "note": "FIX-INSTANT-STEPS65: instant-neutral by design: the toss is played by MatchToss.draw (the captain's order picks ends/kick-off and the wind edge), not by attack/defence multipliers",
           "source": {
             "tag": "H",
             "ref": "Laws of the Game 1873 (choice of ends); 1888-89 match reports"
@@ -1365,6 +1367,7 @@
           "labelKey": "tac_step_toss_kickoff",
           "doesKey": "tac_does_toss_kickoff",
           "counterKey": "tac_counter_toss_kickoff",
+          "note": "FIX-INSTANT-STEPS65: instant-neutral by design: the toss is played by MatchToss.draw (the captain's order picks ends/kick-off and the wind edge), not by attack/defence multipliers",
           "source": {
             "tag": "H",
             "ref": "Laws of the Game 1873 (choice of ends); 1888-89 match reports"
