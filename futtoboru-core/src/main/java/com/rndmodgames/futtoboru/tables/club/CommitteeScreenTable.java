@@ -86,11 +86,11 @@ public class CommitteeScreenTable extends VisTable {
             // UI-LINKS-A (LINK-02): the secretary's name opens his person page
             com.rndmodgames.futtoboru.menu.MainMenuManager menu = game.getGameEngine() == null ? null
                     : game.getGameEngine().getMainMenuManager();
-            Cards.fact(standing, LanguageModLoader.getValue("committee_secretary"),
+            Cards.fact(standing, com.rndmodgames.futtoboru.engine.club.RoleTitles.shown(currentGame, club),
                     com.rndmodgames.futtoboru.tables.widgets.EntityLink.toPerson(menu, secretary,
                             (secretary.getName() + " " + secretary.getLastname()).trim()));
         } else {
-            Cards.fact(standing, LanguageModLoader.getValue("committee_secretary"),
+            Cards.fact(standing, com.rndmodgames.futtoboru.engine.club.RoleTitles.shown(currentGame, club),
                     LanguageModLoader.getValue("committee_secretary_none"));
         }
         // STARS-02 (D46): the confidence word as a chip and its stars (they tell him in so many words: exact)

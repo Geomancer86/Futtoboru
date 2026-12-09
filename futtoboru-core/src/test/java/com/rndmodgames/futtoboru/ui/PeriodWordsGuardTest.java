@@ -124,7 +124,10 @@ public class PeriodWordsGuardTest {
             Map.entry("tac_does_shape_catenaccio", "TAC65-03: a 1958-70 shape step, hidden before 1958 (TacticWords)"),
             Map.entry("stats_subs", "INST-PAR: the stats row shows only once a substitute came on (MatchStats.shown, 1965 on)"),
             Map.entry("succession_kind_post_coach", "SUCC-03: the coach post is offered only once a club keeps one (Profession.COACH, later eras)"),
-            Map.entry("newcareer_desk_manager", "FIX-DEV7: offered only to a start on the manager rung (DeskPreset.offered)"));
+            Map.entry("newcareer_desk_manager", "FIX-DEV7: offered only to a start on the manager rung (DeskPreset.offered)"),
+            Map.entry("sp_title_mgr", "REV65-03: the profile card of a club on the manager rung only (SecretaryProfileCard.rungKey)"),
+            Map.entry("sp_aud_peers_mgr", "REV65-03: the profile card of a club on the manager rung only (SecretaryProfileCard.rungKey)"),
+            Map.entry("sp_aud_peers_mgr@argentina", "REV65-03: the profile card of a club on the manager rung only (SecretaryProfileCard.rungKey)"));
 
     private static final Pattern ERA_YEAR = Pattern.compile("^era\\.[a-z]+-(\\d{4})-");
 

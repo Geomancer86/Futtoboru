@@ -289,7 +289,8 @@ public class FinancesScreenTable extends VisTable {
         displayExpenseRow(expenses, LanguageModLoader.getValue("finances_materials"), breakdown.materialsEquipment, running);
         displayExpenseRow(expenses, LanguageModLoader.getValue("finances_staff_wages"), breakdown.staffWages, running);
         // BUG-10: the secretary's salary, every week
-        displayExpenseRow(expenses, LanguageModLoader.getValue("finances_expense_secretary"), breakdown.secretaryWage,
+        postLabel = com.rndmodgames.futtoboru.engine.club.RoleTitles.shown(currentGame, club());
+        displayExpenseRow(expenses, postLabel, breakdown.secretaryWage,
                 estimateMark(FinanceEstimates.secretary(gameData()), "record_estimated_costs_tip"));
         displayExpenseRow(expenses, LanguageModLoader.getValue("finances_administrative"), breakdown.administrativeExpenses, running);
         displayExpenseRow(expenses, LanguageModLoader.getValue("finances_stadium_rent"), breakdown.stadiumRent);
@@ -482,6 +483,9 @@ public class FinancesScreenTable extends VisTable {
     /** UX-03: the tip of the words {@code text} when they are the label of one of {@link #TIPPED_LABELS} */
     private static <T extends com.badlogic.gdx.scenes.scene2d.Actor> T tipped(T actor, String text) {
         String plain = bare(text);
+        if (postLabel != null && plain.equals(bare(postLabel))) {
+            return com.rndmodgames.futtoboru.ui.UiTooltips.tip(actor, "tip_ux_finances_expense_secretary");
+        }
         for (String key : TIPPED_LABELS) {
             if (bare(LanguageModLoader.getValue(key)).equals(plain)) {
                 return com.rndmodgames.futtoboru.ui.UiTooltips.tip(actor, "tip_ux_" + key);
@@ -489,6 +493,9 @@ public class FinancesScreenTable extends VisTable {
         }
         return actor;
     }
+
+    /** REV65-03: the shown title of the club's top post, the label of the secretary expense row */
+    private static String postLabel;
 
     private static String bare(String label) {
         String s = label == null ? "" : label.trim();

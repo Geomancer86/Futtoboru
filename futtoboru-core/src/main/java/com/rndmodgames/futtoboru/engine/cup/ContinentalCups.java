@@ -788,6 +788,52 @@ public final class ContinentalCups {
         ensureSquad(game, club, today, random, club == null ? List.of() : starsOf(club, today));
     }
 
+    /**
+     * REV65-08: the books of a club the world holds no ledger for are at the game's money scale. Its men are engaged at
+     * the mean weekly wage of the clubs the world does hold (their own contracts, in pounds, so the season's scale
+     * comes from the data and not from a year; placeholder, D30), and its opening balance is a year of that bill.
+     * Nothing is paid when the world holds no contracted club yet (the club keeps what it had).
+     */
+    static void paySquad(SaveGame game, Club club, LocalDate today) {
+        java.math.BigDecimal wage = referenceWage(game, today);
+        if (wage.signum() <= 0 || club.getPlayers().isEmpty()) {
+            return;
+        }
+        for (Player player : club.getPlayers()) {
+            com.rndmodgames.futtoboru.data.PlayerContract c = new com.rndmodgames.futtoboru.data.PlayerContract();
+            c.setId(game.getIdAllocator().nextId());
+            c.setPlayerId(player.getId());
+            c.setClubId(club.getId());
+            c.setStartDate(today.atStartOfDay());
+            c.setWeeklyWage(wage);
+            c.setSummerWage(wage);
+            club.addPlayerContract(c);
+        }
+        club.setClubBalance(wage.multiply(java.math.BigDecimal.valueOf(club.getPlayers().size()))
+                .multiply(java.math.BigDecimal.valueOf(52)));
+    }
+
+    /** @return the mean weekly wage in pounds of the contracts of the clubs the world holds; zero when it holds none */
+    static java.math.BigDecimal referenceWage(SaveGame game, LocalDate today) {
+        java.math.BigDecimal sum = java.math.BigDecimal.ZERO;
+        int n = 0;
+        for (Club c : game.getAllClubs()) {
+            if (c == null || c.getPlayerContracts().isEmpty() || !ContinentalBackground.held(game, c)) {
+                continue;
+            }
+            for (com.rndmodgames.futtoboru.data.PlayerContract pc : c.getPlayerContracts()) {
+                java.math.BigDecimal pay = com.rndmodgames.futtoboru.engine.contracts.ContractTerms.weeklyPay(c, pc,
+                        today);
+                if (pay.signum() > 0) {
+                    sum = sum.add(com.rndmodgames.futtoboru.engine.finances.BookMoney.toPounds(c, pay, today));
+                    n++;
+                }
+            }
+        }
+        return n == 0 ? java.math.BigDecimal.ZERO
+                : sum.divide(java.math.BigDecimal.valueOf(n), 2, java.math.RoundingMode.HALF_UP);
+    }
+
     /** {@link #ensureSquad(SaveGame, Club, LocalDate, RandomSource)} with given named stars (GP-12). */
     public static void ensureSquad(SaveGame game, Club club, LocalDate today, RandomSource random,
             List<ContinentalCompetitions.Star> stars) {
@@ -813,6 +859,7 @@ public final class ContinentalCups {
             }
             club.getPlayers().add(player);
         }
+        paySquad(game, club, today);
         int named = namedStars(club, stars, r);
         Log.info(Log.ENGINE_CUP, "ContinentalCups", club.getName() + " (" + dataId + ") meets a club of the world: "
                 + (SQUAD.length - named) + " generated men at level " + FOREIGN_LEVEL + " (placeholder) and " + named
