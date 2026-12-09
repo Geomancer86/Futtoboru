@@ -1,0 +1,31 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2025,1,estudiantes-la-plata,20,9,4,7,21,19,31,"headquarters printed: La Plata, B",SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,2,racing-club-avellaneda,20,9,6,5,21,16,33,"headquarters printed: Avellaneda, B",SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,3,boca-juniors,19,10,5,4,31,13,35,"headquarters printed: La Boca, C",SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,4,gimnasia-y-esgrima-la-plata,19,9,1,9,18,18,28,"headquarters printed: La Plata, B",SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,5,argentinos-juniors,18,8,3,7,20,14,27,"headquarters printed: La Paternal, C",SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,6,club-atletico-central-cordoba-santiago-del-estero,18,6,9,3,19,13,27,"headquarters printed: Santiago del Estero, G",SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,7,club-atletico-tigre,18,6,8,4,15,13,26,"headquarters printed: Victoria, B",SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,8,barracas-central,18,6,8,4,20,19,26,"headquarters printed: Barracas, C",SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,9,rosario-central,17,8,7,2,18,9,31,"headquarters printed: Rosario, S",SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,10,club-atletico-lanus,17,9,3,5,20,14,30,"headquarters printed: Lanús Este, B",SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,11,deportivo-riestra,17,8,4,5,19,13,28,"headquarters printed: Nueva Pompeya, C",SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,12,velez-sarsfield,17,7,5,5,19,14,26,"headquarters printed: Liniers, C",SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,13,club-atletico-union-santa-fe,17,6,7,4,21,15,25,"headquarters printed: Santa Fe, S",SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,14,san-lorenzo-de-almagro,17,6,6,5,14,13,24,"headquarters printed: Flores, C",SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,15,river-plate-buenos-aires,17,6,4,7,22,18,22,"headquarters printed: Belgrano, C",SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,16,talleres-cordoba,17,5,6,6,9,14,21,"headquarters printed: Córdoba, X",SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,17,banfield-athletic-club,16,6,3,7,15,21,21,"headquarters printed: Banfield, B",SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,18,club-atletico-belgrano,16,4,8,4,13,11,20,"headquarters printed: Córdoba, X",SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,19,club-atletico-sarmiento-junin,16,5,5,6,13,17,20,"headquarters printed: Junín, B",SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,20,club-atletico-huracan,16,5,5,6,10,15,20,"headquarters printed: Parque de los Patricios, C",SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,21,club-atletico-san-martin-san-juan,16,4,7,5,13,16,19,"headquarters printed: San Juan, J",SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,22,defensa-y-justicia,16,5,4,7,14,19,19,"headquarters printed: Florencio Varela, B",SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,23,club-atletico-independiente,16,4,6,6,14,13,18,"headquarters printed: Avellaneda, B",SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,24,club-atletico-tucuman,16,5,3,8,17,22,18,"headquarters printed: San Miguel de Tucumán, T",SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,25,aldosivi,16,5,3,8,13,18,18,"headquarters printed: Mar del Plata, B",SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,26,club-sportivo-independiente-rivadavia,16,3,7,6,14,17,16,"headquarters printed: Mendoza, M",SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,27,instituto-atletico-central-cordoba,16,3,7,6,9,17,16,"headquarters printed: Córdoba, X",SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,28,newells-old-boys,16,3,5,8,13,23,14,"headquarters printed: Rosario, S",SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,29,godoy-cruz-antonio-tomba,16,1,9,6,11,19,12,"headquarters printed: Godoy Cruz, M",SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,30,platense,16,2,6,8,12,25,12,"headquarters printed: Florida, B",SRC:https://www.rsssf.org/tablesa/arg2025.html

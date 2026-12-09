@@ -1,0 +1,19 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2025,1,gimnasia-y-esgrima-de-mendoza,34,17,12,5,35,18,63,"printed note: (Championship final, Copa Argentina 2026 Round of 64)",SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,2,estudiantes-de-rio-cuarto,34,16,12,6,35,22,60,"printed note: (Second promotion tournament, Copa Argentina 2026 Round of 64)",SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,3,estudiantes-buenos-aires,34,17,8,9,41,22,59,"printed note: (Second promotion tournament, Copa Argentina 2026 Round of 64)",SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,4,club-deportivo-moron,34,15,13,6,36,19,58,"printed note: (Second promotion tournament, Copa Argentina 2026 Round of 64)",SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,5,gimnasia-y-esgrima-de-jujuy,34,15,12,7,36,20,57,"printed note: (Second promotion tournament, Copa Argentina 2026 Round of 64)",SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,6,club-atletico-temperley,34,14,13,7,30,22,55,"printed note: (Second promotion tournament, Copa Argentina 2026 Round of 64)",SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,7,club-agropecuario-argentino,34,15,9,10,43,34,54,"printed note: (Second promotion tournament, Copa Argentina 2026 Round of 64)",SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,8,chaco-for-ever,34,15,8,11,34,26,53,"printed note: (Second promotion tournament, Copa Argentina 2026 Round of 64)",SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,9,chacarita-juniors,34,12,13,9,37,29,49,,SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,10,club-atletico-defensores-de-belgrano,34,12,12,10,30,26,48,,SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,11,nueva-chicago,34,10,11,13,27,33,41,,SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,12,club-atletico-san-telmo,34,10,11,13,31,42,41,,SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,13,club-atletico-mitre-santiago-del-estero,34,10,10,14,28,31,40,,SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,14,club-almirante-brown,34,8,12,14,28,38,36,,SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,15,club-atletico-central-norte-salta,34,10,6,18,27,41,36,,SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,16,colon-santa-fe,34,9,5,20,22,39,32,,SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,17,talleres-remedios-de-escalada,34,6,5,23,17,40,23,printed note: (Relegated to third level),SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,18,club-atletico-defensores-unidos,34,3,12,19,17,52,21,printed note: (Relegated to third level),SRC:https://www.rsssf.org/tablesa/arg2025.html

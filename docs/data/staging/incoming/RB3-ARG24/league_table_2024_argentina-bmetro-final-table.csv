@@ -1,0 +1,23 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2024,1,club-atletico-colegiales-argentina,42,26,8,8,59,25,86,,SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,2,argentino-de-quilmes,42,21,17,4,52,21,80,printed note: Copa Argentina 2025 Round of 64,SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,3,deportivo-armenio-ar-unresolved,42,22,12,8,63,34,78,printed note: Copa Argentina 2025 Round of 64,SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,4,club-atletico-ferrocarril-midland,42,18,15,9,53,32,69,printed note: Copa Argentina 2025 Round of 64,SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,5,club-atletico-los-andes,42,19,10,13,45,37,67,printed note: Copa Argentina 2025 Round of 64,SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,6,excursionistas-buenos-aires,42,16,16,10,64,46,64,printed note: Copa Argentina 2025 Round of 64,SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,7,sportivo-dock-sud,42,17,11,14,51,44,62,,SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,8,argentino-de-merlo-ar-unresolved,42,17,11,14,47,44,62,,SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,9,deportivo-merlo-ar-unresolved,42,16,14,12,36,34,62,,SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,10,flandria-1965,42,16,12,14,37,37,60,,SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,11,comunicaciones-buenos-aires-1965,42,14,15,13,47,38,57,,SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,12,uai-urquiza-ar-unresolved,42,12,14,16,43,56,50,,SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,13,liniers-1965,42,12,13,17,32,34,49,,SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,14,fenix-buenos-aires-1965,42,10,17,15,33,42,47,,SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,15,villa-dalmine,42,10,17,15,22,32,47,,SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,16,club-atletico-acassuso,42,11,13,18,31,49,46,,SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,17,san-martin-de-burzaco-ar-unresolved,42,11,12,19,29,43,45,,SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,18,sacachispas-1965,42,12,9,21,27,57,45,,SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,19,sportivo-italiano-ar-unresolved,42,8,19,15,38,48,43,,SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,20,deportivo-laferrere-ar-unresolved,42,8,19,15,37,55,43,,SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,21,villa-san-carlos-ar-unresolved,42,8,14,20,33,46,38,,SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,22,canuelas-ar-unresolved,42,9,10,23,30,55,37,printed note: Relegated to third level,SRC:https://www.rsssf.org/tablesa/arg2024.html

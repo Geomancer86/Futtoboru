@@ -1,0 +1,29 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2024,1,velez-sarsfield,41,21,13,7,52,29,76,printed note: (Copa Libertadores 2025),SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,2,talleres-cordoba,41,19,15,7,58,43,72,printed note: (Copa Libertadores 2025),SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,3,river-plate-buenos-aires,41,18,16,7,64,31,70,printed note: (Copa Libertadores 2025),SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,4,racing-club-avellaneda,41,21,7,13,66,41,70,printed note: (Copa Libertadores 2025 as Copa Sudamericana 2024 champion),SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,5,boca-juniors,41,18,13,10,50,35,67,printed note: (Copa Libertadores 2025),SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,6,godoy-cruz-antonio-tomba,41,17,13,11,47,34,64,printed note: (Copa Sudamericana 2025),SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,7,estudiantes-la-plata,41,16,15,10,55,43,63,printed note: (Copa Libertadores 2025 as League Cup Champion),SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,8,club-atletico-independiente,41,15,18,8,39,27,63,printed note: (Copa Sudamericana 2025),SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,9,club-atletico-huracan,41,16,14,11,40,30,62,printed note: (Copa Sudamericana 2025),SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,10,club-atletico-union-santa-fe,41,16,12,13,43,40,60,printed note: (Copa Sudamericana 2025),SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,11,club-atletico-lanus,41,15,14,12,48,45,59,printed note: (Copa Sudamericana 2025),SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,12,defensa-y-justicia,41,14,16,11,44,46,58,printed note: (Copa Sudamericana 2025),SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,13,platense,41,14,15,12,30,32,57,,SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,14,argentinos-juniors,41,15,11,15,47,42,56,,SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,15,instituto-atletico-central-cordoba,41,15,8,18,50,48,53,,SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,16,club-atletico-tucuman,41,12,14,15,36,50,50,,SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,17,club-atletico-belgrano,41,11,16,14,52,53,49,,SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,18,barracas-central,41,11,16,14,35,48,49,,SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,19,newells-old-boys,41,13,10,18,35,50,49,,SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,20,gimnasia-y-esgrima-la-plata,41,13,9,19,39,46,48,,SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,21,deportivo-riestra,41,11,15,15,34,43,48,,SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,22,rosario-central,41,12,11,18,37,48,47,,SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,23,club-sportivo-independiente-rivadavia,41,12,10,19,36,50,46,,SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,24,san-lorenzo-de-almagro,41,10,15,16,30,40,45,,SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,25,club-atletico-central-cordoba-santiago-del-estero,41,10,12,19,39,56,42,printed note: (Copa Libertadores 2025 as Copa Argentina 2024 champion),SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,26,banfield-athletic-club,41,9,14,18,36,51,41,,SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,27,club-atletico-tigre,41,9,12,20,34,55,39,printed note: (Relegation was cancelled),SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,28,club-atletico-sarmiento-junin,41,7,14,20,27,47,35,,SRC:https://www.rsssf.org/tablesa/arg2024.html

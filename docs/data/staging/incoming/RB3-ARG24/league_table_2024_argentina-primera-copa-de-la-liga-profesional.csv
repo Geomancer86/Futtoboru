@@ -1,0 +1,29 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2024,1,estudiantes-la-plata,17,9,5,3,24,11,32,"headquarters printed: La Plata, B",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,2,velez-sarsfield,17,8,6,3,17,15,30,"headquarters printed: Liniers, C",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,3,boca-juniors,16,8,5,3,24,15,29,"headquarters printed: La Boca, C",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,4,argentinos-juniors,16,7,7,2,26,15,28,"headquarters printed: La Paternal, C",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,5,godoy-cruz-antonio-tomba,15,9,2,4,17,8,29,"headquarters printed: Godoy Cruz, M",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,6,river-plate-buenos-aires,15,7,6,2,28,13,27,"headquarters printed: Belgrano, C",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,7,defensa-y-justicia,15,7,6,2,18,14,27,"headquarters printed: Florencio Varela, B",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,8,barracas-central,15,7,5,3,20,18,26,"headquarters printed: Barracas, C",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,9,racing-club-avellaneda,14,7,3,4,24,11,24,"headquarters printed: Avellaneda, B",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,10,talleres-cordoba,14,6,6,2,24,16,24,"headquarters printed: Córdoba, X",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,11,club-atletico-lanus,14,7,2,5,20,14,23,"headquarters printed: Lanús Este, B",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,12,club-atletico-independiente,14,6,5,3,14,10,23,"headquarters printed: Avellaneda, B",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,13,newells-old-boys,14,6,3,5,13,15,21,"headquarters printed: Rosario, S",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,14,club-atletico-union-santa-fe,14,5,5,4,16,14,20,"headquarters printed: Santa Fe, S",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,15,platense,14,4,6,4,10,14,18,"headquarters printed: Florida, B",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,16,instituto-atletico-central-cordoba,14,5,2,7,18,17,17,"headquarters printed: Córdoba, X",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,17,banfield-athletic-club,14,4,5,5,14,15,17,"headquarters printed: Banfield, B",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,18,club-atletico-huracan,14,4,4,6,12,12,16,"headquarters printed: Parque de los Patricios, C",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,19,san-lorenzo-de-almagro,14,3,7,4,10,14,16,"headquarters printed: Flores, C",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,20,gimnasia-y-esgrima-la-plata,14,5,1,8,18,23,16,"headquarters printed: La Plata, B",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,21,rosario-central,14,4,3,7,10,18,15,"headquarters printed: Rosario, S",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,22,club-atletico-belgrano,14,3,5,6,19,21,14,"headquarters printed: Córdoba, X",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,23,deportivo-riestra,14,3,4,7,8,16,13,"headquarters printed: Nueva Pompeya, C",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,24,club-atletico-central-cordoba-santiago-del-estero,14,2,5,7,10,20,11,"headquarters printed: Santiago del Estero, G",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,25,club-atletico-tucuman,14,1,7,6,8,23,10,"headquarters printed: San Miguel de Tucumán, T",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,26,club-atletico-sarmiento-junin,14,2,3,9,9,19,9,"headquarters printed: Junín, B",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,27,club-sportivo-independiente-rivadavia,14,2,2,10,13,25,8,"headquarters printed: Mendoza, M",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,28,club-atletico-tigre,14,1,2,11,7,25,5,"headquarters printed: Victoria, B",SRC:https://www.rsssf.org/tablesa/arg2024.html

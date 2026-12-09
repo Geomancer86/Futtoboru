@@ -1,0 +1,39 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2024,1,club-atletico-san-martin-tucuman,43,26,10,7,47,22,88,"headquarters printed: San Miguel de Tucumán, T",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,2,club-atletico-san-martin-san-juan,44,23,14,7,49,26,83,"headquarters printed: San Juan, J",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,3,nueva-chicago,43,20,12,11,43,28,72,"headquarters printed: Mataderos, C",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,4,gimnasia-y-esgrima-de-mendoza,44,19,14,11,49,38,71,"headquarters printed: Mendoza, M",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,5,club-social-y-deportivo-madryn,42,18,15,9,37,23,69,"headquarters printed: Puerto Madryn, U",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,6,aldosivi,39,18,13,8,43,24,67,"headquarters printed: Mar del Plata, B",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,7,club-atletico-san-telmo,41,19,11,11,51,29,65,"headquarters printed: San Telmo, C; NOT EQUAL to the re-sum of the printed results: printed P/W/D/L/GF/GA/Pts [41, 19, 11, 11, 51, 29, 65], re-summed [41, 19, 11, 11, 51, 29, 68]",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,8,quilmes-club,41,18,13,10,43,25,64,"headquarters printed: Quilmes, B; NOT EQUAL to the re-sum of the printed results: printed P/W/D/L/GF/GA/Pts [41, 18, 13, 10, 43, 25, 64], re-summed [41, 18, 13, 10, 43, 25, 67]",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,9,all-boys,42,15,16,11,38,29,61,"headquarters printed: Monte Castro, C",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,10,colon-santa-fe,40,16,12,12,42,28,60,"headquarters printed: Santa Fe, S",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,11,club-atletico-defensores-de-belgrano,39,15,13,11,38,26,58,"headquarters printed: Núñez, C",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,12,gimnasia-y-esgrima-de-jujuy,39,17,7,15,32,28,58,"headquarters printed: San Salvador de Jujuy, Y",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,13,club-de-gimnasia-y-tiro,39,14,16,9,28,24,58,"headquarters printed: Salta, A",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,14,club-atletico-mitre-santiago-del-estero,38,13,18,7,27,20,57,"headquarters printed: Santiago del Estero, G",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,15,estudiantes-buenos-aires,39,14,15,10,35,33,57,"headquarters printed: Villa Devoto, C",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,16,club-atletico-san-miguel,40,13,16,11,34,33,55,"headquarters printed: San Miguel, B",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,17,racing-cordoba-1965,39,14,12,13,38,37,54,"headquarters printed: Córdoba, X",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,18,club-atletico-temperley,38,11,19,8,30,25,52,"headquarters printed: Turdera, B",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,19,estudiantes-de-rio-cuarto,38,12,15,11,27,28,51,"headquarters printed: Río Cuarto, X",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,20,club-atletico-atlanta,38,13,12,13,30,34,51,"headquarters printed: Villa Crespo, C",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,21,ferro-carril-oeste,38,12,14,12,51,45,50,"headquarters printed: Caballito, C",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,22,club-agropecuario-argentino,38,13,10,15,44,45,49,"headquarters printed: Carlos Casares, B",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,23,club-tristan-suarez,38,12,12,14,45,47,48,"headquarters printed: Tristán Suárez, B",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,24,club-deportivo-maipu,38,13,9,16,37,49,48,"headquarters printed: Maipú, M",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,25,club-atletico-guemes,38,10,15,13,32,37,45,"headquarters printed: Santiago del Estero, G",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,26,chacarita-juniors,38,11,12,15,35,44,45,"headquarters printed: Chacarita, C",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,27,club-atletico-alvarado,38,12,9,17,30,40,45,"headquarters printed: Mar del Plata, B",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,28,club-deportivo-moron,38,9,14,15,27,38,41,"headquarters printed: Morón, B",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,29,club-atletico-patronato,38,10,10,18,36,44,40,"headquarters printed: Paraná, E",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,30,talleres-remedios-de-escalada,39,8,16,15,28,42,40,"headquarters printed: Remedios de Escalada, B",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,31,arsenal-de-sarandi,38,9,13,16,21,36,40,"headquarters printed: Sarandí, B",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,32,club-almagro,38,8,14,16,27,47,38,"headquarters printed: Almagro, C",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,33,chaco-for-ever,38,8,13,17,24,30,37,"headquarters printed: Resistencia, H",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,34,club-almirante-brown,38,8,13,17,26,40,37,"headquarters printed: San Justo, B",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,35,club-atletico-defensores-unidos,38,7,14,17,30,46,35,"headquarters printed: Zárate, B",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,36,guillermo-brown-ar-unresolved,38,7,12,19,29,44,33,"headquarters printed: Puerto Madryn, U",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,37,club-atletico-de-rafaela,40,7,12,21,27,46,33,"headquarters printed: Rafaela, S",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,38,brown-de-adrogue-1965,39,5,15,19,22,52,30,"headquarters printed: Adrogué, B",SRC:https://www.rsssf.org/tablesa/arg2024.html
