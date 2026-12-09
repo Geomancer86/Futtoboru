@@ -1,0 +1,15 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2021-11-11,club-atletico-colegiales-argentina,flandria-1965,1,0,,SRC:https://www.rsssf.org/tablesa/arg2021.html,"Club Atlético Colegiales, Florida Oeste, B",final,,
+2021-11-20,flandria-1965,club-atletico-colegiales-argentina,1,0,,SRC:https://www.rsssf.org/tablesa/arg2021.html,"Carlos V, Jáuregui José María, B",final,,decided on penalties 6-5 (home-away)
+2021-11-21,jj-urquiza-1965,club-atletico-defensores-unidos,2,0,,SRC:https://www.rsssf.org/tablesa/arg2021.html,"Ramón Roque Martín, El Libertador, B",reducido-second-promotion-first-phase,,
+2021-11-21,club-atletico-los-andes,club-atletico-acassuso,0,0,,SRC:https://www.rsssf.org/tablesa/arg2021.html,"Eduardo Gallardón, Lomas de Zamora, B",reducido-second-promotion-first-phase,,printed note: pso; decided on penalties 6-5 (home-away)
+2021-11-21,sacachispas-1965,deportivo-merlo-ar-unresolved,2,2,,SRC:https://www.rsssf.org/tablesa/arg2021.html,"Beto Larrosa, Villa Soldati, C",reducido-second-promotion-first-phase,,printed note: pso; decided on penalties 5-4 (home-away)
+2021-11-27,jj-urquiza-1965,sacachispas-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg2021.html,"Ramón Roque Martín, El Libertador, B",reducido-second-promotion-semi-finals,,
+2021-11-27,club-atletico-los-andes,club-atletico-colegiales-argentina,1,0,,SRC:https://www.rsssf.org/tablesa/arg2021.html,"Eduardo Gallardón, Lomas de Zamora, B",reducido-second-promotion-semi-finals,,
+2021-12-05,club-atletico-colegiales-argentina,club-atletico-los-andes,1,0,,SRC:https://www.rsssf.org/tablesa/arg2021.html,"Club Atlético Colegiales, Florida Oeste, B",reducido-second-promotion-semi-finals,,printed note: pso; decided on penalties 3-1 (home-away)
+2021-12-05,sacachispas-1965,jj-urquiza-1965,1,0,,SRC:https://www.rsssf.org/tablesa/arg2021.html,"Beto Larrosa, Villa Soldati, C",reducido-second-promotion-semi-finals,,
+2021-12-12,sacachispas-1965,club-atletico-colegiales-argentina,0,0,,SRC:https://www.rsssf.org/tablesa/arg2021.html,"Beto Larrosa, Villa Soldati, C",reducido-second-promotion-final,,
+2021-12-18,club-atletico-colegiales-argentina,sacachispas-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg2021.html,"Club Atlético Colegiales, Florida Oeste, B",reducido-second-promotion-final,,printed note: pso; decided on penalties 2-4 (home-away)
+2021-12-12,talleres-remedios-de-escalada,uai-urquiza-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg2021.html,"Pablo Comelli, Remedios de Escalada, B",complement-tournament-semi-finals,,
+2021-12-12,comunicaciones-buenos-aires-1965,canuelas-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg2021.html,"Alfredo Ramos, Agronomía, C",complement-tournament-semi-finals,,printed note: pso; decided on penalties 4-2 (home-away)
+2021-12-19,talleres-remedios-de-escalada,comunicaciones-buenos-aires-1965,2,4,,SRC:https://www.rsssf.org/tablesa/arg2021.html,"Pablo Comelli, Remedios de Escalada, B",complement-tournament-final,,

@@ -1,0 +1,12 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2022,1,defensores-de-cambaceres-1965,26,12,9,5,34,22,45,"headquarters printed: Ensenada, B",SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,2,sportivo-barracas,24,12,5,7,30,17,41,"headquarters printed: Barracas, C",SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,3,yupanqui-ar-unresolved,22,9,9,4,32,25,36,"headquarters printed: Villa Lugano, C",SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,4,muniz-ar-unresolved,24,8,10,6,28,24,34,"headquarters printed: Muñiz, B",SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,5,centro-espanol-ar-unresolved,26,8,9,9,23,23,33,"headquarters printed: Villa Sarmiento, B",SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,6,lugano-ar-unresolved,22,8,8,6,30,24,32,"headquarters printed: Villa Lugano, C",SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,7,argentino-de-rosario-ar-unresolved,22,7,7,8,21,22,28,"headquarters printed: Rosario, S",SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,8,central-ballester-ar-unresolved,22,6,7,9,19,32,25,"headquarters printed: Boulogne, B",SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,9,juventud-unida-san-miguel-1965,20,6,3,11,19,30,21,"headquarters printed: San Miguel, B",SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,10,mercedes-buenos-aires-ar-unresolved,20,5,5,10,16,28,20,"headquarters printed: Mercedes, B",SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,11,deportivo-paraguayo-1965,20,5,4,11,20,25,19,"headquarters printed: Barracas, C",SRC:https://www.rsssf.org/tablesa/arg2022.html

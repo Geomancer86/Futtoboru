@@ -1,0 +1,18 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2023,1,club-atletico-san-miguel,32,17,9,6,44,24,60,Championship Final,SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,2,talleres-remedios-de-escalada,32,16,10,6,31,17,58,Championship Final,SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,3,argentino-de-quilmes,32,14,7,11,35,33,49,Torneo Reducido,SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,4,club-atletico-los-andes,32,12,12,8,37,23,48,Torneo Reducido,SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,5,comunicaciones-buenos-aires-1965,32,12,12,8,34,31,48,Torneo Reducido,SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,6,deportivo-armenio-ar-unresolved,32,11,13,8,35,26,46,Torneo Reducido,SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,7,argentino-de-merlo-ar-unresolved,32,11,11,10,30,24,44,Torneo Reducido,SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,8,club-atletico-acassuso,32,9,17,6,26,24,44,Torneo Reducido,SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,9,sportivo-dock-sud,32,10,12,10,38,36,42,,SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,10,fenix-buenos-aires-1965,32,11,6,15,27,30,39,,SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,11,club-atletico-colegiales-argentina,32,9,11,12,30,37,38,,SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,12,villa-san-carlos-ar-unresolved,32,8,13,11,38,42,37,,SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,13,uai-urquiza-ar-unresolved,32,9,9,14,32,36,36,,SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,14,sacachispas-1965,32,8,12,12,22,28,36,,SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,15,deportivo-merlo-ar-unresolved,32,8,11,13,28,47,35,,SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,16,canuelas-ar-unresolved,32,6,14,12,24,35,32,,SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,17,ituzaingo-1965,32,6,11,15,16,34,29,Relegation,SRC:https://www.rsssf.org/tablesa/arg2023.html

@@ -1,0 +1,11 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2022-10-21,excursionistas-buenos-aires,deportivo-laferrere-ar-unresolved,1,2,,SRC:https://www.rsssf.org/tablesa/arg2022.html,"Coliseo del Bajo Belgrano, Belgrano, C",reducido-first-phase,,
+2022-10-22,claypole-ar-unresolved,sportivo-italiano-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg2022.html,"Rodolfo Vicente Capocasa, Claypole, B",reducido-first-phase,,
+2022-10-22,real-pilar-ar-unresolved,berazategui-ar-unresolved,3,1,,SRC:https://www.rsssf.org/tablesa/arg2022.html,"Municipal Carlos Barraza, Pilar, B",reducido-first-phase,,
+2022-10-24,deportivo-espanol-buenos-aires,atlas-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg2022.html,"España, Parque Avellaneda, C",reducido-first-phase,,decided on penalties 7-6 (home-away)
+2022-10-30,claypole-ar-unresolved,real-pilar-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg2022.html,"Rodolfo Vicente Capocasa, Claypole, B",reducido-second-phase,,decided on penalties 4-2 (home-away)
+2022-10-30,deportivo-espanol-buenos-aires,deportivo-laferrere-ar-unresolved,1,3,,SRC:https://www.rsssf.org/tablesa/arg2022.html,"España, Parque Avellaneda, C",reducido-second-phase,,
+2022-11-04,argentino-de-merlo-ar-unresolved,deportivo-laferrere-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg2022.html,"Don Juan Carlos Brieva, Merlo, B",reducido-semi-finals,,
+2022-11-05,club-atletico-ferrocarril-midland,claypole-ar-unresolved,4,1,,SRC:https://www.rsssf.org/tablesa/arg2022.html,"Ciudad de Libertad, Libertad, B",reducido-semi-finals,,
+2022-11-13,club-atletico-ferrocarril-midland,argentino-de-merlo-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg2022.html,"Ciudad de Libertad, Libertad, B",reducido-first-leg,,
+2022-11-19,argentino-de-merlo-ar-unresolved,club-atletico-ferrocarril-midland,1,0,,SRC:https://www.rsssf.org/tablesa/arg2022.html,"Don Juan Carlos Brieva, Merlo, B",reducido-second-leg,,decided on penalties 6-5 (home-away)
