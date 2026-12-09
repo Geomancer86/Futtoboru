@@ -922,7 +922,10 @@ public final class ContinentalCups {
         public List<String> table(String competition, String seasonKey) {
             League league = Leagues.byDataId(game, competition);
             List<String> out = new ArrayList<>();
-            if (league == null || league.getEditions() == null) {
+            if (league == null) {
+                return splitTournamentTable(competition, seasonKey);
+            }
+            if (league.getEditions() == null) {
                 return out;
             }
             for (int i = league.getEditions().size() - 1; i >= 0; i--) {
@@ -974,8 +977,45 @@ public final class ContinentalCups {
         @Override
         public ContinentalSeasonKeys.Kind kind(String competition) {
             League league = Leagues.byDataId(game, competition);
-            return league != null && calendarYear(league.getCountryDataId()) ? ContinentalSeasonKeys.Kind.CALENDAR
+            if (league == null) {
+                // ARGD-09: a split year's second tournament is a competition record, not a league: its country's calendar
+                Competition record = record(competition);
+                DatabaseLoader db = DatabaseLoader.getInstance();
+                com.rndmodgames.futtoboru.data.Country country = record != null && record.getCountryId() != null
+                        && db != null ? db.getCountryById(record.getCountryId()) : null;
+                return country != null && calendarYear(country.getDataId()) ? ContinentalSeasonKeys.Kind.CALENDAR
+                        : ContinentalSeasonKeys.Kind.SPLIT;
+            }
+            return calendarYear(league.getCountryDataId()) ? ContinentalSeasonKeys.Kind.CALENDAR
                     : ContinentalSeasonKeys.Kind.SPLIT;
+        }
+
+        /** ARGD-09: a competition record of the save that is not a league object (a split year's second tournament) */
+        private Competition record(String dataId) {
+            for (Competition c : game.getAllLeagues() != null ? game.getAllLeagues() : List.<Competition>of()) {
+                if (c != null && dataId != null && dataId.equals(c.getDataId())) {
+                    return c;
+                }
+            }
+            return null;
+        }
+
+        /** ARGD-09: that record's edition starting in the key's year: its champion, then its runner-up (empty: none) */
+        private List<String> splitTournamentTable(String competition, String seasonKey) {
+            List<String> out = new ArrayList<>();
+            Competition record = record(competition);
+            for (CompetitionEdition e : record != null && record.getEditions() != null ? record.getEditions()
+                    : List.<CompetitionEdition>of()) {
+                if (e != null && e.getStartDate() != null && e.getChampionsId() != null
+                        && e.getStartDate().getYear() == ContinentalSeasonKeys.startYear(seasonKey)) {
+                    out.add(name(e.getChampionsId()));
+                    if (e.getRunnersUpId() != null) {
+                        out.add(name(e.getRunnersUpId()));
+                    }
+                    return out;
+                }
+            }
+            return out;
         }
 
         /** True when the country's own calendar puts mid-February in the season of that year. */
