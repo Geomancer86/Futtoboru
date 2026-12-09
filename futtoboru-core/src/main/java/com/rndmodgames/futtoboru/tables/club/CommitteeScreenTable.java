@@ -96,6 +96,7 @@ public class CommitteeScreenTable extends VisTable {
         // STARS-02 (D46): the confidence word as a chip and its stars (they tell him in so many words: exact)
         VisLabel confidenceLabel = new WrapLabel(LanguageModLoader.getValue(CommitteeBodies.confidenceLabelKey(kind)));
         confidenceLabel.setColor(UiTheme.color("text.secondary"));
+        confidenceLabel.setWrap(true); // POL-23b: a long confidence line wraps in a squeezed column
         standing.add(confidenceLabel).left().minWidth(UiTheme.size("col.label")).padRight(UiTheme.space("sm"));
         VisTable confidence = new VisTable();
         confidence.add(new StatusChip(LanguageModLoader.getValue(CommitteeBodies.confidenceKey(kind, c.getConfidence())),
