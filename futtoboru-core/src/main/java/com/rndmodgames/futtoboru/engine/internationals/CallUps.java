@@ -132,7 +132,19 @@ public final class CallUps {
 
     /** The day's step for every club, on the loaded data. */
     public static void daily(SaveGame game, LocalDateTime today, MessageManager messages) {
-        daily(game, today, messages, current(), CallUps::countryName);
+        daily(game, today, messages, today == null ? current() : withAi(game, today.toLocalDate(), current()),
+                CallUps::countryName);
+    }
+
+    /** NAT-12: the sourced fixtures plus the AI friendlies and tours of the coming weeks (none without window rows). */
+    static List<Fixture> withAi(SaveGame game, LocalDate day, List<Fixture> sourced) {
+        List<Fixture> ai = AiWindows.upcoming(game, day, AiWindows.LOOKAHEAD_DAYS, sourced);
+        if (ai.isEmpty()) {
+            return sourced;
+        }
+        List<Fixture> all = new ArrayList<>(sourced);
+        all.addAll(ai);
+        return all;
     }
 
     /**

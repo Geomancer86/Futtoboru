@@ -28,7 +28,9 @@ public final class InternationalPlay {
 
     /** The day's step on the loaded data. */
     public static List<NationalRecord.Entry> daily(SaveGame game, LocalDateTime today, RandomSource root) {
-        return daily(game, today, root, CallUps.current());
+        List<CallUps.Fixture> sourced = CallUps.current();
+        return daily(game, today, root,
+                today == null ? sourced : CallUps.withAi(game, today.toLocalDate(), sourced));
     }
 
     /** @return the results recorded today */
