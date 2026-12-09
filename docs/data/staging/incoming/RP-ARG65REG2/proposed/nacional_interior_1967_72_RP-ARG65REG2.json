@@ -1,0 +1,424 @@
+{
+ "batch": "RP-ARG65REG2",
+ "scope": "Nacional interior entrants 1970-72 (route per club, 2+ page reads each). Pages are es.wikipedia; each club named by the page text/table quoted. 1967-69 Regional qualifiers: second read from Torneo_Regional_(Argentina) only (see regional_qualifiers_1967_69).",
+ "years": {
+  "1970": {
+   "entrants_interior": [
+    {
+     "club": "Gimnasia y Esgrima (Mendoza)",
+     "route": "plaza fija",
+     "quote1": "Nacional 1970 page: 'Los 4 equipos del interior clasificados' - Gimnasia y Esgrima (Mendoza); 'directamente a través de sus ligas respectivas, sin participar del Regional'",
+     "source1": "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)",
+     "quote2": "Anexo:Clasificación 1970: '4 plazas fijas y 2 del Torneo Regional'; plaza fija row Mendoza | Gimnasia y Esgrima",
+     "source2": "https://es.wikipedia.org/wiki/Anexo:Clasificaci%C3%B3n_al_Campeonato_Nacional_1970_(Argentina)",
+     "verified": true,
+     "extra_reads": [
+      {
+       "source": "https://es.wikipedia.org/wiki/Anexo:Plazas_fijas_en_la_clasificaci%C3%B3n_al_Campeonato_Nacional_de_F%C3%BAtbol_(Argentina)",
+       "quote": "Año 1970 row, column Mendoza: Gimnasia y Esgrima"
+      }
+     ]
+    },
+    {
+     "club": "Kimberley (Mar del Plata)",
+     "route": "plaza fija",
+     "quote1": "Nacional 1970 page: 'Los 4 equipos del interior clasificados' - Kimberley (Mar del Plata); 'directamente a través de sus ligas respectivas, sin participar del Regional'",
+     "source1": "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)",
+     "quote2": "Anexo:Clasificación 1970: '4 plazas fijas y 2 del Torneo Regional'; plaza fija row Mar del Plata | Kimberley",
+     "source2": "https://es.wikipedia.org/wiki/Anexo:Clasificaci%C3%B3n_al_Campeonato_Nacional_1970_(Argentina)",
+     "verified": true,
+     "extra_reads": [
+      {
+       "source": "https://es.wikipedia.org/wiki/Anexo:Plazas_fijas_en_la_clasificaci%C3%B3n_al_Campeonato_Nacional_de_F%C3%BAtbol_(Argentina)",
+       "quote": "Año 1970 row, column Mar del Plata: Kimberley"
+      }
+     ]
+    },
+    {
+     "club": "San Martín (Tucumán)",
+     "route": "plaza fija",
+     "quote1": "Nacional 1970 page: 'Los 4 equipos del interior clasificados' - San Martín (Tucumán); 'directamente a través de sus ligas respectivas, sin participar del Regional'",
+     "source1": "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)",
+     "quote2": "Anexo:Clasificación 1970: '4 plazas fijas y 2 del Torneo Regional'; plaza fija row Tucumán | San Martín",
+     "source2": "https://es.wikipedia.org/wiki/Anexo:Clasificaci%C3%B3n_al_Campeonato_Nacional_1970_(Argentina)",
+     "verified": true,
+     "extra_reads": [
+      {
+       "source": "https://es.wikipedia.org/wiki/Anexo:Plazas_fijas_en_la_clasificaci%C3%B3n_al_Campeonato_Nacional_de_F%C3%BAtbol_(Argentina)",
+       "quote": "Año 1970 row, column Tucumán: San Martín"
+      }
+     ]
+    },
+    {
+     "club": "Talleres (Córdoba)",
+     "route": "plaza fija",
+     "quote1": "Nacional 1970 page: 'Los 4 equipos del interior clasificados' - Talleres (Córdoba); 'directamente a través de sus ligas respectivas, sin participar del Regional'",
+     "source1": "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)",
+     "quote2": "Anexo:Clasificación 1970: '4 plazas fijas y 2 del Torneo Regional'; plaza fija row Córdoba | Talleres",
+     "source2": "https://es.wikipedia.org/wiki/Anexo:Clasificaci%C3%B3n_al_Campeonato_Nacional_1970_(Argentina)",
+     "verified": true,
+     "extra_reads": [
+      {
+       "source": "https://es.wikipedia.org/wiki/Anexo:Plazas_fijas_en_la_clasificaci%C3%B3n_al_Campeonato_Nacional_de_F%C3%BAtbol_(Argentina)",
+       "quote": "Año 1970 row, column Córdoba: Talleres"
+      }
+     ]
+    },
+    {
+     "club": "Gimnasia y Esgrima (Jujuy)",
+     "route": "Torneo Regional 1970",
+     "quote1": "Nacional 1970 page: 'Los 2 equipos ganadores de la edición 1970' - Gimnasia y Esgrima (Jujuy)",
+     "source1": "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)",
+     "quote2": "Anexo:Clasificación 1970 under 'Torneo Regional' heading: Gimnasia y Esgrima (Jujuy)",
+     "source2": "https://es.wikipedia.org/wiki/Anexo:Clasificaci%C3%B3n_al_Campeonato_Nacional_1970_(Argentina)",
+     "verified": true,
+     "note": "Regional 1970 own page es Torneo_Regional_1970_(Argentina) is dead (404), not refetched",
+     "extra_reads": [
+      {
+       "source": "https://es.wikipedia.org/wiki/Torneo_Regional_(Argentina)",
+       "quote": "1970: Gimnasia y Esgrima (J), San Martín (SJ)"
+      }
+     ]
+    },
+    {
+     "club": "San Martín (San Juan)",
+     "route": "Torneo Regional 1970",
+     "quote1": "Nacional 1970 page: 'Los 2 equipos ganadores de la edición 1970' - San Martín (San Juan)",
+     "source1": "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)",
+     "quote2": "Anexo:Clasificación 1970 under 'Torneo Regional' heading: San Martín (San Juan)",
+     "source2": "https://es.wikipedia.org/wiki/Anexo:Clasificaci%C3%B3n_al_Campeonato_Nacional_1970_(Argentina)",
+     "verified": true,
+     "note": "Regional 1970 own page es Torneo_Regional_1970_(Argentina) is dead (404), not refetched",
+     "extra_reads": [
+      {
+       "source": "https://es.wikipedia.org/wiki/Torneo_Regional_(Argentina)",
+       "quote": "1970: Gimnasia y Esgrima (J), San Martín (SJ)"
+      }
+     ]
+    }
+   ],
+   "repechaje": "neither read page mentions a repechaje",
+   "game_list_context": "Gimnasia Mendoza, Kimberley, San Martin T, Talleres: the 4 plazas fijas match; game list lacks Gimnasia Jujuy and San Martin San Juan (Regional qualifiers)"
+  },
+  "1971": {
+   "entrants_interior": [
+    {
+     "club": "Belgrano (Córdoba)",
+     "route": "plaza fija",
+     "quote1": "Nacional 1971 page: 'Los 4 equipos del interior clasificados, incluido Gimnasia y Esgrima (M)' lists Belgrano (Córdoba)",
+     "source1": "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)",
+     "quote2": "Torneo_Regional_1971: '4 plazas directas (o plazas fijas) a los equipos campeones de la provincia de Córdoba y de las ligas de Tucumán, Gran Mendoza y Mar del Plata'; assigned: Belgrano (Córdoba league)",
+     "source2": "https://es.wikipedia.org/wiki/Torneo_Regional_1971",
+     "verified": true,
+     "extra_reads": [
+      {
+       "source": "https://es.wikipedia.org/wiki/Anexo:Plazas_fijas_en_la_clasificaci%C3%B3n_al_Campeonato_Nacional_de_F%C3%BAtbol_(Argentina)",
+       "quote": "Año 1971, column Córdoba: Belgrano"
+      }
+     ]
+    },
+    {
+     "club": "Gimnasia y Esgrima (Mendoza)",
+     "route": "plaza fija",
+     "quote1": "Nacional 1971 page: 'Los 4 equipos del interior clasificados, incluido Gimnasia y Esgrima (M)' lists Gimnasia y Esgrima (Mendoza); Gimnasia M 'participó directamente como el Mejor equipo del Interior del torneo Nacional 1970'",
+     "source1": "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)",
+     "quote2": "Torneo_Regional_1971: '4 plazas directas (o plazas fijas) a los equipos campeones de la provincia de Córdoba y de las ligas de Tucumán, Gran Mendoza y Mar del Plata'; assigned: Gimnasia y Esgrima (Mendoza league)",
+     "source2": "https://es.wikipedia.org/wiki/Torneo_Regional_1971",
+     "verified": true,
+     "extra_reads": [
+      {
+       "source": "https://es.wikipedia.org/wiki/Anexo:Plazas_fijas_en_la_clasificaci%C3%B3n_al_Campeonato_Nacional_de_F%C3%BAtbol_(Argentina)",
+       "quote": "Año 1971, column Mendoza: Gimnasia y Esgrima"
+      }
+     ]
+    },
+    {
+     "club": "Kimberley (Mar del Plata)",
+     "route": "plaza fija",
+     "quote1": "Nacional 1971 page: 'Los 4 equipos del interior clasificados, incluido Gimnasia y Esgrima (M)' lists Kimberley (Mar del Plata)",
+     "source1": "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)",
+     "quote2": "Torneo_Regional_1971: '4 plazas directas (o plazas fijas) a los equipos campeones de la provincia de Córdoba y de las ligas de Tucumán, Gran Mendoza y Mar del Plata'; assigned: Kimberley (Mar del Plata league)",
+     "source2": "https://es.wikipedia.org/wiki/Torneo_Regional_1971",
+     "verified": true,
+     "extra_reads": [
+      {
+       "source": "https://es.wikipedia.org/wiki/Anexo:Plazas_fijas_en_la_clasificaci%C3%B3n_al_Campeonato_Nacional_de_F%C3%BAtbol_(Argentina)",
+       "quote": "Año 1971, column Mar del Plata: Kimberley"
+      }
+     ]
+    },
+    {
+     "club": "San Martín (San Miguel de Tucumán)",
+     "route": "plaza fija",
+     "quote1": "Nacional 1971 page: 'Los 4 equipos del interior clasificados, incluido Gimnasia y Esgrima (M)' lists San Martín (San Miguel de Tucumán)",
+     "source1": "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)",
+     "quote2": "Torneo_Regional_1971: '4 plazas directas (o plazas fijas) a los equipos campeones de la provincia de Córdoba y de las ligas de Tucumán, Gran Mendoza y Mar del Plata'; assigned: San Martín (Tucumán league)",
+     "source2": "https://es.wikipedia.org/wiki/Torneo_Regional_1971",
+     "verified": true,
+     "extra_reads": [
+      {
+       "source": "https://es.wikipedia.org/wiki/Anexo:Plazas_fijas_en_la_clasificaci%C3%B3n_al_Campeonato_Nacional_de_F%C3%BAtbol_(Argentina)",
+       "quote": "Año 1971, column Tucumán: San Martín"
+      }
+     ]
+    },
+    {
+     "club": "Central Córdoba (Santiago del Estero)",
+     "route": "Torneo Regional 1971 group winner",
+     "quote1": "Nacional 1971 page: 'Los 7 equipos clasificados del Torneo Regional 1971' lists Central Córdoba (Santiago del Estero)",
+     "source1": "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)",
+     "quote2": "Torneo_Regional_1971: Grupo 4 winner (1.º de cada zona) Central Córdoba (Santiago del Estero); league Liga Santiagueña de Fútbol",
+     "source2": "https://es.wikipedia.org/wiki/Torneo_Regional_1971",
+     "verified": true,
+     "extra_reads": [
+      {
+       "source": "https://es.wikipedia.org/wiki/Torneo_Regional_(Argentina)",
+       "quote": "1971: Central Córdoba (SdE), Don Orione, Guaraní Antonio Franco, Huracán (CR), Huracán (IW), Juventud Antoniana, San Martín (M)"
+      }
+     ]
+    },
+    {
+     "club": "Don Orione (Barranqueras)",
+     "route": "Torneo Regional 1971 group winner",
+     "quote1": "Nacional 1971 page: 'Los 7 equipos clasificados del Torneo Regional 1971' lists Don Orione (Barranqueras)",
+     "source1": "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)",
+     "quote2": "Torneo_Regional_1971: Grupo 2 winner (1.º de cada zona) Don Orione (Barranqueras); league Liga Chaqueña de Fútbol",
+     "source2": "https://es.wikipedia.org/wiki/Torneo_Regional_1971",
+     "verified": true,
+     "extra_reads": [
+      {
+       "source": "https://es.wikipedia.org/wiki/Torneo_Regional_(Argentina)",
+       "quote": "1971: Central Córdoba (SdE), Don Orione, Guaraní Antonio Franco, Huracán (CR), Huracán (IW), Juventud Antoniana, San Martín (M)"
+      }
+     ]
+    },
+    {
+     "club": "Guaraní Antonio Franco (Posadas)",
+     "route": "Torneo Regional 1971 group winner",
+     "quote1": "Nacional 1971 page: 'Los 7 equipos clasificados del Torneo Regional 1971' lists Guaraní Antonio Franco (Posadas)",
+     "source1": "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)",
+     "quote2": "Torneo_Regional_1971: Grupo 1 winner (1.º de cada zona) Guaraní Antonio Franco (Posadas); league Liga Posadeña de Fútbol",
+     "source2": "https://es.wikipedia.org/wiki/Torneo_Regional_1971",
+     "verified": true,
+     "extra_reads": [
+      {
+       "source": "https://es.wikipedia.org/wiki/Torneo_Regional_(Argentina)",
+       "quote": "1971: Central Córdoba (SdE), Don Orione, Guaraní Antonio Franco, Huracán (CR), Huracán (IW), Juventud Antoniana, San Martín (M)"
+      }
+     ]
+    },
+    {
+     "club": "Huracán (Comodoro Rivadavia)",
+     "route": "Torneo Regional 1971 group winner",
+     "quote1": "Nacional 1971 page: 'Los 7 equipos clasificados del Torneo Regional 1971' lists Huracán (Comodoro Rivadavia)",
+     "source1": "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)",
+     "quote2": "Torneo_Regional_1971: Grupo 6 winner (1.º de cada zona) Huracán (Comodoro Rivadavia); league Liga de Fútbol de Comodoro Rivadavia",
+     "source2": "https://es.wikipedia.org/wiki/Torneo_Regional_1971",
+     "verified": true,
+     "extra_reads": [
+      {
+       "source": "https://es.wikipedia.org/wiki/Torneo_Regional_(Argentina)",
+       "quote": "1971: Central Córdoba (SdE), Don Orione, Guaraní Antonio Franco, Huracán (CR), Huracán (IW), Juventud Antoniana, San Martín (M)"
+      }
+     ]
+    },
+    {
+     "club": "Huracán (Ingeniero White)",
+     "route": "Torneo Regional 1971 group winner",
+     "quote1": "Nacional 1971 page: 'Los 7 equipos clasificados del Torneo Regional 1971' lists Huracán (Ingeniero White)",
+     "source1": "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)",
+     "quote2": "Torneo_Regional_1971: Grupo 7 winner (1.º de cada zona) Huracán (Ingeniero White); league Liga del Sur (Bahía Blanca)",
+     "source2": "https://es.wikipedia.org/wiki/Torneo_Regional_1971",
+     "verified": true,
+     "extra_reads": [
+      {
+       "source": "https://es.wikipedia.org/wiki/Torneo_Regional_(Argentina)",
+       "quote": "1971: Central Córdoba (SdE), Don Orione, Guaraní Antonio Franco, Huracán (CR), Huracán (IW), Juventud Antoniana, San Martín (M)"
+      }
+     ]
+    },
+    {
+     "club": "Juventud Antoniana (Salta)",
+     "route": "Torneo Regional 1971 group winner",
+     "quote1": "Nacional 1971 page: 'Los 7 equipos clasificados del Torneo Regional 1971' lists Juventud Antoniana (Salta)",
+     "source1": "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)",
+     "quote2": "Torneo_Regional_1971: Grupo 5 winner (1.º de cada zona) Juventud Antoniana (Salta); league Liga Salteña de Fútbol",
+     "source2": "https://es.wikipedia.org/wiki/Torneo_Regional_1971",
+     "verified": true,
+     "extra_reads": [
+      {
+       "source": "https://es.wikipedia.org/wiki/Torneo_Regional_(Argentina)",
+       "quote": "1971: Central Córdoba (SdE), Don Orione, Guaraní Antonio Franco, Huracán (CR), Huracán (IW), Juventud Antoniana, San Martín (M)"
+      }
+     ]
+    },
+    {
+     "club": "San Martín (San Martín, Mendoza)",
+     "route": "Torneo Regional 1971 group winner",
+     "quote1": "Nacional 1971 page: 'Los 7 equipos clasificados del Torneo Regional 1971' lists San Martín (San Martín, Mendoza)",
+     "source1": "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)",
+     "quote2": "Torneo_Regional_1971: Grupo 3 winner (1.º de cada zona) San Martín (San Martín, Mendoza); league Liga Mendocina de Fútbol",
+     "source2": "https://es.wikipedia.org/wiki/Torneo_Regional_1971",
+     "verified": true,
+     "extra_reads": [
+      {
+       "source": "https://es.wikipedia.org/wiki/Torneo_Regional_(Argentina)",
+       "quote": "1971: Central Córdoba (SdE), Don Orione, Guaraní Antonio Franco, Huracán (CR), Huracán (IW), Juventud Antoniana, San Martín (M)"
+      }
+     ]
+    }
+   ],
+   "repechaje": "neither page mentions a repechaje",
+   "game_list_context": "Belgrano, Gimnasia Mendoza, Kimberley, San Martin T = the 4 plazas fijas (match); game list lacks the 7 Regional qualifiers"
+  },
+  "1972": {
+   "entrants_interior": [
+    {
+     "club": "Belgrano (Córdoba)",
+     "route": "plaza fija",
+     "quote1": "Nacional 1972 page: 'Los 4 equipos del interior clasificados en sus ligas respectivas' table row: Belgrano (Córdoba) | Cordobesa",
+     "source1": "https://es.wikipedia.org/wiki/Campeonato_Nacional_1972_(Argentina)",
+     "quote2": "Anexo plazas fijas, Año 1972, column Córdoba: Belgrano",
+     "source2": "https://es.wikipedia.org/wiki/Anexo:Plazas_fijas_en_la_clasificaci%C3%B3n_al_Campeonato_Nacional_de_F%C3%BAtbol_(Argentina)",
+     "verified": true,
+     "note": "Torneo_Regional_1972 page (read) says plazas fijas go to champions of Córdoba, Tucumán, Gran Mendoza, Mar del Plata (league names, no clubs)"
+    },
+    {
+     "club": "San Lorenzo (Mar del Plata)",
+     "route": "plaza fija",
+     "quote1": "Nacional 1972 page: 'Los 4 equipos del interior clasificados en sus ligas respectivas' table row: San Lorenzo (Mar del Plata) | Marplatense",
+     "source1": "https://es.wikipedia.org/wiki/Campeonato_Nacional_1972_(Argentina)",
+     "quote2": "Anexo plazas fijas, Año 1972, column Mar del Plata: San Lorenzo",
+     "source2": "https://es.wikipedia.org/wiki/Anexo:Plazas_fijas_en_la_clasificaci%C3%B3n_al_Campeonato_Nacional_de_F%C3%BAtbol_(Argentina)",
+     "verified": true,
+     "note": "Torneo_Regional_1972 page (read) says plazas fijas go to champions of Córdoba, Tucumán, Gran Mendoza, Mar del Plata (league names, no clubs)"
+    },
+    {
+     "club": "San Martín (San Miguel de Tucumán)",
+     "route": "plaza fija",
+     "quote1": "Nacional 1972 page: 'Los 4 equipos del interior clasificados en sus ligas respectivas' table row: San Martín (San Miguel de Tucumán) | Tucumana",
+     "source1": "https://es.wikipedia.org/wiki/Campeonato_Nacional_1972_(Argentina)",
+     "quote2": "Anexo plazas fijas, Año 1972, column Tucumán: San Martín",
+     "source2": "https://es.wikipedia.org/wiki/Anexo:Plazas_fijas_en_la_clasificaci%C3%B3n_al_Campeonato_Nacional_de_F%C3%BAtbol_(Argentina)",
+     "verified": true,
+     "note": "Torneo_Regional_1972 page (read) says plazas fijas go to champions of Córdoba, Tucumán, Gran Mendoza, Mar del Plata (league names, no clubs)"
+    },
+    {
+     "club": "San Martín de Mendoza",
+     "route": "plaza fija",
+     "quote1": "Nacional 1972 page: 'Los 4 equipos del interior clasificados en sus ligas respectivas' table row: San Martín de Mendoza | Mendocina",
+     "source1": "https://es.wikipedia.org/wiki/Campeonato_Nacional_1972_(Argentina)",
+     "quote2": "Anexo plazas fijas, Año 1972, column Mendoza: San Martín",
+     "source2": "https://es.wikipedia.org/wiki/Anexo:Plazas_fijas_en_la_clasificaci%C3%B3n_al_Campeonato_Nacional_de_F%C3%BAtbol_(Argentina)",
+     "verified": true,
+     "note": "Torneo_Regional_1972 page (read) says plazas fijas go to champions of Córdoba, Tucumán, Gran Mendoza, Mar del Plata (league names, no clubs)"
+    },
+    {
+     "club": "Bartolomé Mitre (Posadas)",
+     "route": "Torneo Regional 1972 group 2 winner",
+     "quote1": "Nacional 1972 page: 'Los 4 equipos clasificados al efecto en la edición 1972' lists Bartolomé Mitre (Posadas)",
+     "source1": "https://es.wikipedia.org/wiki/Campeonato_Nacional_1972_(Argentina)",
+     "quote2": "Torneo_Regional_1972 infobox 'Primero': Desamparados, Bartolomé Mitre, Independiente (T), Gimnasia y Esgrima (M); participants table row for Bartolomé Mitre",
+     "source2": "https://es.wikipedia.org/wiki/Torneo_Regional_1972",
+     "verified": true,
+     "note": "Regional 1972 page read only chars 0-100000 of 205160; group 2/3 results and national repechaje not read, so the exact group-vs-repechaje route of Bartolomé Mitre/Independiente/Gimnasia M is from the infobox + table only; the four names agree across 3 pages",
+     "extra_reads": [
+      {
+       "source": "https://es.wikipedia.org/wiki/Torneo_Regional_(Argentina)",
+       "quote": "1972: Bartolomé Mitre, Desamparados, Gimnasia y Esgrima (M), Independiente (Trelew)"
+      }
+     ]
+    },
+    {
+     "club": "Desamparados (San Juan)",
+     "route": "Torneo Regional 1972 group 1 winner ('Ascendido al Torneo Nacional 1972')",
+     "quote1": "Nacional 1972 page: 'Los 4 equipos clasificados al efecto en la edición 1972' lists Desamparados (San Juan)",
+     "source1": "https://es.wikipedia.org/wiki/Campeonato_Nacional_1972_(Argentina)",
+     "quote2": "Torneo_Regional_1972 infobox 'Primero': Desamparados, Bartolomé Mitre, Independiente (T), Gimnasia y Esgrima (M); participants table row for Desamparados",
+     "source2": "https://es.wikipedia.org/wiki/Torneo_Regional_1972",
+     "verified": true,
+     "note": "Regional 1972 page read only chars 0-100000 of 205160; group 2/3 results and national repechaje not read, so the exact group-vs-repechaje route of Bartolomé Mitre/Independiente/Gimnasia M is from the infobox + table only; the four names agree across 3 pages",
+     "extra_reads": [
+      {
+       "source": "https://es.wikipedia.org/wiki/Torneo_Regional_(Argentina)",
+       "quote": "1972: Bartolomé Mitre, Desamparados, Gimnasia y Esgrima (M), Independiente (Trelew)"
+      }
+     ]
+    },
+    {
+     "club": "Independiente (Trelew)",
+     "route": "Torneo Regional 1972 group 3 winner",
+     "quote1": "Nacional 1972 page: 'Los 4 equipos clasificados al efecto en la edición 1972' lists Independiente (Trelew)",
+     "source1": "https://es.wikipedia.org/wiki/Campeonato_Nacional_1972_(Argentina)",
+     "quote2": "Torneo_Regional_1972 infobox 'Primero': Desamparados, Bartolomé Mitre, Independiente (T), Gimnasia y Esgrima (M); participants table row for Independiente",
+     "source2": "https://es.wikipedia.org/wiki/Torneo_Regional_1972",
+     "verified": true,
+     "note": "Regional 1972 page read only chars 0-100000 of 205160; group 2/3 results and national repechaje not read, so the exact group-vs-repechaje route of Bartolomé Mitre/Independiente/Gimnasia M is from the infobox + table only; the four names agree across 3 pages",
+     "extra_reads": [
+      {
+       "source": "https://es.wikipedia.org/wiki/Torneo_Regional_(Argentina)",
+       "quote": "1972: Bartolomé Mitre, Desamparados, Gimnasia y Esgrima (M), Independiente (Trelew)"
+      }
+     ]
+    },
+    {
+     "club": "Gimnasia y Esgrima (Mendoza)",
+     "route": "Torneo Regional 1972 repechaje winner",
+     "quote1": "Nacional 1972 page: 'Los 4 equipos clasificados al efecto en la edición 1972' lists Gimnasia y Esgrima (Mendoza)",
+     "source1": "https://es.wikipedia.org/wiki/Campeonato_Nacional_1972_(Argentina)",
+     "quote2": "Torneo_Regional_1972 infobox 'Primero': Desamparados, Bartolomé Mitre, Independiente (T), Gimnasia y Esgrima (M); participants table row for Gimnasia y Esgrima",
+     "source2": "https://es.wikipedia.org/wiki/Torneo_Regional_1972",
+     "verified": true,
+     "note": "Regional 1972 page read only chars 0-100000 of 205160; group 2/3 results and national repechaje not read, so the exact group-vs-repechaje route of Bartolomé Mitre/Independiente/Gimnasia M is from the infobox + table only; the four names agree across 3 pages",
+     "extra_reads": [
+      {
+       "source": "https://es.wikipedia.org/wiki/Torneo_Regional_(Argentina)",
+       "quote": "1972: Bartolomé Mitre, Desamparados, Gimnasia y Esgrima (M), Independiente (Trelew)"
+      }
+     ]
+    }
+   ],
+   "repechaje": "Gimnasia y Esgrima (Mendoza) is listed as the 'Repechaje' participant in Torneo_Regional_1972; match details not read",
+   "game_list_context": "Belgrano, San Martin T, San Martin Mendoza, San Lorenzo MdP match plazas fijas; game list lacks Desamparados, Bartolome Mitre, Independiente Trelew, Gimnasia Mendoza (Regional)"
+  }
+ },
+ "regional_qualifiers_1967_69": {
+  "1967": {
+   "clubs": [
+    "Central Córdoba (SdE)",
+    "Chaco For Ever",
+    "San Lorenzo (MdP)",
+    "San Martín (M)"
+   ],
+   "read2": "https://es.wikipedia.org/wiki/Torneo_Regional_(Argentina)",
+   "quote": "1967: Central Córdoba (SdE), Chaco For Ever, San Lorenzo (MdP), San Martín (M)",
+   "verified": true,
+   "note": "2 reads in RP-ARG65REG plus this third"
+  },
+  "1968": {
+   "clubs": [
+    "Belgrano",
+    "Huracán (IW)",
+    "Independiente Rivadavia",
+    "San Martín (T)"
+   ],
+   "read2": "https://es.wikipedia.org/wiki/Torneo_Regional_(Argentina)",
+   "quote": "1968: Belgrano, Huracán (IW), Independiente Rivadavia, San Martín (T)",
+   "verified": true,
+   "note": "first read in RP-ARG65REG (es Nacional 1968 page); second here; agree"
+  },
+  "1969": {
+   "clubs": [
+    "Desamparados",
+    "San Lorenzo (MdP)",
+    "San Martín (T)",
+    "San Martín (M)",
+    "Talleres (C)"
+   ],
+   "read2": "https://es.wikipedia.org/wiki/Torneo_Regional_(Argentina)",
+   "quote": "1969: Desamparados, San Lorenzo (MdP), San Martín (T), San Martín (M), Talleres (C)",
+   "verified": true,
+   "note": "earlier read printed 'San Martín (San Martín)'; here (M) = Mendoza; otherwise agree"
+  }
+ }
+}
