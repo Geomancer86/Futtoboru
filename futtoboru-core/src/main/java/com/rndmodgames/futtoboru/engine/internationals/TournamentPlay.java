@@ -64,8 +64,10 @@ public final class TournamentPlay {
         long seed = game.getSeed() == null ? 0L : game.getSeed();
         for (String competition : Tournament.competitions(data)) {
             Tournament.Result empty = Tournament.fromState(data, competition, null, seed);
-            if (empty == null || day.isBefore(empty.opens())) {
-                continue;
+            boolean drawn = TournamentGen.decidedByQualifying(data, competition);
+            LocalDate drawDay = drawn ? TournamentGen.drawDay(data, competition) : null;
+            if (empty == null || day.isBefore(drawn ? drawDay : empty.opens())) {
+                continue; // a drawn edition opens its state on its draw day, before its first match
             }
             TournamentState state = TournamentState.find(game, competition);
             if (state == null && day.isAfter(empty.closes())) {
@@ -77,15 +79,30 @@ public final class TournamentPlay {
             if (state.isSeededModel()) {
                 continue; // Q-8: an edition an older save had under way ends on the seeded model
             }
+            if (drawn && state.getField() == null) {
+                state.setField(draw(game, data, competition, seed));
+            }
             playDue(game, day, root, data, competition, state, managed, seed, out);
         }
         return out;
     }
 
+    /**
+     * NAT-11b: the finals field of a generated edition on its draw day: the sides in outright plus the qualifiers the
+     * career's own qualifying produced. A career with no qualifying of its own (begun after it ended) gets the
+     * provisional pick by strength (placeholder, D30).
+     */
+    static List<String> draw(SaveGame game, GameData data, String competition, long seed) {
+        String q = TournamentGen.qualifyingOf(data, competition);
+        TournamentState qs = TournamentState.find(game, q);
+        Tournament.Result qr = qs == null || qs.isSeededModel() ? null : Tournament.fromState(data, q, qs, seed);
+        return TournamentGen.field(data, competition, qr, seed);
+    }
+
     private static void playDue(SaveGame game, LocalDate day, RandomSource root, GameData data, String competition,
             TournamentState state, Predicate<String> managed, long seed, List<TournamentState.Match> out) {
         NationalData national = NationalData.of(data);
-        NationalData.Competition meta = national.competition(competition);
+        NationalData.Competition meta = Tournament.meta(data, competition);
         boolean finalReplay = meta != null && meta.rules().finalReplay();
         Map<String, Double> strength = new LinkedHashMap<>();
         for (NationalData.Side s : national.sides()) {
