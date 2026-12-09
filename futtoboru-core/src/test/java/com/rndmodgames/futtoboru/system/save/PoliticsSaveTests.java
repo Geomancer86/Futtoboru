@@ -36,7 +36,7 @@ import com.rndmodgames.futtoboru.system.SaveLoadSystem;
 /**
  * ASM-10 (save v17): a save from before the bump (the D71 Argentina fixture, written long before v17) climbs to v17
  * with no politics state and plays on through the presidency's day step; a career's politics state round-trips byte
- * for byte.
+ * for byte. ASM-22 (save v18): a v17 save with politics but no exposure ledger loads with a clean ledger.
  */
 @Tag("slow")
 class PoliticsSaveTests {
@@ -78,7 +78,7 @@ class PoliticsSaveTests {
         }
         assertNull(game.getPolitics(), "the day step makes none until he stands");
         JsonValue saved = new JsonReader().parse(SaveCodec.encode(game, "ASM-10", AT));
-        assertEquals(17, saved.getInt("saveVersion"));
+        assertEquals(SaveCodec.SAVE_VERSION, saved.getInt("saveVersion"));
         assertFalse(saved.get("game").has("politics"));
     }
 
@@ -125,6 +125,29 @@ class PoliticsSaveTests {
         assertEquals(s.exposed(), back.exposed());
         assertEquals(s.advisorMoods(), back.advisorMoods());
         assertEquals(once, SaveCodec.encode(again.getGame(), "ASM-10", AT), "byte for byte");
+    }
+
+    @Test
+    void aV17SaveWithPoliticsLoadsWithACleanExposureLedger() throws IOException {
+        SaveGame game = SaveCodec.decode(read(ARGENTINA)).getGame();
+        PoliticsState s = PoliticsState.of(game);
+        s.presidencies().put("afa/president", "1969-01-01");
+        JsonValue root = new JsonReader().parse(SaveCodec.encode(game, "ASM-22", AT));
+        JsonValue pol = root.get("game").get("politics");
+        for (String f : new String[] { "temptations", "exposure", "exposureDue", "exposed", "advisorMoods" }) {
+            pol.remove(f);
+        }
+        root.get("saveVersion").set(17, null);
+        LoadResult loaded = SaveCodec.decode(root.toJson(com.badlogic.gdx.utils.JsonWriter.OutputType.json));
+        assertTrue(loaded.isLoaded(), loaded.toString());
+        PoliticsState back = loaded.getGame().getPolitics();
+        assertNotNull(back);
+        assertEquals(s.presidencies(), back.presidencies());
+        assertTrue(back.temptations().isEmpty());
+        assertTrue(back.exposure().isEmpty());
+        assertTrue(back.exposureDue().isEmpty());
+        assertTrue(back.exposed().isEmpty());
+        assertTrue(back.advisorMoods().isEmpty());
     }
 
     private static String read(String resource) throws IOException {
