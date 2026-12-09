@@ -6551,8 +6551,36 @@ def check_engine_brains(data, where: str, rep: Report):
         rep.error(where, "`version` must be 1")
     for k in data:
         if k not in ("version", "phases", "profiles", "marking", "markingThirdBack", "markingModern",
-                     "markingSweeper", "confidence", "sources", "notes"):
+                     "markingSweeper", "overlap", "confidence", "sources", "notes"):
             rep.error(where, f"unknown field `{k}`")
+    # TAC66-25: the overlapping full back's pattern (dated strength rows plus metres and a pass gain)
+    ov = data.get("overlap")
+    if ov is not None:
+        w = f"{where} overlap"
+        if not isinstance(ov, dict):
+            rep.error(w, "expected an object")
+        else:
+            ov_knobs = {"aheadM": (0, 30), "outsideM": (0, 20), "wideM": (0, 30), "passGain": (0, 3),
+                        "coverDropM": (-10, 20)}
+            for k in ov:
+                if k in ov_knobs:
+                    num(ov[k], *ov_knobs[k], w, k)
+                elif k == "rows":
+                    rows = ov[k] if isinstance(ov[k], list) else []
+                    if not isinstance(ov[k], list):
+                        rep.error(w, "`rows` must be a list of {from, strength}")
+                    last = None
+                    for j, row in enumerate(rows):
+                        if not isinstance(row, dict) or set(row) != {"from", "strength"}:
+                            rep.error(f"{w}.rows[{j}]", "a row is {from: season year, strength}")
+                            continue
+                        if not isinstance(row["from"], int) or (last is not None and row["from"] <= last):
+                            rep.error(f"{w}.rows[{j}]", "`from` must be a year, ascending")
+                        else:
+                            last = row["from"]
+                        num(row["strength"], 0, 1, f"{w}.rows[{j}]", "strength")
+                elif k not in ("confidence", "sources", "notes"):
+                    rep.error(w, f"unknown field `{k}`")
     # ERA-25: markingThirdBack has the same form as marking (the duties of a side playing a third back)
     # TAC65-05: markingModern, same form; TAC65-06: markingSweeper, same form plus the libero/stopper knobs
     sweeper_knobs = {"sweeperBehindM": (0, 30), "sweeperBallPull": (0, 1), "sweeperGoalSideM": (0, 20),
@@ -6572,6 +6600,22 @@ def check_engine_brains(data, where: str, rep: Report):
                 for k in marking:
                     if k in extra:
                         num(marking[k], *extra[k], w, k)
+                    elif k == "manMarking" and block == "markingSweeper":
+                        # TAC66-24: dated man-marking strength rows {from, strength}
+                        rows = marking[k]
+                        last = None
+                        if not isinstance(rows, list):
+                            rep.error(w, "`manMarking` must be a list of {from, strength}")
+                            rows = []
+                        for j, row in enumerate(rows):
+                            if not isinstance(row, dict) or set(row) != {"from", "strength"}:
+                                rep.error(f"{w}.manMarking[{j}]", "a row is {from: season year, strength}")
+                                continue
+                            if not isinstance(row["from"], int) or (last is not None and row["from"] <= last):
+                                rep.error(f"{w}.manMarking[{j}]", "`from` must be a year, ascending")
+                            else:
+                                last = row["from"]
+                            num(row["strength"], 0, 1, f"{w}.manMarking[{j}]", "strength")
                     elif k == "sweeperCarry" and block == "markingSweeper":
                         rows = marking[k]
                         last = None

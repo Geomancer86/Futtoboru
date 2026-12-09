@@ -146,6 +146,14 @@ public final class BrainProfiles {
         return sweeper;
     }
 
+    /** TAC66-25: the overlapping full back's pattern ({@code overlap} block). */
+    private OverlapKnobs overlap = OverlapKnobs.DEFAULT;
+
+    /** TAC66-25: how the overlapping full back and his cover play. */
+    public OverlapKnobs overlap() {
+        return overlap;
+    }
+
     /** B-08: the marking duties of the file ({@link MarkingDuties#NONE} when it has none). */
     public MarkingDuties marking() {
         return marking;
@@ -220,6 +228,7 @@ public final class BrainProfiles {
         b.markingModern = MarkingDuties.parse(root.get("markingModern")); // TAC65-05
         b.markingSweeper = MarkingDuties.parse(root.get("markingSweeper")); // TAC65-06
         b.sweeper = SweeperKnobs.parse(root.get("markingSweeper"));
+        b.overlap = OverlapKnobs.parse(root.get("overlap")); // TAC66-25
         if (!list.isEmpty()) {
             for (int l = 0; l < LINES.length; l++) {
                 for (int s = 0; s < BASE_STYLES.size(); s++) {

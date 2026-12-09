@@ -459,7 +459,10 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
                 + tc.instruction.extraChasers() + tc.talkEffect.extraChasers()
                 + c.chasersOf(i) // S1-03: the phase's chasers; B-19 V8: as the relay told him; TAC-03 the tactic's
                 + c.pressZoneOf(i); // TAC66-06: the press zone (0 without one)
-        if (!ourBall && !passenger && (c.rank < chasers || ballWinner(i, slot, tc))) {
+        // TAC66-24: a man-marker stays with his man: a second man to the ball only near him, no run back home
+        boolean manMarker = !ourBall && !passenger && c.manMarking(i) > 0;
+        if (!ourBall && !passenger && (manMarker ? c.manOnBall(i) || c.rank < chasers && c.manNearBall(i)
+                : c.rank < chasers || ballWinner(i, slot, tc))) { // TAC66-24: he helps only near his man
             return Role.COVER.ordinal();
         }
         if (ourBall) {
@@ -468,7 +471,7 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
             return (tick < c.runUntil[i] || planRun || c.plans.partner(i, tick) ? Role.RECEIVE : Role.SUPPORT)
                     .ordinal();
         }
-        if (p.roleHolds) {
+        if (p.roleHolds && !manMarker) {
             TeamPhaseComponent ph = c.phases[c.side[i]];
             int s = tc.attackSign;
             if (c.phaseOf(i) == TeamPhase.LOST_BALL.ordinal() && tick - ph.phaseSince < c.recoverTicks
@@ -476,7 +479,7 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
                 return Role.RECOVER.ordinal();
             }
         }
-        if (c.voice != null && c.voice.calledBack(i, tick)
+        if (!manMarker && c.voice != null && c.voice.calledBack(i, tick)
                 && tc.attackSign * (c.body[i].x - c.perception[i].ballX) > p.recoverAheadM) {
             return Role.RECOVER.ordinal(); // B-19: a half-back called "back!" and he is ahead of the ball
         }
