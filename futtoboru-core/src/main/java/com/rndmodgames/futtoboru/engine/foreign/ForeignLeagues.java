@@ -766,7 +766,26 @@ public final class ForeignLeagues {
 
                 @Override
                 public List<Long> reached(String competition, String stage, LocalDate by) {
-                    return List.of();
+                    // ARG67-05a: the digest plays no Torneo Regional: each group of its entry row (INVITATION edges, the
+                    // group in `stage`) is won by its first listed club, group A first (placeholder, D30)
+                    if (!Qualification.GROUP_WINNERS.equals(stage)) {
+                        return List.of();
+                    }
+                    Qualification.Rule regional = Qualification.at(competition, year);
+                    if (regional == null) {
+                        return List.of();
+                    }
+                    java.util.TreeMap<String, String> winners = new java.util.TreeMap<>();
+                    for (Qualification.Edge e : regional.edges(Qualification.INVITATION)) {
+                        if (e.stage() != null && e.clubs() != null && !e.clubs().isEmpty()) {
+                            winners.putIfAbsent(e.stage(), e.clubs().get(0));
+                        }
+                    }
+                    List<Long> out = new ArrayList<>();
+                    for (String d : winners.values()) {
+                        out.add(club(d));
+                    }
+                    return out;
                 }
 
                 @Override

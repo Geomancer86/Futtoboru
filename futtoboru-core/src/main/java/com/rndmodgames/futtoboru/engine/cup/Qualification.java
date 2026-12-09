@@ -72,6 +72,8 @@ public final class Qualification {
     public static final String INVITATION = "INVITATION";
     public static final String NOMINEE = "NOMINEE";
     public static final String STAGE = "STAGE";
+    /** ARG67-05a: a {@code STAGE} edge's stage: the winners of each group of a groups stage (the Torneo Regional's). */
+    public static final String GROUP_WINNERS = "GW";
     /** CONT-05: a league's place 1 (the country's champion). */
     public static final String CHAMPION = "CHAMPION";
     /** CONT-05: the winner of another competition's edition (EC and Libertadores winners into the Intercontinental). */
