@@ -50,6 +50,9 @@ public final class NationalStart {
         if (data == null || day == null || country == null || data.side(country) == null) {
             return null;
         }
+        if (!data.side(country).existsOn(day)) {
+            return new Option(country, false, "nat_start_why_not_yet", data.side(country).from().toString());
+        }
         NationalData.Selection row = data.selection(country, day);
         if (row == null) {
             return new Option(country, true, "nat_start_why_open", null);

@@ -102,7 +102,12 @@ public final class NationalData {
 
     /** A side: {@code tier} 1 to 4, {@code strength} 0 to 1, the T4 standing squad as person ids. */
     public record Side(String id, String country, int tier, double strength, List<String> colours,
-            List<String> homeGrounds, List<String> standingSquad, List<CountryName> nameHistory) {
+            List<String> homeGrounds, List<String> standingSquad, List<CountryName> nameHistory, LocalDate from) {
+
+        /** NAT-24b: true when the side had played its first international by {@code day} (no `from`: always). */
+        public boolean existsOn(LocalDate day) {
+            return from == null || day == null || !day.isBefore(from);
+        }
 
         /** NAT-D-ROI: the name the side bore on a day; null when the record carries no dated names. */
         public String nameOn(LocalDate day) {
@@ -191,7 +196,8 @@ public final class NationalData {
             out.sides.put(r.str("country"), new Side(r.str("id"), r.str("country"),
                     r.integer("tier") == null ? 0 : r.integer("tier"),
                     r.decimal("strength") == null ? 0 : r.decimal("strength").doubleValue(), r.strs("colours"),
-                    r.strs("homeGrounds"), r.strs("standingSquad"), data.countryNames(r)));
+                    r.strs("homeGrounds"), r.strs("standingSquad"), data.countryNames(r),
+                    r.str("from") == null ? null : day(r.str("from"))));
         }
         return out;
     }
