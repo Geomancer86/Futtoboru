@@ -1,5 +1,14 @@
 [
   {
+    "id": "1-de-mayo-formosa-ground",
+    "name": "1° de Mayo ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_1.%C2%BA_de_Mayo"
+    ],
+    "notes": "START-89: generated ground for 1-de-mayo-formosa 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
     "id": "9-de-julio-merlo-1965-ground",
     "name": "9 de Julio ground",
     "capacity": 7000,
@@ -144,6 +153,15 @@
     "notes": "Generated ground for atlas-buenos-aires-1965 1965 (ARG65-03, D30): capacity 5500 by strength band 4, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
   },
   {
+    "id": "atletico-de-la-juventud-alianza-san-juan-ground",
+    "name": "Atlético de la Juventud Alianza (San Juan) ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_de_la_Juventud_Alianza"
+    ],
+    "notes": "START-89: generated ground for atletico-de-la-juventud-alianza-san-juan 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
     "id": "atletico-palmira-mendoza-ground",
     "name": "Atletico Palmira ground",
     "capacity": 3000,
@@ -151,6 +169,33 @@
       "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
     ],
     "notes": "START-89: generated ground for atletico-palmira-mendoza 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "atletico-parana-ground",
+    "name": "Atlético Paraná ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Paran%C3%A1"
+    ],
+    "notes": "START-89: generated ground for atletico-parana 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "atletico-policial-catamarca-ground",
+    "name": "Atlético Policial (San Fernando del Valle de Catamarca) ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Policial"
+    ],
+    "notes": "START-89: generated ground for atletico-policial-catamarca 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "atletico-uruguay-concepcion-del-uruguay-ground",
+    "name": "Atlético Uruguay ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Uruguay"
+    ],
+    "notes": "START-89: generated ground for atletico-uruguay-concepcion-del-uruguay 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   },
   {
     "id": "banfield-athletic-club-ground",
@@ -335,6 +380,15 @@
     "notes": "START-89: generated ground for chaco-for-ever 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches. GROUNDS-ARG-DATA1: Estadio Juan Alberto García; first match 25 May 1960 v Cerro Porteño; wall built Dec 1956-Apr 1957. Old wooden stadium 'casi 15,000' is undated: unused. Source: grounds_arg_interior_1965_72_RES-ARG-GROUNDS-B.json (RES-ARG-GROUNDS). START-89: capacity generated (placeholder, D67); no source gave one.",
     "opened": 1960,
     "description": "El Gigante de la Avenida (Resistencia)."
+  },
+  {
+    "id": "cipolletti-ground",
+    "name": "Cipolletti ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Cipolletti"
+    ],
+    "notes": "START-89: generated ground for cipolletti 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   },
   {
     "id": "club-almagro-ground",
@@ -599,6 +653,24 @@
       "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Mitre_(Santiago_del_Estero)"
     ],
     "notes": "START-89: generated ground for club-atletico-mitre-santiago-del-estero 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "club-atletico-olimpo-ground",
+    "name": "Olimpo ground",
+    "capacity": 6000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated ground for club-atletico-olimpo 1967 (ARG67-08, D30): capacity 6000 by strength band 4; no source names the 1967 ground. Replace when research finds it."
+  },
+  {
+    "id": "club-atletico-patronato-ground",
+    "name": "Patronato ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Patronato_de_la_Juventud_Cat%C3%B3lica"
+    ],
+    "notes": "START-89: generated ground for club-atletico-patronato 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   },
   {
     "id": "club-atletico-san-martin-mendoza-ground",
@@ -1121,6 +1193,33 @@
     "opened": 1962
   },
   {
+    "id": "comunicaciones-paso-de-los-libres-ground",
+    "name": "Comunicaciones (Paso de los Libres) ground",
+    "capacity": 3000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint72.html"
+    ],
+    "notes": "START-89: generated ground for comunicaciones-paso-de-los-libres 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "conferpet-chubut-ground",
+    "name": "Comferpet / Conferpet ground",
+    "capacity": 3000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint70.html"
+    ],
+    "notes": "START-89: generated ground for conferpet-chubut 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "coronel-aguirre-rosario-ground",
+    "name": "Coronel Aguirre ground",
+    "capacity": 3000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg71.html"
+    ],
+    "notes": "START-89: generated ground for coronel-aguirre-rosario 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
     "id": "defensores-de-almagro-1965-ground",
     "name": "Defensores de Almagro ground",
     "capacity": 5500,
@@ -1152,6 +1251,24 @@
     "notes": "Generated ground for defensores-de-corrientes-1965 1965 (ARG65-03, D30): capacity 6500 by strength band 4, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
   },
   {
+    "id": "defensores-del-oeste-san-luis-ground",
+    "name": "Defensores del Oeste ground",
+    "capacity": 3000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg71.html"
+    ],
+    "notes": "START-89: generated ground for defensores-del-oeste-san-luis 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "del-progreso-mercedes-ground",
+    "name": "Del Progreso ground",
+    "capacity": 3000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg71.html"
+    ],
+    "notes": "START-89: generated ground for del-progreso-mercedes 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
     "id": "deportivo-espanol-buenos-aires-ground",
     "name": "Deportivo Español ground",
     "capacity": 34000,
@@ -1178,6 +1295,15 @@
       "confidence": "placeholder"
     },
     "notes": "Generated ground for deportivo-italiano-buenos-aires 1965 (ARG65-03, D30): capacity 16500 by strength band 3, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it. GROUNDS-ARG-DATA2: No own stadium for 1965-72 is printed; the research page is matched by the 1978 name only (club = Sportivo Italiano). The República de Italia (2005) is after the pack: nothing applied. Source: grounds_arg_afa_1965_72_RES-ARG-GROUNDS-A2.json (RES-ARG-GROUNDS-A2)."
+  },
+  {
+    "id": "deportivo-mandiyu-ground",
+    "name": "Deportivo Mandiyú ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Deportivo_Mandiyú"
+    ],
+    "notes": "START-89: generated ground for deportivo-mandiyu 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   },
   {
     "id": "deportivo-paraguayo-1965-ground",
@@ -1210,6 +1336,33 @@
     "description": "Villa Forestación ('Cementerio de los elefantes'), Barranqueras."
   },
   {
+    "id": "el-chocon-neuquen-ground",
+    "name": "El Chocón ground",
+    "capacity": 3000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint72.html"
+    ],
+    "notes": "START-89: generated ground for el-chocon-neuquen 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "el-ciclon-carmen-de-patagones-ground",
+    "name": "El Ciclón (Carmen de Patagones) ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_74"
+    ],
+    "notes": "START-89: generated ground for el-ciclon-carmen-de-patagones 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "estrella-berisso-ground",
+    "name": "Estrella (Berisso) ground",
+    "capacity": 3000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg71.html"
+    ],
+    "notes": "START-89: generated ground for estrella-berisso 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
     "id": "estudiantes-buenos-aires-ground",
     "name": "Estudiantes (Buenos Aires) ground",
     "capacity": 48500,
@@ -1221,6 +1374,15 @@
       "confidence": "placeholder"
     },
     "notes": "Generated ground for estudiantes-buenos-aires 1965 (ARG65-03, D30): capacity 48500 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "estudiantes-de-rio-cuarto-ground",
+    "name": "Estudiantes de Río Cuarto ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Estudiantes_de_R%C3%ADo_Cuarto"
+    ],
+    "notes": "START-89: generated ground for estudiantes-de-rio-cuarto 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   },
   {
     "id": "estudiantes-la-plata-ground",
@@ -1255,6 +1417,24 @@
       }
     ],
     "description": "Estadio de 1 y 57, La Plata."
+  },
+  {
+    "id": "estudiantes-la-rioja-ground",
+    "name": "Estudiantes (La Rioja) ground",
+    "capacity": 3000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint82.html"
+    ],
+    "notes": "START-89: generated ground for estudiantes-la-rioja 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "estudiantes-san-luis-ground",
+    "name": "Estudiantes (San Luis) ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Sportivo_Estudiantes"
+    ],
+    "notes": "START-89: generated ground for estudiantes-san-luis 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   },
   {
     "id": "excursionistas-buenos-aires-ground",
@@ -1318,6 +1498,15 @@
     "description": "Caballito (unofficially 'El Templo de Madera')."
   },
   {
+    "id": "ferrocarril-ycf-rio-gallegos-ground",
+    "name": "Ferrocarril Yacimientos Carboníferos Fiscales ground",
+    "capacity": 3000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint72.html"
+    ],
+    "notes": "START-89: generated ground for ferrocarril-ycf-rio-gallegos 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
     "id": "flandria-1965-ground",
     "name": "Flandria ground",
     "capacity": 15000,
@@ -1360,6 +1549,15 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated ground for general-san-martin-avellaneda-1965 1965 (ARG65-03, D30): capacity 6000 by strength band 4, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "germinal-rawson-ground",
+    "name": "Germinal (Rawson) ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Germinal"
+    ],
+    "notes": "START-89: generated ground for germinal-rawson 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   },
   {
     "id": "gimnasia-y-esgrima-de-jujuy-ground",
@@ -1502,6 +1700,33 @@
     "description": "Barrio Pietrobelli (Comodoro Rivadavia)."
   },
   {
+    "id": "huracan-corrientes-ground",
+    "name": "Huracan (Corrientes) ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Hurac%C3%A1n_Corrientes"
+    ],
+    "notes": "START-89: generated ground for huracan-corrientes 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "independiente-jujuy-ground",
+    "name": "Independiente (Jujuy) ground",
+    "capacity": 3000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint69.html"
+    ],
+    "notes": "START-89: generated ground for independiente-jujuy 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "independiente-neuquen-ground",
+    "name": "Independiente (Neuquén) ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Independiente_(Neuqu%C3%A9n)"
+    ],
+    "notes": "START-89: generated ground for independiente-neuquen 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
     "id": "independiente-trelew-ground",
     "name": "Independiente (Trelew) ground",
     "capacity": 3000,
@@ -1563,6 +1788,15 @@
     "notes": "Generated ground for ituzaingo-1965 1965 (ARG65-03, D30): capacity 6000 by strength band 4, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
   },
   {
+    "id": "j-m-estrada-formosa-ground",
+    "name": "J. M. Estrada (Formosa) ground",
+    "capacity": 3000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint83.html"
+    ],
+    "notes": "START-89: generated ground for j-m-estrada-formosa 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
     "id": "jj-urquiza-1965-ground",
     "name": "J.J. Urquiza ground",
     "capacity": 15000,
@@ -1592,6 +1826,15 @@
     "notes": "Generated ground for juventud-de-bernal-1965 1965 (ARG65-03, D30): capacity 6000 by strength band 4, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
   },
   {
+    "id": "juventud-unida-concordia-ground",
+    "name": "Juventud Unida (Concordia) ground",
+    "capacity": 3000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint72.html"
+    ],
+    "notes": "START-89: generated ground for juventud-unida-concordia 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
     "id": "juventud-unida-san-luis-ground",
     "name": "Juventud Unida (San Luis) ground",
     "capacity": 3000,
@@ -1608,6 +1851,15 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated ground for juventud-unida-san-miguel-1965 1965 (ARG65-03, D30): capacity 7000 by strength band 4, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "juventud-unida-universitario-san-luis-ground",
+    "name": "Juventud Unida Universitario ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Juventud_Unida_Universitario"
+    ],
+    "notes": "START-89: generated ground for juventud-unida-universitario-san-luis 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   },
   {
     "id": "kimberley-mar-del-plata-ground",
@@ -1673,6 +1925,15 @@
       "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
     ],
     "notes": "START-89: generated ground for los-andes-san-juan 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "luis-jorge-fontana-formosa-ground",
+    "name": "Luis Jorge Fontana ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Comandante_Luis_Jorge_Fontana"
+    ],
+    "notes": "START-89: generated ground for luis-jorge-fontana-formosa 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   },
   {
     "id": "lujan-1965-ground",
@@ -1926,6 +2187,42 @@
     ]
   },
   {
+    "id": "racing-cordoba-1965-ground",
+    "name": "Racing ground",
+    "capacity": 6500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated ground for racing-cordoba-1965 1967 (ARG67-08, D30): capacity 6500 by strength band 4; no source names the 1967 ground. Replace when research finds it."
+  },
+  {
+    "id": "racing-trelew-ground",
+    "name": "Racing (Trelew) ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_Civil_Racing_Club"
+    ],
+    "notes": "START-89: generated ground for racing-trelew 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "rioja-juniors-la-rioja-ground",
+    "name": "Rioja Juniors ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Rioja_Juniors"
+    ],
+    "notes": "START-89: generated ground for rioja-juniors-la-rioja 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "rivadavia-estacion-america-ground",
+    "name": "Rivadavia (Estación América) ground",
+    "capacity": 3000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg71.html"
+    ],
+    "notes": "START-89: generated ground for rivadavia-estacion-america 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
     "id": "river-plate-buenos-aires-ground",
     "name": "Monumental",
     "capacity": 107500,
@@ -2012,6 +2309,15 @@
     "notes": "START-89: generated ground for rosario-puerto-belgrano 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   },
   {
+    "id": "rosario-puerto-belgrano-punta-alta-ground",
+    "name": "Rosario Puerto Belgrano ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Rosario_Puerto_Belgrano"
+    ],
+    "notes": "START-89: generated ground for rosario-puerto-belgrano-punta-alta 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
     "id": "sacachispas-1965-ground",
     "name": "Sacachispas ground",
     "capacity": 15500,
@@ -2063,6 +2369,24 @@
     "opened": 1952
   },
   {
+    "id": "sarmiento-catamarca-ground",
+    "name": "Sarmiento (Catamarca) ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Sarmiento_(Catamarca)"
+    ],
+    "notes": "START-89: generated ground for sarmiento-catamarca 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "sarmiento-resistencia-ground",
+    "name": "Sarmiento (Resistencia) ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Sarmiento_(Resistencia)"
+    ],
+    "notes": "START-89: generated ground for sarmiento-resistencia 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
     "id": "sarmiento-santiago-del-estero-ground",
     "name": "Sarmiento (Santiago del Estero) ground",
     "capacity": 3000,
@@ -2110,6 +2434,24 @@
     "notes": "Generated ground for sportivo-palermo-villa-lynch-1965 1965 (ARG65-03, D30): capacity 6000 by strength band 4, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
   },
   {
+    "id": "sportivo-patria-formosa-ground",
+    "name": "Sportivo Patria ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Sportivo_Patria"
+    ],
+    "notes": "START-89: generated ground for sportivo-patria-formosa 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "talleres-canadon-seco-santa-cruz-ground",
+    "name": "Talleres de Cañadón Seco ground",
+    "capacity": 3000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg71.html"
+    ],
+    "notes": "START-89: generated ground for talleres-canadon-seco-santa-cruz 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
     "id": "talleres-cordoba-ground",
     "name": "Estadio Francisco Cabasés",
     "capacity": 3000,
@@ -2150,6 +2492,15 @@
     ]
   },
   {
+    "id": "talleres-juniors-comodoro-rivadavia-ground",
+    "name": "Talleres Juniors ground",
+    "capacity": 3000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint69.html"
+    ],
+    "notes": "START-89: generated ground for talleres-juniors-comodoro-rivadavia 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
     "id": "talleres-remedios-de-escalada-ground",
     "name": "Talleres (RdE) ground",
     "capacity": 14000,
@@ -2163,6 +2514,24 @@
     },
     "notes": "Generated ground for talleres-remedios-de-escalada 1965 (ARG65-03, D30): capacity 14000 by strength band 3, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it. GROUNDS-ARG-DATA2: Estadio Pablo Comelli (name date not printed: generated name stays); opened 1926 (infobox, year only). 18,000 undated: unused. Lights exist, no date printed. Source: grounds_arg_afa_1965_72_RES-ARG-GROUNDS-A2.json (RES-ARG-GROUNDS-A2).",
     "opened": 1926
+  },
+  {
+    "id": "union-la-rioja-ground",
+    "name": "Unión (La Rioja) ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Uni%C3%B3n_(La_Rioja)"
+    ],
+    "notes": "START-89: generated ground for union-la-rioja 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "velez-sarsfield-catamarca-ground",
+    "name": "Vélez Sarsfield (Catamarca) ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_V%C3%A9lez_Sarsfield_(Catamarca)"
+    ],
+    "notes": "START-89: generated ground for velez-sarsfield-catamarca 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   },
   {
     "id": "velez-sarsfield-ground",
@@ -2231,6 +2600,24 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated ground for victoriano-arenas-1965 1965 (ARG65-03, D30): capacity 5500 by strength band 4, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "villa-congreso-viedma-ground",
+    "name": "Villa Congreso ground",
+    "capacity": 3000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint69.html"
+    ],
+    "notes": "START-89: generated ground for villa-congreso-viedma 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "villa-cubas-catamarca-ground",
+    "name": "Villa Cubas ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Sportivo_Villa_Cubas"
+    ],
+    "notes": "START-89: generated ground for villa-cubas-catamarca 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   },
   {
     "id": "villa-dalmine-ground",

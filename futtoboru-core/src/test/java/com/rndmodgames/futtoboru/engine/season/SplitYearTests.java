@@ -455,11 +455,15 @@ class SplitYearTests {
             groups.put(e.stage(), e.clubs());
         }
         assertEquals(List.of("GA", "GB", "GC", "GD"), new ArrayList<>(groups.keySet()));
-        assertEquals(List.of("club-atletico-central-cordoba-santiago-del-estero", "gimnasia-y-esgrima-de-jujuy"),
-                groups.get("GA"));
-        assertEquals(List.of("club-atletico-san-martin-mendoza"), groups.get("GB"));
-        assertEquals(List.of("chaco-for-ever", "guarani-antonio-franco-posadas"), groups.get("GC"));
-        assertEquals(List.of("san-lorenzo-mar-del-plata-1965"), groups.get("GD"));
+        // ARG67-17: the printed entrants with a sourced club record join the four first named in ARG67-05a
+        assertEquals(List.of("club-atletico-central-cordoba-santiago-del-estero", "gimnasia-y-esgrima-de-jujuy",
+                "club-atletico-central-norte-salta"), groups.get("GA"));
+        assertEquals(List.of("club-atletico-san-martin-mendoza", "atletico-de-la-juventud-alianza-san-juan",
+                "atletico-policial-catamarca", "estudiantes-san-luis"), groups.get("GB"));
+        assertEquals(List.of("chaco-for-ever", "guarani-antonio-franco-posadas", "huracan-corrientes",
+                "instituto-atletico-central-cordoba", "racing-cordoba-1965", "sportivo-patria-formosa"), groups.get("GC"));
+        assertEquals(List.of("san-lorenzo-mar-del-plata-1965", "all-boys-santa-rosa", "germinal-rawson", "independiente-neuquen",
+                "club-atletico-olimpo", "villa-congreso-viedma"), groups.get("GD"));
     }
 
     /**

@@ -1,0 +1,678 @@
+{
+  "batch": "ARG67-17",
+  "note": "Torneo Regional 1967-72 printed entrants outside the world until ARG67-17: per year and printed group, the club record each resolves to. Consumed by tools/data/arg67_regional_entrants.py. `held` = printed entrants left out, with the reason (unsourced stays out).",
+  "entrants": [
+    {
+      "year": 1967,
+      "group": "GA",
+      "club": "club-atletico-central-norte-salta",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1967_(Argentina)",
+        "https://www.rsssf.org/tablesa/argint67.html"
+      ],
+      "notes": "a printed entrant of this group named in the season's qualification row and resolved to a club record by RB3-ARG67F / RB3-ARG73CL / R-records (identity by the printed name and town)"
+    },
+    {
+      "year": 1967,
+      "group": "GB",
+      "club": "atletico-de-la-juventud-alianza-san-juan",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1967_(Argentina)",
+        "https://www.rsssf.org/tablesa/argint67.html"
+      ],
+      "notes": "a printed entrant of this group named in the season's qualification row and resolved to a club record by RB3-ARG67F / RB3-ARG73CL / R-records (identity by the printed name and town)"
+    },
+    {
+      "year": 1967,
+      "group": "GB",
+      "club": "atletico-policial-catamarca",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1967_(Argentina)",
+        "https://www.rsssf.org/tablesa/argint67.html"
+      ],
+      "notes": "a printed entrant of this group named in the season's qualification row and resolved to a club record by RB3-ARG67F / RB3-ARG73CL / R-records (identity by the printed name and town)"
+    },
+    {
+      "year": 1967,
+      "group": "GB",
+      "club": "estudiantes-san-luis",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1967_(Argentina)",
+        "https://www.rsssf.org/tablesa/argint67.html"
+      ],
+      "notes": "a printed entrant of this group named in the season's qualification row and resolved to a club record by RB3-ARG67F / RB3-ARG73CL / R-records (identity by the printed name and town)"
+    },
+    {
+      "year": 1967,
+      "group": "GC",
+      "club": "huracan-corrientes",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1967_(Argentina)",
+        "https://www.rsssf.org/tablesa/argint67.html"
+      ],
+      "notes": "a printed entrant of this group named in the season's qualification row and resolved to a club record by RB3-ARG67F / RB3-ARG73CL / R-records (identity by the printed name and town)"
+    },
+    {
+      "year": 1967,
+      "group": "GC",
+      "club": "instituto-atletico-central-cordoba",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1967_(Argentina)",
+        "https://www.rsssf.org/tablesa/argint67.html"
+      ],
+      "notes": "a printed entrant of this group named in the season's qualification row and resolved to a club record by RB3-ARG67F / RB3-ARG73CL / R-records (identity by the printed name and town)"
+    },
+    {
+      "year": 1967,
+      "group": "GC",
+      "club": "racing-cordoba-1965",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1967_(Argentina)",
+        "https://www.rsssf.org/tablesa/argint67.html"
+      ],
+      "notes": "a printed entrant of this group named in the season's qualification row and resolved to a club record by RB3-ARG67F / RB3-ARG73CL / R-records (identity by the printed name and town)"
+    },
+    {
+      "year": 1967,
+      "group": "GC",
+      "club": "sportivo-patria-formosa",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1967_(Argentina)",
+        "https://www.rsssf.org/tablesa/argint67.html"
+      ],
+      "notes": "a printed entrant of this group named in the season's qualification row and resolved to a club record by RB3-ARG67F / RB3-ARG73CL / R-records (identity by the printed name and town)"
+    },
+    {
+      "year": 1967,
+      "group": "GD",
+      "club": "all-boys-santa-rosa",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1967_(Argentina)",
+        "https://www.rsssf.org/tablesa/argint67.html"
+      ],
+      "notes": "a printed entrant of this group named in the season's qualification row and resolved to a club record by RB3-ARG67F / RB3-ARG73CL / R-records (identity by the printed name and town)"
+    },
+    {
+      "year": 1967,
+      "group": "GD",
+      "club": "germinal-rawson",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1967_(Argentina)",
+        "https://www.rsssf.org/tablesa/argint67.html"
+      ],
+      "notes": "a printed entrant of this group named in the season's qualification row and resolved to a club record by RB3-ARG67F / RB3-ARG73CL / R-records (identity by the printed name and town)"
+    },
+    {
+      "year": 1967,
+      "group": "GD",
+      "club": "independiente-neuquen",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1967_(Argentina)",
+        "https://www.rsssf.org/tablesa/argint67.html"
+      ],
+      "notes": "a printed entrant of this group named in the season's qualification row and resolved to a club record by RB3-ARG67F / RB3-ARG73CL / R-records (identity by the printed name and town)"
+    },
+    {
+      "year": 1967,
+      "group": "GD",
+      "club": "club-atletico-olimpo",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1967_(Argentina)",
+        "https://www.rsssf.org/tablesa/argint67.html"
+      ],
+      "notes": "a printed entrant of this group named in the season's qualification row and resolved to a club record by RB3-ARG67F / RB3-ARG73CL / R-records (identity by the printed name and town)"
+    },
+    {
+      "year": 1967,
+      "group": "GD",
+      "club": "villa-congreso-viedma",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1967_(Argentina)",
+        "https://www.rsssf.org/tablesa/argint67.html"
+      ],
+      "notes": "a printed entrant of this group named in the season's qualification row and resolved to a club record by RB3-ARG67F / RB3-ARG73CL / R-records (identity by the printed name and town)"
+    },
+    {
+      "year": 1968,
+      "group": "GA",
+      "club": "sarmiento-catamarca",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1968_(Argentina)",
+        "https://www.rsssf.org/tablesa/argint68.html"
+      ],
+      "notes": "a printed entrant of this group named in the season's qualification row and resolved to a club record by RB3-ARG67F / RB3-ARG73CL / R-records (identity by the printed name and town)"
+    },
+    {
+      "year": 1968,
+      "group": "GB",
+      "club": "1-de-mayo-formosa",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1968_(Argentina)",
+        "https://www.rsssf.org/tablesa/argint68.html"
+      ],
+      "notes": "a printed entrant of this group named in the season's qualification row and resolved to a club record by RB3-ARG67F / RB3-ARG73CL / R-records (identity by the printed name and town)"
+    },
+    {
+      "year": 1968,
+      "group": "GB",
+      "club": "huracan-corrientes",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1968_(Argentina)",
+        "https://www.rsssf.org/tablesa/argint68.html"
+      ],
+      "notes": "a printed entrant of this group named in the season's qualification row and resolved to a club record by RB3-ARG67F / RB3-ARG73CL / R-records (identity by the printed name and town)"
+    },
+    {
+      "year": 1968,
+      "group": "GB",
+      "club": "sarmiento-resistencia",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1968_(Argentina)",
+        "https://www.rsssf.org/tablesa/argint68.html"
+      ],
+      "notes": "a printed entrant of this group named in the season's qualification row and resolved to a club record by RB3-ARG67F / RB3-ARG73CL / R-records (identity by the printed name and town)"
+    },
+    {
+      "year": 1968,
+      "group": "GC",
+      "club": "union-la-rioja",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1968_(Argentina)",
+        "https://www.rsssf.org/tablesa/argint68.html"
+      ],
+      "notes": "a printed entrant of this group named in the season's qualification row and resolved to a club record by RB3-ARG67F / RB3-ARG73CL / R-records (identity by the printed name and town)"
+    },
+    {
+      "year": 1968,
+      "group": "GD",
+      "club": "all-boys-santa-rosa",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1968_(Argentina)",
+        "https://www.rsssf.org/tablesa/argint68.html"
+      ],
+      "notes": "a printed entrant of this group named in the season's qualification row and resolved to a club record by RB3-ARG67F / RB3-ARG73CL / R-records (identity by the printed name and town)"
+    },
+    {
+      "year": 1968,
+      "group": "GD",
+      "club": "conferpet-chubut",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1968_(Argentina)",
+        "https://www.rsssf.org/tablesa/argint68.html"
+      ],
+      "notes": "a printed entrant of this group named in the season's qualification row and resolved to a club record by RB3-ARG67F / RB3-ARG73CL / R-records (identity by the printed name and town)"
+    },
+    {
+      "year": 1968,
+      "group": "GD",
+      "club": "el-ciclon-carmen-de-patagones",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1968_(Argentina)",
+        "https://www.rsssf.org/tablesa/argint68.html"
+      ],
+      "notes": "a printed entrant of this group named in the season's qualification row and resolved to a club record by RB3-ARG67F / RB3-ARG73CL / R-records (identity by the printed name and town)"
+    },
+    {
+      "year": 1969,
+      "group": "GA",
+      "club": "club-atletico-mitre-santiago-del-estero",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1969_(Argentina)",
+        "https://www.rsssf.org/tablesa/argint69.html"
+      ],
+      "notes": "a printed entrant of this group named in the season's qualification row and resolved to a club record by RB3-ARG67F / RB3-ARG73CL / R-records (identity by the printed name and town)"
+    },
+    {
+      "year": 1969,
+      "group": "GA",
+      "club": "independiente-jujuy",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1969_(Argentina)",
+        "https://www.rsssf.org/tablesa/argint69.html"
+      ],
+      "notes": "a printed entrant of this group named in the season's qualification row and resolved to a club record by RB3-ARG67F / RB3-ARG73CL / R-records (identity by the printed name and town)"
+    },
+    {
+      "year": 1969,
+      "group": "GA",
+      "club": "villa-cubas-catamarca",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1969_(Argentina)",
+        "https://www.rsssf.org/tablesa/argint69.html"
+      ],
+      "notes": "a printed entrant of this group named in the season's qualification row and resolved to a club record by RB3-ARG67F / RB3-ARG73CL / R-records (identity by the printed name and town)"
+    },
+    {
+      "year": 1969,
+      "group": "GB",
+      "club": "luis-jorge-fontana-formosa",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1969_(Argentina)",
+        "https://www.rsssf.org/tablesa/argint69.html"
+      ],
+      "notes": "a printed entrant of this group named in the season's qualification row and resolved to a club record by RB3-ARG67F / RB3-ARG73CL / R-records (identity by the printed name and town)"
+    },
+    {
+      "year": 1969,
+      "group": "GB",
+      "club": "huracan-corrientes",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1969_(Argentina)",
+        "https://www.rsssf.org/tablesa/argint69.html"
+      ],
+      "notes": "a printed entrant of this group named in the season's qualification row and resolved to a club record by RB3-ARG67F / RB3-ARG73CL / R-records (identity by the printed name and town)"
+    },
+    {
+      "year": 1969,
+      "group": "GB",
+      "club": "club-atletico-patronato",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1969_(Argentina)",
+        "https://www.rsssf.org/tablesa/argint69.html"
+      ],
+      "notes": "a printed entrant of this group named in the season's qualification row and resolved to a club record by RB3-ARG67F / RB3-ARG73CL / R-records (identity by the printed name and town)"
+    },
+    {
+      "year": 1969,
+      "group": "GC",
+      "club": "rioja-juniors-la-rioja",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1969_(Argentina)",
+        "https://www.rsssf.org/tablesa/argint69.html"
+      ],
+      "notes": "a printed entrant of this group named in the season's qualification row and resolved to a club record by RB3-ARG67F / RB3-ARG73CL / R-records (identity by the printed name and town)"
+    },
+    {
+      "year": 1969,
+      "group": "GD",
+      "club": "talleres-juniors-comodoro-rivadavia",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1969_(Argentina)",
+        "https://www.rsssf.org/tablesa/argint69.html"
+      ],
+      "notes": "a printed entrant of this group named in the season's qualification row and resolved to a club record by RB3-ARG67F / RB3-ARG73CL / R-records (identity by the printed name and town)"
+    },
+    {
+      "year": 1969,
+      "group": "GD",
+      "club": "racing-trelew",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1969_(Argentina)",
+        "https://www.rsssf.org/tablesa/argint69.html"
+      ],
+      "notes": "a printed entrant of this group named in the season's qualification row and resolved to a club record by RB3-ARG67F / RB3-ARG73CL / R-records (identity by the printed name and town)"
+    },
+    {
+      "year": 1969,
+      "group": "GD",
+      "club": "villa-congreso-viedma",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1969_(Argentina)",
+        "https://www.rsssf.org/tablesa/argint69.html"
+      ],
+      "notes": "a printed entrant of this group named in the season's qualification row and resolved to a club record by RB3-ARG67F / RB3-ARG73CL / R-records (identity by the printed name and town)"
+    },
+    {
+      "year": 1969,
+      "group": "GD",
+      "club": "all-boys-santa-rosa",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1969_(Argentina)",
+        "https://www.rsssf.org/tablesa/argint69.html"
+      ],
+      "notes": "a printed entrant of this group named in the season's qualification row and resolved to a club record by RB3-ARG67F / RB3-ARG73CL / R-records (identity by the printed name and town)"
+    },
+    {
+      "year": 1969,
+      "group": "GD",
+      "club": "club-atletico-olimpo",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1969_(Argentina)",
+        "https://www.rsssf.org/tablesa/argint69.html"
+      ],
+      "notes": "a printed entrant of this group named in the season's qualification row and resolved to a club record by RB3-ARG67F / RB3-ARG73CL / R-records (identity by the printed name and town)"
+    },
+    {
+      "year": 1971,
+      "group": "GA",
+      "club": "atletico-uruguay-concepcion-del-uruguay",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1971",
+        "https://www.rsssf.org/tablesa/argint71.html"
+      ],
+      "notes": "a printed entrant of this group named in the season's qualification row and resolved to a club record by RB3-ARG67F / RB3-ARG73CL / R-records (identity by the printed name and town)"
+    },
+    {
+      "year": 1971,
+      "group": "GA",
+      "club": "coronel-aguirre-rosario",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1971",
+        "https://www.rsssf.org/tablesa/argint71.html"
+      ],
+      "notes": "a printed entrant of this group named in the season's qualification row and resolved to a club record by RB3-ARG67F / RB3-ARG73CL / R-records (identity by the printed name and town)"
+    },
+    {
+      "year": 1971,
+      "group": "GB",
+      "club": "1-de-mayo-formosa",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1971",
+        "https://www.rsssf.org/tablesa/argint71.html"
+      ],
+      "notes": "a printed entrant of this group named in the season's qualification row and resolved to a club record by RB3-ARG67F / RB3-ARG73CL / R-records (identity by the printed name and town)"
+    },
+    {
+      "year": 1971,
+      "group": "GC",
+      "club": "all-boys-santa-rosa",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1971",
+        "https://www.rsssf.org/tablesa/argint71.html"
+      ],
+      "notes": "a printed entrant of this group named in the season's qualification row and resolved to a club record by RB3-ARG67F / RB3-ARG73CL / R-records (identity by the printed name and town)"
+    },
+    {
+      "year": 1971,
+      "group": "GD",
+      "club": "defensores-del-oeste-san-luis",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1971",
+        "https://www.rsssf.org/tablesa/argint71.html"
+      ],
+      "notes": "a printed entrant of this group named in the season's qualification row and resolved to a club record by RB3-ARG67F / RB3-ARG73CL / R-records (identity by the printed name and town)"
+    },
+    {
+      "year": 1971,
+      "group": "GD",
+      "club": "union-la-rioja",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1971",
+        "https://www.rsssf.org/tablesa/argint71.html"
+      ],
+      "notes": "a printed entrant of this group named in the season's qualification row and resolved to a club record by RB3-ARG67F / RB3-ARG73CL / R-records (identity by the printed name and town)"
+    },
+    {
+      "year": 1971,
+      "group": "GE",
+      "club": "sarmiento-catamarca",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1971",
+        "https://www.rsssf.org/tablesa/argint71.html"
+      ],
+      "notes": "a printed entrant of this group named in the season's qualification row and resolved to a club record by RB3-ARG67F / RB3-ARG73CL / R-records (identity by the printed name and town)"
+    },
+    {
+      "year": 1971,
+      "group": "GF",
+      "club": "cipolletti",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1971",
+        "https://www.rsssf.org/tablesa/argint71.html"
+      ],
+      "notes": "a printed entrant of this group named in the season's qualification row and resolved to a club record by RB3-ARG67F / RB3-ARG73CL / R-records (identity by the printed name and town)"
+    },
+    {
+      "year": 1971,
+      "group": "GF",
+      "club": "talleres-canadon-seco-santa-cruz",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1971",
+        "https://www.rsssf.org/tablesa/argint71.html"
+      ],
+      "notes": "a printed entrant of this group named in the season's qualification row and resolved to a club record by RB3-ARG67F / RB3-ARG73CL / R-records (identity by the printed name and town)"
+    },
+    {
+      "year": 1971,
+      "group": "GG",
+      "club": "del-progreso-mercedes",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1971",
+        "https://www.rsssf.org/tablesa/argint71.html"
+      ],
+      "notes": "a printed entrant of this group named in the season's qualification row and resolved to a club record by RB3-ARG67F / RB3-ARG73CL / R-records (identity by the printed name and town)"
+    },
+    {
+      "year": 1971,
+      "group": "GG",
+      "club": "rivadavia-estacion-america",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1971",
+        "https://www.rsssf.org/tablesa/argint71.html"
+      ],
+      "notes": "a printed entrant of this group named in the season's qualification row and resolved to a club record by RB3-ARG67F / RB3-ARG73CL / R-records (identity by the printed name and town)"
+    },
+    {
+      "year": 1971,
+      "group": "GG",
+      "club": "estrella-berisso",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1971",
+        "https://www.rsssf.org/tablesa/argint71.html"
+      ],
+      "notes": "a printed entrant of this group named in the season's qualification row and resolved to a club record by RB3-ARG67F / RB3-ARG73CL / R-records (identity by the printed name and town)"
+    },
+    {
+      "year": 1972,
+      "group": "GA",
+      "club": "club-atletico-central-norte-salta",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1972",
+        "https://www.rsssf.org/tablesa/argint72.html"
+      ],
+      "notes": "a printed entrant of this group named in the season's qualification row and resolved to a club record by RB3-ARG67F / RB3-ARG73CL / R-records (identity by the printed name and town)"
+    },
+    {
+      "year": 1972,
+      "group": "GA",
+      "club": "estudiantes-la-rioja",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1972",
+        "https://www.rsssf.org/tablesa/argint72.html"
+      ],
+      "notes": "a printed entrant of this group named in the season's qualification row and resolved to a club record by RB3-ARG67F / RB3-ARG73CL / R-records (identity by the printed name and town)"
+    },
+    {
+      "year": 1972,
+      "group": "GA",
+      "club": "estudiantes-de-rio-cuarto",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1972",
+        "https://www.rsssf.org/tablesa/argint72.html"
+      ],
+      "notes": "a printed entrant of this group named in the season's qualification row and resolved to a club record by RB3-ARG67F / RB3-ARG73CL / R-records (identity by the printed name and town)"
+    },
+    {
+      "year": 1972,
+      "group": "GA",
+      "club": "juventud-unida-universitario-san-luis",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1972",
+        "https://www.rsssf.org/tablesa/argint72.html"
+      ],
+      "notes": "a printed entrant of this group named in the season's qualification row and resolved to a club record by RB3-ARG67F / RB3-ARG73CL / R-records (identity by the printed name and town)"
+    },
+    {
+      "year": 1972,
+      "group": "GA",
+      "club": "velez-sarsfield-catamarca",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1972",
+        "https://www.rsssf.org/tablesa/argint72.html"
+      ],
+      "notes": "a printed entrant of this group named in the season's qualification row and resolved to a club record by RB3-ARG67F / RB3-ARG73CL / R-records (identity by the printed name and town)"
+    },
+    {
+      "year": 1972,
+      "group": "GB",
+      "club": "j-m-estrada-formosa",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1972",
+        "https://www.rsssf.org/tablesa/argint72.html"
+      ],
+      "notes": "a printed entrant of this group named in the season's qualification row and resolved to a club record by RB3-ARG67F / RB3-ARG73CL / R-records (identity by the printed name and town)"
+    },
+    {
+      "year": 1972,
+      "group": "GB",
+      "club": "atletico-parana",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1972",
+        "https://www.rsssf.org/tablesa/argint72.html"
+      ],
+      "notes": "a printed entrant of this group named in the season's qualification row and resolved to a club record by RB3-ARG67F / RB3-ARG73CL / R-records (identity by the printed name and town)"
+    },
+    {
+      "year": 1972,
+      "group": "GB",
+      "club": "juventud-unida-concordia",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1972",
+        "https://www.rsssf.org/tablesa/argint72.html"
+      ],
+      "notes": "a printed entrant of this group named in the season's qualification row and resolved to a club record by RB3-ARG67F / RB3-ARG73CL / R-records (identity by the printed name and town)"
+    },
+    {
+      "year": 1972,
+      "group": "GB",
+      "club": "comunicaciones-paso-de-los-libres",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1972",
+        "https://www.rsssf.org/tablesa/argint72.html"
+      ],
+      "notes": "a printed entrant of this group named in the season's qualification row and resolved to a club record by RB3-ARG67F / RB3-ARG73CL / R-records (identity by the printed name and town)"
+    },
+    {
+      "year": 1972,
+      "group": "GB",
+      "club": "deportivo-mandiyu",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1972",
+        "https://www.rsssf.org/tablesa/argint72.html"
+      ],
+      "notes": "a printed entrant of this group named in the season's qualification row and resolved to a club record by RB3-ARG67F / RB3-ARG73CL / R-records (identity by the printed name and town)"
+    },
+    {
+      "year": 1972,
+      "group": "GC",
+      "club": "all-boys-santa-rosa",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1972",
+        "https://www.rsssf.org/tablesa/argint72.html"
+      ],
+      "notes": "a printed entrant of this group named in the season's qualification row and resolved to a club record by RB3-ARG67F / RB3-ARG73CL / R-records (identity by the printed name and town)"
+    },
+    {
+      "year": 1972,
+      "group": "GC",
+      "club": "el-chocon-neuquen",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1972",
+        "https://www.rsssf.org/tablesa/argint72.html"
+      ],
+      "notes": "a printed entrant of this group named in the season's qualification row and resolved to a club record by RB3-ARG67F / RB3-ARG73CL / R-records (identity by the printed name and town)"
+    },
+    {
+      "year": 1972,
+      "group": "GC",
+      "club": "cipolletti",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1972",
+        "https://www.rsssf.org/tablesa/argint72.html"
+      ],
+      "notes": "a printed entrant of this group named in the season's qualification row and resolved to a club record by RB3-ARG67F / RB3-ARG73CL / R-records (identity by the printed name and town)"
+    },
+    {
+      "year": 1972,
+      "group": "GC",
+      "club": "villa-congreso-viedma",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1972",
+        "https://www.rsssf.org/tablesa/argint72.html"
+      ],
+      "notes": "a printed entrant of this group named in the season's qualification row and resolved to a club record by RB3-ARG67F / RB3-ARG73CL / R-records (identity by the printed name and town)"
+    },
+    {
+      "year": 1972,
+      "group": "GC",
+      "club": "ferrocarril-ycf-rio-gallegos",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1972",
+        "https://www.rsssf.org/tablesa/argint72.html"
+      ],
+      "notes": "a printed entrant of this group named in the season's qualification row and resolved to a club record by RB3-ARG67F / RB3-ARG73CL / R-records (identity by the printed name and town)"
+    },
+    {
+      "year": 1972,
+      "group": "GC",
+      "club": "rosario-puerto-belgrano-punta-alta",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1972",
+        "https://www.rsssf.org/tablesa/argint72.html"
+      ],
+      "notes": "a printed entrant of this group named in the season's qualification row and resolved to a club record by RB3-ARG67F / RB3-ARG73CL / R-records (identity by the printed name and town)"
+    }
+  ],
+  "held": [
+    {
+      "year": 1967,
+      "group": "GA",
+      "name": "Sportivo Guzman (Tucuman)",
+      "why": "the club is in the 1967 world only: in the 1965 world it would complete the 3-club Federacion Tucumana edition and play a partial league as a full one (ARG67-07 keeps editions without a club list names only); the Tucuman league's club list comes first"
+    },
+    {
+      "year": 1967,
+      "group": "GB",
+      "name": "Americo Tesorieri (La Rioja)",
+      "why": "two records disagree on the town: staged tesorieri-la-rioja (La Rioja, RB3-ARG67F) and pack americo-tesorieri-catamarca (Catamarca, ARG67-19, a Copa Argentina invitee); one club or two is not settled by a source read"
+    },
+    {
+      "year": 1968,
+      "group": "GB",
+      "name": "Sportivo Urquiza (Parana)",
+      "why": "no club record for Parana; staged sportivo-villa-urquiza is not tied to the city by any source read"
+    },
+    {
+      "year": 1968,
+      "group": "GC",
+      "name": "Lafinur (San Luis)",
+      "why": "no club record in staging or the pack"
+    },
+    {
+      "year": 1968,
+      "group": "GC",
+      "name": "Tiro y Gimnasia (Centenario)",
+      "why": "no club record in staging or the pack"
+    },
+    {
+      "year": 1969,
+      "group": "GC",
+      "name": "Pacifico",
+      "why": "the Wikipedia page prints Pacifico of Mendoza, the RSSSF table resolved to pacifico-neuquen: the town conflicts"
+    },
+    {
+      "year": 1969,
+      "group": "GC",
+      "name": "Juventud Unida (San Luis)",
+      "why": "RB3-ARG67F resolves it as probable only (juventud-unida-universitario-san-luis)"
+    },
+    {
+      "year": 1971,
+      "group": "GB",
+      "name": "Union (Santa Fe)",
+      "why": "a club of the AFA pyramid in the world (club-atletico-union-santa-fe): a second competition on its calendar is not modelled"
+    },
+    {
+      "year": 1971,
+      "group": "GC",
+      "name": "Petrolero Argentino",
+      "why": "no club record in staging or the pack"
+    },
+    {
+      "year": 1972,
+      "group": "GB",
+      "name": "Union (Santa Fe)",
+      "why": "same as 1971: a club of the AFA pyramid"
+    }
+  ]
+}

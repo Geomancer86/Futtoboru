@@ -49,7 +49,7 @@ class Argentina1967PackLoadTests {
     void theFourDivisionsHaveTwentyMenADtAPresidentAndMoneyInPesos() {
         GameData data = GameData.loadDefault();
         List<DataRecord> squads = data.records("squad", SEASON);
-        assertEquals(130, squads.size(), "the 82 clubs of the four divisions plus the 41 world clubs (Nacional interior, invited cup clubs) plus 7 regional-league members");
+        assertEquals(171, squads.size(), "the 82 clubs of the four divisions plus the 41 world clubs (Nacional interior, invited cup clubs) plus 7 regional-league members, plus the 41 Regional entrants of ARG67-17");
         Set<String> clubs = new HashSet<>();
         Set<String> managers = new HashSet<>();
         for (DataRecord sq : squads) {
@@ -81,7 +81,7 @@ class Argentina1967PackLoadTests {
     @Test
     void the1965StartKeepsItsSquads() {
         GameData data = GameData.loadDefault();
-        assertEquals(123, data.records("squad", "1965").size());
+        assertEquals(166, data.records("squad", "1965").size()); // ARG67-17: 123 + the 43 Regional entrants
         assertEquals(5, data.records("squad", "1893").size());
     }
 }

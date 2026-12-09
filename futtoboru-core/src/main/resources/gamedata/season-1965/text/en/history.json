@@ -277,6 +277,16 @@
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Olimpo"
       ]
     },
+    "club-atletico-patronato": {
+      "hook": "The red-and-black club of Paraná, founded by a priest in 1914.",
+      "history": [
+        "Patronato de la Juventud Católica was founded on 1 February 1914 by Father Bartolomé Grella. It plays in red and black at the Estadio Presbítero Bartolomé Grella in Paraná (capacity 22,000, opened 30 May 1956). Its rival is Paraná, in the Clásico Paranaense.",
+        "It won the 1978 Torneo Regional, which took it to the Primera División, reached the top flight again through the 2015 Primera B Nacional playoffs, and won the Copa Argentina on 30 October 2022, qualifying for the 2023 Copa Libertadores."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Patronato_de_la_Juventud_Cat%C3%B3lica"
+      ]
+    },
     "club-atletico-san-martin-san-juan": {
       "hook": "The green-and-black club of San Juan, founded in a barber's shop in 1907.",
       "history": [
@@ -408,6 +418,17 @@
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Col%C3%B3n"
       ]
     },
+    "deportivo-mandiyu": {
+      "hook": "The cotton club of Corrientes that reached the Argentine first division in 1988.",
+      "history": [
+        "Club Deportivo Mandiyú was founded in Corrientes on 14 December 1952 by textile workers of the Tipoiti factory, and was first called Deportivo Tipoiti. It was renamed Mandiyú, the Guaraní word for cotton, when the AFA refused company names.",
+        "It won the Torneo del Interior in 1986, was promoted in 1987-88 and played in the first division until relegation after the 1995 Clausura, finishing third in the 1991 Clausura. After the 1995 sale it left the Liga Correntina; a separate club, Textil Mandiyú, was formed in 1998."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Deportivo_Mandiyú",
+        "https://en.wikipedia.org/wiki/1989%E2%80%9390_Argentine_Primera_Divisi%C3%B3n"
+      ]
+    },
     "deportivo-riestra": {
       "hook": "The black-and-white club of Nueva Pompeya, founded in 1931 and in the top flight from 2024.",
       "history": [
@@ -428,6 +449,16 @@
         "https://es.wikipedia.org/wiki/Estudiantes_de_Buenos_Aires",
         "https://www.rsssf.org/tablesa/arg1905.html",
         "https://www.rsssf.org/tablesa/arg1907.html"
+      ]
+    },
+    "estudiantes-de-rio-cuarto": {
+      "hook": "The celeste club of Río Cuarto, born from a student society in 1912 and promoted to the top flight in 2025.",
+      "history": [
+        "Estudiantes de Río Cuarto grew out of a student society of the Colegio Nacional, founded on 21 September 1912 in Río Cuarto, Córdoba. Its sports section became the Asociación Atlética Estudiantes in 1918, and it plays in celeste, a colour adopted in 1917, at the Estadio Antonio Candini, opened on 12 October 1938.",
+        "It played the Nacional tournaments of 1983-85, won the Torneo Federal A on 5 May 2019 to reach the second tier, and on 30 November 2025 won the Primera Nacional promotion play-off that took it to the Primera División."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Estudiantes_de_R%C3%ADo_Cuarto"
       ]
     },
     "estudiantes-la-plata": {
