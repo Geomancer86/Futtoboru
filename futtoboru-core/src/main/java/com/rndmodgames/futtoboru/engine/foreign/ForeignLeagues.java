@@ -783,16 +783,22 @@ public final class ForeignLeagues {
         public static final String FINAL = "final";
         public static final String ROUND_ROBIN = "round-robin";
         public static final String PLAYOFF = "playoff";
+        /** ARG67-14: one semi-final tie (the second zone's winner v the first zone's runner-up; the first zone's winner goes straight to the final) */
+        public static final String SEMI_FINAL = "semi-final";
+        /** ARG67-14: a small league of the clubs at one place of the table (the 1970 Petit Torneo), its best go on */
+        public static final String MINI_LEAGUE = "mini-league";
 
         /**
          * One stage of a tournament (ARG67-13).
          *
-         * @param kind     {@link #ZONES}, {@link #SEMI_FINALS}, {@link #FINAL}, {@link #ROUND_ROBIN} or {@link #PLAYOFF}
+         * @param kind     {@link #ZONES}, {@link #SEMI_FINALS}, {@link #SEMI_FINAL}, {@link #FINAL}, {@link #ROUND_ROBIN},
+         *                 {@link #MINI_LEAGUE} or {@link #PLAYOFF}
          * @param zones    zones: how many zones the clubs split into (snake by the year before's table)
-         * @param qualify  zones: how many of each zone go on to the knock-out
-         * @param clubs    round-robin: how many clubs play (0: not printed)
-         * @param position playoff: the table position it decides (1: the title, 2: second place)
-         * @param legs     playoff: matches between each two clubs (1, or 2 home and away)
+         * @param qualify  zones: how many of each zone go on to the knock-out; mini-league: how many go on
+         * @param clubs    round-robin, zones (the whole tournament's), mini-league: how many clubs play (0: not printed)
+         * @param position playoff: the table position it decides (1: the title, 2: second place); mini-league: the
+         *                 table place of its first club
+         * @param legs     playoff, round-robin: matches between each two clubs (1, or 2 home and away)
          */
         public record Stage(String kind, int zones, int qualify, int clubs, int position, int legs) {
         }
@@ -848,9 +854,18 @@ public final class ForeignLeagues {
             return z != null ? Math.max(1, z.zones()) : 1;
         }
 
+        /** @return the second tournament's zones in {@code year} (ARG67-14; 0: one table) */
+        public int secondZones(int year) {
+            Stage z = second(year, ZONES);
+            return z != null ? Math.max(1, z.zones()) : 0;
+        }
+
         /** @return the second tournament's clubs in {@code year} (its round robin's, else {@link #secondClubs()}) */
         public int secondClubs(int year) {
             Stage r = second(year, ROUND_ROBIN);
+            if (r == null) {
+                r = second(year, ZONES); // ARG67-14: a zoned Nacional names its whole field on the zones stage
+            }
             return r != null && r.clubs() > 0 ? r.clubs() : secondClubs;
         }
 

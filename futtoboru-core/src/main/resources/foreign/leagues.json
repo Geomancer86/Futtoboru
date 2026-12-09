@@ -146,22 +146,57 @@
           },
           {
             "from": "1970",
+            "until": "1970",
+            "stages": [
+              {
+                "kind": "round-robin",
+                "clubs": 21,
+                "legs": 1
+              },
+              {
+                "kind": "mini-league",
+                "clubs": 4,
+                "position": 13,
+                "qualify": 2
+              }
+            ],
+            "sources": [
+              "RSSSF arg70 (21 clubs, one group, 20 matches each, 20 Mar-27 Jul; places 13-16 to the Petit Torneo, 17-21 to the Reclasificatorio)",
+              "en.wikipedia.org 1970 Argentine Primera Division (21 teams, single round-robin; Petit Torneo of four clubs, three matches each, Estudiantes and Chacarita to the Nacional)"
+            ],
+            "notes": "the champion is the table's first (Independiente over River on 27 points each, printed as goals-for 43-42: the table's goal average and goals scored decide here, not forced); the Petit is places 13-16, 2-16 August, the best two go to the Nacional (the Nacional row's PT stage); the Reclasificatorio and the relegations are not played: the pyramid's moves read the table (placeholder, D30)"
+          },
+          {
+            "from": "1971",
+            "until": "1971",
+            "stages": [
+              {
+                "kind": "round-robin",
+                "clubs": 19,
+                "legs": 2
+              }
+            ],
+            "sources": [
+              "RSSSF arg71 (19 clubs, single table, 36 matches each, 5 Mar-early Oct)",
+              "en.wikipedia.org 1971 Argentine Primera Division (double round-robin; two relegated, reduced from four planned)"
+            ],
+            "notes": "the days run on Sundays and Wednesdays to end before the Nacional (placeholder, D30)"
+          },
+          {
+            "from": "1972",
             "until": "1972",
             "stages": [
               {
-                "kind": "zones",
-                "zones": 2,
-                "qualify": 2
-              },
-              {
-                "kind": "semi-finals"
-              },
-              {
-                "kind": "final"
+                "kind": "round-robin",
+                "clubs": 18,
+                "legs": 2
               }
             ],
-            "confidence": "placeholder",
-            "notes": "the 1970-72 formats (Metropolitano one table; Nacional zones and knock-out) are not modelled: the 1967 shape is kept (placeholder, D30)"
+            "sources": [
+              "RSSSF arg72 (18 clubs, 34 rounds, 25 Feb-1 Oct; places 13-18 to the Reclasificatorio)",
+              "en.wikipedia.org 1972 Argentine Primera Division (18 teams, 34 matches each)"
+            ],
+            "notes": "the Reclasificatorio of places 13-18 (14-30 December, relegation by the combined points) is not played: the pyramid's moves read the table (placeholder, D30); Banfield's printed points deduction is not modelled"
           }
         ]
       },
@@ -274,15 +309,72 @@
           },
           {
             "from": "1970",
+            "until": "1970",
+            "stages": [
+              {
+                "kind": "zones",
+                "zones": 2,
+                "qualify": 2,
+                "clubs": 20
+              },
+              {
+                "kind": "semi-finals"
+              },
+              {
+                "kind": "final"
+              }
+            ],
+            "sources": [
+              "RSSSF arg70 (20 clubs, two groups of 10, top two of each group to the semi-finals 19-20 Dec, final 23 Dec: Boca Juniors 2-1 Rosario Central aet)",
+              "en.wikipedia.org 1970 Argentine Primera Division (twenty teams in two groups of 10; single-match semi-finals at neutral venues)"
+            ],
+            "notes": "the groups here are dealt by entry order (the printed groups were drawn by region); the intergroup matches in rounds 4 and 14 are not modelled; the interior 'best team of the interior' playoff (Kimberley v Gimnasia y Esgrima Mendoza) is not played (placeholder, D30)"
+          },
+          {
+            "from": "1971",
+            "until": "1971",
+            "stages": [
+              {
+                "kind": "zones",
+                "zones": 2,
+                "qualify": 2,
+                "clubs": 28
+              },
+              {
+                "kind": "semi-finals"
+              },
+              {
+                "kind": "final"
+              }
+            ],
+            "sources": [
+              "RSSSF arg71 (28 clubs, two groups of 14, top two of each group to the semi-finals, final Rosario Central v San Lorenzo)",
+              "en.wikipedia.org 1971 Argentine Primera Division (28 teams in groups of 14; semi-final Independiente 2-2 San Lorenzo decided on penalties 9-8)"
+            ],
+            "notes": "the groups here are dealt by entry order; the intergroup matches from round 11 are not modelled; a club missing from the world leaves its place to the Metropolitano's next best, so the field can be smaller than 28 (placeholder, D30)"
+          },
+          {
+            "from": "1972",
             "until": "1972",
             "stages": [
               {
-                "kind": "round-robin",
-                "clubs": 16
+                "kind": "zones",
+                "zones": 2,
+                "qualify": 2,
+                "clubs": 26
+              },
+              {
+                "kind": "semi-final"
+              },
+              {
+                "kind": "final"
               }
             ],
-            "confidence": "placeholder",
-            "notes": "the 1970-72 Nacional formats (zones of 10-14 and knock-out) are not modelled: one round of 16 is kept (placeholder, D30)"
+            "sources": [
+              "RSSSF arg72 (26 clubs, two groups of 13; Group A winner straight to the final, Group A runner-up v Group B winner in the semi-final 13 Dec, final 17 Dec: San Lorenzo 1-0 River Plate aet)",
+              "en.wikipedia.org 1972 Argentine Primera Division (26 teams, Group A top club directly to the final)"
+            ],
+            "notes": "the groups here are dealt by entry order; the intergroup matches are not modelled (placeholder, D30)"
           }
         ]
       },
