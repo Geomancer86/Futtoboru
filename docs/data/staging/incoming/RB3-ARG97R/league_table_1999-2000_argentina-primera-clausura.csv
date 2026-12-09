@@ -1,0 +1,21 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1999-2000,1,river-plate-buenos-aires,19,12,6,1,44,17,42,printed note: Clausura Champions,SRC:https://www.rsssf.org/tablesa/arg00.html
+1999-2000,2,club-atletico-independiente,19,11,3,5,42,25,36,,SRC:https://www.rsssf.org/tablesa/arg00.html
+1999-2000,3,colon-santa-fe,19,11,3,5,38,26,36,,SRC:https://www.rsssf.org/tablesa/arg00.html
+1999-2000,4,san-lorenzo-de-almagro,19,11,3,5,27,15,36,,SRC:https://www.rsssf.org/tablesa/arg00.html
+1999-2000,5,newells-old-boys,19,10,4,5,32,21,34,,SRC:https://www.rsssf.org/tablesa/arg00.html
+1999-2000,6,velez-sarsfield,19,9,7,3,28,18,34,,SRC:https://www.rsssf.org/tablesa/arg00.html
+1999-2000,7,boca-juniors,19,10,6,3,38,17,33,"printed marker [-]: 3 points deducted due to incidents in round 13; points: results re-sum to 36, printed 33 (difference 3)",SRC:https://www.rsssf.org/tablesa/arg00.html
+1999-2000,8,club-atletico-union-santa-fe,19,9,2,8,28,40,29,,SRC:https://www.rsssf.org/tablesa/arg00.html
+1999-2000,9,gimnasia-y-esgrima-la-plata,19,8,4,7,28,33,28,,SRC:https://www.rsssf.org/tablesa/arg00.html
+1999-2000,10,talleres-cordoba,19,7,6,6,21,22,27,,SRC:https://www.rsssf.org/tablesa/arg00.html
+1999-2000,11,club-atletico-lanus,19,8,4,7,32,22,25,"printed marker [*]: 3 points deducted due to incidents in round 5; points: results re-sum to 28, printed 25 (difference 3)",SRC:https://www.rsssf.org/tablesa/arg00.html
+1999-2000,12,instituto-atletico-central-cordoba,19,6,7,6,28,29,25,,SRC:https://www.rsssf.org/tablesa/arg00.html
+1999-2000,13,rosario-central,19,6,5,8,25,26,23,,SRC:https://www.rsssf.org/tablesa/arg00.html
+1999-2000,14,club-atletico-belgrano,19,6,4,9,28,31,22,,SRC:https://www.rsssf.org/tablesa/arg00.html
+1999-2000,15,chacarita-juniors,19,5,5,9,20,30,20,,SRC:https://www.rsssf.org/tablesa/arg00.html
+1999-2000,16,argentinos-juniors,19,4,6,9,21,36,18,,SRC:https://www.rsssf.org/tablesa/arg00.html
+1999-2000,17,estudiantes-la-plata,19,3,7,9,21,30,16,,SRC:https://www.rsssf.org/tablesa/arg00.html
+1999-2000,18,racing-club-avellaneda,19,3,6,10,22,29,15,,SRC:https://www.rsssf.org/tablesa/arg00.html
+1999-2000,19,gimnasia-y-esgrima-de-jujuy,19,2,4,13,15,34,10,,SRC:https://www.rsssf.org/tablesa/arg00.html
+1999-2000,20,ferro-carril-oeste,19,2,2,15,9,46,8,,SRC:https://www.rsssf.org/tablesa/arg00.html
