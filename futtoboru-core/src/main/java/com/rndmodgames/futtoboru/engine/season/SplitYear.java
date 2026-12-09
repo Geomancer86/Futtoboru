@@ -136,20 +136,13 @@ public final class SplitYear {
         Long metroId = competitionId(game, split.first());
         List<List<List<long[]>>> zoneDays = new ArrayList<>();
         for (int z = 0; z < zoneCount; z++) {
-            CupSection section = new CupSection(z + 1, zones.get(z), 2, zoneQualify(split, year));
+            ForeignLeagues.Split.Stage table = split.first(year, ForeignLeagues.Split.ROUND_ROBIN);
+            // ARG67-14: a single table plays the block's legs (1970: one, 1971-72: two); zones play home and away
+            CupSection section = new CupSection(z + 1, zones.get(z), zoneCount == 1 && table != null ? table.legs() : 2,
+                    zoneQualify(split, year));
             section.setRows(table(game, section.getClubIds(), List.of()));
             sections.add(section);
-            List<List<long[]>> days = new ArrayList<>(CupGroups.matchdays(section));
-            ForeignLeagues.Split.Stage table = split.first(year, ForeignLeagues.Split.ROUND_ROBIN);
-            if (zoneCount == 1 && table != null && table.legs() >= 2) { // ARG67-14: a double round robin, the same rounds reversed
-                for (List<long[]> day : new ArrayList<>(days)) {
-                    List<long[]> back = new ArrayList<>();
-                    for (long[] f : day) {
-                        back.add(new long[] { f[1], f[0] });
-                    }
-                    days.add(back);
-                }
-            }
+            List<List<long[]>> days = CupGroups.matchdays(section);
             zoneDays.add(days);
             int n = 1;
             for (int d = 0; d < days.size(); d++) {
@@ -756,7 +749,7 @@ public final class SplitYear {
         int rounds = 0;
         List<List<List<long[]>>> all = new ArrayList<>();
         for (int z = 0; z < zoneCount; z++) {
-            CupSection section = new CupSection(z + 1, zones.get(z), 2, zs.qualify() > 0 ? zs.qualify() : 2);
+            CupSection section = new CupSection(z + 1, zones.get(z), 1, zs.qualify() > 0 ? zs.qualify() : 2);
             section.setRows(table(game, section.getClubIds(), List.of()));
             sections.add(section);
             List<List<long[]>> days = CupGroups.matchdays(section);

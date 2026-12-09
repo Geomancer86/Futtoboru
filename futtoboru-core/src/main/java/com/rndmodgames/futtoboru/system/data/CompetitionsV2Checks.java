@@ -26,7 +26,7 @@ final class CompetitionsV2Checks {
     /** One round or a range: {@code 1-SF}, {@code Q1-Q4}, {@code F}. */
     static final Pattern ROUNDS_RE = Pattern.compile("^" + ROUND_TOKEN + "(?:-" + ROUND_TOKEN + ")?$");
     /** C2-13: a {@code STAGE} edge's stage: the last n clubs ({@code L16}), {@code QF}, {@code SF}, {@code F}. */
-    static final Pattern STAGE_RE = Pattern.compile("^(?:L[1-9]\\d*|QF|SF|F)$");
+    static final Pattern STAGE_RE = Pattern.compile("^(?:L[1-9]\\d*|QF|SF|F|PT)$");
 
     /** The specs checked here (same set as validate.py COMPETITIONS_V2_SPECS). */
     static final Set<String> SPECS = new HashSet<>(Arrays.asList("pyramid", "pyramid_level", "pyramid_link",

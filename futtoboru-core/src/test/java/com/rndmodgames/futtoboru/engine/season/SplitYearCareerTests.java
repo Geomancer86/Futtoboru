@@ -57,6 +57,8 @@ class SplitYearCareerTests extends BaseTest {
     static SaveGame game;
     static MatchResultRecorder recorder;
     static final Map<Integer, Year> years = new LinkedHashMap<>();
+    /** ARG67-14: the years 1970-72 (one Metropolitano table, the Nacional in zones) */
+    static final Map<Integer, Late> late = new LinkedHashMap<>();
     static List<HistoryEntry> history;
 
     /** what one split year showed */
@@ -64,6 +66,12 @@ class SplitYearCareerTests extends BaseTest {
             List<LocalDate> semiDays, LocalDate finalDay, String finalVenue, Long metroChampion, int metroTable,
             int nacionalClubs, int nacionalMatches, LocalDate nacionalOpening, LocalDate nacionalLast,
             Long nacionalChampion, boolean nacionalBeforeFinal, boolean playerClubPlays, int playoffMatches) {
+    }
+
+    /** what one 1970-72 year showed */
+    record Late(int metroSections, int metroClubs, int metroMatches, LocalDate metroLast, Long metroChampion,
+            int petitMatches, int nacClubs, List<Integer> nacZones, int nacZoneMatches, List<LocalDate> semiDays,
+            LocalDate finalDay, Long nacChampion, Long nacRunnerUp) {
     }
 
     @BeforeAll
@@ -90,10 +98,14 @@ class SplitYearCareerTests extends BaseTest {
             finishByHand(year, true);
             rollInto(year + 1);
         }
-        for (int year = 1967; year <= 1969; year++) {
-            years.put(year, playSplitYear(year));
+        for (int year = 1967; year <= 1972; year++) {
+            if (year <= 1969) {
+                years.put(year, playSplitYear(year));
+            } else {
+                late.put(year, playLate(year));
+            }
             finishByHand(year, false);
-            if (year < 1969) {
+            if (year < 1972) {
                 rollInto(year + 1);
             }
         }
@@ -212,6 +224,98 @@ class SplitYearCareerTests extends BaseTest {
                 nacionalBefore, ownPlays, playoff.size());
     }
 
+    private static LocalDate lastOf(List<Match> list) {
+        return list.stream().map(m -> m.getMatchDateTime().toLocalDate()).max(LocalDate::compareTo).get();
+    }
+
+    /** ARG67-14: one Metropolitano table (+ the 1970 Petit), then the zoned Nacional, every match scored and recorded */
+    private static Late playLate(int year) {
+        String arg = ForeignLeagues.ARGENTINA;
+        CompetitionEdition metro = SplitYear.metropolitanoOf(game, arg, year);
+        assertNotNull(metro, "the " + year + " Primera opens as the Metropolitano");
+        int sections = metro.getSections().size();
+        int clubs = metro.getSections().get(0).getClubIds().size();
+        List<Match> zone = playUntil(LocalDate.of(year, 12, 31), SplitYear.ZONE);
+        LocalDate last = lastOf(zone);
+        day(last);
+        List<Match> petit = playUntil(LocalDate.of(year, 12, 31), SplitYear.MINI);
+        if (!petit.isEmpty()) {
+            day(lastOf(petit));
+        }
+        CompetitionEdition nac = SplitYear.nacionalOf(game, arg, year);
+        assertNotNull(nac, "the Nacional opens once the table (and the Petit) is done");
+        List<Integer> zones = new ArrayList<>();
+        for (CupSection z : nac.getSections()) {
+            zones.add(z.getClubIds().size());
+        }
+        List<Match> nz = playUntil(LocalDate.of(year, 12, 31), SplitYear.NAC_ZONE);
+        day(lastOf(nz));
+        List<Match> semis = playUntil(LocalDate.of(year, 12, 31), SplitYear.NAC_SEMI);
+        List<LocalDate> semiDays = new ArrayList<>();
+        for (Match m : semis) {
+            semiDays.add(m.getMatchDateTime().toLocalDate());
+        }
+        day(semis.isEmpty() ? lastOf(nz) : lastOf(semis));
+        List<Match> fin = playUntil(LocalDate.of(year, 12, 31), SplitYear.NAC_FINAL);
+        LocalDate finalDay = fin.isEmpty() ? null : lastOf(fin);
+        day(finalDay != null ? finalDay : lastOf(nz));
+        return new Late(sections, clubs, zone.size(), last, metro.getChampionsId(), petit.size(),
+                nac.getParticipantClubsIds().size(), zones, nz.size(), semiDays, finalDay, nac.getChampionsId(),
+                nac.getRunnersUpId());
+    }
+
+    /** ARG67-14: 1970 one table of 21 and the Petit; 1971 and 1972 double round robins; each Nacional in two zones */
+    @Test
+    void the1970To1972EditionsMatchTheirStageBlocks() {
+        assertEquals(List.of(1970, 1971, 1972), new ArrayList<>(late.keySet()));
+        for (Map.Entry<Integer, Late> e : late.entrySet()) {
+            int year = e.getKey();
+            Late y = e.getValue();
+            ForeignLeagues.Split split = ForeignLeagues.split(ForeignLeagues.ARGENTINA, year);
+            ForeignLeagues.Split.Stage table = split.first(year, ForeignLeagues.Split.ROUND_ROBIN);
+            assertEquals(1, y.metroSections(), year + ": one table");
+            assertEquals(table.clubs(), y.metroClubs(), year + ": the block's clubs (" + table.clubs() + ")");
+            assertEquals(y.metroClubs() * (y.metroClubs() - 1) * table.legs() / 2, y.metroMatches(), year + " matches");
+            assertNotNull(y.metroChampion(), year + " Metropolitano champion decided");
+            assertEquals(year == 1970 ? 6 : 0, y.petitMatches(), "only 1970 has the Petit: 4 clubs, 6 matches");
+            ForeignLeagues.Split.Stage zones = split.second(year, ForeignLeagues.Split.ZONES);
+            assertEquals(2, y.nacZones().size(), year + ": two Nacional zones");
+            int clubs = y.nacZones().get(0) + y.nacZones().get(1);
+            assertEquals(y.nacClubs(), clubs);
+            assertTrue(clubs <= zones.clubs() && clubs >= zones.clubs() - 8,
+                    year + ": " + clubs + " clubs of the block's " + zones.clubs() + " (interior clubs not yet in the world)");
+            int matches = 0;
+            for (int n : y.nacZones()) {
+                matches += n * (n - 1) / 2;
+            }
+            assertEquals(matches, y.nacZoneMatches(), year + " zone matches (odd zones rest a club a round)");
+            assertEquals(year == 1972 ? 1 : 2, y.semiDays().size(), year + " semi-finals");
+            assertNotNull(y.finalDay(), year + " final");
+            assertNotNull(y.nacChampion(), year + " Nacional champion decided");
+            assertNotEquals(y.nacChampion(), y.nacRunnerUp());
+        }
+    }
+
+    @Test
+    void the1970PetitTorneoFeedsTheNacionalAndTheTableCrownsTheMetropolitano() {
+        Late y = late.get(1970);
+        CompetitionEdition metro = SplitYear.metropolitanoOf(game, ForeignLeagues.ARGENTINA, 1970);
+        assertEquals(metro.getFinalStandings().get(0).getClubId(), y.metroChampion(), "the table's first");
+        List<Long> nac = SplitYear.nacionalOf(game, ForeignLeagues.ARGENTINA, 1970).getParticipantClubsIds();
+        List<Long> table = new ArrayList<>();
+        for (LeagueStandingRow r : metro.getFinalStandings()) {
+            table.add(r.getClubId());
+        }
+        for (int i = 0; i < 12; i++) {
+            assertTrue(nac.contains(table.get(i)), "place " + (i + 1) + " goes to the Nacional");
+        }
+        long fromPetit = table.subList(12, 16).stream().filter(nac::contains).count();
+        assertEquals(2, fromPetit, "two of places 13-16 (the Petit's best) join");
+        for (Long c : table.subList(16, table.size())) {
+            assertTrue(!nac.contains(c), "places 17-21 do not");
+        }
+    }
+
     @Test
     void the1967MetropolitanoHasTwoZonesOnTheSourcedDays() {
         Year y = years.get(1967);
@@ -289,12 +393,11 @@ class SplitYearCareerTests extends BaseTest {
     @Test
     void the1967MetropolitanosBottomTwoGoDownAndPrimeraBsTopTwoComeUp() {
         List<LeagueStandingRow> rows = SplitYear.metropolitanoOf(game, com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.ARGENTINA, 1967).getFinalStandings();
-        League primera = Leagues.byDataId(game, com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.ARGENTINA);
-        Set<Long> now = new HashSet<>();
-        for (Club c : primera.getLeagueClubs()) {
-            now.add(c.getId());
+        Set<Long> now = new HashSet<>(); // the 1968 Metropolitano's clubs (the league itself has moved on to 1972)
+        for (CupSection z : SplitYear.metropolitanoOf(game, com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.ARGENTINA, 1968).getSections()) {
+            now.addAll(z.getClubIds());
         }
-        assertEquals(22, now.size(), "22 in 1968");
+        assertEquals(22, years.get(1968).clubs(), "22 in 1968");
         assertTrue(!now.contains(rows.get(rows.size() - 1).getClubId()) && !now.contains(rows.get(rows.size() - 2).getClubId()),
                 "the 1967 bottom two are in Primera B");
         assertTrue(now.contains(rows.get(rows.size() - 3).getClubId()), "the third from bottom stays");

@@ -289,13 +289,12 @@ class SplitYearTests {
         CupSection zb = new CupSection(2, bIds, 2, 2);
         zb.setRows(b);
         metro.setSections(List.of(za, zb));
-        for (int year = 1967; year <= 1972; year++) {
+        for (int year = 1967; year <= 1969; year++) {
             List<String> old = OLD_INTERIOR.get(year);
             Qualification.Rule row = rows.get(year);
             assertTrue(row != null, "a row for " + year);
             assertEquals(old, row.edges(Qualification.INVITATION).get(0).clubs(), year + " interior clubs");
-            // ARG67-NAC-DATA: 1969 13, 1970 12 + the Petit's two, 1971 17, 1972 18 (placeholder stand-ins until ARG67-14)
-            int metroPlaces = Map.of(1969, 13, 1970, 14, 1971, 17, 1972, 18).getOrDefault(year, 12);
+            int metroPlaces = year == 1969 ? 13 : 12;
             // every interior club in the world, then one missing (its place to the Metropolitano's next best)
             for (int missing = -1; missing < old.size(); missing += old.size()) {
                 Map<String, Long> world = new HashMap<>();
@@ -313,6 +312,37 @@ class SplitYearTests {
         }
         assertEquals(18, SplitYear.nacionalClubs(metro, METRO, rows.get(1969), 1969, 16, d -> 1L + d.length())
                 .size(), "1969: 13 of the Metropolitano and 5 of the interior");
+    }
+
+    /** ARG67-14: 1970-72 read one Metropolitano table: places 1-12 / 17 / 18, 1970 the Petit's two (PT), then the interior */
+    @Test
+    void the1970To1972RowsReadOneTableAndThePetitStage() {
+        Map<Integer, Qualification.Rule> rows = shippedNacionalRows();
+        CompetitionEdition metro = new CompetitionEdition();
+        List<Long> ids = new ArrayList<>();
+        List<LeagueStandingRow> table = new ArrayList<>();
+        for (int i = 0; i < 21; i++) {
+            ids.add(100L + i);
+            table.add(LeagueStandingRow.of(i + 1, 100L + i, 20, 0, 0, 0, 20 - i, 20, 40 - i));
+        }
+        CupSection one = new CupSection(1, ids, 1, 2);
+        one.setRows(table);
+        metro.setSections(List.of(one));
+        Map<String, Long> world = new HashMap<>();
+        for (int year = 1970; year <= 1972; year++) {
+            List<String> old = OLD_INTERIOR.get(year);
+            List<Long> interior = new ArrayList<>();
+            for (int i = 0; i < old.size(); i++) {
+                world.put(old.get(i), 900L + i);
+                interior.add(900L + i);
+            }
+            List<Long> petit = year == 1970 ? List.of(113L, 112L) : List.of();
+            List<Long> want = new ArrayList<>(ids.subList(0, year == 1970 ? 12 : year == 1971 ? 17 : 18));
+            want.addAll(petit);
+            want.addAll(interior);
+            List<Long> got = SplitYear.nacionalClubs(metro, METRO, rows.get(year), year, 16, world::get, petit);
+            assertEquals(want, got.subList(0, want.size()), year + " order: table places, the Petit's two, the interior");
+        }
     }
 
     /** ARG67-NAC-DATA: an odd Nacional (23 clubs in 1971-style, 7 small) is a full single round robin with byes */
