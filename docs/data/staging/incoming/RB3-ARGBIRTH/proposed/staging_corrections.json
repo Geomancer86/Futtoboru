@@ -1,0 +1,495 @@
+[
+  {
+    "kind": "person",
+    "id": "daniel-alberto-carnevali-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1946-12-04",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Daniel_Carnevali",
+      "https://www.wikidata.org/wiki/Q1160295"
+    ],
+    "notes": "RB3-ARGBIRTH: staged \"Daniel Alberto Carnevali\" (chacarita-juniors, club-atletico-atlanta; 41 starts in his busiest season); Wikidata Q1160295 \"Daniel Carnevali\" (wbgetentities: P569 1946-12-04, P54 holds the staged club chacarita-juniors, club-atletico-atlanta, P19 Rosario) es Wikipedia sitelink Daniel Carnevali (article not opened; club tie is the Wikidata P54 statement).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Rosario"
+  },
+  {
+    "kind": "person",
+    "id": "alfredo-domingo-obberti-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1945-08-12",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Alfredo_Obberti",
+      "https://www.wikidata.org/wiki/Q2835627"
+    ],
+    "notes": "RB3-ARGBIRTH: staged \"Alfredo Domingo Obberti\" (newells-old-boys; 40 starts in his busiest season); Wikidata Q2835627 \"Alfredo Obberti\" (wbgetentities: P569 1945-08-12, P54 holds the staged club newells-old-boys, P19 Buenos Aires) es Wikipedia sitelink Alfredo Obberti (article not opened; club tie is the Wikidata P54 statement).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "juan-antonio-gomez-voglino-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1947-07-26",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Juan_G%C3%B3mez_Voglino",
+      "https://www.wikidata.org/wiki/Q3187670"
+    ],
+    "notes": "RB3-ARGBIRTH: staged \"Juan Antonio Gomez Voglino\" (chacarita-juniors, club-atletico-atlanta; 38 starts in his busiest season); Wikidata Q3187670 \"Juan Gómez Voglino\" (wbgetentities: P569 1947-07-26, P54 holds the staged club club-atletico-atlanta, P19 Vicente López) es Wikipedia sitelink Juan Gómez Voglino (article not opened; club tie is the Wikidata P54 statement).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Vicente López"
+  },
+  {
+    "kind": "person",
+    "id": "enrique-salvador-chazarreta-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1947-07-29",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Enrique_Chazarreta",
+      "https://www.wikidata.org/wiki/Q978953"
+    ],
+    "notes": "RB3-ARGBIRTH: staged \"Enrique Salvador Chazarreta\" (argentinos-juniors, san-lorenzo-de-almagro; 36 starts in his busiest season); Wikidata Q978953 \"Enrique Chazarreta\" (wbgetentities: P569 1947-07-29, P54 holds the staged club argentinos-juniors, san-lorenzo-de-almagro, P19 Resistencia) es Wikipedia sitelink Enrique Chazarreta (article not opened; club tie is the Wikidata P54 statement).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Resistencia"
+  },
+  {
+    "kind": "person",
+    "id": "miguel-marin-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1944-03-15",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Miguel_Mar%C3%ADn",
+      "https://www.wikidata.org/wiki/Q1661850"
+    ],
+    "notes": "RB3-ARGBIRTH: staged \"Miguel Marín\" (velez-sarsfield; 35 starts in his busiest season); Wikidata Q1661850 \"Miguel Marín\" (wbgetentities: P569 1944-03-15, P54 holds the staged club velez-sarsfield, P19 Río Tercero) es Wikipedia sitelink Miguel Marín (article not opened; club tie is the Wikidata P54 statement).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Río Tercero"
+  },
+  {
+    "kind": "person",
+    "id": "carlos-griguol-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1934-09-04",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Carlos_Timoteo_Griguol",
+      "https://www.wikidata.org/wiki/Q2009438"
+    ],
+    "notes": "RB3-ARGBIRTH: staged \"Carlos Griguol\" (rosario-central; 34 starts in his busiest season); Wikidata Q2009438 \"Carlos Timoteo Griguol\" (wbgetentities: P569 1934-09-04, P54 holds the staged club rosario-central, P19 Provincia de Córdoba) es Wikipedia sitelink Carlos Timoteo Griguol (article not opened; club tie is the Wikidata P54 statement).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Provincia de Córdoba"
+  },
+  {
+    "kind": "person",
+    "id": "oscar-ruben-valdez-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1946-06-25",
+    "sources": [
+      "https://es.wikipedia.org/wiki/%C3%93scar_Rub%C3%A9n_Valdez",
+      "https://www.wikidata.org/wiki/Q4025485"
+    ],
+    "notes": "RB3-ARGBIRTH: staged \"Oscar Rubén Valdez\" (platense; 33 starts in his busiest season); Wikidata Q4025485 \"Óscar Rubén Valdez\" (wbgetentities: P569 1946-06-25, P54 holds the staged club platense, P19 Buenos Aires) es Wikipedia sitelink Óscar Rubén Valdez (article not opened; club tie is the Wikidata P54 statement).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "roberto-jaime-zywica-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1947-01-21",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Roberto_Zywica",
+      "https://www.wikidata.org/wiki/Q3436998"
+    ],
+    "notes": "RB3-ARGBIRTH: staged \"Roberto Jaime Zywica\" (gimnasia-y-esgrima-la-plata; 33 starts in his busiest season); Wikidata Q3436998 \"Roberto Zywica\" (wbgetentities: P569 1947-01-21, P54 holds the staged club gimnasia-y-esgrima-la-plata, P19 Buenos Aires) es Wikipedia sitelink Roberto Zywica (article not opened; club tie is the Wikidata P54 statement).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "ruben-andres-cano-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1951-02-05",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Rub%C3%A9n_Cano",
+      "https://www.wikidata.org/wiki/Q1648909"
+    ],
+    "notes": "RB3-ARGBIRTH: staged \"Rubén Andrés Cano\" (club-atletico-atlanta; 32 starts in his busiest season); Wikidata Q1648909 \"Rubén Cano\" (wbgetentities: P569 1951-02-05, P54 holds the staged club club-atletico-atlanta, P19 San Rafael) es Wikipedia sitelink Rubén Cano (article not opened; club tie is the Wikidata P54 statement).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "San Rafael"
+  },
+  {
+    "kind": "person",
+    "id": "omar-ruben-larrosa-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1947-11-18",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Omar_Larrosa",
+      "https://www.wikidata.org/wiki/Q709739"
+    ],
+    "notes": "RB3-ARGBIRTH: staged \"Omar Rubén Larrosa\" (argentinos-juniors; 31 starts in his busiest season); Wikidata Q709739 \"Omar Larrosa\" (wbgetentities: P569 1947-11-18, P54 holds the staged club argentinos-juniors, P19 Lanús) es Wikipedia sitelink Omar Larrosa (article not opened; club tie is the Wikidata P54 statement).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Lanús"
+  },
+  {
+    "kind": "person",
+    "id": "carlos-maria-garcia-cambon-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1949-03-27",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Carlos_Mar%C3%ADa_Garc%C3%ADa_Camb%C3%B3n",
+      "https://www.wikidata.org/wiki/Q5042118"
+    ],
+    "notes": "RB3-ARGBIRTH: staged \"Carlos María Garcia Cambon\" (chacarita-juniors; 29 starts in his busiest season); Wikidata Q5042118 \"Carlos María García Cambón\" (wbgetentities: P569 1949-03-27, P54 holds the staged club chacarita-juniors, P19 Buenos Aires) es Wikipedia sitelink Carlos María García Cambón (article not opened; club tie is the Wikidata P54 statement).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "hector-jesus-martinez-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1947-09-30",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10538602"
+    ],
+    "notes": "RB3-ARGBIRTH: staged \"Héctor Jesús Martinez\" (newells-old-boys; 27 starts in his busiest season); Wikidata Q10538602 \"Héctor Jesús Martínez\" (wbgetentities: P569 1947-09-30, P54 holds the staged club newells-old-boys, P19 Buenos Aires) no es Wikipedia sitelink on the entity.",
+    "confidence": "low",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "roberto-juan-martinez-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1946-09-25",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Roberto_Juan_Mart%C3%ADnez",
+      "https://www.wikidata.org/wiki/Q2414634"
+    ],
+    "notes": "RB3-ARGBIRTH: staged \"Roberto Juan Martinez\" (club-atletico-union-santa-fe; 27 starts in his busiest season); Wikidata Q2414634 \"Roberto Juan Martínez Martínez\" (wbgetentities: P569 1946-09-25, P54 holds the staged club club-atletico-union-santa-fe, P19 Mendoza) es Wikipedia sitelink Roberto Juan Martínez (article not opened; club tie is the Wikidata P54 statement).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Mendoza"
+  },
+  {
+    "kind": "person",
+    "id": "ruben-delfor-bedogni-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1944-12-30",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Rub%C3%A9n_Bedogni",
+      "https://www.wikidata.org/wiki/Q20983549"
+    ],
+    "notes": "RB3-ARGBIRTH: staged \"Rubén Délfor Bedogni\" (banfield-athletic-club; 27 starts in his busiest season); Wikidata Q20983549 \"Rubén Bedogni\" (wbgetentities: P569 1944-12-30, P54 holds the staged club banfield-athletic-club, P19 La Plata) es Wikipedia sitelink Rubén Bedogni (article not opened; club tie is the Wikidata P54 statement).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "La Plata"
+  },
+  {
+    "kind": "person",
+    "id": "walter-machado-da-silva-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1940-01-02",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Silva_Batuta",
+      "https://www.wikidata.org/wiki/Q2709912"
+    ],
+    "notes": "RB3-ARGBIRTH: staged \"Walter Machado Da Silva\" (racing-club-avellaneda; 27 starts in his busiest season); Wikidata Q2709912 \"Wálter Machado da Silva\" (wbgetentities: P569 1940-01-02, P54 holds the staged club racing-club-avellaneda, P19 Ribeirão Preto) es Wikipedia sitelink Silva Batuta (article not opened; club tie is the Wikidata P54 statement).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Ribeirão Preto"
+  },
+  {
+    "kind": "person",
+    "id": "daniel-oscar-quevedo-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1947-10-03",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Daniel_Quevedo",
+      "https://www.wikidata.org/wiki/Q5798609"
+    ],
+    "notes": "RB3-ARGBIRTH: staged \"Daniel Oscar Quevedo\" (club-atletico-lanus, gimnasia-y-esgrima-de-jujuy; 25 starts in his busiest season); Wikidata Q5798609 \"Daniel Quevedo\" (wbgetentities: P569 1947-10-03, P54 holds the staged club club-atletico-lanus, P19 Pozo del Tigre) es Wikipedia sitelink Daniel Quevedo (article not opened; club tie is the Wikidata P54 statement).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Pozo del Tigre"
+  },
+  {
+    "kind": "person",
+    "id": "alberto-mario-gonzalez-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1941-08-21",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Alberto_Mario_Gonz%C3%A1lez",
+      "https://www.wikidata.org/wiki/Q980161"
+    ],
+    "notes": "RB3-ARGBIRTH: staged \"Alberto Mario Gonzalez\" (banfield-athletic-club; 24 starts in his busiest season); Wikidata Q980161 \"Alberto Mario González\" (wbgetentities: P569 1941-08-21, P54 holds the staged club banfield-athletic-club, P19 Buenos Aires) es Wikipedia sitelink Alberto Mario González (article not opened; club tie is the Wikidata P54 statement).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "edgardo-roberto-di-meola-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1950-09-23",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Edgardo_Di_Meola",
+      "https://www.wikidata.org/wiki/Q5337599"
+    ],
+    "notes": "RB3-ARGBIRTH: staged \"Edgardo Roberto Di Meola\" (colon-santa-fe; 23 starts in his busiest season); Wikidata Q5337599 \"Edgardo Di Meola\" (wbgetentities: P569 1950-09-23, P54 holds the staged club colon-santa-fe, P19 Santa Fe) es Wikipedia sitelink Edgardo Di Meola (article not opened; club tie is the Wikidata P54 statement).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Santa Fe"
+  },
+  {
+    "kind": "person",
+    "id": "hector-horacio-scotta-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1950-09-27",
+    "sources": [
+      "https://es.wikipedia.org/wiki/H%C3%A9ctor_Scotta",
+      "https://www.wikidata.org/wiki/Q2702352"
+    ],
+    "notes": "RB3-ARGBIRTH: staged \"Héctor Horacio Scotta\" (club-atletico-union-santa-fe; 22 starts in his busiest season); Wikidata Q2702352 \"Héctor Scotta\" (wbgetentities: P569 1950-09-27, P54 holds the staged club club-atletico-union-santa-fe, P19 San Justo) es Wikipedia sitelink Héctor Scotta (article not opened; club tie is the Wikidata P54 statement).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "San Justo"
+  },
+  {
+    "kind": "person",
+    "id": "roque-alberto-avallay-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1945-12-14",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Roque_Avallay",
+      "https://www.wikidata.org/wiki/Q6112052"
+    ],
+    "notes": "RB3-ARGBIRTH: staged \"Roque Alberto Avallay\" (club-atletico-huracan; 21 starts in his busiest season); Wikidata Q6112052 \"Roque Avallay\" (wbgetentities: P569 1945-12-14, P54 holds the staged club club-atletico-huracan, P19 San Rafael) es Wikipedia sitelink Roque Avallay (article not opened; club tie is the Wikidata P54 statement).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "San Rafael"
+  },
+  {
+    "kind": "person",
+    "id": "iselin-ovejero-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1945-10-16",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Isel%C3%ADn_Santos_Ovejero",
+      "https://www.wikidata.org/wiki/Q3814213"
+    ],
+    "notes": "RB3-ARGBIRTH: staged \"Iselín Ovejero\" (velez-sarsfield; 20 starts in his busiest season); Wikidata Q3814213 \"Iselín Santos Ovejero\" (wbgetentities: P569 1945-10-16, P54 holds the staged club velez-sarsfield, P19 Mendoza) es Wikipedia sitelink Iselín Santos Ovejero (article not opened; club tie is the Wikidata P54 statement).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Mendoza"
+  },
+  {
+    "kind": "person",
+    "id": "luis-oruezabal-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1952-05-13",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Luis_Oruez%C3%A1bal",
+      "https://www.wikidata.org/wiki/Q959028"
+    ],
+    "notes": "RB3-ARGBIRTH: staged \"Luis Oruezabal\" (velez-sarsfield; 20 starts in his busiest season); Wikidata Q959028 \"Luis Oruezábal\" (wbgetentities: P569 1952-05-13, P54 holds the staged club velez-sarsfield, P19 Buenos Aires) es Wikipedia sitelink Luis Oruezábal (article not opened; club tie is the Wikidata P54 statement).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "hector-ostua-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1945-09-11",
+    "sources": [
+      "https://es.wikipedia.org/wiki/H%C3%A9ctor_Ost%C3%BAa",
+      "https://www.wikidata.org/wiki/Q9006231"
+    ],
+    "notes": "RB3-ARGBIRTH: staged \"Héctor Ostúa\" (club-atletico-lanus; 19 starts in his busiest season); Wikidata Q9006231 \"Héctor Ostúa\" (wbgetentities: P569 1945-09-11, P54 holds the staged club club-atletico-lanus, P19 Lomas de Zamora) es Wikipedia sitelink Héctor Ostúa (article not opened; club tie is the Wikidata P54 statement).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Lomas de Zamora"
+  },
+  {
+    "kind": "person",
+    "id": "juan-anibal-bordon-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1944-05-06",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Juan_Bord%C3%B3n",
+      "https://www.wikidata.org/wiki/Q39081818"
+    ],
+    "notes": "RB3-ARGBIRTH: staged \"Juan Aníbal Bordon\" (gimnasia-y-esgrima-la-plata; 19 starts in his busiest season); Wikidata Q39081818 \"Juan Bordón\" (wbgetentities: P569 1944-05-06, P54 holds the staged club gimnasia-y-esgrima-la-plata, P19 Paraguay) es Wikipedia sitelink Juan Bordón (article not opened; club tie is the Wikidata P54 statement).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Paraguay"
+  },
+  {
+    "kind": "person",
+    "id": "alberto-mario-jorge-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1950-01-01",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Alberto_Jorge",
+      "https://www.wikidata.org/wiki/Q1403513"
+    ],
+    "notes": "RB3-ARGBIRTH: staged \"Alberto Mario Jorge\" (racing-club-avellaneda; 18 starts in his busiest season); Wikidata Q1403513 \"Alberto Jorge\" (wbgetentities: P569 1950-01-01, P54 holds the staged club racing-club-avellaneda, P19 Buenos Aires) es Wikipedia sitelink Alberto Jorge (article not opened; club tie is the Wikidata P54 statement). Date is 1 Jan: possibly a year-only birth stored at day precision.",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "daniel-buglione-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1947-12-09",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Daniel_Buglione",
+      "https://www.wikidata.org/wiki/Q5798170"
+    ],
+    "notes": "RB3-ARGBIRTH: staged \"Daniel Buglione\" (club-atletico-huracan; 18 starts in his busiest season); Wikidata Q5798170 \"Daniel Buglione\" (wbgetentities: P569 1947-12-09, P54 holds the staged club club-atletico-huracan, P19 Buenos Aires) es Wikipedia sitelink Daniel Buglione (article not opened; club tie is the Wikidata P54 statement).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "jorge-alberto-ainsa-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1945-10-22",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Jorge_Ainsa",
+      "https://www.wikidata.org/wiki/Q20012956"
+    ],
+    "notes": "RB3-ARGBIRTH: staged \"Jorge Alberto Ainsa\" (club-atletico-atlanta; 16 starts in his busiest season); Wikidata Q20012956 \"Jorge Ainsa\" (wbgetentities: P569 1945-10-22, P54 holds the staged club club-atletico-atlanta, P19 Granadero Baigorria) es Wikipedia sitelink Jorge Ainsa (article not opened; club tie is the Wikidata P54 statement).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Granadero Baigorria"
+  },
+  {
+    "kind": "person",
+    "id": "ramon-armando-heredia-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1951-02-26",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Ram%C3%B3n_Heredia",
+      "https://www.wikidata.org/wiki/Q253466"
+    ],
+    "notes": "RB3-ARGBIRTH: staged \"Ramón Armando Heredia\" (san-lorenzo-de-almagro; 16 starts in his busiest season); Wikidata Q253466 \"Ramón Heredia\" (wbgetentities: P569 1951-02-26, P54 holds the staged club san-lorenzo-de-almagro, P19 Córdoba) es Wikipedia sitelink Ramón Heredia (article not opened; club tie is the Wikidata P54 statement).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Córdoba"
+  },
+  {
+    "kind": "person",
+    "id": "rafael-damacio-zuviria-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1951-01-10",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Rafael_Zuvir%C3%ADa",
+      "https://www.wikidata.org/wiki/Q1921258"
+    ],
+    "notes": "RB3-ARGBIRTH: staged \"Rafael Damacio Zuviria\" (club-atletico-union-santa-fe; 14 starts in his busiest season); Wikidata Q1921258 \"Rafael Zuviría\" (wbgetentities: P569 1951-01-10, P54 holds the staged club club-atletico-union-santa-fe, P19 Santa Fe) es Wikipedia sitelink Rafael Zuviría (article not opened; club tie is the Wikidata P54 statement).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Santa Fe"
+  },
+  {
+    "kind": "person",
+    "id": "hugo-marcos-zarich-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1940-03-17",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Hugo_Zarich",
+      "https://www.wikidata.org/wiki/Q959545"
+    ],
+    "notes": "RB3-ARGBIRTH: staged \"Hugo Marcos Zarich\" (racing-club-avellaneda; 12 starts in his busiest season); Wikidata Q959545 \"Hugo Zarich\" (wbgetentities: P569 1940-03-17, P54 holds the staged club racing-club-avellaneda, P19 Villa Eloísa) es Wikipedia sitelink Hugo Zarich (article not opened; club tie is the Wikidata P54 statement).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Villa Eloísa"
+  },
+  {
+    "kind": "person",
+    "id": "roberto-cecilio-raul-cabral-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1952-06-18",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Roberto_Cabral",
+      "https://www.wikidata.org/wiki/Q750773"
+    ],
+    "notes": "RB3-ARGBIRTH: staged \"Roberto Cecilio Raúl Cabral\" (platense; 12 starts in his busiest season); Wikidata Q750773 \"Roberto Cabral\" (wbgetentities: P569 1952-06-18, P54 holds the staged club platense, P19 Córdoba) es Wikipedia sitelink Roberto Cabral (article not opened; club tie is the Wikidata P54 statement).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Córdoba"
+  },
+  {
+    "kind": "person",
+    "id": "angel-bargas-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1946-10-29",
+    "sources": [
+      "https://es.wikipedia.org/wiki/%C3%81ngel_Bargas",
+      "https://www.wikidata.org/wiki/Q2628647"
+    ],
+    "notes": "RB3-ARGBIRTH: staged \"Angel Bargas\" (chacarita-juniors; 11 starts in his busiest season); Wikidata Q2628647 \"Ángel Bargas\" (wbgetentities: P569 1946-10-29, P54 holds the staged club chacarita-juniors, P19 Buenos Aires) es Wikipedia sitelink Ángel Bargas (article not opened; club tie is the Wikidata P54 statement).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "andres-arturo-bertolotti-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1943-09-01",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4760153"
+    ],
+    "notes": "RB3-ARGBIRTH: staged \"Andrés Arturo Bertolotti\" (club-atletico-independiente; 11 starts in his busiest season); Wikidata Q4760153 \"Andrés Bertolotti\" (wbgetentities: P569 1943-09-01, P54 holds the staged club club-atletico-independiente, P19 Rosario del Tala) no es Wikipedia sitelink on the entity.",
+    "confidence": "low",
+    "applied": false,
+    "place": "Rosario del Tala"
+  }
+]
