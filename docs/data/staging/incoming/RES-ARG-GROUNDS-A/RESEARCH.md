@@ -35,3 +35,6 @@ Method: es/en Wikipedia ground and club articles via WebFetch, one request per s
 | Primera B not searched | Morón, Los Andes, All Boys, Arsenal, Temperley, San Telmo, Deportivo Español, Villa Dálmine, Defensores de Belgrano, Sarmiento (Junín), Talleres (RE), Deportivo Italiano, El Porvenir, Dock Sud, Central Córdoba (Rosario), Excursionistas, Argentino de Quilmes, Almirante Brown, Estudiantes (BA), Liniers, Comunicaciones; Primera C | none | not searched (time) |
 
 Not searched for any club: floodlight dates where the page printed none, period capacities from club history sites, press archives, RSSSF.
+
+## Dated match crowds 1965-72 (PM addition; field `crowds_1965_72`, `capacity_anchors` empty)
+Only es Copa Libertadores 1967 and 1969 pages were read (4 requests); no capacity anchor was found. Racing 99,148 (15 Aug 1967, v Nacional, verified x2). Estudiantes 55,000 (21 May 1969 v Nacional, verified x2; conflicts with en's 28,000 ceiling, neither used as capacity); 50,000 (7 May 1969) not re-readable, unused. RSSSF, AFA Crónicas PDFs, other years and the other grounds were not searched (time).

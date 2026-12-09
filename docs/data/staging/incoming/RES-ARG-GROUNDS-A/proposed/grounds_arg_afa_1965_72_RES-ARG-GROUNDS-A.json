@@ -56,7 +56,9 @@
         "57,395": "verified (infobox, no date)",
         "surface": "verified"
       },
-      "second_read": "see verified_fields"
+      "second_read": "see verified_fields",
+      "crowds_1965_72": [],
+      "capacity_anchors": []
     },
     {
       "ground": "river-plate-buenos-aires-ground",
@@ -102,7 +104,9 @@
         "record 100,000": "verified",
         "1958 enclosure": "verified"
       },
-      "second_read": "see verified_fields"
+      "second_read": "see verified_fields",
+      "crowds_1965_72": [],
+      "capacity_anchors": []
     },
     {
       "ground": "racing-club-avellaneda-ground",
@@ -144,7 +148,18 @@
         "lights 1966": "one read en, agrees with RP-H03ARG es",
         "record": "one read en, agrees with RP-H03ARG es"
       },
-      "second_read": "see verified_fields"
+      "second_read": "see verified_fields",
+      "crowds_1965_72": [
+        {
+          "crowd": 99148,
+          "date": "1967-08-15",
+          "match": "Racing Club 0-0 Nacional (Copa Libertadores 1967 final, 1st leg), Estadio El Cilindro",
+          "quote": "Asistencia: 99 148 espectadores",
+          "source": "https://es.wikipedia.org/wiki/Copa_Libertadores_1967",
+          "verified": "verified (2 reads)"
+        }
+      ],
+      "capacity_anchors": []
     },
     {
       "ground": "club-atletico-independiente-ground",
@@ -174,7 +189,9 @@
       "verified_fields": {
         "opened 1928, closed 2006": "one read"
       },
-      "second_read": "see verified_fields"
+      "second_read": "see verified_fields",
+      "crowds_1965_72": [],
+      "capacity_anchors": []
     },
     {
       "ground": "san-lorenzo-de-almagro-ground",
@@ -215,7 +232,9 @@
         "75,000 undated": "one read",
         "closure 1979": "one read"
       },
-      "second_read": "see verified_fields"
+      "second_read": "see verified_fields",
+      "crowds_1965_72": [],
+      "capacity_anchors": []
     },
     {
       "ground": "velez-sarsfield-ground",
@@ -267,7 +286,9 @@
         "1951 stands": "verified",
         "opened 11 Apr 1943": "verified"
       },
-      "second_read": "see verified_fields"
+      "second_read": "see verified_fields",
+      "crowds_1965_72": [],
+      "capacity_anchors": []
     },
     {
       "ground": "club-atletico-huracan-ground",
@@ -300,7 +321,9 @@
       "verified_fields": {
         "rename 23 Sep 1967": "one read"
       },
-      "second_read": "see verified_fields"
+      "second_read": "see verified_fields",
+      "crowds_1965_72": [],
+      "capacity_anchors": []
     },
     {
       "ground": "estudiantes-la-plata-ground",
@@ -341,7 +364,26 @@
         "28,000 standing": "verified",
         "1960 fire": "verified"
       },
-      "second_read": "see verified_fields"
+      "second_read": "see verified_fields",
+      "crowds_1965_72": [
+        {
+          "crowd": 55000,
+          "date": "1969-05-21",
+          "match": "Estudiantes (LP) 2-0 Nacional (Copa Libertadores 1969 final, 2nd leg), Estadio Estudiantes (LP)",
+          "quote": "Asistencia: 55 000 espectadores",
+          "source": "https://es.wikipedia.org/wiki/Copa_Libertadores_1969",
+          "verified": "verified (2 reads); sits above the 28,000 ceiling printed by en Hirschi, conflict kept, neither used as capacity"
+        },
+        {
+          "crowd": 50000,
+          "date": "1969-05-07 (as first read)",
+          "match": "Estudiantes 3-1 Universidad Catolica (semifinal)",
+          "quote": "Asistencia: 50 000 espectadores",
+          "source": "https://es.wikipedia.org/wiki/Copa_Libertadores_1969",
+          "verified": "not re-readable: second read gave the 1 May 1969 Santiago match (58,346) instead; unused"
+        }
+      ],
+      "capacity_anchors": []
     },
     {
       "ground": "gimnasia-y-esgrima-la-plata-ground",
@@ -378,7 +420,9 @@
       "verified_fields": {
         "1959 collapse": "one read"
       },
-      "second_read": "see verified_fields"
+      "second_read": "see verified_fields",
+      "crowds_1965_72": [],
+      "capacity_anchors": []
     },
     {
       "ground": "newells-old-boys-ground",
@@ -414,7 +458,9 @@
       "verified_fields": {
         "1971-73": "one read"
       },
-      "second_read": "see verified_fields"
+      "second_read": "see verified_fields",
+      "crowds_1965_72": [],
+      "capacity_anchors": []
     },
     {
       "ground": "rosario-central-ground",
@@ -452,7 +498,9 @@
       "verified_fields": {
         "lights 1978": "one read"
       },
-      "second_read": "see verified_fields"
+      "second_read": "see verified_fields",
+      "crowds_1965_72": [],
+      "capacity_anchors": []
     },
     {
       "ground": "argentinos-juniors-ground",
@@ -476,7 +524,9 @@
       "note": "Not searched in this batch; gaps remain (RP-H03ARG en page gave 25,110 modern only).",
       "verified": "not re-searched: no new source read this batch",
       "verified_fields": {},
-      "second_read": "see verified_fields"
+      "second_read": "see verified_fields",
+      "crowds_1965_72": [],
+      "capacity_anchors": []
     },
     {
       "ground": "club-atletico-atlanta-ground",
@@ -516,7 +566,9 @@
       "verified_fields": {
         "lights Jan 1963": "one read"
       },
-      "second_read": "see verified_fields"
+      "second_read": "see verified_fields",
+      "crowds_1965_72": [],
+      "capacity_anchors": []
     },
     {
       "ground": "banfield-athletic-club-ground",
@@ -544,7 +596,9 @@
       "verified_fields": {
         "opened": "one read"
       },
-      "second_read": "see verified_fields"
+      "second_read": "see verified_fields",
+      "crowds_1965_72": [],
+      "capacity_anchors": []
     },
     {
       "ground": "chacarita-juniors-ground",
@@ -575,7 +629,9 @@
       "verified_fields": {
         "opened": "one read"
       },
-      "second_read": "see verified_fields"
+      "second_read": "see verified_fields",
+      "crowds_1965_72": [],
+      "capacity_anchors": []
     },
     {
       "ground": "ferro-carril-oeste-ground",
@@ -617,7 +673,9 @@
       "verified_fields": {
         "1971 platea": "one read"
       },
-      "second_read": "see verified_fields"
+      "second_read": "see verified_fields",
+      "crowds_1965_72": [],
+      "capacity_anchors": []
     },
     {
       "ground": "club-atletico-lanus-ground",
@@ -645,7 +703,9 @@
       "verified_fields": {
         "nickname": "one read"
       },
-      "second_read": "see verified_fields"
+      "second_read": "see verified_fields",
+      "crowds_1965_72": [],
+      "capacity_anchors": []
     },
     {
       "ground": "platense-ground",
@@ -676,7 +736,9 @@
       "note": "es read once: rented the Manuela Pedraza y Crámer land in 1917 and stayed 'hasta 1971'; works at the present ground began 1974, inaugurated 22 Jul 1979 v Gimnasia LP; lighting for night games finished 29 Sep 1982. Where Platense played 1971-79 is NOT printed and was not searched elsewhere.",
       "verified": "one read",
       "verified_fields": {},
-      "second_read": "see verified_fields"
+      "second_read": "see verified_fields",
+      "crowds_1965_72": [],
+      "capacity_anchors": []
     },
     {
       "ground": "colon-santa-fe-ground",
@@ -720,7 +782,9 @@
         "20,000": "verified",
         "opened 9 Jul 1946": "verified (infobox)"
       },
-      "second_read": "see verified_fields"
+      "second_read": "see verified_fields",
+      "crowds_1965_72": [],
+      "capacity_anchors": []
     },
     {
       "ground": "union-santa-fe-ground",
@@ -768,7 +832,9 @@
         "opened 28 Apr 1929": "verified",
         "seats installed 1960s-70s": "verified"
       },
-      "second_read": "see verified_fields"
+      "second_read": "see verified_fields",
+      "crowds_1965_72": [],
+      "capacity_anchors": []
     },
     {
       "ground": "quilmes-ground",
@@ -809,7 +875,9 @@
         "1916-1995": "one read",
         "codos 1960s": "one read"
       },
-      "second_read": "see verified_fields"
+      "second_read": "see verified_fields",
+      "crowds_1965_72": [],
+      "capacity_anchors": []
     },
     {
       "ground": "nueva-chicago-ground",
@@ -856,7 +924,9 @@
         "lights Dec 1956": "one read",
         "opening dates": "one read (conflict)"
       },
-      "second_read": "see verified_fields"
+      "second_read": "see verified_fields",
+      "crowds_1965_72": [],
+      "capacity_anchors": []
     },
     {
       "ground": "almagro-ground",
@@ -889,7 +959,9 @@
       "verified_fields": {
         "opening": "one read"
       },
-      "second_read": "see verified_fields"
+      "second_read": "see verified_fields",
+      "crowds_1965_72": [],
+      "capacity_anchors": []
     },
     {
       "ground": "tigre-ground",
@@ -924,7 +996,9 @@
       "verified_fields": {
         "opened": "one read"
       },
-      "second_read": "see verified_fields"
+      "second_read": "see verified_fields",
+      "crowds_1965_72": [],
+      "capacity_anchors": []
     }
   ]
 }
