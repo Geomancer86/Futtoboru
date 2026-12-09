@@ -39,7 +39,7 @@ MONEY = ("currency", "balance", "wageBill", "subscriptions", "foreignGuarantee",
 
 def build(staging: Path = fill_squad.STAGING, write: bool = True, pack65: Path = PACK65) -> dict:
     sdoc = json.loads((staging / "seasons" / SEASON / "season.json").read_text(encoding="utf-8"))
-    clubs = fill_arg65.argentine_clubs(sdoc)
+    clubs = fill_arg65.argentine_clubs(sdoc, regional=True)  # ARG67-11: + the regional leagues' clubs
     strength = {r["club"]: r for r in json.loads((staging / "proposed" / "club_strength_1965.json").read_text(encoding="utf-8"))["clubs"]}
     pool = names.load("argentina")
     people = json.loads((staging / "people.json").read_text(encoding="utf-8"))
