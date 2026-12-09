@@ -307,6 +307,12 @@ public class PersonDetailsScreenTable extends VisTable {
             Cards.paragraph(card, fansWhy, paragraph()).colspan(2);
             card.row();
         }
+        // SUCC-11: the old man on the committee backs him (or weighs on him), with why
+        String backing = save != null ? com.rndmodgames.futtoboru.engine.jobs.SuccessionCare.backingWhy(p, save.getGameDate()) : null;
+        if (backing != null) {
+            Cards.paragraph(card, backing, paragraph()).colspan(2);
+            card.row();
+        }
         // CAREER-02: why it moved, the last three lines (words only)
         for (com.rndmodgames.futtoboru.engine.jobs.FameLog.Entry e : ManagerDetailsData.fameWhy(p, FAME_LINES)) {
             Cards.paragraph(card, ManagerDetailsData.fameWhyLine(e), paragraph()).colspan(2);

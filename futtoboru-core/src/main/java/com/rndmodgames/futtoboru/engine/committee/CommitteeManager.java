@@ -222,6 +222,11 @@ public final class CommitteeManager {
                 m -> com.rndmodgames.futtoboru.engine.fans.Derbies.isDerby(game, m));
         // RET-02g: a man let go against the advice who has done well elsewhere is held against the secretary
         delta -= com.rndmodgames.futtoboru.engine.contracts.RetainedMemory.weekly(game, club, c, today, movers);
+        // SUCC-11: the old man on the committee backs (or, disgraced, weighs on) the player's man for his first seasons
+        Person judged = game.getOwner();
+        if (judged != null && judged.getId() != null && judged.getId().equals(holder)) {
+            delta += com.rndmodgames.futtoboru.engine.jobs.SuccessionCare.backingWeekly(judged, today, movers);
+        }
         c.addMovers(byWeight(movers)); // WHY-01a: what moved them, kept for the Committee screen
         int mood = root.fork("committee-week:" + key(club) + ":" + today.toLocalDate()).nextInt(3) - 1;
         // a quiet week: the committee drifts back towards an even temper
