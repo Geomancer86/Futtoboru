@@ -1608,6 +1608,8 @@ public class MainGameMenuTable extends VisTable {
             openLetter(stop.letter());
         } else if (stop.kind() == AutoAdvanceStop.Kind.MATCH_DAY) {
             matchPreview();
+        } else if (stop.kind() == AutoAdvanceStop.Kind.SHEET_UNPICKED) {
+            mainMenuManager.openTeamSheet(); // POL-26b
         } else if (stop.kind() == AutoAdvanceStop.Kind.DRAW || stop.kind() == AutoAdvanceStop.Kind.SUCCESSION) {
             pressPrimary();
         }
@@ -1632,6 +1634,7 @@ public class MainGameMenuTable extends VisTable {
             int next = ((Futtoboru) game).getGameEngine().getNextGameAction();
             over = shownStop.kind() == AutoAdvanceStop.Kind.DRAW ? next != FuttoboruGameEngine.DRAW_ACTION
                     : shownStop.kind() == AutoAdvanceStop.Kind.SUCCESSION ? next != FuttoboruGameEngine.SUCCESSION_ACTION
+                    : shownStop.kind() == AutoAdvanceStop.Kind.SHEET_UNPICKED ? next != FuttoboruGameEngine.CONTINUE_GAME_ACTION
                     : shownStop.kind() == AutoAdvanceStop.Kind.MATCH_DAY && next == FuttoboruGameEngine.CONTINUE_GAME_ACTION;
         }
         if (over) {

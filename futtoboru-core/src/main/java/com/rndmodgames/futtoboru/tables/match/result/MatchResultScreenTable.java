@@ -1515,11 +1515,12 @@ public class MatchResultScreenTable extends VisTable {
         com.rndmodgames.futtoboru.engine.finances.GateNote.Note note = home
                 ? com.rndmodgames.futtoboru.engine.finances.GateNote.of(save, homeClub, match) : null;
         if (note != null) {
-            WrapLabel words = new WrapLabel(com.rndmodgames.futtoboru.engine.finances.GateNote.words(homeClub, note));
+            WrapLabel words = WrapLabel.wrapped(com.rndmodgames.futtoboru.engine.finances.GateNote.words(homeClub, note));
             words.setName(GATE_NOTE_NAME);
-            facts.add(CompetitionUi.dim(LanguageModLoader.getValue("pmg_note_label"))).left()
+            facts.add(CompetitionUi.dim(LanguageModLoader.getValue("pmg_note_label"))).left().top()
                     .width(UiTheme.size("col.long")).padTop(UiTheme.space("xxs"));
-            facts.add(words).left().padTop(UiTheme.space("xxs")).row();
+            // POL-23b: the assistant's crowd note is a sentence: it wraps in what the picture leaves
+            facts.add(words).left().growX().minWidth(WrapLabel.narrowest()).padTop(UiTheme.space("xxs")).row();
         }
     }
 

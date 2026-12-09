@@ -137,7 +137,7 @@ class TieLinesLayoutTest extends SaveScreenHarness {
             Actor line = find(MatchResultScreenTable.TIE_LINE_NAME);
             assertNotNull(line, where + ": the tie line");
             String t = say(line);
-            assertTrue(t.startsWith("Aggregate: ") && t.contains(" 3-2 ") && t.endsWith(" go through."), where + ": " + t);
+            assertTrue(t.endsWith(" won 3-2 on aggregate"), where + ": " + t);
             assertFits(where);
             noErrors(where);
         }
@@ -159,7 +159,7 @@ class TieLinesLayoutTest extends SaveScreenHarness {
             Actor line = find(MatchResultScreenTable.TIE_LINE_NAME);
             assertNotNull(line, where + ": the tie line");
             String t = say(line);
-            assertTrue(t.startsWith("Level on aggregate (2-2): ") && t.endsWith("won on the toss of a coin."),
+            assertTrue(t.startsWith("Level on aggregate (2-2); ") && t.endsWith("won on the toss of a coin"),
                     where + ": " + t);
             assertFits(where);
             noErrors(where);
@@ -181,7 +181,7 @@ class TieLinesLayoutTest extends SaveScreenHarness {
             String where = "cup page " + w[0] + "x" + w[1];
             Actor line = find(CupDetailScreenTable.TIE_LINE_NAME);
             assertNotNull(line, where + ": the tie line under the second leg");
-            assertTrue(say(line).startsWith("Level on aggregate (2-2): "), where + ": " + say(line));
+            assertTrue(say(line).startsWith("Level on aggregate (2-2); ") && say(line).endsWith("won on the toss of a coin"), where + ": " + say(line));
             assertFits(where);
             screen.menuManager.setActiveMainScreen(GameScreenId.CUP_PLAYOFFS);
             frame();

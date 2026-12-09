@@ -9,6 +9,7 @@ import java.util.Set;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.engine.cup.CupBracketManager;
 import com.rndmodgames.futtoboru.engine.cup.TieState;
+import com.rndmodgames.futtoboru.engine.cup.FullTimeWords;
 import com.rndmodgames.futtoboru.engine.cup.TieText;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.system.SaveGame;
@@ -73,6 +74,6 @@ final class TieRows {
         if (s == null || s.phase() == TieState.Phase.NOT_STARTED) {
             return null;
         }
-        return TieText.line(s, TieText.names(save));
+        return FullTimeWords.tieLine(s, TieText.names(save)); // POL-27c: one wording; TieText only for open ties, single legs, shared honours, upper side stays
     }
 }

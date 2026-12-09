@@ -26,7 +26,9 @@ public final class GameOptions {
 
     /** The kinds of letter the player can let pass during a run. Every kind stops by default. */
     public enum StopRule {
-        FIXTURES, PLAYERS, CONTRACTS, CANDIDATES, INJURIES;
+        FIXTURES, PLAYERS, CONTRACTS, CANDIDATES, INJURIES,
+        /** POL-26b: Continue stops the day before a match whose team sheet is not picked (off: the committee picks) */
+        SHEET;
 
         /** "fixtures": the preferences key suffix and the bundle key suffix ({@code settings_stop_fixtures}) */
         public String id() {
