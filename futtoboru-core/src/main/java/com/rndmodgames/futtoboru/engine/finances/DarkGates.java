@@ -204,7 +204,9 @@ public final class DarkGates {
         if (p == Policy.REFUND) {
             gate.setRefunded(refund(match, home, gate));
         }
-        Supporters.shift(home, when, e.mood(), "darkgate_" + p.name().toLowerCase(java.util.Locale.ROOT));
+        // ENG-FOGSTOP: the supporters remember a fogbound match's gate as such
+        Supporters.shift(home, when, e.mood(), (fog(match) ? "foggate_" : "darkgate_")
+                + p.name().toLowerCase(java.util.Locale.ROOT));
         Log.info(Log.ENGINE_MATCH, "DarkGates", home.getName() + " " + p + (lapsed ? " (committee)" : "")
                 + " the gate of the stopped match " + match.getId() + ": " + Money.format(gate.getTaken())
                 + ", checks " + e.checks() + ", mood " + e.mood());
@@ -323,7 +325,8 @@ public final class DarkGates {
         m.setMessageType(MSG_LETTER);
         m.setPriority(MessagePriority.NORMAL);
         m.setTitle(LanguageModLoader.format("darkgate_title", away != null ? away.getName() : "?"));
-        m.setPlainTextMessage(LanguageModLoader.format("darkgate_body",
+        String bodyKey = fog(match) ? "darkgate_body_fog" : "darkgate_body"; // ENG-FOGSTOP
+        m.setPlainTextMessage(LanguageModLoader.format(bodyKey,
                 GameFormat.mediumDate(day(gate)), GameFormat.integer(gate.getCrowd()),
                 money(home, gate.getTaken()), GameFormat.mediumDate(gate.getReplyBy().toLocalDate())));
         m.setActionData(match.getId());
@@ -333,6 +336,11 @@ public final class DarkGates {
         m.setIsDeleted(false);
         ReplyMarks.mark(m, gate.getReplyBy().toLocalDate());
         return m;
+    }
+
+    /** ENG-FOGSTOP: true when the voided meeting was stopped for fog (its letter and the supporters say so). */
+    static boolean fog(Match match) {
+        return match != null && com.rndmodgames.futtoboru.engine.simulation.FogStops.WHY.equals(match.getDarkVoidWhy());
     }
 
     // ------------------------------------------------------------------------------------------------ words (D46)

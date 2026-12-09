@@ -30,6 +30,14 @@ Game data lives in `futtoboru-core/src/main/resources/gamedata/` (JSON packs, se
    copy goes out only when every checklist item (G1-G9, L1-L9) is ticked; Spanish comes after the release; 1965 careers start at
    the opening Saturday by default; open transfer market; two research lanes on Argentina beside the 4+1 code lanes; full pace
    until the weekly credit is spent, then stop until the reset.
+9. **D85 (producer 2026-12-08): Argentina's regions and the 1967 Nacional come first** after bugs, in research, design and code:
+   the 1965-70 regional leagues (Córdoba, Tucumán, Mendoza...) as data, the 1967 Metropolitano/Nacional exactly as sourced
+   (who qualified and how), and a pickable 1967 Argentina start where interior clubs (Talleres, Belgrano...) play their
+   real route, only where history supports it.
+10. **D86 (producer 2026-12-08):** a second round on 1965-and-later tactics, shapes, orders and positions rides the current
+   lanes below D85. Once it and calibration merge, the **tactics lab** (a seeded headless tactic search) may run long, on
+   Jenkins/Toshiba only, never in lanes; its best tactics go to `<game folder>/tactics/` and `futtoboru-private/tactics/`,
+   and any unbeatable tactic it finds is a balance bug (D31).
 If an item is not in the plan, it waits. A lane that finds a bug in its area fixes it in the same branch (D31).
 
 ## Tests: the whole rule (D40; one statement, BUILD.md "The gate" says the same)

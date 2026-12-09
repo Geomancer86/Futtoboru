@@ -543,7 +543,7 @@ public class AuthorityScreenTable extends VisTable {
         List<Club> clubs = seasonClubs(currentGame, () -> ((Futtoboru) game).getSession().database().getSeasons());
         float gap = UiTheme.space("xxs");
         for (Club club : clubs) {
-            teamsListTable.add(new WrapLabel(club.getFullName())).width(UiTheme.size("col.xwide")).left().padTop(gap);
+            teamsListTable.add(WrapLabel.wrapped(club.getFullName())).width(UiTheme.size("col.xwide")).left().padTop(gap); // POL-23: a long full name wraps
             teamsListTable.add(new WrapLabel(club.getYear() != null ? club.getYear().toString() : "-", com.badlogic.gdx.utils.Align.right))
                 .width(UiTheme.size("col.mid")).right().padTop(gap);
             if (club.getUrlSource() != null) {

@@ -74,6 +74,8 @@ public final class ViewFrame implements FrameContext {
     private int awayGoals;
     private boolean fullTime;
     private boolean abandoned;
+    /** ENG-FOGSTOP: why the referee stops it ("darkness", "fog"), null: a lamp failure, played out or unknown. */
+    private String abandonWhy;
     private double whistleAt = Double.NaN;
     private boolean cupClimax;
     private final double[] tossEra = { 1, 0, 0 };
@@ -430,6 +432,24 @@ public final class ViewFrame implements FrameContext {
 
     public boolean abandoned() {
         return abandoned;
+    }
+
+    /** ENG-FOGSTOP: why the simulation abandons this match (set once by the viewer from the sim; null: unknown). */
+    public void setAbandonWhy(String why) {
+        this.abandonWhy = why;
+    }
+
+    /** ENG-FOGSTOP: the referee stops this match for fog (a {@link #darkStop()} whose why is fog). */
+    public boolean fogStop() {
+        return darkStop() && "fog".equals(abandonWhy);
+    }
+
+    /**
+     * ENG-FOGSTOP: the bundle key of the caption and scoreboard line of a referee's stop: "Stopped for fog" for a fog
+     * stop, else "Stopped for bad light" ({@link DarknessCue#STOP_CAPTION_KEY}).
+     */
+    public String stopCaptionKey() {
+        return fogStop() ? DarknessCue.FOG_STOP_CAPTION_KEY : DarknessCue.STOP_CAPTION_KEY;
     }
 
     /**
