@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| ARGD-02+10 (grounds promotion), ARGD-04 (clasicos data), TAC66-18 (results per instruction), ASM-05 (bloc vote), REV65 (1965 per-screen review → polish cards) | WS (gaffer session, PM since 10 Dec) | `ws/ARGD-02`, `ws/ARGD-04`, `ws/TAC66-18`, `ws/ASM-05`, `ws/REV65` | 2026-12-10 |
+| TAC66-19 (CAL-66 advisory + dominant sweep), REV65-01b (short position names, full labels), ARG67-17 (regional editions 1967-72 promotion), ASM-08 (club board election), REV65-07 (England 1965 wording layer) | WS (gaffer session, PM since 10 Dec) | `ws/TAC66-19`, `ws/REV65-01b`, `ws/ARG67-17`, `ws/ASM-08`, `ws/REV65-07` | 2026-12-10 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | TS-02a/b (B3 next v2; 5.4b): a - August First XI v Reserves trial match, up to 4 trialists, AI too (Opus); b - 1889+ gate (~£19, placeholder) + paper line per trialist | BOOK3PRO | `b3/TS-02a` | 2026-12-07 |
 
