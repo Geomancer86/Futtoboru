@@ -1,0 +1,106 @@
+package com.rndmodgames.futtoboru.engine.internationals;
+
+import java.time.LocalDate;
+import java.time.LocalDateTime;
+import java.util.ArrayList;
+import java.util.Comparator;
+import java.util.List;
+
+import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.Person;
+import com.rndmodgames.futtoboru.data.Player;
+import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
+import com.rndmodgames.futtoboru.engine.random.RandomSource;
+import com.rndmodgames.futtoboru.system.Log;
+import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.system.data.NationalData;
+
+/**
+ * NAT-07 (D88): the day step {@code internationals.play}. On the day of an international fixture (Home Championship,
+ * friendlies, every {@code international_match} row) it plays the match through {@link InternationalMatch} with the
+ * men {@link CallUps} already called up for it, and keeps the result in the {@link NationalRecord}. A day with no
+ * international does nothing; a match whose side has fewer men than a side needs is not played.
+ */
+public final class InternationalPlay {
+
+    private InternationalPlay() {
+    }
+
+    /** The day's step on the loaded data. */
+    public static List<NationalRecord.Entry> daily(SaveGame game, LocalDateTime today, RandomSource root) {
+        return daily(game, today, root, CallUps.current());
+    }
+
+    /** @return the results recorded today */
+    public static List<NationalRecord.Entry> daily(SaveGame game, LocalDateTime today, RandomSource root,
+            List<CallUps.Fixture> fixtures) {
+        List<NationalRecord.Entry> played = new ArrayList<>();
+        if (game == null || today == null || root == null || fixtures == null || fixtures.isEmpty()) {
+            return played;
+        }
+        LocalDate day = today.toLocalDate();
+        List<CallUps.Fixture> todays = new ArrayList<>();
+        for (CallUps.Fixture f : fixtures) {
+            if (f.date().equals(day) && !NationalRecord.has(game, f.id())) {
+                todays.add(f);
+            }
+        }
+        if (todays.isEmpty()) {
+            return played;
+        }
+        List<Club> clubs = ContractManager.uniqueClubs(game);
+        for (CallUps.Fixture f : todays) {
+            NationalSelection.Squad home = squad(clubs, f, f.home());
+            NationalSelection.Squad away = squad(clubs, f, f.away());
+            if (home.men().size() < CallUps.SIDE || away.men().size() < CallUps.SIDE) {
+                Log.info(Log.ENGINE_MATCH, "InternationalPlay", "International " + f.id() + " not played: "
+                        + home.men().size() + " and " + away.men().size() + " men called up");
+                continue;
+            }
+            InternationalMatch.Result r = InternationalMatch.play(game, root, null, f, home, away);
+            NationalRecord.Entry e = new NationalRecord.Entry(f.id(), f.date().toString(), f.competition(), f.venue(),
+                    r.home(), r.away(), r.homeGoals(), r.awayGoals(), names(home, r.homeScorerIds()),
+                    names(away, r.awayScorerIds()), r.homeGoalMinutes(), r.awayGoalMinutes(), r.engine());
+            game.getNationalRecord().add(e);
+            played.add(e);
+        }
+        return played;
+    }
+
+    /** The men the selectors called up for {@code f} for {@code country}, best first (the order of the choice). */
+    static NationalSelection.Squad squad(List<Club> clubs, CallUps.Fixture f, String country) {
+        NationalData.Selection row = CallUps.rule(CallUps.national(), country, f.date());
+        NationalData.SelectionRules rules = row == null ? null : row.rules();
+        List<NationalSelection.Chosen> men = new ArrayList<>();
+        for (Club club : clubs) {
+            if (club == null || club.getPlayers() == null) {
+                continue;
+            }
+            for (Player p : club.getPlayers()) {
+                if (p != null && f.id().equals(p.getCallUpMatch()) && country.equals(NationalSelection.nationality(p))) {
+                    men.add(new NationalSelection.Chosen(p, club));
+                }
+            }
+        }
+        men.sort(Comparator.comparingDouble((NationalSelection.Chosen c) -> -NationalSelection.score(c.player(), rules))
+                .thenComparing(c -> c.player().getId() != null ? c.player().getId() : Long.MAX_VALUE));
+        return new NationalSelection.Squad(men);
+    }
+
+    private static List<String> names(NationalSelection.Squad squad, List<Long> personIds) {
+        List<String> out = new ArrayList<>();
+        for (Long id : personIds) {
+            String name = String.valueOf(id);
+            for (NationalSelection.Chosen c : squad.men()) {
+                Person person = c.player().getPerson();
+                if (person != null && id.equals(person.getId())) {
+                    String last = person.getLastname();
+                    name = last != null && !last.isBlank() ? last : person.getName();
+                    break;
+                }
+            }
+            out.add(name);
+        }
+        return out;
+    }
+}

@@ -335,6 +335,8 @@ public class SaveGame implements Serializable {
     private com.rndmodgames.futtoboru.data.RetainedSettlement retainedSettlement;
     /** FC-01a: the fixture offers clubs wrote, open and recently answered (optional, saveVersion 3). */
     private List<com.rndmodgames.futtoboru.data.FixtureOffer> fixtureOffers = new ArrayList<>();
+    /** NAT-07 (D88): the internationals played, oldest first (optional; absent in older saves). */
+    private List<com.rndmodgames.futtoboru.engine.internationals.NationalRecord.Entry> nationalRecord;
     /** QOL-12: the secretary's pencil notes, by player id as text (optional; absent in older saves). */
     private java.util.Map<String, String> playerNotes = new java.util.TreeMap<>();
     /** CRAM-WORLD: the world options the career began with (WorldOptions keys; optional, saveVersion 3). */
@@ -1055,6 +1057,14 @@ public class SaveGame implements Serializable {
         } else {
             playerNotes.put(String.valueOf(playerId), t);
         }
+    }
+
+    /** @return the internationals played so far, oldest first (never null, live list) */
+    public List<com.rndmodgames.futtoboru.engine.internationals.NationalRecord.Entry> getNationalRecord() {
+        if (nationalRecord == null) {
+            nationalRecord = new ArrayList<>();
+        }
+        return nationalRecord;
     }
 
     /** @return every note, player id (as text) to text; never null, read-only */
