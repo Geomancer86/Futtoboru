@@ -189,6 +189,11 @@ public final class ExecSeat {
      * election, and the id of every authority office he holds elsewhere.
      */
     static List<String> held(SaveGame game, String bodyId, String officeId) {
+        return held(game, bodyId, officeId, null);
+    }
+
+    /** as {@link #held(SaveGame, String, String)}, leaving out {@code ignore} ("body:office") too; ASM-10 adds his presidencies */
+    static List<String> held(SaveGame game, String bodyId, String officeId, String ignore) {
         List<String> out = new ArrayList<>();
         Club club = game.getCurrentClub();
         if (club != null && ComisionElections.votes(game, club)) {
@@ -200,8 +205,15 @@ public final class ExecSeat {
             }
         }
         for (String o : Committee.offices(game)) {
-            if (!o.equals(bodyId + " " + officeId)) {
-                out.add(o.replace(' ', ':')); // "body:office", the form the data lists
+            String token = o.replace(' ', ':'); // "body:office", the form the data lists
+            if (!o.equals(bodyId + " " + officeId) && !token.equals(ignore)) {
+                out.add(token);
+            }
+        }
+        for (String p : PoliticsState.read(game).presidencies().keySet()) { // ASM-10: "body/office"
+            String token = p.replace('/', ':');
+            if (!token.equals(bodyId + ":" + officeId) && !token.equals(ignore) && !out.contains(token)) {
+                out.add(token);
             }
         }
         return out;
@@ -227,8 +239,13 @@ public final class ExecSeat {
      * @return null when he may, else the why line (the post that bars him)
      */
     public static String mayHoldWith(SaveGame game, LivingHistoryData data, Body body, Office office) {
+        return mayHoldWith(game, data, body, office, null);
+    }
+
+    /** ASM-10: as {@link #mayHoldWith(SaveGame, LivingHistoryData, Body, Office)}, not counting {@code ignore} ("body:office") */
+    static String mayHoldWith(SaveGame game, LivingHistoryData data, Body body, Office office, String ignore) {
         String mine = body.id() + ":" + office.id();
-        for (String post : held(game, body.id(), office.id())) {
+        for (String post : held(game, body.id(), office.id(), ignore)) {
             if (listed(office.mayHoldWith(), body.id(), post)) {
                 continue;
             }
@@ -490,12 +507,14 @@ public final class ExecSeat {
             }
             LocalDate ahead = today.plusDays(LETTER_DAYS);
             if (electionDay(office, ahead) && !seated(game, body, office) && !decided(game, body.id(), office.id(), ahead.toString())
+                    && !Presidency.holds(game, body) // ASM-10: the president chairs the executive, he does not stand for it
                     && Delegate.standing(game).points() >= BAR
                     && !game.getBlocs().containsKey(stateKey("invite", body.id(), office.id(), ahead.toString()))) {
                 game.getBlocs().put(stateKey("invite", body.id(), office.id(), ahead.toString()), "sent");
                 sent.add(inviteLetter(game, data, body, office, ahead, today, rng, messages));
             }
-            sent.addAll(seat(body, office).questionLetters(game, today, messages, data));
+            // ASM-10: the executive meets on the questions' days; the president (player or AI) sets the agenda
+            sent.addAll(Presidency.meeting(game, data, body, office, today, rng, messages));
         }
         return sent;
     }

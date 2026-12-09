@@ -1504,6 +1504,9 @@ public class FuttoboruGameEngine {
         // ASM-02: an office whose term ends today is voted by its electorate (AI), the news and the new holder
         step("era.offices", () -> com.rndmodgames.futtoboru.engine.era.OfficeHolders.daily(gameInstance.getCurrentGame(),
                 newDate.toLocalDate(), Futtoboru.randomOf(gameInstance), messageManager));
+        // ASM-10: the presidency: the invitation to stand, the agenda letter, the executive's questions settled (casting vote)
+        step("era.presidency", () -> com.rndmodgames.futtoboru.engine.era.Presidency.daily(gameInstance.getCurrentGame(),
+                newDate.toLocalDate(), Futtoboru.randomOf(gameInstance), messageManager));
 
         // G-02: the day's injury recovery, every club (a man fit again is available for today's matches)
         step("injuries.recover", () -> com.rndmodgames.futtoboru.engine.injuries.InjuryManager.recoverDaily(

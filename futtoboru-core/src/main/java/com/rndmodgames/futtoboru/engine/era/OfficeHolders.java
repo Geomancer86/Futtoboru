@@ -84,8 +84,12 @@ public final class OfficeHolders {
         }
     }
 
-    /** A man standing in an election: an existing Person (the incumbent) or a name only until he wins. */
-    private record Candidate(Holder incumbent, String first, String last, int birthYear) {
+    /** A man standing in an election: an existing Person (the incumbent) or a name only until he wins; ASM-10: or the player. */
+    private record Candidate(Holder incumbent, String first, String last, int birthYear, boolean player) {
+
+        Candidate(Holder incumbent, String first, String last, int birthYear) {
+            this(incumbent, first, last, birthYear, false);
+        }
 
         String name() {
             return incumbent != null ? incumbent.name() : (first + " " + last).trim();
@@ -220,6 +224,10 @@ public final class OfficeHolders {
         if (c.incumbent() != null) {
             return new Holder(c.incumbent().personId(), c.incumbent().name(), start, end, c.incumbent().generated());
         }
+        if (c.player() && game.getOwner() != null) { // ASM-10: the player takes the chair as himself
+            game.assignId(game.getOwner());
+            return new Holder(game.getOwner().getId(), c.name(), start, end, true);
+        }
         Person p = makePerson(game, c.first(), c.last(), c.birthYear(), countryOf(data, body, start));
         return new Holder(p.getId(), c.name(), start, end, true);
     }
@@ -255,12 +263,12 @@ public final class OfficeHolders {
         if (electorate == null || electorate.voters().isEmpty()) {
             return new Holder(h.personId(), h.name(), day, end, h.generated());
         }
-        List<Candidate> candidates = candidates(data, body, office, h, day, rng);
+        List<Candidate> candidates = race(game, data, body, office, h, day, rng);
         RandomSource votes = rng.fork("pol:" + body.id() + ":" + office.id() + ":" + day);
         String country = AuthorityOverview.countryOf(data, body, day, c -> DatabaseLoader.getInstance().getCountryByDataId(c));
-        List<BlocVote.Option> options = options(candidates, rng, day);
+        List<BlocVote.Option> options = options(game, body, office, candidates, rng, day);
         // ASM-05: the electorate votes through the meetings' weighted electorate vote (blocs: needs + trust + favours)
-        if (candidates.get(0).incumbent() != null) { // ASM-06: the sitting chair lobbies the groups by the player's table (D31)
+        if (candidates.get(0).incumbent() != null && !candidates.get(0).player()) { // ASM-06: the sitting chair lobbies the groups by the player's table (D31)
             List<String> groups = new ArrayList<>();
             for (BlocVote.Group g : BlocVote.groups(game, body.id(), country, electorate, day)) {
                 groups.add(g.id());
@@ -275,7 +283,38 @@ public final class OfficeHolders {
         }
         Candidate winner = candidates.get(win);
         news.add(newsLine(body, office, day, winner.name(), h.name(), winner.name().equals(h.name()), term.years()));
-        return crown(game, data, body, winner, day, end);
+        Holder next = crown(game, data, body, winner, day, end);
+        int mine = -1;
+        for (int i = 0; i < candidates.size(); i++) {
+            mine = candidates.get(i).player() ? i : mine;
+        }
+        if (mine >= 0) { // ASM-10: the player stood or sat: the chair is his or not, with the why per group
+            news.add(Presidency.afterElection(game, data, body, office, day, winner.player(),
+                    candidates.get(mine).incumbent() != null,
+                    new BlocVote.Result(result.groups(), result.tally(), mine), options));
+        }
+        return next;
+    }
+
+    /** ASM-10: the candidates with the player among them when he sits (the incumbent) or stood for this election */
+    private static List<Candidate> race(SaveGame game, LivingHistoryData data, Body body, Office office, Holder h,
+            LocalDate day, RandomSource rng) {
+        boolean sits = Presidency.holds(game, body.id(), office.id());
+        List<Candidate> candidates;
+        if (sits) {
+            candidates = new ArrayList<>();
+            candidates.add(new Candidate(h, null, null, 0, true));
+            for (int i = 1; i <= CHALLENGERS; i++) {
+                candidates.add(generated(data, body, office, day, i, rng));
+            }
+        } else {
+            candidates = candidates(data, body, office, h, day, rng);
+            if (Presidency.standing(game, body.id(), office.id(), day.toString())
+                    && Presidency.mayStand(game, data, body, office) == null && game.getOwner() != null) {
+                candidates.add(new Candidate(null, game.getOwner().getName(), game.getOwner().getLastname(), 0, true));
+            }
+        }
+        return candidates;
     }
 
     /** the men standing at the end of {@code h}'s term: the incumbent (or a generated man for a sourced one) and two challengers */
@@ -292,8 +331,18 @@ public final class OfficeHolders {
 
     /** each candidate as an option of the vote: his name, his generated stance as the offer, chair or newcomer */
     private static List<BlocVote.Option> options(List<Candidate> candidates, RandomSource rng, LocalDate day) {
+        return options(null, null, null, candidates, rng, day);
+    }
+
+    /** ASM-10: as above; the player's option is his platform ({@link Presidency#option}) */
+    private static List<BlocVote.Option> options(SaveGame game, Body body, Office office, List<Candidate> candidates,
+            RandomSource rng, LocalDate day) {
         List<BlocVote.Option> out = new ArrayList<>();
         for (Candidate c : candidates) {
+            if (c.player()) {
+                out.add(Presidency.option(game, body.id(), office.id(), day, c.name()));
+                continue;
+            }
             out.add(new BlocVote.Option(c.name(), c.name(), BlocVote.offerOf(Needs.stance(rng, c.name(), day)),
                     c.incumbent() != null ? BlocVote.Backer.CHAIR : BlocVote.Backer.NEWCOMER));
         }
@@ -322,7 +371,7 @@ public final class OfficeHolders {
                 || electorate == null || electorate.voters().isEmpty()) {
             return null;
         }
-        List<BlocVote.Option> options = options(candidates(data, body, office, h, day, rng), rng, day);
+        List<BlocVote.Option> options = options(game, body, office, race(game, data, body, office, h, day, rng), rng, day);
         String country = AuthorityOverview.countryOf(data, body, day, c -> DatabaseLoader.getInstance().getCountryByDataId(c));
         return new Forecast(day, options, Meetings.electorateForecast(game, body.id(), country, electorate, today, options));
     }
