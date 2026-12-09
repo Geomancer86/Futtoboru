@@ -38,6 +38,15 @@ public final class SuccessionChoices {
         /** up to a few dim lines under the why line (what his background does) */
         List<String> details(SaveGame save);
 
+        /**
+         * SUCC-02: his successor kind ({@code Inheritance.KINDS}); null for the committee's plain man. A kinded card
+         * takes him with {@code Succession.choose(save, root, man(), kind(), messages)}, and its card may show
+         * {@code Inheritance.preview} (what passes and what is lost).
+         */
+        default String kind() {
+            return null;
+        }
+
         /** the player takes him: @return the new owner, or null when the offer is gone */
         Person take(SaveGame save, RandomSource root, MessageManager messages);
     }

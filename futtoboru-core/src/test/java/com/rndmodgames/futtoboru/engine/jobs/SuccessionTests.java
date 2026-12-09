@@ -138,6 +138,19 @@ class SuccessionTests extends JobGameTestBase {
     }
 
     @Test
+    void aKindedCandidateTakesHisShareThroughInheritance() {
+        ageOwner(66);
+        owner.craft().setAdministration(20);
+        Succession.offer(game, SuccessionOffer.RETIRED, false);
+        Person heir = Succession.candidates(game, root).get(0);
+        int own = heir.craft().getAdministration();
+        Person man = Succession.choose(game, root, heir, com.rndmodgames.futtoboru.engine.career.Inheritance.HEIR, null);
+        assertSame(man, game.getOwner());
+        assertEquals(own + (int) Math.floor(0.5 * (20 - own)), man.craft().getAdministration(), "the heir's half");
+        assertTrue(man.craft().getRelearn().get("administration") > 0, "the rest waits in the relearn pool");
+    }
+
+    @Test
     void anAiSecretaryRetiresByAgeAndHisPostIsFilledByAnotherMan() {
         Club club = null;
         for (Club c : new java.util.LinkedHashSet<>(game.getAllClubs())) {

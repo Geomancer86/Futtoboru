@@ -129,6 +129,8 @@ public class Person implements Serializable {
     private Long successorId;
     /** CAREER-12: the committee's goodwill a successful predecessor left him (confidence points, once); optional */
     private Integer legacyTrust;
+    /** SUCC-02: the fan standing a predecessor's legacy left him at his club (points, may be negative); optional */
+    private Integer legacyFans;
     /** CAREER-12: the retirement letters sent to him (1 may retire, 2 asked to); optional */
     private Integer retirementLetter;
     /** CAREER-12: since when he has had no post (first seen); optional */
@@ -172,6 +174,14 @@ public class Person implements Serializable {
 
     public void setLegacyTrust(Integer legacyTrust) {
         this.legacyTrust = legacyTrust;
+    }
+
+    public int getLegacyFans() {
+        return legacyFans != null ? legacyFans : 0;
+    }
+
+    public void setLegacyFans(Integer legacyFans) {
+        this.legacyFans = legacyFans;
     }
 
     public int getRetirementLetter() {

@@ -43,6 +43,26 @@ public final class SuccessionRules {
         return TABLE.value("young-heir", key, country, year, 0);
     }
 
+    /** SUCC-02 (4.4): a legacy score number: {@code fame-point}, {@code honour}, {@code season}, {@code end.<reason>} */
+    public static double legacyScore(String key, String country, int year) {
+        return TABLE.value("legacy-score", key, country, year, 0);
+    }
+
+    /** SUCC-02 (4.4): the share of the legacy score a kind takes into {@code fame}, {@code committee} or {@code fans} */
+    public static double legacySplit(String kind, String part, String country, int year) {
+        return TABLE.value("legacy-split", kind + "." + part, country, year, 0);
+    }
+
+    /** SUCC-02 (4.4): a flat legacy number of a kind's own (a local committee man's seat: {@code committee}) */
+    public static double legacyFlat(String kind, String part, String country, int year) {
+        return TABLE.value("legacy-flat", kind + "." + part, country, year, 0);
+    }
+
+    /** SUCC-02 (4.3): a language number: {@code heir.min-level}, {@code heir.step}, {@code protege.club-years}, ... */
+    public static double language(String key, String country, int year) {
+        return TABLE.value("language", key, country, year, 0);
+    }
+
     /** @return true when the row that holds is an unsourced placeholder (listed for review, D30) */
     public static boolean isPlaceholder(String group, String key, String country, int year) {
         return TABLE.placeholder(group, key, country, year);
