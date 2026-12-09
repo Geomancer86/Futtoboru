@@ -23,6 +23,9 @@ futtoboru-core/src/main/resources/gamedata/
                              years, inclusive) and `suspendedSources`; the game opens no edition of it in those seasons;
                              C2-18a: `openFrom` (season start year) = the first season the cup engine opens an edition
                              (League Cup, Charity Shield); `pyramidStage: true` = never (the test matches);
+                             ARG67-19: `abandoned` rows (`season` start year, `after` = `final-first-leg`, dated `note`,
+                             `sources`): that edition ends after the final's first leg with no champion
+                             (`CompetitionEdition.abandonedNote`; the cup page says "not completed") (Copa Argentina 1970);
                              SCO-1890: a league founded during the game has `founded` (datetime) and `founders` (club
                              ids): the founders' squads (in the start season's squads.json) are built as of that day,
                              after the start world, and the clubs enter the game on it (scottish-league, 30 Apr 1890)

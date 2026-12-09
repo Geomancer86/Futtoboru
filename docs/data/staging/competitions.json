@@ -1774,5 +1774,72 @@
         "notes": "One round robin of 16: 12 from the Metropolitano, 4 from the Torneo Regional."
       }
     ]
+  },
+  {
+    "id": "copa-argentina",
+    "name": "Copa Argentina",
+    "longName": "Copa Argentina (Asociacion del Futbol Argentino)",
+    "type": "CUP",
+    "country": "argentina",
+    "authority": "argentine-association-football-league",
+    "openFrom": 1969,
+    "suspendedFrom": 1971,
+    "suspendedUntil": 2010,
+    "suspendedSources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina (no edition after 1970 until the 2011-12 one: the 1970 final was never finished and no new edition is printed for 1971 or 1972)",
+      "https://www.goal.com/es-ar/noticias/todos-los-campeones-de-copas-nacionales-de-la-historia-del/1tva5l3pk4kpn1vkc40ebconvc"
+    ],
+    "abandoned": [
+      {
+        "season": 1970,
+        "after": "final-first-leg",
+        "note": "San Lorenzo 2-2 Velez Sarsfield in the first leg; the return leg was never played (no date agreed, postponed several times), so the edition has no champion.",
+        "sources": [
+          "https://es.wikipedia.org/wiki/Copa_Argentina_1970",
+          "https://es.wikipedia.org/wiki/Copa_Argentina"
+        ],
+        "confidence": "unverified"
+      }
+    ],
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina",
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1969",
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+    ],
+    "notes": "ARG67-19 (D85): the AFA's national cup of 1969 and 1970 only. None was played in 1965-68 (openFrom 1969; es Copa_Argentina, es Copa_Argentina_1969 and the goal.com list print none) nor in 1971-72 (suspendedFrom 1971; the 1970 final's return leg, scheduled for March 1971, was never played). 1969: 32 clubs, two-legged knock-out, Primera Division clubs except the three in the Copa Libertadores (qualification.json excludeIfIn), Almagro (Primera B 1968 champion) and twelve invited interior clubs; Boca Juniors beat Atlanta 3-2 on aggregate at El Gasometro (23 and 27 July). 1970: 32 clubs, Primera clubs less the Libertadores three, Ferro Carril Oeste (Primera B) and thirteen invited provincial clubs; the final San Lorenzo v Velez Sarsfield stopped after the first leg (2-2): abandoned, no champion (`abandoned`). The draw is played in the game, never the real bracket (D17). Round dates and the 1970 timetable (the real 1970 edition ran into March 1971) are placeholders (D30).",
+    "ties": [
+      {
+        "from": "1969",
+        "legs": 2,
+        "tie": [
+          "AGGREGATE",
+          "REPLAY:NEUTRAL*"
+        ],
+        "sources": [
+          "https://es.wikipedia.org/wiki/Copa_Argentina_1969",
+          "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+        ],
+        "confidence": "placeholder",
+        "notes": "Every round two legs on aggregate (es Copa_Argentina_1969: 'partido y revancha'); the rule for a level aggregate is not printed: a replay on a neutral ground (placeholder, D30)."
+      }
+    ],
+    "structure": [
+      {
+        "from": "1969",
+        "stages": [
+          {
+            "rounds": "1-F",
+            "draw": "open",
+            "notes": "draw rule not printed: open draw placeholder"
+          }
+        ],
+        "sources": [
+          "https://es.wikipedia.org/wiki/Copa_Argentina_1969",
+          "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+        ],
+        "confidence": "placeholder",
+        "notes": "Who plays is the qualification record (closed); 32 clubs, five rounds (dieciseisavos, octavos, cuartos, semifinales, final)."
+      }
+    ]
   }
 ]

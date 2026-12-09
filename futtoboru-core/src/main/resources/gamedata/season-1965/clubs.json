@@ -28,6 +28,37 @@
     ]
   },
   {
+    "id": "all-boys-santa-rosa",
+    "name": "All Boys (Santa Rosa)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1969",
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+    ],
+    "notes": "ARG67-19: invited interior club of the Copa Argentina 1969 and 1970 (es Wikipedia, printed 'All Boys (Santa Rosa)'; not the Buenos Aires All Boys (all-boys); city Santa Rosa, province La Pampa). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65)."
+  },
+  {
+    "id": "altos-hornos-zapla",
+    "name": "Altos Hornos Zapla",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
+    ],
+    "notes": "ARG67-19: invited interior club of the Copa Argentina 1969 (es Wikipedia, printed 'Altos Hornos Zapla', province Jujuy; province Jujuy). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65)."
+  },
+  {
+    "id": "americo-tesorieri-catamarca",
+    "name": "Americo Tesorieri (Catamarca)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
+    ],
+    "notes": "ARG67-19: invited interior club of the Copa Argentina 1969 (es Wikipedia, printed 'Americo Tesorieri (Catamarca)'; city Catamarca, province Catamarca). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65)."
+  },
+  {
     "id": "argentino-de-quilmes",
     "name": "Argentino de Quilmes",
     "fullName": "Club Atletico Argentino de Quilmes",
@@ -39,6 +70,16 @@
       "https://en.wikipedia.org/wiki/1912_Argentine_Primera_Divisi%C3%B3n"
     ],
     "notes": "Founded 1 Dec 1899 by students of the Colegio Nacional de Buenos Aires, as a reaction to the British dominance of Quilmes Athletic Club, which kept natives out (en Wikipedia). Affiliated to the Argentine Association in 1902; Primera debut 1912 (with the Federacion Argentina de Football, 1912: 5th of eight; 1913: third, 27 points). Relegated 1918. Distinct from Quilmes Athletic (the British club)."
+  },
+  {
+    "id": "argentinos-del-norte-tucuman",
+    "name": "Argentinos del Norte",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+    ],
+    "notes": "ARG67-19: invited interior club of the Copa Argentina 1970 (es Wikipedia, printed 'Argentinos del Norte', province Tucuman; province Tucuman). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65)."
   },
   {
     "id": "argentinos-juniors",
@@ -78,6 +119,16 @@
     "founded": 1957
   },
   {
+    "id": "atenas-santo-tome",
+    "name": "Atenas (Santo Tome)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+    ],
+    "notes": "ARG67-19: invited interior club of the Copa Argentina 1970 (es Wikipedia, printed 'Atenas (Santo Tome)'; not the Uruguayan Atenas of San Carlos; city Santo Tome, province Santa Fe). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65)."
+  },
+  {
     "id": "atlas-buenos-aires-1965",
     "name": "Atlas",
     "fullName": "Atlas",
@@ -88,6 +139,16 @@
       "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1966"
     ],
     "notes": "RP-11: Primera D (Primera Aficionados) 1965; Primera D (Primera Aficionados) 1966 participant, city Buenos Aires (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "atletico-palmira-mendoza",
+    "name": "Atletico Palmira",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+    ],
+    "notes": "ARG67-19: invited interior club of the Copa Argentina 1970 (es Wikipedia, printed 'Atletico Palmira', province Mendoza; province Mendoza). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65)."
   },
   {
     "id": "banfield-athletic-club",
@@ -196,6 +257,16 @@
       "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Central_C%C3%B3rdoba_(Rosario)"
     ],
     "notes": "R-103: founded 20 Oct 1906 in Rosario by railway workers as Ferrocarril Córdoba y Rosario (after The Cordoba and Rosario Railway); blue and red, adopted on 15 Oct 1914; renamed Club Atlético Ferrocarril Central Córdoba in 1914. Stadium at Virasoro y Juan Manuel de Rosas, named after Gabino Sosa since 1969. Sosa and Vicente Aguirre appear in the Argentina XIs of 1921-24 with this club."
+  },
+  {
+    "id": "central-norte-argentino-chaco",
+    "name": "Central Norte Argentino",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+    ],
+    "notes": "ARG67-19: invited interior club of the Copa Argentina 1970 (es Wikipedia, printed 'Central Norte Argentino', province Chaco; not Central Norte of Salta; province Chaco). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65)."
   },
   {
     "id": "centro-espanol-villa-sarmiento-1965",
@@ -359,6 +430,18 @@
     "notes": "R-325: es Wikipedia (Santiago del Estero; not `central-cordoba-rosario`): founded 3 June 1919 at the corner of Av. Belgrano and Sarmiento (where the Biblioteca 9 de Julio had stood) by Alfredo Terrera, Cruciano Figueroa, Miguel Pulvet, José Cruellas, Luis Méndez, Eleodoro Morales Sánchez, Lázaro Peria, Telmo Luna, Enrique Rizo Patrón, José Pereyra and Ricabel Santillán. Black and white; El Ferroviario. Ground Estadio Alfredo Terrera, capacity 20,000 (infobox; about 12,000 in the text), opened 21 October 1946; most home games now at the Estadio Único Madre de Ciudades (30,000 seated, opened 4 March 2021). Torneo Federal A 2018; Copa Argentina 2024 (1-0 v Vélez, its first title); Nacional debut 1967, Primera 1971, promoted to the Superliga 2019; Copa Libertadores and Sudamericana 2025. Rivals Güemes (clásico del oeste), Mitre (Clásico santiagueño). First 100,000 of 198,440 characters read. 12 seasons in the 2011-25 Argentine tables. ER66-06c: an interior club of the Campeonato Nacional 1967 (es Wikipedia)."
   },
   {
+    "id": "club-atletico-central-norte-salta",
+    "name": "Central Norte",
+    "fullName": "Club Atlético Central Norte",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Central_Norte_(Salta)"
+    ],
+    "notes": "R-360: es Wikipedia (title taken from the 2025 league page links): founded 9 March 1921 in Salta; Pedro Pastore, a soft-drink businessman and official of Gimnasia y Tiro, started the team and offered his house as headquarters; black shirt; nicknames Cuervo, Azabache (formerly Ferroviarios). Ground Estadio Doctor Luis Güemes, Avenida Entre Ríos 1498, capacity 6,500, opened 2 August 1955; often plays at the larger Estadio Padre Ernesto Martearena. Liga Salteña titles from 1923-24; Torneo del Interior 1986; Torneo Argentino B 2005-06 and 2009-10; Torneo Regional Federal Amateur 2019. DECISION: the 2025 Primera Nacional page links Club Atlético Central Norte (Salta); the other Central Norte clubs (Tucumán, Resistencia) are not this one. Distinct from central-football-club-montevideo (name-only match).",
+    "founded": 1921
+  },
+  {
     "id": "club-atletico-colegiales-argentina",
     "name": "Colegiales",
     "fullName": "Club Atlético Colegiales",
@@ -508,6 +591,18 @@
     ]
   },
   {
+    "id": "club-atletico-mitre-santiago-del-estero",
+    "name": "Mitre",
+    "fullName": "Club Atlético Mitre",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Mitre_(Santiago_del_Estero)"
+    ],
+    "notes": "R-357: es Wikipedia: Santiago del Estero; founded 2 April 1907 in a house on calle Mitre 167, named for General Bartolomé Mitre; the page names Dr José Francisco Castiglione (Leones de calle Mendoza) and Dr Humberto Palumbo (Tigres de calle Mitre) as leaders of the sides whose friendly created the club; yellow and black; Aurinegro, Tigre de la Roca. Ground Estadio Doctores José y Antonio Castiglione, capacity 21,000, opened 10 June 1919 (infobox). Liga Santiagueña first title 1913 (30, 35 and 65 titles printed in different places); Campeonato Argentino 1928; Federal A 2016-17 (promoted); Primera Nacional from 2017-18. The tables call it Mitre (SdE). First 100,000 of 239,106 characters read.",
+    "founded": 1907
+  },
+  {
     "id": "club-atletico-san-martin-mendoza",
     "name": "San Martin (Mendoza)",
     "country": "argentina",
@@ -633,6 +728,18 @@
     "rivals": [
       "platense"
     ]
+  },
+  {
+    "id": "club-atletico-tucuman",
+    "name": "Atlético Tucumán",
+    "fullName": "Club Atlético Tucumán",
+    "founded": 1902,
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Tucum%C3%A1n"
+    ],
+    "notes": "R-325: es Wikipedia: founded 27 September 1902 at an old house in calle Rivadavia 139, San Miguel de Tucumán, by Agenor Albornoz (first president), Cecil Hill (vice-president), José Fierro (secretary), Tomás Barber, Manuel Pérez (treasurer), Percy Hill, J. A. Beaumont and Claude Hill. Shirt of vertical sky-blue and white stripes (albiceleste); Decano, Gigante del Norte. Ground Estadio Monumental José Fierro (first Grand Stadium), capacity 35,000 (infobox; 35,200 in the lead), opened 21 May 1922. Campeonato de Campeones 1960; Liga Tucumana eight in a row 1957-64; Torneo Argentino A 2007-08; Primera B Nacional 2008-09 and 2015; third in the 1979 Nacional; Copa Libertadores 2017 (qualified 14 Oct 2016); Copa Argentina 2016-17 runner-up (1-2 v River). Rival San Martín (Clásico tucumano). First 100,000 of 333,759 characters read. 15 seasons in the 2011-25 Argentine tables (as Atlético Tucumán)."
   },
   {
     "id": "club-atletico-union-santa-fe",
@@ -794,6 +901,16 @@
         ]
       }
     ]
+  },
+  {
+    "id": "colon-juniors-san-juan",
+    "name": "Colon Juniors",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+    ],
+    "notes": "ARG67-19: invited interior club of the Copa Argentina 1970 (es Wikipedia, printed 'Colon Juniors', province San Juan; not Colon of Santa Fe; province San Juan). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65)."
   },
   {
     "id": "colon-santa-fe",
@@ -1103,6 +1220,28 @@
     ]
   },
   {
+    "id": "godoy-cruz-antonio-tomba",
+    "name": "Godoy Cruz",
+    "fullName": "Club Deportivo Godoy Cruz Antonio Tomba",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Deportivo_Godoy_Cruz_Antonio_Tomba"
+    ],
+    "notes": "R-258: club of Godoy Cruz, Mendoza; founded 1 June 1921 as Club Sportivo Godoy Cruz (idea at the Bar Victoria; first president Romero Garay); the page gives conflicting dates for the name after the merger with the Bodega Antonio Tomba club (1930, 1933, 1941). Blue and white; Tomba, Bodeguero. Ground Estadio Feliciano Gambarte, capacity 21,000, opened 3 October 1959. First reached Primera División in 2006: Primera B Nacional Apertura 2005 (40 points), promotion final v Nueva Chicago 3-1 at home on 20 May 2006, 4-2 on aggregate. Liga Mendocina titles 1944 to 1990. First 100,000 of 342,404 characters read. The page prints 2002-05 Apertura/Clausura positions that belong to the earlier, lower-division seasons as printed.",
+    "founded": 1921,
+    "nameHistory": [
+      {
+        "name": "Club Sportivo Godoy Cruz",
+        "from": 1921,
+        "to": 1930,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Club_Deportivo_Godoy_Cruz_Antonio_Tomba"
+        ]
+      }
+    ]
+  },
+  {
     "id": "guarani-antonio-franco-posadas",
     "name": "Guarani Antonio Franco",
     "country": "argentina",
@@ -1134,6 +1273,28 @@
       "https://es.wikipedia.org/wiki/Torneo_Regional_(Argentina)"
     ],
     "notes": "ARG67-NAC-DATA: interior club of the Campeonato Nacional 1972 (es Wikipedia, printed 'Independiente', city Trelew; RP-ARG65REG2, two pages agree). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65)."
+  },
+  {
+    "id": "instituto-atletico-central-cordoba",
+    "name": "Instituto",
+    "fullName": "Instituto Atlético Central Córdoba",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Instituto_Atl%C3%A9tico_Central_C%C3%B3rdoba"
+    ],
+    "notes": "R-258: club of Córdoba; founded 8 August 1918 at an assembly of employees of the Ferrocarril Central Córdoba as Instituto Ferrocarril Central Córdoba, Instituto Atlético Central Córdoba from the statutes of 31 January 1924 (founders named on the page). Red and white; La Gloria. Ground Estadio Monumental Presidente Perón, Córdoba, capacity 22,000 (infobox) or 26,000 (lead), opened 15 August 1951. National AFA competition from 1973; Primera B Nacional 1998-99 and 2003-04. 2003-04 promoted; 2004-05 19th in the Apertura, 9th in the Clausura, survived the promotion play-off; 2005-06 20th and 19th, relegated. First 100,000 of 325,216 characters read.",
+    "founded": 1918,
+    "nameHistory": [
+      {
+        "name": "Instituto Ferrocarril Central Córdoba",
+        "from": 1918,
+        "to": 1924,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Instituto_Atl%C3%A9tico_Central_C%C3%B3rdoba"
+        ]
+      }
+    ]
   },
   {
     "id": "ituzaingo-1965",
@@ -1181,6 +1342,16 @@
       "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1966"
     ],
     "notes": "RP-11: Primera D (Primera Aficionados) 1965; Primera D (Primera Aficionados) 1966 participant, city Bernal (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "juventud-unida-san-luis",
+    "name": "Juventud Unida (San Luis)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+    ],
+    "notes": "ARG67-19: invited interior club of the Copa Argentina 1970 (es Wikipedia, printed 'Juventud Unida (SL)', province San Luis; not Juventud Unida of San Miguel; province San Luis). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65)."
   },
   {
     "id": "juventud-unida-san-miguel-1965",
@@ -1240,6 +1411,26 @@
       "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1966_(Argentina)"
     ],
     "notes": "RP-11: Primera C 1965; Primera C 1966 participant, city Ciudadela (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "lipton-corrientes",
+    "name": "Lipton",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
+    ],
+    "notes": "ARG67-19: invited interior club of the Copa Argentina 1969 (es Wikipedia, printed 'Lipton', province Corrientes; province Corrientes). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65)."
+  },
+  {
+    "id": "los-andes-san-juan",
+    "name": "Los Andes (San Juan)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
+    ],
+    "notes": "ARG67-19: invited interior club of the Copa Argentina 1969 (es Wikipedia, printed 'Los Andes (San Juan)'; not the Lomas de Zamora Los Andes (club-atletico-los-andes); city San Juan, province San Juan). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65)."
   },
   {
     "id": "lujan-1965",
@@ -1393,6 +1584,16 @@
     ]
   },
   {
+    "id": "quilmes-mar-del-plata",
+    "name": "Quilmes (Mar del Plata)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+    ],
+    "notes": "ARG67-19: invited interior club of the Copa Argentina 1970 (es Wikipedia, printed 'Quilmes (Mar del Plata)'; not Quilmes Cricket Club; city Mar del Plata, province Buenos Aires province). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65)."
+  },
+  {
     "id": "racing-club-avellaneda",
     "name": "Racing Club",
     "fullName": "Racing Club (Foot Ball Racing Club, Barracas al Sud)",
@@ -1454,6 +1655,16 @@
     ]
   },
   {
+    "id": "rosario-puerto-belgrano",
+    "name": "Rosario Puerto Belgrano",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+    ],
+    "notes": "ARG67-19: invited interior club of the Copa Argentina 1970 (es Wikipedia, printed 'Rosario Puerto Belgrano', Buenos Aires province flag; no city printed; province Buenos Aires province). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65)."
+  },
+  {
     "id": "sacachispas-1965",
     "name": "Sacachispas",
     "fullName": "Sacachispas",
@@ -1494,6 +1705,36 @@
       "https://es.wikipedia.org/wiki/Campeonato_Nacional_1972_(Argentina)"
     ],
     "notes": "RP-12: champion of Liga Marplatense 1965 and 1966 (printed 'San Lorenzo'); city Mar del Plata (as printed on the league page). Nothing else read; not matched to any other staged record (Argentine names repeat across cities). ER66-06c: an interior club of the Campeonato Nacional 1967, 1969, 1972 (es Wikipedia)."
+  },
+  {
+    "id": "sarmiento-santiago-del-estero",
+    "name": "Sarmiento (Santiago del Estero)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
+    ],
+    "notes": "ARG67-19: invited interior club of the Copa Argentina 1969 (es Wikipedia, printed 'Sarmiento (Santiago del Estero)'; not Sarmiento of Junin; city Santiago del Estero, province Santiago del Estero). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65)."
+  },
+  {
+    "id": "sporting-punta-alta",
+    "name": "Sporting (PA)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
+    ],
+    "notes": "ARG67-19: invited interior club of the Copa Argentina 1969 (es Wikipedia, printed 'Sporting (PA)' with the Buenos Aires province flag; the page does not spell the city out (Punta Alta is the likely reading, unverified); province Buenos Aires province). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65)."
+  },
+  {
+    "id": "sportivo-belgrano-san-francisco",
+    "name": "Sportivo Belgrano (San Francisco)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
+    ],
+    "notes": "ARG67-19: invited interior club of the Copa Argentina 1969 (es Wikipedia, printed 'Sportivo Belgrano (San Francisco)', province Cordoba; city San Francisco, province Cordoba). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65)."
   },
   {
     "id": "sportivo-dock-sud",
