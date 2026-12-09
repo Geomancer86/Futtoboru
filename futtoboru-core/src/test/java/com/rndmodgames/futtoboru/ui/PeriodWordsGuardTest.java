@@ -55,17 +55,24 @@ public class PeriodWordsGuardTest {
             word("substitut(e|es|ed|ion|ions)"));
 
     /** A key prefix any key of which may keep a banned word, and why. */
-    private static final Map<String, String> EXCEPTION_PREFIXES = Map.of(
-            "newcareer_bg_", "the later-era backgrounds (manager, agent...): not selectable in 1.0 (professions.json)",
-            "match_sub_", "SUB-06: line-ups and report lines written only for a match that named a bench (1965-66 on)",
-            "sub_news_", "SUB-06: the first-substitute news, sent only when a substitute comes on (1965-66 on)",
-            "player_sub_", "SUB-06: a man's substitute appearances, shown only when he has any (1965-66 on)",
-            "mgr12_", "MGR-12: the Argentine entrenador lever and the comision, not in an English 1888-1900 career",
-            "staff_posts_", "MGR-09: names the later posts to say that no club keeps them yet (true in 1888)",
-            "tip_shape_", "TAC65-02: the 1958-70 shapes, offered (and shown) only from 1958 (TacticWords hides them)",
-            "watch_sub_count", "MATCH-UX-5: the Substitute button's count and why, hidden when the side has no bench (before 1965)",
-            "position_place_", "POS-a: the modern places (Striker, Midfielder...), read only for a later position set (Place.modern)",
-            "view_subs_caption", "VIEW-SUBS: the viewer's caption of a substitution, which no match before 1965 has");
+    private static final Map<String, String> EXCEPTION_PREFIXES = Map.ofEntries(
+            Map.entry("nat_post_", "NAT-14a: the national post letters, written only for a manager-mode selection row (committee years have no post)"),
+            Map.entry("nat_desk_", "NAT-14a: the national desk, shown only to a holder of a manager-mode national post"),
+            Map.entry("dashboard_national", "NAT-14a: Home line of a national post holder (manager-mode rows only)"),
+            Map.entry("jobs_national_", "NAT-14b: national vacancies, opened only for manager-mode selection rows"),
+            Map.entry("nat_offer_", "NAT-14b: national post offers, sent only for manager-mode selection rows"),
+            Map.entry("nat_start_why_open", "NAT-24: shown only for a side whose start-date row offers a manager post"),
+            Map.entry("nat_start_exclusive", "NAT-24: shown only when an offered (manager-mode) post and a club are both picked"),
+            Map.entry("newcareer_bg_", "the later-era backgrounds (manager, agent...): not selectable in 1.0 (professions.json)"),
+            Map.entry("match_sub_", "SUB-06: line-ups and report lines written only for a match that named a bench (1965-66 on)"),
+            Map.entry("sub_news_", "SUB-06: the first-substitute news, sent only when a substitute comes on (1965-66 on)"),
+            Map.entry("player_sub_", "SUB-06: a man's substitute appearances, shown only when he has any (1965-66 on)"),
+            Map.entry("mgr12_", "MGR-12: the Argentine entrenador lever and the comision, not in an English 1888-1900 career"),
+            Map.entry("staff_posts_", "MGR-09: names the later posts to say that no club keeps them yet (true in 1888)"),
+            Map.entry("tip_shape_", "TAC65-02: the 1958-70 shapes, offered (and shown) only from 1958 (TacticWords hides them)"),
+            Map.entry("watch_sub_count", "MATCH-UX-5: the Substitute button's count and why, hidden when the side has no bench (before 1965)"),
+            Map.entry("position_place_", "POS-a: the modern places (Striker, Midfielder...), read only for a later position set (Place.modern)"),
+            Map.entry("view_subs_caption", "VIEW-SUBS: the viewer's caption of a substitution, which no match before 1965 has"));
 
     /** A key that may keep a banned word, and why. */
     private static final Map<String, String> EXCEPTIONS = Map.ofEntries(
