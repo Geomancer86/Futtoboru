@@ -293,7 +293,7 @@ public class MatchPreviewScreenTable extends VisTable {
             info.add(l).left();
             info.row();
         }
-        String tie = com.rndmodgames.futtoboru.engine.cup.TieText.lineOf(save, match, null,
+        String tie = com.rndmodgames.futtoboru.engine.cup.FullTimeWords.lineOf(save, match,
                 com.rndmodgames.futtoboru.game.Futtoboru.randomOf(game)); // POL-11: the legs so far and the aggregate
         if (tie != null) {
             VisLabel tieLabel = new WrapLabel(tie);
