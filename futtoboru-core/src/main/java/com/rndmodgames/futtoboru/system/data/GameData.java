@@ -845,6 +845,10 @@ public class GameData {
         spec("advisor_rule", "id", "str!", "type", "str!", "key", "str!", "law", "str", "ethic", "str", "wage", "num",
                 "factor", "num", "lo", "int", "hi", "int", "from", "int!", "to", "int", "confidence",
                 "enum:data_confidence!", "sources", "strs!", "notes", "str");
+        // ASM-21 (D89): a temptation event kind (a dated kind, never a person)
+        spec("temptation", "id", "str!", "kind", "str!", "channel", "str!", "gain", "num!", "exposure", "num!",
+                "delayYears", "num", "country", "ref:country", "from", "int!", "to", "int", "confidence",
+                "enum:data_confidence!", "sources", "strs!", "notes", "str");
         // CAREER-07: a secretary's background (starting differences)
         spec("career_background", "id", "str!", "name", "str!", "fame", "int!", "physical", "int!", "technical", "int!",
                 "mental", "int!", "keeper", "int!", "committee", "int!", "press", "int!", "players", "int!",
@@ -1085,6 +1089,7 @@ public class GameData {
         PACK_FILES.put("people/family.json", new String[] { "succession_rule", null });
         PACK_FILES.put("politics/blocs.json", new String[] { "bloc_rule", null });
         PACK_FILES.put("politics/advisors.json", new String[] { "advisor_rule", null });
+        PACK_FILES.put("politics/temptations.json", new String[] { "temptation", null });
         PACK_FILES.put("career/backgrounds.json", new String[] { "career_background", null });
         PACK_FILES.put("club/stature.json", new String[] { "stature_tuning", null });
         PACK_FILES.put("club/board_traits.json", new String[] { "stature_tuning", null });
@@ -3536,6 +3541,14 @@ public class GameData {
             return;
         case "advisor_rule": // ASM-15
             checkSourced(v, where);
+            return;
+        case "temptation": // ASM-21: an event kind; the spec has no person field, and one found is named in the error
+            checkSourced(v, where);
+            for (String f : new String[] { "person", "name", "holder", "personId", "official", "who" }) {
+                if (v.has(f)) {
+                    report.error(where, "a temptation names no person (`" + f + "`)");
+                }
+            }
             return;
         case "bloc_rule": // ASM-03: its own case (it once shared the tuning group above and flagged their rows)
             checkSourced(v, where);
