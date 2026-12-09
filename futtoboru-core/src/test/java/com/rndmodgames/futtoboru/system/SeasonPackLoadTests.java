@@ -121,7 +121,13 @@ class SeasonPackLoadTests extends BaseTest {
                 // ER66-06: the season-1893 pack's two 1967 Primera tournament records (no edition in 1888-89)
                 .replace("\nargentine-metropolitano:\n", "\n").replace("\nargentine-nacional:\n", "\n")
                 // ARG-RECON: the season-1893 pack's Torneo Regional record (no edition in 1888-89)
-                .replace("\nargentine-torneo-regional:\n", "\n"), withPack,
+                .replace("\nargentine-torneo-regional:\n", "\n")
+                // ARG67-08: the season-1893 pack's nine regional first-division records (from 1965; no edition in 1888-89)
+                .replace("\nasociacion-rosarina-primera:\n", "\n").replace("\nfederacion-tucumana-primera:\n", "\n")
+                .replace("\nliga-cordobesa-primera:\n", "\n").replace("\nliga-del-sur-primera:\n", "\n")
+                .replace("\nliga-marplatense-primera:\n", "\n").replace("\nliga-mendocina-primera:\n", "\n")
+                .replace("\nliga-saltena-primera:\n", "\n").replace("\nliga-sanjuanina-primera:\n", "\n")
+                .replace("\nliga-santafesina-primera:\n", "\n"), withPack,
                 "same clubs, squads, competitions and editions in the new 1888-89 game");
     }
 
