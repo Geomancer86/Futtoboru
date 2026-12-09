@@ -44,7 +44,7 @@ def test_files_are_listed_and_sourced():
         assert f"internationals/{n}.json" in files
         for r in shipped(n):
             assert r["sources"] or r["confidence"] == "placeholder", (n, r["id"])
-    assert len(shipped("home_championship")) == 24
+    assert len(shipped("home_championship")) == 125  # 24 Home Championship + 63 Argentina + 38 Republic of Ireland 1965-72
 
 
 def test_shipped_core_validates(pack):

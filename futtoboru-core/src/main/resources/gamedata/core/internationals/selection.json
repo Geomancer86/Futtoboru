@@ -734,7 +734,7 @@
     "country": "argentina",
     "from": "1964-01-01",
     "until": "1965-01-01",
-    "mode": "technical-commission",
+    "mode": "committee-manager",
     "clubMustRelease": false,
     "leagueStops": true,
     "picksAbroad": true,
@@ -742,9 +742,10 @@
     "sources": [
       "https://en.wikipedia.org/wiki/List_of_Argentina_national_football_team_managers",
       "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_Argentina",
-      "docs/data/staging/RESEARCH_RES_NAT_ARG.md (RES-NAT-ARG, D88)"
+      "docs/data/staging/RESEARCH_RES_NAT_ARG.md (RES-NAT-ARG, D88)",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
     ],
-    "notes": "NAT-D-ARG (D88): coach and years from the es table and en list (two reads agree); dates inside the named years are placeholders. Powers, part/full-time status and any selection committee: NOT FOUND, so the mode stays the placeholder technical-commission (the AFA decided: it rejected Zubeldia's work plan in 1965). Jose Maria Minella 1964-1965 (designated for the Copa de las Naciones in Brazil); whether his River Plate job (from 1963) ran at once is not stated. leagueStops: the placeholder true (no source read states a stop for this span). ",
+    "notes": "NAT-D-ARG (D88): coach and years from the es table and en list (two reads agree); dates inside the named years are placeholders. Powers, part/full-time status and any selection committee: NOT FOUND, so the mode stays the placeholder technical-commission (the AFA decided: it rejected Zubeldia's work plan in 1965). Jose Maria Minella 1964-1965 (designated for the Copa de las Naciones in Brazil); whether his River Plate job (from 1963) ran at once is not stated. leagueStops: the placeholder true (no source read states a stop for this span). NAT-D-ARG-FIX (D88): mode `committee-manager` is a placeholder (D30): no read prints commission versus manager, and the en list shows no commission entries (RES-NAT-ARG6572).",
     "perClub": 3,
     "squads": [
       {
@@ -759,7 +760,7 @@
     "country": "argentina",
     "from": "1965-01-01",
     "until": "1965-11-01",
-    "mode": "technical-commission",
+    "mode": "committee-manager",
     "clubMustRelease": false,
     "leagueStops": false,
     "picksAbroad": true,
@@ -768,9 +769,10 @@
       "https://en.wikipedia.org/wiki/List_of_Argentina_national_football_team_managers",
       "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_Argentina",
       "docs/data/staging/RESEARCH_RES_NAT_ARG.md (RES-NAT-ARG, D88)",
-      "docs/data/staging/RESEARCH_RES_NAT_ARG2.md (RES-NAT-ARG2, AFA Cronicas)"
+      "docs/data/staging/RESEARCH_RES_NAT_ARG2.md (RES-NAT-ARG2, AFA Cronicas)",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
     ],
-    "notes": "NAT-D-ARG (D88): coach and years from the es table and en list (two reads agree); dates inside the named years are placeholders. Powers, part/full-time status and any selection committee: NOT FOUND, so the mode stays the placeholder technical-commission (the AFA decided: it rejected Zubeldia's work plan in 1965). Minella again 1965, who qualified the team for 1966 (Group 3 winners, 2-1 at Bolivia on 29 Aug 1965; the es infobox says 17 Aug: kept). leagueStops false, no stop flag: AFA Cronicas 1965 prints no stop and no round dated August 1965 (printed rounds: 18 Jul, then round 18 on 12 Sep); the gap is listed, no statement says the league stopped. ",
+    "notes": "NAT-D-ARG (D88): coach and years from the es table and en list (two reads agree); dates inside the named years are placeholders. Powers, part/full-time status and any selection committee: NOT FOUND, so the mode stays the placeholder technical-commission (the AFA decided: it rejected Zubeldia's work plan in 1965). Minella again 1965, who qualified the team for 1966 (Group 3 winners, 2-1 at Bolivia on 29 Aug 1965; the es infobox says 17 Aug: kept). leagueStops false, no stop flag: AFA Cronicas 1965 prints no stop and no round dated August 1965 (printed rounds: 18 Jul, then round 18 on 12 Sep); the gap is listed, no statement says the league stopped. NAT-D-ARG-FIX (D88): mode `committee-manager` is a placeholder (D30): no read prints commission versus manager, and the en list shows no commission entries (RES-NAT-ARG6572).",
     "perClub": 3,
     "squads": [
       {
@@ -785,7 +787,7 @@
     "country": "argentina",
     "from": "1965-11-01",
     "until": "1966-03-01",
-    "mode": "technical-commission",
+    "mode": "committee-manager",
     "clubMustRelease": false,
     "leagueStops": false,
     "picksAbroad": true,
@@ -793,9 +795,10 @@
     "sources": [
       "https://en.wikipedia.org/wiki/List_of_Argentina_national_football_team_managers",
       "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_Argentina",
-      "docs/data/staging/RESEARCH_RES_NAT_ARG.md (RES-NAT-ARG, D88)"
+      "docs/data/staging/RESEARCH_RES_NAT_ARG.md (RES-NAT-ARG, D88)",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
     ],
-    "notes": "NAT-D-ARG (D88): coach and years from the es table and en list (two reads agree); dates inside the named years are placeholders. Powers, part/full-time status and any selection committee: NOT FOUND, so the mode stays the placeholder technical-commission (the AFA decided: it rejected Zubeldia's work plan in 1965). Osvaldo Zubeldia, end 1965 (months are placeholders). CONFLICT kept: the AFA named Zubeldia, Antonio Faldutti and Carmelo Faraone at the end of 1965 (28 men trained from 1 Feb 1966, Faldutti left after a month, Zubeldia resigned on an ethical question; Boca lent its staff, Pedernera ran some sessions), while the Zubeldia article names only Zubeldia and Faldutti. His Estudiantes job (from 1965) overlaps; neither article says he held both at once. leagueStops false: no stop printed (see the 1965 Minella row). ",
+    "notes": "NAT-D-ARG (D88): coach and years from the es table and en list (two reads agree); dates inside the named years are placeholders. Powers, part/full-time status and any selection committee: NOT FOUND, so the mode stays the placeholder technical-commission (the AFA decided: it rejected Zubeldia's work plan in 1965). Osvaldo Zubeldia, end 1965 (months are placeholders). CONFLICT kept: the AFA named Zubeldia, Antonio Faldutti and Carmelo Faraone at the end of 1965 (28 men trained from 1 Feb 1966, Faldutti left after a month, Zubeldia resigned on an ethical question; Boca lent its staff, Pedernera ran some sessions), while the Zubeldia article names only Zubeldia and Faldutti. His Estudiantes job (from 1965) overlaps; neither article says he held both at once. leagueStops false: no stop printed (see the 1965 Minella row). NAT-D-ARG-FIX (D88): mode `committee-manager` is a placeholder (D30): no read prints commission versus manager, and the en list shows no commission entries (RES-NAT-ARG6572). Two date versions: 1 Dec 1965 v USSR is the one match credited to him (list: 1 played; count check against the match rows, not printed per match); the row keeps the placeholder months of the span.",
     "perClub": 3,
     "squads": [
       {
@@ -810,7 +813,7 @@
     "country": "argentina",
     "from": "1966-03-01",
     "until": "1967-01-01",
-    "mode": "technical-commission",
+    "mode": "committee-manager",
     "clubMustRelease": false,
     "leagueStops": false,
     "picksAbroad": true,
@@ -819,9 +822,10 @@
       "https://en.wikipedia.org/wiki/List_of_Argentina_national_football_team_managers",
       "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_Argentina",
       "docs/data/staging/RESEARCH_RES_NAT_ARG.md (RES-NAT-ARG, D88)",
-      "docs/data/staging/RESEARCH_RES_NAT_ARG2.md (RES-NAT-ARG2, AFA Cronicas)"
+      "docs/data/staging/RESEARCH_RES_NAT_ARG2.md (RES-NAT-ARG2, AFA Cronicas)",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
     ],
-    "notes": "NAT-D-ARG (D88): coach and years from the es table and en list (two reads agree); dates inside the named years are placeholders. Powers, part/full-time status and any selection committee: NOT FOUND, so the mode stays the placeholder technical-commission (the AFA decided: it rejected Zubeldia's work plan in 1965). Juan Carlos Lorenzo 1966 (the AFA re-hired him; he named 25 men, 14 already under Zubeldia; River Plate 1966 sits beside this post in his infobox, concurrency not stated). The Europe tour was 'desastrosa' (0-3 v Italy; AFA interventor Valentin Suarez travelled). No man abroad in the 22. leagueStops false, SOURCED: AFA Cronicas 1966 pp.30-31 prints Primera rounds played on 17 and 24 Jul 1966 during the World Cup (Argentina played on 13, 16, 19 and 23 Jul), so the league did not stop. Clubs gave little support (diariodecuyo). ",
+    "notes": "NAT-D-ARG (D88): coach and years from the es table and en list (two reads agree); dates inside the named years are placeholders. Powers, part/full-time status and any selection committee: NOT FOUND, so the mode stays the placeholder technical-commission (the AFA decided: it rejected Zubeldia's work plan in 1965). Juan Carlos Lorenzo 1966 (the AFA re-hired him; he named 25 men, 14 already under Zubeldia; River Plate 1966 sits beside this post in his infobox, concurrency not stated). The Europe tour was 'desastrosa' (0-3 v Italy; AFA interventor Valentin Suarez travelled). No man abroad in the 22. leagueStops false, SOURCED: AFA Cronicas 1966 pp.30-31 prints Primera rounds played on 17 and 24 Jul 1966 during the World Cup (Argentina played on 13, 16, 19 and 23 Jul), so the league did not stop. Clubs gave little support (diariodecuyo). NAT-D-ARG-FIX (D88): mode `committee-manager` is a placeholder (D30): no read prints commission versus manager, and the en list shows no commission entries (RES-NAT-ARG6572).",
     "perClub": 3,
     "squads": [
       {
@@ -836,7 +840,7 @@
     "country": "argentina",
     "from": "1967-01-01",
     "until": "1967-05-01",
-    "mode": "technical-commission",
+    "mode": "committee-manager",
     "clubMustRelease": false,
     "leagueStops": true,
     "picksAbroad": true,
@@ -844,9 +848,10 @@
     "sources": [
       "https://en.wikipedia.org/wiki/List_of_Argentina_national_football_team_managers",
       "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_Argentina",
-      "docs/data/staging/RESEARCH_RES_NAT_ARG.md (RES-NAT-ARG, D88)"
+      "docs/data/staging/RESEARCH_RES_NAT_ARG.md (RES-NAT-ARG, D88)",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
     ],
-    "notes": "NAT-D-ARG (D88): coach and years from the es table and en list (two reads agree); dates inside the named years are placeholders. Powers, part/full-time status and any selection committee: NOT FOUND, so the mode stays the placeholder technical-commission (the AFA decided: it rejected Zubeldia's work plan in 1965). Jim Lopes 1967 (Sudamericano, Montevideo, 17 Jan-2 Feb 1967: Argentina second with 8 pts; who coached it is not stated). Month boundaries are placeholders. leagueStops: the placeholder true (no source read states a stop for this span). ",
+    "notes": "NAT-D-ARG (D88): coach and years from the es table and en list (two reads agree); dates inside the named years are placeholders. Powers, part/full-time status and any selection committee: NOT FOUND, so the mode stays the placeholder technical-commission (the AFA decided: it rejected Zubeldia's work plan in 1965). Jim Lopes 1967 (Sudamericano, Montevideo, 17 Jan-2 Feb 1967: Argentina second with 8 pts; who coached it is not stated). Month boundaries are placeholders. leagueStops: the placeholder true (no source read states a stop for this span). NAT-D-ARG-FIX (D88): mode `committee-manager` is a placeholder (D30): no read prints commission versus manager, and the en list shows no commission entries (RES-NAT-ARG6572). The en list names Jim Lopes with a footnote naming Alejandro Galan; the person stays Jim Lopes (five Sudamericano matches fit by count).",
     "perClub": 3,
     "squads": [
       {
@@ -861,7 +866,7 @@
     "country": "argentina",
     "from": "1967-05-01",
     "until": "1967-09-01",
-    "mode": "technical-commission",
+    "mode": "committee-manager",
     "clubMustRelease": false,
     "leagueStops": true,
     "picksAbroad": true,
@@ -869,9 +874,10 @@
     "sources": [
       "https://en.wikipedia.org/wiki/List_of_Argentina_national_football_team_managers",
       "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_Argentina",
-      "docs/data/staging/RESEARCH_RES_NAT_ARG.md (RES-NAT-ARG, D88)"
+      "docs/data/staging/RESEARCH_RES_NAT_ARG.md (RES-NAT-ARG, D88)",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
     ],
-    "notes": "NAT-D-ARG (D88): coach and years from the es table and en list (two reads agree); dates inside the named years are placeholders. Powers, part/full-time status and any selection committee: NOT FOUND, so the mode stays the placeholder technical-commission (the AFA decided: it rejected Zubeldia's work plan in 1965). Carmelo Faraone 1967 (month boundaries are placeholders). leagueStops: the placeholder true (no source read states a stop for this span). ",
+    "notes": "NAT-D-ARG (D88): coach and years from the es table and en list (two reads agree); dates inside the named years are placeholders. Powers, part/full-time status and any selection committee: NOT FOUND, so the mode stays the placeholder technical-commission (the AFA decided: it rejected Zubeldia's work plan in 1965). Carmelo Faraone 1967 (month boundaries are placeholders). leagueStops: the placeholder true (no source read states a stop for this span). NAT-D-ARG-FIX (D88): mode `committee-manager` is a placeholder (D30): no read prints commission versus manager, and the en list shows no commission entries (RES-NAT-ARG6572). Two matches credited, fitting Chile 15 Aug and Mexico 22 Aug 1967 by result; one read.",
     "perClub": 3,
     "squads": [
       {
@@ -886,7 +892,7 @@
     "country": "argentina",
     "from": "1967-09-01",
     "until": "1968-07-01",
-    "mode": "technical-commission",
+    "mode": "committee-manager",
     "clubMustRelease": false,
     "leagueStops": true,
     "picksAbroad": true,
@@ -894,9 +900,10 @@
     "sources": [
       "https://en.wikipedia.org/wiki/List_of_Argentina_national_football_team_managers",
       "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_Argentina",
-      "docs/data/staging/RESEARCH_RES_NAT_ARG.md (RES-NAT-ARG, D88)"
+      "docs/data/staging/RESEARCH_RES_NAT_ARG.md (RES-NAT-ARG, D88)",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
     ],
-    "notes": "NAT-D-ARG (D88): coach and years from the es table and en list (two reads agree); dates inside the named years are placeholders. Powers, part/full-time status and any selection committee: NOT FOUND, so the mode stays the placeholder technical-commission (the AFA decided: it rejected Zubeldia's work plan in 1965). Renato Cesarini 1967-1968. CONFLICT kept: the list says 1967-68, the es career table gives 1968 only (Huracan 1967, Argentina 1968); concurrency not stated. Month boundaries are placeholders. leagueStops: the placeholder true (no source read states a stop for this span). ",
+    "notes": "NAT-D-ARG (D88): coach and years from the es table and en list (two reads agree); dates inside the named years are placeholders. Powers, part/full-time status and any selection committee: NOT FOUND, so the mode stays the placeholder technical-commission (the AFA decided: it rejected Zubeldia's work plan in 1965). Renato Cesarini 1967-1968. CONFLICT kept: the list says 1967-68, the es career table gives 1968 only (Huracan 1967, Argentina 1968); concurrency not stated. Month boundaries are placeholders. leagueStops: the placeholder true (no source read states a stop for this span). NAT-D-ARG-FIX (D88): mode `committee-manager` is a placeholder (D30): no read prints commission versus manager, and the en list shows no commission entries (RES-NAT-ARG6572). Two date versions: the en list gives 1967-68 (kept; five matches fit 12/13 Oct 1967 to Copa Newton 20 Jun 1968), the es table 1968 only (noted).",
     "perClub": 3,
     "squads": [
       {
@@ -911,7 +918,7 @@
     "country": "argentina",
     "from": "1968-07-01",
     "until": "1969-01-01",
-    "mode": "technical-commission",
+    "mode": "committee-manager",
     "clubMustRelease": false,
     "leagueStops": true,
     "picksAbroad": true,
@@ -919,9 +926,10 @@
     "sources": [
       "https://en.wikipedia.org/wiki/List_of_Argentina_national_football_team_managers",
       "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_Argentina",
-      "docs/data/staging/RESEARCH_RES_NAT_ARG.md (RES-NAT-ARG, D88)"
+      "docs/data/staging/RESEARCH_RES_NAT_ARG.md (RES-NAT-ARG, D88)",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
     ],
-    "notes": "NAT-D-ARG (D88): coach and years from the es table and en list (two reads agree); dates inside the named years are placeholders. Powers, part/full-time status and any selection committee: NOT FOUND, so the mode stays the placeholder technical-commission (the AFA decided: it rejected Zubeldia's work plan in 1965). Minella, second spell 1968; Humberto Maschio co-directed with him in 1968 (two Copa Dittborn matches v Chile and a friendly v Yugoslavia, one read; the es table lists Maschio for 1969 with 1968 as an alternate). Copa Newton 1968 (Montevideo) is listed on one page, a 1968 Copa Lipton on another (not reconciled). leagueStops: the placeholder true (no source read states a stop for this span). ",
+    "notes": "NAT-D-ARG (D88): coach and years from the es table and en list (two reads agree); dates inside the named years are placeholders. Powers, part/full-time status and any selection committee: NOT FOUND, so the mode stays the placeholder technical-commission (the AFA decided: it rejected Zubeldia's work plan in 1965). Minella, second spell 1968; Humberto Maschio co-directed with him in 1968 (two Copa Dittborn matches v Chile and a friendly v Yugoslavia, one read; the es table lists Maschio for 1969 with 1968 as an alternate). Copa Newton 1968 (Montevideo) is listed on one page, a 1968 Copa Lipton on another (not reconciled). leagueStops: the placeholder true (no source read states a stop for this span). NAT-D-ARG-FIX (D88): mode `committee-manager` is a placeholder (D30): no read prints commission versus manager, and the en list shows no commission entries (RES-NAT-ARG6572). The en list counts 8 matches only if the two disputed Aug 1968 Brazil games count; those two are left out of the fixtures (RSSSF official list: Brazil; RSSSF unofficial list: Rio de Janeiro Combined / Minas Gerais Select; the en results page leaves them out).",
     "perClub": 3,
     "squads": [
       {
@@ -936,7 +944,7 @@
     "country": "argentina",
     "from": "1969-01-01",
     "until": "1969-07-01",
-    "mode": "technical-commission",
+    "mode": "committee-manager",
     "clubMustRelease": false,
     "leagueStops": false,
     "picksAbroad": true,
@@ -945,9 +953,10 @@
       "https://en.wikipedia.org/wiki/List_of_Argentina_national_football_team_managers",
       "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_Argentina",
       "docs/data/staging/RESEARCH_RES_NAT_ARG.md (RES-NAT-ARG, D88)",
-      "docs/data/staging/RESEARCH_RES_NAT_ARG2.md (RES-NAT-ARG2, AFA Cronicas)"
+      "docs/data/staging/RESEARCH_RES_NAT_ARG2.md (RES-NAT-ARG2, AFA Cronicas)",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
     ],
-    "notes": "NAT-D-ARG (D88): coach and years from the es table and en list (two reads agree); dates inside the named years are placeholders. Powers, part/full-time status and any selection committee: NOT FOUND, so the mode stays the placeholder technical-commission (the AFA decided: it rejected Zubeldia's work plan in 1965). Humberto Maschio 1969 (alternate 1968 in the es table; month boundaries are placeholders). leagueStops false, no stop flag: AFA Cronicas 1969 prints Metropolitano rounds 21 = 22 Jun and 22 = 29 Jun, then the Reclasificatorio from 10 Aug and the Nacional from 7 Sep, with no round dated July or August; the gap is listed (the 1970 qualifiers ran 6 Jul-31 Aug 1969) but no statement says the league stopped. ",
+    "notes": "NAT-D-ARG (D88): coach and years from the es table and en list (two reads agree); dates inside the named years are placeholders. Powers, part/full-time status and any selection committee: NOT FOUND, so the mode stays the placeholder technical-commission (the AFA decided: it rejected Zubeldia's work plan in 1965). Humberto Maschio 1969 (alternate 1968 in the es table; month boundaries are placeholders). leagueStops false, no stop flag: AFA Cronicas 1969 prints Metropolitano rounds 21 = 22 Jun and 22 = 29 Jun, then the Reclasificatorio from 10 Aug and the Nacional from 7 Sep, with no round dated July or August; the gap is listed (the 1970 qualifiers ran 6 Jul-31 Aug 1969) but no statement says the league stopped. NAT-D-ARG-FIX (D88): mode `committee-manager` is a placeholder (D30): no read prints commission versus manager, and the en list shows no commission entries (RES-NAT-ARG6572).",
     "perClub": 3,
     "squads": [
       {
@@ -962,7 +971,7 @@
     "country": "argentina",
     "from": "1969-07-01",
     "until": "1970-01-01",
-    "mode": "technical-commission",
+    "mode": "committee-manager",
     "clubMustRelease": false,
     "leagueStops": false,
     "picksAbroad": true,
@@ -970,9 +979,10 @@
     "sources": [
       "https://en.wikipedia.org/wiki/List_of_Argentina_national_football_team_managers",
       "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_Argentina",
-      "docs/data/staging/RESEARCH_RES_NAT_ARG.md (RES-NAT-ARG, D88)"
+      "docs/data/staging/RESEARCH_RES_NAT_ARG.md (RES-NAT-ARG, D88)",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
     ],
-    "notes": "NAT-D-ARG (D88): coach and years from the es table and en list (two reads agree); dates inside the named years are placeholders. Powers, part/full-time status and any selection committee: NOT FOUND, so the mode stays the placeholder technical-commission (the AFA decided: it rejected Zubeldia's work plan in 1965). Adolfo Pedernera 1969. leagueStops false, no stop flag: see the Maschio row (gap in printed round dates, no statement). Argentina failed to qualify for 1970 (Group 1 with Peru and Bolivia, last on 3 pts). ",
+    "notes": "NAT-D-ARG (D88): coach and years from the es table and en list (two reads agree); dates inside the named years are placeholders. Powers, part/full-time status and any selection committee: NOT FOUND, so the mode stays the placeholder technical-commission (the AFA decided: it rejected Zubeldia's work plan in 1965). Adolfo Pedernera 1969. leagueStops false, no stop flag: see the Maschio row (gap in printed round dates, no statement). Argentina failed to qualify for 1970 (Group 1 with Peru and Bolivia, last on 3 pts). NAT-D-ARG-FIX (D88): mode `committee-manager` is a placeholder (D30): no read prints commission versus manager, and the en list shows no commission entries (RES-NAT-ARG6572). Fits the four 1970 World Cup qualifiers.",
     "perClub": 3,
     "squads": [
       {
@@ -987,7 +997,7 @@
     "country": "argentina",
     "from": "1970-01-01",
     "until": "1972-08-01",
-    "mode": "technical-commission",
+    "mode": "committee-manager",
     "clubMustRelease": false,
     "leagueStops": true,
     "picksAbroad": true,
@@ -996,9 +1006,10 @@
       "https://en.wikipedia.org/wiki/List_of_Argentina_national_football_team_managers",
       "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_Argentina",
       "docs/data/staging/RESEARCH_RES_NAT_ARG.md (RES-NAT-ARG, D88)",
-      "docs/data/staging/RESEARCH_RES_NAT_ARG2.md (RES-NAT-ARG2, AFA Cronicas)"
+      "docs/data/staging/RESEARCH_RES_NAT_ARG2.md (RES-NAT-ARG2, AFA Cronicas)",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
     ],
-    "notes": "NAT-D-ARG (D88): coach and years from the es table and en list (two reads agree); dates inside the named years are placeholders. Powers, part/full-time status and any selection committee: NOT FOUND, so the mode stays the placeholder technical-commission (the AFA decided: it rejected Zubeldia's work plan in 1965). Juan Jose Pizzuti 1970-1972, no overlapping club post (Racing to late 1969, Colon from 1973), worked with Ruben Bravo on technical reports; Copa Independencia de Brasil 1972 third (one read; appointer not named). 1970 note, AFA Cronicas 1970 p.3: 'La realizacion del campeonato Mundial de Mexico 1970 condiciono la forma de disputa de los campeonatos organizados por AFA' (Metropolitano one round all-v-all, Nacional in two zones): the league format was shaped by Mexico 1970; no release, camp or suspended round is printed. leagueStops: the placeholder true (no source read states a stop for this span). ",
+    "notes": "NAT-D-ARG (D88): coach and years from the es table and en list (two reads agree); dates inside the named years are placeholders. Powers, part/full-time status and any selection committee: NOT FOUND, so the mode stays the placeholder technical-commission (the AFA decided: it rejected Zubeldia's work plan in 1965). Juan Jose Pizzuti 1970-1972, no overlapping club post (Racing to late 1969, Colon from 1973), worked with Ruben Bravo on technical reports; Copa Independencia de Brasil 1972 third (one read; appointer not named). 1970 note, AFA Cronicas 1970 p.3: 'La realizacion del campeonato Mundial de Mexico 1970 condiciono la forma de disputa de los campeonatos organizados por AFA' (Metropolitano one round all-v-all, Nacional in two zones): the league format was shaped by Mexico 1970; no release, camp or suspended round is printed. leagueStops: the placeholder true (no source read states a stop for this span). NAT-D-ARG-FIX (D88): mode `committee-manager` is a placeholder (D30): no read prints commission versus manager, and the en list shows no commission entries (RES-NAT-ARG6572).",
     "perClub": 3,
     "squads": [
       {
@@ -1013,7 +1024,7 @@
     "country": "argentina",
     "from": "1972-08-01",
     "until": "1974-01-01",
-    "mode": "technical-commission",
+    "mode": "committee-manager",
     "clubMustRelease": false,
     "leagueStops": true,
     "picksAbroad": true,
@@ -1021,9 +1032,10 @@
     "sources": [
       "https://en.wikipedia.org/wiki/List_of_Argentina_national_football_team_managers",
       "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_Argentina",
-      "docs/data/staging/RESEARCH_RES_NAT_ARG.md (RES-NAT-ARG, D88)"
+      "docs/data/staging/RESEARCH_RES_NAT_ARG.md (RES-NAT-ARG, D88)",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
     ],
-    "notes": "NAT-D-ARG (D88): coach and years from the es table and en list (two reads agree); dates inside the named years are placeholders. Powers, part/full-time status and any selection committee: NOT FOUND, so the mode stays the placeholder technical-commission (the AFA decided: it rejected Zubeldia's work plan in 1965). Omar Sivori 1972-1973 (the start month is a placeholder, after the Copa Independencia in Jun-Jul 1972). leagueStops: the placeholder true (no source read states a stop for this span). ",
+    "notes": "NAT-D-ARG (D88): coach and years from the es table and en list (two reads agree); dates inside the named years are placeholders. Powers, part/full-time status and any selection committee: NOT FOUND, so the mode stays the placeholder technical-commission (the AFA decided: it rejected Zubeldia's work plan in 1965). Omar Sivori 1972-1973 (the start month is a placeholder, after the Copa Independencia in Jun-Jul 1972). leagueStops: the placeholder true (no source read states a stop for this span). NAT-D-ARG-FIX (D88): mode `committee-manager` is a placeholder (D30): no read prints commission versus manager, and the en list shows no commission entries (RES-NAT-ARG6572).",
     "perClub": 3,
     "squads": [
       {
@@ -1069,6 +1081,131 @@
       "docs/design/NATIONAL_SIDES.md"
     ],
     "notes": "NAT-01 (D30): placeholder from NATIONAL_SIDES 2 (B-NAT-1 will source it). Association commission or coach (verify). NAT-03: perClub 3, home-championship side 11, England amateurBonus 0.05, Scotland sfaBan: the old Java constants of CallUps, values unchanged (placeholder, D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ]
+  },
+  {
+    "id": "selection-republic-of-ireland-1924",
+    "country": "republic-of-ireland",
+    "from": "1924-01-01",
+    "until": "1969-01-01",
+    "mode": "committee",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team",
+      "https://en.wikipedia.org/wiki/Mick_Meagan",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)",
+      "docs/data/staging/RESEARCH_RES_NAT_WALIRL.md (RES-NAT-WALIRL, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): 'Between 1924 and 1969, a committee of selectors chose the team, on occasions a coach or team manager was appointed' (two pages: the team page and Mick Meagan's). 1 Jan 1924 is the printed first year (the first match year); the end 1969 is the printed year, day a placeholder. clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found in the sources read, still the placeholder values (D30). ",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ]
+  },
+  {
+    "id": "selection-republic-of-ireland-1969-meagan",
+    "country": "republic-of-ireland",
+    "from": "1969-01-01",
+    "until": "1971-10-10",
+    "mode": "manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team",
+      "https://en.wikipedia.org/wiki/Mick_Meagan",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)",
+      "docs/data/staging/RESEARCH_RES_NAT_WALIRL.md (RES-NAT-WALIRL, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): Mick Meagan, 'the first permanent manager' appointed by the FAI in 1969 and 'the first manager to actually select the team' (two pages: verified); 'total control over selecting players' rests on his own article alone. The day is not printed (1 Jan placeholder); the row runs to Tuohy's first game, 10 Oct 1971. Meagan's part/full-time status is not printed. clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found in the sources read, still the placeholder values (D30). ",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Mick Meagan"
+  },
+  {
+    "id": "selection-republic-of-ireland-1971-tuohy",
+    "country": "republic-of-ireland",
+    "from": "1971-10-10",
+    "until": "1973-10-01",
+    "mode": "manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Liam_Tuohy_(footballer)",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)",
+      "docs/data/staging/RESEARCH_RES_NAT_WALIRL.md (RES-NAT-WALIRL, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): Liam Tuohy, appointed in 1971; first game 10 Oct 1971 (away to Austria), last 19 May 1973, eleven games (single read). The post paid 500 pounds a year and he worked as an area sales manager for HB Ice Cream while managing Ireland: part-time as printed. The row runs to Giles's start (Oct 1973, day a placeholder). clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found in the sources read, still the placeholder values (D30). ",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Liam Tuohy"
+  },
+  {
+    "id": "selection-republic-of-ireland-1973-giles",
+    "country": "republic-of-ireland",
+    "from": "1973-10-01",
+    "until": "1980-03-01",
+    "mode": "manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Johnny_Giles",
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)",
+      "docs/data/staging/RESEARCH_RES_NAT_WALIRL.md (RES-NAT-WALIRL, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): Johnny Giles, player-manager from October 1973 to March 1980 (two pages: verified); his article prints no selection powers, so the manager mode is kept from the manager before him. Month-level dates; the days are placeholders (1st). clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found in the sources read, still the placeholder values (D30). ",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Johnny Giles"
+  },
+  {
+    "id": "selection-republic-of-ireland-1980-after",
+    "country": "republic-of-ireland",
+    "from": "1980-03-01",
+    "mode": "manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)",
+      "docs/data/staging/RESEARCH_RES_NAT_WALIRL.md (RES-NAT-WALIRL, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): After Giles: not researched, placeholder open row. clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found in the sources read, still the placeholder values (D30). ",
     "perClub": 3,
     "squads": [
       {

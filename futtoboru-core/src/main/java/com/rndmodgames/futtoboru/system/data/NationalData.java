@@ -102,7 +102,13 @@ public final class NationalData {
 
     /** A side: {@code tier} 1 to 4, {@code strength} 0 to 1, the T4 standing squad as person ids. */
     public record Side(String id, String country, int tier, double strength, List<String> colours,
-            List<String> homeGrounds, List<String> standingSquad) {
+            List<String> homeGrounds, List<String> standingSquad, List<CountryName> nameHistory) {
+
+        /** NAT-D-ROI: the name the side bore on a day; null when the record carries no dated names. */
+        public String nameOn(LocalDate day) {
+            return nameHistory == null || nameHistory.isEmpty() || day == null ? null
+                    : CountryName.nameOn(nameHistory, day.toString(), null);
+        }
     }
 
     private final Map<String, Competition> competitions = new LinkedHashMap<>();
@@ -185,7 +191,7 @@ public final class NationalData {
             out.sides.put(r.str("country"), new Side(r.str("id"), r.str("country"),
                     r.integer("tier") == null ? 0 : r.integer("tier"),
                     r.decimal("strength") == null ? 0 : r.decimal("strength").doubleValue(), r.strs("colours"),
-                    r.strs("homeGrounds"), r.strs("standingSquad")));
+                    r.strs("homeGrounds"), r.strs("standingSquad"), data.countryNames(r)));
         }
         return out;
     }

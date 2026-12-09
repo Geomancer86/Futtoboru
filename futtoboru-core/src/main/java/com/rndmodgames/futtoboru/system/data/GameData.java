@@ -915,6 +915,7 @@ public class GameData {
                 "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
         spec("national_side", "id", "str!", "country", "ref:country!", "tier", "int!", "strength", "num!",
                 "colours", "strs", "homeGrounds", "strs", "standingSquad", "strs",
+                "nameHistory", "list:competition_name",
                 "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
         // FIN-OD: Bank Rate in per cent from a day (the overdraft's interest is Bank Rate + a margin)
         // ECO-16 (D73): `country` names a country's own series (absent: the Bank of England's, used where none)

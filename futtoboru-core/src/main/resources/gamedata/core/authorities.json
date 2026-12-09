@@ -646,5 +646,23 @@
       "https://en.wikipedia.org/wiki/Oceania_Football_Confederation"
     ],
     "notes": "W65-03. Founded: only \"1966\" is printed, the first day of that period is stored (talks in Tokyo 1964, approved by the FIFA congress in 1966). Founding place not printed: country = its seat, Auckland. Opens mid-career in a 1965-66 start."
+  },
+  {
+    "id": "fai",
+    "name": "Football Association of Ireland",
+    "shortName": "FAI",
+    "country": "republic-of-ireland",
+    "parent": "uefa",
+    "parentFrom": "1954-06-15T00:00:00",
+    "level": 2,
+    "founded": "1921-09-02T00:00:00",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_Association_of_Ireland",
+      "https://en.wikipedia.org/wiki/UEFA",
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): founded in Dublin on 2 September 1921 by the Leinster FA (the FAI page prints the day; the team page the year only). Admitted to FIFA in 1923 as the Football Association of the Irish Free State (two pages; day not printed); the FAI name again from 1936 (year only, day a placeholder; dated names on the era body `fai`). UEFA affiliation 15 June 1954 = UEFA's inauguration day (infobox; the UEFA page does not name Ireland a founder, so 'founding member' is unconfirmed): the parent link. The FIFA membership is on the country (countries.json). Seat: only the present National Sports Campus, Abbotstown, Dublin is printed (the historic seat is NOT FOUND): none stored. The FAI name for 1921-23 is not printed (the FAIFS name is tied to the 1923 FIFA admission): no 1921 FAIFS start is invented."
   }
 ]

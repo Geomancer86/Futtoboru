@@ -114,12 +114,12 @@ class AiWindowsTests extends BaseTest {
     void argentinaGetsItsNineteenSixtySixEuropeTourWindow() {
         AwayWindows w = shipped();
         NationalData.Window tour = null;
-        for (NationalData.Window x : w.national().windows("argentine-association-football-league", LocalDate.of(1966, 5, 20))) {
+        for (NationalData.Window x : w.national().windows("argentine-association-football-league", LocalDate.of(1966, 6, 20))) {
             tour = x;
         }
         assertEquals("tour", tour.kind());
         assertEquals("win-afa-1966-europe-tour", tour.id());
-        List<CallUps.Fixture> may = AiWindows.upcoming(w, RandomSource.seeded(3L), LocalDate.of(1966, 5, 1), 50, List.of(), 1000.0);
+        List<CallUps.Fixture> may = AiWindows.upcoming(w, RandomSource.seeded(3L), LocalDate.of(1966, 6, 12), 18, List.of(), 1000.0);
         assertTrue(may.stream().anyMatch(f -> f.home().equals("argentina") || f.away().equals("argentina")),
                 "Argentina plays inside its 1966 tour window");
         assertTrue(AiWindows.upcoming(w, RandomSource.seeded(3L), LocalDate.of(1966, 9, 1), 100, List.of(), 1000.0).stream()

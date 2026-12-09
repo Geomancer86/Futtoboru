@@ -1089,6 +1089,8 @@ SPECS = {
     "national_side": {"id": ("str", True), "country": ("ref:country", True), "tier": ("int", True),
                       "strength": ("num", True), "colours": ("strs", False), "homeGrounds": ("strs", False),
                       "standingSquad": ("strs", False), "confidence": ("enum:data_confidence", True),
+                      # NAT-D-ROI: the names the side bore by date (Irish Free State, Eire, Republic of Ireland)
+                      "nameHistory": ("list:competition_name", False),
                       "sources": ("strs", True), "notes": ("str", False)},
     "training_rule": {"id": ("str", True), "value": ("num", True), "confidence": ("enum:data_confidence", True),
                       "sources": ("strs", True), "notes": ("str", False)},

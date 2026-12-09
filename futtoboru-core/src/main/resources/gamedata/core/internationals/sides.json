@@ -478,5 +478,52 @@
       "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_qualification"
     ],
     "notes": "NAT-11c (D31): a 1970 World Cup finalist (qualified from its printed zone group); placeholder strength; no squad yet (generated, marked generated)."
+  },
+  {
+    "id": "side-republic-of-ireland",
+    "country": "republic-of-ireland",
+    "tier": 1,
+    "strength": 0.5,
+    "nameHistory": [
+      {
+        "from": "1924-01-01",
+        "until": "1936-01-01",
+        "name": "Irish Free State",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team"
+        ]
+      },
+      {
+        "from": "1936-01-01",
+        "until": "1953-01-01",
+        "name": "Eire",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team"
+        ]
+      },
+      {
+        "from": "1953-01-01",
+        "name": "Republic of Ireland",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team"
+        ]
+      }
+    ],
+    "colours": [
+      "green",
+      "white"
+    ],
+    "homeGrounds": [
+      "Dalymount Park",
+      "Lansdowne Road"
+    ],
+    "standingSquad": [],
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)",
+      "docs/design/NATIONAL_SIDES.md"
+    ],
+    "notes": "NAT-D-ROI (D88, D30): the FAI's side. Names: Irish Free State 1924-36; from 1936 the FAI called it 'Eire or Ireland' (the earlier staged row prints both: Eire is stored) until 1950; 1950-53 is NOT printed, so the previous name runs to the FIFA decree of 1953 (after which neither team could be called Ireland in competitions both could enter): Republic of Ireland. Day-level dates of the changes are not printed (1 Jan placeholders). Strength 0.5 and tier 1 are placeholders; colours are the usual green and white (not sourced here); grounds are the ones of the 1965-72 fixtures (Dalymount Park 16 of the 38 games, Lansdowne Road twice)."
   }
 ]
