@@ -38,6 +38,7 @@
     "extraChasers",
     "fatigueRate",
     "freeKickSpecialist",
+    "fullBackDuty",
     "keeperThrowWeight",
     "lateralPull",
     "lineBiasM",
@@ -880,9 +881,28 @@
       "id": "fullBacks",
       "group": "defence",
       "labelKey": "tac_set_fullbacks",
-      "default": "stay",
+      "default": "asShape",
       "fromSeason": 1958,
       "steps": [
+        {
+          "id": "asShape",
+          "labelKey": "tac_step_fullbacks_asshape",
+          "doesKey": "tac_does_fullbacks_asshape",
+          "counterKey": "tac_counter_fullbacks_asshape",
+          "source": {
+            "tag": "M",
+            "ref": "Overlapping full-backs came into the English game with the 4-2-4 and 4-3-3 from about 1958 (George Cohen and Ray Wilson for England, 1966; https://en.wikipedia.org/wiki/Full-back_(association_football)); gate 1958 placeholder (verify, RP-40)"
+          },
+          "note": "TAC66-01: the neutral default: the full backs play the duty of the formation (4-2-4 stay, 4-3-3 push, 4-4-2 overlap, catenaccio mark); a sheet that never touched the setting plays as before.",
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        },
         {
           "id": "stay",
           "labelKey": "tac_step_fullbacks_stay",
@@ -892,13 +912,41 @@
             "tag": "M",
             "ref": "Overlapping full-backs came into the English game with the 4-2-4 and 4-3-3 from about 1958 (George Cohen and Ray Wilson for England, 1966; https://en.wikipedia.org/wiki/Full-back_(association_football)); gate 1958 placeholder (verify, RP-40)"
           },
+          "fromSeason": 1958,
+          "gateKey": "tac_why_fullbacks_stay",
+          "note": "TAC66-01: placeholder (D30) until RP-40. The full backs stay home on the wingers whatever the formation (ECS fullBackDuty 1 = Shape.Duty.STAY); instant neutral, the old default.",
           "instant": {
             "attack": 1.0,
             "defence": 1.0,
             "variance": 0.0
           },
           "ecs": {
-            "knobs": {}
+            "knobs": {
+              "fullBackDuty": 1
+            }
+          }
+        },
+        {
+          "id": "push",
+          "labelKey": "tac_step_fullbacks_push",
+          "doesKey": "tac_does_fullbacks_push",
+          "counterKey": "tac_counter_fullbacks_push",
+          "source": {
+            "tag": "M",
+            "ref": "Overlapping full-backs came into the English game with the 4-2-4 and 4-3-3 from about 1958 (George Cohen and Ray Wilson for England, 1966; https://en.wikipedia.org/wiki/Full-back_(association_football)); gate 1958 placeholder (verify, RP-40)"
+          },
+          "fromSeason": 1958,
+          "gateKey": "tac_why_fullbacks_push",
+          "note": "TAC66-01: placeholder (D30) until RP-40. The full backs push up a little in attack (ECS fullBackDuty 2 = Shape.Duty.PUSH); half the overlap's instant change.",
+          "instant": {
+            "attack": 1.01,
+            "defence": 0.99,
+            "variance": 0.005
+          },
+          "ecs": {
+            "knobs": {
+              "fullBackDuty": 2
+            }
           }
         },
         {
@@ -912,14 +960,16 @@
           },
           "fromSeason": 1958,
           "gateKey": "tac_why_fullbacks_overlap",
-          "note": "TAC65-11: placeholder (D30) until RP-40. The full-backs run past the wide man to cross: a little more attack, a little more space behind. Instant multipliers only: the ECS full-back duty comes with TAC65-05 (no knob here yet).",
+          "note": "TAC65-11: placeholder (D30) until RP-40. The full-backs run past the wide man to cross: a little more attack, a little more space behind. TAC66-01: the ECS full backs overlap whatever the formation (fullBackDuty 3 = Shape.Duty.OVERLAP).",
           "instant": {
             "attack": 1.02,
             "defence": 0.98,
             "variance": 0.01
           },
           "ecs": {
-            "knobs": {}
+            "knobs": {
+              "fullBackDuty": 3
+            }
           }
         }
       ]

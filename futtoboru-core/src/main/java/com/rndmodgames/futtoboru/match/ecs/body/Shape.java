@@ -194,6 +194,19 @@ public enum Shape {
             return width[p.ordinal()];
         }
 
+        /**
+         * TAC66-01: the full backs' duty for a {@code fullBackDuty} knob code (1 stay, 2 push, 3 overlap); null for 0
+         * (the shape's own) and any other code.
+         */
+        public static Duty fullBack(int code) {
+            return switch (code) {
+                case 1 -> STAY;
+                case 2 -> PUSH;
+                case 3 -> OVERLAP;
+                default -> null;
+            };
+        }
+
         /** True when he may go up as far as a half in attack. */
         public boolean overlaps() {
             return this == OVERLAP;
@@ -231,6 +244,17 @@ public enum Shape {
             return new Anchors(d);
         }
 
+        /** TAC66-01: these anchors with every slot of {@code slots} at {@code FULL_BACK} given {@code duty}. */
+        Anchors withFullBacks(List<Slot> slots, Duty duty) {
+            Duty[] d = duties.clone();
+            for (int s = 1; s < d.length; s++) {
+                if (slots.get(s).position() == Position.FULL_BACK) {
+                    d[s] = duty;
+                }
+            }
+            return new Anchors(d);
+        }
+
         /** The duty of slot {@code s}; null for the keeper (slot 0). */
         public Duty duty(int s) {
             return duties[s];
@@ -264,6 +288,8 @@ public enum Shape {
     private final List<Slot> slots;
     /** TAC65-05: null for the shapes without anchors (they play their kick-off spots shifted by the phase knobs). */
     private final Anchors anchors;
+    /** TAC66-01: the anchors with the full backs' duty overridden, by {@link Duty} ordinal (null: no anchors). */
+    private final Anchors[] fullBackAnchors;
 
     Shape(String label, int kicker, List<Slot> slots) {
         this(label, kicker, slots, null);
@@ -277,11 +303,31 @@ public enum Shape {
         this.kicker = kicker;
         this.slots = slots;
         this.anchors = anchors;
+        if (anchors == null) {
+            this.fullBackAnchors = null;
+        } else {
+            this.fullBackAnchors = new Anchors[Duty.values().length];
+            for (Duty d : new Duty[] {Duty.STAY, Duty.PUSH, Duty.OVERLAP}) {
+                fullBackAnchors[d.ordinal()] = anchors.withFullBacks(slots, d);
+            }
+        }
     }
 
     /** TAC65-05: the shape's spots per phase and duties per slot; null when it has none (the 1888-1957 shapes). */
     public Anchors anchors() {
         return anchors;
+    }
+
+    /**
+     * TAC66-01: the anchors with the full backs given {@code fullBacks} (stay, push or overlap; the {@code fullBacks}
+     * team setting); null {@code fullBacks}: the shape's own ({@link #anchors()}). Null when the shape has none.
+     */
+    public Anchors anchors(Duty fullBacks) {
+        if (anchors == null || fullBacks == null) {
+            return anchors;
+        }
+        Anchors a = fullBackAnchors[fullBacks.ordinal()];
+        return a != null ? a : anchors;
     }
 
     /**

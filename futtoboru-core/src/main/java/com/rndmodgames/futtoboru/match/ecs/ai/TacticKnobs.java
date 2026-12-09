@@ -52,7 +52,10 @@ public final class TacticKnobs {
         // (OffBallRole); the share (0..1) of his ground the keeper gives up, staying nearer his line (KeeperRole); the
         // wingers' width when attacking, a factor 1 + v (OffBallRole). Set by the sides' sight adaptation in fog and
         // dusk ({@link SightAdaptation}); no catalogue step uses them yet
-        BACK_LINE_M("backLineM"), KEEPER_HOME("keeperHome"), WINGER_WIDTH("wingerWidth");
+        BACK_LINE_M("backLineM"), KEEPER_HOME("keeperHome"), WINGER_WIDTH("wingerWidth"),
+        // TAC66-01 (appended likewise): the full backs' duty on an anchored shape, a code (0: the shape's own; 1 stay,
+        // 2 push, 3 overlap; Shape.Duty#fullBack). Set by the catalogue's fullBacks steps (TeamTacticsComponent#anchors)
+        FULL_BACK_DUTY("fullBackDuty");
 
         public final String id;
 
@@ -222,6 +225,14 @@ public final class TacticKnobs {
     /** ERA-25: the centre-half plays as a third back (the 1925 stopper; the W-M's centre-back). */
     public boolean thirdBack() {
         return !neutral && team[Knob.THIRD_BACK.ordinal()] >= 0.5;
+    }
+
+    /**
+     * TAC66-01: the full backs' duty code ordered by the {@code fullBacks} setting: 0 the shape's own duty, else
+     * {@code Shape.Duty.fullBack(code)} (1 stay, 2 push, 3 overlap).
+     */
+    public int fullBackDuty() {
+        return neutral ? 0 : (int) Math.round(team[Knob.FULL_BACK_DUTY.ordinal()]);
     }
 
     /** ERA-25: the side's best free kicker takes every free kick it is given. */
