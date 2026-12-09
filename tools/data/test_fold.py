@@ -250,3 +250,12 @@ def test_new_proposal_file_is_copied_verbatim(staging):
     res = fi.fold(staging, "x")
     assert res.outputs["proposed/club_coaches_x.json"] == rows
     assert res.stats["proposed/club_coaches_x.json"]["new"] == 3 and not res.conflicts
+
+
+def test_wrapped_club_list_folds_into_a_list_proposal(staging):
+    """RB3-FOLD-1210: a {batch, clubs: [...]} new_clubs.json was kept out whole as 'differs from the top-level file'."""
+    put(staging, "proposed/new_clubs.json", [{"id": "a-ar-unresolved", "name": "A"}])
+    put(staging, "incoming/x/proposed/new_clubs.json",
+        {"batch": "x", "clubs": [{"id": "a-ar-unresolved", "name": "A"}, {"id": "b-ar-unresolved", "name": "B"}]})
+    res = fi.fold(staging, "x")
+    assert [c["id"] for c in res.outputs["proposed/new_clubs.json"]] == ["a-ar-unresolved", "b-ar-unresolved"]

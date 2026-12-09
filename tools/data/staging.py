@@ -347,6 +347,10 @@ def fold(staging: Path, fid: str) -> Result:
                 data = data["corrections"]
             if isinstance(top, dict) and isinstance(top.get("corrections"), list):
                 top = top["corrections"]
+            # ... or a club list as {batch, clubs: [...]} (RB3-ARG-REG73/REG81 new_clubs.json): kept whole, the fold
+            # dropped every club in it as "differs from the top-level file" (RB3-FOLD-1210, 2026-12-10).
+            if isinstance(top, list) and isinstance(data, dict) and isinstance(data.get("clubs"), list):
+                data = data["clubs"]
             # An incoming correction is never applied yet: a lane copying "applied": true from its scratch run made
             # `corrections` skip it (R-508, R-744; R-747 drift review, 2026-12-04).
             if isinstance(data, list):

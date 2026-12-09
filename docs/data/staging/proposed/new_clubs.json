@@ -432,5 +432,347 @@
       "https://ascensodelinterior.com.ar/noticias/14109/campeonatos-histricos-del-interior:-te-contamos-el-torneo-regional-1972/"
     ],
     "notes": "1972 Regional group 2."
+  },
+  {
+    "id": "quilmes-atletico-club",
+    "name": "Quilmes",
+    "fullName": "Quilmes Atletico Club",
+    "country": "argentina",
+    "sources": [
+      "https://www.rsssf.org/sacups/copa79.html",
+      "https://en.wikipedia.org/wiki/1979_Copa_Libertadores"
+    ],
+    "confidence": "unverified",
+    "notes": "RB3-ARG-LIB: the 1978 Metropolitano champions, 4th of Libertadores 1979 first-round group 1. No Quilmes AC record is staged or in core (quilmes-cricket-club, quilmes-club, quilmes-rovers and argentino-de-quilmes are other clubs). Founding year and ground not read in this lane."
+  },
+  {
+    "id": "policial-salta-ar-unresolved",
+    "name": "Policial",
+    "town": "Liga Salteña de Fútbol",
+    "province": "",
+    "league": "liga-saltena-de-futbol",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "note": "champion of liga-saltena-de-futbol"
+  },
+  {
+    "id": "independiente-tirol-ar-unresolved",
+    "name": "Independiente (Tirol)",
+    "town": "Liga Chaqueña de Fútbol",
+    "province": "",
+    "league": "liga-chaquena-de-futbol",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "note": "champion of liga-chaquena-de-futbol"
+  },
+  {
+    "id": "libertad-corrientes-ar-unresolved",
+    "name": "Libertad",
+    "town": "Liga Correntina de Fútbol",
+    "province": "",
+    "league": "liga-correntina-de-futbol",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "note": "champion of liga-correntina-de-futbol"
+  },
+  {
+    "id": "defensores-del-norte-catamarca-ar-unresolved",
+    "name": "Defensores del Norte",
+    "town": "Liga Catamarqueña de Fútbol",
+    "province": "",
+    "league": "liga-catamarquena-de-futbol",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "note": "champion of liga-catamarquena-de-futbol"
+  },
+  {
+    "id": "americo-tesorieri-catamarca-ar-unresolved",
+    "name": "Américo Tesorieri (Catamarca)",
+    "town": "Liga Catamarqueña de Fútbol",
+    "province": "",
+    "league": "liga-catamarquena-de-futbol",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "note": "champion of liga-catamarquena-de-futbol"
+  },
+  {
+    "id": "san-lorenzo-de-vargas-la-rioja-ar-unresolved",
+    "name": "San Lorenzo de Vargas",
+    "town": "Liga Riojana de Fútbol",
+    "province": "",
+    "league": "liga-riojana-de-futbol",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "note": "champion of liga-riojana-de-futbol"
+  },
+  {
+    "id": "argentinos-del-sur-ar-unresolved",
+    "name": "Argentinos del Sur",
+    "town": "Liga de Fútbol Valle del Chubut",
+    "province": "",
+    "league": "liga-de-futbol-valle-del-chubut",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "note": "champion of liga-de-futbol-valle-del-chubut"
+  },
+  {
+    "id": "deportivo-portugues-comodoro-rivadavia-ar-unresolved",
+    "name": "Deportivo Portugués",
+    "town": "Liga de Fútbol de Comodoro Rivadavia",
+    "province": "",
+    "league": "liga-de-futbol-de-comodoro-rivadavia",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "note": "champion of liga-de-futbol-de-comodoro-rivadavia"
+  },
+  {
+    "id": "river-plate-villa-maria-ar-unresolved",
+    "name": "River Plate",
+    "town": "Liga Villamariense de Fútbol",
+    "province": "",
+    "league": "liga-villamariense-de-futbol",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "note": "champion of liga-villamariense-de-futbol"
+  },
+  {
+    "id": "argentino-pergamino-ar-unresolved",
+    "name": "Argentino",
+    "town": "Pergamino",
+    "province": "Buenos Aires",
+    "league": "Liga de Fútbol de Pergamino",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "note": "unresolved id staged by RB3-ARG-REG73; check clubs.json before adding"
+  },
+  {
+    "id": "sportivo-eldorado-ar-unresolved",
+    "name": "Sportivo Eldorado",
+    "town": "Eldorado",
+    "province": "Misiones",
+    "league": "Liga de Fútbol de Eldorado",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "note": "unresolved id staged by RB3-ARG-REG73; check clubs.json before adding"
+  },
+  {
+    "id": "defensores-de-colonia-velaz-san-pedro-ar-unresolved",
+    "name": "Defensores de Colonia Velaz",
+    "town": "San Pedro",
+    "province": "",
+    "league": "",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "note": "unresolved id staged by RB3-ARG-REG73; check clubs.json before adding"
+  },
+  {
+    "id": "talleres-de-canadon-seco-caleta-olivia-ar-unresolved",
+    "name": "Talleres de Cañadón Seco",
+    "town": "Caleta Olivia",
+    "province": "",
+    "league": "",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "note": "unresolved id staged by RB3-ARG-REG73; check clubs.json before adding"
+  },
+  {
+    "id": "atletico-bell-bell-ville-ar-unresolved",
+    "name": "Atlético Bell",
+    "town": "Bell Ville",
+    "province": "",
+    "league": "",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "note": "unresolved id staged by RB3-ARG-REG73; check clubs.json before adding"
+  },
+  {
+    "id": "banco-pampa-santa-rosa-ar-unresolved",
+    "name": "Banco Pampa",
+    "town": "Santa Rosa",
+    "province": "",
+    "league": "liga-cultural-de-futbol",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "note": "champion of liga-cultural-de-futbol 1986 (es Wikipedia league champions table, RB3-ARG-REG81); town is the league seat, not confirmed for the club"
+  },
+  {
+    "id": "belgrano-camara-de-comercio-rio-cuarto-ar-unresolved",
+    "name": "Belgrano (Cámara de Comercio)",
+    "town": "Río Cuarto",
+    "province": "",
+    "league": "liga-regional-de-futbol-de-rio-cuarto",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "note": "champion of liga-regional-de-futbol-de-rio-cuarto 1982 (es Wikipedia league champions table, RB3-ARG-REG81); town is the league seat, not confirmed for the club"
+  },
+  {
+    "id": "central-helvecia-ar-unresolved",
+    "name": "Central Helvecia",
+    "town": "",
+    "province": "",
+    "league": "liga-santafesina-de-futbol",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "note": "champion of liga-santafesina-de-futbol 1982 (es Wikipedia league champions table, RB3-ARG-REG81); town is the league seat, not confirmed for the club"
+  },
+  {
+    "id": "colon-villa-maria-ar-unresolved",
+    "name": "Colón",
+    "town": "Villa María",
+    "province": "",
+    "league": "liga-villamariense-de-futbol",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "note": "champion of liga-villamariense-de-futbol 1982 (es Wikipedia league champions table, RB3-ARG-REG81); town is the league seat, not confirmed for the club"
+  },
+  {
+    "id": "cultural-san-lorenzo-san-luis-ar-unresolved",
+    "name": "Cultural San Lorenzo",
+    "town": "San Luis",
+    "province": "",
+    "league": "liga-sanluisena-de-futbol",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "note": "champion of liga-sanluisena-de-futbol 1986 (es Wikipedia league champions table, RB3-ARG-REG81); town is the league seat, not confirmed for the club"
+  },
+  {
+    "id": "deportivo-rivadavia-corrientes-ar-unresolved",
+    "name": "Deportivo Rivadavia",
+    "town": "Corrientes",
+    "province": "",
+    "league": "liga-correntina-de-futbol",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "note": "champion of liga-correntina-de-futbol 1987 (es Wikipedia league champions table, RB3-ARG-REG81); town is the league seat, not confirmed for the club"
+  },
+  {
+    "id": "el-gigante-de-la-calera-san-luis-ar-unresolved",
+    "name": "El Gigante de La Calera",
+    "town": "San Luis",
+    "province": "",
+    "league": "liga-sanluisena-de-futbol",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "note": "champion of liga-sanluisena-de-futbol 1984 (es Wikipedia league champions table, RB3-ARG-REG81); town is the league seat, not confirmed for the club"
+  },
+  {
+    "id": "florentino-ameghino-comodoro-rivadavia-ar-unresolved",
+    "name": "Florentino Ameghino",
+    "town": "Comodoro Rivadavia",
+    "province": "",
+    "league": "liga-de-futbol-de-comodoro-rivadavia",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "note": "champion of liga-de-futbol-de-comodoro-rivadavia 1981 (es Wikipedia league champions table, RB3-ARG-REG81); town is the league seat, not confirmed for the club"
+  },
+  {
+    "id": "jorge-newbery-viedma-ar-unresolved",
+    "name": "Jorge Newbery",
+    "town": "Viedma",
+    "province": "",
+    "league": "liga-rionegrina-de-futbol",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "note": "champion of liga-rionegrina-de-futbol 1983 (es Wikipedia league champions table, RB3-ARG-REG81); town is the league seat, not confirmed for the club"
+  },
+  {
+    "id": "juventud-celulosa-palpala-ar-unresolved",
+    "name": "Juventud Celulosa",
+    "town": "Palpalá",
+    "province": "",
+    "league": "liga-jujena-de-futbol",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "note": "champion of liga-jujena-de-futbol 1985 (es Wikipedia league champions table, RB3-ARG-REG81); town is the league seat, not confirmed for the club"
+  },
+  {
+    "id": "ministerio-parana-ar-unresolved",
+    "name": "Ministerio",
+    "town": "Paraná",
+    "province": "",
+    "league": "liga-paranaense-de-futbol",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "note": "champion of liga-paranaense-de-futbol 1981 (es Wikipedia league champions table, RB3-ARG-REG81); town is the league seat, not confirmed for the club"
+  },
+  {
+    "id": "playosa-sportivo-club-ar-unresolved",
+    "name": "Playosa Sportivo Club",
+    "town": "Villa María",
+    "province": "",
+    "league": "liga-villamariense-de-futbol",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "note": "champion of liga-villamariense-de-futbol 1985 (es Wikipedia league champions table, RB3-ARG-REG81); town is the league seat, not confirmed for the club"
+  },
+  {
+    "id": "roncedo-rio-cuarto-ar-unresolved",
+    "name": "Roncedo",
+    "town": "Río Cuarto",
+    "province": "",
+    "league": "liga-regional-de-futbol-de-rio-cuarto",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "note": "champion of liga-regional-de-futbol-de-rio-cuarto 1988 (es Wikipedia league champions table, RB3-ARG-REG81); town is the league seat, not confirmed for the club"
+  },
+  {
+    "id": "san-lorenzo-villa-maria-ar-unresolved",
+    "name": "San Lorenzo",
+    "town": "Villa María",
+    "province": "",
+    "league": "liga-villamariense-de-futbol",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "note": "champion of liga-villamariense-de-futbol 1984 (es Wikipedia league champions table, RB3-ARG-REG81); town is the league seat, not confirmed for the club"
+  },
+  {
+    "id": "san-roman-la-rioja-ar-unresolved",
+    "name": "San Román",
+    "town": "La Rioja",
+    "province": "",
+    "league": "liga-riojana-de-futbol",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "note": "champion of liga-riojana-de-futbol 1988 (es Wikipedia league champions table, RB3-ARG-REG81); town is the league seat, not confirmed for the club"
+  },
+  {
+    "id": "sol-de-mayo-viedma-ar-unresolved",
+    "name": "Sol de Mayo",
+    "town": "Viedma",
+    "province": "",
+    "league": "liga-rionegrina-de-futbol",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "note": "champion of liga-rionegrina-de-futbol 1988 (es Wikipedia league champions table, RB3-ARG-REG81); town is the league seat, not confirmed for the club"
+  },
+  {
+    "id": "sportivo-belgrano-cordoba-ar-unresolved",
+    "name": "Sportivo Belgrano",
+    "town": "Córdoba",
+    "province": "",
+    "league": "liga-cordobesa-de-futbol",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "note": "champion of liga-cordobesa-de-futbol 1988 (es Wikipedia league champions table, RB3-ARG-REG81); town is the league seat, not confirmed for the club"
+  },
+  {
+    "id": "toro-club-rio-cuarto-ar-unresolved",
+    "name": "Toro Club",
+    "town": "Río Cuarto",
+    "province": "",
+    "league": "liga-regional-de-futbol-de-rio-cuarto",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "note": "champion of liga-regional-de-futbol-de-rio-cuarto 1987 (es Wikipedia league champions table, RB3-ARG-REG81); town is the league seat, not confirmed for the club"
+  },
+  {
+    "id": "union-san-martin-azcuenaga-comodoro-rivadavia-ar-unresolved",
+    "name": "Unión San Martín Azcuénaga",
+    "town": "Comodoro Rivadavia",
+    "province": "",
+    "league": "liga-de-futbol-de-comodoro-rivadavia",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "note": "champion of liga-de-futbol-de-comodoro-rivadavia 1982 (es Wikipedia league champions table, RB3-ARG-REG81); town is the league seat, not confirmed for the club"
   }
 ]

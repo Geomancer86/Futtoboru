@@ -20,3 +20,4 @@
 - `incoming/RB3-ARG-ASKS10B/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
 - `proposed/linesmen_neutral_dates_RB3-ARG-ASKS10B.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
 - No conflicts.
+- Fold note (B3 research PM, RB3-FOLD-1210): null result: kept as a record (header-only CSV and the not-found linesmen rows as a proposal).
