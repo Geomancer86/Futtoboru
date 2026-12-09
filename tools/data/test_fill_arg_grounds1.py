@@ -45,7 +45,7 @@ def test_floor_is_the_staged_match_attendance_only():
 def test_unsourced_stays_generated_and_second_run_changes_nothing(tmp_path):
     g = _grounds()
     assert g["newells-old-boys-ground"]["floodlights"]["confidence"] == "placeholder"  # no lights date printed
-    assert g["juventud-antoniana-salta-ground"]["name"] == "Juventud Antoniana ground"  # Basílica Mayor undated for 1965-72
+    assert g["juventud-antoniana-salta-ground"]["name"] == "Basílica Mayor"  # 24 May 1931 to Nov 1987 (two reads)
     before = (fap.STAGING / "grounds.json").read_bytes()
     fg.apply(write=False)
     assert (fap.STAGING / "grounds.json").read_bytes() == before
@@ -90,3 +90,14 @@ def test_spec_change_propagates_revert_restores_second_run_is_a_noop(tmp_path, m
     monkeypatch.undo()
     fg.apply(tmp)
     assert _bytes(tmp) == fixed  # the real spec again: exactly the committed result
+
+
+def test_intgrounds2_names_lights_and_partial_names():
+    g = _grounds()
+    assert "until the renaming" in g["juventud-antoniana-salta-ground"]["notes"]
+    assert "Legrotaglie in 1975" in g["gimnasia-y-esgrima-de-mendoza-ground"]["notes"]
+    assert "Legrotaglie" not in g["gimnasia-y-esgrima-de-mendoza-ground"]["name"]
+    cc = g["club-atletico-central-cordoba-santiago-del-estero-ground"]
+    assert cc["floodlights"]["date"] == "1967-12" and "5 Dec 1967" in cc["floodlights"]["notes"]
+    for gid, nm in (("club-atletico-san-martin-san-juan-ground", "Hilario"), ("guarani-antonio-franco-posadas-ground", "Oliveira")):
+        assert nm not in g[gid]["name"] and "no dated span printed" in g[gid]["notes"]
