@@ -1079,6 +1079,7 @@ SPECS = {
     "national_posts": {"id": ("str", True), "body": ("str", True), "from": ("date", True), "until": ("date", False),
                        "posts": ("list:national_post", True), "budget": ("obj:national_budget", False),
                        "dualRole": ("enum:dual_role", True), "friendlyRule": ("enum:friendly_rule", True),
+                       "conflicts": ("strs", False),
                        "confidence": ("enum:data_confidence", True), "sources": ("strs", True),
                        "notes": ("str", False)},
     "national_post": {"id": ("enum:national_post_role", True), "count": ("int", True),
@@ -3138,6 +3139,9 @@ def check_national_posts(data, where: str, rep: Report):
                     rep.error(f"{w}.posts[{i}].count", "one or more")
                 if isinstance(p.get("contractMonths"), int) and p["contractMonths"] < 1:
                     rep.error(f"{w}.posts[{i}].contractMonths", "one or more")
+        for k in r.get("conflicts") or []:  # ASM-11: the office kinds that bar the post (AUTHORITY_POLITICS 2)
+            if k not in ("president", "executive"):
+                rep.error(f"{w}.conflicts", f"`{k}` is not an office kind (president, executive)")
         b = r.get("budget")
         if isinstance(b, dict):
             if is_num(b.get("perYear")) and b["perYear"] < 0:

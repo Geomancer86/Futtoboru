@@ -908,6 +908,8 @@ public class GameData {
         // NAT-02 (2.5): the national job of a body from a day
         spec("national_posts", "id", "str!", "body", "str!", "from", "date!", "until", "date",
                 "posts", "list:national_post!", "budget", "obj:national_budget", "dualRole", "enum:dual_role!",
+                // ASM-11: the office kinds (president, executive) of the appointing body he may not hold with the post
+                "conflicts", "strs",
                 "friendlyRule", "enum:friendly_rule!", "confidence", "enum:data_confidence!", "sources", "strs!",
                 "notes", "str");
         spec("national_post", "id", "enum:national_post_role!", "count", "int!", "appointedBy",
