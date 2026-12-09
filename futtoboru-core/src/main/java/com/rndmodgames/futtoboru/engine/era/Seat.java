@@ -416,7 +416,21 @@ public final class Seat {
                         String.valueOf(today.getYear()), today), sent);
             }
         }
-        if (seated(game)) {
+        sent.addAll(questionLetters(game, today, messages, data));
+        return sent;
+    }
+
+    /** ASM-09: the season's questions on their days while he sits (no meeting date needed); returns the letters sent. */
+    public List<Message> questionLetters(SaveGame game, LocalDate today, MessageManager messages, LivingHistoryData data) {
+        List<Message> sent = new ArrayList<>();
+        if (game == null || today == null || !seated(game)) {
+            return sent;
+        }
+        Body body = body(data);
+        if (body == null) {
+            return sent;
+        }
+        {
             int season = Committee.season(today);
             for (int i = 0; i < questions.size(); i++) {
                 Question q = questions.get(i);
