@@ -150,6 +150,12 @@ class WatchParityTest extends BaseTest {
         run(app65, fixture(app65, base65, "1965 order", m -> isLeague(m), new Script(
                 new float[] { 1f / 30, 0.2f }, 4, MatchEventLevel.KEY, 80, 25, -1, null, false)), report, failures);
 
+        // TAC66-02b: the club's third League match, its opponent's earlier fixtures passed by and played the same day:
+        // the day loop, Match Result and the watched match all record the same game
+        Fixture passedBy = passedByFixture(app65, base65, "1965 passed-by", true);
+        run(app65, passedBy, report, failures);
+        run(app65, passedByFixture(app65, base65, "1965 passed-by MR", false), report, failures);
+
         report.forEach(System.out::println);
         assertTrue(failures.isEmpty(), String.join(System.lineSeparator(), failures));
     }
@@ -239,17 +245,20 @@ class WatchParityTest extends BaseTest {
         if (target == null) {
             return null;
         }
-        // the club's earlier fixtures leave every list (a fixture left in the other side's list would be played on
-        // the day as one passed by, the club's men in it)
-        // and so do every club's fixtures the date jump passes by (played on the day as passed ones, before or after
-        // the watched match is recorded: a club's second match of a day, which the jump made and the game does not)
+        // the club's earlier fixtures leave every list (so the target is its next playable match)
         List<Match> earlier = new ArrayList<>(club.getScheduledMatches().stream().filter(m -> m != target
                 && !Boolean.TRUE.equals(m.getIsPlayed()) && !m.getMatchDateTime().isAfter(target.getMatchDateTime()))
                 .toList());
+        // TAC66-02b: the opponent's fixtures the date jump passes by stay (played on the day beside the target, every
+        // path in one order); only fixtures of neither club leave, for speed (they never touch the target's men)
+        Long home = target.getHomeClubId();
+        Long away = target.getAwayClubId();
         for (Club c : game.getAllClubs()) {
             for (Match m : c.getScheduledMatches()) {
                 if (m != target && !Boolean.TRUE.equals(m.getIsPlayed()) && m.getMatchDateTime() != null
-                        && m.getMatchDateTime().toLocalDate().isBefore(target.getMatchDateTime().toLocalDate())) {
+                        && m.getMatchDateTime().toLocalDate().isBefore(target.getMatchDateTime().toLocalDate())
+                        && !home.equals(m.getHomeClubId()) && !home.equals(m.getAwayClubId())
+                        && !away.equals(m.getHomeClubId()) && !away.equals(m.getAwayClubId())) {
                     earlier.add(m);
                 }
             }
@@ -259,9 +268,32 @@ class WatchParityTest extends BaseTest {
                     || (e.getId() != null && e.getId().equals(m.getId()))));
         }
         game.setGameDate(target.getMatchDateTime().toLocalDate().atTime(10, 0));
+        // TAC66-02b: letters due on the days the jump passed by leave too; one left due would stop the day loop from
+        // sharing the player's match with the day (canShareDay), so the shared path would never be tested
+        if (game.getScheduledMessages() != null) {
+            game.getScheduledMessages().removeIf(m -> m != null && m.getScheduledDate() != null
+                    && m.getScheduledDate().toLocalDate().isBefore(target.getMatchDateTime().toLocalDate()));
+        }
         game.getWorld().put(WorldOptions.MATCH_ENGINE, MatchEngine.ECS);
         readLetters(game);
         return target;
+    }
+
+    /** TAC66-02b: the club's third League fixture; its opponent must have a fixture passed by to play that day. */
+    private static Fixture passedByFixture(Futtoboru app, String base, String name, boolean dayLoop) {
+        int[] seen = { 0 };
+        Fixture f = fixture(app, base, name, m -> isLeague(m) && ++seen[0] == 3, new Script(
+                new float[] { 1f / 30, 0.1f }, 4, MatchEventLevel.KEY, 60, -1, -1, null, dayLoop));
+        SaveGame game = load(app, f.text);
+        Match target = matchOf(game, f.matchId);
+        Long mine = game.getCurrentClub().getId();
+        Long other = mine.equals(target.getHomeClubId()) ? target.getAwayClubId() : target.getHomeClubId();
+        boolean passed = game.getClubById(other).getScheduledMatches().stream().anyMatch(m -> m != target
+                && !Boolean.TRUE.equals(m.getIsPlayed()) && m.getHomeClubId() != null && m.getAwayClubId() != null
+                && (other.equals(m.getHomeClubId()) || other.equals(m.getAwayClubId()))
+                && m.getMatchDateTime().toLocalDate().isBefore(target.getMatchDateTime().toLocalDate()));
+        assertTrue(passed, name + ": the opponent has a fixture passed by on the day");
+        return f;
     }
 
     /** The club's first League fixture made an FA Cup tie of the season (round 3, a tie of its own). */

@@ -1056,6 +1056,30 @@ public class FuttoboruGameEngine {
     }
 
     /**
+     * TAC66-02b: true when the club has another match the day would play beside {@code match} (teams set, not played,
+     * dated today or passed by, playable): the day's collection ({@link #collectMatches}) would ready it.
+     */
+    private boolean playsAgainToday(SaveGame game, Match match, Long clubId, LocalDateTime today) {
+        Club club = clubId != null ? game.getClubById(clubId) : null;
+        if (club == null || club.getScheduledMatches() == null) {
+            return false;
+        }
+        for (Match other : club.getScheduledMatches()) {
+            if (other == null || other == match || (other.getId() != null && other.getId().equals(match.getId()))
+                    || Boolean.TRUE.equals(other.getIsPlayed()) || other.getHomeClubId() == null
+                    || other.getAwayClubId() == null || other.getMatchDateTime() == null
+                    || other.getMatchDateTime().toLocalDate().isAfter(today.toLocalDate())
+                    || (!clubId.equals(other.getHomeClubId()) && !clubId.equals(other.getAwayClubId()))) {
+                continue; // A-01: a later cup round every entrant lists is not the club's match
+            }
+            if (resultRecorder().isPlayable(other)) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    /**
      * PERF-2: "Play match and continue" in one: the player's match (readied by {@link #startMatchResult()}, not
      * watched, not stopped at the interval) and the day. On a match day it can share ({@link #canShareDay}) the match
      * becomes the day's first task, computed beside the others by {@link DayAdvance#compute()} and applied and recorded
@@ -1078,7 +1102,9 @@ public class FuttoboruGameEngine {
      * PERF-2: true when the player's match may be computed with the day's others and recorded after the day's start
      * with nothing changed: the ECS engine (the instant engine plays its day on the render thread), no match at the
      * interval, not a cup tie (recording it may set the next round's clubs, which the day's start would pick up), and
-     * no letter due today (its delivery, and its id, must still come after the match's letters).
+     * no letter due today (its delivery, and its id, must still come after the match's letters), and no other match of
+     * either club to play today (TAC66-02b, D31: a fixture passed by and played today must be readied after the
+     * player's match is recorded, its injuries and fatigue on the men, as the watched match and Match Result do).
      */
     public boolean canShareDay(PlayerMatch player) {
         if (player == null || !player.slow() || atInterval != null) {
@@ -1090,6 +1116,9 @@ public class FuttoboruGameEngine {
         }
         SaveGame game = gameInstance.getCurrentGame();
         LocalDateTime today = game.getGameDate();
+        if (playsAgainToday(game, m, m.getHomeClubId(), today) || playsAgainToday(game, m, m.getAwayClubId(), today)) {
+            return false;
+        }
         if (game.getScheduledMessages() != null) {
             for (com.rndmodgames.futtoboru.data.Message message : game.getScheduledMessages()) {
                 if (message != null && message.getScheduledDate() != null
