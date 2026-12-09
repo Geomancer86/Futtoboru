@@ -146,6 +146,8 @@ public class MainMenuManager {
     private com.rndmodgames.futtoboru.tables.club.StaffScreenTable staffScreenTable = null; // POL-10
     private com.rndmodgames.futtoboru.tables.competitions.WorldCupScreenTable worldCupScreenTable = null; // H-14c
     private com.rndmodgames.futtoboru.tables.national.NationalDeskScreenTable nationalDeskScreenTable = null; // NAT-14a
+    private com.rndmodgames.futtoboru.tables.national.NationalHistoryScreenTable nationalHistoryScreenTable = null; // NAT-23
+    private String selectedNationalSide = null; // NAT-23: the country id whose history is shown
     // MC-05: the governing body a link opened (null = the tree of all of them)
     private com.rndmodgames.futtoboru.data.Authority selectedAuthority = null;
     private com.rndmodgames.futtoboru.tables.authority.AuthoritiesScreenTable authoritiesScreenTable = null;
@@ -181,6 +183,8 @@ public class MainMenuManager {
         staffScreenTable = new com.rndmodgames.futtoboru.tables.club.StaffScreenTable(game); // POL-10
         worldCupScreenTable = new com.rndmodgames.futtoboru.tables.competitions.WorldCupScreenTable(game); // H-14c
         nationalDeskScreenTable = new com.rndmodgames.futtoboru.tables.national.NationalDeskScreenTable(game); // NAT-14a
+        nationalDeskScreenTable.setMenuManager(this);
+        nationalHistoryScreenTable = new com.rndmodgames.futtoboru.tables.national.NationalHistoryScreenTable(game); // NAT-23
         authoritiesScreenTable = new com.rndmodgames.futtoboru.tables.authority.AuthoritiesScreenTable(game);
         authoritiesScreenTable.setMenuManager(this);
         authorityScreenTable = new AuthorityScreenTable(game);
@@ -498,6 +502,11 @@ public class MainMenuManager {
             com.rndmodgames.futtoboru.data.Competition cup = selectedCup;
             return cup == null ? null
                     : new NavigationHistory.Subject(cup.getName(), cup, () -> selectedCup = cup);
+        case NATIONAL_HISTORY:
+            String side = selectedNationalSide;
+            return side == null ? null : new NavigationHistory.Subject(
+                    com.rndmodgames.futtoboru.engine.internationals.CallUps.countryName(side), side,
+                    () -> selectedNationalSide = side);
         case COUNTRY:
             com.rndmodgames.futtoboru.data.Country country = selectedCountry;
             return country == null ? null
@@ -862,6 +871,16 @@ public class MainMenuManager {
         case NATIONAL_DESK:
             nationalDeskScreenTable.updateDynamicComponents();
             parentTable.add(nationalDeskScreenTable).grow();
+            break;
+
+        // NAT-23: a national side's history
+        case NATIONAL_HISTORY:
+            if (selectedNationalSide == null) {
+                redirectTo(GameScreenId.NATIONAL_DESK);
+                return;
+            }
+            nationalHistoryScreenTable.updateDynamicComponents(selectedNationalSide);
+            parentTable.add(nationalHistoryScreenTable).grow();
             break;
 
         // POL-10: the club's staff posts
@@ -1449,6 +1468,12 @@ public class MainMenuManager {
             nationalDeskScreenTable.updateDynamicComponents(); // NAT-14a: call-ups and results show on their day
             break;
 
+        case NATIONAL_HISTORY:
+            if (selectedNationalSide != null) {
+                nationalHistoryScreenTable.updateDynamicComponents(selectedNationalSide); // NAT-23
+            }
+            break;
+
         case STAFF:
             staffScreenTable.updateDynamicComponents(); // POL-10: a hire or a new day shows at once
             break;
@@ -1790,6 +1815,11 @@ public class MainMenuManager {
     /** UI-LINKS-A (LINK-03): the country a nationality link opened (shown by {@link GameScreenId#COUNTRY}). */
     public void setSelectedCountry(com.rndmodgames.futtoboru.data.Country country) {
         this.selectedCountry = country;
+    }
+
+    /** NAT-23: the national side whose history a link opened (shown by {@link GameScreenId#NATIONAL_HISTORY}). */
+    public void setSelectedNationalSide(String country) {
+        this.selectedNationalSide = country == null ? null : country.intern();
     }
 
     /** MC-05: the governing body a link opened (shown by {@link GameScreenId#AUTHORITIES}); null shows the tree. */
