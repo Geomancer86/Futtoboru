@@ -77,6 +77,11 @@ public final class Tournament {
             return meta == null ? competition : meta.nameOn(day);
         }
 
+        /** NAT-10: a round-robin of the data (the Home Championship): a table and a title, no World Cup rounds or call-ups. */
+        public boolean roundRobin() {
+            return meta != null && "round-robin".equals(meta.kind());
+        }
+
         /** H-14b hook: the first day of the tournament. */
         public LocalDate opens() {
             return schedule.get(0).date();
@@ -262,15 +267,24 @@ public final class Tournament {
 
     /** The first tournament of the loaded game (null when none). */
     public static Result of(long seed) {
-        List<Result> all = all(seed);
-        return all.isEmpty() ? null : all.get(0);
+        return firstTournament(all(seed));
     }
 
     /** The tournament the career is near on {@code today} (its screen is offered), else the first; null when none. */
     public static Result featured(long seed, LocalDate today) {
         List<Result> all = all(seed);
         for (Result r : all) {
-            if (WorldCupView.offered(r, today)) {
+            if (!r.roundRobin() && WorldCupView.offered(r, today)) {
+                return r;
+            }
+        }
+        return firstTournament(all);
+    }
+
+    /** NAT-10: the first tournament that is not a round-robin (its table has its own card), else the first. */
+    static Result firstTournament(List<Result> all) {
+        for (Result r : all) {
+            if (!r.roundRobin()) {
                 return r;
             }
         }
@@ -291,6 +305,13 @@ public final class Tournament {
 
     /** Plays the first tournament of the data; null when it holds none. */
     public static Result play(GameData data, long seed) {
+        NationalData national = NationalData.of(data);
+        for (String id : competitions(data)) {
+            NationalData.Competition meta = national.competition(id);
+            if (meta == null || !"round-robin".equals(meta.kind())) {
+                return play(data, id, seed); // NAT-10: a round-robin is not "the" tournament
+            }
+        }
         List<Fixture> all = fixtures(data, null);
         return all.isEmpty() ? null : play(data, all.get(0).competition(), seed);
     }
@@ -464,11 +485,11 @@ public final class Tournament {
     public static Result featured(SaveGame game, LocalDate today) {
         List<Result> all = all(game);
         for (Result r : all) {
-            if (WorldCupView.offered(r, today)) {
+            if (!r.roundRobin() && WorldCupView.offered(r, today)) {
                 return r;
             }
         }
-        return all.isEmpty() ? null : all.get(0);
+        return firstTournament(all);
     }
 
     /** NAT-08: true when a round of a tournament of the career ended in [from, to). */
@@ -619,6 +640,9 @@ public final class Tournament {
 
     private static boolean roundEndedIn(List<Result> results, LocalDate from, LocalDate to) {
         for (Result r : results) {
+            if (r.roundRobin()) {
+                continue;
+            }
             for (String round : ROUNDS) {
                 LocalDate end = roundEnd(r, round);
                 if (end != null && !end.isBefore(from) && end.isBefore(to)) {
@@ -637,7 +661,7 @@ public final class Tournament {
     public static List<String> weekLines(Result r, LocalDate from, LocalDate to, Function<String, String> name,
             Function<String, String> text) {
         List<String> out = new ArrayList<>();
-        if (r == null) {
+        if (r == null || r.roundRobin()) {
             return out;
         }
         for (String round : ROUNDS) {

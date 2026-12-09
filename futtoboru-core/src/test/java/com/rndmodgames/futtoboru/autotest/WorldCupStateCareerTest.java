@@ -53,7 +53,7 @@ class WorldCupStateCareerTest extends BaseTest {
     static void start() {
         run = Career1965.start();
         GameData data = DatabaseLoader.getInstance().getGameData();
-        competition = Tournament.competitions(data).get(0);
+        competition = Tournament.competitions(data).stream().filter(id -> id.startsWith("world-cup")).findFirst().orElseThrow();
         Tournament.Result r = Tournament.fromState(data, competition, null, run.game.getSeed());
         opens = r.opens();
         closes = r.closes();
@@ -129,7 +129,7 @@ class WorldCupStateCareerTest extends BaseTest {
         assertEquals(4, r.stage("quarter-final").size());
         assertNotNull(r.winner(), "a champion");
         assertEquals(r.stage("final").get(0).winner(), r.winner());
-        assertEquals(r.winner(), Tournament.all(run.game).get(0).winner(), "the career's view reads the saved edition");
+        assertEquals(r.winner(), Tournament.all(run.game).stream().filter(x -> !x.roundRobin()).findFirst().orElseThrow().winner(), "the career's view reads the saved edition");
         assertTrue(state.getPlayed().stream().anyMatch(m -> "instant".equals(m.engine())),
                 "a match of two squads in the game is played by the instant result: " + straight);
         for (String host : List.of(r.host())) {
@@ -163,7 +163,7 @@ class WorldCupStateCareerTest extends BaseTest {
         assertTrue(state.isSeededModel());
         playDays(old, middle, closes.plusDays(2));
         assertTrue(state.getPlayed().isEmpty(), "nothing is played on the new path");
-        Tournament.Result seen = Tournament.all(old).get(0);
+        Tournament.Result seen = Tournament.all(old).stream().filter(x -> !x.roundRobin()).findFirst().orElseThrow();
         Tournament.Result seeded = Tournament.play(DatabaseLoader.getInstance().getGameData(), competition,
                 old.getSeed());
         assertTrue(seen.complete());
