@@ -32,3 +32,8 @@ that did not return the sentence are marked "not re-readable". Vocabulary column
 
 ## Gaps for another lane
 Racing 1966-67 shape, Estudiantes pressing, River and Boca 1965-75, Dutch trap and pressing, West Germany libero 1972-74, English overlapping full-backs: need Wilson pieces or club history pages.
+
+## Fold (TAC-R2, 2026-12-09)
+- `incoming/TAC-R2/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/tactics_era_1965_75_TAC-R2.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

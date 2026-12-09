@@ -10,3 +10,9 @@ Sources read: es Wikipedia Copa_Argentina, Copa_Argentina_1969, Copa_Argentina_1
 
 ## Quota
 Not sourced. en wiki 1965_in_Argentine_football prints no foreigner rule; two searches found no 1960s rule (only a 1990s one: 5 foreigners per squad, naturalised/youth-trained not counted, El Grafico 1995 article snippet; not 1965-72). Lead: AFA Cronicas y Estadisticas PDFs (historical-lineups.com 1961/1965), not fetched.
+
+## Fold (RES-ARG-CUP, 2026-12-09)
+- `incoming/RES-ARG-CUP/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/arg_cups_1965_72_RES-ARG-CUP.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/arg_quota_1965_72_RES-ARG-CUP.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
