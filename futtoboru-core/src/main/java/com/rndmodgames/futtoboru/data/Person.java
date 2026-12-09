@@ -131,6 +131,8 @@ public class Person implements Serializable {
     private Integer legacyTrust;
     /** SUCC-02: the fan standing a predecessor's legacy left him at his club (points, may be negative); optional */
     private Integer legacyFans;
+    /** SUCC-06: the schooling path an heir had as a boy ({@code ground-staff}, {@code grammar}, {@code trade}); optional */
+    private String schooling;
     /** SUCC-08: his standing with the fans of each club he has held the top post at (club id to standing); optional */
     private java.util.Map<Long, ManagerFans> managerFans;
     /** CAREER-12: the retirement letters sent to him (1 may retire, 2 asked to); optional */
@@ -199,6 +201,14 @@ public class Person implements Serializable {
 
     public void setLegacyTrust(Integer legacyTrust) {
         this.legacyTrust = legacyTrust;
+    }
+
+    public String getSchooling() {
+        return schooling;
+    }
+
+    public void setSchooling(String schooling) {
+        this.schooling = schooling;
     }
 
     public int getLegacyFans() {

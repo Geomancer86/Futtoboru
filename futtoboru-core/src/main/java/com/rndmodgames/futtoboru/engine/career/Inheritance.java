@@ -64,9 +64,18 @@ public final class Inheritance {
      * @param playerPoints SUCC-08: the successor's own playing standing points at the club (an ex-player's carry-over)
      * @param legacyPercent SUCC-04: the share of the legacy (fame, committee trust, fans) that passes: 100, or less for
      *        an early hand-over (SUCC-07)
+     * @param trustBonus SUCC-06: committee trust points the man brings of his own, after the percent (a boyhood in the
+     *        club; negative for a young heir, Q-6)
+     * @param fansBonus SUCC-06: the same in fan standing points
      */
     public record Rules(String country, int year, String end, int seasons, int honours, String clubLanguage,
-            int yearsBeside, double fanPoints, double playerPoints, int legacyPercent) {
+            int yearsBeside, double fanPoints, double playerPoints, int legacyPercent, int trustBonus, int fansBonus) {
+
+        public Rules(String country, int year, String end, int seasons, int honours, String clubLanguage,
+                int yearsBeside, double fanPoints, double playerPoints, int legacyPercent) {
+            this(country, year, end, seasons, honours, clubLanguage, yearsBeside, fanPoints, playerPoints,
+                    legacyPercent, 0, 0);
+        }
 
         public Rules(String country, int year, String end, int seasons, int honours, String clubLanguage,
                 int yearsBeside, double fanPoints, double playerPoints) {
@@ -81,7 +90,13 @@ public final class Inheritance {
         /** @return these rules with {@code percent} of the legacy passing */
         public Rules withLegacyPercent(int percent) {
             return new Rules(country, year, end, seasons, honours, clubLanguage, yearsBeside, fanPoints, playerPoints,
-                    percent);
+                    percent, trustBonus, fansBonus);
+        }
+
+        /** @return these rules with the man's own trust and fan points added after the legacy share (SUCC-06) */
+        public Rules withBonus(int trust, int fans) {
+            return new Rules(country, year, end, seasons, honours, clubLanguage, yearsBeside, fanPoints, playerPoints,
+                    legacyPercent, trust, fans);
         }
     }
 
@@ -220,6 +235,8 @@ public final class Inheritance {
             trust = trust * rules.legacyPercent() / 100;
             fans = fans * rules.legacyPercent() / 100;
         }
+        trust += rules.trustBonus(); // SUCC-06: his own: a boyhood in the club, or a young heir's doubts
+        fans += rules.fansBonus();
         // SUCC-17: the same hand-over in levels and XP, per craft skill
         Map<String, CareerLevels.LevelPass> levels = new LinkedHashMap<>();
         for (String skill : CraftLearning.SKILLS) {

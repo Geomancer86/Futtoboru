@@ -18,6 +18,7 @@ import com.rndmodgames.futtoboru.data.jobs.JobApplication;
 import com.rndmodgames.futtoboru.data.jobs.Predecessor;
 import com.rndmodgames.futtoboru.data.jobs.SuccessionOffer;
 import com.rndmodgames.futtoboru.engine.career.CareerLanguages;
+import com.rndmodgames.futtoboru.engine.career.Heirs;
 import com.rndmodgames.futtoboru.engine.career.Inheritance;
 import com.rndmodgames.futtoboru.engine.committee.CommitteeManager;
 import com.rndmodgames.futtoboru.engine.country.CountryContext;
@@ -153,7 +154,53 @@ public final class Succession {
     /** SUCC-04: exactly what taking {@code man} as {@code kind} would pass and lose (null: nothing pending) */
     public static Inheritance.Preview preview(SaveGame game, Person man, String kind) {
         Inheritance.Rules rules = previewRules(game, man);
-        return rules == null || !Inheritance.isKind(kind) ? null : Inheritance.preview(game.getOwner(), man, kind, rules);
+        return rules == null || !Inheritance.isKind(kind) ? null
+                : Inheritance.preview(game.getOwner(), man, kind, heirRules(rules, game, man, kind));
+    }
+
+    /**
+     * SUCC-06 (Q-6): an heir's own marks on the rules: a boyhood in the club (his schooling) adds committee trust and
+     * fan standing; an heir under the data's minimum age loses trust and fan standing and carries only a share of the
+     * name. Any other kind keeps the rules as they are.
+     */
+    static Inheritance.Rules heirRules(Inheritance.Rules rules, SaveGame game, Person man, String kind) {
+        if (rules == null || !Inheritance.HEIR.equals(kind) || man == null) {
+            return rules;
+        }
+        String c = rules.country();
+        int y = rules.year();
+        int trust = Heirs.trustBonus(man, c, y);
+        int fans = Heirs.fansBonus(man, c, y);
+        int percent = rules.legacyPercent();
+        if (isYoungHeir(game, man, kind, rules)) {
+            trust += Heirs.youngTrust(c, y);
+            fans += Heirs.youngFans(c, y);
+            percent = percent * Heirs.youngLegacyPercent(c, y) / 100;
+        }
+        return rules.withLegacyPercent(percent).withBonus(trust, fans);
+    }
+
+    /** SUCC-06 (Q-6): true when an heir is under the minimum age of the data on the day */
+    static boolean isYoungHeir(SaveGame game, Person man, String kind, Inheritance.Rules rules) {
+        return Inheritance.HEIR.equals(kind) && rules != null
+                && Heirs.young(age(man, game.getGameDate()), rules.country(), rules.year());
+    }
+
+    /**
+     * SUCC-06 (Q-6): the why line of a young heir ("X is 16, under 21: the committee trusts him 5 less ..."), or null
+     * when he is not young or not an heir
+     */
+    public static String youngHeirLine(SaveGame game, Person man, String kind) {
+        Inheritance.Rules rules = previewRules(game, man);
+        if (!isYoungHeir(game, man, kind, rules)) {
+            return null;
+        }
+        String c = rules.country();
+        int y = rules.year();
+        return LanguageModLoader.format("succession_heir_young", age(man, game.getGameDate()),
+                com.rndmodgames.futtoboru.engine.career.FamilyRules.heirMinAge(c, y), -Heirs.youngTrust(c, y),
+                -(int) com.rndmodgames.futtoboru.engine.career.SuccessionRules.youngHeir("fan-tiers", c, y),
+                100 - Heirs.youngLegacyPercent(c, y));
     }
 
     /** SUCC-07: the why line of an early hand-over ("the legacy pays a share"), null when it costs nothing */
@@ -432,7 +479,8 @@ public final class Succession {
         }
         if (Inheritance.isKind(kind)) {
             // SUCC-02 (D83): the kind's share of the old man's skills, XP and legacy; the same function serves AI clubs
-            Inheritance.apply(old, man, kind, rules(old, gone, club, year, man).withLegacyPercent(legacyPercent(game)));
+            Inheritance.apply(old, man, kind,
+                    heirRules(rules(old, gone, club, year, man).withLegacyPercent(legacyPercent(game)), game, man, kind));
         }
         // SUCC-07: legacyFor carries the early hand-over cost; a kinded successor takes his legacy through Inheritance
         int fame = successful && !Inheritance.isKind(kind) ? legacyFor(game) : 0;

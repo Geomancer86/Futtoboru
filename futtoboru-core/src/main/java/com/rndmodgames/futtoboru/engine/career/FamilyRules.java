@@ -85,6 +85,19 @@ public final class FamilyRules {
         return num("marriage-reply-days", country, year, 30);
     }
 
+    /** SUCC-06 (Q-6): the youngest child offered as an heir card; under {@link #heirMinAge} he carries the penalty */
+    public static int heirYoungestAge(String country, int year) {
+        return num("heir-youngest-age", country, year, 16);
+    }
+
+    /**
+     * SUCC-06 (3.1): a schooling seed of a path ({@code ground-staff}, {@code grammar}, {@code trade}): {@code skill} is
+     * a craft skill id, {@code dressing-room}, {@code committee} or {@code fan-tiers}
+     */
+    public static int schoolingSeed(String path, String skill, String country, int year) {
+        return (int) TABLE.value("schooling", path + "." + skill, country, year, 0);
+    }
+
     public static boolean isPlaceholder(String key, String country, int year) {
         return TABLE.placeholder("family", key, country, year);
     }
