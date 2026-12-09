@@ -23,3 +23,8 @@ league_champion 7, league_runner_up 7 (English 4 divisions, Scottish 2, Argentin
 - Dates of the CWC final, Celtic's Zurich legs and the Fairs Cup final legs were not read (not in the part of the page returned): not stated.
 - Pack ids not matched: Manchester City (pack has only `ardwick`), Leyton Orient (`clapton-orient`), Morton, Independiente. Lineage not asserted. Manchester United = `newton-heath`.
 - Not covered (not fetched): biggest wins, later European rounds, Boca 1965 coach, captains of league champions other than Liverpool match line-ups.
+
+## Fold (RP-H16, 2026-12-08)
+- `incoming/RP-H16/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/golden_facts_RP-H16.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
