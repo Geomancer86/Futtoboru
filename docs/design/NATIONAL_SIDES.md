@@ -1,243 +1,253 @@
-# National sides: every era, with 1965-66 as the target (DSN-1965-NAT, D44/D72)
+# National sides: calendar, call-ups and the national-team job (NAT-DSN, D88)
 
-Status: **design only, nothing built.** Written 2026-12-06 against develop `69227b26a`; the code and data named below
-were read, nothing was run. Read with: ROADMAP D44 (call-ups before 1.0, a playable national side in 1.x) and D72
-(the 1965-66 era, four tiers, Argentina in T1), the gap analysis `futtoboru-private/modern-era/1965-66.html` (§3 rows
-"World Cup 1966", "British Home Championship", §5 row 8 "National teams: call-ups only"), and the sibling designs
-written alongside this one: [COMPETITIONS_V2](COMPETITIONS_V2.md) (group and knockout formats, which this page uses
-and does not redefine), [WORLD_1965](WORLD_1965.md) (the tiers and the ~70 countries), [CONTINENTAL_CUPS](CONTINENTAL_CUPS.md),
-[TRANSFERS_ABROAD](TRANSFERS_ABROAD.md), [ERA_RULES_1946_1966](ERA_RULES_1946_1966.md) (substitutes),
-[MANAGER_CAREER](MANAGER_CAREER.md) (the manager role and its dates), [ECONOMY_1965](ECONOMY_1965.md),
-[RESEARCH_PLAN_1965](RESEARCH_PLAN_1965.md); for bodies see [GOVERNING_BODIES](GOVERNING_BODIES.md).
+Status: **design only.** Written 2026-12-09 against develop `086129a09`. The code and data below were read; nothing was
+run. This page replaces the 2026-12-06 draft (DSN-1965-NAT, commit `9245a49c3`). That draft's seven answers (D73) still
+stand and are folded in. None of its NAT-02..16 cards was claimed, so §8 replaces that list. Where a card keeps its old
+meaning it keeps its old id.
 
-Producer's direction: national teams in every era; the national side is a 1.x feature (D44); 1965-66 is the first
-season with every ingredient, and Argentina is played as deep as England (D72 amendment). Gameplay > research (D72):
-where a sourced fact is missing, a `placeholder` (D30/D65) lets the feature land.
+Producer, 9 Dec (D88, D44's 1.x item pulled forward): "playable national sides now". That means a dated international
+calendar as data for every country (qualifiers, continental championships, cups, friendlies and tours, under their
+period names: the Jules Rimet Cup, the Campeonato Sudamericano), call-ups from all clubs, and a national-team job (squad,
+scouting, staff, the authority's budget, matches on ECS). No tournament or year in Java (D80). The work comes after the
+D85 cards.
 
-Facts marked *(verify)* are from general reference and go to the research batches of §8 before any core edit.
+Read with: [COMPETITIONS_V2](COMPETITIONS_V2.md) (formats: groups, knockout, replays, lots),
+[GOVERNING_BODIES](GOVERNING_BODIES.md) (the `internationals` and `eligibility` powers),
+[MANAGER_CAREER](MANAGER_CAREER.md) (the ladder, staff posts, job market), [TACTICS_MODERN](TACTICS_MODERN.md) (the
+tactics a side plays), [WORLD_1965](WORLD_1965.md) (tiers), [LEAGUE_DETAIL](LEAGUE_DETAIL.md) (detail per level),
+[ERA_RULES_1946_1966](ERA_RULES_1946_1966.md) (substitutes). **No history on this page is a fact for the game.** Every
+date, rule and name is "to be sourced" (§10) until research verifies it.
 
-## 1. What exists today (the starting point)
+## 1. What exists today
 
-| Piece (path:line) | What it does | Limit this page removes |
-|---|---|---|
-| `engine/internationals/CallUps.java:33-41` | on an international day the selectors pick the best men of a nationality among the game's clubs; a letter 7 days before (`NOTICE_DAYS`, :47), away on the day, +3 reputation (:62) | the side never plays: no result, no caps, no squad, no selector, no manager; only men at the game's clubs exist |
-| `CallUps.java:176-219` (`choose`) | score = ability + reputation (:231-238), `SCORE_MIN` 0.55, 11 men, at most 3 per club (`PER_CLUB`, :60); English gentleman-amateur bonus (:56); SFA ban for Anglos (:194-197) | one hard-coded rule set for 1888-92; no squad size, no reserves, no foreign-based men, no era selection policy |
-| `CallUps.java:221-225` (`nationality`) | the country a man can play for = his birth country | no parentage/residence rules, no "one country for life" (FIFA 1960s rules *(verify)*) |
-| `CallUps.java:92-104` (`from`) | reads every `international_match` record (date, home, away, venue, competition) | no score, no stage, no group, no kick-off, no tournament record |
-| `gamedata/core/internationals/home_championship.json:1-358` | 24 Home Championship fixtures, 23 Feb 1889 (:4) to 2 Apr 1892 (:345); all `confidence: placeholder`, no results kept (D17) | stops in 1892; no friendlies, no World Cup, no South America |
-| `engine/injuries/Availability.java:37, 120-123, 140-145` | reason `CALLED_UP`, for the match day only | a tournament keeps a man away for weeks (England squad together from early June 1966 *(verify)*); travel days are not counted |
-| `engine/team/TeamSheets.java:332-333` | a called-up man on the sheet shows `CALLED_UP` | fine as is; the length of absence comes from Availability |
-| `engine/FuttoboruGameEngine.java:984` | the daily step `internationals.callups` | stays; a new step plays the internationals of the day |
-| `engine/simulation/InstantMatchEngine.java:62, 106` and `MatchFixture.java:40` | the instant result plays a `MatchFixture(Club home, Club away, ...)` | a national side is not a `Club`: §5.5 adds a stand-in |
-| `data/Player.java:276-300` | call-up date, match id, active flag (optional in saves) | no caps, no international goals, no "last capped" |
-
-So today: a capped man is marked away and gains standing. Everything below is new.
-
-## 2. Who selects: committee, selector, national manager (by date and country)
-
-The side is picked by whoever held the power on that date. One record per country, dated rows, sourced
-(`gamedata/core/internationals/selection.json`, schema in §6):
-
-| Mode | What happens in game | Typical holder |
-|---|---|---|
-| `committee` | a selection committee meets (the FA International Selection Committee; SFA selectors); picks by club-match form, standing and region; trainer only, no tactics | the British associations to the 1950s-60s; most early associations |
-| `committee-manager` | a manager or coach advises, the committee still has the final say; tactics are the manager's | England 1946-62 (Walter Winterbottom with the committee *(verify)*); Scotland 1954-66 *(verify)* |
-| `manager` | the national manager picks squad and side alone | England from Alf Ramsey (appointed Oct 1962, in post May 1963, full selection power *(verify)*); Argentina's AFA coach (Juan Carlos Lorenzo for 1966 *(verify)*) |
-| `technical-commission` | a body appoints a coach per tournament, or a commission picks | South American associations at times, Brazil 1966 *(verify)*; Italy's joint commissioners *(verify)* |
-
-The 1965-66 table to research (B-NAT-1, §8): England `manager` (Ramsey); Scotland part-time manager Jock Stein
-1965, John Prentice 1966, SFA committee still choosing at times *(verify)*; Wales Dave Bowen part-time *(verify)*;
-Northern Ireland Bertie Peacock *(verify)*; Argentina AFA coach, several changes 1964-66 (José María Minella,
-Osvaldo Zubeldía, Lorenzo *(verify all)*). Countries without a row default to `manager` after 1950 and `committee`
-before (placeholder, D30).
-
-Link to [MANAGER_CAREER](MANAGER_CAREER.md): it owns the dated "first manager" fact per country for clubs (D72 Q2:
-the role appears from the earliest date research sources it). This page owns the same fact for national sides; the
-two tables share the person ids so a club manager who becomes national manager (Ramsey from Ipswich) is one Person.
-
-In game the player sees the selecting body in the letter: "The FA selection committee has chosen..." before 1963,
-"Mr Ramsey has named..." after. The why line (`CallUps.why`, :273) gains the selector's reason (form, a cup final, a
-debut).
-
-## 3. National squads for ~70 sides
-
-### 3.1 Tiers (D72 Q1, see WORLD_1965 for the list)
-
-| Tier | Where the men come from | Squad |
-|---|---|---|
-| T1 England, Scotland, (Wales, N. Ireland as Home nations inside the T1 world), Argentina | real men at the game's clubs (T1 pyramids) plus their men abroad (TRANSFERS_ABROAD: Italy-based Britons and Argentines) | chosen from the world each time; sourced 1965-66 pool of ~40 per country |
-| T2 Italy, Spain, West Germany, France, Netherlands, Portugal | men at the T2 top flights (squads there) plus sourced stars abroad | chosen from the world; sourced pool for the six 1966 finalists among them |
-| T3 rest of UEFA, CONMEBOL 9, Mexico | top-flight squads generated around sourced stars (WORLD_1965) | chosen from the world; sourced finalists' 22 (Brazil, Uruguay, USSR, Hungary, Bulgaria, Chile, Mexico, Switzerland) |
-| T4 rest of FIFA (Africa, Asia, CONCACAF beyond Mexico, Oceania) | no clubs: a **standing squad** of 22-25 men owned by the national side | 1966 qualifiers (North Korea a finalist; Australia, the African entrants who withdrew *(verify)*); generated men where unsourced (D65) |
-
-A T4 squad is a list of Persons with a `club` text only (a name, no Club object), ages, ratings and a strength. They
-age and are renewed each season by the same rules as AI youth (new men from the generator, D65); sourced men when
-research finds them.
-
-### 3.2 Strength without clubs
-
-Every side has `strength` (0..1) used by the instant result when no squad exists or for T4. Seeded from sourced
-results (Elo-style rating from the 1946-65 results file, RESEARCH_PLAN_1965 B-NAT-3), then moved by results in game.
-When a squad exists (T1-T3), strength = the chosen XI's ratings; the seed only covers missing men. Placeholder rule
-(D30): a T4 side with no results gets 0.25-0.40 by confederation.
-
-### 3.3 Squad size by competition and date
-
-| Competition | Squad | Substitutes |
-|---|---|---|
-| World Cup 1966 | 22 named before the finals *(verify)* | none (ERA_RULES_1946_1966) |
-| Home Championship 1965-66 | 11 + travelling reserves (12-16) | none in the championship *(verify)*; friendlies by agreement |
-| Friendlies 1960s | 16-18 | by agreement of both associations (often 1-2, often the goalkeeper) *(verify)* |
-| South American Championship | 22 *(verify)* | allowed from the 1950s *(verify)* |
-| 1888-1939 internationals | 11 + 1-2 reserves | none |
-
-Substitutes are read from ERA_RULES (country + competition), never hard-coded here.
-
-## 4. Competitions and fixtures
-
-All formats come from [COMPETITIONS_V2](COMPETITIONS_V2.md) (round robin, groups of four, knockout, replay, play-off
-on neutral ground, drawing of lots). This page only lists which competitions national sides play and their data.
-
-### 4.1 1965-66 and the summer after (the target)
-
-| Competition | Dates | Format | Facts *(verify all)* |
+| # | Where | What it does | Limit |
 |---|---|---|---|
-| World Cup 1966 qualifying | 1964-65 to late 1965 | groups by confederation, play-offs on neutral ground | ~70 entries; the African entrants withdrew over the single place shared with Asia/Oceania; North Korea qualified after beating Australia twice in Phnom Penh; a few play-offs fall in autumn 1965 (Bulgaria v Belgium in Florence, Dec 1965) |
-| World Cup 1966, England | 11-30 July 1966 | 16 finalists, 4 groups of 4 (two points a win, goal average), quarter-finals, semi-finals, third place, final; no substitutes; extra time then lots/replay in the knockout *(verify)* | Group 1 England, Uruguay, Mexico, France; Group 2 West Germany, Argentina, Spain, Switzerland; Group 3 Portugal, Hungary, Brazil, Bulgaria; Group 4 USSR, North Korea, Italy, Chile; grounds Wembley, White City, Villa Park, Hillsborough, Old Trafford, Goodison Park, Ayresome Park, Roker Park; final England 4-2 West Germany a.e.t. |
-| British Home Championship 1965-66 | Oct 1965 - Apr 1966 | round robin, 4 sides, 2 points a win, shared title on level points | England v Scotland at Hampden, 2 Apr 1966, 4-3 to England; England champions |
-| Friendlies | through the season and the 1966 pre-tournament tour | single matches | England's Scandinavia and Poland tour, June-July 1966 |
-| European Nations' Cup 1968 qualifying | from autumn 1966 | 8 groups; the 1966-67 and 1967-68 Home Championships are Group 8; quarter-finals over two legs; finals in Italy, June 1968 | Scotland beat England 3-2 at Wembley, 15 Apr 1967 |
-| South American Championship | none in 1965-66; 1967 in Montevideo (Jan-Feb 1967, round robin, Uruguay champions, Argentina second) | round robin | 1963 in Bolivia came before; extraordinary/irregular editions to be listed |
-| Copa Lipton and Copa Newton (Argentina v Uruguay) | irregular dates in the 1960s | single match or two legs | dates and results in B-NAT-2 |
-| Taça das Nações 1964 (Brazil) | June 1964 | round robin of 4 | Argentina won; history only |
+| E1 | `engine/internationals/CallUps.java` | Home Championship days (`home_championship.json`, 1889-92, placeholder): the best 11 of a nationality from every club; letter 7 days ahead; away for that day only; +3 reputation | the constants are Java: `PER_CLUB` 3, amateur bonus, SFA Anglo ban; nationality = birth country; the match is never played |
+| E2 | `WorldCup1966.java` (H-14a) | the 1966 fixtures from data (`tournament_fixture`, 32 rows, VERIFY-WC66); results come from a seeded strength model, a pure function of the seed (D17: no real score read) | a year in the class name; the model is not a match; nothing is saved, so a played match could not change it. **FIX-WC-DATA is turning it into dated tournament data now; this page builds on that** |
+| E3 | `WorldCupCallUps.java` (H-14b) | 22 men per finalist from every club (player and AI alike), `QUOTA` per line, away from day one until their side goes out, fame on return | a second selector beside E1; squad size and quotas are Java |
+| E4 | `WorldCupView` + `tables/competitions/WorldCupScreenTable` (H-14c) | groups, bracket, champions, "your men"; results up to today | 1966 only |
+| E5 | `system/data/NationalData` (NAT-01) + `internationals/competitions.json`, `selection.json`, `sides.json` | 3 tournament shapes (Home Championship, World Cup 1966, Nations' Cup 1968); selection rows (England 3, Scotland 2, Wales, Ireland, Argentina `technical-commission` from 1893 (placeholder), Uruguay); 19 sides with tier, strength, colours, grounds | loaded, read only by E2; the competitions carry int years and no name history; selection has no release rules beyond 3 booleans |
+| E6 | `engine/injuries/Availability.java:140` | `CALLED_UP` lasts 1 day | no assemble/release window |
+| E7 | `era/bodies.json` `powers: internationals` | which body holds the internationals power, by date (FA from 1872, placeholder) | no budget, no posts, no friendly rules |
+| E8 | `engine/jobs` (`JobManager`, `Approaches`, `SecretaryMoves`, `SecretaryFame`, `StaffPosts`, `StaffHire`, `StaffOverview`), `roles/ladder.json` | club posts by dated rows, adverts, offers, approaches by reputation, AI moves, fame once a season, 5 coaching posts with effects | every post belongs to a `Club`; the career assumes the player holds a club post |
+| E9 | `MatchFixture(Club home, Club away, …)`, `EcsMatchEngineAdapter`, `Club.tactics` | both engines play two `Club`s with sheets and tactics | a national side is not a Club |
+| E10 | `recruitment/Shortlists`, `WatchTrips`, `Perception`, `ClubJudges` | watch lists and perceived ratings per club | per club, not per national side |
 
-### 4.2 Every era
+Missing: an international calendar beyond 1966; windows, tours and friendlies; national fixtures that are actually
+played; caps; national managers (player or AI); national staff and budgets; tournament state in the save.
 
-| Era | National-side competitions | Data |
-|---|---|---|
-| 1872-1914 | England v Scotland from 1872; Home Championship from 1883-84; Copa Lipton from 1905, Copa Newton from 1906 (Argentina v Uruguay); first continental friendlies | `home_championship.json` grows past 1892 per pack; R-21 has the 15 Aug 1905 Copa Lipton 0-0 with XIs (`docs/data/staging/RESEARCH_R_21.md:21`) |
-| 1916-1939 | South American Championship from 1916; Olympic tournaments 1920-28; World Cups 1930, 1934, 1938; Central European International Cup from 1927 *(verify)* | R-113 lists Copa Newton/Lipton finals 1926-29 (`RESEARCH_R_113.md:43`), R-135 the 1942 editions (`RESEARCH_R_135.md:37`) |
-| 1946-1965 | Home Championships (1950 and 1954 doubling as WC qualifiers); World Cups 1950-62; European Nations' Cup 1960, 1964 | results only (D72 Q5: history, no full squads) |
+## 2. Data model (D80: data only; no country, tournament or year in Java)
 
-Each pack (D56) carries the internationals of its season; the call-up feature works the same in every era.
+All files live in `gamedata/core/internationals/`, plus season packs for editions (D56). Ids follow
+STAGING_SCHEMA_PROPOSALS (no placeholder years).
 
-## 5. Gameplay
+1. **Tournaments** (`competitions.json`, extended): `{id, nameHistory[{from, until, name}], kind, body, format{…COMPETITIONS_V2},
+   entry{…}}`. The name is the period's name, read by date. For example, the World Cup record carries "Jules Rimet Cup"
+   as the period name, and the Sudamericano becomes "Copa América" only from the sourced date. `from`/`until` become dates.
+   `format` and `entry` are dated blocks (`from`/`until`), so one record covers every edition.
+2. **Editions** (`tournament_edition`, in the pack of the season they open): `{id, tournament, host, opens, closes,
+   qualifying{groups, slots by confederation}, finals{groups as drawn}}`. A sourced edition holds the real draw and dates.
+   An edition beyond the packs, or one whose entrants changed in a diverged world, is **generated** from `format` + `entry`
+   (slots per confederation, seeded draw). FIX-WC-DATA's `tournament_fixture` rows stay as the sourced fixture list.
+3. **Windows and tours** (`windows.json`): `{id, body, from, until, kind: friendly|tour|qualifier|finals, months or
+   dates, assembleDays, releaseDays, maxMatches}`. These are the dated slots in which a body may play friendlies or
+   tour. Unsourced countries use confederation defaults marked `placeholder` (D30).
+4. **Release and selection rules** (`selection.json`, extended per body and date): `mode`
+   (`committee|committee-manager|manager|technical-commission`), `person`, `clubMustRelease`, `leagueStops` (per
+   competition kind: `home-championship`, `qualifier`, `finals`, `friendly`), `perClub`, `squad` per kind, `quota`,
+   `picksAbroad`, `eligibility` (birth, parentage, residence, one-country rule), `playerMayRefuse`, `matchFee`,
+   `amateurOnly`. The Java constants of E1 and E3 move here; their values are the first rows.
+5. **The national job** (`posts.json`, per body and date): `{body, from, until, posts[{id: manager|coach|selector|assistant|trainer|physio|doctor|scout,
+   count, appointedBy: committee|council|president, contractMonths}], budget{currency, perYear, covers[]},
+   dualRole: allowed|forbidden|part-time, friendlyRule: body-arranges|manager-proposes|committee-approves}`. Money
+   uses the currency and inflation rails (ERA_ECONOMY_MONEY). Each staff post's effect reuses `StaffPosts` and adds one
+   new post, `doctor` (§4.3).
+6. **Sides** (`sides.json`): keeps tier, strength (seed only), colours and grounds; adds `body` (the selecting authority)
+   and `standingSquad` for T4 sides with no clubs in the game (D73 Q2: generated names, sourced where found).
 
-### 5.1 Club and country clashes, call-up costs
+Runtime, saved per world:
+- `NationalSideState` per country: manager id, staff ids, squad ids, watch list, `List<Tactic>`, aims, budget ledger,
+  form/strength.
+- `TournamentState` per live edition: tables, played matches, bracket, entrants.
+- `NationalRecord`: results, scorers, caps, honours. Its "before the start" part is seeded from history (results only,
+  D73 Q4) through `history/` (D17).
 
-- A call-up keeps a man away for the **days the association names** (`assemble`, `release` on the fixture), not
-  only the match day: Home Championship 1-3 days (travel); a summer tournament for weeks; a South American trip
-  longer. Availability adds a dated window (replaces the one-day `CALLED_UP` rule, `Availability.java:120`).
-- Clubs had no right to refuse in Britain by the 1960s, but League matches were played on international Saturdays
-  (only the Home Championship v Scotland sometimes moved fixtures) *(verify)*. Rule data: per association and date,
-  `clubMustRelease` and `leagueStops` (true/false).
-- `PER_CLUB` (:60) becomes a per-era value; the 3-man limit stays for 1888-92.
-- Cost to the club: the lost man on match day, an injury risk with his country (injury comes back to the club with
-  a letter), fatigue for the next Saturday. Compensation: none in Britain then *(verify)*; an insurance/fee line goes
-  into ECONOMY_1965 only if research finds one.
-- The player's lever: as secretary/manager he may **ask the selectors to spare a man** (a cup tie, a relegation
-  fight). The request costs standing with the association (GOVERNING_BODIES §4 offices) and works more often with a
-  committee than with Ramsey-era managers. Placeholder chances (D30).
-- Foreign-based men (Italy's oriundi rules, Britons at Italian clubs, Argentines abroad): the selecting body decides
-  if they are eligible; Argentina used home-based men in 1966 *(verify)*; data field `picksAbroad` by date.
+## 3. Call-ups from every club (player and AI alike)
 
-### 5.2 Capped men: fame and value
+- **One selector.** `NationalSelection` replaces the two pickers. For each fixture or tournament, the body's selection
+  row on that date gives the squad size, quotas, per-club cap, eligibility and abroad rule. The selector (committee or
+  manager, player or AI) picks a squad from **every club in the world** at Squads-detail or above (LEAGUE_DETAIL), plus a
+  T4 standing squad. Committee picks weigh form, standing and region. A manager's picks weigh ability through his own
+  perception (§4.2) and his trait.
+- **Away window.** A called-up man is away from `assemble` to `release` (E6 becomes a dated window). A tournament keeps
+  him away until his side goes out. The club gets a letter, and the team sheet shows "Called up (until …)".
+- **League stops or not.** This is data per body and kind (`leagueStops`), and **research decides** (§10). Where the
+  league stops, `CompetitionScheduler`/`AuthorityManager` leave that day free for every club. Where it plays on, clubs
+  lose their men, as happened in history.
+- **Club levers (D73 Q3):** the player may ask the selectors to spare a man (it costs standing with the body and works
+  more often with a committee). There is no flat refusal unless `playerMayRefuse`. An injury picked up with the country
+  comes back to the club with a letter, along with fatigue for the next match. AI clubs ask to spare men by the same rule
+  (D31).
+- **Caps and fame:** `caps`, `intGoals`, `firstCap`, `lastCap` per country on Player (optional fields, so no save bump).
+  A man gains reputation per appearance, with a first-cap bonus and a medal fame event. Transfer value reads caps
+  (TRANSFERS_ABROAD).
 
-- New on Player (optional in saves): `caps`, `intGoals`, `firstCap`, `lastCap`, by country. Sourced caps before the
-  start are part of the start pack (RESEARCH_PLAN_1965).
-- Each appearance: reputation as today (+3), plus a first-cap bonus; a World Cup winner's medal is a fame event (news,
-  standing for life).
-- Value: the transfer AI (TRANSFERS_ABROAD) reads caps as a fame factor in asking price and in foreign clubs'
-  interest (World Cup stars sought by Italian and Spanish clubs after July). Wages ask more after a call-up (ECONOMY_1965,
-  contracts).
-- Match fees for internationals (paid by the association, not the club; FA paid £60 a cap in 1966 *(verify)*) go to
-  the man, a news line only.
+## 4. The national-team job (player)
 
-### 5.3 Results via the instant result
+### 4.1 Getting it
+A national post appears on the job board only when the body's row on that date has a post the game can play: `manager`
+or `coach`, or in a `committee-manager` era the manager who advises (he sets tactics; the committee has the final say on
+the XI). An `Approaches`-style offer comes by reputation when the post falls vacant, and the player may also apply.
+`SecretaryMoves` fills the post for AI candidates by the same weighing. **Club and country at once** only where `dualRole`
+allows it on that date. Otherwise, taking the post leaves the club (Succession handles the club side). A career may
+then run **without a club**: the national desk replaces the club menus (card NAT-14a).
 
-Every international is played by the instant result (`InstantMatchEngine.play`, :106), never the full match engine in
-1.0. Inputs: the chosen XI's ratings (or strength for T4), home advantage, tournament neutral grounds, substitutes
-from ERA_RULES. The result goes to the history store (§5.6) and the news. The match engine (ECS) is reserved for the
-national-manager career (§5.4).
+### 4.2 Squad and scouting
+- **Pool screen:** every eligible man, with filters (position, age, club, league, abroad, caps). Each man's rating is
+  shown in words + 1-5 stars (D46), with the spread following the observer (`PerceptionStars`: the manager's own
+  judgment, sharpened by his scouts' reports). Unknown men show a wide spread.
+- **Watch list:** `Shortlists` keyed by the national side. Scouts go on watch trips to club matches (`WatchTrips`,
+  reach by skill).
+- **Pick:** squad of N (rows), then XI and bench on the team sheet. Every pick shows a why line ("form: 4 goals in 3",
+  "his club would not release him").
 
-### 5.4 Optional national-manager career (later, 1.x)
+### 4.3 Staff and budget
+The staff screen reuses `StaffOverview`/`StaffHire`, with posts from `posts.json` on that date: assistant (second
+string in camp), trainer (fitness), physio (injury days cut, as at clubs), doctor (new: a fitness verdict on doubtful
+men before the squad is named), scouts (reach and spread). Each man is rated in words + stars. Wages and camp, travel
+and friendly costs are paid from the body's dated budget, and a ledger shows them. Overspend behaviour is producer
+question Q-6.
 
-From D44 (2): a separate mode or a job offer inside the club career (MANAGER_CAREER owns the job market). The player
-picks the squad, the side and the tactics; the board is the association; aims per tournament (qualify, reach the
-quarter-final); in `committee` eras the player is the trainer and can only advise. No club to run: the calendar is
-fixtures plus scouting club matches. Not in the first cards.
+### 4.4 Friendlies, matches, press, success
+- **Friendlies and tours:** these fall inside the body's windows and follow its `friendlyRule`. The player proposes an
+  opponent and the opponent's body answers by its own windows and reputation (the `FriendlyArranger` letter flow,
+  generalised). In committee eras the body arranges them.
+- **Match:** the side plays through a transient Club stand-in (D73 decision §5.5: id from the country, the chosen men,
+  no finances, never saved as a club). The player gets his sheet and tactics on ECS (default) or Classic, the watch
+  screen and the era gates of TACTICS_MODERN. CAL-WATCH applies: watched and unwatched give the same record.
+- **Press:** a press letter before and after each match, and tournament previews (the club press paths, keyed by side).
+- **Success = reputation:** the body sets an aim per edition (qualify, a round) and per window. `NationalFame`
+  (`SecretaryFame`'s rule shape) moves `Person.reputation` after each edition and once a year. Missing aims costs the
+  body's confidence and can end in dismissal (Q-7). Every word and star on the job's screens follows D46.
 
-### 5.5 Engine stand-in: a national side as a team
+## 5. AI national managers (D31)
 
-`MatchFixture` takes two `Club`s (`MatchFixture.java:40`). Recommended: a `NationalSide` that builds a transient
-`Club` (id `nat-<country>`, the chosen XI as players, no finances, never saved as a club) so the instant result,
-team sheets and news work unchanged. The men stay members of their real clubs; the stand-in only references them.
+Every side has a manager or selector `Person` from the selection rows: sourced where known, generated otherwise (D65).
+The AI picks its squad with the same `NationalSelection` and plays tactics from `AiTactics` dated identities (TAC66,
+D86 national identities). It arranges friendlies inside its windows and hires staff within its budget. It is appointed
+and dismissed by the same aims and confidence the player faces. Club and national posts trade men both ways
+(`SecretaryMoves` weighs national posts too). In committee eras the AI "selector" is the committee itself, and no
+person is judged.
 
-### 5.6 History records
+## 6. Tournaments: full or background
 
-Kept as data, saved per world: every international (date, sides, venue, score, scorers, competition, stage), caps by
-man, the honours of each side (World Cup, Home Championship shared titles, Copa América, Copa Lipton/Newton), records
-(most caps, top scorer, biggest win). The 1872-1965 sourced results seed it (results only, D72 Q5); a diverged world
-(WORLD_DIVERGENCE) writes its own after the start.
+- **The player's side in an edition:** each of its matches is a full match day (sheet, tactics, ECS or Classic, press).
+  The other matches of that edition are played on the same day by the instant result with the AI-chosen XIs, so the
+  engine path is the same as for club background matches (Q-3). The tables and bracket go in `TournamentState`.
+- **Player's side not in:** the whole edition runs in the background through the instant result with chosen XIs, or
+  through strength for T4 sides with no squad. A club-career player may follow his country's matches on the watch
+  screen (D73 Q5).
+- **The club season around it:** the calendar reads `leagueStops` and the window dates. A summer finals tournament keeps
+  the called-up men away (E3's rule, now from data).
+- **Old saves (Q-8):** an edition already under way at load keeps the H-14a seeded model; the next edition uses
+  `TournamentState`.
 
-## 6. Data shape (proposal)
+## 7. Save impact, randomness, guards
 
-- `internationals/<competition>.json`: the `international_match` record keeps today's five fields (`CallUps.from`,
-  :92) and adds `kickOff`, `stage`, `group`, `assemble`, `release`, `neutral`, `score` (history only, D17: no result
-  for future fixtures of the start season), `sources`, `confidence`.
-- `internationals/competitions.json`: tournaments as COMPETITIONS_V2 records (format, groups, tie-breaks).
-- `internationals/selection.json`: `{country, from, until, mode, person, clubMustRelease, leagueStops, picksAbroad,
-  sources, confidence}`.
-- `internationals/sides.json`: `{country, tier, strength, colours, home grounds, standingSquad[] for T4}`.
-- Ids: `wc-1966-g1-england-v-uruguay` style, no placeholder years (STAGING_SCHEMA_PROPOSALS).
+- `SAVE_VERSION` 14 → 15 at NAT-08 (TournamentState) and 15 → 16 at NAT-14a (a career without a club, the player's
+  national post). Each step has a `SaveMigrations` entry plus a fixture save in `src/test/resources/saves/`. A save
+  without national state builds it from data on load. Caps, watch lists and staff are optional fields (no bump).
+- Random streams fork as `nat:<country>:<date>` for selection, `tour:<edition>:<fixture>` for matches and
+  `draw:<edition>` for generated draws. Same seed = same calendar.
+- **D80:** tournaments, countries, years, squad sizes, quotas and release rules all live in data. `WorldCup1966`,
+  `CallUps` and `WorldCupCallUps` constants go down the ratchet (`hardcode-baseline.json`). A Testland national side
+  plays a fictional tournament from data (DC-01's allowlist may only shrink).
+- **D17:** real scores live only in `history/` and calibration tests. A sourced edition gives the draw and the dates,
+  never the results. England are not scripted to win 1966.
+- **D46:** men, staff, sides (the national standing), aims and the job offer all use words + 1-5 stars.
 
-## 7. Build cards (~45 min each, dependency order)
+## 8. Cards in build order (each under 45 min; Sonnet unless marked)
 
-| # | Card | Needs | What |
+| Card | Goal | Deps | Done for the player |
 |---|---|---|---|
-| NAT-01 | data shape | - | the four files of §6 with a loader; `home_championship.json` unchanged and still read; schema test |
-| NAT-02 | multi-day call-up | NAT-01 | `assemble`/`release` window in Availability and CallUps; the day rule kept as the default |
-| NAT-03 | selection by era | NAT-01 | `selection.json` drives committee/manager mode; letter text per mode; `PER_CLUB`, amateur bonus, SFA ban move to data |
-| NAT-04 | squad then XI | NAT-03 | squad of N (§3.3), XI from it; reserves stay with the squad |
-| NAT-05 | NationalSide stand-in | NAT-04 | transient Club for the instant result (§5.5); test that no club is saved |
-| NAT-06 | play internationals | NAT-05 | daily step after `internationals.callups` plays today's fixtures by the instant result; news line |
-| NAT-07 | caps and fame | NAT-06 | Player caps fields (optional in saves), reputation, first-cap bonus |
-| NAT-08 | T4 standing squads and strength | NAT-01 | `sides.json` standing squads, strength seed; instant result with strength for missing men |
-| NAT-09 | history store | NAT-06 | results, caps, honours; history screen (one table per side) |
-| NAT-10 | Home Championship as a table | NAT-06 | round robin standings with shared titles; works for 1888-92 data too |
-| NAT-11 | World Cup 1966 qualifying (history) + finals | NAT-10, COMPETITIONS_V2 groups | the 16 finalists, groups, knockout, no substitutes; summer break in the club calendar |
-| NAT-12 | Argentina at England depth | NAT-03, NAT-06 | AFA selection rows, Copa Lipton/Newton, the 1967 South American Championship, the 1966 quarter-final as history and as a fixture of the start world |
-| NAT-13 | ENC 1968 qualifying | NAT-10 | Home Championships 1966-67/1967-68 as Group 8; other groups AI |
-| NAT-14 | club/country levers | NAT-02 | "ask to spare a man", injury-with-country letter, fatigue |
-| NAT-15 | value from caps | NAT-07, TRANSFERS_ABROAD | caps in asking price and foreign interest |
-| NAT-16 | national-manager career | NAT-11, MANAGER_CAREER | later 1.x, own design pass first |
+| NAT-02 CAL-SCHEMA | tournament `nameHistory` and dated blocks, `tournament_edition`, `windows.json`, `posts.json` and selection rule fields in the loader + `validate.py`; no behaviour | FIX-WC-DATA | nothing visible; validate passes sample rows |
+| NAT-03 SELECT-DATA | E1 constants (per club, amateur bonus, SFA ban, side size) into selection rows; letter text by `mode` | 02 | the letter says "the selection committee has chosen" or "Mr X has named" as the date demands; ratchet lower |
+| NAT-04 ONE-SELECTOR | `NationalSelection` replaces the pickers of `CallUps` + `WorldCupCallUps`: squad N and quotas from rows, XI from the squad, every club | 03 | same men picked for 1889 and 1966 on a fixed seed (re-pin on purpose) |
+| NAT-05 AWAY-WINDOW (**Opus**: seeded schedule) | `assemble`/`release` window in Availability; `leagueStops` keeps league fixtures off stopping days | 02 | a man is away for the named days; a stopping league has no fixture that day |
+| NAT-06 STAND-IN (**Opus**: engine) | national side → transient Club for `MatchFixture` on instant and ECS, with its tactics; never saved | 04 | unit: an international plays on both engines; save has no extra club |
+| NAT-07 PLAY-INTL | daily step `internationals.play` (+ `day_order.txt`) plays today's internationals; result to `NationalRecord`; paper line | 06 | the Home Championship and friendlies have scores and scorers in the paper |
+| NAT-08 TOURN-STATE (**Opus**: saves) | `TournamentState` saved; background matches by the instant result with chosen XIs; save v15 + migration (an edition under way keeps the seeded model) | 07, FIX-WC-DATA | a 1966 career plays the World Cup from real fixtures; old save loads |
+| NAT-09 CAPS | caps, goals, first/last cap on Player; fame; player profile line | 07 | a profile shows "12 caps, 3 goals for Scotland" |
+| NAT-10 RR-TABLE | round robin table with shared titles from `format` (any body) | 08 | Home Championship table on the Competitions screen |
+| NAT-11 GEN-EDITIONS | editions beyond the packs from `format` + `entry` (confederation slots, seeded draw, qualifiers); Testland tournament test | 08 | a 1969 career gets 1970 qualifiers and finals |
+| NAT-12 AI-WINDOWS | AI friendlies and tours inside dated windows | 07 | the paper reports friendlies and tours in their windows |
+| NAT-13 AI-MANAGERS | a manager Person per side (rows or generated), AI squad by trait, AI tactics identity, appointment and dismissal by aims (`NationalFame`) | 04, 07 | the paper reports "X appointed manager of Wales"; the side's style follows him |
+| NAT-14a NO-CLUB-CAREER (**Opus**: saves) | the player may hold a national post with or without a club; save v16; the national desk replaces the club menus when he has no club; Continue runs days the same | 08 | a career continues after leaving the club for the country; old saves load |
+| NAT-14b JOB-OFFER | national posts on the job board, offers by reputation, applications, `dualRole` check from data | 13, 14a | the player gets "The Association invites you to manage …", with the why line |
+| NAT-15 SQUAD-SCREEN | pool with filters, words + stars by perception, watch list, pick N then XI; headless layout test | 04, 14a | the player names his squad from every eligible man |
+| NAT-16 NAT-STAFF | national posts on the staff screen (assistant, trainer, physio, doctor, scouts) via `StaffHire`; doctor effect; headless layout test | 02, 14a | the player hires a physio paid by the Association |
+| NAT-17 NAT-BUDGET | body budget rows, ledger, overspend rule (Q-6) | 16 | the desk shows money left this year |
+| NAT-18 NAT-FRIENDLIES | player arranges friendlies and tours within the body's rule | 12, 14b | the player books a friendly in a window; the reply follows the rule |
+| NAT-19 NAT-MATCHDAY | the player's international on the full match day: sheet, tactics, watch, press before and after | 06, 15 | the player watches his country play on ECS |
+| NAT-20 NAT-FAME | aims per edition, `NationalFame` → reputation, confidence, dismissal letter | 13, 19 | after a failed campaign the board writes; reputation moves |
+| NAT-21 FULL-TOURN | the player's side plays every tournament match on match day; the rest in the background | 08, 19 | the player manages a nation through a whole finals tournament |
+| NAT-22 CLUB-LEVERS | ask to spare, injury-with-country letter, fatigue; AI clubs ask too | 05 | the player can ask the selectors to spare his centre half for a cup tie |
+| NAT-23 NAT-HISTORY | per side: results, caps leaders, honours; headless layout test | 08, 09 | a history page per nation |
+| NAT-D-ENG / -SCO / -ARG | promote research: calendar, windows, selection and release rows, posts, budgets (data cards, `assign_ids.py`) | 02, research | each country's internationals follow sourced dates and rules |
+| NAT-24 NAT-START (if Q-1 = B) | New Career: start as a national manager where the start date's row allows | 14b | pick "Scotland, 1965" on New Career |
 
-## 8. Research batches (to RESEARCH_PLAN_1965, not done here)
+Order: 02 → 03 → 04; then 05 and 06 in parallel; then 07 → 08; then 09-13; then 14a → 14b; then 15-18; then 19 →
+20/21; 22, 23 and the data cards whenever their deps land.
 
-- B-NAT-1: who selected, by country and date (England, Scotland, Wales, N. Ireland, Argentina first; then the 16
-  finalists of 1966).
-- B-NAT-2: Argentina's internationals 1946-67 with XIs where albicelestes prints them, Copa Lipton/Newton dates,
-  the 1966 squad and the quarter-final (23 July 1966, Wembley, 1-0 to England, Rattín sent off *(verify)*).
-- B-NAT-3: results 1946-65 for every side of the ~70 (strength seed); RSSSF.
-- B-NAT-4: 1966 squads of the 16 finalists (22 each) and the Home nations' 1965-66 caps.
-- B-NAT-5: release rules and match fees (FA, SFA, AFA) in the 1960s.
+## 9. Producer questions (recommended first)
 
-## 9. Open questions (recommended answer first)
+**Round 1**
+1. **Q-NAT-1: How is the job entered?** A: through the job board and offers inside a running career only. B: A plus a New
+   Career start as national manager (card NAT-24). C: New Career only.
+2. **Q-NAT-2: Committee eras (no manager post).** A: the game offers only what the era had: in a `committee-manager`
+   era the player advises and sets tactics, and in a `committee` era no national job exists. B: A plus a seat on the
+   selection committee (a vote among selectors). C: modern manager powers in any era, as a labelled anachronism setting,
+   off at New Game.
+3. **Q-NAT-3: Engine for background internationals.** A: the instant result with the AI-chosen XIs, so national matches
+   take the same path as club background matches. B: keep the seeded strength model (H-14a) for background editions.
+   C: unwatched ECS for every match.
+4. **Q-NAT-4: Squad pool.** A: every eligible man at Squads detail or above, plus generated men (labelled) for sides
+   short of men. B: Full-detail leagues only. C: A plus "unknown" men a scout may discover abroad.
 
-**Decided (D73, producer 2026-12-06):** all seven as recommended.
+**Round 2**
+5. **Q-NAT-5: Perception for the national manager.** A: his own judgment plus his scouts' reports, with the spread
+   following the observer (as at clubs). B: every man known exactly to the national manager.
+6. **Q-NAT-6: Budget overspend.** A: a hard cap, with a "request more" letter that the body may grant. B: overspend is
+   allowed and costs the body's confidence. C: no budget limit (wages only).
+7. **Q-NAT-7: Aims and dismissal.** A: an aim per edition and per window, with confidence like a club board, so
+   dismissal is possible mid-contract. B: judged only when the contract ends. C: never dismissed.
+8. **Q-NAT-8: Old saves in the middle of a 1966 World Cup.** A: keep the seeded model for that edition, with state from
+   the next edition on. B: rebuild the edition state on load from the seeded model.
 
+**Round 3**
+9. **Q-NAT-9: Calendars of unresearched countries.** A: confederation default windows marked `placeholder` (D30), so
+   every side plays. B: no internationals until sourced (sides appear only in tournaments). C: tournaments only, no
+   friendlies.
+10. **Q-NAT-10: Following your country as a club manager.** A: optional watch of every match of your nation (CAL-WATCH
+    byte-identical). B: finals matches only. C: results only.
+11. **Q-NAT-11: The national desk without a club.** A: one desk (calendar, pool, watch list, staff, budget, press),
+    with the club menus hidden and the club world still visible read-only. B: the full club menus stay with an "advisor"
+    link to one club.
+12. **Q-NAT-12: Playable sides.** A: any side whose body has a playable post on the date and some men in the game (T1-T3
+    by default; T4 standing squads also playable). B: T1 only first (England, Scotland, Wales, Ireland, Argentina).
+    C: every FIFA member.
 
-1. **When is NAT-06 (internationals played) in the build?** Recommended: with the 1965 engine generalisation (D72
-   Q6), before the national-manager career; call-ups alone stay for 1.0 (D44).
-2. **Does a T4 side need named men?** Recommended: yes, generated names (D65) for a 22-man standing squad, sourced
-   where research finds them; otherwise the World Cup news has no scorers.
-3. **Can the player refuse a call-up?** Recommended: no flat refusal in Britain 1965 (historical), only "ask to spare"
-   (§5.1); a world setting (WORLD_SETTINGS) may allow it.
-4. **Do the 1965-66 qualifiers already played before the start count as history?** Recommended: yes, the start pack
-   holds them with scores; only the late play-offs after the start date are played.
-5. **Does the World Cup run in the summer break with the player watching only?** Recommended: yes in the club career
-   (results by day, news, his men away), with an option to follow England's matches by the instant result screen.
-6. **Wales and Northern Ireland: Home nations inside T1 or T3?** Recommended: T1 for selection (their men are in the
-   English and Scottish pyramids), no national league of their own (WORLD_1965).
-7. **Eligibility rules (birth vs parentage vs residence, one country for life):** Recommended: birth country as
-   today, plus a sourced exceptions list (oriundi, Anglo-Argentines); full FIFA rules later.
+## 10. Research asks (to RES-NAT-ENG / RES-NAT-SCO / RES-NAT-ARG; history decides, not the producer)
+
+| Ask | Lane |
+|---|---|
+| Who picked the side, by date: committee, manager and their powers (Winterbottom 1946, Ramsey 1963 full power?; SFA selectors and the first Scotland manager 1954?, Stein 1965, Prentice 1966; AFA coaches 1958-70: Minella, Zubeldía, Lorenzo, Renato Cesarini, Pedernera?) | all three |
+| Did the league stop on international days 1965-70 (Home Championship, qualifiers, friendlies)? Were clubs bound to release men? Was there a per-club limit? How many days in camp before a match, and when were men released? | all three |
+| Did a club manager hold the national post at once (Stein at Celtic in 1965? Zubeldía at Atlanta?), and was it part-time? Gives `dualRole` per body and date | SCO, ARG |
+| National staff by date (trainer, physio, doctor, scouts, assistant) and who paid them; the body's budget or international committee spend | all three |
+| Friendly windows and tours 1965-70, and who arranged them (the FA International Committee; the AFA's tours); England's June-July 1966 tour | all three |
+| Period names and dates: Jules Rimet Cup, Campeonato Sudamericano (extraordinary editions), Copa Lipton and Copa Newton, the Home Championship as Nations' Cup 1968 Group 8; the 1970 qualifying format and slots by confederation | ENG, ARG |
+| Squad sizes and substitutes by competition (1966 finals 22; Home Championship reserves; friendlies by agreement) | ENG, SCO |
+| Eligibility: birth, parentage, residence, one-country rule (FIFA 1960s); Argentina's men abroad (picked or not, 1966) | ARG |
+| Caps and international goals of the men in the 1965 start packs (for `NationalRecord` and Player caps) | all three |
+| Match fees per cap (FA, SFA, AFA) | all three |

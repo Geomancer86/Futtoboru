@@ -738,7 +738,7 @@ public class GameData {
                 "delegable", "bool!", "weights", "obj:delegation_weights", "confidence", "enum:data_confidence!",
                 "sources", "strs!", "notes", "str");
         // GP-16: the one-time help line of a letter kind (`letter` = the message type, `text` = a bundle key)
-        spec("letter_help", "id", "str!", "letter", "str!", "text", "str!", "confidence", "enum:data_confidence!",
+        spec("letter_help", "id", "str!", "letter", "str", "kindPrefix", "str", "kindSuffix", "str", "text", "str!", "confidence", "enum:data_confidence!",
                 "sources", "strs!", "notes", "str");
         // DEL-01a: a delegation scorer's placeholder weights (discipline; supporters' petition)
         spec("delegation_weights", "absence", "num", "lateTrain", "num", "drink", "num", "repeat", "num", "faPending",

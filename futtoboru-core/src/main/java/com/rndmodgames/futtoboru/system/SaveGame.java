@@ -147,6 +147,20 @@ public class SaveGame implements Serializable {
         return seenLetterKinds;
     }
 
+    /**
+     * POL-26b (QOL-B3a): the matches whose unpicked team sheet already stopped a run (once per match, kept across a
+     * load). Optional: null in older saves ({@link #getSheetStoppedMatches()} makes it), so no save version bump.
+     */
+    private List<Long> sheetStoppedMatches;
+
+    /** @return the ids of the matches whose unpicked-sheet stop was already given (never null; mutable) */
+    public List<Long> getSheetStoppedMatches() {
+        if (sheetStoppedMatches == null) {
+            sheetStoppedMatches = new ArrayList<>();
+        }
+        return sheetStoppedMatches;
+    }
+
     /** FS-01: the guided pre-season's progress. Optional: null in older saves ({@link #getPreseason()} makes it). */
     private com.rndmodgames.futtoboru.data.PreseasonProgress preseason;
 
