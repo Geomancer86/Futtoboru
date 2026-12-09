@@ -804,10 +804,21 @@ public class NewCareerScreen implements Screen {
         return cell.prefWidth(width).maxWidth(width).minWidth(UiTheme.space("none")).fillX();
     }
 
-    /** the year the chosen season starts (1888 before one is chosen) */
+    /** the year the chosen season starts (before one is chosen: the newest start card's year, from the data) */
     private int careerStartYear() {
         Season season = choices.season();
-        return season != null && season.getStartDate() != null ? season.getStartDate().getYear() : 1888;
+        if (season != null && season.getStartDate() != null) {
+            return season.getStartDate().getYear();
+        }
+        java.time.LocalDateTime newest = null;
+        if (seasons != null) {
+            for (SeasonOption o : seasons) {
+                if (o.startDate() != null && (newest == null || o.startDate().isAfter(newest))) {
+                    newest = o.startDate();
+                }
+            }
+        }
+        return newest != null ? newest.getYear() : java.time.LocalDate.now().getYear();
     }
 
     // step 3: a card per country, with what it adds
