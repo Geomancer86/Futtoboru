@@ -39,3 +39,14 @@ def test_a_bad_kind_overlap_and_missing_numbers_are_errors():
 
 def test_no_stages_is_fine():
     assert errors({"first": {"id": "a"}, "second": {"id": "b"}}) == []
+
+
+def test_1970_to_1972_blocks_pass_and_a_mini_league_needs_its_place():
+    arg = [e for e in json.loads(LEAGUES.read_text(encoding="utf-8")) if e["id"] == "argentine-primera-division"][0]
+    first = {b["from"]: b for b in arg["split"]["first"]["stages"]}
+    assert [s["kind"] for s in first["1970"]["stages"]] == ["round-robin", "mini-league"]
+    assert first["1971"]["stages"][0]["legs"] == 2
+    second = {b["from"]: b for b in arg["split"]["second"]["stages"]}
+    assert second["1972"]["stages"][1]["kind"] == "semi-final"
+    bad = {"first": {"stages": [block("1970", "1970", [{"kind": "mini-league", "clubs": 4}])]}}
+    assert "`position`" in "\n".join(errors(bad))

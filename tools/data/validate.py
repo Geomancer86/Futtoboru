@@ -1044,7 +1044,7 @@ QUALIFICATION_FALLBACKS = {"NEXT_PLACE", "RUNNER_UP", "NONE"}
 LEAGUE_DEPTHS = {"full", "quick", "digest"}  # C2-16 (LeagueDepth)
 ROUND_TOKEN = r"(?:Q[1-9]\d*|[1-9]\d*|QF|SF|F|G)"  # C2-12: G = a groups stage
 ROUNDS_RE = re.compile(rf"^{ROUND_TOKEN}(?:-{ROUND_TOKEN})?$")  # one round or a range: 1-SF, Q1-Q4, F
-STAGE_RE = re.compile(r"^(?:L[1-9]\d*|QF|SF|F)$")  # C2-13: a STAGE edge: the last n clubs (L16), QF, SF, F
+STAGE_RE = re.compile(r"^(?:L[1-9]\d*|QF|SF|F|PT)$")  # C2-13: a STAGE edge: the last n clubs (L16), QF, SF, F
 ENUMS.update({"authority_kind": {"international", "national", "league", "county", "regional", "federation"},
               "qualification_season": {"current", "previous"}})
 ENUMS.update({"pyramid_move": PYRAMID_MOVES, "tie_rule": TIE_RULES, "table_order": TABLE_ORDERS,
@@ -6437,7 +6437,7 @@ FOREIGN_FIELDS = {"id", "country", "resource", "calendar", "firstYear", "detail"
 DEPTH_FIELDS = {"from", "until", "depth", "sources", "confidence", "notes"}
 
 
-SPLIT_STAGE_KINDS = {"zones", "semi-finals", "final", "round-robin", "playoff"}
+SPLIT_STAGE_KINDS = {"zones", "semi-finals", "semi-final", "final", "round-robin", "mini-league", "playoff"}
 SPLIT_STAGE_FIELDS = {"kind", "zones", "qualify", "clubs", "position", "legs"}
 SPLIT_BLOCK_FIELDS = {"from", "until", "stages", "sources", "confidence", "notes"}
 
@@ -6481,8 +6481,13 @@ def check_split_stages(split, w: str, rep: Report):
                     rep.error(bw, "a zones stage needs `zones` >= 1")
                 if st["kind"] == "playoff" and st.get("position") not in (1, 2, 3):
                     rep.error(bw, "a playoff stage needs `position` (the place it decides)")
-                if st["kind"] == "round-robin" and not (is_int(st.get("clubs")) and st["clubs"] >= 2):
-                    rep.error(bw, "a round-robin stage needs `clubs` >= 2")
+                if st["kind"] in ("round-robin", "mini-league") and not (is_int(st.get("clubs")) and st["clubs"] >= 2):
+                    rep.error(bw, f"a {st['kind']} stage needs `clubs` >= 2")
+                if st["kind"] == "mini-league" and not (is_int(st.get("position")) and st["position"] >= 1
+                                                         and is_int(st.get("qualify")) and st["qualify"] >= 1):
+                    rep.error(bw, "a mini-league stage needs `position` (its first table place) and `qualify`")
+                if st.get("legs") is not None and st["legs"] not in (1, 2):
+                    rep.error(bw, "`legs` is 1 or 2")
 
 
 def check_foreign_manifest(path: Path, s: "Scan", rep: Report):

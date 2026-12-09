@@ -51,6 +51,35 @@ class SplitStagesTests {
         assertEquals(2, p69.legs(), "two legs");
     }
 
+    /** ARG67-14: 1970 one table of 21 then the Petit (places 13-16, best two on); 1971-72 double tables of 19 and 18 */
+    @Test
+    void theMetropolitano1970To1972IsOneTableAndTheNacionalIsInTwoZones() {
+        Split s70 = split(1970);
+        assertEquals(1, s70.firstZones(1970), "one table, no zones");
+        assertEquals(21, s70.first(1970, Split.ROUND_ROBIN).clubs());
+        assertEquals(1, s70.first(1970, Split.ROUND_ROBIN).legs());
+        Split.Stage petit = s70.first(1970, Split.MINI_LEAGUE);
+        assertEquals(4, petit.clubs());
+        assertEquals(13, petit.position());
+        assertEquals(2, petit.qualify());
+        assertNull(split(1971).first(1971, Split.MINI_LEAGUE), "only 1970 has the Petit");
+        assertEquals(19, split(1971).first(1971, Split.ROUND_ROBIN).clubs());
+        assertEquals(2, split(1971).first(1971, Split.ROUND_ROBIN).legs(), "double round robin");
+        assertEquals(18, split(1972).first(1972, Split.ROUND_ROBIN).clubs());
+        assertEquals(2, split(1972).first(1972, Split.ROUND_ROBIN).legs());
+        assertEquals(20, s70.secondClubs(1970));
+        assertEquals(28, split(1971).secondClubs(1971));
+        assertEquals(26, split(1972).secondClubs(1972));
+        for (int y = 1970; y <= 1972; y++) {
+            assertEquals(2, split(y).secondZones(y), "Nacional " + y + " in two zones");
+            assertEquals(2, split(y).second(y, Split.ZONES).qualify());
+            assertNotNull(split(y).second(y, Split.FINAL));
+        }
+        assertNotNull(s70.second(1970, Split.SEMI_FINALS));
+        assertNull(split(1972).second(1972, Split.SEMI_FINALS), "1972: group A's winner goes straight to the final");
+        assertNotNull(split(1972).second(1972, Split.SEMI_FINAL), "A's runner-up v B's winner");
+    }
+
     private static List<LeagueStandingRow> table(int... points) {
         List<LeagueStandingRow> rows = new java.util.ArrayList<>();
         for (int i = 0; i < points.length; i++) {
