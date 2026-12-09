@@ -257,7 +257,7 @@ public final class WeeklyPaper {
                 "paper_meeting_two", "paper_meeting_nobody", "paper_meeting_excused", "paper_testmatches",
                 "paper_test_arranged", "paper_test_result", "paper_test_decided",
                 "paper_else_signing", "paper_else_tactic_change", "paper_game_combination", "paper_game_longShort",
-                "paper_game_longRushes", "paper_game_dribbling", "paper_else_dismissed", "secretary_move_line", "secretary_poach_line", "career06_paper_line", "paper_else_elected", "paper_else_out",
+                "paper_game_longRushes", "paper_game_dribbling", "paper_else_dismissed", "secretary_move_line", "secretary_poach_line", "succession_ai_line", "career06_paper_line", "paper_else_elected", "paper_else_out",
                 "paper_else_result", "paper_else_lamp", "paper_authority", "paper_authority_row", "paper_new_clubs", "paper_abroad", "paper_abroad_row",
                 "paper_abroad_sim", "paper_abroad_champions", "paper_abroad_cont_row", "paper_abroad_cont_champions",
                 "cont_round_preliminary", "cont_round_first", "cont_round_quarter-final", "cont_round_semi-final",
@@ -1411,6 +1411,16 @@ public final class WeeklyPaper {
             if (p != null && pick.getPerson().equals(p.getId())) {
                 surname = p.getLastname() != null ? p.getLastname() : p.getName();
             }
+        }
+        if (surname != null && pick.getSucceeded() != null) {
+            // SUCC-10: an AI club names its new top-post man: "X follows Y at Z"
+            String of = null;
+            for (Person p : game.getAllPersons()) {
+                if (p != null && pick.getSucceeded().equals(p.getId())) {
+                    of = p.getLastname() != null ? p.getLastname() : p.getName();
+                }
+            }
+            return of == null ? null : t("succession_ai_line", surname, of, clubName(pick.getToClub()));
         }
         return surname == null ? null
                 : t(pick.isApproached() ? "secretary_poach_line" : "secretary_move_line", surname,

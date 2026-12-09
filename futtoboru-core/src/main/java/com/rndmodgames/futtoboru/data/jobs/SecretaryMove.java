@@ -18,6 +18,16 @@ public class SecretaryMove implements Serializable {
     private Long toClub;
     /** CAREER-03: the club approached him (he did not apply) */
     private boolean approached;
+    /** SUCC-10: set when this is an AI club naming its new top-post man: the id of the man he follows (not a move) */
+    private Long succeeded;
+
+    public Long getSucceeded() {
+        return succeeded;
+    }
+
+    public void setSucceeded(Long succeeded) {
+        this.succeeded = succeeded;
+    }
 
     public boolean isApproached() {
         return approached;
