@@ -63,7 +63,6 @@ public final class Succession {
     /** SUCC-07 (placeholder): the share of the legacy an early hand-over loses, percent */
     public static final int EARLY_HANDOVER_COST_PERCENT = 50;
     /** SUCC-07 (placeholder): the goodwill a man who stays on the committee leaves his successor */
-    public static final int COMMITTEE_SEAT_TRUST = 1;
     /** SUCC-07 (placeholder): an AI top-post man of this age to 59 may hand over of his own choice, per month */
     public static final int AI_HANDOVER_MIN_AGE = 50;
     static final double AI_HANDOVER_PER_MONTH = 0.001;
@@ -467,9 +466,7 @@ public final class Succession {
             FameLog.add(man, year, made, List.of(FAME_PREDECESSOR));
             man.setLegacyTrust(legacyTrust(fame));
         }
-        if (handover && SuccessionOffer.FATE_COMMITTEE.equals(fate)) {
-            man.setLegacyTrust(man.getLegacyTrust() + COMMITTEE_SEAT_TRUST);
-        }
+        // SUCC-11 supersedes SUCC-07's flat committee-seat bonus: the old man's backing below scales with his name
         if (SuccessionOffer.FATE_COMMITTEE.equals(fate)) {
             SuccessionCare.backing(game, old, man, club, kind, year); // SUCC-11: the old man backs (or harms) his successor
         }
