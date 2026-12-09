@@ -1,0 +1,191 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+1996-03-08,boca-juniors,gimnasia-y-esgrima-de-jujuy,4,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,Vélez Sarsfield,clausura,1,"scorers as printed: 3' Maradona (p), 5' R.A. Peralta, 64' S.D. Martínez, 78' Vivas"
+1996-03-09,newells-old-boys,club-atletico-huracan,1,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,Rosario Central,clausura,1,scorers as printed: 73' Gabrich - 57' Pineda
+1996-03-10,gimnasia-y-esgrima-la-plata,deportivo-espanol-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,1,
+1996-03-10,colon-santa-fe,estudiantes-la-plata,2,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,1,"scorers as printed: 42' H.I. Rodríguez, 71' Risso - 38' Palermo"
+1996-03-10,argentinos-juniors,racing-club-avellaneda,1,3,,SRC:https://www.rsssf.org/tablesa/arg96.html,Huracán (BA),clausura,1,"scorers as printed: 86' Cardinal (p) - 28' R.O. Capria (p), 42' Carrario, 90' C.J. López"
+1996-03-10,san-lorenzo-de-almagro,river-plate-buenos-aires,3,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,1,"scorers as printed: 25' G.D. Quinteros, 44' Carranza, 89' Rivadero - 33' Cedrés"
+1996-03-10,club-atletico-belgrano,rosario-central,1,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,Estadio Córdoba,clausura,1,scorers as printed: 10' Artime - 61' R.F. Da Silva
+1996-03-10,velez-sarsfield,banfield-athletic-club,3,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,1,"scorers as printed: 21' J.O. Flores, 29' M.H. Herrera, 78' Trotta (p) - 54' F.L. Alegre, 69' J.R. Cruz"
+1996-03-10,club-atletico-independiente,ferro-carril-oeste,0,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,1,"scorers as printed: 85' Lorenzo, 89' C.G. Torres"
+1996-03-11,club-atletico-lanus,platense,1,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,1,scorers as printed: 1' A.M. López
+1996-03-15,banfield-athletic-club,club-atletico-independiente,0,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,2,scorers as printed: 54' Mazzoni
+1996-03-16,rosario-central,velez-sarsfield,0,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,2,
+1996-03-17,club-atletico-huracan,boca-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,2,scorers as printed: 89' H.R. Guerra - 85' J.S. Verón
+1996-03-17,river-plate-buenos-aires,club-atletico-belgrano,3,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,2,"scorers as printed: 24', 27' (p) and 72 (p) Francescoli"
+1996-03-17,racing-club-avellaneda,san-lorenzo-de-almagro,1,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,2,scorers as printed: 49' Carrario
+1996-03-17,platense,newells-old-boys,3,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,2,"scorers as printed: 52' Coria, 63' Mena, 78' Coria - 32' and 74' Gabrich"
+1996-03-17,deportivo-espanol-buenos-aires,colon-santa-fe,1,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,Atlanta,clausura,2,scorers as printed: 37' C.S. Galván
+1996-03-17,estudiantes-la-plata,argentinos-juniors,2,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,2,"scorers as printed: 14' Craviotto, 53' S.S. Maciel"
+1996-03-17,gimnasia-y-esgrima-de-jujuy,gimnasia-y-esgrima-la-plata,2,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,2,scorers as printed: 32' and 39' H.M. Lobo - 80' Guglielmipietro
+1996-03-18,ferro-carril-oeste,club-atletico-lanus,1,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,2,scorers as printed: 68' M.A. Vargas - 73' Cravero
+1996-03-22,velez-sarsfield,river-plate-buenos-aires,3,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,3,"scorers as printed: 48' Pandolfi, 62' Chilavert, 90' H.M. Herrera - 30' J.A. Gómez, 86' Crespo"
+1996-03-23,gimnasia-y-esgrima-la-plata,club-atletico-huracan,2,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,3,scorers as printed: 31' and 76' (p) Márcico
+1996-03-24,boca-juniors,platense,1,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,Vélez Sarsfield,clausura,3,scorers as printed: 16' Caniggia
+1996-03-24,colon-santa-fe,gimnasia-y-esgrima-de-jujuy,0,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,3,"scorers as printed: 50' Piaggio, 80' M.H. Lobo"
+1996-03-24,club-atletico-belgrano,racing-club-avellaneda,2,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,Estadio Córdoba,clausura,3,"scorers as printed: 47' Tosello, 50' Brusco - 23' C.J. López, 90' Delgado"
+1996-03-24,san-lorenzo-de-almagro,estudiantes-la-plata,0,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,3,scorers as printed: 2' and 88' S.S. Maciel
+1996-03-24,newells-old-boys,ferro-carril-oeste,1,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,Rosario Central,clausura,3,scorers as printed: 74' H.D.C. Franco - 71' Duré
+1996-03-24,club-atletico-independiente,club-atletico-lanus,0,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,3,"scorers as printed: 43' Simionato (p), 71' A.M. López"
+1996-03-24,banfield-athletic-club,rosario-central,2,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,3,"scorers as printed: 1' F.L. Alegre (p), 82' J.R. Cruz - 6' R.F. Da Silva"
+1996-03-25,argentinos-juniors,deportivo-espanol-buenos-aires,1,3,,SRC:https://www.rsssf.org/tablesa/arg96.html,Atlanta,clausura,3,"scorers as printed: 74' J.M. Fernández - 43' Grondona, 81' and 85' H.N. Castillo"
+1996-03-29,deportivo-espanol-buenos-aires,san-lorenzo-de-almagro,2,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,Atlanta,clausura,4,scorers as printed: 58' and 82' H.N. Castillo
+1996-03-30,rosario-central,club-atletico-independiente,3,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,4,"scorers as printed: 15' J.C. Ramírez (o.g.), 80' Cardetti, 85' Bustos Montoya - 56' Domizi"
+1996-03-31,ferro-carril-oeste,boca-juniors,1,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,Vélez Sarsfield,clausura,4,"scorers as printed: 47' Navarro Montoya (o.g.) - 11' Caniggia, 33' C.A. González"
+1996-03-31,platense,gimnasia-y-esgrima-la-plata,2,3,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,4,"scorers as printed: 30' Coria, 36' G.O. Sanguinetti (o.g.) - 43' Albornoz, 64' and 73 (p) Márcico"
+1996-03-31,club-atletico-huracan,colon-santa-fe,3,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,4,"scorers as printed: 31' Guerra, 66' Casas, 85' P.D. Barrios (p) - 39' H.I. Rodríguez, 45' C.O. García"
+1996-03-31,gimnasia-y-esgrima-de-jujuy,argentinos-juniors,2,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,4,"scorers as printed: 25' Dómene, 85' Gorostidi - 63' Bennett"
+1996-03-31,racing-club-avellaneda,velez-sarsfield,1,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,4,scorers as printed: 51' Pompei - 22' Posse
+1996-03-31,river-plate-buenos-aires,banfield-athletic-club,2,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,4,"scorers as printed: 32' Francescoli, 63' Ortega - 18' P.A. Paz"
+1996-03-31,club-atletico-lanus,newells-old-boys,4,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,4,"scorers as printed: 7 Schurrer, 46' Enría, 51' Cejas (o.g.), 52' Enría - 89' B. Giménez"
+1996-04-01,estudiantes-la-plata,club-atletico-belgrano,2,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,4,"scorers as printed: 15' Mazzucco, 84' M.S. Aguilar - 89' Tosello (p)"
+1996-04-05,velez-sarsfield,estudiantes-la-plata,1,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,5,"scorers as printed: 63' Camps - 49' Mazzucco, 90' L.A. Ramos (p)"
+1996-04-06,rosario-central,river-plate-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,5,scorers as printed: 63' and 71' Cardetti - 84' Ortega
+1996-04-07,boca-juniors,club-atletico-lanus,2,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,Vélez Sarsfield,clausura,5,scorers as printed: 20' and 70' Caniggia - 62' Ibazaga
+1996-04-07,banfield-athletic-club,racing-club-avellaneda,0,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,5,scorers as printed: 35' R.O. Capria (p)
+1996-04-07,san-lorenzo-de-almagro,gimnasia-y-esgrima-de-jujuy,1,3,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,5,"scorers as printed: 27' Figueroa - 28' Trimarchi, 64' L.M. Lobo, 82' Gorostidi"
+1996-04-07,gimnasia-y-esgrima-la-plata,ferro-carril-oeste,1,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,5,scorers as printed: 65' Márcico
+1996-04-07,colon-santa-fe,platense,0,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,5,scorers as printed: 81' Mena
+1996-04-07,club-atletico-belgrano,deportivo-espanol-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,Estadio Córdoba,clausura,5,scorers as printed: 77' Spallina - 71' S.F. Ojeda
+1996-04-08,argentinos-juniors,club-atletico-huracan,0,3,,SRC:https://www.rsssf.org/tablesa/arg96.html,Atlanta,clausura,5,"printed: The match was suspended at 89' due to crowd trouble; scorers as printed: 69' N.A. Fernández, 75' P.D. Barrios (p), 87' Marini"
+1996-06-11,club-atletico-independiente,newells-old-boys,3,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,5,"scorers as printed: 58' Calderón, 62' Arzeno, 66' Mazzoni - 76' Iotov, 90' Liendo"
+1996-04-12,racing-club-avellaneda,rosario-central,0,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,6,scorers as printed: 62' R.E. Gordillo
+1996-04-13,newells-old-boys,boca-juniors,1,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,Rosario Central,clausura,6,scorers as printed: 24' H.D.C. Franco
+1996-04-14,river-plate-buenos-aires,club-atletico-independiente,1,4,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,6,"scorers as printed: 16' Cedres - 3' Burruchaga, 38' and 55' Alvez, 87' Dorta"
+1996-04-14,club-atletico-huracan,san-lorenzo-de-almagro,1,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,6,scorers as printed: 79' Guerra - 61' Carranza (p)
+1996-04-14,deportivo-espanol-buenos-aires,velez-sarsfield,1,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,Ferro Carril Oeste,clausura,6,"scorers as printed: 1' Chilavert (o.g.) - 36' Bassedas, 64' Camps"
+1996-04-18,platense,argentinos-juniors,3,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,6,"printed: Suspended at 81' due to visibility problems with Platense leading 1-0, continued April 18; scorers as printed: 73' Calcaterra, 83' Romagnoli, 87' Coria; listed under 1996-04-14; stored under the date of the continuation"
+1996-04-14,club-atletico-lanus,gimnasia-y-esgrima-la-plata,3,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,6,"scorers as printed: 44' Serrizuela, 55' A.M. López, 57' Enría - 60' Albornoz"
+1996-04-14,estudiantes-la-plata,banfield-athletic-club,2,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,6,"scorers as printed: 7' París, 48' S.S. Maciel - 56' Glaría, 75' F.L. Alegre (p)"
+1996-04-14,gimnasia-y-esgrima-de-jujuy,club-atletico-belgrano,0,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,6,scorers as printed: 51' and 63' (p) Tosello
+1996-04-15,ferro-carril-oeste,colon-santa-fe,0,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,6,
+1996-04-26,san-lorenzo-de-almagro,platense,1,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,7,scorers as printed: 11' Silas
+1996-04-27,club-atletico-belgrano,club-atletico-huracan,0,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,Estadio Córdoba,clausura,7,scorers as printed: 49' Guerra
+1996-04-28,club-atletico-independiente,boca-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,7,scorers as printed: 59' Facciutto - 43' J.L. Calderón
+1996-04-28,river-plate-buenos-aires,racing-club-avellaneda,4,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,7,"scorers as printed: 37' and 42' Crespo, 55' Medina Bello, 84' Almeyda - 33' C.J. López, 65' Carrario"
+1996-04-28,velez-sarsfield,gimnasia-y-esgrima-de-jujuy,4,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,7,"scorers as printed: 43' Camps, 48' J.O. Flores, 62' Camps, 66' J.O. Flores"
+1996-04-28,colon-santa-fe,club-atletico-lanus,1,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,7,scorers as printed: 31' Toresani - 16' A.M. López
+1996-04-28,argentinos-juniors,ferro-carril-oeste,0,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,Atlanta,clausura,7,"scorers as printed: 73' Sava, 90' V.M. López"
+1996-04-28,rosario-central,estudiantes-la-plata,2,3,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,7,"scorers as printed: 3' Cardetti, 89' Pobersnik - 2' Prátola, 7' y 70' Palermo"
+1996-04-28,gimnasia-y-esgrima-la-plata,newells-old-boys,4,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,7,"scorers as printed: 43' Gvo. Barrios Schelotto, 44' Márcico, 77' Morant, 88' Albornoz - 30' Iotov, 82' Siviero"
+1996-04-29,banfield-athletic-club,deportivo-espanol-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,7,
+1996-05-03,club-atletico-huracan,velez-sarsfield,2,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,8,"scorers as printed: 29' P.D. Barrios, 75' Guerra - 65' H.M. Herrera, 84' Zandoná"
+1996-05-04,gimnasia-y-esgrima-de-jujuy,banfield-athletic-club,0,3,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,8,"scorers as printed: 16' J.R. Cruz (p), 22' Malvestitti, 85' Delfino"
+1996-05-05,boca-juniors,gimnasia-y-esgrima-la-plata,0,6,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,8,"scorers as printed: 2' and 13' Gmo. Barrios Schelotto, 40' Albornoz, 44' Gmo. Barrios Schelotto, 51' Márcico (p),"
+1996-05-05,estudiantes-la-plata,river-plate-buenos-aires,3,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,8,"scorers as printed: 4' Palermo, 48' and 65' (p) S.S. Maciel - 28' Francescoli"
+1996-05-05,racing-club-avellaneda,club-atletico-independiente,1,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,8,scorers as printed: 59' Facciutto - 43' Calderón
+1996-05-05,ferro-carril-oeste,san-lorenzo-de-almagro,0,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,8,
+1996-05-05,newells-old-boys,colon-santa-fe,1,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,Rosario Central,clausura,8,scorers as printed: 39' Aquino - 67' Gambier
+1996-05-05,club-atletico-lanus,argentinos-juniors,3,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,8,"scorers as printed: 2' and 30' A.M. López, 74' N.O. González"
+1996-05-05,platense,club-atletico-belgrano,2,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,8,"scorers as printed: 37' Calcaterra, 42' Romagnoli - 22' Brusco"
+1996-05-06,deportivo-espanol-buenos-aires,rosario-central,1,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,Atlanta,clausura,8,scorers as printed: 21' W. Núñez - 13' Coudet
+1996-05-10,velez-sarsfield,platense,4,3,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,9,"scorers as printed: 2' Trotta (p), 7' Camps, 40' H.M. Herrera, 67' Trotta (p) - 3' and 59' Coria, 63' Fuertes"
+1996-05-11,colon-santa-fe,boca-juniors,1,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,9,scorers as printed: 85' Saralegui
+1996-05-12,river-plate-buenos-aires,deportivo-espanol-buenos-aires,2,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,9,"scorers as printed: 62' J.A. Gómez, 84' J. Rossi"
+1996-05-12,gimnasia-y-esgrima-la-plata,club-atletico-independiente,3,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,9,"scorers as printed: 15' Márcico, 26' F.D. Fernández, 72' A.G. Pereyra - 4' J.L. Calderón, 44' Dorta"
+1996-05-12,racing-club-avellaneda,estudiantes-la-plata,1,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,9,scorers as printed: Note: Bossio was Estudiantes' goalkeeper; his goal was a header off a corner kick
+1996-05-12,san-lorenzo-de-almagro,club-atletico-lanus,2,3,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,9,"scorers as printed: 27' and 31' E.F. González - 16' H.A. Morales, 57' and 61' A.M. López"
+1996-05-12,banfield-athletic-club,club-atletico-huracan,0,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,9,
+1996-05-12,rosario-central,gimnasia-y-esgrima-de-jujuy,1,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,9,scorers as printed: 5' R.F. Da Silva - 27' M.H. Lobo
+1996-05-12,club-atletico-belgrano,ferro-carril-oeste,3,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,Estadio Córdoba,clausura,9,"scorers as printed: 16' Oste, 37' and 70' Tosello - 72' Nicotra"
+1996-05-13,argentinos-juniors,newells-old-boys,1,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,Atlanta,clausura,9,scorers as printed: 62' Cardinal (p) - 23' Gabrich
+1996-05-17,deportivo-espanol-buenos-aires,racing-club-avellaneda,1,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,Huracán (BA),clausura,10,"scorers as printed: 64' Odriozola (p) - 38' Quiroz, 88' Fleita"
+1996-05-18,newells-old-boys,san-lorenzo-de-almagro,1,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,Rosario Central,clausura,10,scorers as printed: 80' Raggio (p) - 12' R.A. Bernuncio
+1996-05-18,gimnasia-y-esgrima-de-jujuy,river-plate-buenos-aires,1,4,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,10,"scorers as printed: 70' Gorostidi - 7' Cedrés, 20' G.O. Amato, 52' and 60' Ortega"
+1996-05-19,boca-juniors,argentinos-juniors,4,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,10,"scorers as printed: 22' Fabbri, 30' J.S. Verón, 60' Caniggia, 71' S.D. Martínez - 63' Cardinal (p)"
+1996-05-19,club-atletico-independiente,estudiantes-la-plata,0,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,10,
+1996-05-19,club-atletico-huracan,rosario-central,1,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,10,scorers as printed: 41' L.A. Monzón - 47' R.F. Da Silva
+1996-05-19,club-atletico-lanus,club-atletico-belgrano,4,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,10,"scorers as printed: 3' Schurrer, 37' Enría, 48' and 89' A.M. López - 17 Tosello (p), 72' Spallina"
+1996-05-19,gimnasia-y-esgrima-la-plata,colon-santa-fe,3,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,10,"scorers as printed: 44' Albornoz, 77' Saccone, 88' Albornoz - 53' Gambier"
+1996-05-19,ferro-carril-oeste,velez-sarsfield,0,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,10,
+1996-05-20,platense,banfield-athletic-club,0,5,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,10,"scorers as printed: 65' and 69' J.R. Cruz, 71' F.L. Alegre, 82' Glaría, 87' Malvestitti"
+1996-05-24,racing-club-avellaneda,gimnasia-y-esgrima-de-jujuy,4,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,11,"scorers as printed: 14' M.L. Lobo (o.g.), 18' Fleita, 44' R.O. Capria (p), 88' Fleita - 27' R.F. González"
+1996-05-25,colon-santa-fe,club-atletico-independiente,3,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,11,"scorers as printed: 5' C.O. García, 25' Muller, 39' Saralegui - 63' Mazzoni"
+1996-05-26,san-lorenzo-de-almagro,boca-juniors,1,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,11,"scorers as printed: 6' Silas - 16' C.A. González, 44' J.S. Verón"
+1996-05-26,river-plate-buenos-aires,club-atletico-huracan,4,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,11,"scorers as printed: 40' Francescoli, 58' Crespo, 66' Francescoli, 69' Ortega"
+1996-05-26,velez-sarsfield,club-atletico-lanus,5,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,11,"scorers as printed: 21' H.M. Herrera, 28' Posse, 42' Chilavert (p), 46' Posse, 51' Cardozo - 37' A.M. López"
+1996-05-26,argentinos-juniors,gimnasia-y-esgrima-la-plata,1,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,Atlanta,clausura,11,"scorers as printed: 84' Lauría Calvo - 23' Albornoz, 44' Márcico (p)"
+1996-05-26,rosario-central,platense,2,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,11,"scorers as printed: 84' Falaschi, 90' Carbonari - 56' Carracedo"
+1996-05-26,club-atletico-belgrano,newells-old-boys,3,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,Estadio Córdoba,clausura,11,"scorers as printed: 13' Tosello, 53' Spallina, 79' Artime - 58' Gabrich"
+1996-05-26,estudiantes-la-plata,deportivo-espanol-buenos-aires,3,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,11,"scorers as printed: 10' S.S. Maciel (p), 55' G.F. Córdoba, 82' Craviotto - 20' A. Benítez, 75' Alfonso"
+1996-05-27,banfield-athletic-club,ferro-carril-oeste,0,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,11,
+1996-06-07,club-atletico-independiente,deportivo-espanol-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,12,scorers as printed: 13' Burruchaga (p) - 41' Odriozola (p)
+1996-06-08,newells-old-boys,velez-sarsfield,0,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,Rosario Central,clausura,12,scorers as printed: 77' J.O. Flores
+1996-06-09,ferro-carril-oeste,rosario-central,0,5,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,12,"scorers as printed: 17' Boasso, 36' R.F. Da Silva, 40' Coudet, 64' P.A. Sánchez, 65' R.E. Gordillo"
+1996-06-09,club-atletico-huracan,racing-club-avellaneda,2,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,12,"scorers as printed: 74' R.G. Flores, 84' Navas (o.g.) - 19' C.J. López, 69' Fleita"
+1996-06-09,gimnasia-y-esgrima-de-jujuy,estudiantes-la-plata,1,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,12,scorers as printed: 67' R.F. González
+1996-06-09,gimnasia-y-esgrima-la-plata,san-lorenzo-de-almagro,1,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,12,"scorers as printed: 37' G.O. Sanguinetti - 7' Biaggio, 48' Ruggeri"
+1996-06-09,colon-santa-fe,argentinos-juniors,1,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,12,scorers as printed: 56' C.O. García - 47' and 62' Vespa
+1996-06-09,boca-juniors,club-atletico-belgrano,2,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,12,"scorers as printed: 80' S.D. Martínez, 89' Maradona"
+1996-06-09,platense,river-plate-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,12,scorers as printed: 78' and 81' Fuertes - 83' Gallardo (p)
+1996-06-10,club-atletico-lanus,banfield-athletic-club,4,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,12,"scorers as printed: 13' H.A. Morales, 45' Enría, 56' H.A. Morales, 70' Ibazaga"
+1996-06-14,san-lorenzo-de-almagro,colon-santa-fe,0,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,13,
+1996-06-15,estudiantes-la-plata,club-atletico-huracan,5,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,13,"scorers as printed: 13' Palermo, 21' Craviotto, 23' F.G. Córdoba, 60' Palermo, 84' Maciel (p) - 70' Barijho,"
+1996-06-16,club-atletico-belgrano,gimnasia-y-esgrima-la-plata,2,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,Estadio Córdoba,clausura,13,"scorers as printed: 25' Spallina, 53' L.C. Torres - 72' Márcico"
+1996-06-16,argentinos-juniors,club-atletico-independiente,0,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,Atlanta,clausura,13,
+1996-06-16,velez-sarsfield,boca-juniors,5,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,13,"scorers as printed: 20' Camps, 40' and 43' (p) Chilavert, 79' Gamboa (o.g.), 87' J.O. Flores - 15' Caniggia"
+1996-06-16,banfield-athletic-club,newells-old-boys,1,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,13,scorers as printed: 5' J.R. Cruz - 64' Canobbio
+1996-06-16,rosario-central,club-atletico-lanus,3,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,13,"scorers as printed: 57' Cardetti,70' and 89' Pobersnik - 54' Simionato"
+1996-06-16,river-plate-buenos-aires,ferro-carril-oeste,2,3,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,13,"scorers as printed: 72' Gallardo (p), 78' S.H. Solari - 31' Duré (p), 50' Sava, 82' Nicotra (p)"
+1996-06-16,racing-club-avellaneda,platense,1,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,13,scorers as printed: 25' R.O. Capria
+1996-06-17,deportivo-espanol-buenos-aires,gimnasia-y-esgrima-de-jujuy,2,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,13,"scorers as printed: 14' Potenzoni, 71' W. Núñez - 16' Trimarchi, 84' A.S. González"
+1996-06-21,club-atletico-independiente,gimnasia-y-esgrima-de-jujuy,3,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,14,"scorers as printed: 34' Alvez, 64' and 85' Burruchaga (p) - 47' Trimarchi, 56' C.L. Morales"
+1996-06-22,argentinos-juniors,san-lorenzo-de-almagro,2,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,Atlanta,clausura,14,"scorers as printed: 48' Lauría Calvo, 82' J.R. Quinteros"
+1996-06-23,boca-juniors,banfield-athletic-club,3,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,14,"scorers as printed: 55' Caniggia, 58' and 88' Tchami - 67' J.R. Cruz, 81' Baena"
+1996-06-23,ferro-carril-oeste,racing-club-avellaneda,0,3,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,14,"scorers as printed: 27' C.J. López, 31' Cocca (o.g.), 54' C.J. López"
+1996-06-23,gimnasia-y-esgrima-la-plata,velez-sarsfield,1,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,14,scorers as printed: 73' G.O. Sanguinetti - 83' Posse
+1996-06-23,colon-santa-fe,club-atletico-belgrano,2,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,14,"scorers as printed: 34' Cuberas, 90' Gambier (p) - 88' Tosello (p)"
+1996-06-23,newells-old-boys,rosario-central,2,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,Rosario Central,clausura,14,"printed: Suspended at 64' due to crowd trouble with a penalty awarded to Newell's Old Boys; scorers as printed: 27' Gabrich, 52' B. Jiménez"
+1996-06-23,club-atletico-huracan,deportivo-espanol-buenos-aires,2,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,14,"scorers as printed: 16' R.G. Flores, 61' Barijho"
+1996-06-24,platense,estudiantes-la-plata,2,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,14,"scorers as printed: 35' and 89' Coria - 1' Craviotto, 46' Palermo"
+1996-07-06,club-atletico-lanus,river-plate-buenos-aires,2,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,14,"scorers as printed: 68' Simionato (p), 72' Di Carlo - 29' Altamirano, 50' Medina Bello"
+1996-06-28,san-lorenzo-de-almagro,club-atletico-independiente,0,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,15,"scorers as printed: 87' R.M. Acuña, 90' Alvez"
+1996-06-29,rosario-central,boca-juniors,0,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,15,scorers as printed: 67' Fabbri
+1996-06-29,river-plate-buenos-aires,newells-old-boys,0,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,15,
+1996-06-29,velez-sarsfield,colon-santa-fe,2,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,15,"scorers as printed: 32' Román (o.g.), 84' H.M. Herrera"
+1996-06-30,racing-club-avellaneda,club-atletico-lanus,0,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,15,scorers as printed: 86' Di Carlo
+1996-06-30,gimnasia-y-esgrima-de-jujuy,club-atletico-huracan,2,4,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,15,"scorers as printed: 12' C.L. Morales, 80' M.A. Guerrero - 33' Guerra, 51' Fabbro, 77' Barijho, 87' N.A. Fernández"
+1996-06-30,club-atletico-belgrano,argentinos-juniors,1,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,Estadio Córdoba,clausura,15,scorers as printed: 22' Artime
+1996-06-30,estudiantes-la-plata,ferro-carril-oeste,0,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,15,
+1996-06-30,banfield-athletic-club,gimnasia-y-esgrima-la-plata,1,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,15,"scorers as printed: 9' J.R. Cruz - 26' F.D. Fernández, 82' Gmo. Barrios Schelotto"
+1996-07-01,deportivo-espanol-buenos-aires,platense,1,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,Ferro Carril Oeste,clausura,15,scorers as printed: 67' G.H. Grondona
+1996-07-12,san-lorenzo-de-almagro,club-atletico-belgrano,1,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,16,scorers as printed: 28' Almandoz
+1996-07-12,colon-santa-fe,banfield-athletic-club,2,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,16,"scorers as printed: 38' Kuzemka, 53' Agoglia"
+1996-07-13,newells-old-boys,racing-club-avellaneda,1,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,Rosario Central,clausura,16,scorers as printed: 13' B. Jiménez
+1996-07-14,boca-juniors,river-plate-buenos-aires,4,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,16,"scorers as printed: 43' Basualdo, 50', 66' and 75' Caniggia - 87' Amato"
+1996-07-14,club-atletico-independiente,club-atletico-huracan,1,4,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,16,"scorers as printed: 62' Burruchaga - 49' Barijho, 57' P.D. Barrios (p), 75' R.G. Flores, 90' Guerra"
+1996-07-14,argentinos-juniors,velez-sarsfield,0,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,Ferro Carril Oeste,clausura,16,
+1996-07-14,club-atletico-lanus,estudiantes-la-plata,1,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,16,scorers as printed: 45' Schurrer
+1996-07-14,gimnasia-y-esgrima-la-plata,rosario-central,4,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,16,"scorers as printed: 28' J.F. Albornoz (p), 42' G.O. Sanguinetti, 57' F.D. Fernández, 68' A.G. Pereyra"
+1996-07-14,platense,gimnasia-y-esgrima-de-jujuy,1,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,16,scorers as printed: 82'Coria
+1996-07-15,ferro-carril-oeste,deportivo-espanol-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,16,scorers as printed: 2' Lorenzo - 52' S.R. Castillo
+1996-08-05,river-plate-buenos-aires,gimnasia-y-esgrima-la-plata,1,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,17,"scorers as printed: 27'Francescoli (p) - 3' R.C. Sosa, 21' Gmo. Barrios Schelotto"
+1996-08-05,club-atletico-belgrano,club-atletico-independiente,0,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,Estadio Córdoba,clausura,17,
+1996-08-05,banfield-athletic-club,argentinos-juniors,0,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,17,scorers as printed: 27' Lauría Calvo
+1996-08-06,velez-sarsfield,san-lorenzo-de-almagro,4,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,17,"scorers as printed: 27' Pellegrino, 38' M.H. Herrera, 47' Almandoz (o.g.), 75' J.O. Flores - 58' Arbarello"
+1996-08-06,club-atletico-huracan,platense,2,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,17,"scorers as printed: 11' N.A. Fernández, 35' Fabbro - 21' and 53' Mena"
+1996-08-06,deportivo-espanol-buenos-aires,club-atletico-lanus,1,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,San Lorenzo,clausura,17,scorers as printed: 77' Núñez
+1996-08-06,gimnasia-y-esgrima-de-jujuy,ferro-carril-oeste,0,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,17,scorers as printed: 39' D.D. Bustos
+1996-08-07,racing-club-avellaneda,boca-juniors,1,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,17,scorers as printed: 82' C.J. López
+1996-08-07,estudiantes-la-plata,newells-old-boys,2,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,17,"scorers as printed: 27' and 72' Palermo - 44' Aquino, 63' Manso"
+1996-08-07,rosario-central,colon-santa-fe,1,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,17,scorers as printed: 80' Bustos Montoya - 56' R.N. Díaz
+1996-08-09,club-atletico-independiente,platense,1,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,18,scorers as printed: 75' J.D. Martínez - 60' Coria (p)
+1996-08-10,gimnasia-y-esgrima-la-plata,racing-club-avellaneda,6,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,18,"scorers as printed: 14' R.C. Sosa, 22' J.F. Albornoz (p), 43' and 59' R.C. Sosa, 66' G.O. Sanguinetti,"
+1996-08-11,boca-juniors,estudiantes-la-plata,1,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,18,scorers as printed: 14' J.S. Verón - 22' and 72' Palermo
+1996-08-11,colon-santa-fe,river-plate-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,18,scorers as printed: 14' Muller
+1996-08-11,ferro-carril-oeste,club-atletico-huracan,2,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,18,"scorers as printed: 79' Cordon, 90' D.D. Bustos - 18' P.D. Barrios"
+1996-08-11,argentinos-juniors,rosario-central,1,6,,SRC:https://www.rsssf.org/tablesa/arg96.html,Atlanta,clausura,18,"scorers as printed: 45' J.R. Quinteros - 47' Da Silva, 50' Pobersnik, 54' and 73' Bustos Montoya,"
+1996-08-11,club-atletico-belgrano,velez-sarsfield,1,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,Estadio Córdoba,clausura,18,"scorers as printed: 23' Tosello - 54' Posse, 87' Camps"
+1996-08-11,club-atletico-lanus,gimnasia-y-esgrima-de-jujuy,1,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,18,scorers as printed: 43' A.M. López - 1' Morales Santos
+1996-08-11,newells-old-boys,deportivo-espanol-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,Rosario Central,clausura,18,
+1996-08-12,san-lorenzo-de-almagro,banfield-athletic-club,0,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,18,scorers as printed: 43' Malvestitti
+1996-08-16,river-plate-buenos-aires,argentinos-juniors,0,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,19,
+1996-08-17,rosario-central,san-lorenzo-de-almagro,3,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,19,"scorers as printed: 23' and 51' Carbonari, 80' Coudet - 11' Arbarello"
+1996-08-18,deportivo-espanol-buenos-aires,boca-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,19,scorers as printed: 88' Odriozola - 57' C.A. González
+1996-08-18,velez-sarsfield,club-atletico-independiente,0,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,19,
+1996-08-18,racing-club-avellaneda,colon-santa-fe,1,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,19,"scorers as printed: 67' Mandra - 77' H.I. Rodríguez, 85' Cuberas"
+1996-08-18,club-atletico-huracan,club-atletico-lanus,2,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,19,"scorers as printed: 36' Guerra, 79' Corbalán - 86' J.J. Serrizuela"
+1996-08-18,estudiantes-la-plata,gimnasia-y-esgrima-la-plata,1,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,19,scorers as printed: 24' París - 62' R.C. Sosa
+1996-08-18,banfield-athletic-club,club-atletico-belgrano,0,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,19,"scorers as printed: 35' Artime, 67' Avalos"
+1996-08-18,gimnasia-y-esgrima-de-jujuy,newells-old-boys,2,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,19,"scorers as printed: 54' Crosa (o.g.), 75' R.F. González"
+1996-08-19,platense,ferro-carril-oeste,0,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,clausura,19,scorers as printed: 34' Fiorentini

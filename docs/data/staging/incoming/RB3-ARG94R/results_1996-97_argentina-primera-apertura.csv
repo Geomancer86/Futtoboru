@@ -1,0 +1,191 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+1996-08-23,club-atletico-lanus,club-atletico-huracan,0,0,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,1,
+1996-08-24,newells-old-boys,velez-sarsfield,0,2,,SRC:https://www.rsssf.org/tablesa/arg97.html,Rosario Central,apertura,1,
+1996-08-25,racing-club-avellaneda,rosario-central,0,2,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,1,
+1996-08-25,san-lorenzo-de-almagro,banfield-athletic-club,0,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,1,
+1996-08-25,huracan-corrientes,club-atletico-union-santa-fe,3,6,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,1,
+1996-08-25,estudiantes-la-plata,boca-juniors,2,3,,SRC:https://www.rsssf.org/tablesa/arg97.html,Vélez Sarsfield,apertura,1,
+1996-08-25,ferro-carril-oeste,club-atletico-independiente,0,3,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,1,
+1996-08-25,gimnasia-y-esgrima-de-jujuy,platense,1,0,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,1,
+1996-08-25,river-plate-buenos-aires,gimnasia-y-esgrima-la-plata,0,0,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,1,
+1996-08-26,colon-santa-fe,deportivo-espanol-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,1,
+1996-09-02,banfield-athletic-club,huracan-corrientes,1,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,2,
+1996-09-03,deportivo-espanol-buenos-aires,club-atletico-lanus,0,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,Ferro Carril Oeste,apertura,2,
+1996-09-03,boca-juniors,colon-santa-fe,2,3,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,2,
+1996-09-03,gimnasia-y-esgrima-la-plata,ferro-carril-oeste,1,0,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,2,
+1996-09-04,club-atletico-huracan,san-lorenzo-de-almagro,1,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,2,
+1996-09-04,rosario-central,gimnasia-y-esgrima-de-jujuy,0,0,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,2,
+1996-09-04,club-atletico-independiente,newells-old-boys,4,0,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,2,
+1996-09-04,platense,estudiantes-la-plata,2,4,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,2,
+1996-09-04,velez-sarsfield,racing-club-avellaneda,2,3,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,2,
+1996-09-04,club-atletico-union-santa-fe,river-plate-buenos-aires,1,3,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,2,
+1996-09-07,huracan-corrientes,club-atletico-huracan,1,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,3,
+1996-09-07,club-atletico-lanus,boca-juniors,3,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,3,
+1996-09-08,colon-santa-fe,platense,1,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,3,
+1996-09-08,estudiantes-la-plata,rosario-central,0,2,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,3,
+1996-09-08,newells-old-boys,gimnasia-y-esgrima-la-plata,1,0,,SRC:https://www.rsssf.org/tablesa/arg97.html,Rosario Central,apertura,3,
+1996-09-08,racing-club-avellaneda,gimnasia-y-esgrima-de-jujuy,0,0,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,3,
+1996-09-08,river-plate-buenos-aires,banfield-athletic-club,2,0,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,3,
+1996-09-08,san-lorenzo-de-almagro,deportivo-espanol-buenos-aires,0,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,3,
+1996-09-08,velez-sarsfield,club-atletico-independiente,2,3,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,3,
+1996-09-09,ferro-carril-oeste,club-atletico-union-santa-fe,2,2,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,3,
+1996-09-14,club-atletico-union-santa-fe,newells-old-boys,1,2,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,4,
+1996-09-15,boca-juniors,san-lorenzo-de-almagro,1,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,4,
+1996-09-15,deportivo-espanol-buenos-aires,huracan-corrientes,1,0,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,4,
+1996-09-15,gimnasia-y-esgrima-de-jujuy,estudiantes-la-plata,2,0,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,4,
+1996-09-15,gimnasia-y-esgrima-la-plata,velez-sarsfield,1,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,4,
+1996-09-15,club-atletico-huracan,river-plate-buenos-aires,2,3,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,4,
+1996-09-15,club-atletico-independiente,racing-club-avellaneda,2,2,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,4,
+1996-09-15,platense,club-atletico-lanus,0,0,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,4,
+1996-09-15,rosario-central,colon-santa-fe,0,0,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,4,
+1996-09-16,banfield-athletic-club,ferro-carril-oeste,3,2,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,4,
+1996-09-20,club-atletico-independiente,gimnasia-y-esgrima-la-plata,2,0,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,5,
+1996-09-21,huracan-corrientes,boca-juniors,1,3,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,5,
+1996-09-22,ferro-carril-oeste,club-atletico-huracan,4,2,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,5,
+1996-09-22,estudiantes-la-plata,racing-club-avellaneda,1,2,,SRC:https://www.rsssf.org/tablesa/arg97.html,Independiente,apertura,5,
+1996-09-22,club-atletico-lanus,rosario-central,2,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,5,
+1996-09-22,newells-old-boys,banfield-athletic-club,2,0,,SRC:https://www.rsssf.org/tablesa/arg97.html,Rosario Central,apertura,5,printed: abandoned in 81'; Banfield 6 players left; not continued
+1996-09-22,river-plate-buenos-aires,deportivo-espanol-buenos-aires,3,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,5,
+1996-09-22,san-lorenzo-de-almagro,platense,1,0,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,5,
+1996-09-22,velez-sarsfield,club-atletico-union-santa-fe,2,0,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,5,
+1996-09-23,colon-santa-fe,gimnasia-y-esgrima-de-jujuy,0,0,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,5,
+1996-09-28,banfield-athletic-club,velez-sarsfield,1,3,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,6,
+1996-09-28,rosario-central,san-lorenzo-de-almagro,1,2,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,6,
+1996-09-29,boca-juniors,river-plate-buenos-aires,3,2,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,6,
+1996-09-29,deportivo-espanol-buenos-aires,ferro-carril-oeste,2,2,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,6,
+1996-09-29,estudiantes-la-plata,colon-santa-fe,2,3,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,6,
+1996-09-29,gimnasia-y-esgrima-de-jujuy,club-atletico-lanus,1,2,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,6,
+1996-09-29,club-atletico-huracan,newells-old-boys,1,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,6,
+1996-09-29,racing-club-avellaneda,gimnasia-y-esgrima-la-plata,0,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,6,
+1996-09-29,club-atletico-union-santa-fe,club-atletico-independiente,0,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,6,
+1996-09-30,platense,huracan-corrientes,0,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,6,
+1996-10-11,san-lorenzo-de-almagro,gimnasia-y-esgrima-de-jujuy,1,0,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,7,
+1996-10-12,colon-santa-fe,racing-club-avellaneda,0,2,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,7,
+1996-10-13,club-atletico-lanus,estudiantes-la-plata,0,0,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,7,
+1996-10-13,huracan-corrientes,rosario-central,1,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,7,
+1996-10-13,river-plate-buenos-aires,platense,4,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,7,
+1996-10-13,ferro-carril-oeste,boca-juniors,3,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,7,
+1996-10-13,newells-old-boys,deportivo-espanol-buenos-aires,2,0,,SRC:https://www.rsssf.org/tablesa/arg97.html,Rosario Central,apertura,7,
+1996-10-13,club-atletico-independiente,banfield-athletic-club,1,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,7,
+1996-10-13,velez-sarsfield,club-atletico-huracan,2,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,7,
+1996-10-14,gimnasia-y-esgrima-la-plata,club-atletico-union-santa-fe,1,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,7,
+1996-10-18,club-atletico-huracan,club-atletico-independiente,1,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,8,
+1996-10-19,estudiantes-la-plata,san-lorenzo-de-almagro,1,0,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,8,
+1996-10-20,deportivo-espanol-buenos-aires,velez-sarsfield,1,2,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,8,
+1996-10-20,gimnasia-y-esgrima-de-jujuy,huracan-corrientes,0,0,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,8,
+1996-10-20,colon-santa-fe,club-atletico-lanus,0,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,8,
+1996-10-20,rosario-central,river-plate-buenos-aires,2,5,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,8,
+1996-10-20,banfield-athletic-club,gimnasia-y-esgrima-la-plata,0,2,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,8,
+1996-10-20,racing-club-avellaneda,club-atletico-union-santa-fe,2,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,8,
+1996-10-20,boca-juniors,newells-old-boys,2,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,8,
+1996-10-21,platense,ferro-carril-oeste,1,0,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,8,
+1996-10-25,river-plate-buenos-aires,gimnasia-y-esgrima-de-jujuy,3,0,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,9,
+1996-10-26,gimnasia-y-esgrima-la-plata,club-atletico-huracan,1,0,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,9,
+1996-10-27,club-atletico-independiente,deportivo-espanol-buenos-aires,2,2,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,9,
+1996-10-27,club-atletico-lanus,racing-club-avellaneda,1,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,9,
+1996-10-27,san-lorenzo-de-almagro,colon-santa-fe,4,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,9,
+1996-10-27,huracan-corrientes,estudiantes-la-plata,2,2,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,9,
+1996-10-27,club-atletico-union-santa-fe,banfield-athletic-club,3,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,9,
+1996-10-27,ferro-carril-oeste,rosario-central,1,3,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,9,
+1996-10-27,velez-sarsfield,boca-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,9,
+1996-10-28,newells-old-boys,platense,2,2,,SRC:https://www.rsssf.org/tablesa/arg97.html,Rosario Central,apertura,9,
+1996-11-01,estudiantes-la-plata,river-plate-buenos-aires,0,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,Vélez Sarsfield,apertura,10,scorers as printed: Escudero 59
+1996-11-02,racing-club-avellaneda,banfield-athletic-club,1,0,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,10,scorers as printed: Quiroz 5
+1996-11-02,colon-santa-fe,huracan-corrientes,1,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,10,scorers as printed: Saralegui 53; F.Fernandez 21
+1996-11-03,club-atletico-lanus,san-lorenzo-de-almagro,3,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,10,"scorers as printed: Mena 13pen, Morales 81, Coyette 90; Gorosito 87"
+1996-11-03,rosario-central,newells-old-boys,1,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,10,scorers as printed: Facciutto 21; Genk 8
+1996-11-03,platense,velez-sarsfield,4,4,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,10,"scorers as printed: Godoy 4, Di Carlos 33, 44, 45; Herrera 31, Morigi 37, 84,"
+1996-11-03,deportivo-espanol-buenos-aires,gimnasia-y-esgrima-la-plata,1,2,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,10,"scorers as printed: P.Fernandez 80; Gulliermo Barros Schelotto 12, Sosa 55"
+1996-11-03,club-atletico-huracan,club-atletico-union-santa-fe,3,0,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,10,"scorers as printed: Lettieri 3, 57; N.Fernandez 53"
+1996-11-03,gimnasia-y-esgrima-de-jujuy,ferro-carril-oeste,2,2,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,10,"scorers as printed: Aarcon 55, V.Lopez 72; Bustos 12, Garcete 65"
+1996-11-03,boca-juniors,club-atletico-independiente,0,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,10,scorers as printed: Guerraro 86
+1996-11-05,river-plate-buenos-aires,colon-santa-fe,3,0,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,11,"scorers as printed: Ortega 9, Cruz 53, Escudero 87"
+1996-11-05,velez-sarsfield,rosario-central,4,4,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,11,"scorers as printed: Posse 29, Camps 37, 86, Cardozo 52; Loeschbor 43, Da Silva 45, 71pen, Maseratassi 85"
+1996-11-06,huracan-corrientes,club-atletico-lanus,1,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,11,scorers as printed: F.Fernandez 9; Enria 44
+1996-11-06,ferro-carril-oeste,estudiantes-la-plata,3,2,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,11,"scorers as printed: Piaggio 18, Goncalves 71, Varga 73; Palermo 37, Ramos 79"
+1996-11-06,club-atletico-union-santa-fe,deportivo-espanol-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,11,scorers as printed: Magnin 21; P.Fernandez 6
+1996-11-06,newells-old-boys,gimnasia-y-esgrima-de-jujuy,3,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,11,"scorers as printed: Franco 9, Gerk 16, Liando 67; Garnier 8"
+1996-11-07,club-atletico-independiente,platense,1,4,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,11,"scorers as printed: Calderon 81; Coria 31, 62pen, 82, Di Carlo 80"
+1996-11-07,san-lorenzo-de-almagro,racing-club-avellaneda,3,0,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,11,"scorers as printed: Ruggeri 12, Silas 68, Maciel 89"
+1996-11-07,gimnasia-y-esgrima-la-plata,boca-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,11,scorers as printed: Gmo.Barros Schelotto; S.Rambert
+1996-11-07,banfield-athletic-club,club-atletico-huracan,1,2,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,11,"scorers as printed: S.Sanchez 72; Romay 41, 90"
+1996-11-09,san-lorenzo-de-almagro,huracan-corrientes,4,2,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,12,"scorers as printed: Silas 28, 73, Ruggeri 58, Macial 66; F.Fernandez 38, Sosa 87"
+1996-11-09,gimnasia-y-esgrima-de-jujuy,velez-sarsfield,1,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,12,scorers as printed: Batista 87pen; Morigi 53
+1996-11-10,estudiantes-la-plata,newells-old-boys,0,5,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,12,"scorers as printed: Gerk 15, 66, Gimenez 47pen, 52, Dalla Libera 61"
+1996-11-10,colon-santa-fe,ferro-carril-oeste,1,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,12,scorers as printed: Castagno Suarez 38; Bustos 19
+1996-11-10,club-atletico-lanus,river-plate-buenos-aires,3,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,12,"scorers as printed: Morales 51, A.Lopez 56, Enria 57"
+1996-11-10,platense,gimnasia-y-esgrima-la-plata,3,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,12,"scorers as printed: Coria 15, Di Carlo 44, 89; Guglielminpietro 24"
+1996-11-10,boca-juniors,club-atletico-union-santa-fe,2,0,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,12,"scorers as printed: Guerra 40, Caceres 64"
+1996-11-10,racing-club-avellaneda,club-atletico-huracan,6,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,12,"scorers as printed: I.Gonzalez 22pen, 29pen, Fuertes 31, Capria 56, 65, Galvan 61; Barrios 71pen"
+1996-11-10,rosario-central,club-atletico-independiente,3,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,12,"scorers as printed: Maseratessi 14, 31, Da Silva 52; Calderon 26"
+1996-11-11,deportivo-espanol-buenos-aires,banfield-athletic-club,0,0,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,12,
+1996-11-15,club-atletico-independiente,gimnasia-y-esgrima-de-jujuy,1,0,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,13,scorers as printed: Rotchen 74
+1996-11-16,huracan-corrientes,racing-club-avellaneda,2,3,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,13,"scorers as printed: Gaitan 7, Sosa 9; Delgado 35, Fuertes 50, I.Gonzalez 62pen"
+1996-11-17,banfield-athletic-club,boca-juniors,3,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,13,"scorers as printed: Lemma 6, Arca 29, Alvaranga 34; Rambert 87pen"
+1996-11-17,ferro-carril-oeste,club-atletico-lanus,1,2,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,13,"scorers as printed: Ruggi 74; A.Lopez 8, 71"
+1996-11-17,gimnasia-y-esgrima-la-plata,rosario-central,1,2,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,13,"scorers as printed: Sosa 73; Carbonari 30, Cardetti 62"
+1996-11-17,club-atletico-huracan,deportivo-espanol-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,13,scorers as printed: C.Garcia 78
+1996-11-17,river-plate-buenos-aires,san-lorenzo-de-almagro,4,0,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,13,"scorers as printed: Criz 24, 87, Salas 42, Medina Bello 85"
+1996-11-17,club-atletico-union-santa-fe,platense,0,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,13,scorers as printed: Di Carlo 75
+1996-11-17,velez-sarsfield,estudiantes-la-plata,0,2,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,13,"scorers as printed: Cordoba 23pen, Nigro 39"
+1996-11-18,newells-old-boys,colon-santa-fe,1,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,13,scorers as printed: R.Rocha 87; C.Castillo 81
+1996-11-22,san-lorenzo-de-almagro,ferro-carril-oeste,2,2,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,14,"scorers as printed: Abreu 62pen, Montenegro 76; Bustos 82, Nicotra 85pen"
+1996-11-23,estudiantes-la-plata,club-atletico-independiente,1,0,,SRC:https://www.rsssf.org/tablesa/arg97.html,Lanús,apertura,14,scorers as printed: Biazotti 84
+1996-11-23,colon-santa-fe,velez-sarsfield,2,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,14,"scorers as printed: M.Risso 60,71; C.Cordona 55"
+1996-11-23,rosario-central,club-atletico-union-santa-fe,1,3,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,14,
+1996-11-24,boca-juniors,club-atletico-huracan,6,0,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,14,"scorers as printed: Toresani 15, Rambert 40pen, Fabbri 45, Cedres 67, Latorra 71, Riquelme 82"
+1996-11-24,racing-club-avellaneda,deportivo-espanol-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,14,
+1996-11-24,club-atletico-lanus,newells-old-boys,2,0,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,14,
+1996-11-24,platense,banfield-athletic-club,2,0,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,14,
+1996-11-24,gimnasia-y-esgrima-de-jujuy,gimnasia-y-esgrima-la-plata,1,0,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,14,scorers as printed: Morales Santos 66
+1996-12-20,huracan-corrientes,river-plate-buenos-aires,1,2,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,14,"printed: first part 1-1 on 1996-11-13, printed as its own line: Suspended in 26; continued on Dec 20; stored once, the final score"
+1996-11-26,banfield-athletic-club,rosario-central,1,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,15,
+1996-11-26,deportivo-espanol-buenos-aires,boca-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,15,
+1996-11-26,club-atletico-huracan,platense,1,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,15,
+1996-11-27,ferro-carril-oeste,huracan-corrientes,5,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,15,
+1996-11-27,gimnasia-y-esgrima-la-plata,estudiantes-la-plata,0,0,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,15,
+1996-11-27,club-atletico-independiente,colon-santa-fe,2,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,15,
+1996-11-27,newells-old-boys,san-lorenzo-de-almagro,0,2,,SRC:https://www.rsssf.org/tablesa/arg97.html,Rosario Central,apertura,15,
+1996-11-27,velez-sarsfield,club-atletico-lanus,2,0,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,15,
+1996-11-27,club-atletico-union-santa-fe,gimnasia-y-esgrima-de-jujuy,2,0,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,15,
+1996-12-04,river-plate-buenos-aires,racing-club-avellaneda,4,3,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,15,
+1996-11-29,san-lorenzo-de-almagro,velez-sarsfield,1,0,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,16,
+1996-11-30,club-atletico-lanus,club-atletico-independiente,1,2,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,16,
+1996-12-01,colon-santa-fe,gimnasia-y-esgrima-la-plata,3,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,16,
+1996-12-01,estudiantes-la-plata,club-atletico-union-santa-fe,1,0,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,16,
+1996-12-01,gimnasia-y-esgrima-de-jujuy,banfield-athletic-club,4,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,16,
+1996-12-01,huracan-corrientes,newells-old-boys,4,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,16,
+1996-12-01,racing-club-avellaneda,boca-juniors,4,2,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,16,
+1996-12-01,river-plate-buenos-aires,ferro-carril-oeste,5,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,16,
+1996-12-01,rosario-central,club-atletico-huracan,1,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,16,
+1996-12-02,platense,deportivo-espanol-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,16,
+1996-12-06,boca-juniors,platense,4,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,17,
+1996-12-07,velez-sarsfield,huracan-corrientes,0,3,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,17,
+1996-12-08,banfield-athletic-club,estudiantes-la-plata,0,4,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,17,
+1996-12-08,club-atletico-union-santa-fe,colon-santa-fe,1,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,17,
+1996-12-08,club-atletico-independiente,san-lorenzo-de-almagro,2,0,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,17,
+1996-12-08,newells-old-boys,river-plate-buenos-aires,1,3,,SRC:https://www.rsssf.org/tablesa/arg97.html,Rosario Central,apertura,17,
+1996-12-08,ferro-carril-oeste,racing-club-avellaneda,1,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,17,
+1996-12-08,club-atletico-huracan,gimnasia-y-esgrima-de-jujuy,2,3,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,17,
+1996-12-08,deportivo-espanol-buenos-aires,rosario-central,2,3,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,17,
+1996-12-10,gimnasia-y-esgrima-la-plata,club-atletico-lanus,0,0,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,17,
+1996-12-16,ferro-carril-oeste,newells-old-boys,0,0,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,18,
+1996-12-17,san-lorenzo-de-almagro,gimnasia-y-esgrima-la-plata,1,2,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,18,
+1996-12-17,gimnasia-y-esgrima-de-jujuy,deportivo-espanol-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,18,
+1996-12-18,huracan-corrientes,club-atletico-independiente,3,2,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,18,
+1996-12-18,racing-club-avellaneda,platense,1,0,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,18,
+1996-12-18,river-plate-buenos-aires,velez-sarsfield,3,0,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,18,
+1996-12-18,rosario-central,boca-juniors,4,2,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,18,
+1996-12-18,estudiantes-la-plata,club-atletico-huracan,3,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,18,
+1996-12-18,colon-santa-fe,banfield-athletic-club,6,0,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,18,
+1996-12-18,club-atletico-lanus,club-atletico-union-santa-fe,0,0,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,18,
+1996-12-20,velez-sarsfield,ferro-carril-oeste,0,2,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,19,
+1996-12-21,newells-old-boys,racing-club-avellaneda,1,0,,SRC:https://www.rsssf.org/tablesa/arg97.html,Rosario Central,apertura,19,
+1996-12-22,banfield-athletic-club,club-atletico-lanus,0,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,19,
+1996-12-22,boca-juniors,gimnasia-y-esgrima-de-jujuy,0,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,19,
+1996-12-22,deportivo-espanol-buenos-aires,estudiantes-la-plata,2,2,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,19,
+1996-12-22,gimnasia-y-esgrima-la-plata,huracan-corrientes,6,3,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,19,
+1996-12-22,club-atletico-huracan,colon-santa-fe,0,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,19,
+1996-12-22,club-atletico-independiente,river-plate-buenos-aires,3,1,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,19,
+1996-12-22,club-atletico-union-santa-fe,san-lorenzo-de-almagro,2,0,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,19,
+1996-12-23,platense,rosario-central,1,3,,SRC:https://www.rsssf.org/tablesa/arg97.html,,apertura,19,

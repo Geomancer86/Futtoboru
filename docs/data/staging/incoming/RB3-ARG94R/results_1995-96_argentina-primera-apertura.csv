@@ -1,0 +1,191 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+1995-08-04,racing-club-avellaneda,argentinos-juniors,2,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,Ferro Carril Oeste,apertura,1,scorers as printed: 8' and 88' Carrario
+1995-08-05,rosario-central,club-atletico-belgrano,0,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,1,
+1995-08-06,club-atletico-huracan,newells-old-boys,2,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,1,"scorers as printed: 4' N.A. Fernández, 39' Conti - 44' Raggio, 58' Escudero"
+1995-08-06,deportivo-espanol-buenos-aires,gimnasia-y-esgrima-la-plata,1,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,Atlanta,apertura,1,scorers as printed: 7' H.N. Castillo - 63' F.D. Fernández
+1995-08-06,banfield-athletic-club,velez-sarsfield,0,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,1,scorers as printed: 69' Trotta (p)
+1995-08-06,ferro-carril-oeste,club-atletico-independiente,1,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,1,scorers as printed: 33' Khumalo - 48' Mazzoni
+1995-08-06,river-plate-buenos-aires,san-lorenzo-de-almagro,2,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,1,"scorers as printed: 50' Cedrés, 77' Ortega - 84' Ruggeri"
+1995-08-07,platense,club-atletico-lanus,0,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,1,scorers as printed: 80' Simionato (p)
+1995-08-23,estudiantes-la-plata,colon-santa-fe,0,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,1,
+1995-10-18,gimnasia-y-esgrima-de-jujuy,boca-juniors,1,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,1,"scorers as printed: 52' Mac Allister (o.g.) - 42' Scotto, 65' R.A. Peralta"
+1995-08-11,club-atletico-independiente,banfield-athletic-club,1,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,2,scorers as printed: 90' Mazzoni - 74' Jara (o.g.)
+1995-08-12,club-atletico-belgrano,river-plate-buenos-aires,0,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,Estadio Córdoba,apertura,2,scorers as printed: 63' and 72' Crespo
+1995-08-13,newells-old-boys,platense,1,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,2,scorers as printed: 65' Loyola (o.g.) - 14' Dalla Líbera (p)
+1995-08-13,boca-juniors,club-atletico-huracan,2,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,2,"scorers as printed: 27' S.D. Martínez, 89' Scotto - 77' H.R. Guerra"
+1995-08-13,san-lorenzo-de-almagro,racing-club-avellaneda,1,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,2,scorers as printed: 87' Ortega Sánchez
+1995-08-13,velez-sarsfield,rosario-central,1,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,2,scorers as printed: 20' Camps
+1995-08-13,gimnasia-y-esgrima-la-plata,gimnasia-y-esgrima-de-jujuy,1,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,2,scorers as printed: 70' Dopazo (p) - 65' Barella
+1995-08-13,argentinos-juniors,estudiantes-la-plata,0,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,Atlanta,apertura,2,
+1995-08-14,club-atletico-lanus,ferro-carril-oeste,1,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,2,scorers as printed: 74' A.M. López - 49' Sava
+1995-08-30,colon-santa-fe,deportivo-espanol-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,2,
+1995-08-18,platense,boca-juniors,0,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,Vélez Sarsfield,apertura,3,scorers as printed: 70' Tchami
+1995-08-19,rosario-central,banfield-athletic-club,1,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,3,scorers as printed: 36' R.E. Gordillo - 67' J.J. Rossi (p)
+1995-08-20,club-atletico-huracan,gimnasia-y-esgrima-la-plata,1,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,3,scorers as printed: 7' Gauna - 89' Morant
+1995-08-20,gimnasia-y-esgrima-de-jujuy,colon-santa-fe,1,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,3,scorers as printed: 8' Cuffaro Russo
+1995-08-20,racing-club-avellaneda,club-atletico-belgrano,1,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,Vélez Sarsfield,apertura,3,scorers as printed: 57' Carrario
+1995-08-20,ferro-carril-oeste,newells-old-boys,1,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,3,"scorers as printed: 63' S.G. Sánchez - 58' Gabrich, 76' G.A. Cáceres"
+1995-08-20,club-atletico-lanus,club-atletico-independiente,2,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,3,"scorers as printed: 9' Di Carlo, 77' A.M. López - 15' Mazzoni"
+1995-08-20,river-plate-buenos-aires,velez-sarsfield,1,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,3,scorers as printed: 3' C.R. Ayala - 44' O.A. Asad
+1995-08-21,deportivo-espanol-buenos-aires,argentinos-juniors,0,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,Ferro Carril Oeste,apertura,3,
+1995-08-30,estudiantes-la-plata,san-lorenzo-de-almagro,1,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,3,scorers as printed: 11' J.L. Calderón - 7' R. Rojas (o.g.)
+1995-08-25,club-atletico-independiente,rosario-central,1,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,4,scorers as printed: 63' Mazzoni - 84' Coudet
+1995-08-26,colon-santa-fe,club-atletico-huracan,3,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,4,"scorers as printed: 55' Uliambre, 59' Saralegui, 90' C.O. García"
+1995-08-27,boca-juniors,ferro-carril-oeste,2,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,4,"scorers as printed: 44' Tchami, 68' Vivas - 18' Mandrini, 82' Vargas"
+1995-08-27,gimnasia-y-esgrima-la-plata,platense,0,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,4,scorers as printed: 71' Ruffini
+1995-08-27,san-lorenzo-de-almagro,deportivo-espanol-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,4,scorers as printed: 85' Ruggeri
+1995-08-27,club-atletico-belgrano,estudiantes-la-plata,1,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,Instituto,apertura,4,scorers as printed: 53' Spallina - 82' J.L. Calderón
+1995-08-27,velez-sarsfield,racing-club-avellaneda,3,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,4,"scorers as printed: 3' Trotta, 23' Asad, 67' Trotta (p) - 16' Capria, 73' Fleita"
+1995-08-27,banfield-athletic-club,river-plate-buenos-aires,1,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,4,"scorers as printed: 43' Kraff - 46' Gallardo, 58' Ortega"
+1995-08-27,newells-old-boys,club-atletico-lanus,0,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,4,scorers as printed: 50' Simionato
+1995-08-28,argentinos-juniors,gimnasia-y-esgrima-de-jujuy,4,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,Ferro Carril Oeste,apertura,4,"scorers as printed: 11' Bennett, 67' V.H. Ferreyra, 76' and 78' (p) Gancedo"
+1995-09-01,river-plate-buenos-aires,rosario-central,0,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,5,
+1995-09-02,estudiantes-la-plata,velez-sarsfield,0,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,5,scorers as printed: 84' Zandoná
+1995-09-03,club-atletico-lanus,boca-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,Independiente,apertura,5,scorers as printed: 68' Gamboa (o.g.) - 59' Fabbri
+1995-09-03,ferro-carril-oeste,gimnasia-y-esgrima-la-plata,0,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,5,scorers as printed: 88' Morant
+1995-09-03,club-atletico-huracan,argentinos-juniors,0,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,5,scorers as printed: 13' Mas
+1995-09-03,gimnasia-y-esgrima-de-jujuy,san-lorenzo-de-almagro,4,3,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,5,"scorers as printed: 15' Trimarchi (p), 43' Piaggio, 70' Trimarchi, 83' Piaggio - 3' Biaggio, 29' and 88' (p) Netto"
+1995-09-03,deportivo-espanol-buenos-aires,club-atletico-belgrano,0,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,Nueva Chicago,apertura,5,
+1995-09-03,racing-club-avellaneda,banfield-athletic-club,1,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,Vélez Sarsfield,apertura,5,scorers as printed: 58' P.A. Paz (o.g.)
+1995-09-04,platense,colon-santa-fe,1,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,5,scorers as printed: 87' Maisterra
+1995-12-14,newells-old-boys,club-atletico-independiente,1,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,Rosario Central,apertura,5,scorers as printed: 26' Fagiani
+1995-09-08,velez-sarsfield,deportivo-espanol-buenos-aires,2,3,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,6,"scorers as printed: 85' M.H. Herrera, 89' Trotta - 38' H.N. Castillo, 74' A. Benítez, 80' H.N. Castillo"
+1995-09-09,rosario-central,racing-club-avellaneda,1,3,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,6,"scorers as printed: 43' R.F. Da Silva - 44' C.J. López, 64' Pompei, 87' M.A. Delgado"
+1995-09-10,boca-juniors,newells-old-boys,1,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,6,scorers as printed: 24' Caniggia - 79' Gabrich
+1995-09-10,club-atletico-belgrano,gimnasia-y-esgrima-de-jujuy,0,3,,SRC:https://www.rsssf.org/tablesa/arg96.html,Instituto,apertura,6,"scorers as printed: 68' Cuffaro Russo, 80' and 88' Gorostidi"
+1995-09-10,club-atletico-independiente,river-plate-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,6,
+1995-09-10,argentinos-juniors,platense,2,3,,SRC:https://www.rsssf.org/tablesa/arg96.html,Atlanta,apertura,6,"scorers as printed: 27' Gancedo (p), 64' F.A. Batista - 53' Fuertes, 56' Erbín, 89' Pena (o.g.)"
+1995-09-10,banfield-athletic-club,estudiantes-la-plata,1,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,6,scorers as printed: 86' J.R. Cruz
+1995-09-10,gimnasia-y-esgrima-la-plata,club-atletico-lanus,1,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,6,scorers as printed: 83' F.D. Fernández
+1995-09-10,san-lorenzo-de-almagro,club-atletico-huracan,5,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,6,"scorers as printed: 1' Biaggio, 5' and 27' E.F. González, 75' Silas, 89' Montserrat"
+1995-09-11,colon-santa-fe,ferro-carril-oeste,0,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,6,scorers as printed: 44' and 60' Duré
+1995-09-22,platense,san-lorenzo-de-almagro,2,3,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,7,"scorers as printed: 32' Dalla Líbera, 88' Cangialosi - 18' Netto, 55' Biaggio, 75' E.F. González"
+1995-09-23,gimnasia-y-esgrima-de-jujuy,velez-sarsfield,1,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,7,scorers as printed: 84' M.H. Lobo
+1995-09-24,boca-juniors,club-atletico-independiente,0,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,7,
+1995-09-24,club-atletico-huracan,club-atletico-belgrano,2,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,7,"scorers as printed: 35' Barrios (p), 64' Guerra - 38' Cattáneo"
+1995-09-24,club-atletico-lanus,colon-santa-fe,1,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,7,scorers as printed: 80' H.A. Morales - 79' Toresani
+1995-09-24,newells-old-boys,gimnasia-y-esgrima-la-plata,1,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,7,scorers as printed: 7' A.J. Berti (p) - 17' Dopazo (p)
+1995-09-24,racing-club-avellaneda,river-plate-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,Independiente,apertura,7,scorers as printed: 25' M.A. Delgado - 55' Almeyda
+1995-09-24,estudiantes-la-plata,rosario-central,1,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,7,"scorers as printed: 35' J.L. Calderón - 48' P.A. Sánchez, 52' Falaschi"
+1995-09-24,ferro-carril-oeste,argentinos-juniors,0,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,7,
+1995-09-25,deportivo-espanol-buenos-aires,banfield-athletic-club,2,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,Ferro Carril Oeste,apertura,7,"scorers as printed: 62' Núñez, 79' Agoglia - 30' J.J. Rossi, 90' Meske (o.g.)"
+1995-09-29,san-lorenzo-de-almagro,ferro-carril-oeste,1,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,8,scorers as printed: 16' Netto (p) - 62' N.G. Lorenzo
+1995-09-30,velez-sarsfield,club-atletico-huracan,1,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,8,"scorers as printed: 19' Trotta (p) - 85' P.D. Barrios (p), 89' Marini"
+1995-10-01,rosario-central,deportivo-espanol-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,8,"scorers as printed: 46' Pobersnik, 50' F.A. Verón (o.g.) - 15 H.N. Castillo (p)"
+1995-10-01,club-atletico-independiente,racing-club-avellaneda,2,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,8,"scorers as printed: 15' Cagna, 42' Burruchaga - 49' C.J. López, 90' M.A. Delgado"
+1995-10-01,river-plate-buenos-aires,estudiantes-la-plata,2,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,8,"scorers as printed: 57' Amato, 74' Silvani - 62' J.S. Ferreira, 66' J.L. Calderón"
+1995-10-01,colon-santa-fe,newells-old-boys,1,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,8,scorers as printed: 75' Risso - 41' M.A. Escudero
+1995-10-01,club-atletico-belgrano,platense,0,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,Instituto,apertura,8,
+1995-10-01,argentinos-juniors,club-atletico-lanus,0,3,,SRC:https://www.rsssf.org/tablesa/arg96.html,Atlanta,apertura,8,"scorers as printed: 44' Peinado, 59' Ibazaga, 78' Di Carlo"
+1995-10-02,banfield-athletic-club,gimnasia-y-esgrima-de-jujuy,2,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,8,"scorers as printed: 15' Graff, 52' Alvarenga (p) - 18' Gorostidi, 65' R.F. González"
+1995-11-11,gimnasia-y-esgrima-la-plata,boca-juniors,0,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,Vélez Sarsfield,apertura,8,scorers as printed: 37' Scotto
+1995-10-06,ferro-carril-oeste,club-atletico-belgrano,4,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,9,"scorers as printed: 12' S.G. Sánchez, 13' Duré, 36' Sava, 42' Duré (p) - 21' Spallina (p), 89' Mercado"
+1995-10-06,deportivo-espanol-buenos-aires,river-plate-buenos-aires,0,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,Vélez Sarsfield,apertura,9,scorers as printed: 18' Francescoli
+1995-10-07,boca-juniors,colon-santa-fe,1,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,9,scorers as printed: 89' Scotto
+1995-10-07,platense,velez-sarsfield,1,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,9,"scorers as printed: 77' Coria - 10' Asad, 44' J.O. Flores"
+1995-10-08,gimnasia-y-esgrima-de-jujuy,rosario-central,4,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,9,"scorers as printed: 23' Piaggio, 39' Trimarchi, 48' Barrella, 65' Trimarchi - 81' P.A. Sánchez, 89' Carbonari"
+1995-10-08,newells-old-boys,argentinos-juniors,3,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,9,"scorers as printed: 29', 67' and 74' Aquino - 22' and 86' Bennett"
+1995-10-08,club-atletico-lanus,san-lorenzo-de-almagro,1,3,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,9,"scorers as printed: 59' H.A. Morales - 44' Arbarello, 45' Rivadero, 78' Arbarello"
+1995-10-08,club-atletico-independiente,gimnasia-y-esgrima-la-plata,0,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,9,
+1995-10-09,club-atletico-huracan,banfield-athletic-club,2,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,9,"scorers as printed: 11' Guerra, 88' Pineda"
+1995-10-10,estudiantes-la-plata,racing-club-avellaneda,2,3,,SRC:https://www.rsssf.org/tablesa/arg96.html,Vélez Sarsfield,apertura,9,"scorers as printed: 26' and 89' (p) J.L. Calderón - 48' Capria (p), 55' C.J. López, 64' Capria"
+1995-10-13,san-lorenzo-de-almagro,newells-old-boys,5,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,10,"scorers as printed: 2' and 17' Biaggio, 35' E.F. González, 62' Biaggio, 88' Ortega Sánchez - 22' Escudero (o.g.), 76' Gabrich"
+1995-10-14,estudiantes-la-plata,club-atletico-independiente,1,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,10,"scorers as printed: 66' Arzeno - 14' Arzeno, 31' J.C. Ramírez"
+1995-10-15,argentinos-juniors,boca-juniors,0,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,Vélez Sarsfield,apertura,10,scorers as printed: 70' Maradona
+1995-10-15,river-plate-buenos-aires,gimnasia-y-esgrima-de-jujuy,1,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,10,scorers as printed: 86' Francescoli (p)
+1995-10-15,club-atletico-belgrano,club-atletico-lanus,1,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,Instituto,apertura,10,scorers as printed: 32' Cattáneo - 44' Loza
+1995-10-15,racing-club-avellaneda,deportivo-espanol-buenos-aires,0,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,Huracán (BA),apertura,10,scorers as printed: 71' S.R. Castillo
+1995-10-15,colon-santa-fe,gimnasia-y-esgrima-la-plata,4,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,10,"scorers as printed: 45' Saralegui, 64' A.V. González, 89' Saralegui, 90' Muller - 87' G.O. Sanguinetti"
+1995-10-16,banfield-athletic-club,platense,0,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,10,scorers as printed: 9' Fuertes
+1995-10-16,rosario-central,club-atletico-huracan,0,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,10,
+1995-10-16,velez-sarsfield,ferro-carril-oeste,1,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,10,scorers as printed: 17' Asad
+1995-10-20,club-atletico-independiente,colon-santa-fe,1,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,11,scorers as printed: 12' Arzeno - 35' and 69' Saralegui (p)
+1995-10-21,gimnasia-y-esgrima-de-jujuy,racing-club-avellaneda,1,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,11,"scorers as printed: 61' Piaggio - 24' C.J. López, 34' Pompei"
+1995-10-22,boca-juniors,san-lorenzo-de-almagro,0,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,11,
+1995-10-22,gimnasia-y-esgrima-la-plata,argentinos-juniors,2,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,11,"scorers as printed: 44' Lagorio, 52' F.D. Fernández - 23' Bennett"
+1995-10-22,platense,rosario-central,1,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,11,scorers as printed: 29' Fuertes - 56' R.E. Gordillo
+1995-10-22,club-atletico-lanus,velez-sarsfield,0,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,11,
+1995-10-22,newells-old-boys,club-atletico-belgrano,2,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,11,"scorers as printed: 60' Gabrich, 61' A.D. Mendoza - 25' Tosello"
+1995-10-22,club-atletico-huracan,river-plate-buenos-aires,2,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,11,"scorers as printed: 11' C.J. Marini, 19' P.D. Barrios (p)"
+1995-10-22,ferro-carril-oeste,banfield-athletic-club,3,3,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,11,"scorers as printed: 29' and 63' C.M. Vidal, 74' Mandrini - 38' Alvarenga (p), 43' and 72' Alegre"
+1995-10-23,deportivo-espanol-buenos-aires,estudiantes-la-plata,1,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,Ferro Carril Oeste,apertura,11,scorers as printed: 82' Agoglia
+1995-10-27,san-lorenzo-de-almagro,gimnasia-y-esgrima-la-plata,0,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,12,"scorers as printed: 7' Gmo. Barrios Schelotto, 88' Saccone"
+1995-10-28,club-atletico-belgrano,boca-juniors,0,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,Estadio Córdoba,apertura,12,scorers as printed: 32' S.D. Martínez
+1995-10-29,estudiantes-la-plata,gimnasia-y-esgrima-de-jujuy,4,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,12,"scorers as printed: 22' J.L. Calderón (p), 44' and 53' Palermo, 75' J.L. Calderón - 88' Trimarchi"
+1995-10-29,racing-club-avellaneda,club-atletico-huracan,1,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,12,scorers as printed: 7' Pompei - 48' Barijho
+1995-10-29,river-plate-buenos-aires,platense,1,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,12,scorers as printed: 7' G.O. Amato - 46' Fuertes
+1995-10-29,banfield-athletic-club,club-atletico-lanus,0,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,12,scorers as printed: 58' and 88' A.M. López
+1995-10-29,deportivo-espanol-buenos-aires,club-atletico-independiente,0,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,Ferro Carril Oeste,apertura,12,scorers as printed: 46' Casartelli
+1995-10-29,rosario-central,ferro-carril-oeste,2,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,12,"scorers as printed: 11' Ordóñez, 66' Carbonari"
+1995-10-29,velez-sarsfield,newells-old-boys,3,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,12,"scorers as printed: 4' Posse, 9' Moriggi, 14' H.M. Herrera - 88' I.C. Gabrich (p)"
+1995-10-30,argentinos-juniors,colon-santa-fe,2,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,Atlanta,apertura,12,"scorers as printed: 55' Bennett, 79' O.R. Acosta"
+1995-11-03,platense,racing-club-avellaneda,0,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,13,
+1995-11-04,colon-santa-fe,san-lorenzo-de-almagro,0,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,13,"scorers as printed: 50' Netto, 70' Arbarello"
+1995-11-05,boca-juniors,velez-sarsfield,1,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,13,scorers as printed: 36' Scotto
+1995-11-05,club-atletico-huracan,estudiantes-la-plata,2,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,13,"scorers as printed: 52' Pineda, 58' Guerra - 35' J.L. Calderón (p), 38' Palermo"
+1995-11-05,gimnasia-y-esgrima-la-plata,club-atletico-belgrano,0,3,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,13,"scorers as printed: 6' Brusco, 18' Artime, 76' Brusco (p)"
+1995-11-05,gimnasia-y-esgrima-de-jujuy,deportivo-espanol-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,13,"scorers as printed: 5' M.H. Lobo, 31' Piaggio - 13' Galván"
+1995-11-05,newells-old-boys,banfield-athletic-club,1,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,13,scorers as printed: 63' Raggio - 38' F.L. Alegre (p)
+1995-11-05,club-atletico-independiente,argentinos-juniors,2,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,13,"scorers as printed: 28' G.A. López (p), 51' C.J. Bustos"
+1995-11-05,ferro-carril-oeste,river-plate-buenos-aires,1,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,13,"scorers as printed: 62' V.M. López - 48' J.A. Gómez, 89' Amato"
+1995-11-06,club-atletico-lanus,rosario-central,3,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,13,"scorers as printed: 5' Cravero, 81' A.M. López, 86' Simionato"
+1995-11-10,racing-club-avellaneda,ferro-carril-oeste,1,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,14,scorers as printed: 59' R.O. Capria (p) - 39' Duré (p)
+1995-11-11,gimnasia-y-esgrima-de-jujuy,club-atletico-independiente,1,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,14,scorers as printed: 69' Gorostidi
+1995-11-12,banfield-athletic-club,boca-juniors,0,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,Independiente,apertura,14,"scorers as printed: 25' Scotto, 73' Caniggia"
+1995-11-12,river-plate-buenos-aires,club-atletico-lanus,0,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,14,scorers as printed: 68' Ibazaga
+1995-11-12,san-lorenzo-de-almagro,argentinos-juniors,0,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,14,"scorers as printed: 38'' V.H. Ferreyra, 44' Zermattén (p)"
+1995-11-12,rosario-central,newells-old-boys,2,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,14,"scorers as printed: 27' Carbonari, 63' Palma"
+1995-11-12,club-atletico-belgrano,colon-santa-fe,0,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,Estadio Córdoba,apertura,14,
+1995-11-12,deportivo-espanol-buenos-aires,club-atletico-huracan,0,4,,SRC:https://www.rsssf.org/tablesa/arg96.html,Ferro Carril Oeste,apertura,14,"scorers as printed: 63' Guerra, 67' Marini, 79' Guerra, 84' Pelletti"
+1995-11-12,velez-sarsfield,gimnasia-y-esgrima-la-plata,2,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,14,"scorers as printed: 2' Trotta (p), 50' J.O. Flores"
+1995-11-13,estudiantes-la-plata,platense,2,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,14,"scorers as printed: 12' Palermo, 40' J.L. Calderón (p) - 14' Fuertes, 59' A.A. Morales"
+1995-11-17,boca-juniors,rosario-central,0,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,15,
+1995-11-18,newells-old-boys,river-plate-buenos-aires,3,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,Rosario Central,apertura,15,"scorers as printed: 42' Raggio, 44' Baldivieso, 55' Iotov - 38' Amato"
+1995-11-18,gimnasia-y-esgrima-la-plata,banfield-athletic-club,2,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,15,"scorers as printed: 34' Lagorio, 39' Yllana - 8' Alvarenga"
+1995-11-19,club-atletico-independiente,san-lorenzo-de-almagro,0,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,15,
+1995-11-19,club-atletico-lanus,racing-club-avellaneda,0,3,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,15,"scorers as printed: 38' M.A. Delgado, 54' Capria, 57' C.J. López"
+1995-11-19,colon-santa-fe,velez-sarsfield,1,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,15,"scorers as printed: 43' Gambier - 16' Ibarra (o.g.), 46' Pandolfi"
+1995-11-19,argentinos-juniors,club-atletico-belgrano,1,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,Atlanta,apertura,15,"scorers as printed: 65' Bennett - 37' Tosello, 65' Artime"
+1995-11-19,ferro-carril-oeste,estudiantes-la-plata,1,4,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,15,"scorers as printed: 84' Vidal - 14' J.S. Verón, 36' A.D. Peralta (o.g.), 38' Palermo, 71' Maciel"
+1995-11-19,club-atletico-huracan,gimnasia-y-esgrima-de-jujuy,2,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,15,"scorers as printed: 45' P.D. Barrios (p), 90' R.G. Flores - 71' Gorostidi"
+1995-11-20,platense,deportivo-espanol-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,15,scorers as printed: 81' Erbín - 45' Pertot
+1995-11-24,velez-sarsfield,argentinos-juniors,2,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,16,"scorers as printed: 34' Bassedas, 59' Pellegrino"
+1995-11-25,club-atletico-belgrano,san-lorenzo-de-almagro,1,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,Estadio Córdoba,apertura,16,"scorers as printed: 30' M.A. Flores - 44' E.F. González, 82' Netto (p)"
+1995-11-26,river-plate-buenos-aires,boca-juniors,0,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,16,
+1995-11-26,racing-club-avellaneda,newells-old-boys,4,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,16,"scorers as printed: 17' J.F. Reinoso, 26' C.J. López, 37' R.O. Capria (p), 62' M.A. Delgado - 28' Raggio"
+1995-11-26,club-atletico-huracan,club-atletico-independiente,1,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,16,scorers as printed: 84' Guerra
+1995-11-26,estudiantes-la-plata,club-atletico-lanus,2,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,16,"scorers as printed: 38' J.S. Verón, 52' J.L. Calderón (p) - 34' Simionato (p)"
+1995-11-26,banfield-athletic-club,colon-santa-fe,1,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,16,scorers as printed: 81' Glaría - 82' H.I. Rodríguez
+1995-11-26,rosario-central,gimnasia-y-esgrima-la-plata,2,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,16,"scorers as printed: 14' Carbonari, 74' R.F. Da Silva"
+1995-11-26,gimnasia-y-esgrima-de-jujuy,platense,4,3,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,16,"scorers as printed: 35' Trimarchi, 55' J.A. Batista (p), 70' Gorostidi, 77' Trimarchi (p) - 27' A.A. Morales,"
+1995-11-27,deportivo-espanol-buenos-aires,ferro-carril-oeste,0,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,Atlanta,apertura,16,scorers as printed: 57' Lorenzo
+1995-12-01,club-atletico-independiente,club-atletico-belgrano,1,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,17,scorers as printed: 60' J.D. Martínez
+1995-12-02,gimnasia-y-esgrima-la-plata,river-plate-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,17,scorers as printed: 22' G.O. Sanguinetti - 14' G.D. Rivarola (p)
+1995-12-03,boca-juniors,racing-club-avellaneda,4,6,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,17,"scorers as printed: 30' Mac Allister, 44' Maradona (p), 78' S.D. Martínez, 88' Scotto - 4' Capria, 11' M.A. Delgado,"
+1995-12-03,colon-santa-fe,rosario-central,2,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,17,"scorers as printed: 23' Saralegui, 75' Muller"
+1995-12-03,san-lorenzo-de-almagro,velez-sarsfield,0,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,17,"scorers as printed: 24' Pandolfi, 87' Posse"
+1995-12-03,club-atletico-lanus,deportivo-espanol-buenos-aires,3,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,17,"scorers as printed: 30' H.A. Morales, 81' A.M. López, 87' Coyette - 67' and 89' Odriozola (p)"
+1995-12-03,ferro-carril-oeste,gimnasia-y-esgrima-de-jujuy,1,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,17,scorers as printed: 75' Samso (p) - 26' Barrella
+1995-12-03,platense,club-atletico-huracan,1,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,17,"scorers as printed: 39' Dalla Líbera (p) - 9' Pelletti, 72' Marini"
+1995-12-03,newells-old-boys,estudiantes-la-plata,1,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,Rosario Central,apertura,17,"scorers as printed: 28' Raggio (p) - 23' Palermo, 63' Mazzucco"
+1995-12-04,argentinos-juniors,banfield-athletic-club,0,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,Atlanta,apertura,17,scorers as printed: 41' J.R. Cruz
+1995-12-08,river-plate-buenos-aires,colon-santa-fe,3,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,18,"scorers as printed: 22' Amato, 36' (p) and 66' Gallardo - 74' Gambier, 88' Risso"
+1995-12-09,estudiantes-la-plata,boca-juniors,2,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,Independiente,apertura,18,"scorers as printed: 44' Práttola, 88' S.S. Maciel - 33' Fabbri"
+1995-12-10,platense,club-atletico-independiente,2,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,18,"scorers as printed: 19' Maisterra, 36' F.D. Rodríguez - 43' and 79' Cagna"
+1995-12-10,gimnasia-y-esgrima-de-jujuy,club-atletico-lanus,0,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,18,scorers as printed: 23' and 53' A.M. López
+1995-12-10,racing-club-avellaneda,gimnasia-y-esgrima-la-plata,2,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,18,"scorers as printed: 20' R.O. Capria, 30' De Vicente"
+1995-12-10,banfield-athletic-club,san-lorenzo-de-almagro,2,5,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,18,"scorers as printed: 57' J.R. Arce, 71' Alvarenga - 17' and 24' Biaggio, 42' E.F. González, 54' Biaggio, 66' Netto (p)"
+1995-12-10,deportivo-espanol-buenos-aires,newells-old-boys,3,3,,SRC:https://www.rsssf.org/tablesa/arg96.html,Ferro Carril Oeste,apertura,18,"scorers as printed: 25' Odriozola (p), 62' A. Benítez, 70' Odriozola (p) - 2', 11' and 47' Gabrich"
+1995-12-10,velez-sarsfield,club-atletico-belgrano,2,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,18,scorers as printed: 48' and 89' J.O. Flores
+1995-12-10,rosario-central,argentinos-juniors,0,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,18,
+1995-12-11,club-atletico-huracan,ferro-carril-oeste,1,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,18,scorers as printed: 88' N.A. Fernández
+1995-12-15,san-lorenzo-de-almagro,rosario-central,2,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,19,"scorers as printed: 21' Biaggio, 51' Rivadero - 42' Falaschi, 43' Duarte"
+1995-12-16,boca-juniors,deportivo-espanol-buenos-aires,2,2,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,19,"scorers as printed: 53' Maradona (p), 68' S.D. Martínez - 46' C.S. Galván, 51' Odriozola"
+1995-12-17,colon-santa-fe,racing-club-avellaneda,5,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,19,"scorers as printed: 61' Saralegui, 70' Risso, 74' Saralegui, 78' Gambier, 82' Saralegui - 16' C.J. López"
+1995-12-17,newells-old-boys,gimnasia-y-esgrima-de-jujuy,0,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,Rosario Central,apertura,19,
+1995-12-17,club-atletico-independiente,velez-sarsfield,0,3,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,19,"scorers as printed: 5' Trotta (p), 61' Camps, 81' J.H. Basualdo"
+1995-12-17,club-atletico-lanus,club-atletico-huracan,1,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,19,scorers as printed: 33' Schurrer
+1995-12-17,gimnasia-y-esgrima-la-plata,estudiantes-la-plata,0,3,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,19,"scorers as printed: 56' J.L. Calderón, 75' Catán, 78' J.L. Calderón"
+1995-12-17,argentinos-juniors,river-plate-buenos-aires,3,1,,SRC:https://www.rsssf.org/tablesa/arg96.html,Atlanta,apertura,19,"scorers as printed: 34' R.A. Bernuncio, 38' R. Quinteros, 49' R.A. Bernuncio - 88' Amato"
+1995-12-17,club-atletico-belgrano,banfield-athletic-club,0,0,,SRC:https://www.rsssf.org/tablesa/arg96.html,Instituto,apertura,19,
+1995-12-18,ferro-carril-oeste,platense,1,4,,SRC:https://www.rsssf.org/tablesa/arg96.html,,apertura,19,"scorers as printed: 69' V.M. López - 1' Fuertes, 35' Saraiba, 40' (p) and 47' Mena"
