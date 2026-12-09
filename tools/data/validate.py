@@ -6551,17 +6551,24 @@ def check_engine_brains(data, where: str, rep: Report):
         rep.error(where, "`version` must be 1")
     for k in data:
         if k not in ("version", "phases", "profiles", "marking", "markingThirdBack", "markingModern",
-                     "markingSweeper", "overlap", "confidence", "sources", "notes"):
+                     "markingSweeper", "overlap", "interchange", "confidence", "sources", "notes"):
             rep.error(where, f"unknown field `{k}`")
     # TAC66-25: the overlapping full back's pattern (dated strength rows plus metres and a pass gain)
-    ov = data.get("overlap")
-    if ov is not None:
-        w = f"{where} overlap"
+    # TAC66-26: fluid interchange, same form (dated strength rows plus metres, seconds and costs)
+    dated_blocks = {
+        "overlap": {"aheadM": (0, 30), "outsideM": (0, 20), "wideM": (0, 30), "passGain": (0, 3),
+                    "coverDropM": (-10, 20)},
+        "interchange": {"leaveM": (0.1, 40), "zoneM": (0, 40), "returnM": (0.1, 40), "swapS": (0, 120),
+                        "drainGain": (0, 1), "cohesionCost": (0, 3)},
+    }
+    for block, ov_knobs in dated_blocks.items():
+        ov = data.get(block)
+        if ov is None:
+            continue
+        w = f"{where} {block}"
         if not isinstance(ov, dict):
             rep.error(w, "expected an object")
         else:
-            ov_knobs = {"aheadM": (0, 30), "outsideM": (0, 20), "wideM": (0, 30), "passGain": (0, 3),
-                        "coverDropM": (-10, 20)}
             for k in ov:
                 if k in ov_knobs:
                     num(ov[k], *ov_knobs[k], w, k)

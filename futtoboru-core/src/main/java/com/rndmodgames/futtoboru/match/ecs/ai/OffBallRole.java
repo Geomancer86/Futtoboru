@@ -779,5 +779,9 @@ final class OffBallRole {
         y = AiGeometry.clamp(y, -(hw - 2), hw - 2);
         c.ax = s * x;
         c.ay = s * y;
+        if (i < c.placeX.length) {
+            c.placeX[i] = c.ax; // TAC66-26: his place as the interchange reads it
+            c.placeY[i] = c.ay;
+        }
     }
 }

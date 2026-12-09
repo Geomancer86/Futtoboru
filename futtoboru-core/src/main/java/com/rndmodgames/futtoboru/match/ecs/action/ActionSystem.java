@@ -770,6 +770,9 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
                 }
             } else if (intent == ActionIntent.PASS || intent == ActionIntent.CROSS) {
                 factor *= understandingFactor(i, cmd.targetX, cmd.targetY); // TAC-08: men new to each other
+                if (athlete[i].interchangeNoise != 0) {
+                    factor *= 1 + athlete[i].interchangeNoise; // TAC66-26: a man in another's place
+                }
             }
             double planMass = ball.startMassKg > 0 ? ball.startMassKg : ball.massKg;
             double d = horizontal(ball, cmd.targetX, cmd.targetY);

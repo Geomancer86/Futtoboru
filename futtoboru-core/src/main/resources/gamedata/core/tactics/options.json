@@ -64,7 +64,8 @@
     "cornerRoutine",
     "freeKickRoutine",
     "throwRoutine",
-    "trapStep"
+    "trapStep",
+    "interchange"
   ],
   "groups": [
     {
@@ -1959,6 +1960,57 @@
           "ecs": {
             "knobs": {
               "throwRoutine": 1
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "interchange",
+      "group": "shape",
+      "labelKey": "tac_set_interchange",
+      "default": "holdPlaces",
+      "fromSeason": 1958,
+      "steps": [
+        {
+          "id": "holdPlaces",
+          "labelKey": "tac_step_interchange_holdplaces",
+          "doesKey": "tac_does_interchange_holdplaces",
+          "counterKey": "tac_counter_interchange_holdplaces",
+          "source": {
+            "tag": "M",
+            "ref": "Total Football: players swap positions within the team's structure (Ajax under Michels from 1965, the Netherlands 1974; https://en.wikipedia.org/wiki/Total_Football); gate 1958 placeholder (verify, RP-40)"
+          },
+          "note": "TAC66-26: the neutral default: every man keeps his own place; a sheet that never touched the setting plays as before.",
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        },
+        {
+          "id": "fluid",
+          "labelKey": "tac_step_interchange_fluid",
+          "doesKey": "tac_does_interchange_fluid",
+          "counterKey": "tac_counter_interchange_fluid",
+          "source": {
+            "tag": "M",
+            "ref": "Total Football: players swap positions within the team's structure (Ajax under Michels from 1965, the Netherlands 1974; https://en.wikipedia.org/wiki/Total_Football); gate 1958 placeholder (verify, RP-40)"
+          },
+          "fromSeason": 1958,
+          "gateKey": "tac_why_interchange_fluid",
+          "note": "TAC66-26: placeholder (D30); ECS knob interchange (AiContext#interchangeSlot, brains.json interchange rows: partial from 1958, full from 1970). Instant: a little more going forward, a little less sure at the back, a wider day (placeholder until TAC66-29).",
+          "instant": {
+            "attack": 1.01,
+            "defence": 0.99,
+            "variance": 0.02
+          },
+          "ecs": {
+            "knobs": {
+              "interchange": 1
             }
           }
         }

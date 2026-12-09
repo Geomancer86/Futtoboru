@@ -70,6 +70,18 @@
     "sources": ["https://en.wikipedia.org/wiki/Full-back_(association_football)"],
     "notes": "TAC66-25 (D86): the overlapping full back as a movement pattern. When a team-mate on his flank (at least wideM from the middle, a half or forward) has the ball at his feet in the other half, the side's full back with the OVERLAP duty (fullBacks overlap, the wingless 4-4-2) runs past him on the outside: aheadM x strength metres beyond him (kept onside as he reads the line), outsideM toward the touchline; a holding man (the nearest holding centre half, who slides across; else a linking or screening half on that flank: a half taken out of a 4-2-4's midfield cost the side shots against in the 30-pair check) drops into the space behind him, coverDropM behind the back line's mean depth at the full back's width; the carrier's pass utility to the overlapper gains passGain x strength. From 1958 (Brazil's Nilton and Djalma Santos), fuller from 1966 (Ramsey's Cohen and Wilson). Dates and numbers placeholder (D30), verify with RP-40."
   },
+  "interchange": {
+    "rows": [{"from": 1958, "strength": 0.6}, {"from": 1970, "strength": 1.0}],
+    "leaveM": 16,
+    "zoneM": 20,
+    "returnM": 8,
+    "swapS": 12,
+    "drainGain": 0.1,
+    "cohesionCost": 0.5,
+    "confidence": "placeholder",
+    "sources": ["https://en.wikipedia.org/wiki/Total_Football"],
+    "notes": "TAC66-26 (D86): fluid interchange (the interchange setting). A man further than leaveM from the spot of the place he plays has left it; the nearest team-mate of the same line or the line in front (not away himself, not covering already), within zoneM x strength of that spot and at his own place, takes it over until the man comes back within returnM; after swapS of cover the two swap places for good (the man who left plays the coverer's place). No chain of covers. A man in another's place has his pass noise times 1 + cohesionCost x (1 - understanding), the understanding the mean of his pair cohesion with that place's own man and the side's familiarity; the side's reserve drain grows by drainGain x strength. From 1958 a partial form (the Hungarian and Brazilian sides' swapping forwards), full from 1970 (Michels's Ajax, the Netherlands 1974). Dates and numbers placeholder (D30), verify with RP-40."
+  },
   "phases": {
     "BUILD_UP": {"shiftAttack": 0.55, "shiftDefendBacks": 0.45, "shiftDefendHalves": 0.5, "shiftDefendForwards": 0.4, "pushAttackM": 8, "dropDefendM": 5, "spreadCombination": 0.95, "spreadDribbling": 0.8, "spreadDefend": 0.7, "lateralPull": 0.25, "markWeight": 0.45, "extraChasers": 0, "runStartChance": 0.15},
     "FINAL_THIRD": {"shiftAttack": 0.55, "shiftDefendBacks": 0.45, "shiftDefendHalves": 0.5, "shiftDefendForwards": 0.4, "pushAttackM": 8, "dropDefendM": 5, "spreadCombination": 0.95, "spreadDribbling": 0.8, "spreadDefend": 0.7, "lateralPull": 0.25, "markWeight": 0.45, "extraChasers": 0, "runStartChance": 0.15},
