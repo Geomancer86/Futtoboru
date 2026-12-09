@@ -1,0 +1,174 @@
+{
+  "batch": "RES-ARG-CLUBGOV",
+  "note": "Wikipedia es/en only. Dead (404, not retried): es Ley_25284, es Racing_Club_(Argentina), es Ley_del_Deporte_(Argentina). es Sociedad_anónima_deportiva and en Sociedad_Anónima_Deportiva cover Spain only. Big club pages truncated at 100k chars; read only first 100k (Boca also 100-200k). No wrongdoing attributed; office-holders named only as office-holders.",
+  "rows": [
+    {
+      "period": "current (Código Civil y Comercial)",
+      "field": "legal_form",
+      "value": "asociación civil: private legal person, may not pursue profit as main aim or for members; surplus on liquidation not shared among members",
+      "quote": "\"No puede perseguir el lucro como fin principal, ni puede tener por fin el lucro para sus miembros o terceros\"; art. 185 \"el patrimonio resultante de la liquidación no se distribuye entre los asociados\"; arts. 148, 168-186",
+      "source": "es.wikipedia.org/wiki/Asociación_civil (Argentina section)",
+      "verified": "verified (two reads)"
+    },
+    {
+      "period": "current",
+      "field": "legal_form",
+      "value": "page prints no Argentine text on comisión directiva, asamblea, socios or clubes deportivos",
+      "quote": "not found in the Argentina section (two reads)",
+      "source": "es.wikipedia.org/wiki/Asociación_civil",
+      "verified": "gap (two reads)"
+    },
+    {
+      "period": "1901",
+      "field": "committee",
+      "value": "River Plate first comisión directiva: president Leopoldo Bard, plus vice president, secretary, treasurer",
+      "quote": "\"la primera comisión directiva, quedó compuesta por Leopoldo Bard como presidente\"; \"Leopoldo Bard fue elegido como primer presidente\"",
+      "source": "es.wikipedia.org/wiki/Club_Atlético_River_Plate",
+      "verified": "verified (two reads)"
+    },
+    {
+      "period": "pre-1912",
+      "field": "socios_count",
+      "value": "River Plate: 40 socios before promotion, 1000 in first top-flight season; over 4000 in 1912",
+      "quote": "\"de 40 socios antes del ascenso creció hasta los 1000 en su primera campaña dentro de la máxima categoría\"; \"superó los 4000 en 1912\"",
+      "source": "es.wikipedia.org/wiki/Club_Atlético_River_Plate",
+      "verified": "verified (two reads)"
+    },
+    {
+      "period": "current (undated, page text)",
+      "field": "socios_count",
+      "value": "River Plate 351,487 socios, second club in the world behind Real Madrid",
+      "quote": "\"351 487 socios\"; \"es el segundo club con más socios en el mundo\"",
+      "source": "es.wikipedia.org/wiki/Club_Atlético_River_Plate",
+      "verified": "verified (two reads)"
+    },
+    {
+      "period": "1965 (cross-ref)",
+      "field": "socios_count",
+      "value": "River 60,000 socios 1965 (already in RESEARCH_RP_ARG65MONEY.md; not re-read here)",
+      "quote": "see RESEARCH_RP_ARG65MONEY.md",
+      "source": "docs/data/staging/RESEARCH_RP_ARG65MONEY.md",
+      "verified": "not re-read"
+    },
+    {
+      "period": "current (undated, page text; 2023 text)",
+      "field": "socios_count",
+      "value": "Boca Juniors 282,644 socios in infobox; intro 'más de 300 000 asociados en 2023'",
+      "quote": "\"282 644 socios\"; \"con más de 300 000 asociados en 2023\"",
+      "source": "es.wikipedia.org/wiki/Club_Atlético_Boca_Juniors",
+      "verified": "single read (infobox/intro one fetch; two figures differ)"
+    },
+    {
+      "period": "1985-01-06",
+      "field": "president_term",
+      "value": "Boca: Alegre-Heller ticket took over after elections (a formula presidencia-vice, elected)",
+      "quote": "\"El 6 de enero de 1985, la fórmula Antonio Alegre–Carlos Heller asumió la conducción del club tras las elecciones\"",
+      "source": "es.wikipedia.org/wiki/Club_Atlético_Boca_Juniors",
+      "verified": "single read"
+    },
+    {
+      "period": "1995-12-13",
+      "field": "president_term",
+      "value": "Boca: Macri took office 13 Dec 1995, cycle to 2008; office-holder fact only",
+      "quote": "\"El 13 de diciembre de 1995, Mauricio Macri asumió la presidencia de Boca Juniors\"",
+      "source": "es.wikipedia.org/wiki/Club_Atlético_Boca_Juniors",
+      "verified": "single read"
+    },
+    {
+      "period": "2023-2027",
+      "field": "committee",
+      "value": "Boca page has a 'Comisión directiva 2023-2027' section (president and first vice president named); a 4-year committee term is implied by the heading only, text of rules not printed",
+      "quote": "heading 'Comisión directiva 2023-2027'; \"Jorge Amor Ameal\" first vice president",
+      "source": "es.wikipedia.org/wiki/Club_Atlético_Boca_Juniors",
+      "verified": "single read; term length inferred from heading: treat as unverified"
+    },
+    {
+      "period": "1998-07-10",
+      "field": "insolvency",
+      "value": "Racing Club: president requested quiebra for overwhelming debts",
+      "quote": "\"el 10 de julio de 1998, el presidente Daniel Lalín solicitase la quiebra\"",
+      "source": "es.wikipedia.org/wiki/Racing_Club",
+      "verified": "verified (two reads)"
+    },
+    {
+      "period": "1999-03-04",
+      "field": "insolvency",
+      "value": "Racing closed (clausurado); síndico declared the Asociación Civil ceased to exist",
+      "quote": "\"El 4 de marzo de 1999, el club fue clausurado\"; «Ha dejado de existir Racing Club Asociación Civil»",
+      "source": "es.wikipedia.org/wiki/Racing_Club",
+      "verified": "verified (two reads)"
+    },
+    {
+      "period": "2000-07-25",
+      "field": "insolvency_regime",
+      "value": "'Ley de Fideicomiso' approved 25 Jul 2000 after protests (law number 25.284 not printed on the page)",
+      "quote": "\"Estas manifestaciones lograron la aprobación de la «Ley de Fideicomiso» el 25 de julio de 2000\"",
+      "source": "es.wikipedia.org/wiki/Racing_Club",
+      "verified": "verified (two reads)"
+    },
+    {
+      "period": "2000-12-29",
+      "field": "insolvency_regime",
+      "value": "Racing run by the company Blanquiceleste from 29 Dec 2000 (fideicomiso/gerenciamiento structure)",
+      "quote": "\"el 29 de diciembre de ese mismo año, el club comenzase a ser gestionado por la empresa Blanquiceleste\"",
+      "source": "es.wikipedia.org/wiki/Racing_Club",
+      "verified": "verified (two reads)"
+    },
+    {
+      "period": "2008-12",
+      "field": "elections",
+      "value": "Racing: that management ended and democratic elections restored Dec 2008",
+      "quote": "\"se logró poner fin a esta gestión y restaurar las elecciones democráticas en el club en diciembre de 2008\"",
+      "source": "es.wikipedia.org/wiki/Racing_Club",
+      "verified": "verified (two reads)"
+    },
+    {
+      "period": "current (undated)",
+      "field": "socios_count",
+      "value": "Racing 103,422 socios (es infobox; en page also 103,422 active members)",
+      "quote": "\"103 422 socios\"; en: \"The club currently has 103,422 active club members.\"",
+      "source": "es.wikipedia.org/wiki/Racing_Club ; en.wikipedia.org/wiki/Racing_Club_de_Avellaneda",
+      "verified": "verified (es + en agree)"
+    },
+    {
+      "period": "current (undated)",
+      "field": "socios_count",
+      "value": "Independiente 160,000 socios, no year printed",
+      "quote": "\"160.000 socios\"",
+      "source": "es.wikipedia.org/wiki/Club_Atlético_Independiente",
+      "verified": "single read"
+    },
+    {
+      "period": "1991-2009",
+      "field": "income_tv",
+      "value": "TV contract with Torneos y Competencias / Clarín shaped Argentine football; 2007/08 price 180,000,000 pesos split between AFA and clubs by drawing power",
+      "quote": "\"El precio de los derechos de transmisión televisiva pactados para la temporada 2007/2008 fue de 180.000.000 de pesos\"",
+      "source": "es.wikipedia.org/wiki/Fútbol_en_Argentina",
+      "verified": "verified (two reads)"
+    },
+    {
+      "period": "2009-08",
+      "field": "income_tv",
+      "value": "AFA ended Clarín contract; state deal guarantees clubs 600,000,000 pesos (Fútbol para Todos)",
+      "quote": "\"garantiza a los clubes una suma de 600.000.000 de pesos\"",
+      "source": "es.wikipedia.org/wiki/Fútbol_en_Argentina",
+      "verified": "verified (two reads)"
+    },
+    {
+      "period": "2017-18",
+      "field": "income_tv",
+      "value": "State ended Fútbol para Todos unilaterally; AFA sold rights to Fox/Turner",
+      "quote": "\"el Estado argentino rescindió unilateralmente el convenio de Fútbol Para Todos\"",
+      "source": "es.wikipedia.org/wiki/Fútbol_en_Argentina",
+      "verified": "verified (two reads)"
+    },
+    {
+      "period": "1967-1986",
+      "field": "gaps",
+      "value": "not found: socios categories/dues, voting rights, election rules, term lengths, asamblea de representantes, comisión directiva powers, sociedad anónima deportiva debate (Argentina), Ley 25.284 text",
+      "quote": "pages read print none of these",
+      "source": "es.wikipedia.org/wiki/(see note)",
+      "verified": "gap"
+    }
+  ]
+}
