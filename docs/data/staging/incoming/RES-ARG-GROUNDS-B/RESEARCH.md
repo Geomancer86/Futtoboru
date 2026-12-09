@@ -10,6 +10,9 @@ Pack club ids: none of these clubs exist in the 1965 pack, so `pack_club_id` is 
 - Floodlights found: Belgrano 5 Dec 1945, Talleres 1961, Instituto 27 Dec 1957, Gimnasia Mendoza 13 Feb 1943, Godoy Cruz 7 Feb 1969, San Martín Tucumán 1968 (en only). Desamparados had none until 2007.
 - Dead (not retried): es `Club_Andes_Talleres_Sport_Club`, `Club_Atlético_San_Martín_(Mendoza)`, `Club_Social_y_Deportivo_Don_Orione`, `Club_Atlético_San_Lorenzo_de_Mar_del_Plata` (all 404).
 
+## Second reads (es + en agree)
+Atlético Tucumán (opened 21 May 1922, 5,000 in 1922), Independiente Rivadavia (5 Apr 1925; 1965 stand), Gimnasia Mendoza (25 Mar 1934; floodlights 13 Feb 1943), Godoy Cruz (3 Oct 1959; floodlights 1969), San Martín Tucumán (24 Mar 1932), Mar del Plata General San Martín (4 May 1952). Differences: Ind. Rivadavia capacity en 16,000 vs 24,000; Gimnasia Mendoza en 11,000 undated vs es 21,000 in 1934; San Martín SJ en 19,000/25,000 vs es 13,000 (all undated).
+
 ## Differences kept
 - Guaraní Antonio Franco opening: 15 Aug 1963 (infobox) vs 1961 ("Fue inaugurado en el año 1961").
 - Atlético Tucumán capacity on one page: 20,000 (lead), 35,000 (infobox), 35,200 (text), old 29,200.
