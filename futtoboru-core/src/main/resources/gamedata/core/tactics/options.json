@@ -1470,9 +1470,8 @@
             "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
           },
           "fromSeason": 1958,
-          "needsEngine": true,
           "gateKey": "tac_why_tempo_patient",
-          "note": "TAC66-04: placeholder (D30); ECS knob tempo (TAC66-05).",
+          "note": "TAC66-04: placeholder (D30); ECS knob tempo, played since TAC66-05.",
           "instant": {
             "attack": 0.99,
             "defence": 1.01,
@@ -1494,9 +1493,8 @@
             "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
           },
           "fromSeason": 1958,
-          "needsEngine": true,
           "gateKey": "tac_why_tempo_quick",
-          "note": "TAC66-04: placeholder (D30); ECS knob tempo (TAC66-05).",
+          "note": "TAC66-04: placeholder (D30); ECS knob tempo, played since TAC66-05.",
           "instant": {
             "attack": 1.02,
             "defence": 0.99,
@@ -1546,9 +1544,8 @@
             "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
           },
           "fromSeason": 1958,
-          "needsEngine": true,
           "gateKey": "tac_why_transition_buildup",
-          "note": "TAC66-04: placeholder (D30); ECS knob shortPassBiasM (TAC66-05).",
+          "note": "TAC66-04: placeholder (D30); ECS knob shortPassBiasM, played since TAC66-05.",
           "instant": {
             "attack": 0.99,
             "defence": 1.01,
@@ -1570,9 +1567,8 @@
             "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
           },
           "fromSeason": 1958,
-          "needsEngine": true,
           "gateKey": "tac_why_transition_counter",
-          "note": "TAC66-04: placeholder (D30); ECS knob counterS (TAC66-05).",
+          "note": "TAC66-04: placeholder (D30); ECS knob counterS, played since TAC66-05.",
           "instant": {
             "attack": 1.02,
             "defence": 0.99,

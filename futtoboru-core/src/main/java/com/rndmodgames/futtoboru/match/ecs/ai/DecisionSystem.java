@@ -325,7 +325,13 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
             boolean pressWanted = fwd > 0 && (tc.instruction == TeamInstruction.PRESS
                     || tc.talkEffect.extraChasers() > 0 || ph.stance == TeamPhaseComponent.STANCE_ATTACK
                     || !tk.neutral() && (tk.extraChasers() > 0 || tk.value(TacticKnobs.Knob.SCREEN_RUNS) > 0));
-            ph.step(tick, stopped, setPiece, play.restartTeam == t, fwd, pressWanted, c.phaseLimits);
+            TeamPhase before = ph.phase();
+            TeamPhase now = ph.step(tick, stopped, setPiece, play.restartTeam == t, fwd, pressWanted, c.phaseLimits);
+            // TAC66-05: a counter-attacking side notes the tick it won the ball in open play (its window starts)
+            if (!tk.neutral() && tk.value(TacticKnobs.Knob.COUNTER_S) > 0 && before.defending()
+                    && (now == TeamPhase.BUILD_UP || now == TeamPhase.FINAL_THIRD)) {
+                ph.wonSince = tick;
+            }
         }
     }
 

@@ -22,6 +22,8 @@ class ModernCatalogueRowsTest {
     private static final TacticCatalogue CAT = TacticCatalogue.loadDefault();
     private static final List<String> NEW_SETTINGS =
             List.of("tempo", "transition", "leadPlay", "corners", "freeKicks", "throwIns");
+    /** TAC66-05: the new rows the ECS engine plays (no longer needsEngine). */
+    private static final List<String> PLAYED = List.of("tempo", "transition");
 
     @Test
     void anOldSheetNeverSeesTheNewRowsAndPlaysAsBefore() {
@@ -52,10 +54,16 @@ class ModernCatalogueRowsTest {
             assertTrue(s.defaultStep().instant().conditions().isEmpty() && !s.defaultStep().needsEngine());
             for (var step : s.steps()) {
                 if (step != s.defaultStep()) {
-                    assertTrue(step.needsEngine(), step.ref() + " waits for its ECS card");
                     TacticEra.Check c = TacticEra.checkStep(s, step.id(), step, 1965, null, false);
-                    assertEquals(TacticEra.Verdict.NEEDS_ENGINE, c.verdict(), step.ref());
                     assertNotNull(step.gateKey());
+                    if (PLAYED.contains(id)) {
+                        // TAC66-05: the ECS engine plays tempo and transition, so a 1965 sheet may pick them
+                        assertTrue(!step.needsEngine(), step.ref() + " is played");
+                        assertEquals(TacticEra.Verdict.ALLOWED, c.verdict(), step.ref());
+                        continue;
+                    }
+                    assertTrue(step.needsEngine(), step.ref() + " waits for its ECS card");
+                    assertEquals(TacticEra.Verdict.NEEDS_ENGINE, c.verdict(), step.ref());
                 }
             }
         }
