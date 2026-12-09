@@ -89,7 +89,9 @@ public final class ClubRecordsPanel {
         if (sandbox != null) {
             Cards.fact(card, LanguageModLoader.getValue("career_world"), sandbox);
         }
-        Cards.fact(card, LanguageModLoader.getValue("career_seasons"), GameFormat.integer(c.getSeasons()));
+        if (c.getSeasons() > 0) { // ENGREV-14: no "Seasons served 0" line before the first annual meeting
+            Cards.fact(card, LanguageModLoader.getValue("career_seasons"), GameFormat.integer(c.getSeasons()));
+        }
         Cards.fact(card, LanguageModLoader.getValue("career_cups"), GameFormat.integer(c.getCups()));
         Cards.fact(card, LanguageModLoader.getValue("career_men"), GameFormat.integer(c.getMenSigned()));
         StringBuilder names = new StringBuilder();

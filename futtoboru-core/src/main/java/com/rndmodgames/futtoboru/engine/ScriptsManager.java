@@ -650,8 +650,8 @@ public class ScriptsManager {
     }
 
     /**
-     * FIX-ARG-WORLD: true when a new league's draw is the player's business: his club plays in it, or it is played in
-     * his club's country (his own country without a club). Unknown country on either side: true, as before.
+     * FIX-ARG-WORLD, ENGREV-16: true when a new league's draw is the player's business: his club plays in it (a league of
+     * another division or country sends him nothing); without a club, a league played in his own country. Unknown country on either side: true, as before.
      */
     static boolean leagueDrawConcernsPlayer(com.rndmodgames.futtoboru.system.SaveGame game, League league) {
         if (game == null || league == null) {
@@ -665,8 +665,11 @@ public class ScriptsManager {
                 }
             }
         }
-        com.rndmodgames.futtoboru.data.Country country = club != null ? club.getCountry()
-                : game.getOwner() != null ? game.getOwner().getCurrentCountry() : null;
+        if (club != null) {
+            return false; // ENGREV-16: with a club, only the league his club plays in sends a draw or fixture letter
+        }
+        com.rndmodgames.futtoboru.data.Country country = game.getOwner() != null
+                ? game.getOwner().getCurrentCountry() : null;
         String leagueCountry = league.getCountryDataId();
         if (country == null || country.getDataId() == null || leagueCountry == null) {
             return true;
