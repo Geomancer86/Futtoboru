@@ -1,0 +1,27 @@
+season,pos,club_id,pts_2016-17,pts_2017-18,pts_2018-19,pts_total,seasons_played,average,status,source,printed_points,printed_matches,average_computed,goal_average,note
+2018-19,1,boca-juniors,63,58,51,172,3,2.097,,SRC:https://www.rsssf.org/tablesa/arg2019.html,63+58+51,82,2.0976,,
+2018-19,2,racing-club-avellaneda,55,45,57,157,3,1.914,,SRC:https://www.rsssf.org/tablesa/arg2019.html,55+45+57,82,1.9146,,
+2018-19,3,river-plate-buenos-aires,56,45,45,146,3,1.780,,SRC:https://www.rsssf.org/tablesa/arg2019.html,56+45+45,82,1.7805,,
+2018-19,4,defensa-y-justicia,49,44,53,146,3,1.780,,SRC:https://www.rsssf.org/tablesa/arg2019.html,49+44+53,82,1.7805,,
+2018-19,5,club-atletico-independiente,53,46,38,137,3,1.670,,SRC:https://www.rsssf.org/tablesa/arg2019.html,53+46+38,82,1.6707,,
+2018-19,6,godoy-cruz-antonio-tomba,43,56,32,131,3,1.597,,SRC:https://www.rsssf.org/tablesa/arg2019.html,43+56+32,82,1.5976,,
+2018-19,7,san-lorenzo-de-almagro,53,50,23,126,3,1.536,,SRC:https://www.rsssf.org/tablesa/arg2019.html,53+50+23,82,1.5366,,
+2018-19,8,talleres-cordoba,42,46,33,121,3,1.475,,SRC:https://www.rsssf.org/tablesa/arg2019.html,42+46+33,82,1.4756,,
+2018-19,9,estudiantes-la-plata,56,36,29,121,3,1.475,,SRC:https://www.rsssf.org/tablesa/arg2019.html,56+36+29,82,1.4756,,
+2018-19,10,banfield-athletic-club,54,35,29,118,3,1.439,,SRC:https://www.rsssf.org/tablesa/arg2019.html,54+35+29,82,1.4390,,
+2018-19,11,velez-sarsfield,37,38,40,115,3,1.402,,SRC:https://www.rsssf.org/tablesa/arg2019.html,37+38+40,82,1.4024,,
+2018-19,12,colon-santa-fe,49,41,23,113,3,1.378,,SRC:https://www.rsssf.org/tablesa/arg2019.html,49+41+23,82,1.3780,,
+2018-19,13,club-atletico-lanus,50,29,34,113,3,1.378,,SRC:https://www.rsssf.org/tablesa/arg2019.html,50+29+34,82,1.3780,,
+2018-19,14,club-atletico-huracan,29,48,35,112,3,1.365,,SRC:https://www.rsssf.org/tablesa/arg2019.html,29+48+35,82,1.3659,,
+2018-19,15,club-atletico-tucuman,33,36,42,111,3,1.353,,SRC:https://www.rsssf.org/tablesa/arg2019.html,33+36+42,82,1.3537,,
+2018-19,16,club-atletico-union-santa-fe,32,43,36,111,3,1.353,,SRC:https://www.rsssf.org/tablesa/arg2019.html,32+43+36,82,1.3537,,
+2018-19,17,aldosivi,,,33,33,1,1.320,,SRC:https://www.rsssf.org/tablesa/arg2019.html,33,25,1.3200,,"blank column(s) as printed absent: 2016-17,2017-18"
+2018-19,18,newells-old-boys,49,29,29,107,3,1.304,,SRC:https://www.rsssf.org/tablesa/arg2019.html,49+29+29,82,1.3049,,"printed under the table: Jun 28, 2019: TAS fixed the sanction as date Aug 7, 2018: Newell's Old Boys one point deducted in 2017/2018 season."
+2018-19,19,rosario-central,44,32,26,102,3,1.243,,SRC:https://www.rsssf.org/tablesa/arg2019.html,44+32+26,82,1.2439,,
+2018-19,20,argentinos-juniors,,41,22,63,2,1.211,,SRC:https://www.rsssf.org/tablesa/arg2019.html,41+22,52,1.2115,,blank column(s) as printed absent: 2016-17
+2018-19,21,gimnasia-y-esgrima-la-plata,43,27,29,99,3,1.207,,SRC:https://www.rsssf.org/tablesa/arg2019.html,43+27+29,82,1.2073,,
+2018-19,22,club-atletico-patronato,34,33,26,93,3,1.134,,SRC:https://www.rsssf.org/tablesa/arg2019.html,34+33+26,82,1.1341,,
+2018-19,23,club-atletico-tigre,31,24,36,91,3,1.109,Relegation,SRC:https://www.rsssf.org/tablesa/arg2019.html,31+24+36,82,1.1098,,
+2018-19,24,club-atletico-san-martin-san-juan,33,33,25,91,3,1.109,Relegation,SRC:https://www.rsssf.org/tablesa/arg2019.html,33+33+25,82,1.1098,,
+2018-19,25,club-atletico-belgrano,26,40,24,90,3,1.097,Relegation,SRC:https://www.rsssf.org/tablesa/arg2019.html,26+40+24,82,1.0976,,
+2018-19,26,club-atletico-san-martin-tucuman,,,23,23,1,0.920,Relegation,SRC:https://www.rsssf.org/tablesa/arg2019.html,23,25,0.9200,,"blank column(s) as printed absent: 2016-17,2017-18"
