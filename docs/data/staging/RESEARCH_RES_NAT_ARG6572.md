@@ -35,3 +35,9 @@ NOT FOUND in this batch (no new request spent on it; earlier RES-NAT-ARG and AFA
 
 ## Not done
 Per-match coach column from es Anexo:Estadisticas (tool never reached it); es-wiki per-row second read (counts only); Sudamericano 1967 group structure beyond the five printed results; 1965 qualifying group table.
+
+## Fold (RES-NAT-ARG6572, 2026-12-09)
+- `incoming/RES-NAT-ARG6572/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/nat_arg_coaches_1965_72_RES-NAT-ARG6572.json`: 12 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/nat_arg_matches_1965_72_RES-NAT-ARG6572.json`: 69 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
