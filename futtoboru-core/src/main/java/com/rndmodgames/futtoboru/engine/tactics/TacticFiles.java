@@ -24,6 +24,8 @@ import com.rndmodgames.futtoboru.system.SaveLoadSystem;
  * holds the name, the shape and each chosen step by its catalogue id, the place notes and the catalogue version:
  * <pre>{ "format": "futtoboru-tactic", "version": 1, "catalogue": 1, "name": "Cup tie, heavy ground",
  *   "shape": "twoThreeFive", "steps": { "passing": "longShort" }, "notes": { "RIGHT_WING": "middleEarly" } }</pre>
+ * TAC66-10: a tactic with roles also writes {@code "roles": { "1": "overlap" }} (slot index -> role id of
+ * {@code tactics/roles.json}); a file without it loads with no roles.
  * Files live in {@code <game folder>/tactics/} (the save folder's sibling, {@link SaveLoadSystem#getGameFolder}); the
  * desktop has no file dialog, so the sheet lists that folder.
  *
@@ -44,7 +46,7 @@ public final class TacticFiles {
     public static final String REFUSE_FORMAT = "tac_file_refuse_format", REFUSE_SETTING = "tac_file_refuse_setting",
             REFUSE_STEP = "tac_file_refuse_step", REFUSE_SHAPE = "tac_file_refuse_shape",
             REFUSE_NOTE = "tac_file_refuse_note", REFUSE_CATALOGUE = "tac_file_refuse_catalogue",
-            REFUSE_READ = "tac_file_refuse_read";
+            REFUSE_READ = "tac_file_refuse_read", REFUSE_ROLE = "tac_file_refuse_role";
 
     private TacticFiles() {
     }
@@ -120,6 +122,13 @@ public final class TacticFiles {
             notes.addChild(e.getKey(), new JsonValue(e.getValue()));
         }
         root.addChild("notes", notes);
+        if (!tactic.getRoles().isEmpty()) { // TAC66-10 (D31): a tactic without roles writes the file as before
+            JsonValue roles = new JsonValue(JsonValue.ValueType.object);
+            for (Map.Entry<String, String> e : tactic.getRoles().entrySet()) {
+                roles.addChild(e.getKey(), new JsonValue(e.getValue()));
+            }
+            root.addChild("roles", roles);
+        }
         return root.prettyPrint(JsonWriter.OutputType.json, 0) + "\n";
     }
 
@@ -213,11 +222,40 @@ public final class TacticFiles {
             }
             t.setNote(pos, note.id());
         }
+        // TAC66-10 (D31): the roles per slot (optional: an older file has none). An unknown role or slot is refused;
+        // a role the slot of the shape read does not take (the shape set back to the default) is left out. The
+        // season's gate is the compiler's, as for a role set on the sheet.
+        JsonValue roles = root.get("roles");
+        RoleCatalogue catalogueRoles = roles == null ? null : RoleCatalogue.loadDefault();
+        for (JsonValue r = roles == null ? null : roles.child; r != null; r = r.next) {
+            int slot = slotIndex(r.name);
+            RoleCatalogue.Role role = r.isString() ? catalogueRoles.role(r.asString()) : null;
+            if (slot < 0 || role == null) {
+                return refuse(REFUSE_ROLE, r.name + ":" + (r.isString() ? r.asString() : ""));
+            }
+            if (role.fits(t.getShape().slot(slot))) {
+                t.setRole(slot, role.id());
+            }
+        }
         return new Imported(t, null, null, defaulted);
     }
 
     private static Imported refuse(String key, String arg) {
         return new Imported(null, key, arg, List.of());
+    }
+
+    /** TAC66-10: a slot index of a shape from its text ("3"), or -1. */
+    private static int slotIndex(String name) {
+        if (name == null || name.isEmpty() || name.length() > 2) {
+            return -1;
+        }
+        for (int i = 0; i < name.length(); i++) {
+            if (name.charAt(i) < '0' || name.charAt(i) > '9') {
+                return -1;
+            }
+        }
+        int s = Integer.parseInt(name);
+        return s < com.rndmodgames.futtoboru.data.TeamShape.SLOTS ? s : -1;
     }
 
     private static Position position(String name) {

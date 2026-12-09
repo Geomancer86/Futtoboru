@@ -149,6 +149,11 @@ public final class Places {
         return table().placesAt(date, country);
     }
 
+    /** TAC66-09: the places of every set of the table (roles name a place kind by id; the slot's stored position decides). */
+    public static List<Place> allPlaces() {
+        return table().allPlaces();
+    }
+
     /** @return true when the day's set for {@code country} is a modern one (its places are not the old words) */
     public static boolean modernAt(LocalDate date, String country) {
         for (Place p : placesAt(date, country)) {

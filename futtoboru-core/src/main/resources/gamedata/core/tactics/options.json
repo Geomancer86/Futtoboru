@@ -55,7 +55,12 @@
     "thirdBack",
     "tossKickOff",
     "tossWindFirst",
-    "wingHalfWidth"
+    "wingHalfWidth",
+    "pressFromM",
+    "tempo",
+    "counterS",
+    "keepBall",
+    "restartDelayS"
   ],
   "groups": [
     {
@@ -781,6 +786,30 @@
               "markWeight": 0.3
             }
           }
+        },
+        {
+          "id": "mixed",
+          "labelKey": "tac_step_defence_mixed",
+          "doesKey": "tac_does_defence_mixed",
+          "counterKey": "tac_counter_defence_mixed",
+          "source": {
+            "tag": "M",
+            "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
+          },
+          "fromSeason": 1958,
+          "needsEngine": true,
+          "gateKey": "tac_why_defence_mixed",
+          "note": "TAC66-04: placeholder (D30).",
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.02,
+            "variance": 0.01
+          },
+          "ecs": {
+            "knobs": {
+              "markWeight": 0.15
+            }
+          }
         }
       ]
     },
@@ -1023,6 +1052,38 @@
             "knobs": {
               "extraChasers": 1,
               "fatigueRate": 0.05
+            }
+          }
+        },
+        {
+          "id": "pressHigh",
+          "labelKey": "tac_step_closing_presshigh",
+          "doesKey": "tac_does_closing_presshigh",
+          "counterKey": "tac_counter_closing_presshigh",
+          "source": {
+            "tag": "M",
+            "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
+          },
+          "fromSeason": 1958,
+          "needsEngine": true,
+          "gateKey": "tac_why_closing_presshigh",
+          "note": "TAC66-04: placeholder (D30); ECS knob pressFromM (TAC66-06).",
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.03,
+            "variance": 0.0,
+            "conditions": {
+              "secondHalf": {
+                "attack": 1.0,
+                "defence": 0.97
+              }
+            }
+          },
+          "ecs": {
+            "knobs": {
+              "extraChasers": 1,
+              "pressFromM": 35,
+              "fatigueRate": 0.08
             }
           }
         }
@@ -1372,6 +1433,485 @@
           }
         }
       ]
+    },
+    {
+      "id": "tempo",
+      "group": "attack",
+      "labelKey": "tac_set_tempo",
+      "default": "usual",
+      "fromSeason": 1958,
+      "steps": [
+        {
+          "id": "usual",
+          "labelKey": "tac_step_tempo_usual",
+          "doesKey": "tac_does_tempo_usual",
+          "counterKey": "tac_counter_tempo_usual",
+          "source": {
+            "tag": "M",
+            "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
+          },
+          "note": "TAC66-04: the neutral first step: today's play, no knob.",
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        },
+        {
+          "id": "patient",
+          "labelKey": "tac_step_tempo_patient",
+          "doesKey": "tac_does_tempo_patient",
+          "counterKey": "tac_counter_tempo_patient",
+          "source": {
+            "tag": "M",
+            "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
+          },
+          "fromSeason": 1958,
+          "needsEngine": true,
+          "gateKey": "tac_why_tempo_patient",
+          "note": "TAC66-04: placeholder (D30); ECS knob tempo (TAC66-05).",
+          "instant": {
+            "attack": 0.99,
+            "defence": 1.01,
+            "variance": -0.01
+          },
+          "ecs": {
+            "knobs": {
+              "tempo": -1
+            }
+          }
+        },
+        {
+          "id": "quick",
+          "labelKey": "tac_step_tempo_quick",
+          "doesKey": "tac_does_tempo_quick",
+          "counterKey": "tac_counter_tempo_quick",
+          "source": {
+            "tag": "M",
+            "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
+          },
+          "fromSeason": 1958,
+          "needsEngine": true,
+          "gateKey": "tac_why_tempo_quick",
+          "note": "TAC66-04: placeholder (D30); ECS knob tempo (TAC66-05).",
+          "instant": {
+            "attack": 1.02,
+            "defence": 0.99,
+            "variance": 0.02
+          },
+          "ecs": {
+            "knobs": {
+              "tempo": 1
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "transition",
+      "group": "attack",
+      "labelKey": "tac_set_transition",
+      "default": "asItComes",
+      "fromSeason": 1958,
+      "steps": [
+        {
+          "id": "asItComes",
+          "labelKey": "tac_step_transition_asitcomes",
+          "doesKey": "tac_does_transition_asitcomes",
+          "counterKey": "tac_counter_transition_asitcomes",
+          "source": {
+            "tag": "M",
+            "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
+          },
+          "note": "TAC66-04: the neutral first step: today's play, no knob.",
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        },
+        {
+          "id": "buildUp",
+          "labelKey": "tac_step_transition_buildup",
+          "doesKey": "tac_does_transition_buildup",
+          "counterKey": "tac_counter_transition_buildup",
+          "source": {
+            "tag": "M",
+            "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
+          },
+          "fromSeason": 1958,
+          "needsEngine": true,
+          "gateKey": "tac_why_transition_buildup",
+          "note": "TAC66-04: placeholder (D30); ECS knob shortPassBiasM (TAC66-05).",
+          "instant": {
+            "attack": 0.99,
+            "defence": 1.01,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {
+              "shortPassBiasM": 3
+            }
+          }
+        },
+        {
+          "id": "counter",
+          "labelKey": "tac_step_transition_counter",
+          "doesKey": "tac_does_transition_counter",
+          "counterKey": "tac_counter_transition_counter",
+          "source": {
+            "tag": "M",
+            "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
+          },
+          "fromSeason": 1958,
+          "needsEngine": true,
+          "gateKey": "tac_why_transition_counter",
+          "note": "TAC66-04: placeholder (D30); ECS knob counterS (TAC66-05).",
+          "instant": {
+            "attack": 1.02,
+            "defence": 0.99,
+            "variance": 0.01
+          },
+          "ecs": {
+            "knobs": {
+              "counterS": 1
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "leadPlay",
+      "group": "day",
+      "labelKey": "tac_set_leadplay",
+      "default": "playOn",
+      "fromSeason": 1958,
+      "steps": [
+        {
+          "id": "playOn",
+          "labelKey": "tac_step_leadplay_playon",
+          "doesKey": "tac_does_leadplay_playon",
+          "counterKey": "tac_counter_leadplay_playon",
+          "source": {
+            "tag": "M",
+            "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
+          },
+          "note": "TAC66-04: the neutral first step: today's play, no knob.",
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        },
+        {
+          "id": "keepBall",
+          "labelKey": "tac_step_leadplay_keepball",
+          "doesKey": "tac_does_leadplay_keepball",
+          "counterKey": "tac_counter_leadplay_keepball",
+          "source": {
+            "tag": "M",
+            "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
+          },
+          "fromSeason": 1958,
+          "needsEngine": true,
+          "gateKey": "tac_why_leadplay_keepball",
+          "note": "TAC66-04: placeholder (D30); condition ahead; ECS knob keepBall (TAC66-08).",
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.0,
+            "conditions": {
+              "ahead": {
+                "attack": 0.97,
+                "defence": 1.01
+              }
+            }
+          },
+          "ecs": {
+            "knobs": {
+              "keepBall": 1
+            }
+          }
+        },
+        {
+          "id": "wasteTime",
+          "labelKey": "tac_step_leadplay_wastetime",
+          "doesKey": "tac_does_leadplay_wastetime",
+          "counterKey": "tac_counter_leadplay_wastetime",
+          "source": {
+            "tag": "M",
+            "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
+          },
+          "fromSeason": 1958,
+          "needsEngine": true,
+          "gateKey": "tac_why_leadplay_wastetime",
+          "note": "TAC66-04: placeholder (D30); condition ahead; ECS knobs keepBall, restartDelayS (TAC66-08).",
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.0,
+            "conditions": {
+              "ahead": {
+                "attack": 0.95,
+                "defence": 1.02
+              }
+            }
+          },
+          "ecs": {
+            "knobs": {
+              "keepBall": 1,
+              "restartDelayS": 8
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "corners",
+      "group": "goalmouth",
+      "labelKey": "tac_set_corners",
+      "default": "asTaker",
+      "fromSeason": 1958,
+      "steps": [
+        {
+          "id": "asTaker",
+          "labelKey": "tac_step_corners_astaker",
+          "doesKey": "tac_does_corners_astaker",
+          "counterKey": "tac_counter_corners_astaker",
+          "source": {
+            "tag": "M",
+            "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
+          },
+          "note": "TAC66-04: the neutral first step: today's play, no knob.",
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        },
+        {
+          "id": "nearPost",
+          "labelKey": "tac_step_corners_nearpost",
+          "doesKey": "tac_does_corners_nearpost",
+          "counterKey": "tac_counter_corners_nearpost",
+          "source": {
+            "tag": "M",
+            "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
+          },
+          "fromSeason": 1958,
+          "needsEngine": true,
+          "gateKey": "tac_why_corners_nearpost",
+          "note": "TAC66-04: placeholder (D30); the routine picks the ECS tree (TAC66-12).",
+          "instant": {
+            "attack": 1.01,
+            "defence": 1.0,
+            "variance": 0.01
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        },
+        {
+          "id": "farPost",
+          "labelKey": "tac_step_corners_farpost",
+          "doesKey": "tac_does_corners_farpost",
+          "counterKey": "tac_counter_corners_farpost",
+          "source": {
+            "tag": "M",
+            "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
+          },
+          "fromSeason": 1958,
+          "needsEngine": true,
+          "gateKey": "tac_why_corners_farpost",
+          "note": "TAC66-04: placeholder (D30); the routine picks the ECS tree (TAC66-12).",
+          "instant": {
+            "attack": 1.01,
+            "defence": 1.0,
+            "variance": 0.01
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        },
+        {
+          "id": "short",
+          "labelKey": "tac_step_corners_short",
+          "doesKey": "tac_does_corners_short",
+          "counterKey": "tac_counter_corners_short",
+          "source": {
+            "tag": "M",
+            "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
+          },
+          "fromSeason": 1958,
+          "needsEngine": true,
+          "gateKey": "tac_why_corners_short",
+          "note": "TAC66-04: placeholder (D30); the routine picks the ECS tree (TAC66-12).",
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.01
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        }
+      ]
+    },
+    {
+      "id": "freeKicks",
+      "group": "goalmouth",
+      "labelKey": "tac_set_freekicks",
+      "default": "asTaker",
+      "fromSeason": 1958,
+      "steps": [
+        {
+          "id": "asTaker",
+          "labelKey": "tac_step_freekicks_astaker",
+          "doesKey": "tac_does_freekicks_astaker",
+          "counterKey": "tac_counter_freekicks_astaker",
+          "source": {
+            "tag": "M",
+            "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
+          },
+          "note": "TAC66-04: the neutral first step: today's play, no knob.",
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        },
+        {
+          "id": "shoot",
+          "labelKey": "tac_step_freekicks_shoot",
+          "doesKey": "tac_does_freekicks_shoot",
+          "counterKey": "tac_counter_freekicks_shoot",
+          "source": {
+            "tag": "M",
+            "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
+          },
+          "fromSeason": 1958,
+          "needsEngine": true,
+          "gateKey": "tac_why_freekicks_shoot",
+          "note": "TAC66-04: placeholder (D30); the routine picks the ECS tree (TAC66-12).",
+          "instant": {
+            "attack": 1.01,
+            "defence": 1.0,
+            "variance": 0.01
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        },
+        {
+          "id": "cross",
+          "labelKey": "tac_step_freekicks_cross",
+          "doesKey": "tac_does_freekicks_cross",
+          "counterKey": "tac_counter_freekicks_cross",
+          "source": {
+            "tag": "M",
+            "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
+          },
+          "fromSeason": 1958,
+          "needsEngine": true,
+          "gateKey": "tac_why_freekicks_cross",
+          "note": "TAC66-04: placeholder (D30); the routine picks the ECS tree (TAC66-12).",
+          "instant": {
+            "attack": 1.01,
+            "defence": 1.0,
+            "variance": 0.01
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        },
+        {
+          "id": "workIt",
+          "labelKey": "tac_step_freekicks_workit",
+          "doesKey": "tac_does_freekicks_workit",
+          "counterKey": "tac_counter_freekicks_workit",
+          "source": {
+            "tag": "M",
+            "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
+          },
+          "fromSeason": 1958,
+          "needsEngine": true,
+          "gateKey": "tac_why_freekicks_workit",
+          "note": "TAC66-04: placeholder (D30); the routine picks the ECS tree (TAC66-12).",
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.01
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        }
+      ]
+    },
+    {
+      "id": "throwIns",
+      "group": "goalmouth",
+      "labelKey": "tac_set_throwins",
+      "default": "short",
+      "fromSeason": 1958,
+      "steps": [
+        {
+          "id": "short",
+          "labelKey": "tac_step_throwins_short",
+          "doesKey": "tac_does_throwins_short",
+          "counterKey": "tac_counter_throwins_short",
+          "source": {
+            "tag": "M",
+            "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
+          },
+          "note": "TAC66-04: the neutral first step: today's play, no knob.",
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        },
+        {
+          "id": "long",
+          "labelKey": "tac_step_throwins_long",
+          "doesKey": "tac_does_throwins_long",
+          "counterKey": "tac_counter_throwins_long",
+          "source": {
+            "tag": "M",
+            "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
+          },
+          "fromSeason": 1958,
+          "needsEngine": true,
+          "gateKey": "tac_why_throwins_long",
+          "note": "TAC66-04: placeholder (D30); needs a named thrower (TAC66-12).",
+          "instant": {
+            "attack": 1.01,
+            "defence": 1.0,
+            "variance": 0.01
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        }
+      ]
     }
   ],
   "placeNotes": [
@@ -1651,6 +2191,17 @@
       "source": {
         "tag": "L",
         "ref": "placeholder (D30, TAC65-11) until RP-40: attacking full-backs give width to a side whose shape has none of its own"
+      }
+    },
+    {
+      "id": "counterBeatsHighLine",
+      "side": "transition:counter",
+      "opponent": "backs:playUp",
+      "attack": 1.02,
+      "defence": 1.0,
+      "source": {
+        "tag": "M",
+        "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
       }
     }
   ]

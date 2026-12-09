@@ -65,11 +65,31 @@ public final class TacticEffect {
     private final double cohesion;
     private final double adherence;
     private final Understood understood;
+    private final List<SlotRole> roles;
+
+    /**
+     * TAC66-09: a role compiled for one slot of the shape: the role id, the {@code Shape.Duty} name it plays (null: the
+     * shape's own duty) and its per-man knob deltas (no engine reads them yet). Only slots with a role are listed.
+     */
+    public record SlotRole(int slot, String role, String duty, Map<String, Double> knobs) {
+        public SlotRole {
+            knobs = Collections.unmodifiableMap(new TreeMap<>(knobs));
+        }
+    }
 
     TacticEffect(String tacticId, Map<String, String> steps, List<Fallback> fallbacks, double attack, double defence,
             double variance, Map<String, Factors> conditions, Map<String, Double> ecsKnobs, List<String> ecsPlans,
             List<Counter> counters, double familiarity, double cohesion, double adherence,
             List<String> anachronisms, Understood understood) {
+        this(tacticId, steps, fallbacks, attack, defence, variance, conditions, ecsKnobs, ecsPlans, counters,
+                familiarity, cohesion, adherence, anachronisms, understood, List.of());
+    }
+
+    TacticEffect(String tacticId, Map<String, String> steps, List<Fallback> fallbacks, double attack, double defence,
+            double variance, Map<String, Factors> conditions, Map<String, Double> ecsKnobs, List<String> ecsPlans,
+            List<Counter> counters, double familiarity, double cohesion, double adherence,
+            List<String> anachronisms, Understood understood, List<SlotRole> roles) {
+        this.roles = List.copyOf(roles);
         this.tacticId = tacticId;
         this.understood = understood != null ? understood : Understood.NEUTRAL;
         this.steps = Collections.unmodifiableMap(new TreeMap<>(steps));
@@ -220,6 +240,32 @@ public final class TacticEffect {
         return understood;
     }
 
+    /** TAC66-09: the role each slot plays (only slots with a role; empty: every slot plays its shape's own duty). */
+    public List<SlotRole> roles() {
+        return roles;
+    }
+
+    /** TAC66-09: the role compiled for {@code slot}, or null (the shape's own duty). */
+    public SlotRole roleOf(int slot) {
+        for (SlotRole r : roles) {
+            if (r.slot() == slot) {
+                return r;
+            }
+        }
+        return null;
+    }
+
+    /** TAC66-04: the factors for the second half when the side led at the interval (neutral when none). */
+    public Factors ahead() {
+        return conditions.getOrDefault(TacticCatalogue.AHEAD, Factors.NEUTRAL);
+    }
+
+    /** TAC66-04: {@code f} times the "ahead" factors when {@code led} (the side led at the interval), else {@code f}. */
+    public Factors withAhead(Factors f, boolean led) {
+        Factors a = ahead();
+        return !led || a.neutral() ? f : new Factors(f.attack() * a.attack(), f.defence() * a.defence());
+    }
+
     /** True when the instant engine plays it exactly as today: every multiplier 1, no variance, no condition. */
     public boolean instantNeutral() {
         if (attack != 1.0 || defence != 1.0 || variance != 0.0) {
@@ -247,7 +293,7 @@ public final class TacticEffect {
                 && conditions.equals(e.conditions) && ecsKnobs.equals(e.ecsKnobs)
                 && java.util.Objects.equals(ecsPlans, e.ecsPlans) && Double.compare(familiarity, e.familiarity) == 0
                 && Double.compare(cohesion, e.cohesion) == 0 && Double.compare(adherence, e.adherence) == 0
-                && understood.equals(e.understood);
+                && understood.equals(e.understood) && roles.equals(e.roles);
     }
 
     @Override

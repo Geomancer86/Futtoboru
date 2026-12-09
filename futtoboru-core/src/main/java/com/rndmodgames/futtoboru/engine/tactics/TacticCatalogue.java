@@ -33,7 +33,9 @@ public final class TacticCatalogue {
 
     /** The instant conditions a step may carry factors for. */
     public static final String MUD = "mud", FROST = "frost", WIND = "wind", SECOND_HALF = "secondHalf";
-    public static final List<String> CONDITIONS = List.of(MUD, FROST, WIND, SECOND_HALF);
+    /** TAC66-04: the second half's factors of a side that led at the interval (read by the instant engine only). */
+    public static final String AHEAD = "ahead";
+    public static final List<String> CONDITIONS = List.of(MUD, FROST, WIND, SECOND_HALF, AHEAD);
 
     /** The setting that holds the shape (its steps name a {@link TeamShape}). */
     public static final String SHAPE = "shape";
@@ -91,8 +93,7 @@ public final class TacticCatalogue {
          * {@link #fromSeason} applies), whose own first season in {@code countryFrom} replaces the general one.
          */
         public boolean allowedIn(int seasonStart, String country) {
-            Integer from = fromSeason(country);
-            return (from == null || seasonStart >= from) && (untilSeason == null || seasonStart <= untilSeason);
+            return TacticEra.allowedIn(this, seasonStart, country); // TAC66-03: eraFrom/eraUntil read from the career's era
         }
 
         /** TAC65-03: the first season in {@code country}: its {@code countryFrom} entry, else {@link #fromSeason}. */

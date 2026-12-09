@@ -98,6 +98,13 @@ public final class TacticCompiler {
                 knobs.merge(k.getKey(), k.getValue(), Double::sum);
             }
         }
+        double[] roleFactors = {1.0, 1.0};
+        List<TacticEffect.SlotRole> roles = compileRoles(t, ctx, fallbacks, roleFactors);
+        if (!roles.isEmpty()) {
+            // TAC66-10 (INST-PAR): the same compiled roles the ECS side plays, as the instant multipliers of each role
+            attack *= scaled(roleFactors[0], adherence);
+            defence *= scaled(roleFactors[1], adherence);
+        }
         double cap = catalogue.instantCap();
         Map<String, Factors> conds = new TreeMap<>();
         for (Map.Entry<String, double[]> c : conditions.entrySet()) {
@@ -113,7 +120,41 @@ public final class TacticCompiler {
         }
         return new TacticEffect(t.getId(), steps, fallbacks, a, d, variance, conds, knobs,
                 plans == null ? null : new ArrayList<>(plans), catalogue.counters(), familiarity, cohesion, adherence,
-                anachronisms, u);
+                anachronisms, u, roles);
+    }
+
+    /**
+     * TAC66-09: the role of each slot of the shape, in slot order. A role the catalogue does not know, that the slot
+     * does not fit, or that the season's laws do not allow (the anachronism option lifts the dates) is dropped: the slot
+     * plays its shape's own duty, and the fallback says why ({@code setting} "role:slot"). TAC66-10: the ECS adapter
+     * reads the list per slot; {@code factors} (attack, defence) take the product of the kept roles' instant multipliers.
+     */
+    private static List<TacticEffect.SlotRole> compileRoles(Tactic t, TacticContext ctx,
+            List<TacticEffect.Fallback> fallbacks, double[] factors) {
+        List<TacticEffect.SlotRole> out = new ArrayList<>();
+        if (t.getRoles().isEmpty()) {
+            return out;
+        }
+        RoleCatalogue roles = RoleCatalogue.loadDefault();
+        for (int slot = 0; slot < t.getShape().slots().size(); slot++) {
+            String id = t.getRole(slot);
+            if (id == null) {
+                continue;
+            }
+            RoleCatalogue.Role role = roles.role(id);
+            String ref = "role:" + slot;
+            if (role == null || !role.fits(t.getShape().slot(slot))) {
+                fallbacks.add(new TacticEffect.Fallback(ref, id, null, REASON_UNKNOWN, ctx.season()));
+            } else if (!ctx.anachronism() && !role.allowedIn(ctx.season(), ctx.country())) {
+                fallbacks.add(new TacticEffect.Fallback(ref, id, null, REASON_FROM, ctx.season(), role.fromSeason(),
+                        role.whyKey()));
+            } else {
+                out.add(new TacticEffect.SlotRole(slot, role.id(), role.duty(), role.knobs()));
+                factors[0] *= role.instantAttack();
+                factors[1] *= role.instantDefence();
+            }
+        }
+        return out;
     }
 
     /**

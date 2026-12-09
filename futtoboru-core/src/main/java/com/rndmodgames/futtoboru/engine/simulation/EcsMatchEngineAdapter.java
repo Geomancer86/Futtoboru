@@ -665,8 +665,39 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         if (COMBINATION_STEP.equals(passing) || DRIBBLING_STEP.equals(passing)) {
             passing = null; // the club style's own profiles
         }
-        return TacticKnobs.of(team, notes, passing, effect.ecsPlans());
+        return withRoles(TacticKnobs.of(team, notes, passing, effect.ecsPlans()), tactic, effect);
     }
+
+    /**
+     * TAC66-10: the roles compiled for the tactic's slots ({@link TacticEffect#roles()}, the same read as the instant
+     * result's) as per-slot knobs: the role's duty as {@code roleDuty} (a {@code Shape.Duty} code), its {@code width}
+     * as {@code roleWidth} (a factor less 1), its other knobs by name. None when the tactic has no role or its shape is
+     * not the one played (the roles sit on that shape's slots): the knobs as they were.
+     */
+    static TacticKnobs withRoles(TacticKnobs knobs, com.rndmodgames.futtoboru.data.Tactic tactic, TacticEffect effect) {
+        if (tactic == null || effect.roles().isEmpty() || playedShape(tactic.getShape(), effect) != tactic.getShape()) {
+            return knobs;
+        }
+        Map<Integer, Map<String, Double>> slots = new TreeMap<>();
+        for (TacticEffect.SlotRole r : effect.roles()) {
+            Map<String, Double> k = new TreeMap<>();
+            for (Map.Entry<String, Double> e : r.knobs().entrySet()) {
+                if (ROLE_WIDTH.equals(e.getKey())) {
+                    k.merge(TacticKnobs.Knob.ROLE_WIDTH.id, e.getValue() - 1, Double::sum);
+                } else {
+                    k.merge(e.getKey(), e.getValue(), Double::sum);
+                }
+            }
+            if (r.duty() != null) {
+                k.put(TacticKnobs.Knob.ROLE_DUTY.id, (double) Shape.Duty.valueOf(r.duty()).code());
+            }
+            slots.put(r.slot(), k);
+        }
+        return knobs.withSlots(shapeOf(tactic.getShape()), slots);
+    }
+
+    /** TAC66-10: the roles.json knob for a slot's width in attack (a factor; 1 = the duty's own). */
+    private static final String ROLE_WIDTH = "width";
 
     private static final String Tactic_PASSING = com.rndmodgames.futtoboru.data.Tactic.PASSING;
 
