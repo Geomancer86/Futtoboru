@@ -1,0 +1,29 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2023,1,river-plate-buenos-aires,41,26,7,8,74,36,85,,SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,2,talleres-cordoba,41,18,13,10,57,38,67,printed note: (2024 Libertadores),SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,3,rosario-central,41,16,17,8,53,42,65,printed note: (2024 Libertadores),SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,4,san-lorenzo-de-almagro,41,15,19,7,34,24,64,printed note: (2024 Libertadores),SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,5,godoy-cruz-antonio-tomba,41,16,15,10,51,41,63,printed note: (2024 Sudamericana),SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,6,boca-juniors,41,18,8,15,50,40,62,printed note: (2024 Sudamericana),SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,7,estudiantes-la-plata,41,16,14,11,46,37,62,printed note: (2024 Sudamericana),SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,8,racing-club-avellaneda,41,15,15,11,58,51,60,printed note: (2024 Sudamericana),SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,9,defensa-y-justicia,41,15,13,13,48,39,58,printed note: (2024 Sudamericana),SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,10,club-atletico-lanus,41,14,15,12,47,41,57,printed note: (2024 Sudamericana),SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,11,club-atletico-belgrano,41,15,12,14,40,44,57,,SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,12,argentinos-juniors,41,14,12,15,50,45,54,,SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,13,club-atletico-tucuman,41,13,15,13,34,39,54,,SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,14,platense,41,14,12,15,39,45,54,,SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,15,newells-old-boys,41,13,14,14,38,34,53,,SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,16,banfield-athletic-club,41,13,14,14,32,38,53,,SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,17,instituto-atletico-central-cordoba,41,12,16,13,35,42,52,,SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,18,club-atletico-huracan,41,14,9,18,37,40,51,,SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,19,club-atletico-independiente,41,12,15,14,38,43,51,,SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,20,velez-sarsfield,41,11,16,14,41,41,49,,SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,21,barracas-central,41,11,16,14,35,51,49,,SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,22,club-atletico-central-cordoba-santiago-del-estero,41,12,12,17,31,44,48,,SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,23,club-atletico-tigre,41,12,11,18,35,42,47,,SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,24,club-atletico-sarmiento-junin,41,10,16,15,31,34,46,,SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,25,club-atletico-union-santa-fe,41,9,19,13,29,38,46,,SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,26,colon-santa-fe,41,10,15,16,39,50,45,printed note: (Relegation playoff),SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,27,gimnasia-y-esgrima-la-plata,41,11,12,18,37,59,45,printed note: (Relegation playoff),SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,28,arsenal-de-sarandi,41,9,8,24,28,49,35,,SRC:https://www.rsssf.org/tablesa/arg2023.html

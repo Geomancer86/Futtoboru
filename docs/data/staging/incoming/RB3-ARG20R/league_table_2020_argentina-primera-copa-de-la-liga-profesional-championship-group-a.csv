@@ -1,0 +1,7 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2020,1,boca-juniors,5,2,3,0,10,6,9,printed note: (Championship Final),SRC:https://www.rsssf.org/tablesa/arg2020.html
+2020,2,river-plate-buenos-aires,5,2,2,1,8,7,8,,SRC:https://www.rsssf.org/tablesa/arg2020.html
+2020,3,argentinos-juniors,5,2,2,1,5,5,8,,SRC:https://www.rsssf.org/tablesa/arg2020.html
+2020,4,arsenal-de-sarandi,5,2,1,2,7,7,7,,SRC:https://www.rsssf.org/tablesa/arg2020.html
+2020,5,club-atletico-independiente,5,2,0,3,10,9,6,,SRC:https://www.rsssf.org/tablesa/arg2020.html
+2020,6,club-atletico-huracan,5,1,0,4,4,10,3,,SRC:https://www.rsssf.org/tablesa/arg2020.html
