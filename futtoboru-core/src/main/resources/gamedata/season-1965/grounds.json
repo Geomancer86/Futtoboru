@@ -824,7 +824,7 @@
       "https://es.wikipedia.org/wiki/Estadio_Monumental_José_Fierro",
       "https://en.wikipedia.org/wiki/Estadio_Monumental_Jos%C3%A9_Fierro"
     ],
-    "notes": "START-89: generated ground for club-atletico-tucuman 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches. GROUNDS-ARG-DATA1: 'Grand Stadium' originally; named Monumental José Fierro since 1938; opened 21 May 1922 with 5,000 (a 1922 figure, not a 1965 capacity: unused). The page's 20,000 (lead) and 35,000 (infobox) differ and are undated: unused. Source: grounds_arg_interior_1965_72_RES-ARG-GROUNDS-B.json (RES-ARG-GROUNDS).",
+    "notes": "START-89: generated ground for club-atletico-tucuman 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches. GROUNDS-ARG-DATA1: 'Grand Stadium' originally; named Monumental José Fierro since 1938; opened 21 May 1922 with 5,000 (a 1922 figure, not a 1965 capacity: unused). The page's 20,000 (lead) and 35,000 (infobox) differ and are undated: unused. Source: grounds_arg_interior_1965_72_RES-ARG-GROUNDS-B.json (RES-ARG-GROUNDS). START-89: capacity generated (placeholder, D67); no source gave one.",
     "opened": 1922,
     "description": "Villa 9 de Julio (San Miguel de Tucumán).",
     "capacity": 3000
@@ -1441,7 +1441,7 @@
       "https://es.wikipedia.org/wiki/Estadio_Feliciano_Gambarte",
       "https://en.wikipedia.org/wiki/Estadio_Feliciano_Gambarte"
     ],
-    "notes": "START-89: generated ground for godoy-cruz-antonio-tomba 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches. GROUNDS-ARG-DATA1: Called Estadio Nuevo until 3 Oct 1986, then Feliciano Gambarte; opened 3 Oct 1959. No capacity printed for 1960-72 (1953 project 15,000 was a plan): unused. Source: grounds_arg_interior_1965_72_RES-ARG-GROUNDS-B.json (RES-ARG-GROUNDS).",
+    "notes": "START-89: generated ground for godoy-cruz-antonio-tomba 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches. GROUNDS-ARG-DATA1: Called Estadio Nuevo until 3 Oct 1986, then Feliciano Gambarte; opened 3 Oct 1959. No capacity printed for 1960-72 (1953 project 15,000 was a plan): unused. Source: grounds_arg_interior_1965_72_RES-ARG-GROUNDS-B.json (RES-ARG-GROUNDS). START-89: capacity generated (placeholder, D67); no source gave one.",
     "opened": 1959,
     "description": "La Bodega, Godoy Cruz (Mendoza).",
     "floodlights": {
@@ -1520,7 +1520,7 @@
       "https://es.wikipedia.org/wiki/Instituto_Atl%C3%A9tico_Central_C%C3%B3rdoba",
       "https://es.wikipedia.org/wiki/Estadio_Juan_Domingo_Perón_(Córdoba)"
     ],
-    "notes": "START-89: generated ground for instituto-atletico-central-cordoba 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches. GROUNDS-ARG-DATA1: Estadio Juan Domingo Perón (1951-2024, es infobox span covers 1965); opened 15 Aug 1951. Undated 26,000: unused (no capacity printed for 1965-72). Source: grounds_arg_interior_1965_72_RES-ARG-GROUNDS-B.json (RES-ARG-GROUNDS).",
+    "notes": "START-89: generated ground for instituto-atletico-central-cordoba 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches. GROUNDS-ARG-DATA1: Estadio Juan Domingo Perón (1951-2024, es infobox span covers 1965); opened 15 Aug 1951. Undated 26,000: unused (no capacity printed for 1965-72). Source: grounds_arg_interior_1965_72_RES-ARG-GROUNDS-B.json (RES-ARG-GROUNDS). START-89: capacity generated (placeholder, D67); no source gave one.",
     "opened": 1951,
     "description": "Alta Córdoba (Jujuy 2700, Córdoba).",
     "floodlights": {
