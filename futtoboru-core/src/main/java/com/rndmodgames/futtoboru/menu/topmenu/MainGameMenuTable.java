@@ -1420,7 +1420,7 @@ public class MainGameMenuTable extends VisTable {
             dateTimeWidget.updateDynamicComponents();
             com.rndmodgames.futtoboru.menu.ScreenNavigation navigation = ((Futtoboru) game).getSession().navigation();
             if (navigation.current() == GameScreenId.MATCH_RESULT) {
-                mainMenuManager.setActiveMainScreen(navigation.beforeMatch());
+                mainMenuManager.setActiveMainScreen(navigation.takeBeforeMatch());
             }
             // Q-02: the next day of a "Continue to next event" run
             if (afterDay != null && afterDay.getAsBoolean()) {

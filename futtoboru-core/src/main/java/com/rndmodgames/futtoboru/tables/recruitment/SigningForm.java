@@ -468,7 +468,7 @@ public final class SigningForm {
     }
 
     /** REC-READ: a short muted help line under a term's row, the width of the form */
-    private static void help(VisTable t, String key) {
+    public static void help(VisTable t, String key) {
         VisLabel l = new WrapLabel(text(key));
         l.setWrap(true);
         l.setName("terms-help");

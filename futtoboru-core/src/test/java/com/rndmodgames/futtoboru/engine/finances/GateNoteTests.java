@@ -18,6 +18,7 @@ import com.rndmodgames.futtoboru.data.ExpectedGate;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.MatchIncome;
 import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.localization.LanguageModLoader;
 
 /** POST-MATCH-GATE: the assistant's crowd note against the forecast, and the shown gate is the recorded one. */
 public class GateNoteTests extends BaseTest {
@@ -29,6 +30,21 @@ public class GateNoteTests extends BaseTest {
             f.put(id, 1.0);
         }
         return f;
+    }
+
+    @Test
+    void theNoteNamesEveryReasonThatLeanedStrongestFirst() {
+        Map<String, Double> f = neutral();
+        f.put(GateNote.DERBY, GatePrice.DERBY_CROWD);
+        f.put(GateNote.PRICE, 1.1);
+        f.put(GateNote.FORM, 1.001); // noise: not named
+        GateNote.Note note = GateNote.judge(forecast(), new BigDecimal("60.00"), f);
+        assertEquals(2, note.reasons().size());
+        assertEquals(GateNote.DERBY, note.reasons().get(0));
+        assertEquals(GateNote.PRICE, note.reasons().get(1));
+        String words = GateNote.words(new Club(), note);
+        assertTrue(words.contains(LanguageModLoader.getValue("pmg_more_derby")), words);
+        assertTrue(words.contains(LanguageModLoader.getValue("pmg_more_price")), words);
     }
 
     private static ExpectedGate forecast() {
