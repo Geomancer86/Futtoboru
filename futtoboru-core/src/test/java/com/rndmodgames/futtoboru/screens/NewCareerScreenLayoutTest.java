@@ -165,6 +165,47 @@ class NewCareerScreenLayoutTest extends BaseTest {
         }
     }
 
+    /** HON-c: the season details and every pickable country card carry the honesty card (word, stars, shares) and fit */
+    @Test
+    void honestyCardsShowHowMuchIsHistoryAndFit() {
+        NewCareerScreen screen = new NewCareerScreen(application, stage());
+        try {
+            for (int[] size : new int[][] { { 1280, 720 }, { 2560, 1440 } }) {
+                screen.stage().getViewport().update(size[0], size[1], true);
+                for (int pick : new int[] { 0, 6, 12 }) { // the first season, an Argentine one, a 1965 one
+                    screen.pickSeasonAt(pick);
+                    screen.buildStepNow(0, false);
+                    String where = size[0] + "x" + size[1] + " season " + pick;
+                    assertFits(screen.stage(), size, where, false);
+                    Group details = screen.stage().getRoot().findActor("season-details");
+                    Group card = details.findActor("honesty-card");
+                    assertNotNull(card, where + ": honesty card");
+                    com.badlogic.gdx.scenes.scene2d.ui.Label men = card.findActor("honesty-men");
+                    assertNotNull(men, where);
+                    assertTrue(men.getText().toString().contains("from the record"), men.getText().toString());
+                    assertTrue(card.getWidth() > 0f && card.getHeight() > 0f, where);
+                    screen.buildStepNow(NewCareerScreen.WORLD, false);
+                    where = size[0] + "x" + size[1] + " world step " + pick;
+                    assertFits(screen.stage(), size, where, false);
+                    assertCardsInsideStep(screen.stage(), where);
+                    Group grid = screen.stage().getRoot().findActor("card-grid");
+                    int shown = 0;
+                    for (Actor c : grid.getChildren()) {
+                        Actor h = ((Group) c).findActor("honesty-word");
+                        if (h != null) {
+                            shown++;
+                            assertTrue(h.getWidth() > 0f && h.getHeight() > 0f, where);
+                        }
+                    }
+                    assertTrue(shown > 0, where + ": a country card carries the honesty card");
+                }
+            }
+            screen.pickSeasonAt(0);
+        } finally {
+            screen.dispose();
+        }
+    }
+
     /** CAREER-07 (D46): the manager step's background pick shows words and stars for each choice and still fits */
     @Test
     void backgroundPickShowsWordsAndStarsAndFits() {
@@ -636,8 +677,8 @@ class NewCareerScreenLayoutTest extends BaseTest {
         assertEquals("day", new DateOfBirthSelectBox(Locale.UK, 1888).order().get(0));
 
         assertEquals(1828, us.years()[0]);
-        assertEquals(1868, us.years()[1]);
-        assertEquals(LocalDate.of(1858, 1, 1), us.getDate()); // 30 at the start
+        assertEquals(1867, us.years()[1]); // FIX-OWNER-AGE: start - MIN_AGE - 1
+        assertEquals(LocalDate.of(1853, 1, 1), us.getDate()); // DEFAULT_AGE (35) at the start
 
         us.setDate(LocalDate.of(1860, 2, 29));
         assertEquals(29, us.dayCount());
@@ -654,7 +695,7 @@ class NewCareerScreenLayoutTest extends BaseTest {
         assertEquals(1831, us.years()[0]);
         assertEquals(LocalDate.of(1861, 4, 1), us.getDate());
         us.reset();
-        assertEquals(LocalDate.of(1861, 1, 1), us.getDate());
+        assertEquals(LocalDate.of(1856, 1, 1), us.getDate()); // first year 1831 + MAX_AGE - DEFAULT_AGE
     }
 
     /** lays the stage out at this size and checks nothing reaches past its right edge or scrolls sideways */

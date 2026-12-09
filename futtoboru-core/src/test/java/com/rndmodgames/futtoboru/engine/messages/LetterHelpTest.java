@@ -63,6 +63,37 @@ class LetterHelpTest {
                 game.getSeenLetterKinds());
     }
 
+    /** GP-16b: the reply-expecting kinds GP-16 skipped, each with its own truthful line. */
+    @Test
+    void theSkippedReplyKindsEachShowTheirLineOnceAndSayWhatLapses() {
+        GameData data = GameData.loadDefault();
+        SaveGame game = new SaveGame();
+        String[][] sample = {
+            {com.rndmodgames.futtoboru.engine.cup.CupOptIn.MSG_LETTER, "in the draw if history put it there"},
+            {com.rndmodgames.futtoboru.engine.recruitment.CandidateSources.MSG_LETTER, "not put on your list"},
+            {com.rndmodgames.futtoboru.engine.recruitment.CandidateSources.MSG_ADVERT, "not put on your list"},
+            {com.rndmodgames.futtoboru.engine.recruitment.CandidateSources.MSG_TIP, "not put on your list"},
+            {com.rndmodgames.futtoboru.engine.recruitment.CandidateSources.MSG_AGENT, "no fee is paid"},
+            {com.rndmodgames.futtoboru.engine.contracts.ContractManager.MESSAGE_SIGNING_PROPOSAL, "signs every man"},
+            {com.rndmodgames.futtoboru.engine.injuries.InjuryManager.MSG_INJURY, "after three days"},
+            {com.rndmodgames.futtoboru.engine.contracts.ContractManager.MESSAGE_RETAINED_LIST, "left undecided"},
+            {com.rndmodgames.futtoboru.engine.committee.TabledMotions.MSG_TABLED, "without you"},
+            {com.rndmodgames.futtoboru.engine.messages.PressLetters.MSG_REPORTER, "declined to comment"},
+            {com.rndmodgames.futtoboru.engine.era.Delegate.MSG_BRIEF, "abstains on every motion"},
+            {com.rndmodgames.futtoboru.engine.club.Handover.MSG_LETTER, "taken as accepted"},
+            {com.rndmodgames.futtoboru.engine.season.AnnualMeeting.MSG_MEETING, "silence"},
+        };
+        for (String[] s : sample) {
+            String key = LetterHelp.take(data, game, letter(s[0]));
+            assertNotNull(key, s[0] + " has a line");
+            String words = LanguageModLoader.getValue(key);
+            assertNotEquals(key, words, key + " resolves");
+            assertTrue(words.contains("If you do nothing:") && words.contains(s[1]), s[0] + ": " + words);
+            assertNull(LetterHelp.take(data, game, letter(s[0])), s[0] + " shows once");
+        }
+        assertEquals(sample.length, game.getSeenLetterKinds().size());
+    }
+
     @Test
     void aKindWithoutAHelpLineShowsNoneAndIsNotMarked() {
         GameData data = GameData.loadDefault();

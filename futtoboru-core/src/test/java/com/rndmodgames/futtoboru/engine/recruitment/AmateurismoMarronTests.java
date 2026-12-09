@@ -332,6 +332,12 @@ class AmateurismoMarronTests extends BaseTest {
         Player p = own.getPlayers().get(0);
         Integer english = Poaching.fee(g, rival, own, p, 600, nov1894, root);
         assertNotNull(english, "England 1894: a fee for his registration");
-        assertEquals(english, Poaching.fee(rival, p, 600, nov1894, root), "the same draw as before");
+        // FIX-DEV2: since GP-01b (ec78351ba, merged with ws/GP-06 in 5b0125d80) an AI club's fee with the game and both
+        // clubs known is read from the seller's asking price (fee_models.json; these league-less test clubs price at
+        // the 5-pound floor, 1,200 engine pence), not the opening-fee draw of some 24 weeks' wage (60 pounds, 14,400),
+        // which still serves a call without a game; the amateur gate leaves both figures as they are
+        assertEquals(OpenBid.aiFee(g, rival, own, p, nov1894, root), english, "England's fee is the GP-01b figure");
+        assertEquals(1200, english, "England 1894: the asking-price fee, unchanged");
+        assertEquals(14400, Poaching.fee(rival, p, 600, nov1894, root), "the opening-fee draw without a game, unchanged");
     }
 }
