@@ -31,3 +31,9 @@ No accent/case/spacing variants and no ambiguous prefix pair arose. Starts/subst
 
 ## Next ideas
 1. Parse the closing JUGADOR tables (`pdftotext -layout`) for men with 0 appearances and "procedencia" (previous club, a printed link for moves). 2. Births from non-Wikidata pages printing a full date. 3. Same method for 1989-90 and 1990-91.
+
+## Fold (RB3-ARG88SQ, 2026-12-09)
+- `incoming/RB3-ARG88SQ/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 562 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1988-89/squads.json`: 21 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

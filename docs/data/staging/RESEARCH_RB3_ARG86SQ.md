@@ -32,3 +32,10 @@ Same-surname men with different first names in one club stay two men.
 - Bench men who never came on and coaches (DT) are not staged. The per-club roster pages (pp. 87-105, 113-116: surname, first names, PJ/goals, previous club "procedencia") list more men than played in the line-ups
   (players with 0 games); they were not staged (method of RB3-ARG82SQ). No `moves` rows. Relegation tie-break and Liguilla line-ups are included as printed.
 - The same real man appears as separate records in other seasons' batches (dedupe is a later step that needs a linking source).
+
+## Fold (RB3-ARG86SQ, 2026-12-09)
+- `incoming/RB3-ARG86SQ/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 599 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/unsure_pairs_RB3-ARG86SQ.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1986-87/squads.json`: 23 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

@@ -30,3 +30,8 @@ League ids for new leagues are minted (`liga-chaquena-de-futbol` and so on; `aso
 1. Santiago, Santa Fe, Liga del Sur second reads (club pages of Mitre, Central Córdoba, Unión, Colón, Olimpo, Rosario Puerto Belgrano).
 2. Neuquén, Alto Valle, Comodoro, Concordia, Gualeguaychú; runners-up for the new leagues.
 3. Mendoza 1970 Zona tables and the other season pages of Santa Fe / Córdoba for member lists.
+
+## Fold (RB3-ARG-REG67B, 2026-12-09)
+- `incoming/RB3-ARG-REG67B/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/new_clubs.json`: 9 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

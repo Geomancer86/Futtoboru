@@ -33,3 +33,8 @@ Santa Fe "Unión II"/"Colón II" are reserve sides mapped to the senior club ids
 1. Fetch the remaining provincial leagues (Chaco, Jujuy, Corrientes, Misiones, Entre Ríos, Rosario, Catamarca) and runner-up lists from club history pages / RSSSF.
 2. Second read of the champion rows (es Wikipedia season pages "Campeonato Cordobés 1967" etc.) to lift rows to `sourced`.
 3. Member lists of the top divisions (club histories, El Gráfico, La Gaceta for Tucumán).
+
+## Fold (RB3-ARG-REG67, 2026-12-09)
+- `incoming/RB3-ARG-REG67/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/new_clubs.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

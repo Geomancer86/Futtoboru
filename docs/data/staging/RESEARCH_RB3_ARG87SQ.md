@@ -27,3 +27,9 @@ Same-surname pairs inside one club with different first names (Diaz, Rodriguez, 
 ## Gaps
 - **No births:** the PDF prints none; no Wikidata; all men sit on the 1865 placeholder (country = argentina). Positions not staged.
 - Bench men who never came on and coaches (DT) are not staged. No `moves` rows (no transfer dates printed).
+
+## Fold (RB3-ARG87SQ, 2026-12-09)
+- `incoming/RB3-ARG87SQ/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 549 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1987-88/squads.json`: 21 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

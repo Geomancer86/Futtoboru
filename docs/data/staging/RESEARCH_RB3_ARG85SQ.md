@@ -82,3 +82,10 @@ Not merged (kept as two records, differences beyond the rule): Union (Santa Fe) 
 
 ## Validator
 `validate_staging.py --incoming RB3-ARG85SQ --quiet`: see the lane report line.
+
+## Fold (RB3-ARG85SQ, 2026-12-09)
+- `incoming/RB3-ARG85SQ/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 1432 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1985-86/squads.json`: 25 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1985/squads.json`: 30 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
