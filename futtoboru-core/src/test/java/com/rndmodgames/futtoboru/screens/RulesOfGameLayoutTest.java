@@ -24,6 +24,7 @@ class RulesOfGameLayoutTest extends SaveScreenHarness {
     @Test
     void historicalListsTheRulesOnTheirHistoricalDates() {
         WorldOptions.recordWorldMode(game, WorldMode.HISTORICAL);
+        game.setGameDate(java.time.LocalDateTime.of(1892, 1, 10, 9, 0)); // ENGREV-09: rules from before the career are not listed
         for (int[] size : new int[][] { { 1280, 720 }, { 2560, 1440 } }) {
             openScreen(size[0], size[1]);
             open(GameScreenId.AUTHORITY);

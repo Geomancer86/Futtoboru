@@ -845,11 +845,17 @@ public class GameData {
         spec("advisor_rule", "id", "str!", "type", "str!", "key", "str!", "law", "str", "ethic", "str", "wage", "num",
                 "factor", "num", "lo", "int", "hi", "int", "from", "int!", "to", "int", "confidence",
                 "enum:data_confidence!", "sources", "strs!", "notes", "str");
+        // ASM-21 (D89): a temptation event kind (a dated kind, never a person)
+        spec("temptation", "id", "str!", "kind", "str!", "channel", "str!", "gain", "num!", "exposure", "num!",
+                "delayYears", "num", "country", "ref:country", "from", "int!", "to", "int", "confidence",
+                "enum:data_confidence!", "sources", "strs!", "notes", "str");
         // CAREER-07: a secretary's background (starting differences)
         spec("career_background", "id", "str!", "name", "str!", "fame", "int!", "physical", "int!", "technical", "int!",
                 "mental", "int!", "keeper", "int!", "committee", "int!", "press", "int!", "players", "int!",
-                "network", "strs!", "weight", "int!", "confidence", "enum:data_confidence!", "sources", "strs!",
-                "notes", "str");
+                "network", "strs!", "weight", "int!",
+                // REV65-05: era gate (rung secretary|manager, dated, optional country, default of its rung), as validate.py
+                "rung", "str", "from", "date", "until", "date", "country", "refs:country", "default", "bool",
+                "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
         // CHARITY-01: a local charity cup (its clubs, the month its rounds start) and one tuning number for the cups
         spec("charity_cup", "id", "str!", "name", "str!", "region", "str!", "charity", "str!", "founded", "int",
                 "clubs", "refs:club!", "startMonth", "int!", "from", "int!", "to", "int", "confidence",
@@ -908,6 +914,8 @@ public class GameData {
         // NAT-02 (2.5): the national job of a body from a day
         spec("national_posts", "id", "str!", "body", "str!", "from", "date!", "until", "date",
                 "posts", "list:national_post!", "budget", "obj:national_budget", "dualRole", "enum:dual_role!",
+                // ASM-11: the office kinds (president, executive) of the appointing body he may not hold with the post
+                "conflicts", "strs",
                 "friendlyRule", "enum:friendly_rule!", "confidence", "enum:data_confidence!", "sources", "strs!",
                 "notes", "str");
         spec("national_post", "id", "enum:national_post_role!", "count", "int!", "appointedBy",
@@ -1085,6 +1093,7 @@ public class GameData {
         PACK_FILES.put("people/family.json", new String[] { "succession_rule", null });
         PACK_FILES.put("politics/blocs.json", new String[] { "bloc_rule", null });
         PACK_FILES.put("politics/advisors.json", new String[] { "advisor_rule", null });
+        PACK_FILES.put("politics/temptations.json", new String[] { "temptation", null });
         PACK_FILES.put("career/backgrounds.json", new String[] { "career_background", null });
         PACK_FILES.put("club/stature.json", new String[] { "stature_tuning", null });
         PACK_FILES.put("club/board_traits.json", new String[] { "stature_tuning", null });
@@ -3536,6 +3545,14 @@ public class GameData {
             return;
         case "advisor_rule": // ASM-15
             checkSourced(v, where);
+            return;
+        case "temptation": // ASM-21: an event kind; the spec has no person field, and one found is named in the error
+            checkSourced(v, where);
+            for (String f : new String[] { "person", "name", "holder", "personId", "official", "who" }) {
+                if (v.has(f)) {
+                    report.error(where, "a temptation names no person (`" + f + "`)");
+                }
+            }
             return;
         case "bloc_rule": // ASM-03: its own case (it once shared the tuning group above and flagged their rows)
             checkSourced(v, where);

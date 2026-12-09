@@ -157,13 +157,29 @@ public final class ManagerWeek {
     /** REV65-10: the table place and the last five results as W/D/L */
     private static void addTable(List<Line> out, SaveGame game, Club club) {
         HomeDashboard.LeaguePosition pos = HomeDashboard.leaguePosition(game, club);
-        if (pos == null) {
+        if (pos == null || !tableStarted(game, club, pos)) { // ENGREV-19: no place, no form before the first match
             return;
         }
         String form = form(club, 5);
         out.add(new Line("table", LanguageModLoader.format(KEY + (form.isEmpty() ? "table" : "table_form"),
                 String.valueOf(pos.position()), String.valueOf(pos.clubs()), pos.league(), form),
                 GameScreenId.LEAGUE_DETAIL, false));
+    }
+
+    /** ENGREV-19: true once the league has played a match: the club's own, or any of the table's (a split zone) */
+    public static boolean tableStarted(SaveGame game, Club club, HomeDashboard.LeaguePosition pos) {
+        if (pos.played() > 0) {
+            return true;
+        }
+        HomeDashboard.LeagueSlice slice = HomeDashboard.leagueSlice(game, club);
+        if (slice != null) {
+            for (HomeDashboard.TableRow r : slice.rows()) {
+                if (r.played() > 0) {
+                    return true;
+                }
+            }
+        }
+        return false;
     }
 
     /** the club's last {@code n} played results, oldest first, as "W D L" */

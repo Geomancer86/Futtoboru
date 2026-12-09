@@ -38,9 +38,30 @@ class BackgroundsTests extends BaseTest {
 
     @Test
     void fiveBackgroundsClerkFirst() {
-        List<String> ids = Backgrounds.all().stream().map(Backgrounds.Background::id).toList();
+        List<String> ids = Backgrounds.forStart("england", java.time.LocalDate.of(1888, 9, 8)).stream()
+                .map(Backgrounds.Background::id).toList();
         assertEquals(List.of("clerk", "schoolmaster", "old-player", "tradesman", "gentleman-amateur"), ids);
         assertEquals("clerk", Backgrounds.DEFAULT);
+        assertEquals(ids, Backgrounds.forStart(null, null).stream().map(Backgrounds.Background::id).toList());
+    }
+
+    /** REV65-05: a 1965 manager start offers the modern list and its default; the AI secretaries never draw from it */
+    @Test
+    void manager1965OffersTheModernList() {
+        List<Backgrounds.Background> list = Backgrounds.forStart("england", java.time.LocalDate.of(1965, 8, 21));
+        assertEquals(List.of("ex-professional", "ex-international", "schoolmaster-coach", "badge-holder"),
+                list.stream().map(Backgrounds.Background::id).toList());
+        assertEquals("ex-professional", Backgrounds.defaultOf(list));
+        assertEquals("clerk", Backgrounds.defaultOf(Backgrounds.forStart("england", java.time.LocalDate.of(1888, 9, 8))));
+        for (Backgrounds.Background b : list) {
+            assertNotNull(Backgrounds.name(b));
+            assertTrue(!Backgrounds.description(b).startsWith("career_bg_"), b.id());
+            assertEquals(6, Backgrounds.effectLines(b).size());
+        }
+        for (int i = 0; i < 50; i++) {
+            assertTrue(Backgrounds.forStart(null, null).stream()
+                    .anyMatch(b -> b.id().equals(Backgrounds.draw(RandomSource.seeded(1)))));
+        }
     }
 
     @Test

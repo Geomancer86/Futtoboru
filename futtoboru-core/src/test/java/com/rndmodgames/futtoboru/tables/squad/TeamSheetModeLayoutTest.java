@@ -95,6 +95,7 @@ class TeamSheetModeLayoutTest extends BaseTest {
     }
 
     private static boolean insideWindow(Actor box, int w, int h) {
+        TeamSheetHost.reveal(box);
         Actor at = box;
         float x = 0;
         float y = 0;
@@ -116,8 +117,7 @@ class TeamSheetModeLayoutTest extends BaseTest {
             Stage stage = stage(size[0], size[1]);
             try {
                 TeamSheetEditor editor = new TeamSheetEditor();
-                editor.setFillParent(true);
-                stage.addActor(editor);
+                TeamSheetHost.host(stage, editor);
                 editor.show(club, sheet, true, null);
                 validate(stage.getRoot());
 
@@ -141,8 +141,7 @@ class TeamSheetModeLayoutTest extends BaseTest {
         Stage stage = stage(1280, 720);
         try {
             TeamSheetEditor editor = new TeamSheetEditor();
-            editor.setFillParent(true);
-            stage.addActor(editor);
+            TeamSheetHost.host(stage, editor);
             editor.show(club, sheet, true, null);
             validate(stage.getRoot());
 

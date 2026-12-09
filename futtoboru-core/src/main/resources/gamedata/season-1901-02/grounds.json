@@ -1,0 +1,53 @@
+[
+  {
+    "id": "bloomfield-road",
+    "name": "Bloomfield Road",
+    "opened": 1899,
+    "description": "Blackpool's ground: Gamble's Field until 1899, opened 28 October 1899 (South Shore v Newton Heath, FA Cup) and renamed when Blackpool merged with South Shore in December 1899; Blackpool's permanent home from the start of 1901-02.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bloomfield_Road"
+    ],
+    "notes": "R-82: first League visitors Gainsborough Trinity (1-1, 8 September 1900, just under 2,000); one small wooden stand of about 300 on the west side, otherwise a perimeter fence; the Motor Stand (2,000) opened 10 November 1906. Capacity of 1904-05 not given. START-89: capacity generated (placeholder, D67); no source gave one. | H03-DATA note: 'The capacity of the ground was reduced to 30,000 in the late 1960s when new seating was installed.' (year a range; not a step).",
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 35500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ],
+    "recordGate": {
+      "date": "1955-09-17",
+      "attendance": 38098,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bloomfield_Road"
+      ],
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Blackpool v Wolverhampton Wanderers. Quote: \"The record attendance at Bloomfield Road is 38,098, when Blackpool played Wolverhampton Wanderers on 17 September 1955.\"."
+    }
+  },
+  {
+    "id": "intake-ground-doncaster",
+    "name": "Intake Ground",
+    "description": "Doncaster Rovers' ground near the Deaf and Dumb Institute, so named in 1886.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Doncaster_Rovers_F.C."
+    ],
+    "notes": "Capacity not given. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 10000
+  },
+  {
+    "id": "st-johns-lane-bristol",
+    "name": "St John's Lane (Bristol)",
+    "description": "Bristol City's ground until Ashton Gate in 1904, home during the 1897-1901 Southern League years.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bristol_City_F.C."
+    ],
+    "notes": "R-63: after the 1900 Bedminster merger the club played some games at Ashton Gate the next season, but it was not the permanent home until 1904. Opening date and capacity not given. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 10000
+  }
+]

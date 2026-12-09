@@ -988,6 +988,11 @@ SPECS = {
                      "ethic": ("str", False), "wage": ("num", False), "factor": ("num", False), "lo": ("int", False),
                      "hi": ("int", False), "from": ("int", True), "to": ("int", False),
                      "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
+    # ASM-21 (D89): a temptation event kind; it never carries a person (no living person named or tied to corruption)
+    "temptation": {"id": ("str", True), "kind": ("str", True), "channel": ("str", True), "gain": ("num", True),
+                   "exposure": ("num", True), "delayYears": ("num", False), "country": ("ref:country", False),
+                   "from": ("int", True), "to": ("int", False), "confidence": ("enum:data_confidence", True),
+                   "sources": ("strs", True), "notes": ("str", False)},
     "language_use": {"id": ("str", True), "name": ("str", True), "value": ("num", True), "unit": ("str", True),
                      "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
     # CAREER-07: a secretary's background (starting differences, placeholder values)
@@ -995,6 +1000,9 @@ SPECS = {
                           "technical": ("int", True), "mental": ("int", True), "keeper": ("int", True),
                           "committee": ("int", True), "press": ("int", True), "players": ("int", True),
                           "network": ("strs", True), "weight": ("int", True),
+                          # REV65-05: era gate (rung secretary|manager, dated, optional country, default of its rung)
+                          "rung": ("str", False), "from": ("date", False), "until": ("date", False),
+                          "country": ("refs:country", False), "default": ("bool", False),
                           "confidence": ("enum:data_confidence", True), "sources": ("strs", True),
                           "notes": ("str", False)},
     # CHARITY-01: a local charity cup (its clubs, the month its rounds start) and one tuning number for the cups
@@ -1076,6 +1084,7 @@ SPECS = {
     "national_posts": {"id": ("str", True), "body": ("str", True), "from": ("date", True), "until": ("date", False),
                        "posts": ("list:national_post", True), "budget": ("obj:national_budget", False),
                        "dualRole": ("enum:dual_role", True), "friendlyRule": ("enum:friendly_rule", True),
+                       "conflicts": ("strs", False),
                        "confidence": ("enum:data_confidence", True), "sources": ("strs", True),
                        "notes": ("str", False)},
     "national_post": {"id": ("enum:national_post_role", True), "count": ("int", True),
@@ -1504,6 +1513,7 @@ PACK_FILES = {
     "people/family.json": ("succession_rule", None),
     "politics/blocs.json": ("bloc_rule", None),
     "politics/advisors.json": ("advisor_rule", None),
+    "politics/temptations.json": ("temptation", None),
     "club/stature.json": ("stature_tuning", None),
     "club/board_traits.json": ("stature_tuning", None),
     "detail/presets.json": ("detail_preset", None),
@@ -1568,11 +1578,18 @@ class Report:
         self.warnings.append(f"{where}: {msg}")
 
 
+TEMPTATION_PERSON_FIELDS = {"person", "name", "holder", "official", "who", "people", "persons", "personid", "person_id"}
+
+
 def check_record(rec, spec_name: str, where: str, rep: Report, refs: list):
     spec = SPECS[spec_name]
     if not isinstance(rec, dict):
         rep.error(where, f"expected an object, got {type(rec).__name__}")
         return
+    if spec_name == "temptation":  # ASM-21: no person field, named in the message
+        for k in rec:
+            if k.lower() in TEMPTATION_PERSON_FIELDS:
+                rep.error(where, f"a temptation names no person (`{k}`)")
     for k in rec:
         if k not in spec:
             rep.error(where, f"unknown field `{k}` (allowed: {', '.join(spec)})")
@@ -3135,6 +3152,9 @@ def check_national_posts(data, where: str, rep: Report):
                     rep.error(f"{w}.posts[{i}].count", "one or more")
                 if isinstance(p.get("contractMonths"), int) and p["contractMonths"] < 1:
                     rep.error(f"{w}.posts[{i}].contractMonths", "one or more")
+        for k in r.get("conflicts") or []:  # ASM-11: the office kinds that bar the post (AUTHORITY_POLITICS 2)
+            if k not in ("president", "executive"):
+                rep.error(f"{w}.conflicts", f"`{k}` is not an office kind (president, executive)")
         b = r.get("budget")
         if isinstance(b, dict):
             if is_num(b.get("perYear")) and b["perYear"] < 0:
@@ -6215,8 +6235,20 @@ def check_tactics_roles(data, where: str, rep: Report, root: Path | None = None)
         rep.error(where, "expected an object")
         return
     for k in data:
-        if k not in ("version", "confidence", "notes", "roles"):
+        if k not in ("version", "confidence", "notes", "roles", "discOffset"):
             rep.error(where, f"unknown field `{k}`")
+    if "discOffset" in data:  # REV65-11: the tactics board's disc offset bounds (shares of half length / half width)
+        off = data["discOffset"]
+        if not isinstance(off, dict):
+            rep.error(where, "`discOffset` must be an object")
+        else:
+            for k in off:
+                if k not in ("depth", "lateral", "notes"):
+                    rep.error(where, f"`discOffset` has unknown field `{k}`")
+            for k in ("depth", "lateral"):
+                v = off.get(k)
+                if isinstance(v, bool) or not isinstance(v, (int, float)) or not 0 < v <= 0.5:
+                    rep.error(where, f"`discOffset.{k}` must be a number in (0, 0.5]")
     if data.get("version") != 1:
         rep.error(where, "`version` must be 1")
     if data.get("confidence") not in DATA_CONFIDENCE:
@@ -6557,8 +6589,36 @@ def check_engine_brains(data, where: str, rep: Report):
         rep.error(where, "`version` must be 1")
     for k in data:
         if k not in ("version", "phases", "profiles", "marking", "markingThirdBack", "markingModern",
-                     "markingSweeper", "confidence", "sources", "notes"):
+                     "markingSweeper", "overlap", "confidence", "sources", "notes"):
             rep.error(where, f"unknown field `{k}`")
+    # TAC66-25: the overlapping full back's pattern (dated strength rows plus metres and a pass gain)
+    ov = data.get("overlap")
+    if ov is not None:
+        w = f"{where} overlap"
+        if not isinstance(ov, dict):
+            rep.error(w, "expected an object")
+        else:
+            ov_knobs = {"aheadM": (0, 30), "outsideM": (0, 20), "wideM": (0, 30), "passGain": (0, 3),
+                        "coverDropM": (-10, 20)}
+            for k in ov:
+                if k in ov_knobs:
+                    num(ov[k], *ov_knobs[k], w, k)
+                elif k == "rows":
+                    rows = ov[k] if isinstance(ov[k], list) else []
+                    if not isinstance(ov[k], list):
+                        rep.error(w, "`rows` must be a list of {from, strength}")
+                    last = None
+                    for j, row in enumerate(rows):
+                        if not isinstance(row, dict) or set(row) != {"from", "strength"}:
+                            rep.error(f"{w}.rows[{j}]", "a row is {from: season year, strength}")
+                            continue
+                        if not isinstance(row["from"], int) or (last is not None and row["from"] <= last):
+                            rep.error(f"{w}.rows[{j}]", "`from` must be a year, ascending")
+                        else:
+                            last = row["from"]
+                        num(row["strength"], 0, 1, f"{w}.rows[{j}]", "strength")
+                elif k not in ("confidence", "sources", "notes"):
+                    rep.error(w, f"unknown field `{k}`")
     # ERA-25: markingThirdBack has the same form as marking (the duties of a side playing a third back)
     # TAC65-05: markingModern, same form; TAC65-06: markingSweeper, same form plus the libero/stopper knobs
     sweeper_knobs = {"sweeperBehindM": (0, 30), "sweeperBallPull": (0, 1), "sweeperGoalSideM": (0, 20),
@@ -6578,6 +6638,22 @@ def check_engine_brains(data, where: str, rep: Report):
                 for k in marking:
                     if k in extra:
                         num(marking[k], *extra[k], w, k)
+                    elif k == "manMarking" and block == "markingSweeper":
+                        # TAC66-24: dated man-marking strength rows {from, strength}
+                        rows = marking[k]
+                        last = None
+                        if not isinstance(rows, list):
+                            rep.error(w, "`manMarking` must be a list of {from, strength}")
+                            rows = []
+                        for j, row in enumerate(rows):
+                            if not isinstance(row, dict) or set(row) != {"from", "strength"}:
+                                rep.error(f"{w}.manMarking[{j}]", "a row is {from: season year, strength}")
+                                continue
+                            if not isinstance(row["from"], int) or (last is not None and row["from"] <= last):
+                                rep.error(f"{w}.manMarking[{j}]", "`from` must be a year, ascending")
+                            else:
+                                last = row["from"]
+                            num(row["strength"], 0, 1, f"{w}.manMarking[{j}]", "strength")
                     elif k == "sweeperCarry" and block == "markingSweeper":
                         rows = marking[k]
                         last = None

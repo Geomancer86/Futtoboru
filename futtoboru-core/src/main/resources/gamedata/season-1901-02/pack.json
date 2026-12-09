@@ -1,0 +1,24 @@
+{
+  "id": "season-1901-02",
+  "name": "Season 1901-02 (follow-on season)",
+  "version": 1,
+  "dataVersion": 1,
+  "seasons": [
+    "1901-02"
+  ],
+  "startSeasons": [],
+  "files": [
+    "clubs.json",
+    "grounds.json",
+    "people.json",
+    "seasons/1901-02/contracts.json",
+    "seasons/1901-02/economy.json",
+    "seasons/1901-02/history.json",
+    "seasons/1901-02/results.json",
+    "seasons/1901-02/season.json",
+    "seasons/1901-02/squads.json",
+    "text/en/history.json",
+    "text/es/history.json",
+    "ids.json"
+  ]
+}

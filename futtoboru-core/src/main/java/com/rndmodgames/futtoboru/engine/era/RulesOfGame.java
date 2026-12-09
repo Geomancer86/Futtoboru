@@ -116,9 +116,14 @@ public final class RulesOfGame {
         Map<String, LocalDate> dates = EraSchedule.dates(game);
         Map<String, EraSchedule.Entry> ledger = EraSchedule.ledger(game);
         String country = com.rndmodgames.futtoboru.engine.country.CountryContext.home(game);
+        LocalDate start = game.getGameStartDate() == null ? null : game.getGameStartDate().toLocalDate();
         for (EraProfile.Event e : era.events()) {
             if (!appliesTo(e, country)) {
                 continue;
+            }
+            if (settledBeforeCareer(start, dates.containsKey(e.id()) ? dates.get(e.id()) : e.effective(),
+                    ledger.get(e.id()))) {
+                continue; // ENGREV-09: the laws of the day are on the Laws page, not the book of changes since 1874
             }
             String a = e.activation();
             boolean rule = "V".equals(a) || "T".equals(a) || "S".equals(a);
@@ -135,6 +140,15 @@ public final class RulesOfGame {
         out.sort(Comparator.comparing((Row r) -> r.state() == State.PENDING || r.state() == State.NEVER)
                 .thenComparing(r -> r.date() == null ? LocalDate.MAX : r.date()).thenComparing(Row::eventId));
         return out;
+    }
+
+    /**
+     * ENGREV-09: a rule that came in on its dated day before the career began (and no meeting or pick moved it) is part
+     * of the laws the career starts under; the book lists the rules that change in the career's own time.
+     */
+    static boolean settledBeforeCareer(LocalDate careerStart, LocalDate inForce, EraSchedule.Entry entry) {
+        return careerStart != null && inForce != null && inForce.isBefore(careerStart)
+                && (entry == null || entry.how() == EraSchedule.How.HISTORICAL);
     }
 
     /**

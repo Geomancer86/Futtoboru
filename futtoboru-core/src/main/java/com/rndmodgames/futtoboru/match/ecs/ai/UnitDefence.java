@@ -125,7 +125,59 @@ final class UnitDefence {
                 }
             }
         }
+        if (mine.anchors() != null && c.markStrength() > 0) {
+            freeMarkers(t, mine, theirs); // TAC66-24: every man-marker has a man
+        }
     }
+
+    /**
+     * TAC66-24: a MARK slot (stopper, the bolt's and the libero line's markers) the table left without a man takes the
+     * nearest free attacker by role: their forwards first, then their halves, the one whose kick-off spot (mirrored) is
+     * nearest his own across the field; slots in order, ties to the lower slot. Picked with the table (at kick-off,
+     * again at a substitution or a change of shape).
+     */
+    private void freeMarkers(int t, TeamTacticsComponent mine, TeamTacticsComponent theirs) {
+        Shape.Anchors an = mine.anchors();
+        for (int slot = mine.hasKeeper() ? 1 : 0; slot < mine.size; slot++) {
+            Shape.Duty d = an.duty(slot);
+            if (d == null || !d.marksTight()) {
+                continue;
+            }
+            int i = man(t, mine, slot);
+            if (i < 0 || c.duty[i] >= 0) {
+                continue;
+            }
+            double lateral = mine.slot(slot).lateral();
+            for (com.rndmodgames.futtoboru.data.Position.Line want : FREE_MARK_LINES) {
+                int best = -1;
+                double bestGap = Double.POSITIVE_INFINITY;
+                for (int os = theirs.hasKeeper() ? 1 : 0; os < theirs.size; os++) {
+                    Shape.Slot ts = theirs.slot(os);
+                    if (ts.position().getLine() != want) {
+                        continue;
+                    }
+                    int j = man(1 - t, theirs, os);
+                    if (j < 0 || taken[j]) {
+                        continue;
+                    }
+                    double gap = Math.abs(lateral + ts.lateral()); // his spot mirrored: -lateral
+                    if (gap < bestGap) {
+                        bestGap = gap;
+                        best = j;
+                    }
+                }
+                if (best >= 0) {
+                    c.duty[i] = best;
+                    taken[best] = true;
+                    break;
+                }
+            }
+        }
+    }
+
+    /** TAC66-24: the lines a man-marker without a man looks to, in order. */
+    private static final com.rndmodgames.futtoboru.data.Position.Line[] FREE_MARK_LINES = {
+        com.rndmodgames.futtoboru.data.Position.Line.FORWARD, com.rndmodgames.futtoboru.data.Position.Line.HALF};
 
     /**
      * TAC66-12: the man the sheet names to mark takes their named man before any table, while both are on the field
@@ -212,6 +264,13 @@ final class UnitDefence {
             TeamTacticsComponent tc = c.tactics[t];
             k = k * 31 + tc.shape.ordinal();
             k = k * 31 + (tc.knobs().thirdBack() ? 1 : 0); // ERA-25: the third back's duties
+            Shape.Anchors an = tc.anchors();
+            if (an != null) { // TAC66-10/24: a role's duty (libero, stopper) changes who takes a man
+                for (int s = 0; s < tc.size; s++) {
+                    Shape.Duty d = an.duty(s);
+                    k = k * 31 + (d == null ? 0 : d.code());
+                }
+            }
             if (tc.hasSlotRoles()) { // TAC66-11: the playmaker's slot takes no man
                 for (int s = 0; s < TacticKnobs.SLOTS; s++) {
                     k = k * 31 + (tc.slotRole(TacticKnobs.Knob.OUTLET_WEIGHT, s) > 0 ? s + 1 : 0);

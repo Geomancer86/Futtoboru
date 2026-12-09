@@ -198,6 +198,22 @@ public record MatchEvent(long tick, int minute, MatchEventType type, Team side, 
         return data & 0xFF;
     }
 
+    /**
+     * TAC66-28, FULL_TIME only: the time-wasting the referee met (data bits 16-21: home cautions 16-17, away 18-19,
+     * home wasted 20, away wasted 21). 0 for every match no side played "when ahead" with a slowed dead ball.
+     */
+    public static final int WASTE_SHIFT = 16;
+
+    /** FULL_TIME: true when {@code team} slowed its dead balls with the lead (the referee added the time back). */
+    public boolean wastedTime(Team team) {
+        return type == MatchEventType.FULL_TIME && ((data >> (WASTE_SHIFT + 4 + team.ordinal())) & 1) != 0;
+    }
+
+    /** FULL_TIME: the time-wasting cautions the referee gave {@code team} (only where the era takes names). */
+    public int wasteCautions(Team team) {
+        return type == MatchEventType.FULL_TIME ? (data >> (WASTE_SHIFT + 2 * team.ordinal())) & 3 : 0;
+    }
+
     /** HALF_TIME, FULL_TIME: away goals at that time. */
     public int awayScore() {
         return (data >> 8) & 0xFF;

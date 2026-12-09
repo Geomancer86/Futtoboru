@@ -353,6 +353,10 @@ public final class CallUps {
     public static String why(Pick pick, Function<String, String> countryName) {
         Fixture f = pick.fixture();
         String opponent = pick.country().equals(f.home()) ? f.away() : f.home();
+        if (f.venue() == null || f.venue().isBlank()) { // ENGREV-02: no venue on record: no "at ."
+            return LanguageModLoader.format("msg_callup_why_novenue", surname(pick.player()),
+                    countryName.apply(pick.country()), countryName.apply(opponent));
+        }
         return LanguageModLoader.format("msg_callup_why", surname(pick.player()), countryName.apply(pick.country()),
                 countryName.apply(opponent), f.venue());
     }

@@ -211,7 +211,7 @@ public class JobBoardScreenTable extends VisTable {
                     Money.format(job.getSalary())))).width(UiTheme.size("col.wide")).minWidth(wageMin());
             jobsListTable.add(cut(LanguageModLoader.format("jobs_months", job.getContractLengthMonths()))).width(UiTheme.size("col.value"));
             jobsListTable.add(cut(job.getApplicationDeadline() != null
-                    ? JobOfferScreenTable.DATE.format(job.getApplicationDeadline())
+                    ? JobOfferScreenTable.date(job.getApplicationDeadline())
                     : LanguageModLoader.getValue("not_available"))).width(UiTheme.size("col.number"));
 
             JobApplication application = owner != null ? jobManager.getApplicationFor(owner, job) : null;
@@ -266,11 +266,11 @@ public class JobBoardScreenTable extends VisTable {
             String name = com.rndmodgames.futtoboru.engine.internationals.CallUps.countryName(v.country());
             VisLabel line = Cards.prose(LanguageModLoader.format("jobs_national_line", name,
                     LanguageModLoader.getValue(v.reasonKey()),
-                    JobOfferScreenTable.DATE.format(v.deadline().atStartOfDay())), "text.primary");
+                    JobOfferScreenTable.date(v.deadline().atStartOfDay())), "text.primary");
             line.setName(NAME_NATIONAL);
             jobsListTable.row();
-            jobsListTable.add(line).colspan(COLUMNS - 1).left().width(UiTheme.size("text.wrap"))
-                    .minWidth(WrapLabel.narrowest()).padLeft(UiTheme.space("sm"));
+            jobsListTable.add(line).colspan(COLUMNS - 1).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest())
+                    .padLeft(UiTheme.space("sm"));
             if (v.invited()) {
                 VisTextButton accept = new VisTextButton(LanguageModLoader.getValue("jobs_national_accept"));
                 accept.setName("national-accept");
@@ -310,8 +310,8 @@ public class JobBoardScreenTable extends VisTable {
             VisLabel whyLabel = Cards.prose(why, "text.secondary");
             whyLabel.setName(NAME_NATIONAL_WHY);
             jobsListTable.row();
-            jobsListTable.add(whyLabel).colspan(COLUMNS).left().width(UiTheme.size("text.wrap"))
-                    .minWidth(WrapLabel.narrowest()).padLeft(UiTheme.space("sm")).padBottom(UiTheme.space("xs"));
+            jobsListTable.add(whyLabel).colspan(COLUMNS).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest())
+                    .padLeft(UiTheme.space("sm")).padBottom(UiTheme.space("xs"));
         }
         jobsListTable.row();
         jobsListTable.addSeparator().colspan(COLUMNS);
@@ -319,14 +319,16 @@ public class JobBoardScreenTable extends VisTable {
     }
 
     private void acceptNational(String country, String name) {
-        com.rndmodgames.futtoboru.engine.internationals.NationalOffers.accept(currentGame,
+        boolean taken = com.rndmodgames.futtoboru.engine.internationals.NationalOffers.accept(currentGame,
                 com.rndmodgames.futtoboru.engine.internationals.NationalOffers.loaded(),
                 com.rndmodgames.futtoboru.engine.internationals.NationalOffers.loadedBodies(), country,
                 currentGame.getGameDate().toLocalDate(),
                 ((Futtoboru) game).getGameEngine() != null ? ((Futtoboru) game).getGameEngine().getMessageManager()
                         : null);
-        showMessage(LanguageModLoader.format("nat_post_letter_title", name),
-                LanguageModLoader.format("jobs_national_taken", name));
+        showMessage(LanguageModLoader.format("nat_post_letter_title", name), LanguageModLoader
+                .format(taken ? "jobs_national_taken"
+                        : com.rndmodgames.futtoboru.engine.internationals.NationalOffers.keptOffice(currentGame, country)
+                                ? "jobs_national_office_kept" : "jobs_national_office_asked", name)); // ASM-11
         Gdx.app.postRunnable(this::updateDynamicComponents);
     }
 

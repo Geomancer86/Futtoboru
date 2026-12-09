@@ -57,7 +57,7 @@ public final class SeasonLaws {
                 : LanguageModLoader.getValue("laws_wage_none"));
         String deadline = era.has("league.transferDeadline") ? era.getString("league.transferDeadline") : "";
         if (!deadline.isEmpty()) {
-            out.add(LanguageModLoader.format("laws_deadline", deadline));
+            out.add(LanguageModLoader.format("laws_deadline", deadlineText(deadline)));
         }
         TieRules cupFinal = "england".equals(country) ? TieRules.at(date, "football-league-cup", "F") : null;
         if (cupFinal != null && cupFinal.legs() == 2) {
@@ -136,5 +136,15 @@ public final class SeasonLaws {
         m.setIsRead(false);
         m.setIsDeleted(false);
         return m;
+    }
+
+    /** ENGREV-03: "03-17" read as "17 March" (the era's own month-day string, never shown raw) */
+    public static String deadlineText(String monthDay) {
+        try {
+            return com.rndmodgames.localization.GameFormat.formatter("date_monthday_pattern", "d MMMM")
+                    .format(java.time.MonthDay.parse("--" + monthDay));
+        } catch (java.time.format.DateTimeParseException e) {
+            return monthDay;
+        }
     }
 }
