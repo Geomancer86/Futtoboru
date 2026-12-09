@@ -296,13 +296,37 @@ class SplitYearCareerTests extends BaseTest {
                     year + ": " + clubs + " clubs of the block's " + zones.clubs() + " (interior clubs not yet in the world)");
             int matches = 0;
             for (int n : y.nacZones()) {
-                matches += n * (n - 1) / 2;
+                matches += n * (n - 1) / 2 * Math.max(1, zones.legs());
             }
             assertEquals(matches, y.nacZoneMatches(), year + " zone matches (odd zones rest a club a round)");
+            assertEquals(year == 1970 ? 2 : 1, Math.max(1, zones.legs()), year + ": legs as the block says");
             assertEquals(year == 1972 ? 1 : 2, y.semiDays().size(), year + " semi-finals");
             assertNotNull(y.finalDay(), year + " final");
             assertNotNull(y.nacChampion(), year + " Nacional champion decided");
             assertNotEquals(y.nacChampion(), y.nacRunnerUp());
+        }
+    }
+
+    /** ARG67-15: the zones are the printed ones (data), the zone tables' places are readable by the knock-out */
+    @Test
+    void theNacionalZonesAreThePrintedGroupsAndTheirFinalPlacesAreReadable() {
+        for (int year = 1970; year <= 1972; year++) {
+            ForeignLeagues.Split.Stage stage = ForeignLeagues.split(ForeignLeagues.ARGENTINA, year)
+                    .second(year, ForeignLeagues.Split.ZONES);
+            CompetitionEdition nac = SplitYear.nacionalOf(game, ForeignLeagues.ARGENTINA, year);
+            List<List<Long>> places = SplitYear.zonePlaces(nac);
+            assertEquals(2, places.size(), year + ": two zone tables");
+            for (int z = 0; z < 2; z++) {
+                assertEquals(nac.getSections().get(z).getClubIds().size(), places.get(z).size(), year + " zone " + z);
+                for (Long id : nac.getSections().get(z).getClubIds()) {
+                    String dataId = game.getClubById(id).getDataId();
+                    boolean printedHere = stage.members().get(z).contains(dataId);
+                    boolean printedThere = stage.members().get(1 - z).contains(dataId);
+                    assertTrue(printedHere || !printedThere, year + ": " + dataId + " sits in its printed zone");
+                }
+            }
+            assertEquals(places.get(0).get(0), nac.getSections().get(0).getRows().stream()
+                    .filter(r -> r.getPosition() != null && r.getPosition() == 1).findFirst().get().getClubId());
         }
     }
 

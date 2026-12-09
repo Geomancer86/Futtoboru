@@ -6461,7 +6461,7 @@ DEPTH_FIELDS = {"from", "until", "depth", "sources", "confidence", "notes"}
 
 
 SPLIT_STAGE_KINDS = {"zones", "semi-finals", "semi-final", "final", "round-robin", "mini-league", "playoff"}
-SPLIT_STAGE_FIELDS = {"kind", "zones", "qualify", "clubs", "position", "legs"}
+SPLIT_STAGE_FIELDS = {"kind", "zones", "qualify", "clubs", "position", "legs", "members"}
 SPLIT_BLOCK_FIELDS = {"from", "until", "stages", "sources", "confidence", "notes"}
 
 
@@ -6502,6 +6502,11 @@ def check_split_stages(split, w: str, rep: Report):
                     rep.error(bw, f"unknown stage field `{k}`")
                 if st["kind"] == "zones" and not (is_int(st.get("zones")) and st["zones"] >= 1):
                     rep.error(bw, "a zones stage needs `zones` >= 1")
+                if st.get("members") is not None:  # ARG67-15: the printed zones, one list of club ids each
+                    m = st["members"]
+                    if st["kind"] != "zones" or not isinstance(m, list) or len(m) != st.get("zones") or not all(
+                            isinstance(z, list) and z and all(isinstance(c, str) for c in z) for z in m):
+                        rep.error(bw, "`members` is one non-empty list of club ids per zone of a zones stage")
                 if st["kind"] == "playoff" and st.get("position") not in (1, 2, 3):
                     rep.error(bw, "a playoff stage needs `position` (the place it decides)")
                 if st["kind"] in ("round-robin", "mini-league") and not (is_int(st.get("clubs")) and st["clubs"] >= 2):

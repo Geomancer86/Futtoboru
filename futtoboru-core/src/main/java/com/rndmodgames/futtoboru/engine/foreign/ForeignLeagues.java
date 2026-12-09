@@ -939,9 +939,15 @@ public final class ForeignLeagues {
          * @param clubs    round-robin, zones (the whole tournament's), mini-league: how many clubs play (0: not printed)
          * @param position playoff: the table position it decides (1: the title, 2: second place); mini-league: the
          *                 table place of its first club
-         * @param legs     playoff, round-robin: matches between each two clubs (1, or 2 home and away)
+         * @param legs     playoff, round-robin, zones: matches between each two clubs (1, or 2 home and away)
+         * @param members  zones (ARG67-15): the club data ids of each zone as printed (one list per zone; empty: dealt
+         *                 in a snake by entry order); a listed club outside the world or the field is skipped
          */
-        public record Stage(String kind, int zones, int qualify, int clubs, int position, int legs) {
+        public record Stage(String kind, int zones, int qualify, int clubs, int position, int legs,
+                List<List<String>> members) {
+            public Stage(String kind, int zones, int qualify, int clubs, int position, int legs) {
+                this(kind, zones, qualify, clubs, position, legs, List.of());
+            }
         }
 
         /** the stages of the years {@code from}..{@code until} */

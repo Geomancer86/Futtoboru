@@ -315,7 +315,12 @@
                 "kind": "zones",
                 "zones": 2,
                 "qualify": 2,
-                "clubs": 20
+                "clubs": 20,
+                "legs": 2,
+                "members": [
+                  ["chacarita-juniors", "gimnasia-y-esgrima-la-plata", "river-plate-buenos-aires", "san-lorenzo-de-almagro", "gimnasia-y-esgrima-de-mendoza", "racing-club-avellaneda", "newells-old-boys", "talleres-cordoba", "club-atletico-san-martin-tucuman", "platense"],
+                  ["rosario-central", "boca-juniors", "velez-sarsfield", "club-atletico-independiente", "estudiantes-la-plata", "banfield-athletic-club", "club-atletico-atlanta", "kimberley-mar-del-plata", "gimnasia-y-esgrima-de-jujuy", "club-atletico-san-martin-san-juan"]
+                ]
               },
               {
                 "kind": "semi-finals"
@@ -328,7 +333,7 @@
               "RSSSF arg70 (20 clubs, two groups of 10, top two of each group to the semi-finals 19-20 Dec, final 23 Dec: Boca Juniors 2-1 Rosario Central aet)",
               "en.wikipedia.org 1970 Argentine Primera Division (twenty teams in two groups of 10; single-match semi-finals at neutral venues)"
             ],
-            "notes": "the groups here are dealt by entry order (the printed groups were drawn by region); the intergroup matches in rounds 4 and 14 are not modelled; the interior 'best team of the interior' playoff (Kimberley v Gimnasia y Esgrima Mendoza) is not played (placeholder, D30)"
+            "notes": "the groups are the printed Zona A and B (members; a club outside the world or the field is skipped, an unlisted entrant goes to the smaller zone); the zone is a double round robin (20 matches a club with the 2 intergroup ones); the intergroup matches in rounds 4 and 14 are not modelled; the interior 'best team of the interior' playoff (Kimberley v Gimnasia y Esgrima Mendoza) is not played (placeholder, D30)"
           },
           {
             "from": "1971",
@@ -338,7 +343,12 @@
                 "kind": "zones",
                 "zones": 2,
                 "qualify": 2,
-                "clubs": 28
+                "clubs": 28,
+                "legs": 1,
+                "members": [
+                  ["club-atletico-independiente", "newells-old-boys", "club-atletico-belgrano", "river-plate-buenos-aires", "argentinos-juniors", "ferro-carril-oeste", "banfield-athletic-club", "kimberley-mar-del-plata", "club-atletico-san-martin-mendoza", "gimnasia-y-esgrima-la-plata", "club-atletico-huracan", "juventud-antoniana-salta", "don-orione-barranqueras", "huracan-comodoro-rivadavia"],
+                  ["rosario-central", "san-lorenzo-de-almagro", "boca-juniors", "gimnasia-y-esgrima-de-mendoza", "club-atletico-atlanta", "velez-sarsfield", "estudiantes-la-plata", "racing-club-avellaneda", "chacarita-juniors", "colon-santa-fe", "club-atletico-san-martin-tucuman", "guarani-antonio-franco-posadas", "club-atletico-central-cordoba-santiago-del-estero", "club-huracan-ingeniero-white"]
+                ]
               },
               {
                 "kind": "semi-finals"
@@ -351,7 +361,7 @@
               "RSSSF arg71 (28 clubs, two groups of 14, top two of each group to the semi-finals, final Rosario Central v San Lorenzo)",
               "en.wikipedia.org 1971 Argentine Primera Division (28 teams in groups of 14; semi-final Independiente 2-2 San Lorenzo decided on penalties 9-8)"
             ],
-            "notes": "the groups here are dealt by entry order; the intergroup matches from round 11 are not modelled; a club missing from the world leaves its place to the Metropolitano's next best, so the field can be smaller than 28 (placeholder, D30)"
+            "notes": "the groups are the printed Group A and B (members); one match against each zone mate (legs 1, placeholder: the printed P14/P13 hold one intergroup match); the intergroup matches from round 11 are not modelled; a club missing from the world leaves its place to the Metropolitano's next best, so the field can be smaller than 28 (placeholder, D30)"
           },
           {
             "from": "1972",
@@ -361,7 +371,12 @@
                 "kind": "zones",
                 "zones": 2,
                 "qualify": 2,
-                "clubs": 26
+                "clubs": 26,
+                "legs": 1,
+                "members": [
+                  ["san-lorenzo-de-almagro", "river-plate-buenos-aires", "velez-sarsfield", "club-atletico-san-martin-mendoza", "club-atletico-atlanta", "rosario-central", "club-atletico-independiente", "san-lorenzo-mar-del-plata-1965", "club-atletico-lanus", "gimnasia-y-esgrima-la-plata", "club-atletico-san-martin-tucuman", "bartolome-mitre-posadas", "independiente-trelew"],
+                  ["boca-juniors", "colon-santa-fe", "argentinos-juniors", "club-atletico-huracan", "racing-club-avellaneda", "club-atletico-belgrano", "banfield-athletic-club", "ferro-carril-oeste", "club-sportivo-desamparados", "chacarita-juniors", "gimnasia-y-esgrima-de-mendoza", "estudiantes-la-plata", "newells-old-boys"]
+                ]
               },
               {
                 "kind": "semi-final"
@@ -374,7 +389,7 @@
               "RSSSF arg72 (26 clubs, two groups of 13; Group A winner straight to the final, Group A runner-up v Group B winner in the semi-final 13 Dec, final 17 Dec: San Lorenzo 1-0 River Plate aet)",
               "en.wikipedia.org 1972 Argentine Primera Division (26 teams, Group A top club directly to the final)"
             ],
-            "notes": "the groups here are dealt by entry order; the intergroup matches are not modelled (placeholder, D30)"
+            "notes": "the groups are the printed Group A and B (members); one match against each zone mate (legs 1, placeholder: the printed P14/P13 hold one intergroup match); the intergroup matches are not modelled (placeholder, D30)"
           }
         ]
       },

@@ -4,6 +4,7 @@ import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.Comparator;
+import java.util.HashMap;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
@@ -983,16 +984,8 @@ public final class SplitYear {
     private static void openZonedNacional(SaveGame game, Competition record, CompetitionEdition ed,
             ForeignLeagues.Split split, List<Long> clubs, int year) {
         int zoneCount = split.secondZones(year);
-        List<List<Long>> zones = new ArrayList<>();
-        for (int z = 0; z < zoneCount; z++) {
-            zones.add(new ArrayList<>());
-        }
-        for (int i = 0; i < clubs.size(); i++) {
-            int round = i / zoneCount;
-            int at = i % zoneCount;
-            zones.get(round % 2 == 0 ? at : zoneCount - 1 - at).add(clubs.get(i));
-        }
         ForeignLeagues.Split.Stage zs = split.second(year, ForeignLeagues.Split.ZONES);
+        List<List<Long>> zones = zonesOf(game, zs, clubs, zoneCount);
         LocalDate opening = split.secondOpening(year);
         List<CupSection> sections = new ArrayList<>();
         List<Match> made = new ArrayList<>();
@@ -1000,7 +993,7 @@ public final class SplitYear {
         int rounds = 0;
         List<List<List<long[]>>> all = new ArrayList<>();
         for (int z = 0; z < zoneCount; z++) {
-            CupSection section = new CupSection(z + 1, zones.get(z), 1, zs.qualify() > 0 ? zs.qualify() : 2);
+            CupSection section = new CupSection(z + 1, zones.get(z), zs.legs() == 2 ? 2 : 1, zs.qualify() > 0 ? zs.qualify() : 2);
             section.setRows(table(game, section.getClubIds(), List.of()));
             sections.add(section);
             List<List<long[]>> days = CupGroups.matchdays(section);
@@ -1027,6 +1020,74 @@ public final class SplitYear {
         schedule(game, made);
         Log.info(Log.ENGINE_AUTHORITY, "SplitYear", ed.getName() + ": zones of " + zones.get(0).size() + ".. clubs, "
                 + made.size() + " matches from " + opening);
+    }
+
+    /**
+     * ARG67-15: the clubs of the zoned Nacional split into its zones: the stage's listed {@code members} (data, as
+     * printed) place each club of the field in its zone; a field club no zone lists goes to the smallest zone (a
+     * substitute for a club outside the world), a listed club not in the field is skipped with a note; a stage with
+     * no members deals the clubs in a snake by entry order (placeholder).
+     */
+    static List<List<Long>> zonesOf(SaveGame game, ForeignLeagues.Split.Stage stage, List<Long> clubs, int zoneCount) {
+        List<List<Long>> zones = new ArrayList<>();
+        for (int z = 0; z < zoneCount; z++) {
+            zones.add(new ArrayList<>());
+        }
+        List<List<String>> members = stage != null ? stage.members() : List.of();
+        if (members.size() != zoneCount) {
+            for (int i = 0; i < clubs.size(); i++) {
+                int round = i / zoneCount;
+                int at = i % zoneCount;
+                zones.get(round % 2 == 0 ? at : zoneCount - 1 - at).add(clubs.get(i));
+            }
+            return zones;
+        }
+        Map<Long, Integer> zoneOf = new HashMap<>();
+        for (int z = 0; z < zoneCount; z++) {
+            for (String dataId : members.get(z)) {
+                Long id = worldClub(game, dataId);
+                if (id == null || !clubs.contains(id)) {
+                    Log.info(Log.ENGINE_AUTHORITY, "SplitYear", "zone " + (z + 1) + ": " + dataId
+                            + " is not in the field (outside the world or not qualified): skipped");
+                } else {
+                    zoneOf.put(id, z);
+                }
+            }
+        }
+        List<Long> unlisted = new ArrayList<>();
+        for (Long c : clubs) { // the field's order inside each zone (the entry order)
+            Integer z = zoneOf.get(c);
+            if (z != null) {
+                zones.get(z).add(c);
+            } else {
+                unlisted.add(c);
+            }
+        }
+        for (Long c : unlisted) {
+            List<Long> smallest = zones.get(0);
+            for (List<Long> zone : zones) {
+                if (zone.size() < smallest.size()) {
+                    smallest = zone;
+                }
+            }
+            smallest.add(c);
+        }
+        return zones;
+    }
+
+    /**
+     * ARG67-15: each zone's final places of a zoned Nacional, best first, one list per zone (the stage result the
+     * knock-out, ARG67-16, reads); empty before the zones are played.
+     */
+    public static List<List<Long>> zonePlaces(CompetitionEdition nacional) {
+        List<List<Long>> out = new ArrayList<>();
+        if (nacional == null || nacional.getSections() == null) {
+            return out;
+        }
+        for (CupSection s : nacional.getSections()) {
+            out.add(s.getRows() == null ? List.of() : top(s, s.getClubIds().size()));
+        }
+        return out;
     }
 
     /** ARG67-14: the zoned Nacional's days: zone tables, the semi-final(s), the final, the champion */
