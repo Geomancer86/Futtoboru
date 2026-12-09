@@ -400,14 +400,38 @@ public final class WeeklyPaper {
         out.append(news);
         trialSection(out, trial);
         talkingPoints(out, week, facts);
-        gates(out, week);
+        if (prints("gates")) {
+            gates(out, week);
+        }
         committee(out, own);
         elsewhere(out, own, week, facts, from);
-        transfers(out, from);
-        authority(out, from);
-        abroad(out, from);
+        if (prints("transfers")) {
+            transfers(out, from);
+        }
+        if (prints("authority")) {
+            authority(out, from);
+        }
+        if (prints("abroad")) {
+            abroad(out, from);
+        }
         worldCup(out, from);
         return issue(out.toString());
+    }
+
+    /**
+     * ARGREV-11: a paper of a country's own press chooses the optional news sections it runs, by its id (stable, so a
+     * number never changes with the week), so four papers of one week no longer print the same page. The default
+     * (English) press and the fallback print every section.
+     */
+    private boolean prints(String section) {
+        return prints(paper, section);
+    }
+
+    static boolean prints(Press.Paper paper, String section) {
+        if (!paper.hasCountry()) {
+            return true;
+        }
+        return Math.floorMod((paper.id() + ":" + section).hashCode(), 2) == 0;
     }
 
     private Message issue(String body) {

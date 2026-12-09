@@ -350,7 +350,8 @@ public class PersonDetailsScreenTable extends VisTable {
                 pair(card, "pd_target", LanguageModLoader.getValue("pd_target_value").replace("{0}", String.valueOf(d.targetPosition)));
             }
             if (d.wageBandPence != null) {
-                pair(card, "pd_wage_limit", Money.format(Shortlists.pounds(d.wageBandPence)));
+                pair(card, "pd_wage_limit", com.rndmodgames.futtoboru.engine.finances.BookMoney.text(d.club,
+                        com.rndmodgames.futtoboru.engine.committee.Committee.bandWeekly(d.club))); // ARGREV-13: the one figure the letters give, in club money
             }
         }
         return card;

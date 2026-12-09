@@ -67,6 +67,17 @@ public final class PriceLine {
                 Money.format(now));
     }
 
+    /**
+     * ARGREV-14: {@link #since} for the Finances screen: null while prices drift and the day is still in the start
+     * season ("what cost 48,160 then costs 48,160 now" tells nothing); a held-prices line is kept.
+     */
+    public static String sinceOrNull(SaveGame game, LocalDate day, Function<String, String> text) {
+        if (!Inflation.OFF.equals(mode(game)) && ContractCalendar.seasonOf(day) <= startYear(game, day)) {
+            return null;
+        }
+        return since(game, day, text);
+    }
+
     private static String fill(String template, String a, String b, String c) {
         return template.replace("{0}", a).replace("{1}", b).replace("{2}", c);
     }
