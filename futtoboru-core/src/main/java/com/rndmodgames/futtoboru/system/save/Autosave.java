@@ -21,8 +21,9 @@ import com.rndmodgames.futtoboru.system.SaveLoadSystem;
  * {@link SaveLoadSystem#PREVIOUS_AUTOSAVE_FILE_NAME}, SET-QOL), written at the start of the period the player chose in
  * Settings ({@link GameOptions#autosaveMode()}: the 1st of a month by default, each Monday, or never) and on the day
  * of a season rollover. The engine calls {@link #afterDay} once per
- * advanced day. At most one write per game and date; the game is encoded on the game thread (a consistent
- * snapshot) and the file is written on a background thread, so play never waits on the disk. A failure is logged
+ * advanced day. At most one write per game and date; the game is encoded and written on the save worker
+ * ({@link SaveJob}, FIX-SAVE-HANG-a) with the world frozen until the file is in place (a consistent snapshot; the
+ * window keeps drawing the save overlay). A failure is logged
  * with {@link Log#error} and the game goes on.
  *
  * <p>Off by default when there is no window ({@code Gdx.gl == null}: headless tests), so tests never write to the
@@ -47,10 +48,14 @@ public class Autosave {
     private LocalDate lastDate;
     private int writes;
     private Future<?> lastWrite;
+    /** FIX-SAVE-HANG-a: the last autosave written on the save worker (null when a test's encoder wrote it) */
+    private volatile SaveJob lastJob;
 
-    /** How a game becomes save text; tests that only count autosave days swap in a cheap one (T-01). */
-    private java.util.function.Function<SaveGame, String> encoder =
-            game -> SaveCodec.encodeCompact(game, SaveLoadSystem.AUTOSAVE_NAME, LocalDateTime.now()); // SAVE-ENCODE
+    /**
+     * A test's cheap save text (T-01: tests that only count autosave days); null, the game: streamed on the save
+     * worker ({@link SaveJob}, FIX-SAVE-HANG-a).
+     */
+    private java.util.function.Function<SaveGame, String> encoder;
 
     /** @return true when an autosave is due on {@code date}: the 1st of a month, or a season rolled over that day */
     public static boolean isDue(LocalDate date, boolean seasonRolledOver) {
@@ -127,23 +132,52 @@ public class Autosave {
     private boolean write(SaveGame game, LocalDate date) {
         lastGame = new WeakReference<>(game);
         lastDate = date;
-        String text;
+        File file = SaveLoadSystem.autosaveFile();
+        if (encoder != null) { // T-01: a test's cheap text, written on the writer as before
+            String text;
+            try {
+                text = encoder.apply(game);
+            } catch (RuntimeException e) {
+                Log.error(Log.SYSTEM_INIT, TAG, "autosave for " + date + " could not be encoded", e);
+                return false;
+            }
+            writes++;
+            lastJob = null;
+            lastWrite = WRITER.submit(() -> {
+                try {
+                    SaveLoadSystem.writeRotatingAutosave(text); // SET-QOL: the last two kept, named saves untouched
+                    Log.info(Log.SYSTEM_INIT, TAG, "autosaved " + date + " to " + file);
+                } catch (Exception e) {
+                    Log.error(Log.SYSTEM_INIT, TAG, "autosave for " + date + " could not be written to " + file, e);
+                }
+            });
+            return true;
+        }
+        // FIX-SAVE-HANG-a: the game's own changes here (render thread), the encode and the write on the save worker,
+        // the world frozen until the file is in place (the overlay shows the steps; the next day waits)
+        LocalDateTime now = LocalDateTime.now();
         try {
-            text = encoder.apply(game);
+            SaveCodec.prepare(game);
         } catch (RuntimeException e) {
-            Log.error(Log.SYSTEM_INIT, TAG, "autosave for " + date + " could not be encoded", e);
+            Log.error(Log.SYSTEM_INIT, TAG, "autosave for " + date + " could not be prepared", e);
             return false;
         }
-        File file = SaveLoadSystem.autosaveFile();
         writes++;
-        lastWrite = WRITER.submit(() -> {
+        SaveJob job = SaveJob.start(SaveLoadSystem.AUTOSAVE_TITLE_KEY, SaveLoadSystem.saveStepKeys(), j -> {
             try {
-                SaveLoadSystem.writeRotatingAutosave(text); // SET-QOL: the last two kept, named saves untouched
+                SaveLoadSystem.writeRotatingAutosave(out -> { // SET-QOL: the last two kept, named saves untouched
+                    SaveCodec.encodePreparedTo(game, SaveLoadSystem.AUTOSAVE_NAME, now, out, j::begin);
+                    j.begin(SaveLoadSystem.STEP_COMPRESSING);
+                });
                 Log.info(Log.SYSTEM_INIT, TAG, "autosaved " + date + " to " + file);
+                return file;
             } catch (Exception e) {
                 Log.error(Log.SYSTEM_INIT, TAG, "autosave for " + date + " could not be written to " + file, e);
+                throw e;
             }
         });
+        lastWrite = null;
+        lastJob = job;
         return true;
     }
 
@@ -164,6 +198,10 @@ public class Autosave {
 
     /** Waits (tests, quitting) until the last autosave started is on disk. @return false on timeout */
     public boolean awaitWrite(long timeoutMillis) {
+        SaveJob job = lastJob;
+        if (job != null) {
+            return job.await(timeoutMillis);
+        }
         Future<?> f = lastWrite;
         if (f == null) {
             return true;

@@ -3,6 +3,7 @@ package com.rndmodgames.futtoboru.ui;
 import com.kotcrab.vis.ui.widget.VisProgressBar;
 import com.kotcrab.vis.ui.widget.VisTable;
 import com.rndmodgames.futtoboru.system.LoadProgress;
+import com.rndmodgames.futtoboru.system.ProgressSource;
 import com.rndmodgames.futtoboru.ui.shell.ShellSkin;
 import com.rndmodgames.localization.LanguageModLoader;
 
@@ -17,12 +18,12 @@ public class LoadingPanel extends VisTable {
     public static final String BAR = "loading-bar";
     public static final String STEP = "loading-step";
 
-    private final LoadProgress steps;
+    private final ProgressSource steps;
     private final VisProgressBar bar;
     private final WrapLabel stepLabel;
 
     /** @param titleKey the language key of the title line, or null for none */
-    public LoadingPanel(ShellSkin skin, String titleKey, LoadProgress steps, float width) {
+    public LoadingPanel(ShellSkin skin, String titleKey, ProgressSource steps, float width) {
         this.steps = steps;
         setName(NAME);
         if (titleKey != null) {

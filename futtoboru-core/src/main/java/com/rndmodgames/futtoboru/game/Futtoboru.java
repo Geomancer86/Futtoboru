@@ -682,7 +682,11 @@ public class Futtoboru extends Game {
      * @return false when the write was still running after the wait
      */
     public boolean awaitAutosave() {
-        return gameEngine == null || SaveSlots.awaitAutosave(gameEngine.getAutosave(), SaveSlots.QUIT_WAIT_MILLIS);
+        // FIX-SAVE-HANG-a: a save on the save worker (named or autosave) is finished first, never cut off half way
+        boolean idle = com.rndmodgames.futtoboru.system.save.SaveJob
+                .awaitIdle(com.rndmodgames.futtoboru.system.save.SaveJob.DAY_WAIT_MILLIS);
+        return idle && (gameEngine == null
+                || SaveSlots.awaitAutosave(gameEngine.getAutosave(), SaveSlots.QUIT_WAIT_MILLIS));
     }
 
     /**

@@ -481,27 +481,59 @@ public class LoadGameDialog extends VisDialog {
      * PT1-13b: over the whole stage while a save loads: takes every press (nothing behind it can be used) and, past
      * 150 ms, shows "Loading..." with the busy bar; each frame it hands the finished load back to the render thread.
      */
-    private static final class LoadingCurtain extends VisTable {
-        private final com.kotcrab.vis.ui.widget.VisLabel label =
-                new com.kotcrab.vis.ui.widget.VisLabel(LanguageModLoader.getValue("loading"));
-        private final com.kotcrab.vis.ui.widget.BusyBar bar = new com.kotcrab.vis.ui.widget.BusyBar();
+    static final class LoadingCurtain extends VisTable implements com.rndmodgames.futtoboru.system.ProgressSource {
+        static final String STEP_READ = "load_save_step_read";
+        static final String STEP_BUILD = "load_save_step_build";
+
+        private ShellSkin skin = ShellSkin.acquire();
+        private final com.rndmodgames.futtoboru.ui.LoadingPanel panel;
+        /** FIX-SAVE-HANG-a: the read is done and "Building the world..." was drawn; the build runs next frame */
+        private boolean buildShown;
 
         LoadingCurtain() {
             setFillParent(true);
             setTouchable(com.badlogic.gdx.scenes.scene2d.Touchable.enabled);
-            add(label).row();
-            add(bar).width(UiTheme.size("busybar.w")).padTop(UiTheme.space("sm"));
-            label.setVisible(false);
-            bar.setVisible(false);
+            // FIX-SAVE-HANG-a: the shared progress bar and step line ("Reading the save...", "Building the world...")
+            panel = new com.rndmodgames.futtoboru.ui.LoadingPanel(skin, "load_save_title", this,
+                    UiTheme.size("text.wrap.narrow"));
+            add(panel).minWidth(com.rndmodgames.futtoboru.ui.WrapLabel.narrowest());
+            panel.setVisible(false);
+        }
+
+        @Override
+        public float fraction() {
+            return buildShown ? 0.5f : 0f;
+        }
+
+        @Override
+        public String currentKey() {
+            return buildShown ? STEP_BUILD : STEP_READ;
         }
 
         @Override
         public void act(float delta) {
             super.act(delta);
-            boolean show = LOADING.indicatorShown(com.badlogic.gdx.utils.TimeUtils.millis());
-            label.setVisible(show);
-            bar.setVisible(show);
+            if (LOADING.ready() && !buildShown) {
+                // the build blocks the render thread: say so in the frame drawn before it
+                buildShown = true;
+                setBackground(skin.dialogPanel);
+                panel.setVisible(true);
+                panel.refresh();
+                return;
+            }
+            panel.setVisible(buildShown || LOADING.indicatorShown(com.badlogic.gdx.utils.TimeUtils.millis()));
+            panel.refresh();
             LOADING.poll();
+        }
+
+        @Override
+        public boolean remove() {
+            boolean removed = super.remove();
+            if (skin != null && !hasParent()) {
+                ShellSkin.release(skin);
+                skin = null;
+            }
+            return removed;
         }
 
         @Override

@@ -1122,6 +1122,9 @@ public class FuttoboruGameEngine {
 
         //
         Log.debug(Log.ENGINE_GAME, "FuttoboruGameEngine", "ADVANCING THE SIMULATION");
+        // FIX-SAVE-HANG-a: the world is frozen while a save is written: the day waits for it (the UI polls instead)
+        com.rndmodgames.futtoboru.system.save.SaveJob.awaitIdle(
+                com.rndmodgames.futtoboru.system.save.SaveJob.DAY_WAIT_MILLIS);
         // MATCH-02: a match left at the interval is recorded on its standing order before the day moves on
         step("matches.settleInterval", this::settleInterval);
         

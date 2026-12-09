@@ -1,6 +1,6 @@
 package com.rndmodgames.futtoboru.dialogs;
 
-import java.io.IOException;
+import com.rndmodgames.futtoboru.ui.SaveProgressOverlay;
 import com.rndmodgames.futtoboru.ui.WrapLabel;
 import java.util.List;
 
@@ -18,6 +18,7 @@ import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.kotcrab.vis.ui.widget.VisTextField;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.SaveLoadSystem;
+import com.rndmodgames.futtoboru.system.save.SaveJob;
 import com.rndmodgames.futtoboru.system.save.SaveSlots;
 import com.rndmodgames.futtoboru.system.save.SaveSlotsData;
 import com.rndmodgames.futtoboru.ui.UiDialogs;
@@ -202,29 +203,45 @@ public class SaveGameDialog extends VisDialog {
         }
     }
 
-    /** Writes the save; on success closes the dialog and runs {@code after}, on failure tells the player. */
+    /**
+     * Writes the save on the save worker (FIX-SAVE-HANG-a) behind the progress overlay, the world frozen meanwhile; on
+     * success runs {@code after}, on failure tells the player (the slot's previous save is left as it was).
+     */
     private void write(Stage stage, String name, Runnable after) {
+        if (SaveJob.worldFrozen()) {
+            return; // a save is already being written
+        }
+        SaveJob job;
         try {
-            SaveLoadSystem.saveGame(saveGame, name);
+            job = SaveLoadSystem.startSave(saveGame, name);
+        } catch (RuntimeException e) {
+            failed(stage, name, e);
+            return;
+        }
+        onSaved = null;
+        if (hasParent()) {
+            remove(); // at once, no fade: the overlay replaces the dialog
+        }
+        SaveProgressOverlay.show(stage, job, done -> {
+            if (done.error() != null) {
+                failed(stage, name, done.error());
+                return;
+            }
             progress.markSaved(saveGame);
-
             // Enable the Continue Game Button
             if (continueGameButton != null) {
                 continueGameButton.setDisabled(false);
             }
-
-            onSaved = null;
-            if (hasParent()) {
-                hide();
-            }
             if (after != null) {
                 after.run();
             }
-        } catch (IOException | RuntimeException e) {
-            Log.error(Log.SYSTEM_INIT, "SaveGameDialog", "save failed: " + name, e);
-            if (stage != null) {
-                UiDialogs.info(stage, t("save_game"), t("save_failed"));
-            }
+        });
+    }
+
+    private static void failed(Stage stage, String name, Throwable e) {
+        Log.error(Log.SYSTEM_INIT, "SaveGameDialog", "save failed: " + name, e);
+        if (stage != null) {
+            UiDialogs.info(stage, t("save_game"), t("save_failed"));
         }
     }
 
