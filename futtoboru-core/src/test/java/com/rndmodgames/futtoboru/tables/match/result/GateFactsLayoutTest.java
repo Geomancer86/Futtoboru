@@ -94,12 +94,32 @@ class GateFactsLayoutTest extends ScreenHarness {
     }
 
     @Test
-    void anAwayMatchShowsTheAttendanceOnly() {
+    void aHomeMatchShowsTheFillWithWordsAndStars() {
+        manage(home);
+        com.rndmodgames.futtoboru.data.Stadium ground = new com.rndmodgames.futtoboru.data.Stadium();
+        ground.setCapacity(4400);
+        home.setStadium(ground);
+        Stage stage = stage();
+        try {
+            MatchResultScreenTable screen = result(stage);
+            Label fill = screen.findActor(MatchResultScreenTable.GATE_FILL_NAME);
+            assertNotNull(fill, "the fill line");
+            assertTrue(fill.getText().toString().contains("A full house") && fill.getText().toString().contains("95%"),
+                    fill.getText().toString());
+            assertTrue(text(screen).contains(LanguageModLoader.getValue("pmg_gross_label")));
+            assertFits(stage, screen, "960x540 home fill");
+        } finally {
+            stage.dispose();
+        }
+    }
+
+    @Test
+    void anAwayMatchShowsTheGateTakeAndNoAssistantNote() {
         manage(away);
         Stage stage = stage();
         try {
             MatchResultScreenTable screen = result(stage);
-            assertNull(screen.findActor(MatchResultScreenTable.GATE_NAME));
+            assertNotNull(screen.findActor(MatchResultScreenTable.GATE_NAME));
             assertNull(screen.findActor(MatchResultScreenTable.GATE_NOTE_NAME));
             assertTrue(text(screen).contains(LanguageModLoader.getValue("match_attendance")));
             assertFits(stage, screen, "960x540 away");

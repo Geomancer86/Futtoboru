@@ -248,7 +248,7 @@ public final class NationalCups {
         League best = null;
         for (League l : Leagues.all(game)) {
             if (l != null && country != null && country.equals(l.getCountryDataId())
-                    && (best == null || Leagues.levelOf(game, l) < Leagues.levelOf(game, best))) {
+                    && (best == null || Leagues.effectiveLevelOf(game, l) < Leagues.effectiveLevelOf(game, best))) {
                 best = l;
             }
         }

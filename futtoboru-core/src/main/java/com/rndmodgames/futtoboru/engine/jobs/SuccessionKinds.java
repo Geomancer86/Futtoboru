@@ -138,6 +138,42 @@ public final class SuccessionKinds implements SuccessionChoices.Provider {
         return kin;
     }
 
+    /**
+     * SUCC-15 (Q-9): an AI club's pick among the cards: the kinds on offer (the heir kind when the old man has a son,
+     * daughter or nephew of age) are weighed by the data's kind weights for the country and date, and the first card
+     * of the drawn kind is taken.
+     *
+     * @return the card, or null when there are none
+     */
+    public static SuccessionChoices.Choice aiPick(List<SuccessionChoices.Choice> cards, String country, int year,
+            RandomSource rng) {
+        if (cards == null || cards.isEmpty()) {
+            return null;
+        }
+        List<String> kinds = new ArrayList<>();
+        for (SuccessionChoices.Choice c : cards) {
+            if (!kinds.contains(c.kind())) {
+                kinds.add(c.kind());
+            }
+        }
+        String kind = weighed(kinds, country, year, rng);
+        for (SuccessionChoices.Choice c : cards) {
+            if (kind.equals(c.kind())) {
+                return c;
+            }
+        }
+        return cards.get(0);
+    }
+
+    /** @return the bundle key naming how an heir card is related to the old man (son, daughter or nephew), else null */
+    public static String heirRelationKey(SuccessionChoices.Choice card) {
+        if (card instanceof HeirChoice h) {
+            return Heirs.NEPHEW.equals(h.kin().getRelation()) ? "succession_heir_nephew"
+                    : h.kin().getSex() == NameSex.FEMALE ? "family_daughter" : "family_son";
+        }
+        return null;
+    }
+
     private static String weighed(List<String> kinds, String country, int year, RandomSource rng) {
         double total = 0;
         for (String k : kinds) {

@@ -254,7 +254,44 @@ public class FuttoboruGameEngine {
                 important = new AutoAdvanceStop(AutoAdvanceStop.Kind.IMPORTANT, letter);
             }
         }
+        if (reply == null && important == null) {
+            return unpickedSheetStop();
+        }
         return reply != null ? new AutoAdvanceStop(AutoAdvanceStop.Kind.REPLY_NEEDED, reply) : important;
+    }
+
+    /**
+     * POL-26b: the day before the player's match, when his team sheet for it was neither picked nor confirmed (no
+     * orders given for it on the standing sheet), the run stops once for that match, unless the top post picks the
+     * side or the player let the sheet pass (the SHEET stop rule off): then the committee's pick plays as before.
+     */
+    private AutoAdvanceStop unpickedSheetStop() {
+        com.rndmodgames.futtoboru.system.SaveGame save = gameInstance.getCurrentGame();
+        Club club = save != null ? save.getCurrentClub() : null;
+        if (club == null || club.getScheduledMatches() == null || save.getGameDate() == null
+                || !com.rndmodgames.futtoboru.system.GameOptions.stopsFor(
+                        com.rndmodgames.futtoboru.system.GameOptions.StopRule.SHEET)) {
+            return null;
+        }
+        LocalDate tomorrow = save.getGameDate().toLocalDate().plusDays(1);
+        for (Match m : club.getScheduledMatches()) {
+            if (m.getId() == null || m.getMatchDateTime() == null || save.getSheetStoppedMatches().contains(m.getId())
+                    || Boolean.TRUE.equals(m.getIsPlayed()) || m.getHomeClubId() == null || m.getAwayClubId() == null
+                    || !tomorrow.equals(m.getMatchDateTime().toLocalDate())
+                    || !(club.getId().equals(m.getHomeClubId()) || club.getId().equals(m.getAwayClubId()))) {
+                continue;
+            }
+            if (!com.rndmodgames.futtoboru.engine.team.TeamSheets.playerPicks(club, save, m.getMatchDateTime())) {
+                return null; // the top post picks
+            }
+            com.rndmodgames.futtoboru.data.TeamSheet sheet = club.getTeamSheet();
+            if (sheet != null && m.getId().equals(sheet.getOrdersMatchId())) {
+                return null; // picked and confirmed
+            }
+            save.getSheetStoppedMatches().add(m.getId());
+            return AutoAdvanceStop.sheetUnpicked(tomorrow);
+        }
+        return null;
     }
 
     /**
@@ -701,7 +738,8 @@ public class FuttoboruGameEngine {
         }
         stopAt = 0;
         stopOrders.clear();
-        staged = askStops && stopsOffered(match);
+        stopSteps = java.util.List.of();
+        staged =askStops && stopsOffered(match);
         match.simulator.apply(match.prepared, staged
                 ? match.simulator.computeStaged(match.prepared, null, java.util.Map.of(), null, java.util.Map.of())
                 : match.compute());
@@ -747,6 +785,17 @@ public class FuttoboruGameEngine {
     public void giveIntervalOrders(com.rndmodgames.futtoboru.data.IntervalWord word,
             java.util.Map<Long, com.rndmodgames.futtoboru.data.HurtCall> calls,
             com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.Order sub) {
+        giveIntervalOrders(word, calls, sub, java.util.List.of());
+    }
+
+    /**
+     * TAC66-14 (INST-PAR): as {@link #giveIntervalOrders(com.rndmodgames.futtoboru.data.IntervalWord, java.util.Map,
+     * com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.Order)} with the secretary's step orders for the
+     * second half ({@code steps}: catalogue step codes, {@code TacticSteps#code}; empty: none).
+     */
+    public void giveIntervalOrders(com.rndmodgames.futtoboru.data.IntervalWord word,
+            java.util.Map<Long, com.rndmodgames.futtoboru.data.HurtCall> calls,
+            com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.Order sub, java.util.List<Integer> steps) {
         PlayerMatch match = atInterval;
         if (match == null) {
             return;
@@ -758,6 +807,7 @@ public class FuttoboruGameEngine {
             stopWord = word;
             stopCalls = calls != null ? calls : java.util.Map.of();
             stopSub = sub;
+            stopSteps = steps != null ? java.util.List.copyOf(steps) : java.util.List.of();
             com.rndmodgames.futtoboru.engine.simulation.MatchOutcome outcome = stagedOutcome(match);
             match.simulator.apply(match.prepared, outcome);
             stopAt = nextStop(match, MinuteStops.FIRST_LATER);
@@ -769,7 +819,8 @@ public class FuttoboruGameEngine {
             return;
         }
         atInterval = null;
-        finishMatchResult(match, match.simulator.computeAtInterval(match.prepared, word, calls, sub));
+        finishMatchResult(match, match.simulator.computeAtInterval(match.prepared, word, calls, sub,
+                steps != null ? steps : java.util.List.of()));
     }
 
     // ------------------------------------------------------------------ SUB-INSTANT-STOP: 60' and 75'
@@ -790,6 +841,8 @@ public class FuttoboruGameEngine {
     private com.rndmodgames.futtoboru.data.IntervalWord stopWord;
     private java.util.Map<Long, com.rndmodgames.futtoboru.data.HurtCall> stopCalls = java.util.Map.of();
     private com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.Order stopSub;
+    /** TAC66-14: the step orders given at the interval of a staged match */
+    private java.util.List<Integer> stopSteps = java.util.List.of();
     private final java.util.Map<Integer, com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.Order> stopOrders =
             new java.util.TreeMap<>();
 
@@ -806,7 +859,7 @@ public class FuttoboruGameEngine {
     }
 
     private com.rndmodgames.futtoboru.engine.simulation.MatchOutcome stagedOutcome(PlayerMatch match) {
-        return match.simulator.computeStaged(match.prepared, stopWord, stopCalls, stopSub, stopOrders);
+        return match.simulator.computeStaged(match.prepared, stopWord, stopCalls, stopSub, stopOrders, stopSteps);
     }
 
     /** the player's side's substitutions the match as written stands on */
@@ -1056,6 +1109,30 @@ public class FuttoboruGameEngine {
     }
 
     /**
+     * TAC66-02b: true when the club has another match the day would play beside {@code match} (teams set, not played,
+     * dated today or passed by, playable): the day's collection ({@link #collectMatches}) would ready it.
+     */
+    private boolean playsAgainToday(SaveGame game, Match match, Long clubId, LocalDateTime today) {
+        Club club = clubId != null ? game.getClubById(clubId) : null;
+        if (club == null || club.getScheduledMatches() == null) {
+            return false;
+        }
+        for (Match other : club.getScheduledMatches()) {
+            if (other == null || other == match || (other.getId() != null && other.getId().equals(match.getId()))
+                    || Boolean.TRUE.equals(other.getIsPlayed()) || other.getHomeClubId() == null
+                    || other.getAwayClubId() == null || other.getMatchDateTime() == null
+                    || other.getMatchDateTime().toLocalDate().isAfter(today.toLocalDate())
+                    || (!clubId.equals(other.getHomeClubId()) && !clubId.equals(other.getAwayClubId()))) {
+                continue; // A-01: a later cup round every entrant lists is not the club's match
+            }
+            if (resultRecorder().isPlayable(other)) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    /**
      * PERF-2: "Play match and continue" in one: the player's match (readied by {@link #startMatchResult()}, not
      * watched, not stopped at the interval) and the day. On a match day it can share ({@link #canShareDay}) the match
      * becomes the day's first task, computed beside the others by {@link DayAdvance#compute()} and applied and recorded
@@ -1078,7 +1155,9 @@ public class FuttoboruGameEngine {
      * PERF-2: true when the player's match may be computed with the day's others and recorded after the day's start
      * with nothing changed: the ECS engine (the instant engine plays its day on the render thread), no match at the
      * interval, not a cup tie (recording it may set the next round's clubs, which the day's start would pick up), and
-     * no letter due today (its delivery, and its id, must still come after the match's letters).
+     * no letter due today (its delivery, and its id, must still come after the match's letters), and no other match of
+     * either club to play today (TAC66-02b, D31: a fixture passed by and played today must be readied after the
+     * player's match is recorded, its injuries and fatigue on the men, as the watched match and Match Result do).
      */
     public boolean canShareDay(PlayerMatch player) {
         if (player == null || !player.slow() || atInterval != null) {
@@ -1090,6 +1169,9 @@ public class FuttoboruGameEngine {
         }
         SaveGame game = gameInstance.getCurrentGame();
         LocalDateTime today = game.getGameDate();
+        if (playsAgainToday(game, m, m.getHomeClubId(), today) || playsAgainToday(game, m, m.getAwayClubId(), today)) {
+            return false;
+        }
         if (game.getScheduledMessages() != null) {
             for (com.rndmodgames.futtoboru.data.Message message : game.getScheduledMessages()) {
                 if (message != null && message.getScheduledDate() != null
@@ -1122,6 +1204,9 @@ public class FuttoboruGameEngine {
 
         //
         Log.debug(Log.ENGINE_GAME, "FuttoboruGameEngine", "ADVANCING THE SIMULATION");
+        // FIX-SAVE-HANG-a: the world is frozen while a save is written: the day waits for it (the UI polls instead)
+        com.rndmodgames.futtoboru.system.save.SaveJob.awaitIdle(
+                com.rndmodgames.futtoboru.system.save.SaveJob.DAY_WAIT_MILLIS);
         // MATCH-02: a match left at the interval is recorded on its standing order before the day moves on
         step("matches.settleInterval", this::settleInterval);
         
@@ -1592,10 +1677,6 @@ public class FuttoboruGameEngine {
             }
         });
 
-        // U-06 / D18: autosave on the 1st of a month and on a season rollover day (never blocks; errors logged)
-        step("autosave", () -> autosave.afterDay(gameInstance.getCurrentGame(),
-                authorityManager != null ? authorityManager.getSeasonRollovers() : 0));
-
         /**
          * Update UI
          * NOTE: this will be null on Unit Tests
@@ -1606,6 +1687,12 @@ public class FuttoboruGameEngine {
         } else {
             Log.warn(Log.ENGINE_GAME, "FuttoboruGameEngine", "WARNING: mainMenuManager is null, UI not updated");
         }
+
+        // U-06 / D18: autosave on the 1st of a month and on a season rollover day (never blocks; errors logged).
+        // FIX-SAVE-RACE (D31): the day's last step, after the screens' refresh: the save worker reads the game from
+        // here on, so nothing of the day may change it after this (the next press waits, SaveJob.awaitIdle)
+        step("autosave", () -> autosave.afterDay(gameInstance.getCurrentGame(),
+                authorityManager != null ? authorityManager.getSeasonRollovers() : 0));
         
         Log.info(Log.ENGINE_GAME, "FuttoboruGameEngine", "continueGame() completed. New date: " + gameInstance.getCurrentGame().getGameDate());
     }

@@ -106,6 +106,11 @@ class PreseasonPracticeTests extends BaseTest {
             if (stop != null && stop.kind() == AutoAdvanceStop.Kind.MATCH_DAY) {
                 break;
             }
+            if (stop != null && stop.kind() == AutoAdvanceStop.Kind.SHEET_UNPICKED) { // POL-26b: the day before
+                assertEquals(first.minusDays(1), game.getGameDate().toLocalDate());
+                baseline = engine.attentionSnapshot();
+                continue;
+            }
             if (stop != null) { // BUG-01: a pre-season letter stops the run; the player reads it and goes on
                 assertTrue(stop.kind() == AutoAdvanceStop.Kind.REPLY_NEEDED
                         || stop.kind() == AutoAdvanceStop.Kind.IMPORTANT, stop.toString());

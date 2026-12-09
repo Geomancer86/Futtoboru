@@ -42,6 +42,11 @@ public class Tactic implements Serializable {
     private TreeMap<String, String> settings = new TreeMap<>();
     /** {@link Position#name()} -> place-note id (optional, one per kind of place). */
     private TreeMap<String, String> notes = new TreeMap<>();
+    /**
+     * TAC66-09 (D84): slot index of the shape ("3") -> role id of {@code tactics/roles.json}; sparse, optional (an old
+     * save has none: every slot plays the shape's own duty). Roles sit on the tactic's slots, not on the man.
+     */
+    private TreeMap<String, String> roles = new TreeMap<>();
     /** When it was made (game date); optional. */
     private LocalDateTime created;
 
@@ -72,6 +77,7 @@ public class Tactic implements Serializable {
         Tactic c = new Tactic(id, name, getShape(), created);
         c.settings = new TreeMap<>(settingsMap());
         c.notes = new TreeMap<>(notesMap());
+        c.roles = new TreeMap<>(rolesMap());
         return c;
     }
 
@@ -140,9 +146,38 @@ public class Tactic implements Serializable {
         return Collections.unmodifiableMap(notesMap());
     }
 
-    /** True when nothing but the shape is chosen (every setting plays its default, no notes). */
+    /** TAC66-09: the role set on slot {@code slot} of the shape, or null (the shape's own duty). */
+    public String getRole(int slot) {
+        return rolesMap().get(Integer.toString(slot));
+    }
+
+    /** TAC66-09: sets the role of slot {@code slot}; null goes back to the shape's own duty. */
+    public void setRole(int slot, String roleId) {
+        if (slot < 0 || slot >= TeamShape.SLOTS) {
+            return;
+        }
+        if (roleId == null) {
+            rolesMap().remove(Integer.toString(slot));
+        } else {
+            rolesMap().put(Integer.toString(slot), roleId);
+        }
+    }
+
+    /** TAC66-09: the roles set (slot index as text -> role id), read-only. */
+    public Map<String, String> getRoles() {
+        return Collections.unmodifiableMap(rolesMap());
+    }
+
+    /** True when nothing but the shape is chosen (every setting plays its default, no notes, no roles). */
     public boolean isPlain() {
-        return settingsMap().isEmpty() && notesMap().isEmpty();
+        return settingsMap().isEmpty() && notesMap().isEmpty() && rolesMap().isEmpty();
+    }
+
+    private TreeMap<String, String> rolesMap() {
+        if (roles == null) {
+            roles = new TreeMap<>();
+        }
+        return roles;
     }
 
     private TreeMap<String, String> settingsMap() {
@@ -180,7 +215,15 @@ public class Tactic implements Serializable {
     }
 
     public void setShape(TeamShape shape) {
+        TeamShape old = getShape();
         this.shape = shape;
+        // TAC66-09: a slot whose line changed with the shape loses its role (an edit, no load step)
+        for (String key : new java.util.ArrayList<>(rolesMap().keySet())) {
+            int slot = Integer.parseInt(key);
+            if (old.slot(slot).getLine() != getShape().slot(slot).getLine()) {
+                rolesMap().remove(key);
+            }
+        }
     }
 
     public LocalDateTime getCreated() {
@@ -202,12 +245,14 @@ public class Tactic implements Serializable {
         }
         return Objects.equals(id, t.id) && Objects.equals(name, t.name) && getShape() == t.getShape()
                 && settingsMap().equals(t.settingsMap()) && notesMap().equals(t.notesMap())
+                && rolesMap().equals(t.rolesMap())
                 && Objects.equals(created, t.created);
     }
 
     @Override
     public int hashCode() {
-        return Objects.hash(id, name, getShape(), settingsMap(), notesMap(), created);
+        int h = Objects.hash(id, name, getShape(), settingsMap(), notesMap(), created);
+        return rolesMap().isEmpty() ? h : 31 * h + rolesMap().hashCode(); // TAC66-09: no roles hashes as before
     }
 
     @Override

@@ -19,6 +19,8 @@ public record AutoAdvanceStop(Kind kind, Message letter, LocalDate day) {
         SUCCESSION,
         /** the player's club plays today */
         MATCH_DAY,
+        /** POL-26b: the day before the player's match, his team sheet for it is not picked or confirmed */
+        SHEET_UNPICKED,
         /** a new letter needs an answer */
         REPLY_NEEDED,
         /** a new urgent or mandatory letter, a job offer or an answered application */
@@ -42,6 +44,11 @@ public record AutoAdvanceStop(Kind kind, Message letter, LocalDate day) {
         return new AutoAdvanceStop(Kind.MATCH_DAY, null, day);
     }
 
+    /** POL-26b: the team sheet of the match on {@code day} is not picked: "Stopped: Saturday's team sheet is not picked". */
+    public static AutoAdvanceStop sheetUnpicked(LocalDate day) {
+        return new AutoAdvanceStop(Kind.SHEET_UNPICKED, null, day);
+    }
+
     /** POL-26: who wrote the letter (the person's name), or null. */
     public String from() {
         return letter != null && letter.getRemitent() != null && letter.getRemitent().getName() != null
@@ -62,6 +69,8 @@ public record AutoAdvanceStop(Kind kind, Message letter, LocalDate day) {
             return "continue_stop_succession";
         case MATCH_DAY:
             return day != null ? "continue_stop_match_day_on" : "continue_stop_match_day";
+        case SHEET_UNPICKED:
+            return day != null ? "continue_stop_sheet_on" : "continue_stop_sheet";
         case REPLY_NEEDED:
             if (from() != null) {
                 return replyBy() != null ? "continue_stop_reply_from_by" : "continue_stop_reply_from";
@@ -91,6 +100,6 @@ public record AutoAdvanceStop(Kind kind, Message letter, LocalDate day) {
 
     /** POL-26: true when the stop line has an item to open: the letter, or the match day or draw screen. */
     public boolean opensSomething() {
-        return letter != null || kind == Kind.MATCH_DAY || kind == Kind.DRAW || kind == Kind.SUCCESSION;
+        return letter != null || kind == Kind.MATCH_DAY || kind == Kind.SHEET_UNPICKED || kind == Kind.DRAW || kind == Kind.SUCCESSION;
     }
 }

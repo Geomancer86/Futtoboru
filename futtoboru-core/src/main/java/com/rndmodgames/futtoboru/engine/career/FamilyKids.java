@@ -116,7 +116,7 @@ public final class FamilyKids {
             child.setFirstMatchOn(today);
             out.add(letter(man, today, "family_match_title", "family_match_body", child, null, age));
         }
-        if (child.getMarriedOn() == null && age >= FamilyRules.childMarryAge(country, year)
+        if (child.getMarriedOn() == null && age >= childWedAge(child, country, year, id)
                 && root.fork("family:wed:" + id + ":" + today).nextDouble() < 1.0 / 12) {
             String[] n = FamilyLife.name(country, today.getYear() - age, child.getSex() == NameSex.FEMALE
                     ? NameSex.MALE : NameSex.FEMALE, root.fork("family:partner:" + id));
@@ -126,6 +126,12 @@ public final class FamilyKids {
                     age));
         }
         return out;
+    }
+
+    /** @return the age a grown child marries at: the sourced mean for his or her sex with a seeded spread, else the placeholder */
+    static int childWedAge(Kin child, String country, int year, String id) {
+        int a = FamilyRules.firstMarriageAge(country, year, child.getSex() != NameSex.FEMALE, id);
+        return a >= 0 ? a : FamilyRules.childMarryAge(country, year);
     }
 
     /** @return the path in a word ("-" before one is taken) */

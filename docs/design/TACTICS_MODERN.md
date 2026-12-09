@@ -224,3 +224,119 @@ pick for modern sides.
    plus the nightly advisory. B: distributions within ±0.1 goals a game. C: advisory only.
 10. **Results per instruction.** A: per-step records beside GP-05a plus ECS counts. B: only the existing ledger rows
     (per tactic). C: words only, no numbers.
+
+## 10. Era timeline (TAC-R2-DSN, D86)
+
+Design only. **Every date, side and role below is `placeholder, to be sourced` (D30)**; the research lane is gathering
+sources, and a row goes from placeholder to sourced only with a source id. Rows are dated data with an optional country
+(D80), read through `CountryContext`; no id or year constant in Java. `shape` = starting formation, `roles` = §2 names,
+`instr` = §1 instruction settings.
+
+### 10.1 Shapes, roles and instructions by date and country
+
+| From (placeholder) | Country | Shape | Roles in use | Instructions | Note |
+|---|---|---|---|---|---|
+| 1958 | Brazil | 4-2-4, then 4-3-3 by 1962 | wingers hold width, deep playmaker, overlapping full back | high tempo, possession, short passing | the shape change is one dated row each |
+| 1958 | England | W-M 3-2-2-3 shading to 4-2-4/4-4-2 | centre half stopper to cover, inside forwards, wing halves | direct, wide wingers, man-to-man | late-1950s league still plays W-M; 4-4-2 spreads from 1960 |
+| 1960 | Italy | catenaccio 1-3-3-3 (libero behind a marking line) | libero, stopper, man-marker, ball-winner | deep line, mark tight, counter, keep a lead | Herrera's Inter, 1960-68; "ahead: keep it" (TAC66-08) |
+| 1962 | England | 4-4-2 flat | two holding mids, outside forwards drop to wide mids | compact, zonal, even tempo | Ipswich 1961-62 type |
+| 1963 | England | 4-3-3 / 4-2-4 | overlapping full backs, wingers | push, overlap | attack-minded sides; Liverpool short-pass possession |
+| 1964 | Argentina | 4-2-4 / 4-3-3 | number 10 playmaker (enganche) | possession, slow build, individual flair | River and Boca keep a creative 10; Independiente 1964-65 |
+| 1965 | England | 4-4-2, wingless variant | target man plus runner; box-to-box midfield | offside trap step-up, long-ball routines | Leeds under Revie: tight marking, set pieces, game management |
+| 1965 | West Germany | 4-3-3 with libero | libero, stopper, free role | libero covers, man-marking ahead of him | the libero attacks from 1966 |
+| 1966 | England | wingless 4-4-2 / 4-3-3 | ball-winner, tucked-in wide mids, overlapping full backs | no wingers, narrow, high work-rate, even tempo | Ramsey 1966; one full back stays, one pushes |
+| 1966 | Argentina | 4-2-4 to 4-3-3 | playmaker, ball-winner, deep sweeper | high pressing, tight marking, counter | Pizzuti's Racing 1966-67: possession plus pace, wide forwards |
+| 1967 | Argentina | 4-4-2 / 4-3-3 | ball-winner, stopper, man-marker, set-piece takers | offside trap, press in their half, man-marking, set-piece routines, spoiling, time-wasting when ahead | Zubeldia's Estudiantes 1967-70: trap, planned set pieces, pressing, marking |
+| 1967 | Scotland | 4-2-4 / 4-3-3 | wing play, overlap | direct, high tempo | Celtic 1967 (Stein): attack first |
+| 1968 | England | 4-4-2 | holding mid, target man | compact, counter | Manchester United 1968, Leeds, Everton |
+| 1968 | Argentina | 4-3-3 | free role, enganche, long-throw routines | direct, set-piece heavy | Independiente 1972-75, Boca/River, San Lorenzo |
+| 1970 | Brazil | 4-3-3, free full backs | free role, overlapping full back, playmaker | possession, push, individual flair | the 1970 World Cup side: fluid 4-3-3 |
+| 1970 | Italy | 4-3-3 / 1-4-3-2 | libero, man-marker, stopper | counter, play for the result | catenaccio hardens after 1966, eases by 1974 |
+| 1971 | Netherlands | 4-3-3, fluid ("total football") | free role everywhere, playmaker, libero-like centre back, goalkeeper-sweeper | high press, offside trap, high line, interchange | Ajax (Michels, Cruyff) 1970-73: swap places, press as a unit |
+| 1972 | England | 4-4-2, pressing | ball-winner, link man | high pressure, offside trap | Liverpool 1970s: short passing, team pressing |
+| 1973 | West Germany | 4-3-3 with libero | libero, free role | possession, high line, press | Bayern 1974-76; West Germany 1974 |
+| 1974 | Netherlands | 4-3-3 total football | free role, goalkeeper-sweeper | high press, offside trap | model for "dominant unless countered": feeds the TACTICS-LAB report |
+| 1975 | England | 4-4-2 / 4-3-3 | target man plus runner, overlapping full backs | direct and possession mixed | Derby (Clough) and Liverpool (Paisley) |
+
+Rule for the data: one row = (from date, optional until date, country scope, shape, role bundle, instruction defaults).
+The AI picks by identity first (§10.2), then by country and date (D84 Q6 = A). A shape or role not yet in the catalogue
+keeps `needsEngine` until its card lands (TAC66-04 mechanism).
+
+### 10.2 Famous sides that get an AI identity
+
+Each gets a dated `identity` row (style tags, signature shape, role bundle, instruction defaults, manager trait) the AI
+uses when club and season match. All **placeholder, to be sourced**.
+
+- **England:** Ramsey's England (1963-70), Leeds United (Revie), Liverpool (Shankly, Paisley), Manchester United (Busby),
+  Tottenham (Nicholson), Everton (Catterick), Arsenal (1970-71), Derby County (Clough, 1972).
+- **Argentina:** Racing Club (Pizzuti, 1966-67), Estudiantes de La Plata (Zubeldia, 1967-70), Independiente
+  (1964-65, 1972-75), River Plate, Boca Juniors, San Lorenzo (1968).
+- **Brazil:** Santos (Pele, 1960-65), Botafogo (Garrincha), Brazil 1958/62/70.
+- **Italy:** Inter (Herrera), Milan (Rocco), Juventus.
+- **West Germany:** Bayern (Beckenbauer, Maier, Muller), Borussia Monchengladbach.
+- **Netherlands:** Ajax (Michels, Cruyff), Feyenoord (1970), the 1974 national side.
+- **Others (European Cup, World Cup fixtures):** Real Madrid (1956-60), Benfica (Eusebio), Celtic (Stein).
+
+### 10.3 Extra cards the timeline needs (TAC66-20+, after TAC66-19)
+
+Build order; each under 45 min; Sonnet default, Opus for engine cards.
+
+| Card | What | Model | Depends |
+|---|---|---|---|
+| TAC66-20 | `eras.json` shape-and-role timeline rows (§10.1) by date and country, placeholder flag; validate + `test_tactics.py` | Sonnet | 09 |
+| TAC66-21 | Identity rows for the §10.2 sides (`identities.json`: club, span, tags, shape, roles, defaults, manager trait); AI reads them first | Sonnet | 16, 20 |
+| TAC66-22 | Shape set: 4-2-4, fluid 4-3-3, 1-3-3-3 libero line, W-M 3-2-2-3, wingless 4-4-2 as catalogue shapes with places | Sonnet | 09 |
+| TAC66-23 | ECS libero / sweeper (covers behind the line, steps into midfield when free); effect test | Opus | 10, 22 |
+| TAC66-24 | ECS man-marking per slot (follows his man, drops the zone); effect test (marked man loses touches) | Opus | 12 |
+| TAC66-25 | ECS overlapping full back as a movement pattern (outside the winger, covered by a holding man); effect test | Opus | 10 |
+| TAC66-26 | ECS fluid interchange for total football (slots swap inside a zone, cohesion and fitness cost); effect test | Opus | 11, 22 |
+| TAC66-27 | ECS planned set pieces (routines by tree, near/far-post runs); effect test | Opus | 12 |
+| TAC66-28 | Spoiling and time-wasting as dated settings with referee response (words; cautions only where the era takes names) | Sonnet | 08 |
+| TAC66-29 | Instant-result multipliers for the new shapes, roles and identities (same direction as ECS, CAL-WATCH check) | Sonnet | 20-27 |
+| TAC66-30 | Tactics sheet: era picker ("play like Ramsey 1966"), identities as presets, words and stars | Sonnet | 13, 21 |
+| TAC66-31 | CAL-66 advisory: dated shape bands per country (placeholder targets), nightly report only | Sonnet | 19, 29 |
+
+## 11. TACTICS-LAB (search for the best tactic, D86)
+
+A headless tool, not a game screen. It answers: what is the best tactic for this club in this season, and is any tactic
+dominant enough to be a balance bug (D31).
+
+**Harness.** A test-scoped main (`futtoboru-core/src/test/java/.../lab/TacticsLab`) plus a thin launcher in `tools/`.
+Fully seeded and deterministic: same seed, club, season and catalogue give the same output byte for byte (the
+determinism guards cover it). It never touches a save and never uses results history to decide a match (D17).
+
+1. **Candidates.** From the catalogue (§1), shapes and roles (§2, TAC66-09/20/22): a grid for the few discrete settings
+   (shape, line, tempo, press, marking), seeded random plus hill-climb for the rest, and the §10.2 sides' books as seeds.
+   Each candidate passes `TacticFiles`/era validation (a step unavailable that season is dropped).
+2. **Evaluation.** The club plays the real league of that season (real fixtures, real opponents with their own AI
+   tactics) for N seeded seasons, on the instant result (cheap, many seasons) and on the ECS (fewer seasons, engines kept
+   in agreement, CAL-WATCH). Rank by points, then goal difference, then goals for. A candidate counts only if it beats the
+   club's baseline (its own AI tactic) by more than the seed noise (a reported band).
+3. **Output.** The best per style (attack, possession, counter, press, defend, balanced) is written as
+   `<Club>_<season>_<style>.tactic.json` in `TacticFiles` format (`futtoboru-tactic`, `VERSION`, `CATALOGUE_VERSION`),
+   with `<Club>_<season>_<style>.readme.txt` beside it: why it works in words plus 1-5 stars (D46: attack, defence, fit
+   with the squad, risk), built from the same `MatchWhy` lines the game uses.
+4. **Dominant-tactic report** (`dominant.txt`): any tactic that holds above a threshold (placeholder: top-3 on points
+   against every opponent band, or beats every sampled opponent's best answer) is listed with the opponent set. Any
+   tactic unbeatable across opponents is a balance bug, fixed in the engine or data at once (D31). It feeds TAC66-19's
+   dominant-strategy sweep.
+
+**Where it runs.** Long runs are Jenkins only (rule 5), on the Toshiba node (`BUILD_NODE=TOSHIBA`); a smoke (one club,
+one season, a few candidates) may run as a unit test. Never on the WORKSTATION desktop, no game launch.
+
+**Job parameters.** `COUNTRY`, `SEASON` (or range), `CLUBS` (ids or `ALL` of a division), `STYLES`, `CANDIDATES`,
+`SEASONS_PER_CANDIDATE`, `ENGINE` (`instant`, `ecs`, `both`), `SEED`, `OUT`, `PUBLISH`.
+
+**Outputs.** Per run: the `*.tactic.json` files, readmes, `dominant.txt`, `summary.csv`. They go to the player's tactics
+folder (`<game folder>/tactics/`, `TacticFiles.FOLDER`) as optional importable tactics shipped with a release, and to
+`futtoboru-private/tactics/<season>/` (not the public repo until the producer says).
+
+**Dependencies.** TAC66 (catalogue, roles, ECS steps, CAL-WATCH parity; at least 01-12), TAC-R2 (§10: TAC66-20 to 22),
+and calibration (CAL-66 bands, TAC66-19/31): a lab run means something only once the engines score like the 1960s-70s.
+Until then the output is labelled `uncalibrated`.
+
+**Build card.**
+
+| Card | What | Model | Depends |
+|---|---|---|---|
+| TAC-LAB-01 | Harness: seeded candidate generator, league runner (instant and ECS), ranking with noise band, `TacticFiles` output plus readme, `dominant.txt`, Jenkins job and parameters, one smoke test (one club, one season, same seed twice = same bytes). Split into harness, then Jenkins job and report, if over 45 min | Sonnet (engine runner glue: Opus) | TAC66-12, 20, 22 |

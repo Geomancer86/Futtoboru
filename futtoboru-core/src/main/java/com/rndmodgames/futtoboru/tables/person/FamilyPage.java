@@ -98,7 +98,8 @@ public final class FamilyPage {
             line = LanguageModLoader.getValue("family_bachelor_none");
         } else {
             int age = Period.between(man.getBirthDate().toLocalDate(), today).getYears();
-            int next = FamilyEvents.nextLetterAge(family, age, today.getYear(), FamilyLife.countryOf(save));
+            int next = FamilyEvents.nextLetterAge(family, age, today.getYear(), FamilyLife.countryOf(save),
+                    FamilyLife.marryAgeOf(man, FamilyLife.countryOf(save), today.getYear()));
             line = next < 0 ? LanguageModLoader.getValue("family_bachelor_none")
                     : LanguageModLoader.format("family_bachelor_next", inWords(next));
         }

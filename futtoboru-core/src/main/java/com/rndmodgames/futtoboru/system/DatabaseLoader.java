@@ -179,6 +179,41 @@ public class DatabaseLoader {
      */
     private RandomSource random = RandomSource.seeded(RandomSource.newSeed());
 
+    /** FIX-NEWCAREER-LOAD: the mod pack set the held {@link #gameData} was read with; null = unknown (always reused) */
+    private String packSignature;
+
+    /** FIX-NEWCAREER-LOAD: how many times the default packs were read from disk/classpath (tests count it) */
+    private static final java.util.concurrent.atomic.AtomicInteger packReads = new java.util.concurrent.atomic.AtomicInteger();
+
+    public static int packReadCount() {
+        return packReads.get();
+    }
+
+    private static GameData readDefault(DatabaseLoader db) {
+        packReads.incrementAndGet();
+        db.packSignature = packSetSignature();
+        return GameData.loadDefault();
+    }
+
+    /** the mods folder and the pack folders in it with their time stamps: a change means the packs must be read again */
+    static String packSetSignature() {
+        java.io.File mods = GameData.getModsFolder();
+        StringBuilder sb = new StringBuilder(String.valueOf(mods));
+        java.io.File[] folders = mods == null ? null : mods.listFiles(java.io.File::isDirectory);
+        if (folders != null) {
+            java.util.Arrays.sort(folders);
+            for (java.io.File f : folders) {
+                java.io.File pack = new java.io.File(f, "pack.json");
+                sb.append('|').append(f.getName()).append(':').append(pack.lastModified()).append(':').append(pack.length());
+            }
+        }
+        return sb.toString();
+    }
+
+    private boolean packsChanged() {
+        return packSignature != null && !packSignature.equals(packSetSignature());
+    }
+
     /** True once built (what the old singleton's "instance != null" meant); {@link #resetDatabaseLoaderInstance()} clears it. */
     private boolean loaded;
 
@@ -288,7 +323,7 @@ public class DatabaseLoader {
     public static synchronized DatabaseLoader getInstance() {
         DatabaseLoader db = holder();
         if (!db.loaded && !db.loading) {
-            db.reload(GameData.loadDefault(), db.random);
+            db.reload(readDefault(db), db.random);
             db.loaded = true;
         }
         return db;
@@ -457,15 +492,15 @@ public class DatabaseLoader {
     public static synchronized LoadProgress loadSteps() {
         DatabaseLoader db = holder();
         LoadProgress steps = new LoadProgress();
-        if (db.loaded && db.gameData != null) {
+        if (db.loaded && db.gameData != null && !db.packsChanged()) {
             db.buildSteps(db.gameData, null, () -> db.random, steps);
-        } else if (!db.loaded) {
+        } else if (!db.loaded || db.gameData != null) {
             GameData[] read = new GameData[1];
             steps.add("load_step_read", () -> {
                 synchronized (DatabaseLoader.class) {
                     db.loading = true;
                     try {
-                        read[0] = GameData.loadDefault();
+                        read[0] = readDefault(db);
                     } catch (RuntimeException | Error e) {
                         db.loading = false;
                         throw e;
@@ -497,6 +532,7 @@ public class DatabaseLoader {
                     com.rndmodgames.futtoboru.engine.messages.PressRules.from(data), press); // PRESS-01: placeholder numbers
 
             DataReport report = data.getReport();
+            if (data.markReportLogged()) { // once per read: a rebuild from the same data does not repeat thousands of lines
             for (String error : report.getErrors()) {
                 Log.error(Log.DATA_LOADING, "GameData", error);
             }
@@ -505,6 +541,7 @@ public class DatabaseLoader {
             }
             Log.info(Log.DATA_LOADING, "GameData",
                     "Read packs " + data.getPacks() + ": " + report);
+            }
             // a copy: every build (start, rebuild before a load or a new game) hands out the same derived ids (P2-10)
             ctx[1] = new IdAllocator(data.getDataIdAllocator().peek());
         }));
@@ -1003,6 +1040,11 @@ public class DatabaseLoader {
             int n = 0;
             for (com.badlogic.gdx.utils.JsonValue c = own == null ? null : own.child; c != null; c = c.next, n++) {
                 String country = first(r.refs("countryCalendars[" + n + "].country"));
+                // ARG67-04: a regional body's own calendar (`body`, an authority id) is keyed by the body
+                String body = c.getString("body", null);
+                if (body != null) {
+                    country = body;
+                }
                 if (country == null) {
                     continue; // unknown country (reported by GameData)
                 }
@@ -1311,6 +1353,9 @@ public class DatabaseLoader {
                         continue;
                     }
                     edition.getParticipantClubsIds().add(club.getId());
+                }
+                if (namesOnlyRegional(data, competition, leftOut, e, season.getDataId())) {
+                    continue; // ARG67-04: a regional division whose clubs are not all in the world: names only
                 }
                 logLeftOut(e, season.getDataId(), leftOut);
                 sourcedQualifying(e, edition);
@@ -1684,6 +1729,9 @@ public class DatabaseLoader {
                     continue;
                 }
                 edition.getParticipantClubsIds().add(club.getId());
+            }
+            if (namesOnlyRegional(data, competition, leftOut, e, r.id())) {
+                continue; // ARG67-04: names only
             }
             logLeftOut(e, r.id(), leftOut);
             sourcedQualifying(e, edition);
@@ -2901,6 +2949,22 @@ public class DatabaseLoader {
 
     public void setMainAuthority(Authority mainAuthority) {
         this.mainAuthority = mainAuthority;
+    }
+
+    /**
+     * ARG67-04: true for the edition of a regional division (a {@code kind: regional} body's pyramid) that lists a
+     * club the world does not hold (no squad): the division is names only that season (a seeded table, no league), so
+     * the edition is neither played nor scripted (logged once, not as an error)
+     */
+    private static boolean namesOnlyRegional(GameData data, Competition competition, List<String> leftOut,
+            DataRecord edition, String season) {
+        if (leftOut.isEmpty() || competition == null || !com.rndmodgames.futtoboru.engine.season.RegionalLeagues
+                .isRegionalDivision(data, competition.getDataId())) {
+            return false;
+        }
+        Log.info(Log.DATA_LOADING, edition.where() + ": regional division " + competition.getDataId() + " is names only in "
+                + season + " (" + leftOut.size() + " clubs without a squad)");
+        return true;
     }
 
     /** POL-29: clubs with no squad in a season are left out of its edition: one summary line (log file), never stderr */

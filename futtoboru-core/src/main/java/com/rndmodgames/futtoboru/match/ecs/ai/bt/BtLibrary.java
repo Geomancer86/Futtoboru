@@ -28,11 +28,16 @@ public final class BtLibrary {
     private final List<BtTree> trees;
     /** [restart ordinal][side] -> tree index, -1 none. */
     private final int[][] byRestart = new int[RestartType.values().length][2];
+    /** TAC66-12: [restart ordinal][routine code] -> the restart side's routine tree index, -1 none. */
+    private final int[][] byRoutine = new int[RestartType.values().length][BtLeaves.MAX_ROUTINES + 1];
     private final int keeper;
 
     public BtLibrary(List<BtTree> trees) {
         this.trees = List.copyOf(trees);
         for (int[] row : byRestart) {
+            Arrays.fill(row, -1);
+        }
+        for (int[] row : byRoutine) {
             Arrays.fill(row, -1);
         }
         int k = -1;
@@ -42,6 +47,9 @@ public final class BtLibrary {
             if (tree.restart == BtTree.KEEPER) {
                 prev = k;
                 k = t;
+            } else if (tree.routine > 0) {
+                prev = byRoutine[tree.restart][tree.routine];
+                byRoutine[tree.restart][tree.routine] = t;
             } else {
                 prev = byRestart[tree.restart][tree.side];
                 byRestart[tree.restart][tree.side] = t;
@@ -100,6 +108,20 @@ public final class BtLibrary {
     /** The tree index for a restart type (ordinal) and side ({@link BtTree#SIDE_FOR}/{@code AGAINST}), -1 none. */
     public int find(int restart, int side) {
         return restart < 0 ? -1 : byRestart[restart][side];
+    }
+
+    /**
+     * TAC66-12: the tree index for a restart and side when the side's tactic picks routine {@code routine} (0: none):
+     * the restart side's routine tree when there is one, else {@link #find(int, int)}.
+     */
+    public int find(int restart, int side, int routine) {
+        if (restart >= 0 && side == BtTree.SIDE_FOR && routine > 0 && routine <= BtLeaves.MAX_ROUTINES) {
+            int t = byRoutine[restart][routine];
+            if (t >= 0) {
+                return t;
+            }
+        }
+        return find(restart, side);
     }
 
     /** The keeper's tree index (holding the ball), -1 none. */

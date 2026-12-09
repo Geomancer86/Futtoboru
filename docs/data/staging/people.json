@@ -699430,5 +699430,213 @@
       "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_squads"
     ],
     "notes": "R-196: 1972 Munich Olympic football squad of Poland (shirt 6, midfielder), club as printed 'Ruch Chorzów'; birth date as printed on the en.wikipedia squads page. Started in the 1972 Olympic gold-medal match, Poland 2-1 Hungary, Munich, 10 September 1972 (line-up from the en.wikipedia tournament page). Country is the team he played for. No Wikidata query: the squads page prints the birth date and club; no birthplace staged. R-195: 1974 FIFA World Cup squad of Poland (shirt 14), club as printed 'Ruch Chorzów'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for. Name order as printed on the page."
+  },
+  {
+    "id": "ramon-benitez-1921",
+    "firstName": "Ramon",
+    "lastName": "Benitez",
+    "born": "1921",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)"
+    ],
+    "notes": "Generated director tecnico of guarani-antonio-franco-posadas 1965 (ARG67-NAC-DATA, D30): not a real man; an interior club of the Nacional, in the 1965 world. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "oscar-villalba-1912",
+    "firstName": "Oscar",
+    "lastName": "Villalba",
+    "born": "1912",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)"
+    ],
+    "notes": "Generated president of the comision directiva of guarani-antonio-franco-posadas 1965 (ARG67-NAC-DATA, D30): not a real man; an interior club of the Nacional, in the 1965 world. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "hugo-ledesma-1925",
+    "firstName": "Hugo",
+    "lastName": "Ledesma",
+    "born": "1925",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)"
+    ],
+    "notes": "Generated director tecnico of don-orione-barranqueras 1965 (ARG67-NAC-DATA, D30): not a real man; an interior club of the Nacional, in the 1965 world. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "emilio-sotelo-1910",
+    "firstName": "Emilio",
+    "lastName": "Sotelo",
+    "born": "1910",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)"
+    ],
+    "notes": "Generated president of the comision directiva of don-orione-barranqueras 1965 (ARG67-NAC-DATA, D30): not a real man; an interior club of the Nacional, in the 1965 world. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "ruben-gutierrez-1919",
+    "firstName": "Ruben",
+    "lastName": "Gutierrez",
+    "born": "1919",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)"
+    ],
+    "notes": "Generated director tecnico of juventud-antoniana-salta 1965 (ARG67-NAC-DATA, D30): not a real man; an interior club of the Nacional, in the 1965 world. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "armando-colque-1908",
+    "firstName": "Armando",
+    "lastName": "Colque",
+    "born": "1908",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)"
+    ],
+    "notes": "Generated president of the comision directiva of juventud-antoniana-salta 1965 (ARG67-NAC-DATA, D30): not a real man; an interior club of the Nacional, in the 1965 world. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "raul-ibarra-1923",
+    "firstName": "Raul",
+    "lastName": "Ibarra",
+    "born": "1923",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)"
+    ],
+    "notes": "Generated director tecnico of huracan-comodoro-rivadavia 1965 (ARG67-NAC-DATA, D30): not a real man; an interior club of the Nacional, in the 1965 world. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "ismael-oyarzun-1911",
+    "firstName": "Ismael",
+    "lastName": "Oyarzun",
+    "born": "1911",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)"
+    ],
+    "notes": "Generated president of the comision directiva of huracan-comodoro-rivadavia 1965 (ARG67-NAC-DATA, D30): not a real man; an interior club of the Nacional, in the 1965 world. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "celestino-romero-1920",
+    "firstName": "Celestino",
+    "lastName": "Romero",
+    "born": "1920",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1972_(Argentina)"
+    ],
+    "notes": "Generated director tecnico of bartolome-mitre-posadas 1965 (ARG67-NAC-DATA, D30): not a real man; an interior club of the Nacional, in the 1965 world. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "anibal-quiroga-1905",
+    "firstName": "Anibal",
+    "lastName": "Quiroga",
+    "born": "1905",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1972_(Argentina)"
+    ],
+    "notes": "Generated president of the comision directiva of bartolome-mitre-posadas 1965 (ARG67-NAC-DATA, D30): not a real man; an interior club of the Nacional, in the 1965 world. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "jorge-pereyra-1922",
+    "firstName": "Jorge",
+    "lastName": "Pereyra",
+    "born": "1922",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1972_(Argentina)"
+    ],
+    "notes": "Generated director tecnico of independiente-trelew 1965 (ARG67-NAC-DATA, D30): not a real man; an interior club of the Nacional, in the 1965 world. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "walter-jones-1909",
+    "firstName": "Walter",
+    "lastName": "Jones",
+    "born": "1909",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1972_(Argentina)"
+    ],
+    "notes": "Generated president of the comision directiva of independiente-trelew 1965 (ARG67-NAC-DATA, D30): not a real man; an interior club of the Nacional, in the 1965 world. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "mario-cabana-1921",
+    "firstName": "Mario",
+    "lastName": "Cabana",
+    "born": "1921",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)"
+    ],
+    "notes": "Generated director tecnico of gimnasia-y-esgrima-de-jujuy 1965 (ARG67-NAC-DATA, D30): not a real man; an interior club of the Nacional, in the 1965 world. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "pedro-ontiveros-1908",
+    "firstName": "Pedro",
+    "lastName": "Ontiveros",
+    "born": "1908",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)"
+    ],
+    "notes": "Generated president of the comision directiva of gimnasia-y-esgrima-de-jujuy 1965 (ARG67-NAC-DATA, D30): not a real man; an interior club of the Nacional, in the 1965 world. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "luis-ferrero-1924",
+    "firstName": "Luis",
+    "lastName": "Ferrero",
+    "born": "1924",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)"
+    ],
+    "notes": "Generated director tecnico of club-atletico-san-martin-san-juan 1965 (ARG67-NAC-DATA, D30): not a real man; an interior club of the Nacional, in the 1965 world. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "hector-bustos-1910",
+    "firstName": "Hector",
+    "lastName": "Bustos",
+    "born": "1910",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)"
+    ],
+    "notes": "Generated president of the comision directiva of club-atletico-san-martin-san-juan 1965 (ARG67-NAC-DATA, D30): not a real man; an interior club of the Nacional, in the 1965 world. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   }
 ]

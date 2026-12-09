@@ -438,7 +438,7 @@ public class GameData {
                 // ER66-06c (D80): its automatic up/down links move clubs by the final table even with a down link
                 // (no votes; PyramidRollCall), e.g. Argentina's Primera from 1967
                 "movesByTable", "bool",
-                "lapses", "list:division_lapse", "nationalCup", "ref:competition", "sources", "strs!",
+                "lapses", "list:division_lapse", "nationalCup", "ref:competition", "belowLevel", "int", "sources", "strs!",
                 "confidence", "enum:data_confidence!", "notes", "str");
         spec("pyramid_level", "from", "seasonkey!", "until", "seasonkey", "level", "int!",
                 "divisions", "refs:competition!", "formedBy", "obj:division_formation", "notes", "str");
@@ -507,7 +507,13 @@ public class GameData {
                 // CONT-06: a REGIONAL edge's country; an INVITATION edge's city list (the Fairs Cup)
                 "country", "ref:country", "cities", "list:qualification_city",
                 // ER66-03: a CUP_WINNER edge's league: only its clubs may take the place, else it passes down its table
-                "league", "ref:competition");
+                "league", "ref:competition",
+                // ARG67-01b: a LEAGUE_PLACE edge's places taken in each section (zone) of the table
+                "perSection", "bool",
+                // ARG67-03: which season of the league feeds the entry
+                "season", "enum:qualification_season",
+                // ARG67-12: a PLAYOFF edge's tie rule and venue rule
+                "tieRule", "enum:qualification_tie_rule", "venue", "enum:qualification_venue");
         // CONT-06: a city's clubs are soft refs (a club only a later pack holds, as a founder in a core-only tree)
         spec("qualification_city", "id", "str!", "name", "str", "clubs", "refs?:club!", "notes", "str");
         // MC-01 (D58): who runs a country's football: parent = the law body above it; ids stay derived at load
@@ -519,7 +525,9 @@ public class GameData {
                 // ARG-PLAY-3 (D71 Q4): strict amateurism: no wages, fees or retain and transfer before this day
                 "amateurUntil", "datetime",
                 // SCOT-PLAY-1: the amateur rule holds only in a career whose start season plays the body's country
-                "amateurStartOnly", "bool");
+                "amateurStartOnly", "bool",
+                // ARG67-03: the kind of body (regional = a provincial league's) and the names it bore by date
+                "kind", "enum:authority_kind", "nameHistory", "list:country_name");
         // H-05: origin, nicknames, rivals, nameHistory (the prose is in text/<lang>/history.json)
         spec("club", "id", "str!", "name", "str!", "fullName", "str", "founded", "int", "foundedOn", "date",
                 "country", "ref:country!",
@@ -606,7 +614,9 @@ public class GameData {
         // P2-14 (D30 A9): the season calendar (engine/temporal/CalendarRules) and a cup's neutral grounds
         // (engine/cup/NeutralVenues); a date rule needs exactly one anchor (checkRules), as in validate.py
         spec("calendar", "league", "obj:calendar_league", "cups", "list:calendar_cup", "notes", "str",
-                "country", "ref:country", "inverted", "bool", "seasonTurns", "monthday", "rollover", "monthday");
+                "country", "ref:country", "inverted", "bool", "seasonTurns", "monthday", "rollover", "monthday",
+                // ARG67-04: a `countryCalendars` entry of a regional body (an authority id): its divisions' own calendar
+                "body", "str");
         spec("calendar_league", "opens", "obj:day_rule!", "closes", "obj:day_rule!", "midweek", "enum:weekday",
                 "noMatchOn", "monthdays", "extraDays", "monthdays", "breakFrom", "monthday", "breakTo", "monthday", "founding", "monthday", "sources", "strs!", "notes", "str");
         spec("calendar_cup", "competition", "ref:competition!", "opens", "obj:day_rule!", "firstDraw", "obj:day_rule!",
@@ -737,7 +747,7 @@ public class GameData {
                 "delegable", "bool!", "weights", "obj:delegation_weights", "confidence", "enum:data_confidence!",
                 "sources", "strs!", "notes", "str");
         // GP-16: the one-time help line of a letter kind (`letter` = the message type, `text` = a bundle key)
-        spec("letter_help", "id", "str!", "letter", "str!", "text", "str!", "confidence", "enum:data_confidence!",
+        spec("letter_help", "id", "str!", "letter", "str", "kindPrefix", "str", "kindSuffix", "str", "text", "str!", "confidence", "enum:data_confidence!",
                 "sources", "strs!", "notes", "str");
         // DEL-01a: a delegation scorer's placeholder weights (discipline; supporters' petition)
         spec("delegation_weights", "absence", "num", "lateTrain", "num", "drink", "num", "repeat", "num", "faPending",
@@ -1641,6 +1651,15 @@ public class GameData {
      * START-89: the start season the next database build uses ({@link #startSeason()}); null, or a season that is
      * not a declared start season, = the default (the first declared one).
      */
+    private boolean reportLogged;
+
+    /** FIX-NEWCAREER-LOAD: true the first time only (the loader logs the read report once per read) */
+    public synchronized boolean markReportLogged() {
+        boolean first = !reportLogged;
+        reportLogged = true;
+        return first;
+    }
+
     public void useStartSeason(String id) {
         chosenStartSeason = id;
     }
@@ -1919,25 +1938,54 @@ public class GameData {
             return "no ids.json (a mod pack needs its own number range: python tools/data/assign_ids.py --mod <folder>)";
         }
         JsonValue ids = quietParse(source, pack + "/ids.json");
-        JsonValue range = ids.isObject() ? ids.get("range") : null;
-        if (range == null || !range.isArray() || range.size != 2 || !range.child.isLong() || !range.child.next.isLong()
-                || range.child.asLong() < IdAllocator.DATA_START || range.child.asLong() > range.child.next.asLong()
-                || range.child.next.asLong() > IdAllocator.REGISTRY_MAX) {
-            return "ids.json `range` must be [first, last] with 1 <= first <= last <= " + IdAllocator.REGISTRY_MAX;
+        List<long[]> mine = parseRanges(ids.isObject() ? ids.get("range") : null);
+        if (mine == null) {
+            return "ids.json `range` must be [first, last] (or a list of them) with 1 <= first <= last <= "
+                    + IdAllocator.REGISTRY_MAX;
         }
-        long first = range.child.asLong();
-        long last = range.child.next.asLong();
-        String band = IdAllocator.bandProblem(pack, first, last);
-        if (band != null) {
-            return band;
-        }
-        for (Map.Entry<String, Registry> r : registries.entrySet()) {
-            if (first <= r.getValue().last && r.getValue().first <= last) {
-                return "ids.json range [" + first + ", " + last + "] overlaps pack `" + r.getKey() + "` ["
-                        + r.getValue().first + ", " + r.getValue().last + "]";
+        for (long[] r : mine) {
+            String band = IdAllocator.bandProblem(pack, r[0], r[1]);
+            if (band != null) {
+                return band;
+            }
+            for (Map.Entry<String, Registry> o : registries.entrySet()) {
+                for (long[] x : o.getValue().ranges) {
+                    if (r[0] <= x[1] && x[0] <= r[1]) {
+                        return "ids.json range [" + r[0] + ", " + r[1] + "] overlaps pack `" + o.getKey() + "` ["
+                                + x[0] + ", " + x[1] + "]";
+                    }
+                }
             }
         }
         return null;
+    }
+
+    /**
+     * IDS-BLOCK2: the ranges of an {@code ids.json} `range`: one [first, last] (the old form) or a list of such pairs;
+     * null when it is neither or a pair is out of bounds.
+     */
+    static List<long[]> parseRanges(JsonValue range) {
+        if (range == null || !range.isArray() || range.size == 0) {
+            return null;
+        }
+        List<JsonValue> pairs = new ArrayList<>();
+        if (range.child.isLong()) {
+            pairs.add(range);
+        } else {
+            for (JsonValue p = range.child; p != null; p = p.next) {
+                pairs.add(p);
+            }
+        }
+        List<long[]> out = new ArrayList<>();
+        for (JsonValue p : pairs) {
+            if (!p.isArray() || p.size != 2 || !p.child.isLong() || !p.child.next.isLong()
+                    || p.child.asLong() < IdAllocator.DATA_START || p.child.asLong() > p.child.next.asLong()
+                    || p.child.next.asLong() > IdAllocator.REGISTRY_MAX) {
+                return null;
+            }
+            out.add(new long[] { p.child.asLong(), p.child.next.asLong() });
+        }
+        return out;
     }
 
     /** MOD-01b: a file parsed without reporting (null when missing or not JSON) */
@@ -2010,8 +2058,8 @@ public class GameData {
                 continue; // E-19d tick profiles (TickProfiles), B-06H brains (BrainProfiles) and trees (BtLibrary); validate.py
             }
             if (f.equals("tactics/options.json") || f.equals("tactics/presets.json")
-                    || f.equals("tactics/identities.json")) {
-                continue; // TAC-01 catalogue (TacticCatalogue), TAC-09 presets (TacticPresets), TAC-11 identities (ClubIdentities); validate.py
+                    || f.equals("tactics/identities.json") || f.equals("tactics/roles.json")) {
+                continue; // TAC-01 catalogue (TacticCatalogue), TAC-09 presets (TacticPresets), TAC-11 identities (ClubIdentities), TAC66-09 roles (RoleCatalogue); validate.py
             }
             if (f.equals("youth/intake.json")) {
                 continue; // RG-15 intake dates (YouthIntake reads the resource); validate.py checks the file
@@ -2864,6 +2912,9 @@ public class GameData {
         case "club":
             checkClubStates(v, where);
             break;
+        case "authority":
+            checkAuthorityNames(v, where);
+            break;
         case "neutral_venues": {
             countTwice(v.get("rounds"), "round", where + ".rounds", " times");
             JsonValue rounds = v.get("rounds");
@@ -2905,6 +2956,45 @@ public class GameData {
      */
     private static String dated(JsonValue v) {
         return v != null && v.isString() && DATE_RE.matcher(v.asString()).matches() ? v.asString() : null;
+    }
+
+    /**
+     * ARG67-03: a body's {@code nameHistory} runs oldest first, {@code until} not before {@code from}, inside the
+     * body's life (same as validate.py check_authority_names).
+     */
+    private void checkAuthorityNames(JsonValue v, String where) {
+        String start = v.getString("founded", "");
+        start = start.length() > 10 ? start.substring(0, 10) : start;
+        String end = v.getString("dissolved", "");
+        end = end.length() > 10 ? end.substring(0, 10) : end;
+        String last = null;
+        JsonValue names = v.get("nameHistory");
+        int i = 0;
+        for (JsonValue n = names != null && names.isArray() ? names.child : null; n != null; n = n.next, i++) {
+            String f = n.isObject() ? dated(n.get("from")) : null;
+            if (f == null) {
+                continue;
+            }
+            String w = where + ".nameHistory[" + i + "]";
+            if (last != null && f.compareTo(last) <= 0) {
+                report.error(w + ".from", f + " is not after the name before (" + last + "): names run oldest first");
+            }
+            last = f;
+            String u = dated(n.get("until"));
+            if (u != null && f.compareTo(u) > 0) {
+                report.error(w, "`from` " + f + " is after `until` " + u);
+            }
+            if (!start.isEmpty() && f.compareTo(start.substring(0, Math.min(f.length(), start.length()))) < 0) {
+                report.error(w + ".from", f + " is before the body was founded (" + start + ")");
+            }
+            if (!end.isEmpty() && f.compareTo(end.substring(0, Math.min(f.length(), end.length()))) > 0) {
+                report.error(w + ".from", f + " is after the body was dissolved (" + end + ")");
+            }
+            String name = n.getString("name", null);
+            if (name != null && name.trim().isEmpty()) {
+                report.error(w + ".name", "empty");
+            }
+        }
     }
 
     /**
@@ -4154,8 +4244,8 @@ public class GameData {
     /** One pack's {@code ids.json}: its number range, the next free number and kind -> lower data id -> number. */
     static final class Registry {
         final String where;
-        long first = IdAllocator.DATA_START;
-        long last = IdAllocator.REGISTRY_MAX;
+        /** IDS-BLOCK2: the pack's number ranges [first, last], in hand-out order (the last one holds `next`) */
+        final List<long[]> ranges = new ArrayList<>(List.of(new long[] { IdAllocator.DATA_START, IdAllocator.REGISTRY_MAX }));
         long next = Long.MAX_VALUE;
         final Map<String, Map<String, Long>> ids = new LinkedHashMap<>();
         /** PACK-89: kind -> lower data id -> {number, from pack} of the records moved in from a season pack */
@@ -4163,6 +4253,28 @@ public class GameData {
 
         Registry(String where) {
             this.where = where;
+        }
+
+        boolean inRange(long n) {
+            for (long[] r : ranges) {
+                if (r[0] <= n && n <= r[1]) {
+                    return true;
+                }
+            }
+            return false;
+        }
+
+        boolean inLastRange(long n) {
+            long[] r = ranges.get(ranges.size() - 1);
+            return r[0] <= n && n <= r[1];
+        }
+
+        String rangesText() {
+            StringBuilder sb = new StringBuilder();
+            for (long[] r : ranges) {
+                sb.append(sb.length() == 0 ? "" : ", ").append('[').append(r[0]).append(", ").append(r[1]).append(']');
+            }
+            return sb.toString();
         }
     }
 
@@ -4205,18 +4317,19 @@ public class GameData {
             report.error(where, "expected an object with range, next, ids, retired");
             return;
         }
-        JsonValue range = data.get("range");
-        if (range != null && range.isArray() && range.size == 2 && range.child.isLong() && range.child.next.isLong()
-                && range.child.asLong() >= IdAllocator.DATA_START && range.child.asLong() <= range.child.next.asLong()
-                && range.child.next.asLong() <= IdAllocator.REGISTRY_MAX) {
-            reg.first = range.child.asLong();
-            reg.last = range.child.next.asLong();
-            String band = IdAllocator.bandProblem(pack, reg.first, reg.last);
-            if (band != null) {
-                report.error(where, band);
+        List<long[]> parsed = parseRanges(data.get("range"));
+        if (parsed != null) {
+            reg.ranges.clear();
+            reg.ranges.addAll(parsed);
+            for (long[] r : parsed) {
+                String band = IdAllocator.bandProblem(pack, r[0], r[1]);
+                if (band != null) {
+                    report.error(where, band);
+                }
             }
         } else {
-            report.error(where, "`range` must be [first, last] with 1 <= first <= last <= " + IdAllocator.REGISTRY_MAX);
+            report.error(where, "`range` must be [first, last] (or a list of them) with 1 <= first <= last <= "
+                    + IdAllocator.REGISTRY_MAX);
         }
         JsonValue next = data.get("next");
         if (next != null && next.isLong()) {
@@ -4243,9 +4356,9 @@ public class GameData {
                     continue;
                 }
                 long n = e.asLong();
-                if (n < reg.first || n > reg.last || n >= reg.next) {
-                    report.error(at, "number " + n + " is outside the pack's range [" + reg.first + ", " + reg.last
-                            + "] or not below `next` (" + reg.next + ")");
+                if (!reg.inRange(n) || (reg.inLastRange(n) && n >= reg.next)) {
+                    report.error(at, "number " + n + " is outside the pack's ranges " + reg.rangesText()
+                            + " or not below `next` (" + reg.next + ")");
                     continue;
                 }
                 table.put(e.name.toLowerCase(), n);

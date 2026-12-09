@@ -1,0 +1,15 @@
+[
+ {
+  "id": "tld",
+  "name": "Testland dollar",
+  "symbol": "T$",
+  "code": "TLD",
+  "minorUnits": 100,
+  "display": "decimal",
+  "confidence": "placeholder",
+  "sources": [
+   "fictional: DC-01 test data"
+  ],
+  "notes": "DC-01 fictional"
+ }
+]

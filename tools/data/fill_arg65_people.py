@@ -1062,6 +1062,117 @@ def apply_ground_names(staging: Path = STAGING, write: bool = True) -> dict:
     return changed
 
 
+GROUNDS_H03ARG = "grounds_1965_RP-H03ARG.json"
+GROUND_HISTORY_H03ARG = "ground_history_RP-H03ARG.json"
+H03ARG_TAG = "H03ARG-DATA:"
+# H03ARG-DATA (RP-H03ARG, verified rows only): the 1965 name where the pack's name is generated (a name printed with both
+# reads; Boca, River and Independiente keep theirs, Racing/Vélez/Platense/San Lorenzo/Chacarita/Rosario Central print none).
+H03ARG_NAMES = {
+    "club-atletico-huracan-ground": "Estadio Jorge Newbery",
+    "estudiantes-la-plata-ground": "Estadio del Club Estudiantes de La Plata",
+    "gimnasia-y-esgrima-la-plata-ground": "Estadio del Club de Gimnasia y Esgrima La Plata",
+    "newells-old-boys-ground": "Estadio Newell's Old Boys",
+    "argentinos-juniors-ground": "Estadio Argentinos Juniors",
+    "club-atletico-atlanta-ground": "Estadio del Club Atlético Atlanta",
+    "banfield-athletic-club-ground": "Estadio del Club Atlético Banfield",
+    "ferro-carril-oeste-ground": "Estadio del Club Ferro Carril Oeste",
+    "club-atletico-lanus-ground": "Estadio Ciudad de Lanús",
+}
+# the opening year of every ground whose opening the page prints (Platense: 1917 is a rental start: none)
+H03ARG_OPENED = {
+    "boca-juniors-ground": 1940, "river-plate-buenos-aires-ground": 1938, "racing-club-avellaneda-ground": 1950,
+    "club-atletico-independiente-ground": 1928, "san-lorenzo-de-almagro-ground": 1916, "velez-sarsfield-ground": 1943,
+    "club-atletico-huracan-ground": 1947, "estudiantes-la-plata-ground": 1907, "gimnasia-y-esgrima-la-plata-ground": 1924,
+    "newells-old-boys-ground": 1911, "rosario-central-ground": 1926, "argentinos-juniors-ground": 1940,
+    "club-atletico-atlanta-ground": 1960, "banfield-athletic-club-ground": 1940, "chacarita-juniors-ground": 1945,
+    "ferro-carril-oeste-ground": 1904, "club-atletico-lanus-ground": 1929,
+}
+# works before 1966 the pages print: (date, kind, name, places or None)
+H03ARG_WORKS = {
+    "boca-juniors-ground": [("1941-11-16", "stand", "second tier, north side (first modification)", None),
+                            ("1953", "stand", "third tier (tercera bandeja), begun 1951, artificial lighting installed in the same works", None)],
+    "river-plate-buenos-aires-ground": [("1958", "stand", "horseshoe closed in part (Sívori stand)", None)],
+    "velez-sarsfield-ground": [("1944", "stand", "60 m stand", 10000),
+                               ("1951-04-22", "stadium", "new, almost entirely concrete stadium", None)],
+    "estudiantes-la-plata-ground": [("1962", "stand", "concrete covered platea (the wooden official stand burnt in 1960)", None)],
+    "gimnasia-y-esgrima-la-plata-ground": [("1931", "stand", "covered official stand", None)],
+    "newells-old-boys-ground": [("1918-07-09", "enlargement", "first enlargement", 10000), ("1919", "stand", "popular stand", None),
+                                ("1925", "stand", "north end", None), ("1929", "stand", "visera stand", None),
+                                ("1929-05-26", "stand", "west stand", None), ("1930", "stand", "north end in concrete", 30000)],
+    "rosario-central-ground": [("1957", "stand", "first codo (north)", None), ("1963", "stand", "second codo", None)],
+    "ferro-carril-oeste-ground": [("1931", "stand", "stand rebuilt after the fire", None)],
+}
+H03ARG_LIGHTS = {"club-atletico-atlanta-ground": ("1963-01", "floodlights inaugurated January 1963 (night pentagonal tournament); the board decided them in 1962")}
+H03ARG_NOTES = {
+    "boca-juniors-ground": "es long form of the name: 'Estadio del Club Atlético Boca Juniors' (es infobox 1940-1986, one read); the pack keeps 'Estadio de Boca Juniors' (en infobox). Opened 25 May 1940. Artificial lighting went in with the 1951-53 third tier (no switch-on date printed: the floodlight date stays the placeholder).",
+    "river-plate-buenos-aires-ground": "Name 'Estadio Monumental' (es infobox 1938-1986, both reads); opened 25 May 1938 (the infobox also prints 26 May), built as a horseshoe, closed in part 1958. No 1965 record or capacity printed; the 99,739 of 18 May 1966 (Libertadores final) is a match attendance, note only.",
+    "racing-club-avellaneda-ground": "Presidente Perón (from 1950); no 1965 name found, the pack name stays. Opened 3 Sep 1950. New light towers inaugurated 19 Dec 1966 (after the start: the floodlight date stays the placeholder).",
+    "velez-sarsfield-ground": "No formal name printed before José Amalfitani (imposed 7 Dec 1968); 'Estadio de Liniers' is a 1943 caption only (one read). Opened 22 Apr 1943 (the page also prints 11 Apr).",
+    "platense-ground": "The ground is the street ground of Manuela Pedraza y Crámer (tenure 1917-71, both reads); the page prints no formal name or opening date (1917 is the rental start), so the generated name and no opened year stay.",
+    "san-lorenzo-de-almagro-ground": "Estadio del Club Atlético San Lorenzo de Almagro (el Gasómetro) as the es page prints it, no dated name: the pack name stays. Opened 7 May 1916.",
+    "chacarita-juniors-ground": "Estadio del Club Atlético Chacarita Juniors is the only name printed, no dated name: the pack name stays. Opened 8 Jul 1945.",
+    "rosario-central-ground": "'Originalmente, el estadio nunca tuvo nombre oficial' (es page): the pack name stays. Opened 14 Nov 1926.",
+    "club-atletico-huracan-ground": "Opened by its first match 7 Sep 1947 (officially inaugurated 11 Nov 1949); renamed in 1967.",
+    "club-atletico-independiente-ground": "Doble Visera opened 1928 (year only, inferred by the page). Match crowds 80,000 (12 Aug 1964), 65,000 (9 Sep 1964) and 45,000 (9 Apr 1965) are staged as match attendance, not a stated record.",
+}
+
+
+def apply_ground_data_h03arg(staging: Path = STAGING, write: bool = True) -> dict:
+    """H03ARG-DATA: the verified RP-H03ARG facts on the staged Argentine grounds (1965 name where generated, opened year,
+    works, a sourced floodlight date, notes) and the D67 floor: a ground whose generated capacity is below a staged
+    match-attendance recordGate row (ground_history_RP-H03ARG.json, dated up to the pack's end year) takes
+    gen_fill.capacity_for(record). Idempotent; a second run changes nothing. Returns {names, opened, works, lights, floors}."""
+    import gen_fill  # noqa: E402
+    rows = {r["ground"]: r for r in _read(staging / "proposed" / GROUNDS_H03ARG)["rows"]}
+    hist = [r for r in _read(staging / "proposed" / GROUND_HISTORY_H03ARG)["rows"]]
+    grounds = _read(staging / "grounds.json")
+    setup_path = staging / "proposed" / SETUP
+    setup = _read(setup_path)
+    res = {"names": [], "opened": [], "works": [], "lights": [], "floors": []}
+
+    def srcs(gid):
+        return list(rows[gid]["sources"]) if gid in rows else []
+
+    for g in grounds:
+        gid = g["id"]
+        if gid not in rows:
+            continue
+        if gid in H03ARG_NAMES and g["name"] != H03ARG_NAMES[gid]:
+            g["name"] = H03ARG_NAMES[gid]
+            res["names"].append(gid)
+        if gid in H03ARG_OPENED and g.get("opened") != H03ARG_OPENED[gid]:
+            g["opened"] = H03ARG_OPENED[gid]
+            res["opened"].append(gid)
+        if gid in H03ARG_WORKS and not g.get("works"):
+            g["works"] = [{"date": d, "kind": k, "name": n, **({"places": p} if p else {}), "confidence": "medium", "sources": srcs(gid)}
+                          for d, k, n, p in H03ARG_WORKS[gid]]
+            res["works"].append(gid)
+        if gid in H03ARG_LIGHTS and (g.get("floodlights") or {}).get("confidence") == "placeholder":
+            d, why = H03ARG_LIGHTS[gid]
+            g["floodlights"] = {"date": d, "confidence": "medium", "sources": srcs(gid), "notes": why}
+            res["lights"].append(gid)
+        rec = gen_fill.record_attendance(hist, gid, SEASON)
+        if rec and isinstance(g.get("capacity"), int) and g["capacity"] < rec:
+            cap, _basis = gen_fill.capacity_for(gid, SEASON, rec)
+            old = g["capacity"]
+            g["capacity"] = cap
+            for s in setup:
+                if s.get("ground") == gid:
+                    s["capacity"] = cap
+            g["notes"] = (g.get("notes", "") + f" H03ARG-DATA floor: capacity floored from {old} to {cap} (D67: staged match attendance {rec}, "
+                          f"not a stated record; the capacity is otherwise still the band placeholder).").strip()
+            res["floors"].append((gid, old, cap))
+        if gid in H03ARG_NOTES and H03ARG_TAG not in g.get("notes", ""):
+            g["notes"] = (g.get("notes", "") + f" {H03ARG_TAG} {H03ARG_NOTES[gid]} Source: {GROUNDS_H03ARG} (RP-H03ARG).").strip()
+        elif H03ARG_TAG not in g.get("notes", "") and (gid in H03ARG_OPENED or gid in H03ARG_NAMES):
+            g["notes"] = (g.get("notes", "") + f" {H03ARG_TAG} 1965 name and opening year as RP-H03ARG prints them (es/en Wikipedia ground "
+                          f"article); no 1960-70 capacity printed, so the capacity stays the band placeholder.").strip()
+    if write and any(res.values()):
+        st.write(staging / "grounds.json", grounds)
+        st.write(setup_path, setup)
+    return res
+
+
 ANCHORS_65 = GAME_DATA / "season-1965" / "staff" / "anchors.json"
 ANX = "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atl%C3%A9tico_"
 # MGR65-DATA2: the AFA chronicle is PRIMARY over the es Anexo for Rosario Central and Independiente (RESEARCH_RP_ARG65M2.md,
@@ -1559,6 +1670,7 @@ def main(argv=None) -> int:
     sm = apply_squad_men(write=not a.dry_run)
     print(f"ARG65-SQ-LINK dupes merged: {apply_dupe_links(write=not a.dry_run)}")
     print(f"ground names (RP-ARG65G): {apply_ground_names(write=not a.dry_run)}")
+    print(f"H03ARG-DATA: {apply_ground_data_h03arg(write=not a.dry_run)}")
     lu = apply_lineup_men(write=not a.dry_run)
     print(f"{LU_TAG}: {len(lu['added'])} new line-up men, {len(lu['upgraded'])} squad men given the chronicle, "
           f"{len(lu['held'])} held; goalkeepers (A.S.): {lu['goalkeepers']}")

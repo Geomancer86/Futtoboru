@@ -243,13 +243,13 @@ public class LeagueFixtureGenerator {
         // Schedule matches across season dates (pass actual number of clubs for correct matchday calculation)
         // SCO-1890: on the league's own country calendar (Scotland: August to May); null = England's
         if (sectionDays != null) {
-            scheduleSectionDays(sectionDays, seasonStartDate, league.getCountryDataId());
+            scheduleSectionDays(sectionDays, seasonStartDate, league.calendarKey()); // ARG67-04: a regional body's own
         } else {
-            scheduleMatchesAcrossSeason(allMatches, numClubs, seasonStartDate, seasonEndDate, league.getCountryDataId());
+            scheduleMatchesAcrossSeason(allMatches, numClubs, seasonStartDate, seasonEndDate, league.calendarKey());
         }
         // E-06: a club's first home match in the season its ground opened is an occasion (fireworks after play)
         Occasions.stampGroundOpenings(allMatches, id -> game().getClubById(id),
-                SeasonCalendar.forDate(seasonStartDate.toLocalDate(), league.getCountryDataId()).getStartYear());
+                SeasonCalendar.forDate(seasonStartDate.toLocalDate(), league.calendarKey()).getStartYear());
         
         // Add matches to clubs' scheduledMatches lists
         Log.info(Log.ENGINE_SCHEDULING, "Adding " + allMatches.size() + " matches to clubs' scheduledMatches lists...");

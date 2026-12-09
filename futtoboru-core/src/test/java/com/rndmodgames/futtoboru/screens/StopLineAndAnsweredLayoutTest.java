@@ -78,6 +78,15 @@ class StopLineAndAnsweredLayoutTest extends SaveScreenHarness {
             assertEquals("Stopped: Saturday's match, your side plays today", bar.stopLineText(), where);
             assertFits(where);
 
+            // POL-26b: the unpicked team sheet says so and a click opens the team sheet
+            bar.setStopLine(AutoAdvanceStop.sheetUnpicked(LocalDate.of(1888, 10, 20)));
+            frame();
+            assertEquals("Stopped: Saturday's team sheet is not picked", bar.stopLineText(), where);
+            assertFits(where);
+            click(bar.stopLineActor());
+            frame();
+            assertEquals(GameScreenId.MAIN_SQUAD, current(), where + ": a click opens the team sheet");
+
             bar.clearStopLine();
             frame();
             assertNull(bar.stopLineText(), where + ": cleared");

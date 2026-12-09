@@ -272,6 +272,8 @@ public final class InstantMatchEngine implements MatchEngine {
         Side away2 = away.afterInterval(awayAfter, awaySettled.calls(), awaySubs);
         // TAC-05: a captain's book that put another tactic in force plays the second half by it (no new draw; with no
         // tactic changed the factors are the ones worked out at kick-off, bit for bit)
+        TacticEffect homeLead = home.tactic;
+        TacticEffect awayLead = away.tactic;
         if (decisions.homeTactic() != null || decisions.awayTactic() != null) {
             TacticContext ctx = TacticContext.of(fixture.kickOff()).withAnachronism(fixture.anachronism());
             // TAC65-04: each side's tactic under its own country's gates
@@ -283,7 +285,12 @@ public final class InstantMatchEngine implements MatchEngine {
                     : away.tactic;
             homeTactic[2] = tactic(h2, 2, mud, frost, windy, h2.against(a2));
             awayTactic[2] = tactic(a2, 2, mud, frost, windy, a2.against(h2));
+            homeLead = h2;
+            awayLead = a2;
         }
+        // TAC66-04: the side that led at the interval plays its "when ahead" step (neutral without one: bit for bit)
+        homeTactic[2] = ahead(homeTactic[2], homeLead, first.homeGoals > first.awayGoals);
+        awayTactic[2] = ahead(awayTactic[2], awayLead, first.awayGoals > first.homeGoals);
         // MATCH-02: each side's word at the interval moves the second half's goal expectations (no new draw; with
         // nothing said both factors are exactly 1 and the half is MATCH-01's bit for bit)
         Half second;
@@ -404,6 +411,11 @@ public final class InstantMatchEngine implements MatchEngine {
         return (with > 0) == home ? 1.0 + toss.edge() : 1.0 - toss.edge();
     }
 
+    /** TAC66-04: {@code f} times the "ahead" factors of {@code effect} when its side led at the interval. */
+    static TacticCatalogue.Factors ahead(TacticCatalogue.Factors f, TacticEffect effect, boolean led) {
+        return effect.withAhead(f, led);
+    }
+
     /** TAC-02: a side's tactic multipliers in a half, the counters included (exactly 1 for the default tactic). */
     static TacticCatalogue.Factors tactic(TacticEffect effect, int half, boolean mud, boolean frost, boolean wind,
             TacticCatalogue.Factors counter) {
@@ -424,6 +436,8 @@ public final class InstantMatchEngine implements MatchEngine {
         final int men;
         final double condition;
         final double spirits;
+        /** TAC66-12 (INST-PAR): the named dead-ball men's attack factor (exactly 1 with none named). */
+        final double setPieces;
         /** TAC-02: the side's compiled tactic (TAC-08: with its familiarity and cohesion readings). */
         final TacticEffect tactic;
         /** SUB-03: the side's substitutions in minute order (empty: none), and the sheet and strength after each. */
@@ -450,6 +464,7 @@ public final class InstantMatchEngine implements MatchEngine {
                             kickOff != null ? kickOff.toLocalDate() : null);
             // MOR-03: the eleven's mean spirits move it a little too (exactly 1 at level); no draw
             this.spirits = Spirits.sideFactor(onField);
+            this.setPieces = SetPieceSkill.factor(sheet, TeamSheets.squadById(club));
             TacticContext context = TacticContext.of(kickOff).withAnachronism(anachronism).withCountryOf(club); // TAC65-04
             // TAC-08: the side's familiarity and cohesion move its multipliers and form range (none: as before)
             this.tactic = TacticCompiler.compile(sheet.getTactic(),
@@ -467,6 +482,7 @@ public final class InstantMatchEngine implements MatchEngine {
             this.men = first.men;
             this.condition = first.condition;
             this.spirits = first.spirits;
+            this.setPieces = first.setPieces;
             this.tactic = first.tactic;
             this.form = first.form;
             this.subs = subs;
@@ -669,9 +685,10 @@ public final class InstantMatchEngine implements MatchEngine {
                 * home.condition * home.spirits;
         double awayFactor = away.form * away.hurtFactor(fixture.injuryRules(), from, to)
                 * away.condition * away.spirits;
-        double homeAttack = home.attack(from, to) * homeFactor * homeTactic.attack();
+        // TAC66-12: the named takers' skill (times exactly 1 with none named)
+        double homeAttack = home.attack(from, to) * homeFactor * homeTactic.attack() * home.setPieces;
         double homeDefence = home.defence(from, to) * homeFactor * homeTactic.defence();
-        double awayAttack = away.attack(from, to) * awayFactor * awayTactic.attack();
+        double awayAttack = away.attack(from, to) * awayFactor * awayTactic.attack() * away.setPieces;
         double awayDefence = away.defence(from, to) * awayFactor * awayTactic.defence();
 
         // CAL65-FIX: the post-war strength exponent (CAL-00's before 1946)

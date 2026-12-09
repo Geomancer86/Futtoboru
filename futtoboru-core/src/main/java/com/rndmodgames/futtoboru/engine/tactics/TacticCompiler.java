@@ -9,6 +9,7 @@ import java.util.TreeMap;
 
 import com.rndmodgames.futtoboru.data.Position;
 import com.rndmodgames.futtoboru.data.Tactic;
+import com.rndmodgames.futtoboru.data.TeamShape;
 import com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue.Factors;
 import com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue.PlaceNote;
 import com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue.Setting;
@@ -64,9 +65,13 @@ public final class TacticCompiler {
         Map<String, Double> knobs = new TreeMap<>();
         Set<String> plans = null;
         List<String> anachronisms = new ArrayList<>();
+        List<Setting> withFour = new ArrayList<>();
         for (Setting setting : catalogue.settings()) {
             Step step = chosen(t, setting, catalogue, ctx, fallbacks, anachronisms);
             steps.put(setting.id(), step.id());
+            if (step.backFour() != null) {
+                withFour.add(setting);
+            }
             TacticCatalogue.Instant in = step.instant();
             attack *= scaled(in.attack(), adherence);
             defence *= scaled(in.defence(), adherence);
@@ -86,6 +91,25 @@ public final class TacticCompiler {
                 plans.addAll(step.ecs().plans());
             }
         }
+        // TAC66-07: a step's back-four form plays on top of it when the shape played is a flat back four and the form's
+        // own dated law is in force (the offside trap's step-up: two-opponent offside, D84 Q-4)
+        List<String> backFour = new ArrayList<>();
+        TeamShape played = playedShape(t, steps, catalogue);
+        for (Setting setting : withFour) {
+            Step four = setting.step(steps.get(setting.id())).backFour();
+            if (played == null || !played.backFour() || !TacticEra.checkStep(setting, four.id(), four, ctx.season(),
+                    ctx.country(), ctx.anachronism()).allowed()) {
+                continue;
+            }
+            backFour.add(setting.id());
+            TacticCatalogue.Instant in = four.instant();
+            attack *= scaled(in.attack(), adherence);
+            defence *= scaled(in.defence(), adherence);
+            variance += adherence == 1.0 ? in.variance() : in.variance() * adherence;
+            for (Map.Entry<String, Double> k : four.ecs().knobs().entrySet()) {
+                knobs.merge(k.getKey(), k.getValue(), Double::sum);
+            }
+        }
         for (Map.Entry<String, String> n : t.getNotes().entrySet()) {
             PlaceNote note = catalogue.placeNote(n.getValue());
             Position at = position(n.getKey());
@@ -97,6 +121,13 @@ public final class TacticCompiler {
             for (Map.Entry<String, Double> k : note.knobs().entrySet()) {
                 knobs.merge(k.getKey(), k.getValue(), Double::sum);
             }
+        }
+        double[] roleFactors = {1.0, 1.0};
+        List<TacticEffect.SlotRole> roles = compileRoles(t, ctx, fallbacks, roleFactors);
+        if (!roles.isEmpty()) {
+            // TAC66-10 (INST-PAR): the same compiled roles the ECS side plays, as the instant multipliers of each role
+            attack *= scaled(roleFactors[0], adherence);
+            defence *= scaled(roleFactors[1], adherence);
         }
         double cap = catalogue.instantCap();
         Map<String, Factors> conds = new TreeMap<>();
@@ -113,7 +144,48 @@ public final class TacticCompiler {
         }
         return new TacticEffect(t.getId(), steps, fallbacks, a, d, variance, conds, knobs,
                 plans == null ? null : new ArrayList<>(plans), catalogue.counters(), familiarity, cohesion, adherence,
-                anachronisms, u);
+                anachronisms, u, roles, backFour);
+    }
+
+    /**
+     * TAC66-09: the role of each slot of the shape, in slot order. A role the catalogue does not know, that the slot
+     * does not fit, or that the season's laws do not allow (the anachronism option lifts the dates) is dropped: the slot
+     * plays its shape's own duty, and the fallback says why ({@code setting} "role:slot"). TAC66-10: the ECS adapter
+     * reads the list per slot; {@code factors} (attack, defence) take the product of the kept roles' instant multipliers.
+     */
+    private static List<TacticEffect.SlotRole> compileRoles(Tactic t, TacticContext ctx,
+            List<TacticEffect.Fallback> fallbacks, double[] factors) {
+        List<TacticEffect.SlotRole> out = new ArrayList<>();
+        if (t.getRoles().isEmpty()) {
+            return out;
+        }
+        RoleCatalogue roles = RoleCatalogue.loadDefault();
+        for (int slot = 0; slot < t.getShape().slots().size(); slot++) {
+            String id = t.getRole(slot);
+            if (id == null) {
+                continue;
+            }
+            RoleCatalogue.Role role = roles.role(id);
+            String ref = "role:" + slot;
+            if (role == null || !role.fits(t.getShape().slot(slot))) {
+                fallbacks.add(new TacticEffect.Fallback(ref, id, null, REASON_UNKNOWN, ctx.season()));
+            } else if (!ctx.anachronism() && !role.allowedIn(ctx.season(), ctx.country())) {
+                fallbacks.add(new TacticEffect.Fallback(ref, id, null, REASON_FROM, ctx.season(), role.fromSeason(),
+                        role.whyKey()));
+            } else {
+                out.add(new TacticEffect.SlotRole(slot, role.id(), role.duty(), role.knobs()));
+                factors[0] *= role.instantAttack();
+                factors[1] *= role.instantDefence();
+            }
+        }
+        return out;
+
+    }
+    /** TAC66-07: the shape the compiled tactic plays (its shape step's, the era fallback included). */
+    private static TeamShape playedShape(Tactic t, Map<String, String> steps, TacticCatalogue catalogue) {
+        String id = steps.get(TacticCatalogue.SHAPE);
+        Step step = id == null ? null : catalogue.step(TacticCatalogue.SHAPE, id);
+        return step != null && step.shape() != null ? step.shape() : t.getShape();
     }
 
     /**

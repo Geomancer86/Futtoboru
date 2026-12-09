@@ -54,6 +54,12 @@ public final class TeamPhaseComponent implements Component, HashedComponent {
     /** B-10: the forward sent to rush the opposing keeper (AI player order, -1 none) and until when. */
     public int rusher = -1;
     public long rushUntil;
+    /**
+     * TAC66-05: the tick this side last won the ball in open play (a defending phase into an attacking one), -1 never.
+     * Kept only for a side whose tactic orders the counter-attack ({@code counterS}); hashed only once set, so a side
+     * without the order hashes as before.
+     */
+    public long wonSince = -1;
 
     public TeamPhaseComponent(int team) {
         this.team = team;
@@ -135,5 +141,8 @@ public final class TeamPhaseComponent implements Component, HashedComponent {
         h.mix("phase.carrierSince", carrierSince);
         h.mix("phase.rusher", rusher);
         h.mix("phase.rushUntil", rushUntil);
+        if (wonSince >= 0) {
+            h.mix("phase.wonSince", wonSince); // TAC66-05: only a counter-attacking side sets it
+        }
     }
 }

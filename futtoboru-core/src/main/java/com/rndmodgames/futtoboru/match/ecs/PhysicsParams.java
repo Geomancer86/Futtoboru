@@ -235,6 +235,8 @@ public final class PhysicsParams {
         p.voice.benchOrders = era.getInt("rules.benchOrders"); // B-19 V9: what the bench may order in play
         p.laws = laws.copy();
         p.laws.penaltyAwardShare = era.getDouble("rules.penaltyAwardShare"); // CAL-E: intentional fouls only (1891)
+        // TAC66-08: the referee takes a time-waster's name where the era does (dated data; a pack without it: never)
+        p.laws.timeWastingCaution = era.has("rules.timeWastingCaution") && era.getBoolean("rules.timeWastingCaution");
         return p.validate();
     }
 

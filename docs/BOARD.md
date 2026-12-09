@@ -13,8 +13,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | TS-02a/b (B3 next v2; 5.4b): a - August First XI v Reserves trial match, up to 4 trialists, AI too (Opus); b - 1889+ gate (~£19, placeholder) + paper line per trialist | BOOK3PRO | `b3/TS-02a` | 2026-12-07 |
 | FIX-ALLIANCE-AM (D31: amateur old-boys/university/gentlemen clubs - Old Brightonians, Oxford University, Corinthians - elected into the 1889 Football Alliance in the parity career) | BOOK3PRO | `b3/FIX-ALLIANCE-AM` | 2026-12-08 |
-| FIX-CAL-SIGHT (D31: MatchEngineCalibrationContractTest.ecsAdapterWithFamiliarityAndCohesionLandsInsideTheBands home wins 64.6% > band 59, after ENG-SIGHT-c/ORD-FOG) | BOOK3PRO | `b3/FIX-CAL-SIGHT` | 2026-12-08 |
-| FIX-POLREDS (D31: TieLinesLayoutTest expects the pre-POL-27 aggregate words; UxWalkerTest new-career step 0 season buttons 394 px > 328, likely HON-c) | BOOK3PRO | `b3/FIX-POLREDS` | 2026-12-08 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
 **Producer 6 Dec: B3 runs a polish round like the Season 2.5 patch (fixes, QoL, features, UI/UX) and fleshes out the ECS
@@ -25,6 +23,29 @@ MGR-12, C2-15 were already merged by WS (`b3/ECO-16` duplicates `ws/ECO-16`: dro
 screen card adds a headless layout test (D46). B3 cuts more POL/VIEW/ENG cards from what it finds and adds them here.
 | # | Card | Goal | Model | Needs / source |
 |---|---|---|---|---|
+
+## B3 research: Argentina 1965 and after (producer 2026-12-09)
+Producer: BOOK3PRO helps the research track as much as it can, on **Argentina 1965-66 and the seasons after**, beside its 3 code lanes.
+How: each batch runs the lane brief of `docs/data/staging/PLAN.md` unchanged, on branch `b3/R-<id>`, writing ONLY in `docs/data/staging/incoming/<id>/`.
+The B3 PM copies the finished branch's `incoming/<id>/` folder onto `research` as one commit (`git checkout origin/b3/R-<id> -- docs/data/staging/incoming/<id>`; never a branch merge: lanes branch from develop), no fold; the WS research PM folds it and records it in PLAN.md, which stays WS's file.
+WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B3 any Argentina batch you would rather it took (log line).
+
+| Id | Batch | Status | Branch |
+|---|---|---|---|
+| RB3-ARG66SQ | Primera 1966 (20 clubs) squads and men: line-ups and squad lists (RSSSF, es Wikipedia season and club pages, national-football-teams club pages), ids reused, births via Wikidata | merged (research 39f3ce865) | AFA 1966 chronicle PDF: 20 clubs, 536 line-up entries, 237 new men (217 on 1865), 299 reused; needs develop's ARG65-LINEUP-DATA men on research before the fold; 68 unsure pairs in RESEARCH.md |
+| RB3-ARG67R | Metropolitano 1967 and 1968: tables and results (RSSSF), Nacional 1968 results, champions, relegation by promedios | merged (research 531f4d805) | 22+22 Metro tables, 484 Metro results + 6 finals, Nacional 1968 (16, 120 + 3-way decider), Promocional 1967-68, Reclasificatorio 1967-68; all tables re-sum; single source RSSSF; provisional ids huracan-cnq / atletico-de-la-juventud |
+| RB3-ARG69R | Metropolitano and Nacional 1969-72: tables and results, Regional qualifiers' results | merged (research 9dd7d74a5) | 9fdcf18a9: Metro/Nacional/Petit/Reclasificatorio/Regional 1969-72, 52 files, 19/20 tables re-sum (1969 Nacional Union 10 vs 12 kept as printed), 51 -ar-unresolved Regional clubs |
+| RB3-ARG67SQ | Primera 1967-68 squads and men (the Metropolitano clubs), ids reused | merged (research 65c93b9f2) | AFA 1967 + 1968 chronicle PDFs: 32 clubs a year, 813 + 905 entries, 1226 new men (170 Wikidata births), 84 reused; 130 unsure same-name pairs in RESEARCH.md; San Martin Mendoza 67, Huracan Corrientes 68, Huracan Ing. White 68 not staged |
+| RB3-ARG65CD | Primera C and D 1965-66: results where printed, squads where printed | merged (research 1d2ba798f) | es Wikipedia: C 1965+66 306+306 results, D 1965 228 + playoff 3, D 1966 248; D zone tables; re-sum = develop's C/D tables; 6 GP-PP awards without score; C 1965 Reducido winner not printed |
+| RB3-ARG66B | Primera B 1967-72 (+ check of develop's 1966 B files): club lists, tables, results, promotion (RSSSF second-level sections) | merged (research 85b918764) | RSSSF arg2-66..72: 17 tables, 1,821 results 1967-72 + 1966 dates overlay/promedios/playoff; 13/17 re-sum (4 printed-table faults noted); develop 1966 B Tigre v Central Cordoba 10 Dec: RSSSF 1-1 vs es Wikipedia 3-0 |
+| RB3-ARG67F | finals and deciders 1967-68: scorers, line-ups, referees (RSSSF arg67/arg68); es Wikipedia season pages as second source (attendances, venues); resolve Huracan (CNQ) and Atletico de la Juventud via argint67/68 | merged (research 8e277fc19) | 28 finals/deciders (12 both XIs, 5 verified), 62 men (26 sourced births), 48 new clubs, 53/53 unresolved ids resolved; fold after RB3-ARG66SQ (15 of its men) |
+| RB3-ARG67CD | Primera C and D 1967-72: tables, results, promotion (es Wikipedia season articles, RSSSF arg2/arg3 pages; same shapes as RB3-ARG65CD) | merged (research 77138884d) | es Wikipedia: C 2,070 results + 26 tables, D 16 tables + brackets (no D results printed), movements, participants; printed-table faults noted; 6 -ar-unresolved clubs; Talleres RE id duplicate in staging |
+| RB3-ARG65SC | top scorers and referees 1965-72, all four levels, as printed (RSSSF + es Wikipedia) | merged (research 3dd23c27a) | 943 scorer rows (Primera 787, B 108, C 48), referees for 3,683 Primera matches, 220 men (50 referees); RSSSF B 1967-70 rows came via fetch summary: re-check before promotion; validator re-run pending (B3 PM) |
+| RB3-ARG69SQ | Primera squads and men 1969-70 (Metro + Nacional clubs), ids reused, AFA chronicle PDFs first | merged (research 65a373837) | AFA 1969 + 1970 chronicle PDFs: 27 clubs a year, 711 + 762 entries, 482 new men (no births: es Wikipedia/Wikidata 429), 555 reused; 308 unsure pairs; validator 638 unknown-person = 413 ids from 66SQ/67F/67SQ (fold those first) |
+| RB3-ARG67SQ2 | 1967-68 follow-up: the 3 clubs RB3-ARG67SQ left out (San Martin Mendoza 67, Huracan Corrientes 68, Huracan Ingeniero White 68, using RB3-ARG67F's club ids) + Primera B 1967-68 line-ups from the same AFA chronicle PDFs where printed | merged (research 61a385b67) | 3 clubs, 68 entries, 63 new men (Sa 1945 the only birth); no Primera B chronicles exist on the site; validator 5 errors = refs into 67SQ/67F (fold those first) |
+| RB3-ARG71SQ | Primera squads and men 1971-72 (Metro + Nacional clubs) from the AFA chronicle PDFs, same method as RB3-ARG69SQ | running | `b3/R-RB3-ARG71SQ` |
+| RB3-ARGBIRTH | births for the 1865-placeholder men of RB3-ARG66SQ/67SQ/69SQ, most-used first (es Wikipedia -> Wikidata, honouring 429s) | running | `b3/R-RB3-ARGBIRTH` |
+| RB3-ARG73R | Metropolitano and Nacional 1973-76: tables, results, finals, relegation, Regional qualifiers (RSSSF raw HTML, same shapes as RB3-ARG69R) | running | `b3/R-RB3-ARG73R` |
 
 ## Ready to take (2026-12-05 evening, WS PM; either machine, claim above first; D69: no freeze)
 **1965 era (D72/D73), in dependency order; WS pulls 4 at a time, B3 may claim any card whose deps are merged:**

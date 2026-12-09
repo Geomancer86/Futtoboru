@@ -19,6 +19,368 @@
     "pyramid": {
       "id": "argentina-afa",
       "level": 1
+    },
+    "split": {
+      "from": 1967,
+      "first": {
+        "id": "argentine-metropolitano",
+        "finalGroundClub": "san-lorenzo-de-almagro",
+        "formatSources": [
+          "RSSSF arg67 (two zones of 11, interzonal round)",
+          "es.wikipedia.org Campeonato Metropolitano 1967 (Argentina): final 6 August 1967 at El Gasometro (San Lorenzo)"
+        ],
+        "opening": "03-03",
+        "openings": [
+          {
+            "from": "1967",
+            "until": "1967",
+            "opening": "03-03",
+            "sources": [
+              "es.wikipedia.org Campeonato Metropolitano/Nacional 1967 (Argentina), infobox Fecha de inicio"
+            ]
+          },
+          {
+            "from": "1968",
+            "until": "1968",
+            "opening": "03-01",
+            "sources": [
+              "es.wikipedia.org Campeonato Metropolitano/Nacional 1968 (Argentina), infobox Fecha de inicio"
+            ]
+          },
+          {
+            "from": "1969",
+            "until": "1969",
+            "opening": "02-21",
+            "sources": [
+              "es.wikipedia.org Campeonato Metropolitano/Nacional 1969 (Argentina), infobox Fecha de inicio"
+            ]
+          },
+          {
+            "from": "1970",
+            "until": "1970",
+            "opening": "03-20",
+            "sources": [
+              "es.wikipedia.org Campeonato Metropolitano/Nacional 1970 (Argentina), infobox Fecha de inicio"
+            ]
+          },
+          {
+            "from": "1971",
+            "until": "1971",
+            "opening": "03-05",
+            "sources": [
+              "es.wikipedia.org Campeonato Metropolitano/Nacional 1971 (Argentina), infobox Fecha de inicio"
+            ]
+          },
+          {
+            "from": "1972",
+            "until": "1972",
+            "opening": "02-25",
+            "sources": [
+              "es.wikipedia.org Campeonato Metropolitano/Nacional 1972 (Argentina), infobox Fecha de inicio"
+            ]
+          }
+        ],
+        "stages": [
+          {
+            "from": "1967",
+            "until": "1967",
+            "stages": [
+              {
+                "kind": "zones",
+                "zones": 2,
+                "qualify": 2
+              },
+              {
+                "kind": "semi-finals"
+              },
+              {
+                "kind": "final"
+              }
+            ],
+            "sources": [
+              "RSSSF arg67 (two groups of 11, 1-2 semifinal, 3-6 Nacional)",
+              "es.wikipedia.org Campeonato Metropolitano 1967"
+            ]
+          },
+          {
+            "from": "1968",
+            "until": "1968",
+            "stages": [
+              {
+                "kind": "zones",
+                "zones": 2,
+                "qualify": 2
+              },
+              {
+                "kind": "semi-finals"
+              },
+              {
+                "kind": "final"
+              }
+            ],
+            "sources": [
+              "RSSSF arg68 (groups A and B of 11; 1-2 semifinal; semifinals 31 Jul-1 Aug, final 4 Aug)",
+              "en.wikipedia.org 1968 Argentine Primera Division (22 in two groups of 11)"
+            ]
+          },
+          {
+            "from": "1969",
+            "until": "1969",
+            "stages": [
+              {
+                "kind": "zones",
+                "zones": 2,
+                "qualify": 2
+              },
+              {
+                "kind": "semi-finals"
+              },
+              {
+                "kind": "final"
+              }
+            ],
+            "sources": [
+              "RSSSF arg69 (groups A and B of 11; 1-2 semifinal; semifinals 2-3 Jul, final 6 Jul)",
+              "en.wikipedia.org 1969 Argentine Primera Division (22 in two groups of 11)"
+            ]
+          },
+          {
+            "from": "1970",
+            "until": "1970",
+            "stages": [
+              {
+                "kind": "round-robin",
+                "clubs": 21,
+                "legs": 1
+              },
+              {
+                "kind": "mini-league",
+                "clubs": 4,
+                "position": 13,
+                "qualify": 2
+              }
+            ],
+            "sources": [
+              "RSSSF arg70 (21 clubs, one group, 20 matches each, 20 Mar-27 Jul; places 13-16 to the Petit Torneo, 17-21 to the Reclasificatorio)",
+              "en.wikipedia.org 1970 Argentine Primera Division (21 teams, single round-robin; Petit Torneo of four clubs, three matches each, Estudiantes and Chacarita to the Nacional)"
+            ],
+            "notes": "the champion is the table's first (Independiente over River on 27 points each, printed as goals-for 43-42: the table's goal average and goals scored decide here, not forced); the Petit is places 13-16, 2-16 August, the best two go to the Nacional (the Nacional row's PT stage); the Reclasificatorio and the relegations are not played: the pyramid's moves read the table (placeholder, D30)"
+          },
+          {
+            "from": "1971",
+            "until": "1971",
+            "stages": [
+              {
+                "kind": "round-robin",
+                "clubs": 19,
+                "legs": 2
+              }
+            ],
+            "sources": [
+              "RSSSF arg71 (19 clubs, single table, 36 matches each, 5 Mar-early Oct)",
+              "en.wikipedia.org 1971 Argentine Primera Division (double round-robin; two relegated, reduced from four planned)"
+            ],
+            "notes": "the days run on Sundays and Wednesdays to end before the Nacional (placeholder, D30)"
+          },
+          {
+            "from": "1972",
+            "until": "1972",
+            "stages": [
+              {
+                "kind": "round-robin",
+                "clubs": 18,
+                "legs": 2
+              }
+            ],
+            "sources": [
+              "RSSSF arg72 (18 clubs, 34 rounds, 25 Feb-1 Oct; places 13-18 to the Reclasificatorio)",
+              "en.wikipedia.org 1972 Argentine Primera Division (18 teams, 34 matches each)"
+            ],
+            "notes": "the Reclasificatorio of places 13-18 (14-30 December, relegation by the combined points) is not played: the pyramid's moves read the table (placeholder, D30); Banfield's printed points deduction is not modelled"
+          }
+        ]
+      },
+      "second": {
+        "id": "argentine-nacional",
+        "opening": "09-08",
+        "openings": [
+          {
+            "from": "1967",
+            "until": "1967",
+            "opening": "09-08",
+            "sources": [
+              "es.wikipedia.org Campeonato Metropolitano/Nacional 1967 (Argentina), infobox Fecha de inicio"
+            ]
+          },
+          {
+            "from": "1968",
+            "until": "1968",
+            "opening": "09-06",
+            "sources": [
+              "es.wikipedia.org Campeonato Metropolitano/Nacional 1968 (Argentina), infobox Fecha de inicio"
+            ]
+          },
+          {
+            "from": "1969",
+            "until": "1969",
+            "opening": "09-05",
+            "sources": [
+              "es.wikipedia.org Campeonato Metropolitano/Nacional 1969 (Argentina), infobox Fecha de inicio"
+            ]
+          },
+          {
+            "from": "1970",
+            "until": "1970",
+            "opening": "09-04",
+            "sources": [
+              "es.wikipedia.org Campeonato Metropolitano/Nacional 1970 (Argentina), infobox Fecha de inicio"
+            ]
+          },
+          {
+            "from": "1971",
+            "until": "1971",
+            "opening": "10-08",
+            "sources": [
+              "es.wikipedia.org Campeonato Metropolitano/Nacional 1971 (Argentina), infobox Fecha de inicio"
+            ]
+          },
+          {
+            "from": "1972",
+            "until": "1972",
+            "opening": "10-13",
+            "sources": [
+              "es.wikipedia.org Campeonato Metropolitano/Nacional 1972 (Argentina), infobox Fecha de inicio"
+            ]
+          }
+        ],
+        "stages": [
+          {
+            "from": "1967",
+            "until": "1967",
+            "stages": [
+              {
+                "kind": "round-robin",
+                "clubs": 16
+              }
+            ],
+            "sources": [
+              "RSSSF arg67 (16 clubs, single round-robin, 15 matches each, no playoff: Independiente 26, Estudiantes 24)"
+            ]
+          },
+          {
+            "from": "1968",
+            "until": "1968",
+            "stages": [
+              {
+                "kind": "round-robin",
+                "clubs": 16
+              },
+              {
+                "kind": "playoff",
+                "position": 1,
+                "legs": 1
+              }
+            ],
+            "sources": [
+              "RSSSF arg68 (16 clubs, 15 matches each; Velez, River Plate and Racing level on 22 points played a three-team playoff 19-29 Dec, Velez champion)",
+              "en.wikipedia.org 1968 Argentine Primera Division (playoff of the three clubs level on points)"
+            ],
+            "notes": "a playoff is played only when clubs are level on points at the position; each pair meets once (3 matches for three clubs); dates 3 days apart and venues are placeholder (D30), the page prints no tie rule"
+          },
+          {
+            "from": "1969",
+            "until": "1969",
+            "stages": [
+              {
+                "kind": "round-robin",
+                "clubs": 18
+              },
+              {
+                "kind": "playoff",
+                "position": 2,
+                "legs": 2
+              }
+            ],
+            "sources": [
+              "RSSSF arg69 (18 clubs, 17 rounds; second-place playoff River Plate v San Lorenzo, two legs, 17 and 21 Dec)",
+              "en.wikipedia.org 1969 Argentine Primera Division (Nacional 18 teams, 17 matches each)"
+            ],
+            "notes": "18 = 12 Metropolitano + the Petit winner + 5 regional clubs (the Petit and the Regional are not played: the qualification row fills them, placeholder); a playoff is played only when clubs are level on points for second place, two legs home and away; dates are placeholder (D30)"
+          },
+          {
+            "from": "1970",
+            "until": "1970",
+            "stages": [
+              {
+                "kind": "zones",
+                "zones": 2,
+                "qualify": 2,
+                "clubs": 20
+              },
+              {
+                "kind": "semi-finals"
+              },
+              {
+                "kind": "final"
+              }
+            ],
+            "sources": [
+              "RSSSF arg70 (20 clubs, two groups of 10, top two of each group to the semi-finals 19-20 Dec, final 23 Dec: Boca Juniors 2-1 Rosario Central aet)",
+              "en.wikipedia.org 1970 Argentine Primera Division (twenty teams in two groups of 10; single-match semi-finals at neutral venues)"
+            ],
+            "notes": "the groups here are dealt by entry order (the printed groups were drawn by region); the intergroup matches in rounds 4 and 14 are not modelled; the interior 'best team of the interior' playoff (Kimberley v Gimnasia y Esgrima Mendoza) is not played (placeholder, D30)"
+          },
+          {
+            "from": "1971",
+            "until": "1971",
+            "stages": [
+              {
+                "kind": "zones",
+                "zones": 2,
+                "qualify": 2,
+                "clubs": 28
+              },
+              {
+                "kind": "semi-finals"
+              },
+              {
+                "kind": "final"
+              }
+            ],
+            "sources": [
+              "RSSSF arg71 (28 clubs, two groups of 14, top two of each group to the semi-finals, final Rosario Central v San Lorenzo)",
+              "en.wikipedia.org 1971 Argentine Primera Division (28 teams in groups of 14; semi-final Independiente 2-2 San Lorenzo decided on penalties 9-8)"
+            ],
+            "notes": "the groups here are dealt by entry order; the intergroup matches from round 11 are not modelled; a club missing from the world leaves its place to the Metropolitano's next best, so the field can be smaller than 28 (placeholder, D30)"
+          },
+          {
+            "from": "1972",
+            "until": "1972",
+            "stages": [
+              {
+                "kind": "zones",
+                "zones": 2,
+                "qualify": 2,
+                "clubs": 26
+              },
+              {
+                "kind": "semi-final"
+              },
+              {
+                "kind": "final"
+              }
+            ],
+            "sources": [
+              "RSSSF arg72 (26 clubs, two groups of 13; Group A winner straight to the final, Group A runner-up v Group B winner in the semi-final 13 Dec, final 17 Dec: San Lorenzo 1-0 River Plate aet)",
+              "en.wikipedia.org 1972 Argentine Primera Division (26 teams, Group A top club directly to the final)"
+            ],
+            "notes": "the groups here are dealt by entry order; the intergroup matches are not modelled (placeholder, D30)"
+          }
+        ]
+      },
+      "secondClubs": 16,
+      "confidence": "placeholder",
+      "notes": "ARG67-01 (D85, D80): ER66-06 split moved from ForeignLeagues.SPLITS/SPLIT_DATES; a year with no printed opening reuses the 1967 day (placeholder, D30)"
     }
   },
   {

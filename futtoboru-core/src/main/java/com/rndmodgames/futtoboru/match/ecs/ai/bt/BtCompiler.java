@@ -67,6 +67,7 @@ public final class BtCompiler {
         }
         int restart;
         int side;
+        int routine = 0;
         if (when.has("keeper")) {
             if (!"holding".equals(when.getString("keeper"))) {
                 throw err("`when.keeper` must be `holding`");
@@ -88,6 +89,19 @@ public final class BtCompiler {
             side = "for".equals(s) ? BtTree.SIDE_FOR : "against".equals(s) ? BtTree.SIDE_AGAINST : -1;
             if (side < 0) {
                 throw err("`when.side` must be `for` or `against`");
+            }
+            String rt = when.getString("routine", null);
+            if (rt != null) {
+                List<String> allowed = BtLeaves.routines(restart);
+                if (side != BtTree.SIDE_FOR || !allowed.contains(rt)) {
+                    throw err("`when.routine` `" + rt + "` must be one of " + allowed + " on the restart side");
+                }
+                routine = allowed.indexOf(rt) + 1;
+            }
+        }
+        for (JsonValue w = when.child; w != null; w = w.next) {
+            if (!List.of("keeper", "restart", "side", "routine").contains(w.name)) {
+                throw err("unknown field `when." + w.name + "`");
             }
         }
         String takerRating = null;
@@ -160,7 +174,7 @@ public final class BtCompiler {
         }
         return new BtTree(id, restart, side, takerRating, pool, nearM, names, out, across, assign, k, ints(parent),
                 first, count, ints(nth), ints(leaf), ints(arg), doubles(num), doubles(num2), ints(flat), takerRoot,
-                othersRoot);
+                othersRoot, routine);
     }
 
     private int node(JsonValue v, int par, int index) {

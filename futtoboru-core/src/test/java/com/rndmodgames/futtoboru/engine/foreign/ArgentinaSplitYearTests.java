@@ -26,6 +26,25 @@ class ArgentinaSplitYearTests {
     private static final long SEED = 1965L;
     private static final String A = ForeignLeagues.ARGENTINA;
 
+    /** ARG67-01: the split block of the manifest gives the openings the Java tables held (Sundays on or after the day). */
+    @Test
+    void splitOpeningsComeFromTheManifest() {
+        ForeignLeagues.Split s = ForeignLeagues.split(A, 1967);
+        assertEquals(16, s.secondClubs());
+        int[][] metro = { { 1967, 3, 3 }, { 1968, 3, 1 }, { 1969, 2, 21 }, { 1970, 3, 20 }, { 1971, 3, 5 }, { 1972, 2, 25 },
+                { 1973, 3, 3 } };
+        int[][] nac = { { 1967, 9, 8 }, { 1968, 9, 6 }, { 1969, 9, 5 }, { 1970, 9, 4 }, { 1971, 10, 8 }, { 1972, 10, 13 },
+                { 1973, 9, 8 } };
+        for (int[] m : metro) {
+            assertEquals(LocalDate.of(m[0], m[1], m[2]).with(java.time.temporal.TemporalAdjusters.nextOrSame(
+                    java.time.DayOfWeek.SUNDAY)), s.firstOpening(m[0]));
+        }
+        for (int[] m : nac) {
+            assertEquals(LocalDate.of(m[0], m[1], m[2]).with(java.time.temporal.TemporalAdjusters.nextOrSame(
+                    java.time.DayOfWeek.SUNDAY)), s.secondOpening(m[0]));
+        }
+    }
+
     @Test
     void nineteenSixtySixIsOneLeague() {
         assertNull(ForeignLeagues.split(A, 1966));

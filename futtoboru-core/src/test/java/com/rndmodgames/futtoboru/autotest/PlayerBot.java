@@ -358,6 +358,10 @@ public final class PlayerBot {
             // LP-02: what a "Continue to next event" run started now would not run past
             stopBaseline = engine().attentionSnapshot();
             engine().continueGame();
+            // FIX-SAVE-RACE (D31): an autosave started by the day reads the game on the save worker; the player sees
+            // the save overlay (every press taken) until it is written, so the bot does nothing meanwhile either
+            com.rndmodgames.futtoboru.system.save.SaveJob.awaitIdle(
+                    com.rndmodgames.futtoboru.system.save.SaveJob.DAY_WAIT_MILLIS);
             if (!game().getGameDate().equals(before)) {
                 return fitBefore;
             }
@@ -378,7 +382,8 @@ public final class PlayerBot {
         }
         com.rndmodgames.futtoboru.engine.AutoAdvanceStop stop = engine().autoAdvanceStopReason(stopBaseline);
         stopBaseline = null;
-        if (stop != null) {
+        // POL-26b: the bot never picks a sheet by hand: the unpicked-sheet stop is not one of its stops
+        if (stop != null && stop.kind() != com.rndmodgames.futtoboru.engine.AutoAdvanceStop.Kind.SHEET_UNPICKED) {
             loop.add(new LoopProbe.Event(today(), LoopProbe.Kind.STOP,
                     stop.kind().name().toLowerCase(java.util.Locale.ROOT)));
         }

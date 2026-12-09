@@ -578,7 +578,7 @@ on the League divisions; `football-league-second` moved into core (number kept v
 - `pyramid` (`pyramids.json`; kind `pyramid`): `id`, `name`, `body` (an authorities.json id: one pyramid per body,
   D73 Q1), `country`, `levels` (`from`, `until`, `level` 1 = top, `divisions` = competition ids; several = regional
   groups), `links` (`from`, `until`, `upper`, `lower`, `up`/`down`/`exit` = ordered move lists, `eraKey`), `feeders`
-  (names), `sources`, `confidence`. A link's levels must be in `levels`; `up`/`down` need `upper`. A move has `kind`
+  (names), `belowLevel` (optional int: a regional pyramid ranks below this national level, default its country's pyramid depth; ARG67-04b), `sources`, `confidence`. A link's levels must be in `levels`; `up`/`down` need `upper`. A move has `kind`
   (`auto` count|perGroup, `testMatches` pairs, `playoff` places, `promocion` upperPlaces+lowerPlaces, `round`
   groupSize+count, `reElection` count+body, `election` body, `averages` seasons, `assign` by, `closed`, `expand`
   targetSize) plus `pairing`, `legs`, `venue`, `tie`, `format`, `qualify`, `minSeasons`, `chairs`, `fillFrom`, `eraKey`.
@@ -598,6 +598,15 @@ on the League divisions; `football-league-second` moved into core (number kept v
   name; a pack format's exempt count wins) and `closed` (only the named clubs enter: a continental cup); edge `stage`
   `L16`/`QF`/`SF`/`F`, `fill` (a table edge walks down to the cap), `round` (the round its clubs enter), `fallback` and
   `qualificationDay` of its own. Edges in order, one entry per club; a taken club passes its place on by the fallback.
+  ARG67-03 (schema only, ARG67-04 plays it): an `authorities.json` body may carry `kind` (international, national, league,
+  county, regional, federation) and a dated `nameHistory` [{from, until?, name}] (oldest first, inside `founded`..`dissolved`);
+  a `regional` body has its own pyramid (one pyramid per body, the body's country, levels dated inside its life); a
+  `LEAGUE_PLACE` edge may carry `season` (`current` | `previous`: which season of the league feeds the entry).
+  ARG67-04 (`engine/season/RegionalLeagues`): a regional division is **full** in a season when its season-pack
+  edition lists only clubs with squads (a league of the world, AI matches on the instant result unless its `depth`
+  says otherwise), else **names only** (no league, a seeded table of the edition's club names); it runs only where its
+  country has a national league in the career. A `countryCalendars` entry may carry `body` (a regional authority id
+  of that country): the body's divisions play on that calendar. An older save gains the full divisions on load.
 
 - ER66-04: a `continental/<id>.json` competition may carry `names` (`from` season key, `name`, optional `organiser` body,
   `confidence`, `sources`): the same id under a dated name and organiser (`fairs-cup` is the "UEFA Cup" run by `uefa`
@@ -732,6 +741,12 @@ The first time the secretary opens a letter of a kind in a career, the inbox sho
 from the desk: ..."); the kind is then saved as seen (`SaveGame.seenLetterKinds`, optional, no save version bump) and
 shows no help again. A kind with no record shows none. `validate.py` checks the kind is a known message type, the key
 exists, and the line says "If you do nothing:". Engine: `LetterHelp`.
+**Prefix form (QOL-B3a):** a kind whose type is built at runtime (`PRESEASON_` + item id; a seat's `<prefix>_INVITE` /
+`_QUESTION`) has a row with `kindPrefix` (UPPER_CASE, ends in `_`) and optional `kindSuffix` (starts with `_`) in place
+of `letter`; exactly one of the two forms per row. The row covers every type that starts with the prefix and ends with the
+suffix; an exact `letter` row wins over a prefix row. `validate.py` checks the prefix is a literal of the main Java
+(`"PRESEASON_"`, or its lower-case stem `"council"`, the seat's bundle prefix the engine upper-cases) and the suffix is one too.
+Keys for these rows are in `fragments/en_uk/QOL-B3a.properties`.
 
 ## Rename log
 | Date | Kind | Old id | New id | Why | Approved by |

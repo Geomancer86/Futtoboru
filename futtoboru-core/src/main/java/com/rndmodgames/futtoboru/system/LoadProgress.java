@@ -12,7 +12,7 @@ import java.util.function.Consumer;
  *
  * <p>The static {@link #note} hook is set beside each "FINISHED LOADING x" log line of the loader.
  */
-public final class LoadProgress {
+public final class LoadProgress implements ProgressSource {
 
     private static volatile String lastNote = "";
     private static volatile Consumer<String> noteListener;

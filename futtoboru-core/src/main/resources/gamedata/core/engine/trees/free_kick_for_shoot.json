@@ -1,0 +1,29 @@
+{
+  "id": "free_kick_for_shoot",
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "TAC66-12 (TACTICS_MODERN.md 1): the free kicks routine `shoot`: a direct free kick anywhere in the near zone (35 m) is a shot, not only within 25 m; elsewhere as free_kick_for.",
+  "when": {"restart": "FREE_KICK", "side": "for", "routine": "shoot"},
+  "taker": {"rating": "freeKicks", "pool": ["BACK", "HALF", "FORWARD"], "nearM": 25},
+  "positions": {"goalmouth-near": [6.0, 2.0], "goalmouth-far": [7.0, -2.5]},
+  "assign": {"goalmouth-near": "best:heading", "goalmouth-far": "best:jumping"},
+  "taker_tree": {"sel": [
+    {"seq": [{"cond": "goalDirect"}, {"act": "kick:shot"}]},
+    {"seq": [{"cond": "rules.directFreeKick"}, {"cond": "zone:near"}, {"act": "kick:shot"}]},
+    {"seq": [
+      {"cond": "zone:near"},
+      {"act": "goToBall"},
+      {"wait": {"until": "restartReady", "maxS": 6.0}},
+      {"sel": [
+        {"seq": [{"cond": "mateFree:goalmouth-far"}, {"act": "crossTo:goalmouth-far"}]},
+        {"act": "crossTo:goalmouth-near"}
+      ]}
+    ]},
+    {"seq": [{"cond": "zone:own"}, {"act": "kick:clear"}]},
+    {"act": "kick:pass"}
+  ]},
+  "others_tree": {"sel": [
+    {"seq": [{"cond": "zone:near"}, {"act": "holdPosition"}]},
+    {"act": "holdShape"}
+  ]}
+}

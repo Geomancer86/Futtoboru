@@ -247,6 +247,16 @@
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Los_Andes"
       ]
     },
+    "club-atletico-san-martin-san-juan": {
+      "hook": "The green-and-black club of San Juan, founded in a barber's shop in 1907.",
+      "history": [
+        "San Martín of San Juan was founded on 27 September 1907, in the barber shop of Octavio Alcota at the corner of 25 de Mayo and General Acha, by young members of Atlético de la Juventud. Its colours are green and black and it plays at the Estadio Ingeniero Hilario Sánchez (capacity 25,000, inaugurated 9 September 1951).",
+        "It won its first Liga Sanjuanina title in 1910 and its first AFA title, the Torneo del Interior, in 1995. It reached the Primera División in 2007, 2011, 2014 and 2024, and beat Boca Juniors 6-1 in 2013."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Mart%C3%ADn_(San_Juan)"
+      ]
+    },
     "club-atletico-san-martin-tucuman": {
       "hook": "El Santo of Tucumán, founded in 1909 by 14 young men of the south of the city, in red and white.",
       "history": [
@@ -400,6 +410,16 @@
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Ferro_Carril_Oeste",
         "https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_1931_(Argentina)"
+      ]
+    },
+    "gimnasia-y-esgrima-de-jujuy": {
+      "hook": "The Jujuy club of 1931 that reached the Argentine top flight in 1994.",
+      "history": [
+        "Club Atlético Gimnasia y Esgrima de Jujuy was founded in San Salvador de Jujuy on 18 March 1931, with Thomas Yufra, three times president, among its main drivers. It entered a cup for the first time in 1945 and won the Liga Jujeña that year.",
+        "It won the Primera B Nacional in 1993-94, returned to the top flight and stayed until it was relegated in 2008-09. Home is the Estadio 23 de Agosto, La Tacita de Plata (23,000)."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gimnasia_y_Esgrima_de_Jujuy"
       ]
     },
     "gimnasia-y-esgrima-de-mendoza": {

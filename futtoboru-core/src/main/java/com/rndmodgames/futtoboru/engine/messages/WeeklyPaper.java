@@ -1420,6 +1420,9 @@ public final class WeeklyPaper {
                     of = p.getLastname() != null ? p.getLastname() : p.getName();
                 }
             }
+            if (of != null && pick.getHeirOf() != null) { // SUCC-15: "Mr X's son follows him"
+                return t("succession_ai_heir_line", of, t(pick.getHeirOf()), clubName(pick.getToClub()), surname);
+            }
             return of == null ? null : t("succession_ai_line", surname, of, clubName(pick.getToClub()));
         }
         return surname == null ? null

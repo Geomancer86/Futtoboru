@@ -1,0 +1,784 @@
+{
+  "batch": "RP-ARG65REG2",
+  "scope": "second reads of 1965-72 league champions; Torneo Regional entrants 1971-72; Nacional interior entrants cross-checked on RSSSF",
+  "leagues": [
+    {
+      "name": "Liga Cordobesa de Fútbol",
+      "region": "Córdoba",
+      "source": "https://es.wikipedia.org/wiki/Liga_Cordobesa_de_F%C3%BAtbol",
+      "year_of_list": null,
+      "first_division_list": "not printed on any page read (1965-72)",
+      "champions": {
+        "1965": {
+          "club": "Club Atlético Racing",
+          "reads": 3,
+          "verified": true
+        },
+        "1966": {
+          "club": "Instituto Atlético Central Córdoba",
+          "reads": 3,
+          "verified": true
+        },
+        "1967": {
+          "club": "Club Atlético Racing",
+          "reads": 3,
+          "verified": true
+        },
+        "1968": {
+          "club": "Club Sportivo Belgrano",
+          "reads": 2,
+          "verified": true
+        },
+        "1969": {
+          "club": "Club Atlético Talleres",
+          "reads": 2,
+          "verified": true
+        },
+        "1970": {
+          "club": "Club Atlético Belgrano",
+          "reads": 2,
+          "verified": true
+        },
+        "1971": {
+          "club": "Club Atlético Belgrano",
+          "reads": 2,
+          "verified": true
+        },
+        "1972": {
+          "club": "Instituto Atlético Central Córdoba",
+          "reads": 2,
+          "verified": true
+        }
+      },
+      "note": "Read 2 (chars 100000+): table has two club cells per year, header not seen; first cell taken as champion as in read 1. Quote 1971 row: 'Club Atlético Belgrano' | 'Club Atlético Racing'; 1968: 'Club Sportivo Belgrano' | 'Club Atlético Belgrano' (identity of Sportivo Belgrano vs Atlético Belgrano not checked). Nacional 1971/72 plaza fija Belgrano agrees."
+    },
+    {
+      "name": "Federación Tucumana de Fútbol (page Liga Tucumana de Fútbol)",
+      "region": "Tucumán",
+      "source": "https://es.wikipedia.org/wiki/Liga_Tucumana_de_F%C3%BAtbol",
+      "year_of_list": null,
+      "first_division_list": "not printed on any page read (1965-72)",
+      "champions": {
+        "1965": {
+          "club": "Sportivo Guzmán",
+          "reads": 3,
+          "verified": true
+        },
+        "1966": {
+          "club": "San Martín de Tucumán (champions list); palmarés says 'Desierto'",
+          "reads": 3,
+          "verified": true
+        },
+        "1967": {
+          "club": "San Martín de Tucumán",
+          "reads": 2,
+          "verified": true
+        },
+        "1968": {
+          "club": "Sportivo Guzmán",
+          "reads": 3,
+          "verified": true
+        },
+        "1969": {
+          "club": "San Martín de Tucumán",
+          "reads": 2,
+          "verified": true
+        },
+        "1970": {
+          "club": "San Martín de Tucumán",
+          "reads": 2,
+          "verified": true
+        },
+        "1971": {
+          "club": "San Martín de Tucumán",
+          "reads": 2,
+          "verified": true
+        },
+        "1972": {
+          "club": "Atlético Tucumán",
+          "reads": 2,
+          "verified": true
+        }
+      },
+      "note": "DIFFERS kept: 1966 champions list San Martín vs palmarés 'Desierto' (footnote 'No se disputó torneo Clasificación para definir Campeón Anual por falta de fechas', Consejo Directivo vote 7 to 3). Nacional plazas fijas Tucumán 1970-72 = San Martín (3 pages)."
+    },
+    {
+      "name": "Liga Mendocina de Fútbol",
+      "region": "Mendoza",
+      "source": "https://es.wikipedia.org/wiki/Liga_Mendocina_de_F%C3%BAtbol",
+      "year_of_list": null,
+      "first_division_list": "not printed on any page read (1965-72)",
+      "champions": {
+        "1965": {
+          "club": "Independiente Rivadavia",
+          "reads": 3,
+          "verified": true
+        },
+        "1966": {
+          "club": "San Martín",
+          "reads": 3,
+          "verified": true
+        },
+        "1967": {
+          "club": "Independiente Rivadavia",
+          "reads": 2,
+          "verified": true
+        },
+        "1968": {
+          "club": "Godoy Cruz",
+          "reads": 2,
+          "verified": true
+        },
+        "1969": {
+          "club": "Gimnasia y Esgrima",
+          "reads": 2,
+          "verified": true
+        },
+        "1970": {
+          "club": "Independiente Rivadavia",
+          "reads": 2,
+          "verified": true
+        },
+        "1971": {
+          "club": "Andes Talleres",
+          "reads": 2,
+          "verified": true
+        },
+        "1972": {
+          "club": "Independiente Rivadavia",
+          "reads": 2,
+          "verified": true
+        }
+      },
+      "note": "Derived from per-club 'Años' cells (no year table). RSSSF arg-mendoza-nat: 1966 Liga winner AC San Martín (Regional 1967), 1968 Indep. Rivadavia qualified via 'Liga champion 1967 vs winner Torneo de los 4 1968'. Mendoza's Nacional route is a playoff champion vs Torneo de los 4 winner, so the plaza fija club need not be the Liga champion: 1971 plaza Gimnasia M and 1972 plaza San Martín while Liga cells give Andes Talleres 1971 and Independiente Rivadavia 1972 (not reconciled, both kept)."
+    },
+    {
+      "name": "Liga del Sur (Bahía Blanca)",
+      "region": "Bahía Blanca",
+      "source": "https://es.wikipedia.org/wiki/Liga_del_Sur_(Bah%C3%ADa_Blanca)",
+      "year_of_list": null,
+      "first_division_list": "not printed on any page read (1965-72)",
+      "champions": {
+        "1965": {
+          "club": "Olimpo",
+          "reads": 2,
+          "verified": true
+        },
+        "1966": {
+          "club": "Olimpo",
+          "reads": 2,
+          "verified": true
+        },
+        "1967": {
+          "club": "Huracán",
+          "reads": 2,
+          "verified": true
+        },
+        "1968": {
+          "club": "Olimpo",
+          "reads": 1,
+          "verified": false
+        },
+        "1969": {
+          "club": "Rosario Puerto Belgrano",
+          "reads": 1,
+          "verified": false
+        },
+        "1970": {
+          "club": "Huracán",
+          "reads": 1,
+          "verified": false
+        },
+        "1971": {
+          "club": "Rosario Puerto Belgrano",
+          "reads": 1,
+          "verified": false
+        },
+        "1972": {
+          "club": "Rosario Puerto Belgrano",
+          "reads": 1,
+          "verified": false
+        }
+      },
+      "note": "Second read (this batch) printed 1963-72 list; 1965-67 agree with the earlier pass; 1968-72 single read. Text: 1968 Huracán 'dejó en el camino a Comferpet (Chubut) y a San Lorenzo de Mar del Plata en el Torneo Regional'; 1971 Huracán qualified 'dejando en el camino a Estrella de Berisso, Atlético Rivadavia de Necochea y Del Progreso de Mercedes'. Huracán (Ingeniero White) is a Nacional entrant 1968 and 1971 (Regional)."
+    },
+    {
+      "name": "Liga Santafesina de Fútbol",
+      "region": "Santa Fe",
+      "source": "https://es.wikipedia.org/wiki/Liga_Santafesina_de_F%C3%BAtbol",
+      "year_of_list": null,
+      "first_division_list": "not printed on any page read (1965-72)",
+      "champions": {
+        "1965": {
+          "club": "Unión (Reserva) (19)",
+          "reads": 2,
+          "verified": true
+        },
+        "1966": {
+          "club": "Unión (Reserva) (20)",
+          "reads": 2,
+          "verified": true
+        },
+        "1967": {
+          "club": "Unión II (21)",
+          "reads": 2,
+          "verified": true
+        },
+        "1968": {
+          "club": "Colón II (11)",
+          "reads": 1,
+          "verified": false
+        },
+        "1969": {
+          "club": "Colón II (12)",
+          "reads": 1,
+          "verified": false
+        },
+        "1970": {
+          "club": "Colón (San Justo) (1)",
+          "reads": 1,
+          "verified": false
+        },
+        "1971": {
+          "club": "Unión (22)",
+          "reads": 1,
+          "verified": false
+        },
+        "1972": {
+          "club": "Colón (San Justo) (2)",
+          "reads": 1,
+          "verified": false
+        }
+      },
+      "note": "Reserve/second-team case kept: Unión (Reserva) 1963-66, Unión II 1967 (the only reserve case in the earlier pass) and now also Colón II 1968-69 (title counts 11, 12) in the same table; 'Colón' (San Justo) 1970 and 1972 is a different club (title counts 1, 2). Table column 'Torneo' = 'Oficial' every year; read chars 0-100000 of 180567. Torneo Regional 1971 sent Unión (Santa Fe) for this league."
+    },
+    {
+      "name": "Asociación Rosarina de Fútbol",
+      "region": "Rosario",
+      "source": "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_Rosarina_de_F%C3%BAtbol",
+      "year_of_list": null,
+      "first_division_list": "not printed on any page read (1965-72)",
+      "champions": {
+        "1965": {
+          "club": "Newell's Old Boys (10)",
+          "reads": 2,
+          "verified": true
+        },
+        "1966": {
+          "club": "Newell's Old Boys (11)",
+          "reads": 2,
+          "verified": true
+        },
+        "1967": {
+          "club": "Central Córdoba (9)",
+          "reads": 2,
+          "verified": true
+        },
+        "1968": {
+          "club": "Rosario Central (12)",
+          "reads": 1,
+          "verified": false
+        },
+        "1969": {
+          "club": "Rosario Central (13)",
+          "reads": 1,
+          "verified": false
+        },
+        "1970": {
+          "club": "Newell's Old Boys (12)",
+          "reads": 1,
+          "verified": false
+        },
+        "1971": {
+          "club": "Rosario Central (14)",
+          "reads": 1,
+          "verified": false
+        },
+        "1972": {
+          "club": "Newell's Old Boys (13)",
+          "reads": 1,
+          "verified": false
+        }
+      },
+      "note": "1964 Talleres Rosario Puerto Belgrano (1) also printed. Torneo Regional 1971 sent Coronel Aguirre (Villa Gobernador Gálvez) for this league."
+    },
+    {
+      "name": "Liga Marplatense de Fútbol",
+      "region": "Mar del Plata",
+      "source": "https://es.wikipedia.org/wiki/Liga_Marplatense_de_F%C3%BAtbol",
+      "year_of_list": null,
+      "first_division_list": "not printed on any page read (1965-72)",
+      "champions": {
+        "1965": {
+          "club": "San Lorenzo",
+          "reads": 2,
+          "verified": true
+        },
+        "1966": {
+          "club": "San Lorenzo",
+          "reads": 2,
+          "verified": true
+        },
+        "1967": {
+          "club": "San Lorenzo",
+          "reads": 1,
+          "verified": false
+        },
+        "1968": {
+          "club": "San Lorenzo",
+          "reads": 1,
+          "verified": false
+        },
+        "1969": {
+          "club": "Kimberley",
+          "reads": 1,
+          "verified": false
+        },
+        "1970": {
+          "club": "Kimberley",
+          "reads": 1,
+          "verified": false
+        },
+        "1971": {
+          "club": "San Lorenzo",
+          "reads": 1,
+          "verified": false
+        },
+        "1972": {
+          "club": "San Lorenzo",
+          "reads": 1,
+          "verified": false
+        }
+      },
+      "note": "Rows '1963 | San Lorenzo' ... '1969 | Kimberley' '1970 | Kimberley'. Plazas fijas Mar del Plata: Kimberley 1970 and 1971, San Lorenzo 1972 (Anexo). 1971 Liga champion San Lorenzo vs plaza Kimberley differs (qualifier route not printed); both kept."
+    },
+    {
+      "name": "Liga Salteña de Fútbol",
+      "region": "Salta",
+      "source": "https://es.wikipedia.org/wiki/Liga_Salte%C3%B1a_de_F%C3%BAtbol",
+      "year_of_list": null,
+      "first_division_list": "not printed on any page read (1965-72)",
+      "champions": {
+        "1965": {
+          "club": "Central Norte (15)",
+          "reads": 2,
+          "verified": true
+        },
+        "1966": {
+          "club": "Central Norte (16)",
+          "reads": 2,
+          "verified": true
+        },
+        "1967": {
+          "club": "Juventud Antoniana (11)",
+          "reads": 1,
+          "verified": false
+        },
+        "1968": {
+          "club": "Central Norte (17)",
+          "reads": 1,
+          "verified": false
+        },
+        "1969": {
+          "club": "Central Norte (18)",
+          "reads": 1,
+          "verified": false
+        },
+        "1970": {
+          "club": "Juventud Antoniana (12)",
+          "reads": 1,
+          "verified": false
+        },
+        "1971": {
+          "club": "Central Norte (19)",
+          "reads": 1,
+          "verified": false
+        },
+        "1972": {
+          "club": "Juventud Antoniana (13)",
+          "reads": 1,
+          "verified": false
+        }
+      },
+      "note": "Read 2 from chars 100000+ (table Temporada | Campeón). Juventud Antoniana was the Nacional 1971 Regional qualifier (Salta) although Central Norte won the 1971 league: both kept."
+    },
+    {
+      "name": "Liga Sanjuanina de Fútbol",
+      "region": "San Juan",
+      "source": "https://es.wikipedia.org/wiki/Liga_Sanjuanina_de_F%C3%BAtbol",
+      "year_of_list": null,
+      "first_division_list": "not printed on any page read (1965-72)",
+      "champions": {
+        "1965": {
+          "club": "Peñarol",
+          "reads": 2,
+          "verified": true
+        },
+        "1966": {
+          "club": "Desamparados",
+          "reads": 2,
+          "verified": true
+        },
+        "1967": {
+          "club": "San Martín",
+          "reads": 1,
+          "verified": false
+        },
+        "1968": {
+          "club": "Desamparados",
+          "reads": 1,
+          "verified": false
+        },
+        "1969": {
+          "club": "San Martín",
+          "reads": 1,
+          "verified": false
+        },
+        "1970": {
+          "club": "Desamparados",
+          "reads": 1,
+          "verified": false
+        },
+        "1971": {
+          "club": "Desamparados",
+          "reads": 1,
+          "verified": false
+        },
+        "1972": {
+          "club": "Desamparados",
+          "reads": 1,
+          "verified": false
+        }
+      },
+      "note": "Some years print two clubs without saying which title: 1963 Desamparados; Boca de Rawson. 1964 San Martín; Del Bono. 1966 Desamparados; Independiente (also listed). 1971 Desamparados; Atlético de la Juventud. Read from chars 100000+. San Martín (San Juan) = Nacional 1970 Regional qualifier."
+    }
+  ],
+  "torneo_regional_entrants": {
+    "1971": {
+      "source": "https://es.wikipedia.org/wiki/Torneo_Regional_1971",
+      "verified": false,
+      "reads": 2,
+      "note": "first pass in RP-ARG65REG (page Torneo_Regional_1971); same 23 clubs with groups reread this batch",
+      "participants": [
+        [
+          "1",
+          "Atlético Uruguay",
+          "Concepción del Uruguay",
+          "Liga de Fútbol de Concepción del Uruguay"
+        ],
+        [
+          "1",
+          "Coronel Aguirre",
+          "Villa Gobernador Gálvez",
+          "Asociación Rosarina de Fútbol"
+        ],
+        [
+          "1",
+          "Guaraní Antonio Franco",
+          "Posadas",
+          "Liga Posadeña de Fútbol"
+        ],
+        [
+          "2",
+          "1º de Mayo",
+          "Formosa",
+          "Liga Formoseña de Fútbol"
+        ],
+        [
+          "2",
+          "Don Orione",
+          "Barranqueras",
+          "Liga Chaqueña de Fútbol"
+        ],
+        [
+          "2",
+          "Unión",
+          "Santa Fe",
+          "Liga Santafesina de Fútbol"
+        ],
+        [
+          "3",
+          "All Boys",
+          "Santa Rosa",
+          "page prints Liga Chaqueña (as it appears, doubtful for La Pampa)"
+        ],
+        [
+          "3",
+          "Petrolero Argentino",
+          "Plaza Huincul",
+          "Liga de Fútbol de Neuquén"
+        ],
+        [
+          "3",
+          "San Martín",
+          "San Martín (Mendoza)",
+          "Liga Mendocina de Fútbol"
+        ],
+        [
+          "4",
+          "Central Córdoba",
+          "Santiago del Estero",
+          "Liga Santiagueña de Fútbol"
+        ],
+        [
+          "4",
+          "Defensores del Oeste",
+          "San Luis",
+          "Liga Sanluiseña de Fútbol"
+        ],
+        [
+          "4",
+          "Desamparados",
+          "San Juan",
+          "Liga Sanjuanina de Fútbol"
+        ],
+        [
+          "4",
+          "Unión",
+          "La Rioja",
+          "Liga Riojana de Fútbol"
+        ],
+        [
+          "5",
+          "Gimnasia y Esgrima",
+          "San Salvador de Jujuy",
+          "Liga Jujeña de Fútbol"
+        ],
+        [
+          "5",
+          "Juventud Antoniana",
+          "Salta",
+          "Liga Salteña de Fútbol"
+        ],
+        [
+          "5",
+          "Sarmiento",
+          "Catamarca",
+          "Liga Catamarqueña de Fútbol"
+        ],
+        [
+          "6",
+          "Cipolletti",
+          "Cipolletti",
+          "Liga Deportiva Confluencia"
+        ],
+        [
+          "6",
+          "Huracán",
+          "Comodoro Rivadavia",
+          "Liga de Fútbol de Comodoro Rivadavia"
+        ],
+        [
+          "6",
+          "Talleres Cañadón Seco",
+          "Caleta Olivia",
+          "Liga de Fútbol Norte de Santa Cruz"
+        ],
+        [
+          "7",
+          "Del Progreso",
+          "Mercedes",
+          "Liga Mercedina de Fútbol"
+        ],
+        [
+          "7",
+          "Huracán",
+          "Ingeniero White",
+          "Liga del Sur (Bahía Blanca)"
+        ],
+        [
+          "7",
+          "Rivadavia",
+          "América",
+          "Liga de Fútbol del Oeste"
+        ],
+        [
+          "7",
+          "Estrella de Berisso",
+          "Berisso",
+          "Liga Amateur Platense de Fútbol"
+        ]
+      ]
+    },
+    "1972": {
+      "source": "https://es.wikipedia.org/wiki/Torneo_Regional_1972",
+      "verified": false,
+      "reads": 1,
+      "note": "24 league winners in 3 groups + Gimnasia y Esgrima (Mendoza) as 'Repechaje'; page read to char 100000 of 205160",
+      "participants": [
+        [
+          "1",
+          "Central Córdoba",
+          "Santiago del Estero"
+        ],
+        [
+          "1",
+          "Central Norte",
+          "Salta"
+        ],
+        [
+          "1",
+          "Estudiantes",
+          "La Rioja"
+        ],
+        [
+          "1",
+          "Estudiantes",
+          "Río Cuarto (Córdoba)"
+        ],
+        [
+          "1",
+          "Gimnasia y Esgrima",
+          "San Salvador de Jujuy"
+        ],
+        [
+          "1",
+          "Juventud Unida Universitario",
+          "San Luis"
+        ],
+        [
+          "1",
+          "Desamparados",
+          "San Juan"
+        ],
+        [
+          "1",
+          "Vélez Sarsfield",
+          "Catamarca"
+        ],
+        [
+          "2",
+          "José Manuel Estrada",
+          "Formosa"
+        ],
+        [
+          "2",
+          "Atlético Paraná",
+          "Paraná"
+        ],
+        [
+          "2",
+          "Juventud Unida",
+          "Concordia"
+        ],
+        [
+          "2",
+          "Bartolomé Mitre",
+          "Posadas"
+        ],
+        [
+          "2",
+          "Chaco For Ever",
+          "Resistencia"
+        ],
+        [
+          "2",
+          "Comunicaciones",
+          "Paso de los Libres"
+        ],
+        [
+          "2",
+          "Mandiyú",
+          "Corrientes"
+        ],
+        [
+          "2",
+          "Unión",
+          "Santa Fe"
+        ],
+        [
+          "3",
+          "All Boys",
+          "Santa Rosa"
+        ],
+        [
+          "3",
+          "Chocón Lauquén",
+          "Villa El Chocón"
+        ],
+        [
+          "3",
+          "Cipolletti",
+          "Cipolletti"
+        ],
+        [
+          "3",
+          "Villa Congreso",
+          "Viedma"
+        ],
+        [
+          "3",
+          "Ferrocarril YCF",
+          "Río Gallegos"
+        ],
+        [
+          "3",
+          "Huracán",
+          "Comodoro Rivadavia"
+        ],
+        [
+          "3",
+          "Independiente",
+          "Trelew"
+        ],
+        [
+          "3",
+          "Rosario Puerto Belgrano",
+          "Punta Alta"
+        ],
+        [
+          "Repechaje",
+          "Gimnasia y Esgrima",
+          "Mendoza"
+        ]
+      ]
+    }
+  },
+  "rsssf_nacional_participants": {
+    "source1970": "https://www.rsssf.org/tablesa/arg70.html",
+    "clubs1970_interior": [
+      "Gimnasia y Esgrima M",
+      "Talleres (C)",
+      "San Martín (T)",
+      "Kimberley (MdP)",
+      "Gimnasia y Esgrima J",
+      "San Martín (SJ)"
+    ],
+    "source1971": "https://www.rsssf.org/tablesa/arg71.html",
+    "clubs1971_interior": [
+      "Belgrano (Cba.)",
+      "Kimberley (Mar del Plata)",
+      "San Martín (Mendoza)",
+      "Juventud Antoniana (Salta)",
+      "Don Orione (Chaco)",
+      "Huracán (Comodoro Rivadavia)",
+      "Gimnasia y Esgrima (Mendoza)",
+      "San Martín (Tucumán)",
+      "Guaraní A. Franco (Misiones)",
+      "Central Córdoba (Santiago del Estero)",
+      "Huracán (Bahía Blanca)"
+    ],
+    "source1972": "https://www.rsssf.org/tablesa/arg72.html",
+    "clubs1972_interior": [
+      "San Martín (M)",
+      "San Lorenzo (MdP)",
+      "San Martín (T)",
+      "Bartolomé Mitre",
+      "Independiente (T)",
+      "Belgrano (C)",
+      "Sportivo Desamparados",
+      "Gimnasia y Esgrima M"
+    ],
+    "mendoza_route_source": "https://www.rsssf.org/tablesa/arg-mendoza-nat.html",
+    "note": "RSSSF prints participation only (no route labels); 1970-72 sets match the es Wikipedia sets exactly"
+  },
+  "first_division_club_lists_1965_72": "none found: no es Wikipedia league page prints a 1965-72 first-division club list; RSSSF Mendoza page has none; one WebSearch for Liga Cordobesa 1966 found nothing",
+  "reserve_teams_in_interior_leagues": [
+    {
+      "league": "Liga Santafesina",
+      "club": "Unión (Reserva) 1963-66 / Unión II 1967",
+      "source": "https://es.wikipedia.org/wiki/Liga_Santafesina_de_F%C3%BAtbol",
+      "note": "kept as the sourced reserve case; also Colón II 1968-69 printed as champion rows (title counts 11, 12)"
+    }
+  ]
+}
