@@ -51,6 +51,8 @@ TAG = "START65-04"
 SOURCE = "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
 # clubs whose sources say no manager was appointed: the top post is the secretary (staging `managerPost`: "secretary");
 # the pack still holds a generated placeholder man in the post (the model has no manager-less club field)
+# CLUB-NOMGR-b: the day a club's board appoints a manager, where the sources give one (placeholder, D30: only the year is printed)
+NO_MANAGER_UNTIL = {"east-stirlingshire": "1966-01-01"}
 NO_MANAGER = {"east-stirlingshire": "the club had no manager until 1966",
               "queens-park": "the club appointed no head coach until 1975-76"}
 # SCOT65-DATA: two different men printed in post around the start, none decided (MGR-DECIDED): the post stays a generated
@@ -326,6 +328,10 @@ def build(staging: Path = STAGING, write: bool = True) -> dict:
                 if secretary:
                     entry["managerPost"] = "secretary"
                     src["noManager"] = NO_MANAGER[club]
+                    if club in NO_MANAGER_UNTIL:
+                        entry["managerPostUntil"] = NO_MANAGER_UNTIL[club]
+                        src["noManagerUntil"] = (f"placeholder date (D30): the source says only the year ({NO_MANAGER[club]}); "
+                                                 "the board appoints a manager on this day")
                 if post == "manager" and held.get(club):  # SCOT65-DATA: printed, but not covering the whole season
                     rows_held = {(printed(r), r.get("from"), r.get("to")): r for r in held[club]}.values()
                     src["heldBackRows"] = [{"name": printed(r), "from": r.get("from"), "to": r.get("to"), "sources": list(r["source"])}

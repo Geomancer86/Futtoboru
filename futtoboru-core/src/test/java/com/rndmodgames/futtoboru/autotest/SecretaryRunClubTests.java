@@ -59,6 +59,22 @@ class SecretaryRunClubTests {
         assertEquals("secretary", PostAdvert.powers(career.game, qp).rung());
     }
 
+    /** CLUB-NOMGR-b: East Stirlingshire is secretary-run until the pack's day, then its board appoints a manager */
+    @Test
+    void aSecretaryRunEndsOnItsDatedDayAndQueensParkNeverEnds() {
+        DatabaseLoader db = DatabaseLoader.getInstance();
+        Club esfc = db.getClubByDataId("east-stirlingshire");
+        assertNotNull(esfc);
+        java.time.LocalDate before = java.time.LocalDate.of(1965, 8, 21);
+        java.time.LocalDate after = java.time.LocalDate.of(1966, 1, 1);
+        assertTrue(db.isSecretaryRun("east-stirlingshire", before));
+        assertFalse(db.isSecretaryRun("east-stirlingshire", after));
+        com.rndmodgames.futtoboru.engine.club.ClubRoles roles = com.rndmodgames.futtoboru.engine.club.ClubRoles.of(career.game, com.rndmodgames.futtoboru.engine.random.RandomSource.seeded(1965L));
+        assertEquals("secretary", roles.rungOf(esfc, before));
+        assertEquals("manager", roles.rungOf(esfc, after));
+        assertTrue(db.isSecretaryRun("queens-park", java.time.LocalDate.of(1990, 1, 1)), "Queen's Park has no end");
+    }
+
     @Test
     void aNormalClubKeepsItsManager() {
         Club celtic = DatabaseLoader.getInstance().getClubByDataId("celtic");

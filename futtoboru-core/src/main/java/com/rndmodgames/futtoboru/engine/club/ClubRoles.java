@@ -94,7 +94,7 @@ public final class ClubRoles {
                 return set;
             }
         }
-        if (DatabaseLoader.getInstance().isSecretaryRun(club.getDataId())) {
+        if (DatabaseLoader.getInstance().isSecretaryRun(club.getDataId(), date)) {
             return BASE; // CLUB-NOMGR: the pack says this club is run by its secretary and committee
         }
         String best = BASE;

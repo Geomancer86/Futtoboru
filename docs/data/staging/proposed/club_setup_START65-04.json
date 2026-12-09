@@ -3774,6 +3774,7 @@
     "club": "east-stirlingshire",
     "country": "scotland",
     "managerPost": "secretary",
+    "managerPostUntil": "1966-01-01",
     "manager": "andy-combe-1927",
     "managerSource": {
       "kind": "generated",
@@ -3781,7 +3782,8 @@
       "sources": [
         "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
       ],
-      "noManager": "the club had no manager until 1966"
+      "noManager": "the club had no manager until 1966",
+      "noManagerUntil": "placeholder date (D30): the source says only the year (the club had no manager until 1966); the board appoints a manager on this day"
     },
     "chairman": "denis-millar-1895",
     "chairmanSource": {

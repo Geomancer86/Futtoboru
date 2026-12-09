@@ -1418,6 +1418,8 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
             if row.get("managerPost") == "secretary":  # CLUB-NOMGR: run by secretary and committee, no manager man
                 sq.pop("manager", None)
                 sq["managerPost"] = "secretary"
+                if row.get("managerPostUntil"):  # CLUB-NOMGR-b: the day the board appoints a manager
+                    sq["managerPostUntil"] = row["managerPostUntil"]
             if row.get("chairman"):  # START65-07: an English or Scottish chairman is the squad row's `president`
                 sq["president"] = row["chairman"]
             sq["notes"] = (str(sq.get("notes", "")) + " " + setup_money_note(row)).strip()

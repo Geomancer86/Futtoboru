@@ -56,7 +56,7 @@ class SecretaryRunStaffScreenTest extends SaveScreenHarness {
             assertTrue(page.contains("The committee decides") || page.contains("committee"), where + "\n" + page);
             assertFalse(page.contains("Manager"), where + ": no manager post\n" + page);
             assertFalse(page.contains("staff_overview_"), where + ": a raw key\n" + page);
-            assertFits(where);
+            assertSound(where);
         }
         DatabaseLoader.chooseStartSeason(null);
         DatabaseLoader.resetDatabaseLoaderInstance();
