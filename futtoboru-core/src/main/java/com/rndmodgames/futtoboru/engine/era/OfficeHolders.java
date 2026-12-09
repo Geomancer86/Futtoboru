@@ -257,8 +257,13 @@ public final class OfficeHolders {
         }
         RandomSource votes = rng.fork("pol:" + body.id() + ":" + office.id() + ":" + day);
         String country = AuthorityOverview.countryOf(data, body, day, c -> DatabaseLoader.getInstance().getCountryByDataId(c));
+        List<java.util.Map<String, Double>> stances = new ArrayList<>();
+        for (Candidate c : candidates) {
+            stances.add(Needs.stance(rng, c.name(), day));
+        }
         double[] tally = tally(electorate, candidates.size(), votes,
-                v -> "bloc".equals(v.kind()) ? Blocs.members(game, country, v.of(), day).size() : 1);
+                v -> "bloc".equals(v.kind()) ? Blocs.members(game, country, v.of(), day).size() : 1,
+                v -> Needs.ofVoter(game, country, v.kind(), v.of(), day), stances);
         int win = 0;
         for (int i = 1; i < tally.length; i++) {
             if (tally[i] > tally[win]) {
@@ -277,11 +282,38 @@ public final class OfficeHolders {
      */
     static double[] tally(Electorate electorate, int candidates, RandomSource votes,
             java.util.function.ToDoubleFunction<LivingHistoryData.Voter> size) {
+        return tally(electorate, candidates, votes, size, null, null);
+    }
+
+    /**
+     * ASM-04: as {@link #tally(Electorate, int, RandomSource, java.util.function.ToDoubleFunction)}, but a voter group
+     * with known needs ({@code needsOf} gives a non-empty vector) splits its ballots by how well each candidate's
+     * stance answers them ({@link Needs#shares}); a group without needs keeps the placeholder preference.
+     */
+    static double[] tally(Electorate electorate, int candidates, RandomSource votes,
+            java.util.function.ToDoubleFunction<LivingHistoryData.Voter> size,
+            java.util.function.Function<LivingHistoryData.Voter, java.util.Map<String, Double>> needsOf,
+            List<java.util.Map<String, Double>> stances) {
         double[] tally = new double[candidates];
         for (LivingHistoryData.Voter v : electorate.voters()) {
             double scale = size.applyAsDouble(v);
+            java.util.Map<String, Double> needs = needsOf == null ? null : needsOf.apply(v);
+            double[] share = needs == null || needs.isEmpty() ? null : Needs.shares(needs, stances);
             for (int b = 0; b < BALLOTS; b++) {
-                int pick = votes.nextDouble() < 0.5 ? 0 : 1 + votes.nextInt(candidates - 1);
+                int pick;
+                if (share == null) {
+                    pick = votes.nextDouble() < 0.5 ? 0 : 1 + votes.nextInt(candidates - 1);
+                } else {
+                    double r = votes.nextDouble();
+                    pick = candidates - 1;
+                    for (int i = 0; i < candidates; i++) {
+                        r -= share[i];
+                        if (r < 0) {
+                            pick = i;
+                            break;
+                        }
+                    }
+                }
                 tally[pick] += v.weight() * scale;
             }
         }

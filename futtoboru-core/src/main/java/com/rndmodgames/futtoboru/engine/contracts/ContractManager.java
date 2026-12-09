@@ -730,6 +730,7 @@ public class ContractManager {
         }
         // ASM-03 (D89): the clubs fall into their blocs again on the new season's start (the stature just moved)
         com.rndmodgames.futtoboru.engine.era.Blocs.refreshAll(g, day);
+        com.rndmodgames.futtoboru.engine.era.Needs.refreshAll(g, day);
         // clubs without engagements are not run by contracts (hand-built test clubs): left alone
         List<Club> settled = new ArrayList<>();
         // a club does not sign back a man it let go this rollover
