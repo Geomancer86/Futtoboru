@@ -32,6 +32,26 @@ class MenuEntriesTests {
                 screens(MenuEntries.forProfession(true)));
     }
 
+    /** REV65-13: on a role rung above the base one the Transfers hub stands in for Candidates and Registrations */
+    @Test
+    void managerRungMenuGroupsTransfers() {
+        assertEquals(List.of(GameScreenId.HOME, GameScreenId.INBOX, GameScreenId.MAIN_SQUAD, GameScreenId.TACTICS,
+                GameScreenId.SCHEDULE, GameScreenId.MATCH_HISTORY, GameScreenId.COMPETITIONS,
+                GameScreenId.HISTORY, GameScreenId.LAWS, GameScreenId.CLUB_INFO, GameScreenId.FINANCES,
+                GameScreenId.COMMITTEE, GameScreenId.TRAINING, GameScreenId.STAFF, GameScreenId.TRANSFERS,
+                GameScreenId.PERSON_DETAILS, GameScreenId.AUTHORITY),
+                screens(MenuEntries.forPosts(true, false, true)));
+        assertEquals(List.of(GameScreenId.CANDIDATES, GameScreenId.SHORTLIST, GameScreenId.REGISTRATIONS),
+                MenuEntries.TRANSFER_CHILDREN);
+        for (GameScreenId child : MenuEntries.TRANSFER_CHILDREN) {
+            assertEquals(GameScreenId.TRANSFERS, MenuEntries.entryScreenFor(child, true), child.name());
+        }
+        // the secretary's menu is untouched, and a man without a club never sees the hub
+        assertEquals(screens(MenuEntries.forProfession(true)), screens(MenuEntries.forPosts(true, false, false)));
+        assertEquals(GameScreenId.CANDIDATES, MenuEntries.entryScreenFor(GameScreenId.SHORTLIST, false));
+        assertEquals(screens(MenuEntries.forProfession(false)), screens(MenuEntries.forPosts(false, false, true)));
+    }
+
     @Test
     void jobSeekerMenuHasNoClubScreens() {
         assertEquals(List.of(GameScreenId.HOME, GameScreenId.INBOX, GameScreenId.HISTORY, GameScreenId.LAWS,
