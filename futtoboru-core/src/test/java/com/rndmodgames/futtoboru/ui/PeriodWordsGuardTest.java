@@ -127,6 +127,8 @@ public class PeriodWordsGuardTest {
             Map.entry("newcareer_desk_manager", "FIX-DEV7: offered only to a start on the manager rung (DeskPreset.offered)"),
             Map.entry("sp_title_mgr", "REV65-03: the profile card of a club on the manager rung only (SecretaryProfileCard.rungKey)"),
             Map.entry("sp_aud_peers_mgr", "REV65-03: the profile card of a club on the manager rung only (SecretaryProfileCard.rungKey)"),
+            Map.entry("committee_confidence@manager", "REV65-07: the manager rung's words (key@manager, LanguageModLoader.useRungSource)"),
+            Map.entry("committee_secretary@manager", "REV65-07: the manager rung's words (key@manager, LanguageModLoader.useRungSource)"),
             Map.entry("sp_aud_peers_mgr@argentina", "REV65-03: the profile card of a club on the manager rung only (SecretaryProfileCard.rungKey)"));
 
     private static final Pattern ERA_YEAR = Pattern.compile("^era\\.[a-z]+-(\\d{4})-");
