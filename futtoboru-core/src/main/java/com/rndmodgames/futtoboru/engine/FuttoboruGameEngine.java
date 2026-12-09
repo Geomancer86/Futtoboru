@@ -1445,6 +1445,9 @@ public class FuttoboruGameEngine {
         step("board.asks", () -> com.rndmodgames.futtoboru.engine.club.BoardAsks.daily(
                 gameInstance.getCurrentGame(), com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getGameData(),
                 newDate, messageManager));
+        // SUCC-05 (D83): the player's man's family: the year's marriage letter (his choice), a child born on the 1st
+        step("family", () -> com.rndmodgames.futtoboru.engine.career.FamilyLife.daily(
+                gameInstance.getCurrentGame(), newDate, messageManager));
         // GRD-01a: a ground work whose date has come is built; the secretary gets a letter
         step("ground-works", () -> com.rndmodgames.futtoboru.engine.grounds.GroundWorks.daily(
                 gameInstance.getCurrentGame(), newDate, messageManager));

@@ -144,6 +144,29 @@ public class Person implements Serializable {
      */
     private String contractTitle;
 
+    /**
+     * SUCC-05 (D83, SUCCESSION_V2 3.1, 8; save 14): the player's man's wife, children and brothers and sisters and the
+     * marriage letters' state ({@code engine/career/FamilyLife}). Optional: null for every man without one.
+     */
+    private Family family;
+
+    /** @return his family, or null when he has none yet */
+    public Family getFamily() {
+        return family;
+    }
+
+    public void setFamily(Family family) {
+        this.family = family;
+    }
+
+    /** SUCC-05: his family, made now when he had none */
+    public Family family() {
+        if (family == null) {
+            family = new Family();
+        }
+        return family;
+    }
+
     public String getContractTitle() {
         return contractTitle;
     }
