@@ -33,3 +33,11 @@ The conflicts in RESEARCH_RES_NAT_ARG.md (Zubeldia pair vs trio, Lipton/Newton 1
 
 ## Not reached
 Other sources for the national side (AFA memorias, press, RSSSF, the es-wiki Selección pages) were out of scope. Squad size and substitutes per international competition, match fees, and the coach's powers need such a source.
+
+## Priority question (WS PM): did the league stop for the 1965/1966/1969 windows?
+(a) Printed statement: NOT PRINTED. No "se suspendio", "receso", "postergada por la Seleccion" text; the only suspension/postponement hits are single matches (1966 p.2 River "un partido postergado"; 1966 p.47 rain; 1969 p.32 ball not bouncing). Prose pp.2-3 of 1965, 1966, 1969 do not mention the World Cup or qualifiers.
+(b) Printed round headers (Primera only; Primera B is not in these yearbooks), "N FECHA (date)":
+- 1965 (p.2 prose: Libertadores Feb-Apr "no interfirio"): 15 = 4 jul (p.24), 16 = 11 jul (p.25), 17 = 18 jul (p.26), **18 = 12 sep (p.27)**, 19 = 19 sep (p.28). No round header dated August 1965.
+- 1966: 16 = 19 jun (p.25), 17 = 26 jun (p.27), 18 = 3 jul (p.28), **19 = 17 jul (p.30)**, 20 = 24 jul (p.31), 21 = 31 jul (p.33). No round header dated 10 July; rounds are printed on 17 and 24 July (Argentina's World Cup days 13, 16, 19 July and QF 23 July are not mentioned in the book).
+- 1969 Metropolitano: 21 = 22 jun (p.44), 22 = 29 jun (p.46). Nacional (p.55): 1 = 7 sep ("Se jugo el 5 de septiembre"), 2 = 14 sep. Between them, the Reclasificatorio (p.95) starts 10 aug (1 = 10 aug, 2 = 17 aug, 3 = 23 aug, 4 = 30 aug). No Metropolitano/Nacional round header dated July or August 1969.
+Gaps are listed as printed, no conclusion drawn. (1966 p.19/20-31 round pages were not read for postponed July matches beyond header dates.)
