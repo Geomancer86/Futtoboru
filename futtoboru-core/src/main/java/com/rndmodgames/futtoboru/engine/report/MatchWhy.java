@@ -89,9 +89,11 @@ public final class MatchWhy {
     public static final String STEP = "step";
     /** The first code of an ECS match's list (no words): its other causes are told "on paper". */
     public static final String PLAYED = "played";
+    /** TAC66-28: {@code wasted:<cautions>}, the referee's answer to a side that slowed its dead balls with the lead. */
+    public static final String WASTED = "wasted";
     /** The kinds read from the played match; every other code is "on paper". */
     public static final Set<String> PLAYED_KINDS = Set.of(PLAYED, GOALS, DECISION, MEN_LOST, CHANCES, POSSESSION,
-            WEATHER, SIGHT);
+            WEATHER, SIGHT, WASTED);
     /** An own goal in a {@code goals:} code. */
     static final String OWN_GOAL = "og";
     /** A {@code decision:} the referee gave (else the umpires). */
@@ -289,6 +291,11 @@ public final class MatchWhy {
         }
         if (decision != null) {
             out.add(decision);
+        }
+        for (MatchEvent e : events) {
+            if (e.type() == MatchEventType.FULL_TIME && e.wastedTime(mine)) {
+                out.add(WASTED + ":" + e.wasteCautions(mine)); // TAC66-28: the referee added time, maybe cautioned
+            }
         }
         Set<Integer> lost = new HashSet<>();
         for (MatchEvent e : events) {
@@ -509,6 +516,11 @@ public final class MatchWhy {
         case CHANCES:
             return parts.length < 3 ? null : LanguageModLoader.format("match_why_chances",
                     GameFormat.integer(parse(arg)), GameFormat.integer(parse(parts[2])));
+        case WASTED: {
+            long cautions = arg == null ? 0 : parse(arg);
+            return cautions <= 0 ? LanguageModLoader.getValue("match_why_wasted")
+                    : LanguageModLoader.format("match_why_wasted_cautioned", GameFormat.integer(cautions));
+        }
         case POSSESSION:
             return arg == null ? null : LanguageModLoader.format("match_why_possession", GameFormat.integer(parse(arg)));
         case WEATHER:

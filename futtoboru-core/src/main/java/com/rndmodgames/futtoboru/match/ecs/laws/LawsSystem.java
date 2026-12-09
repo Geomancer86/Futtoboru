@@ -347,7 +347,9 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
             if (wasteRandom == null) {
                 wasteRandom = world.random().fork("laws:time-wasting");
             }
-            if (wasteRandom.nextDouble() < lp.wasteCautionChance) {
+            double chance = lp.wasteCautionRefSeconds > 0
+                    ? Math.min(1.0, lp.wasteCautionChance * waste / lp.wasteCautionRefSeconds) : lp.wasteCautionChance;
+            if (wasteRandom.nextDouble() < chance) {
                 state.wasteCautions[t]++;
             }
         }
