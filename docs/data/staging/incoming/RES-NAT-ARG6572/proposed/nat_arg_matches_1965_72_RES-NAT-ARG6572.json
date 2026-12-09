@@ -1,0 +1,1455 @@
+[
+ {
+  "id": "nat-arg-1965-06-03-france",
+  "date": "1965-06-03",
+  "venue": "Parc des Princes",
+  "city": "Paris",
+  "home_away": "A",
+  "opponent": "France",
+  "competition": "Friendly",
+  "score_arg_first": "0-0",
+  "verified": "verified",
+  "reads": [
+   "en Wikipedia Argentina national football team results (1960-1979)",
+   "RSSSF Argentina national team archive (arg-intres)"
+  ],
+  "note": "Date, city, opponent, score identical in en results page and RSSSF official list; wording of competition differs only by language. Stadium from en only (RSSSF prints city only).",
+  "confidence": "reference",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.rsssf.org/tablesa/arg-intres.html"
+  ]
+ },
+ {
+  "id": "nat-arg-1965-06-09-brazil",
+  "date": "1965-06-09",
+  "venue": "Maracana Stadium",
+  "city": "Rio de Janeiro",
+  "home_away": "A",
+  "opponent": "Brazil",
+  "competition": "Friendly",
+  "score_arg_first": "0-0",
+  "verified": "verified",
+  "reads": [
+   "en Wikipedia Argentina national football team results (1960-1979)",
+   "RSSSF Argentina national team archive (arg-intres)"
+  ],
+  "note": "Date, city, opponent, score identical in en results page and RSSSF official list; wording of competition differs only by language. Stadium from en only (RSSSF prints city only).",
+  "confidence": "reference",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.rsssf.org/tablesa/arg-intres.html"
+  ]
+ },
+ {
+  "id": "nat-arg-1965-07-14-chile",
+  "date": "1965-07-14",
+  "venue": "Estadio Monumental",
+  "city": "Buenos Aires",
+  "home_away": "H",
+  "opponent": "Chile",
+  "competition": "Copa Carlos Dittborn",
+  "score_arg_first": "1-0",
+  "verified": "verified",
+  "reads": [
+   "en Wikipedia Argentina national football team results (1960-1979)",
+   "RSSSF Argentina national team archive (arg-intres)"
+  ],
+  "note": "Date, city, opponent, score identical in en results page and RSSSF official list; wording of competition differs only by language. Stadium from en only (RSSSF prints city only).",
+  "confidence": "reference",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.rsssf.org/tablesa/arg-intres.html"
+  ]
+ },
+ {
+  "id": "nat-arg-1965-07-21-chile",
+  "date": "1965-07-21",
+  "venue": "Estadio Nacional",
+  "city": "Santiago",
+  "home_away": "A",
+  "opponent": "Chile",
+  "competition": "Copa Carlos Dittborn",
+  "score_arg_first": "1-1",
+  "verified": "verified",
+  "reads": [
+   "en Wikipedia Argentina national football team results (1960-1979)",
+   "RSSSF Argentina national team archive (arg-intres)"
+  ],
+  "note": "Date, city, opponent, score identical in en results page and RSSSF official list; wording of competition differs only by language. Stadium from en only (RSSSF prints city only).",
+  "confidence": "reference",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.rsssf.org/tablesa/arg-intres.html"
+  ]
+ },
+ {
+  "id": "nat-arg-1965-08-01-paraguay",
+  "date": "1965-08-01",
+  "venue": "Estadio Monumental",
+  "city": "Buenos Aires",
+  "home_away": "H",
+  "opponent": "Paraguay",
+  "competition": "1966 World Cup qualifying",
+  "score_arg_first": "3-0",
+  "verified": "verified",
+  "reads": [
+   "en Wikipedia Argentina national football team results (1960-1979)",
+   "RSSSF Argentina national team archive (arg-intres)"
+  ],
+  "note": "Date, city, opponent, score identical in en results page and RSSSF official list; wording of competition differs only by language. Stadium from en only (RSSSF prints city only).",
+  "confidence": "reference",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.rsssf.org/tablesa/arg-intres.html"
+  ]
+ },
+ {
+  "id": "nat-arg-1965-08-08-paraguay",
+  "date": "1965-08-08",
+  "venue": "Estadio Defensores del Chaco",
+  "city": "Asuncion",
+  "home_away": "A",
+  "opponent": "Paraguay",
+  "competition": "1966 World Cup qualifying",
+  "score_arg_first": "0-0",
+  "verified": "verified",
+  "reads": [
+   "en Wikipedia Argentina national football team results (1960-1979)",
+   "RSSSF Argentina national team archive (arg-intres)"
+  ],
+  "note": "Date, city, opponent, score identical in en results page and RSSSF official list; wording of competition differs only by language. Stadium from en only (RSSSF prints city only).",
+  "confidence": "reference",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.rsssf.org/tablesa/arg-intres.html"
+  ]
+ },
+ {
+  "id": "nat-arg-1965-08-17-bolivia",
+  "date": "1965-08-17",
+  "venue": "Estadio Monumental",
+  "city": "Buenos Aires",
+  "home_away": "H",
+  "opponent": "Bolivia",
+  "competition": "1966 World Cup qualifying",
+  "score_arg_first": "4-1",
+  "verified": "verified",
+  "reads": [
+   "en Wikipedia Argentina national football team results (1960-1979)",
+   "RSSSF Argentina national team archive (arg-intres)"
+  ],
+  "note": "Date, city, opponent, score identical in en results page and RSSSF official list; wording of competition differs only by language. Stadium from en only (RSSSF prints city only).",
+  "confidence": "reference",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.rsssf.org/tablesa/arg-intres.html"
+  ]
+ },
+ {
+  "id": "nat-arg-1965-08-29-bolivia",
+  "date": "1965-08-29",
+  "venue": "Estadio Hernando Siles",
+  "city": "La Paz",
+  "home_away": "A",
+  "opponent": "Bolivia",
+  "competition": "1966 World Cup qualifying",
+  "score_arg_first": "2-1",
+  "verified": "verified",
+  "reads": [
+   "en Wikipedia Argentina national football team results (1960-1979)",
+   "RSSSF Argentina national team archive (arg-intres)"
+  ],
+  "note": "Date, city, opponent, score identical in en results page and RSSSF official list; wording of competition differs only by language. Stadium from en only (RSSSF prints city only).",
+  "confidence": "reference",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.rsssf.org/tablesa/arg-intres.html"
+  ]
+ },
+ {
+  "id": "nat-arg-1965-12-01-soviet",
+  "date": "1965-12-01",
+  "venue": "Estadio Monumental",
+  "city": "Buenos Aires",
+  "home_away": "H",
+  "opponent": "Soviet Union",
+  "competition": "Friendly",
+  "score_arg_first": "1-1",
+  "verified": "verified",
+  "reads": [
+   "en Wikipedia Argentina national football team results (1960-1979)",
+   "RSSSF Argentina national team archive (arg-intres)"
+  ],
+  "note": "Date, city, opponent, score identical in en results page and RSSSF official list; wording of competition differs only by language. Stadium from en only (RSSSF prints city only).",
+  "confidence": "reference",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.rsssf.org/tablesa/arg-intres.html"
+  ]
+ },
+ {
+  "id": "nat-arg-1966-06-11-poland",
+  "date": "1966-06-11",
+  "venue": "Estadio Monumental",
+  "city": "Buenos Aires",
+  "home_away": "H",
+  "opponent": "Poland",
+  "competition": "Friendly",
+  "score_arg_first": "1-1",
+  "verified": "verified",
+  "reads": [
+   "en Wikipedia Argentina national football team results (1960-1979)",
+   "RSSSF Argentina national team archive (arg-intres)"
+  ],
+  "note": "Date, city, opponent, score identical in en results page and RSSSF official list; wording of competition differs only by language. Stadium from en only (RSSSF prints city only).",
+  "confidence": "reference",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.rsssf.org/tablesa/arg-intres.html"
+  ]
+ },
+ {
+  "id": "nat-arg-1966-06-22-italy",
+  "date": "1966-06-22",
+  "venue": "Stadio Comunale",
+  "city": "Turin",
+  "home_away": "A",
+  "opponent": "Italy",
+  "competition": "Friendly (Europe tour)",
+  "score_arg_first": "0-3",
+  "verified": "verified",
+  "reads": [
+   "en Wikipedia Argentina national football team results (1960-1979)",
+   "RSSSF Argentina national team archive (arg-intres)"
+  ],
+  "note": "Date, city, opponent, score identical in en results page and RSSSF official list; wording of competition differs only by language. Stadium from en only (RSSSF prints city only).",
+  "confidence": "reference",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.rsssf.org/tablesa/arg-intres.html"
+  ]
+ },
+ {
+  "id": "nat-arg-1966-07-13-spain",
+  "date": "1966-07-13",
+  "venue": "Villa Park",
+  "city": "Birmingham",
+  "home_away": "N",
+  "opponent": "Spain",
+  "competition": "1966 World Cup (Jules Rimet Cup)",
+  "score_arg_first": "2-1",
+  "verified": "verified",
+  "reads": [
+   "en Wikipedia Argentina national football team results (1960-1979)",
+   "RSSSF Argentina national team archive (arg-intres)"
+  ],
+  "note": "Date, city, opponent, score identical in en results page and RSSSF official list; wording of competition differs only by language. Stadium from en only (RSSSF prints city only).",
+  "confidence": "reference",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.rsssf.org/tablesa/arg-intres.html"
+  ]
+ },
+ {
+  "id": "nat-arg-1966-07-16-west",
+  "date": "1966-07-16",
+  "venue": "Villa Park",
+  "city": "Birmingham",
+  "home_away": "N",
+  "opponent": "West Germany",
+  "competition": "1966 World Cup (Jules Rimet Cup)",
+  "score_arg_first": "0-0",
+  "verified": "verified",
+  "reads": [
+   "en Wikipedia Argentina national football team results (1960-1979)",
+   "RSSSF Argentina national team archive (arg-intres)"
+  ],
+  "note": "Date, city, opponent, score identical in en results page and RSSSF official list; wording of competition differs only by language. Stadium from en only (RSSSF prints city only).",
+  "confidence": "reference",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.rsssf.org/tablesa/arg-intres.html"
+  ]
+ },
+ {
+  "id": "nat-arg-1966-07-19-switzerland",
+  "date": "1966-07-19",
+  "venue": "Hillsborough Stadium",
+  "city": "Sheffield",
+  "home_away": "N",
+  "opponent": "Switzerland",
+  "competition": "1966 World Cup (Jules Rimet Cup)",
+  "score_arg_first": "2-0",
+  "verified": "verified",
+  "reads": [
+   "en Wikipedia Argentina national football team results (1960-1979)",
+   "RSSSF Argentina national team archive (arg-intres)"
+  ],
+  "note": "Date, city, opponent, score identical in en results page and RSSSF official list; wording of competition differs only by language. Stadium from en only (RSSSF prints city only).",
+  "confidence": "reference",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.rsssf.org/tablesa/arg-intres.html"
+  ]
+ },
+ {
+  "id": "nat-arg-1966-07-23-england",
+  "date": "1966-07-23",
+  "venue": "Wembley Stadium",
+  "city": "London",
+  "home_away": "N",
+  "opponent": "England",
+  "competition": "1966 World Cup (Jules Rimet Cup)",
+  "score_arg_first": "0-1",
+  "verified": "verified",
+  "reads": [
+   "en Wikipedia Argentina national football team results (1960-1979)",
+   "RSSSF Argentina national team archive (arg-intres)"
+  ],
+  "note": "Date, city, opponent, score identical in en results page and RSSSF official list; wording of competition differs only by language. Stadium from en only (RSSSF prints city only).",
+  "confidence": "reference",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.rsssf.org/tablesa/arg-intres.html"
+  ]
+ },
+ {
+  "id": "nat-arg-1967-01-18-paraguay",
+  "date": "1967-01-18",
+  "venue": "Estadio Centenario",
+  "city": "Montevideo",
+  "home_away": "N",
+  "opponent": "Paraguay",
+  "competition": "Campeonato Sudamericano 1967",
+  "score_arg_first": "4-1",
+  "verified": "verified",
+  "reads": [
+   "en Wikipedia Argentina national football team results (1960-1979)",
+   "RSSSF Argentina national team archive (arg-intres)"
+  ],
+  "note": "Date, city, opponent, score identical in en results page and RSSSF official list; wording of competition differs only by language. Stadium from en only (RSSSF prints city only).",
+  "confidence": "reference",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.rsssf.org/tablesa/arg-intres.html"
+  ]
+ },
+ {
+  "id": "nat-arg-1967-01-22-bolivia",
+  "date": "1967-01-22",
+  "venue": "Estadio Centenario",
+  "city": "Montevideo",
+  "home_away": "N",
+  "opponent": "Bolivia",
+  "competition": "Campeonato Sudamericano 1967",
+  "score_arg_first": "1-0",
+  "verified": "verified",
+  "reads": [
+   "en Wikipedia Argentina national football team results (1960-1979)",
+   "RSSSF Argentina national team archive (arg-intres)"
+  ],
+  "note": "Date, city, opponent, score identical in en results page and RSSSF official list; wording of competition differs only by language. Stadium from en only (RSSSF prints city only).",
+  "confidence": "reference",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.rsssf.org/tablesa/arg-intres.html"
+  ]
+ },
+ {
+  "id": "nat-arg-1967-01-25-venezuela",
+  "date": "1967-01-25",
+  "venue": "Estadio Centenario",
+  "city": "Montevideo",
+  "home_away": "N",
+  "opponent": "Venezuela",
+  "competition": "Campeonato Sudamericano 1967",
+  "score_arg_first": "5-1",
+  "verified": "verified",
+  "reads": [
+   "en Wikipedia Argentina national football team results (1960-1979)",
+   "RSSSF Argentina national team archive (arg-intres)"
+  ],
+  "note": "Date, city, opponent, score identical in en results page and RSSSF official list; wording of competition differs only by language. Stadium from en only (RSSSF prints city only).",
+  "confidence": "reference",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.rsssf.org/tablesa/arg-intres.html"
+  ]
+ },
+ {
+  "id": "nat-arg-1967-01-28-chile",
+  "date": "1967-01-28",
+  "venue": "Estadio Centenario",
+  "city": "Montevideo",
+  "home_away": "N",
+  "opponent": "Chile",
+  "competition": "Campeonato Sudamericano 1967",
+  "score_arg_first": "2-0",
+  "verified": "verified",
+  "reads": [
+   "en Wikipedia Argentina national football team results (1960-1979)",
+   "RSSSF Argentina national team archive (arg-intres)"
+  ],
+  "note": "Date, city, opponent, score identical in en results page and RSSSF official list; wording of competition differs only by language. Stadium from en only (RSSSF prints city only).",
+  "confidence": "reference",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.rsssf.org/tablesa/arg-intres.html"
+  ]
+ },
+ {
+  "id": "nat-arg-1967-02-02-uruguay",
+  "date": "1967-02-02",
+  "venue": "Estadio Centenario",
+  "city": "Montevideo",
+  "home_away": "N",
+  "opponent": "Uruguay",
+  "competition": "Campeonato Sudamericano 1967",
+  "score_arg_first": "0-1",
+  "verified": "verified",
+  "reads": [
+   "en Wikipedia Argentina national football team results (1960-1979)",
+   "RSSSF Argentina national team archive (arg-intres)"
+  ],
+  "note": "Date, city, opponent, score identical in en results page and RSSSF official list; wording of competition differs only by language. Stadium from en only (RSSSF prints city only).",
+  "confidence": "reference",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.rsssf.org/tablesa/arg-intres.html"
+  ]
+ },
+ {
+  "id": "nat-arg-1967-08-15-chile",
+  "date": "1967-08-15",
+  "venue": null,
+  "city": "Santiago",
+  "home_away": "A",
+  "opponent": "Chile",
+  "competition": "Friendly",
+  "score_arg_first": "0-1",
+  "verified": "verified",
+  "reads": [
+   "en Wikipedia Argentina national football team results (1960-1979)",
+   "RSSSF Argentina national team archive (arg-intres)"
+  ],
+  "note": "Date, city, opponent, score identical in en results page and RSSSF official list; wording of competition differs only by language. en prints city only (no stadium).",
+  "confidence": "reference",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.rsssf.org/tablesa/arg-intres.html"
+  ]
+ },
+ {
+  "id": "nat-arg-1967-08-22-mexico",
+  "date": "1967-08-22",
+  "venue": "Estadio Azteca",
+  "city": "Mexico City",
+  "home_away": "A",
+  "opponent": "Mexico",
+  "competition": "Friendly",
+  "score_arg_first": "1-2",
+  "verified": "verified",
+  "reads": [
+   "en Wikipedia Argentina national football team results (1960-1979)",
+   "RSSSF Argentina national team archive (arg-intres)"
+  ],
+  "note": "Date, city, opponent, score identical in en results page and RSSSF official list; wording of competition differs only by language. Stadium from en only (RSSSF prints city only).",
+  "confidence": "reference",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.rsssf.org/tablesa/arg-intres.html"
+  ]
+ },
+ {
+  "id": "nat-arg-1967-10-13-paraguay",
+  "date": "1967-10-13",
+  "venue": null,
+  "city": "Asuncion",
+  "home_away": "A",
+  "opponent": "Paraguay",
+  "competition": "Friendly",
+  "score_arg_first": "1-1",
+  "verified": "differs",
+  "reads": [
+   "en results page: 13 Oct",
+   "RSSSF official list: 12 Oct"
+  ],
+  "note": "en results page prints 13 Oct 1967, RSSSF official list prints 12 Oct 1967; both kept.",
+  "confidence": "reference",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.rsssf.org/tablesa/arg-intres.html"
+  ]
+ },
+ {
+  "id": "nat-arg-1967-11-08-chile",
+  "date": "1967-11-08",
+  "venue": "Estadio Nacional",
+  "city": "Santiago",
+  "home_away": "A",
+  "opponent": "Chile",
+  "competition": "Friendly",
+  "score_arg_first": "1-3",
+  "verified": "verified",
+  "reads": [
+   "en Wikipedia Argentina national football team results (1960-1979)",
+   "RSSSF Argentina national team archive (arg-intres)"
+  ],
+  "note": "Date, city, opponent, score identical in en results page and RSSSF official list; wording of competition differs only by language. Stadium from en only (RSSSF prints city only).",
+  "confidence": "reference",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.rsssf.org/tablesa/arg-intres.html"
+  ]
+ },
+ {
+  "id": "nat-arg-1968-05-15-paraguay",
+  "date": "1968-05-15",
+  "venue": null,
+  "city": "Asuncion",
+  "home_away": "A",
+  "opponent": "Paraguay",
+  "competition": "Friendly",
+  "score_arg_first": "0-2",
+  "verified": "verified",
+  "reads": [
+   "en Wikipedia Argentina national football team results (1960-1979)",
+   "RSSSF Argentina national team archive (arg-intres)"
+  ],
+  "note": "Date, city, opponent, score identical in en results page and RSSSF official list; wording of competition differs only by language. en prints city only (no stadium).",
+  "confidence": "reference",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.rsssf.org/tablesa/arg-intres.html"
+  ]
+ },
+ {
+  "id": "nat-arg-1968-06-05-uruguay",
+  "date": "1968-06-05",
+  "venue": "Estadio Monumental",
+  "city": "Buenos Aires",
+  "home_away": "H",
+  "opponent": "Uruguay",
+  "competition": "Copa Lipton",
+  "score_arg_first": "2-0",
+  "verified": "verified",
+  "reads": [
+   "en Wikipedia Argentina national football team results (1960-1979)",
+   "RSSSF Argentina national team archive (arg-intres)"
+  ],
+  "note": "Date, city, opponent, score identical in en results page and RSSSF official list; wording of competition differs only by language. Stadium from en only (RSSSF prints city only).",
+  "confidence": "reference",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.rsssf.org/tablesa/arg-intres.html"
+  ]
+ },
+ {
+  "id": "nat-arg-1968-06-20-uruguay",
+  "date": "1968-06-20",
+  "venue": "Estadio Centenario",
+  "city": "Montevideo",
+  "home_away": "A",
+  "opponent": "Uruguay",
+  "competition": "Copa Newton",
+  "score_arg_first": "1-2",
+  "verified": "verified",
+  "reads": [
+   "en Wikipedia Argentina national football team results (1960-1979)",
+   "RSSSF Argentina national team archive (arg-intres)"
+  ],
+  "note": "Date, city, opponent, score identical in en results page and RSSSF official list; wording of competition differs only by language. Stadium from en only (RSSSF prints city only).",
+  "confidence": "reference",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.rsssf.org/tablesa/arg-intres.html"
+  ]
+ },
+ {
+  "id": "nat-arg-1968-08-07-brazil",
+  "date": "1968-08-07",
+  "venue": null,
+  "city": "Rio de Janeiro",
+  "home_away": "A",
+  "opponent": "Brazil (RSSSF official list) / Rio de Janeiro Combined (RSSSF unofficial list)",
+  "competition": "Friendly",
+  "score_arg_first": "1-4",
+  "verified": "differs",
+  "reads": [
+   "en results page: absent",
+   "RSSSF official list: present",
+   "RSSSF unofficial list: present",
+   "es yearly totals: absent"
+  ],
+  "note": "In RSSSF official list as matches 395/396 vs Brazil (friendly) and counted in en managers list (Minella 1968: 8 played, 2W3D3L reconciles only with them); absent from en results page and from es yearly totals (1968 = 9 matches, GF13 GC10); RSSSF unofficial list names the opponent as a combined/select side. Official vs unofficial unresolved.",
+  "confidence": "reference",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.rsssf.org/tablesa/arg-intres.html"
+  ]
+ },
+ {
+  "id": "nat-arg-1968-08-11-brazil",
+  "date": "1968-08-11",
+  "venue": null,
+  "city": "Belo Horizonte",
+  "home_away": "A",
+  "opponent": "Brazil (RSSSF official list) / Minas Gerais Select (RSSSF unofficial list)",
+  "competition": "Friendly",
+  "score_arg_first": "2-3",
+  "verified": "differs",
+  "reads": [
+   "en results page: absent",
+   "RSSSF official list: present",
+   "RSSSF unofficial list: present",
+   "es yearly totals: absent"
+  ],
+  "note": "In RSSSF official list as matches 395/396 vs Brazil (friendly) and counted in en managers list (Minella 1968: 8 played, 2W3D3L reconciles only with them); absent from en results page and from es yearly totals (1968 = 9 matches, GF13 GC10); RSSSF unofficial list names the opponent as a combined/select side. Official vs unofficial unresolved.",
+  "confidence": "reference",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.rsssf.org/tablesa/arg-intres.html"
+  ]
+ },
+ {
+  "id": "nat-arg-1968-08-29-peru",
+  "date": "1968-08-29",
+  "venue": "Estadio Nacional",
+  "city": "Lima",
+  "home_away": "A",
+  "opponent": "Peru",
+  "competition": "Friendly",
+  "score_arg_first": "2-2",
+  "verified": "verified",
+  "reads": [
+   "en Wikipedia Argentina national football team results (1960-1979)",
+   "RSSSF Argentina national team archive (arg-intres)"
+  ],
+  "note": "Date, city, opponent, score identical in en results page and RSSSF official list; wording of competition differs only by language. Stadium from en only (RSSSF prints city only).",
+  "confidence": "reference",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.rsssf.org/tablesa/arg-intres.html"
+  ]
+ },
+ {
+  "id": "nat-arg-1968-09-01-peru",
+  "date": "1968-09-01",
+  "venue": "Estadio Nacional",
+  "city": "Lima",
+  "home_away": "A",
+  "opponent": "Peru",
+  "competition": "Friendly",
+  "score_arg_first": "1-1",
+  "verified": "verified",
+  "reads": [
+   "en Wikipedia Argentina national football team results (1960-1979)",
+   "RSSSF Argentina national team archive (arg-intres)"
+  ],
+  "note": "Date, city, opponent, score identical in en results page and RSSSF official list; wording of competition differs only by language. Stadium from en only (RSSSF prints city only).",
+  "confidence": "reference",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.rsssf.org/tablesa/arg-intres.html"
+  ]
+ },
+ {
+  "id": "nat-arg-1968-11-27-chile",
+  "date": "1968-11-27",
+  "venue": "Estadio Lisandro de la Torre",
+  "city": "Rosario",
+  "home_away": "H",
+  "opponent": "Chile",
+  "competition": "Copa Carlos Dittborn",
+  "score_arg_first": "4-0",
+  "verified": "verified",
+  "reads": [
+   "en Wikipedia Argentina national football team results (1960-1979)",
+   "RSSSF Argentina national team archive (arg-intres)"
+  ],
+  "note": "Date, city, opponent, score identical in en results page and RSSSF official list; wording of competition differs only by language. Stadium from en only (RSSSF prints city only).",
+  "confidence": "reference",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.rsssf.org/tablesa/arg-intres.html"
+  ]
+ },
+ {
+  "id": "nat-arg-1968-12-04-chile",
+  "date": "1968-12-04",
+  "venue": "Estadio Nacional",
+  "city": "Santiago",
+  "home_away": "A",
+  "opponent": "Chile",
+  "competition": "Copa Carlos Dittborn",
+  "score_arg_first": "1-2",
+  "verified": "verified",
+  "reads": [
+   "en Wikipedia Argentina national football team results (1960-1979)",
+   "RSSSF Argentina national team archive (arg-intres)"
+  ],
+  "note": "Date, city, opponent, score identical in en results page and RSSSF official list; wording of competition differs only by language. Stadium from en only (RSSSF prints city only).",
+  "confidence": "reference",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.rsssf.org/tablesa/arg-intres.html"
+  ]
+ },
+ {
+  "id": "nat-arg-1968-12-17-poland",
+  "date": "1968-12-17",
+  "venue": null,
+  "city": "Mar del Plata",
+  "home_away": "H",
+  "opponent": "Poland",
+  "competition": "Friendly",
+  "score_arg_first": "1-0",
+  "verified": "verified",
+  "reads": [
+   "en Wikipedia Argentina national football team results (1960-1979)",
+   "RSSSF Argentina national team archive (arg-intres)"
+  ],
+  "note": "Date, city, opponent, score identical in en results page and RSSSF official list; wording of competition differs only by language. en prints city only (no stadium).",
+  "confidence": "reference",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.rsssf.org/tablesa/arg-intres.html"
+  ]
+ },
+ {
+  "id": "nat-arg-1968-12-22-yugoslavia",
+  "date": "1968-12-22",
+  "venue": null,
+  "city": "Mar del Plata",
+  "home_away": "H",
+  "opponent": "Yugoslavia",
+  "competition": "Friendly",
+  "score_arg_first": "1-1",
+  "verified": "verified",
+  "reads": [
+   "en Wikipedia Argentina national football team results (1960-1979)",
+   "RSSSF Argentina national team archive (arg-intres)"
+  ],
+  "note": "Date, city, opponent, score identical in en results page and RSSSF official list; wording of competition differs only by language. en prints city only (no stadium).",
+  "confidence": "reference",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.rsssf.org/tablesa/arg-intres.html"
+  ]
+ },
+ {
+  "id": "nat-arg-1969-03-19-paraguay",
+  "date": "1969-03-19",
+  "venue": null,
+  "city": "Rosario",
+  "home_away": "H",
+  "opponent": "Paraguay",
+  "competition": "Friendly",
+  "score_arg_first": "1-1",
+  "verified": "verified",
+  "reads": [
+   "en Wikipedia Argentina national football team results (1960-1979)",
+   "RSSSF Argentina national team archive (arg-intres)"
+  ],
+  "note": "Date, city, opponent, score identical in en results page and RSSSF official list; wording of competition differs only by language. en prints city only (no stadium).",
+  "confidence": "reference",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.rsssf.org/tablesa/arg-intres.html"
+  ]
+ },
+ {
+  "id": "nat-arg-1969-04-09-paraguay",
+  "date": "1969-04-09",
+  "venue": null,
+  "city": "Asuncion",
+  "home_away": "A",
+  "opponent": "Paraguay",
+  "competition": "Friendly",
+  "score_arg_first": "0-0",
+  "verified": "verified",
+  "reads": [
+   "en Wikipedia Argentina national football team results (1960-1979)",
+   "RSSSF Argentina national team archive (arg-intres)"
+  ],
+  "note": "Date, city, opponent, score identical in en results page and RSSSF official list; wording of competition differs only by language. en prints city only (no stadium).",
+  "confidence": "reference",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.rsssf.org/tablesa/arg-intres.html"
+  ]
+ },
+ {
+  "id": "nat-arg-1969-05-28-chile",
+  "date": "1969-05-28",
+  "venue": null,
+  "city": "Santiago",
+  "home_away": "A",
+  "opponent": "Chile",
+  "competition": "Friendly",
+  "score_arg_first": "1-1",
+  "verified": "verified",
+  "reads": [
+   "en Wikipedia Argentina national football team results (1960-1979)",
+   "RSSSF Argentina national team archive (arg-intres)"
+  ],
+  "note": "Date, city, opponent, score identical in en results page and RSSSF official list; wording of competition differs only by language. en prints city only (no stadium).",
+  "confidence": "reference",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.rsssf.org/tablesa/arg-intres.html"
+  ]
+ },
+ {
+  "id": "nat-arg-1969-06-11-chile",
+  "date": "1969-06-11",
+  "venue": null,
+  "city": "La Plata",
+  "home_away": "H",
+  "opponent": "Chile",
+  "competition": "Friendly",
+  "score_arg_first": "2-1",
+  "verified": "verified",
+  "reads": [
+   "en Wikipedia Argentina national football team results (1960-1979)",
+   "RSSSF Argentina national team archive (arg-intres)"
+  ],
+  "note": "Date, city, opponent, score identical in en results page and RSSSF official list; wording of competition differs only by language. en prints city only (no stadium).",
+  "confidence": "reference",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.rsssf.org/tablesa/arg-intres.html"
+  ]
+ },
+ {
+  "id": "nat-arg-1969-07-27-bolivia",
+  "date": "1969-07-27",
+  "venue": "Estadio Hernando Siles",
+  "city": "La Paz",
+  "home_away": "A",
+  "opponent": "Bolivia",
+  "competition": "1970 World Cup qualifying",
+  "score_arg_first": "1-3",
+  "verified": "verified",
+  "reads": [
+   "en Wikipedia Argentina national football team results (1960-1979)",
+   "RSSSF Argentina national team archive (arg-intres)"
+  ],
+  "note": "Date, city, opponent, score identical in en results page and RSSSF official list; wording of competition differs only by language. Stadium from en only (RSSSF prints city only).",
+  "confidence": "reference",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.rsssf.org/tablesa/arg-intres.html"
+  ]
+ },
+ {
+  "id": "nat-arg-1969-08-03-peru",
+  "date": "1969-08-03",
+  "venue": "Estadio Nacional",
+  "city": "Lima",
+  "home_away": "A",
+  "opponent": "Peru",
+  "competition": "1970 World Cup qualifying",
+  "score_arg_first": "0-1",
+  "verified": "verified",
+  "reads": [
+   "en Wikipedia Argentina national football team results (1960-1979)",
+   "RSSSF Argentina national team archive (arg-intres)"
+  ],
+  "note": "Date, city, opponent, score identical in en results page and RSSSF official list; wording of competition differs only by language. Stadium from en only (RSSSF prints city only).",
+  "confidence": "reference",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.rsssf.org/tablesa/arg-intres.html"
+  ]
+ },
+ {
+  "id": "nat-arg-1969-08-24-bolivia",
+  "date": "1969-08-24",
+  "venue": "Boca Juniors Stadium",
+  "city": "Buenos Aires",
+  "home_away": "H",
+  "opponent": "Bolivia",
+  "competition": "1970 World Cup qualifying",
+  "score_arg_first": "1-0",
+  "verified": "verified",
+  "reads": [
+   "en Wikipedia Argentina national football team results (1960-1979)",
+   "RSSSF Argentina national team archive (arg-intres)"
+  ],
+  "note": "Date, city, opponent, score identical in en results page and RSSSF official list; wording of competition differs only by language. Stadium from en only (RSSSF prints city only).",
+  "confidence": "reference",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.rsssf.org/tablesa/arg-intres.html"
+  ]
+ },
+ {
+  "id": "nat-arg-1969-08-31-peru",
+  "date": "1969-08-31",
+  "venue": "Boca Juniors Stadium",
+  "city": "Buenos Aires",
+  "home_away": "H",
+  "opponent": "Peru",
+  "competition": "1970 World Cup qualifying",
+  "score_arg_first": "2-2",
+  "verified": "verified",
+  "reads": [
+   "en Wikipedia Argentina national football team results (1960-1979)",
+   "RSSSF Argentina national team archive (arg-intres)"
+  ],
+  "note": "Date, city, opponent, score identical in en results page and RSSSF official list; wording of competition differs only by language. Stadium from en only (RSSSF prints city only).",
+  "confidence": "reference",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.rsssf.org/tablesa/arg-intres.html"
+  ]
+ },
+ {
+  "id": "nat-arg-1970-03-04-brazil",
+  "date": "1970-03-04",
+  "venue": "Estadio Beira-Rio",
+  "city": "Porto Alegre",
+  "home_away": "A",
+  "opponent": "Brazil",
+  "competition": "Friendly",
+  "score_arg_first": "2-0",
+  "verified": "verified",
+  "reads": [
+   "en Wikipedia Argentina national football team results (1960-1979)",
+   "RSSSF Argentina national team archive (arg-intres)"
+  ],
+  "note": "Date, city, opponent, score identical in en results page and RSSSF official list; wording of competition differs only by language. Stadium from en only (RSSSF prints city only).",
+  "confidence": "reference",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.rsssf.org/tablesa/arg-intres.html"
+  ]
+ },
+ {
+  "id": "nat-arg-1970-03-08-brazil",
+  "date": "1970-03-08",
+  "venue": "Maracana Stadium",
+  "city": "Rio de Janeiro",
+  "home_away": "A",
+  "opponent": "Brazil",
+  "competition": "Friendly",
+  "score_arg_first": "1-2",
+  "verified": "verified",
+  "reads": [
+   "en Wikipedia Argentina national football team results (1960-1979)",
+   "RSSSF Argentina national team archive (arg-intres)"
+  ],
+  "note": "Date, city, opponent, score identical in en results page and RSSSF official list; wording of competition differs only by language. Stadium from en only (RSSSF prints city only).",
+  "confidence": "reference",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.rsssf.org/tablesa/arg-intres.html"
+  ]
+ },
+ {
+  "id": "nat-arg-1970-04-08-uruguay",
+  "date": "1970-04-08",
+  "venue": "Boca Juniors Stadium",
+  "city": "Buenos Aires",
+  "home_away": "H",
+  "opponent": "Uruguay",
+  "competition": "Friendly",
+  "score_arg_first": "2-1",
+  "verified": "verified",
+  "reads": [
+   "en Wikipedia Argentina national football team results (1960-1979)",
+   "RSSSF Argentina national team archive (arg-intres)"
+  ],
+  "note": "Date, city, opponent, score identical in en results page and RSSSF official list; wording of competition differs only by language. Stadium from en only (RSSSF prints city only).",
+  "confidence": "reference",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.rsssf.org/tablesa/arg-intres.html"
+  ]
+ },
+ {
+  "id": "nat-arg-1970-04-15-uruguay",
+  "date": "1970-04-15",
+  "venue": "Estadio Centenario",
+  "city": "Montevideo",
+  "home_away": "A",
+  "opponent": "Uruguay",
+  "competition": "Friendly",
+  "score_arg_first": "1-2",
+  "verified": "verified",
+  "reads": [
+   "en Wikipedia Argentina national football team results (1960-1979)",
+   "RSSSF Argentina national team archive (arg-intres)"
+  ],
+  "note": "Date, city, opponent, score identical in en results page and RSSSF official list; wording of competition differs only by language. Stadium from en only (RSSSF prints city only).",
+  "confidence": "reference",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.rsssf.org/tablesa/arg-intres.html"
+  ]
+ },
+ {
+  "id": "nat-arg-1970-10-22-paraguay",
+  "date": "1970-10-22",
+  "venue": null,
+  "city": "Asuncion",
+  "home_away": "A",
+  "opponent": "Paraguay",
+  "competition": "Friendly",
+  "score_arg_first": "1-1",
+  "verified": "verified",
+  "reads": [
+   "en Wikipedia Argentina national football team results (1960-1979)",
+   "RSSSF Argentina national team archive (arg-intres)"
+  ],
+  "note": "Date, city, opponent, score identical in en results page and RSSSF official list; wording of competition differs only by language. en prints city only (no stadium).",
+  "confidence": "reference",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.rsssf.org/tablesa/arg-intres.html"
+  ]
+ },
+ {
+  "id": "nat-arg-1971-01-08-france",
+  "date": "1971-01-08",
+  "venue": "Boca Juniors Stadium",
+  "city": "Buenos Aires",
+  "home_away": "H",
+  "opponent": "France",
+  "competition": "Friendly",
+  "score_arg_first": "3-4",
+  "verified": "verified",
+  "reads": [
+   "en Wikipedia Argentina national football team results (1960-1979)",
+   "RSSSF Argentina national team archive (arg-intres)"
+  ],
+  "note": "Date, city, opponent, score identical in en results page and RSSSF official list; wording of competition differs only by language. Stadium from en only (RSSSF prints city only).",
+  "confidence": "reference",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.rsssf.org/tablesa/arg-intres.html"
+  ]
+ },
+ {
+  "id": "nat-arg-1971-01-13-france",
+  "date": "1971-01-13",
+  "venue": null,
+  "city": "Mar del Plata",
+  "home_away": "H",
+  "opponent": "France",
+  "competition": "Friendly",
+  "score_arg_first": "2-0",
+  "verified": "verified",
+  "reads": [
+   "en Wikipedia Argentina national football team results (1960-1979)",
+   "RSSSF Argentina national team archive (arg-intres)"
+  ],
+  "note": "Date, city, opponent, score identical in en results page and RSSSF official list; wording of competition differs only by language. en prints city only (no stadium).",
+  "confidence": "reference",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.rsssf.org/tablesa/arg-intres.html"
+  ]
+ },
+ {
+  "id": "nat-arg-1971-07-04-paraguay",
+  "date": "1971-07-04",
+  "venue": "Estadio Defensores del Chaco",
+  "city": "Asuncion",
+  "home_away": "A",
+  "opponent": "Paraguay",
+  "competition": "Copa Rosa Chevallier Boutell",
+  "score_arg_first": "1-1",
+  "verified": "verified",
+  "reads": [
+   "en Wikipedia Argentina national football team results (1960-1979)",
+   "RSSSF Argentina national team archive (arg-intres)"
+  ],
+  "note": "Date, city, opponent, score identical in en results page and RSSSF official list; wording of competition differs only by language. Stadium from en only (RSSSF prints city only).",
+  "confidence": "reference",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.rsssf.org/tablesa/arg-intres.html"
+  ]
+ },
+ {
+  "id": "nat-arg-1971-07-09-paraguay",
+  "date": "1971-07-09",
+  "venue": "Estadio Lisandro de la Torre",
+  "city": "Rosario",
+  "home_away": "H",
+  "opponent": "Paraguay",
+  "competition": "Copa Rosa Chevallier Boutell",
+  "score_arg_first": "1-0",
+  "verified": "verified",
+  "reads": [
+   "en Wikipedia Argentina national football team results (1960-1979)",
+   "RSSSF Argentina national team archive (arg-intres)"
+  ],
+  "note": "Date, city, opponent, score identical in en results page and RSSSF official list; wording of competition differs only by language. Stadium from en only (RSSSF prints city only).",
+  "confidence": "reference",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.rsssf.org/tablesa/arg-intres.html"
+  ]
+ },
+ {
+  "id": "nat-arg-1971-07-14-uruguay",
+  "date": "1971-07-14",
+  "venue": "Boca Juniors Stadium",
+  "city": "Buenos Aires",
+  "home_away": "H",
+  "opponent": "Uruguay",
+  "competition": "Copa Lipton",
+  "score_arg_first": "1-0",
+  "verified": "verified",
+  "reads": [
+   "en Wikipedia Argentina national football team results (1960-1979)",
+   "RSSSF Argentina national team archive (arg-intres)"
+  ],
+  "note": "Date, city, opponent, score identical in en results page and RSSSF official list; wording of competition differs only by language. Stadium from en only (RSSSF prints city only).",
+  "confidence": "reference",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.rsssf.org/tablesa/arg-intres.html"
+  ]
+ },
+ {
+  "id": "nat-arg-1971-07-18-uruguay",
+  "date": "1971-07-18",
+  "venue": "Estadio Centenario",
+  "city": "Montevideo",
+  "home_away": "A",
+  "opponent": "Uruguay",
+  "competition": "Copa Lipton",
+  "score_arg_first": "1-1",
+  "verified": "verified",
+  "reads": [
+   "en Wikipedia Argentina national football team results (1960-1979)",
+   "RSSSF Argentina national team archive (arg-intres)"
+  ],
+  "note": "Date, city, opponent, score identical in en results page and RSSSF official list; wording of competition differs only by language. Stadium from en only (RSSSF prints city only).",
+  "confidence": "reference",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.rsssf.org/tablesa/arg-intres.html"
+  ]
+ },
+ {
+  "id": "nat-arg-1971-07-21-chile",
+  "date": "1971-07-21",
+  "venue": "Estadio Nacional",
+  "city": "Santiago",
+  "home_away": "A",
+  "opponent": "Chile",
+  "competition": "Copa Carlos Dittborn",
+  "score_arg_first": "2-2",
+  "verified": "verified",
+  "reads": [
+   "en Wikipedia Argentina national football team results (1960-1979)",
+   "RSSSF Argentina national team archive (arg-intres)"
+  ],
+  "note": "Date, city, opponent, score identical in en results page and RSSSF official list; wording of competition differs only by language. Stadium from en only (RSSSF prints city only).",
+  "confidence": "reference",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.rsssf.org/tablesa/arg-intres.html"
+  ]
+ },
+ {
+  "id": "nat-arg-1971-07-28-brazil",
+  "date": "1971-07-28",
+  "venue": "Estadio Monumental",
+  "city": "Buenos Aires",
+  "home_away": "H",
+  "opponent": "Brazil",
+  "competition": "Copa Julio Argentino Roca",
+  "score_arg_first": "1-1",
+  "verified": "verified",
+  "reads": [
+   "en Wikipedia Argentina national football team results (1960-1979)",
+   "RSSSF Argentina national team archive (arg-intres)"
+  ],
+  "note": "Date, city, opponent, score identical in en results page and RSSSF official list; wording of competition differs only by language. Stadium from en only (RSSSF prints city only).",
+  "confidence": "reference",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.rsssf.org/tablesa/arg-intres.html"
+  ]
+ },
+ {
+  "id": "nat-arg-1971-07-31-brazil",
+  "date": "1971-07-31",
+  "venue": "Estadio Monumental",
+  "city": "Buenos Aires",
+  "home_away": "H",
+  "opponent": "Brazil",
+  "competition": "Copa Julio Argentino Roca",
+  "score_arg_first": "2-2",
+  "verified": "verified",
+  "reads": [
+   "en Wikipedia Argentina national football team results (1960-1979)",
+   "RSSSF Argentina national team archive (arg-intres)"
+  ],
+  "note": "Date, city, opponent, score identical in en results page and RSSSF official list; wording of competition differs only by language. Stadium from en only (RSSSF prints city only).",
+  "confidence": "reference",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.rsssf.org/tablesa/arg-intres.html"
+  ]
+ },
+ {
+  "id": "nat-arg-1971-08-04-chile",
+  "date": "1971-08-04",
+  "venue": "Boca Juniors Stadium",
+  "city": "Buenos Aires",
+  "home_away": "H",
+  "opponent": "Chile",
+  "competition": "Copa Carlos Dittborn",
+  "score_arg_first": "1-0",
+  "verified": "verified",
+  "reads": [
+   "en Wikipedia Argentina national football team results (1960-1979)",
+   "RSSSF Argentina national team archive (arg-intres)"
+  ],
+  "note": "Date, city, opponent, score identical in en results page and RSSSF official list; wording of competition differs only by language. Stadium from en only (RSSSF prints city only).",
+  "confidence": "reference",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.rsssf.org/tablesa/arg-intres.html"
+  ]
+ },
+ {
+  "id": "nat-arg-1972-05-25-paraguay",
+  "date": "1972-05-25",
+  "venue": null,
+  "city": "Salta",
+  "home_away": "H",
+  "opponent": "Paraguay",
+  "competition": "Friendly",
+  "score_arg_first": "0-0",
+  "verified": "verified",
+  "reads": [
+   "en Wikipedia Argentina national football team results (1960-1979)",
+   "RSSSF Argentina national team archive (arg-intres)"
+  ],
+  "note": "Date, city, opponent, score identical in en results page and RSSSF official list; wording of competition differs only by language. en prints city only (no stadium).",
+  "confidence": "reference",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.rsssf.org/tablesa/arg-intres.html"
+  ]
+ },
+ {
+  "id": "nat-arg-1972-05-31-chile",
+  "date": "1972-05-31",
+  "venue": "Estadio Nacional",
+  "city": "Santiago",
+  "home_away": "A",
+  "opponent": "Chile",
+  "competition": "Copa Carlos Dittborn",
+  "score_arg_first": "4-3",
+  "verified": "verified",
+  "reads": [
+   "en Wikipedia Argentina national football team results (1960-1979)",
+   "RSSSF Argentina national team archive (arg-intres)"
+  ],
+  "note": "Date, city, opponent, score identical in en results page and RSSSF official list; wording of competition differs only by language. Stadium from en only (RSSSF prints city only).",
+  "confidence": "reference",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.rsssf.org/tablesa/arg-intres.html"
+  ]
+ },
+ {
+  "id": "nat-arg-1972-06-22-colombia",
+  "date": "1972-06-22",
+  "venue": "Estadio Fonte Nova",
+  "city": "Salvador",
+  "home_away": "N",
+  "opponent": "Colombia",
+  "competition": "Brazil Independence Cup",
+  "score_arg_first": "4-1",
+  "verified": "verified",
+  "reads": [
+   "en Wikipedia Argentina national football team results (1960-1979)",
+   "RSSSF Argentina national team archive (arg-intres)"
+  ],
+  "note": "Date, city, opponent, score identical in en results page and RSSSF official list; wording of competition differs only by language. Stadium from en only (RSSSF prints city only).",
+  "confidence": "reference",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.rsssf.org/tablesa/arg-intres.html"
+  ]
+ },
+ {
+  "id": "nat-arg-1972-06-25-france",
+  "date": "1972-06-25",
+  "venue": "Estadio Fonte Nova",
+  "city": "Salvador",
+  "home_away": "N",
+  "opponent": "France",
+  "competition": "Brazil Independence Cup",
+  "score_arg_first": "0-0",
+  "verified": "verified",
+  "reads": [
+   "en Wikipedia Argentina national football team results (1960-1979)",
+   "RSSSF Argentina national team archive (arg-intres)"
+  ],
+  "note": "Date, city, opponent, score identical in en results page and RSSSF official list; wording of competition differs only by language. Stadium from en only (RSSSF prints city only).",
+  "confidence": "reference",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.rsssf.org/tablesa/arg-intres.html"
+  ]
+ },
+ {
+  "id": "nat-arg-1972-06-29-portugal",
+  "date": "1972-06-29",
+  "venue": "Maracana Stadium",
+  "city": "Rio de Janeiro",
+  "home_away": "N",
+  "opponent": "Portugal",
+  "competition": "Brazil Independence Cup",
+  "score_arg_first": "1-3",
+  "verified": "verified",
+  "reads": [
+   "en Wikipedia Argentina national football team results (1960-1979)",
+   "RSSSF Argentina national team archive (arg-intres)"
+  ],
+  "note": "Date, city, opponent, score identical in en results page and RSSSF official list; wording of competition differs only by language. Stadium from en only (RSSSF prints city only).",
+  "confidence": "reference",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.rsssf.org/tablesa/arg-intres.html"
+  ]
+ },
+ {
+  "id": "nat-arg-1972-07-02-soviet",
+  "date": "1972-07-02",
+  "venue": "Mineirao",
+  "city": "Belo Horizonte",
+  "home_away": "N",
+  "opponent": "Soviet Union",
+  "competition": "Brazil Independence Cup",
+  "score_arg_first": "1-0",
+  "verified": "verified",
+  "reads": [
+   "en Wikipedia Argentina national football team results (1960-1979)",
+   "RSSSF Argentina national team archive (arg-intres)"
+  ],
+  "note": "Date, city, opponent, score identical in en results page and RSSSF official list; wording of competition differs only by language. Stadium from en only (RSSSF prints city only).",
+  "confidence": "reference",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.rsssf.org/tablesa/arg-intres.html"
+  ]
+ },
+ {
+  "id": "nat-arg-1972-07-06-uruguay",
+  "date": "1972-07-06",
+  "venue": "Estadio Beira-Rio",
+  "city": "Porto Alegre",
+  "home_away": "N",
+  "opponent": "Uruguay",
+  "competition": "Brazil Independence Cup",
+  "score_arg_first": "1-0",
+  "verified": "verified",
+  "reads": [
+   "en Wikipedia Argentina national football team results (1960-1979)",
+   "RSSSF Argentina national team archive (arg-intres)"
+  ],
+  "note": "Date, city, opponent, score identical in en results page and RSSSF official list; wording of competition differs only by language. Stadium from en only (RSSSF prints city only).",
+  "confidence": "reference",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.rsssf.org/tablesa/arg-intres.html"
+  ]
+ },
+ {
+  "id": "nat-arg-1972-07-09-yugoslavia",
+  "date": "1972-07-09",
+  "venue": "Maracana Stadium",
+  "city": "Rio de Janeiro",
+  "home_away": "N",
+  "opponent": "Yugoslavia",
+  "competition": "Brazil Independence Cup",
+  "score_arg_first": "2-4",
+  "verified": "verified",
+  "reads": [
+   "en Wikipedia Argentina national football team results (1960-1979)",
+   "RSSSF Argentina national team archive (arg-intres)"
+  ],
+  "note": "Date, city, opponent, score identical in en results page and RSSSF official list; wording of competition differs only by language. Stadium from en only (RSSSF prints city only).",
+  "confidence": "reference",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.rsssf.org/tablesa/arg-intres.html"
+  ]
+ },
+ {
+  "id": "nat-arg-1972-09-27-chile",
+  "date": "1972-09-27",
+  "venue": "Jose Amalfitani Stadium",
+  "city": "Buenos Aires",
+  "home_away": "H",
+  "opponent": "Chile",
+  "competition": "Copa Carlos Dittborn",
+  "score_arg_first": "2-0",
+  "verified": "verified",
+  "reads": [
+   "en Wikipedia Argentina national football team results (1960-1979)",
+   "RSSSF Argentina national team archive (arg-intres)"
+  ],
+  "note": "Date, city, opponent, score identical in en results page and RSSSF official list; wording of competition differs only by language. Stadium from en only (RSSSF prints city only).",
+  "confidence": "reference",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.rsssf.org/tablesa/arg-intres.html"
+  ]
+ },
+ {
+  "id": "nat-arg-1972-10-11-spain",
+  "date": "1972-10-11",
+  "venue": "Santiago Bernabeu Stadium",
+  "city": "Madrid",
+  "home_away": "A",
+  "opponent": "Spain",
+  "competition": "Copa Hispanidad",
+  "score_arg_first": "0-1",
+  "verified": "verified",
+  "reads": [
+   "en Wikipedia Argentina national football team results (1960-1979)",
+   "RSSSF Argentina national team archive (arg-intres)"
+  ],
+  "note": "Date, city, opponent, score identical in en results page and RSSSF official list; wording of competition differs only by language. Stadium from en only (RSSSF prints city only).",
+  "confidence": "reference",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.rsssf.org/tablesa/arg-intres.html"
+  ]
+ },
+ {
+  "id": "nat-arg-1972-10-25-peru",
+  "date": "1972-10-25",
+  "venue": "Estadio Nacional",
+  "city": "Lima",
+  "home_away": "A",
+  "opponent": "Peru",
+  "competition": "Copa Ramon Castilla",
+  "score_arg_first": "2-0",
+  "verified": "verified",
+  "reads": [
+   "en Wikipedia Argentina national football team results (1960-1979)",
+   "RSSSF Argentina national team archive (arg-intres)"
+  ],
+  "note": "Date, city, opponent, score identical in en results page and RSSSF official list; wording of competition differs only by language. Stadium from en only (RSSSF prints city only).",
+  "confidence": "reference",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.rsssf.org/tablesa/arg-intres.html"
+  ]
+ }
+]
