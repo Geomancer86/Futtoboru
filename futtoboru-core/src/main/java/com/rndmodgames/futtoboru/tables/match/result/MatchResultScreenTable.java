@@ -1123,7 +1123,7 @@ public class MatchResultScreenTable extends VisTable {
         addFact(facts, LanguageModLoader.getValue("match_venue"), venueName);
         addFact(facts, LanguageModLoader.getValue("match_type_label"), matchType);
         addFact(facts, LanguageModLoader.getValue("match_attendance"), attendance);
-        addGateFacts(facts, match, homeClub); // POST-MATCH-GATE: the secretary's own home matches only
+        addGateFacts(facts, match, homeClub, ground); // POST-MATCH-GATE-2: the secretary's own matches, home and away
         if (ground != null && ground.getCapacity() != null) {
             // STARS-04 (D46): the ground's size as a word (and its stars), the figure only with "Show figures"
             addFact(facts, LanguageModLoader.getValue("match_capacity"), com.rndmodgames.futtoboru.tables.club.GroundRating
@@ -1464,20 +1464,56 @@ public class MatchResultScreenTable extends VisTable {
     static final String GATE_NAME = "result-gate-money";
     static final String GATE_NOTE_NAME = "result-gate-note";
 
-    /** POST-MATCH-GATE: for the secretary's home match, the gate money and the assistant's crowd note (display only). */
-    private void addGateFacts(VisTable facts, Match match, Club homeClub) {
+    /** POST-MATCH-GATE-2: the name of the ground-fill line (tests) */
+    static final String GATE_FILL_NAME = "result-gate-fill";
+
+    /**
+     * POST-MATCH-GATE / -2: for the secretary's match, home or away: the gross gate, the League levy and visitors'
+     * share the books hold, the club's own take, how full the ground was, and (home only) the assistant's crowd note.
+     * Display only: every sum is read from the ledger rows the gate rules booked.
+     */
+    private void addGateFacts(VisTable facts, Match match, Club homeClub, Stadium ground) {
         com.rndmodgames.futtoboru.system.SaveGame save = game.getSession().getGame();
-        if (save == null || homeClub == null || homeClub != save.getCurrentClub() || NeutralVenues.isNeutral(match)
+        Club me = save != null ? save.getCurrentClub() : null;
+        if (me == null || homeClub == null || NeutralVenues.isNeutral(match)
                 || match.getMatchRevenue() == null || match.getAttendance() == null) {
             return;
         }
-        com.rndmodgames.futtoboru.engine.finances.GateNote.Note note =
-                com.rndmodgames.futtoboru.engine.finances.GateNote.of(save, homeClub, match);
-        WrapLabel money = new WrapLabel(com.rndmodgames.futtoboru.engine.finances.GateNote.gateText(homeClub, match));
+        boolean home = me == homeClub;
+        if (!home && !(match.getAwayClubId() != null && match.getAwayClubId().equals(me.getId()))) {
+            return;
+        }
+        com.rndmodgames.futtoboru.engine.finances.GateFacts.Facts gate =
+                com.rndmodgames.futtoboru.engine.finances.GateFacts.of(me, homeClub, match, ground);
+        if (gate == null) {
+            return;
+        }
+        addFact(facts, LanguageModLoader.getValue("pmg_gross_label"),
+                com.rndmodgames.futtoboru.engine.finances.BookMoney.text(me, gate.gross()));
+        if (gate.levy().signum() > 0) {
+            addFact(facts, LanguageModLoader.getValue("pmg_levy_label"),
+                    com.rndmodgames.futtoboru.engine.finances.BookMoney.text(me, gate.levy()));
+        }
+        if (gate.visitorsShare().signum() != 0) {
+            addFact(facts, LanguageModLoader.getValue(gate.visitorsShare().signum() < 0 ? "pmg_share_paid_label"
+                    : "pmg_share_got_label"), com.rndmodgames.futtoboru.engine.finances.BookMoney.text(me,
+                            gate.visitorsShare().abs()));
+        }
+        WrapLabel money = new WrapLabel(com.rndmodgames.futtoboru.engine.finances.BookMoney.text(me, gate.take()));
         money.setName(GATE_NAME);
-        facts.add(CompetitionUi.dim(LanguageModLoader.getValue("pmg_gate_label"))).left().width(UiTheme.size("col.long"))
-                .padTop(UiTheme.space("xxs"));
+        facts.add(CompetitionUi.dim(LanguageModLoader.getValue(home ? "pmg_gate_label" : "pmg_take_label"))).left()
+                .width(UiTheme.size("col.long")).padTop(UiTheme.space("xxs"));
         facts.add(money).left().padTop(UiTheme.space("xxs")).row();
+        String fill = com.rndmodgames.futtoboru.engine.finances.GateFacts.fillText(gate);
+        if (!fill.isEmpty()) {
+            WrapLabel fillLabel = new WrapLabel(fill);
+            fillLabel.setName(GATE_FILL_NAME);
+            facts.add(CompetitionUi.dim(LanguageModLoader.getValue("pmg_fill_label"))).left()
+                    .width(UiTheme.size("col.long")).padTop(UiTheme.space("xxs"));
+            facts.add(fillLabel).left().padTop(UiTheme.space("xxs")).row();
+        }
+        com.rndmodgames.futtoboru.engine.finances.GateNote.Note note = home
+                ? com.rndmodgames.futtoboru.engine.finances.GateNote.of(save, homeClub, match) : null;
         if (note != null) {
             WrapLabel words = new WrapLabel(com.rndmodgames.futtoboru.engine.finances.GateNote.words(homeClub, note));
             words.setName(GATE_NOTE_NAME);
