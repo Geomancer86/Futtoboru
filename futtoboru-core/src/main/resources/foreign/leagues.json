@@ -24,7 +24,6 @@
       "from": 1967,
       "first": {
         "id": "argentine-metropolitano",
-        "zones": 2,
         "finalGroundClub": "san-lorenzo-de-almagro",
         "formatSources": [
           "RSSSF arg67 (two zones of 11, interzonal round)",
@@ -80,6 +79,90 @@
               "es.wikipedia.org Campeonato Metropolitano/Nacional 1972 (Argentina), infobox Fecha de inicio"
             ]
           }
+        ],
+        "stages": [
+          {
+            "from": "1967",
+            "until": "1967",
+            "stages": [
+              {
+                "kind": "zones",
+                "zones": 2,
+                "qualify": 2
+              },
+              {
+                "kind": "semi-finals"
+              },
+              {
+                "kind": "final"
+              }
+            ],
+            "sources": [
+              "RSSSF arg67 (two groups of 11, 1-2 semifinal, 3-6 Nacional)",
+              "es.wikipedia.org Campeonato Metropolitano 1967"
+            ]
+          },
+          {
+            "from": "1968",
+            "until": "1968",
+            "stages": [
+              {
+                "kind": "zones",
+                "zones": 2,
+                "qualify": 2
+              },
+              {
+                "kind": "semi-finals"
+              },
+              {
+                "kind": "final"
+              }
+            ],
+            "sources": [
+              "RSSSF arg68 (groups A and B of 11; 1-2 semifinal; semifinals 31 Jul-1 Aug, final 4 Aug)",
+              "en.wikipedia.org 1968 Argentine Primera Division (22 in two groups of 11)"
+            ]
+          },
+          {
+            "from": "1969",
+            "until": "1969",
+            "stages": [
+              {
+                "kind": "zones",
+                "zones": 2,
+                "qualify": 2
+              },
+              {
+                "kind": "semi-finals"
+              },
+              {
+                "kind": "final"
+              }
+            ],
+            "sources": [
+              "RSSSF arg69 (groups A and B of 11; 1-2 semifinal; semifinals 2-3 Jul, final 6 Jul)",
+              "en.wikipedia.org 1969 Argentine Primera Division (22 in two groups of 11)"
+            ]
+          },
+          {
+            "from": "1970",
+            "until": "1972",
+            "stages": [
+              {
+                "kind": "zones",
+                "zones": 2,
+                "qualify": 2
+              },
+              {
+                "kind": "semi-finals"
+              },
+              {
+                "kind": "final"
+              }
+            ],
+            "confidence": "placeholder",
+            "notes": "the 1970-72 formats (Metropolitano one table; Nacional zones and knock-out) are not modelled: the 1967 shape is kept (placeholder, D30)"
+          }
         ]
       },
       "second": {
@@ -133,6 +216,73 @@
             "sources": [
               "es.wikipedia.org Campeonato Metropolitano/Nacional 1972 (Argentina), infobox Fecha de inicio"
             ]
+          }
+        ],
+        "stages": [
+          {
+            "from": "1967",
+            "until": "1967",
+            "stages": [
+              {
+                "kind": "round-robin",
+                "clubs": 16
+              }
+            ],
+            "sources": [
+              "RSSSF arg67 (16 clubs, single round-robin, 15 matches each, no playoff: Independiente 26, Estudiantes 24)"
+            ]
+          },
+          {
+            "from": "1968",
+            "until": "1968",
+            "stages": [
+              {
+                "kind": "round-robin",
+                "clubs": 16
+              },
+              {
+                "kind": "playoff",
+                "position": 1,
+                "legs": 1
+              }
+            ],
+            "sources": [
+              "RSSSF arg68 (16 clubs, 15 matches each; Velez, River Plate and Racing level on 22 points played a three-team playoff 19-29 Dec, Velez champion)",
+              "en.wikipedia.org 1968 Argentine Primera Division (playoff of the three clubs level on points)"
+            ],
+            "notes": "a playoff is played only when clubs are level on points at the position; each pair meets once (3 matches for three clubs); dates 3 days apart and venues are placeholder (D30), the page prints no tie rule"
+          },
+          {
+            "from": "1969",
+            "until": "1969",
+            "stages": [
+              {
+                "kind": "round-robin",
+                "clubs": 18
+              },
+              {
+                "kind": "playoff",
+                "position": 2,
+                "legs": 2
+              }
+            ],
+            "sources": [
+              "RSSSF arg69 (18 clubs, 17 rounds; second-place playoff River Plate v San Lorenzo, two legs, 17 and 21 Dec)",
+              "en.wikipedia.org 1969 Argentine Primera Division (Nacional 18 teams, 17 matches each)"
+            ],
+            "notes": "18 = 12 Metropolitano + the Petit winner + 5 regional clubs (the Petit and the Regional are not played: the qualification row fills them, placeholder); a playoff is played only when clubs are level on points for second place, two legs home and away; dates are placeholder (D30)"
+          },
+          {
+            "from": "1970",
+            "until": "1972",
+            "stages": [
+              {
+                "kind": "round-robin",
+                "clubs": 16
+              }
+            ],
+            "confidence": "placeholder",
+            "notes": "the 1970-72 Nacional formats (zones of 10-14 and knock-out) are not modelled: one round of 16 is kept (placeholder, D30)"
           }
         ]
       },

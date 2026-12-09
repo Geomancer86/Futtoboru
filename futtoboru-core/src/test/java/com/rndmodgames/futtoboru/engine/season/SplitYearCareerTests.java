@@ -31,6 +31,7 @@ import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.Person;
 import com.rndmodgames.futtoboru.data.Profession;
 import com.rndmodgames.futtoboru.data.Season;
+import com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues;
 import com.rndmodgames.futtoboru.engine.simulation.MatchResultRecorder;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.history.HistoryEntry;
@@ -62,7 +63,7 @@ class SplitYearCareerTests extends BaseTest {
     record Year(int clubs, List<Integer> zoneSizes, LocalDate opening, LocalDate lastZoneDay, int zoneMatches,
             List<LocalDate> semiDays, LocalDate finalDay, String finalVenue, Long metroChampion, int metroTable,
             int nacionalClubs, int nacionalMatches, LocalDate nacionalOpening, LocalDate nacionalLast,
-            Long nacionalChampion, boolean nacionalBeforeFinal, boolean playerClubPlays) {
+            Long nacionalChampion, boolean nacionalBeforeFinal, boolean playerClubPlays, int playoffMatches) {
     }
 
     @BeforeAll
@@ -89,10 +90,10 @@ class SplitYearCareerTests extends BaseTest {
             finishByHand(year, true);
             rollInto(year + 1);
         }
-        for (int year = 1967; year <= 1968; year++) {
+        for (int year = 1967; year <= 1969; year++) {
             years.put(year, playSplitYear(year));
             finishByHand(year, false);
-            if (year < 1968) {
+            if (year < 1969) {
                 rollInto(year + 1);
             }
         }
@@ -200,10 +201,15 @@ class SplitYearCareerTests extends BaseTest {
         LocalDate nacOpening = nac.stream().map(m -> m.getMatchDateTime().toLocalDate()).min(LocalDate::compareTo).get();
         LocalDate nacLast = nac.stream().map(m -> m.getMatchDateTime().toLocalDate()).max(LocalDate::compareTo).get();
         day(nacLast);
+        // ARG67-13: a tied position goes to the year's playoff stage (a tie is not forced: the scores are fixed by id)
+        List<Match> playoff = playUntil(LocalDate.of(year, 12, 31), SplitYear.PLAYOFF);
+        if (!playoff.isEmpty()) {
+            day(playoff.stream().map(m -> m.getMatchDateTime().toLocalDate()).max(LocalDate::compareTo).get());
+        }
         return new Year(primera.getLeagueClubs().size(), sizes, opening, last, zone.size(), semiDays, finalDay,
                 fin.isEmpty() ? null : fin.get(0).getVenue(), metro.getChampionsId(), metro.getFinalStandings().size(),
                 nacional.getParticipantClubsIds().size(), nac.size(), nacOpening, nacLast, nacional.getChampionsId(),
-                nacionalBefore, ownPlays);
+                nacionalBefore, ownPlays, playoff.size());
     }
 
     @Test
@@ -237,12 +243,19 @@ class SplitYearCareerTests extends BaseTest {
     }
 
     @Test
-    void theNacionalHas16Clubs120MatchesAndOneChampion() {
+    void theNacionalMatchesItsStageBlockAndHasOneChampion() {
         for (Map.Entry<Integer, Year> e : years.entrySet()) {
             Year y = e.getValue();
-            assertEquals(16, y.nacionalClubs());
-            assertEquals(120, y.nacionalMatches(), "one round of 16");
-            assertNotNull(y.nacionalChampion());
+            ForeignLeagues.Split split = ForeignLeagues.split(ForeignLeagues.ARGENTINA, e.getKey());
+            int clubs = split.second(e.getKey(), ForeignLeagues.Split.ROUND_ROBIN).clubs(); // ARG67-13: 16, 16, 18
+            assertEquals(clubs, y.nacionalClubs(), e.getKey() + " clubs");
+            assertEquals(clubs * (clubs - 1) / 2, y.nacionalMatches(), "one round of " + clubs);
+            assertNotNull(y.nacionalChampion(), e.getKey() + " champion decided");
+            ForeignLeagues.Split.Stage po = split.second(e.getKey(), ForeignLeagues.Split.PLAYOFF);
+            assertTrue(po != null || y.playoffMatches() == 0, "no playoff stage, no playoff match");
+            CompetitionEdition ed = SplitYear.nacionalOf(game, ForeignLeagues.ARGENTINA, e.getKey());
+            assertEquals(clubs, ed.getFinalStandings().size());
+            assertEquals(ed.getFinalStandings().get(0).getClubId(), y.nacionalChampion());
             assertEquals(com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.split(com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.ARGENTINA, e.getKey())
                     .secondOpening(e.getKey()), y.nacionalOpening(), "the year's printed opening (ER66-06c)");
         }
@@ -267,7 +280,8 @@ class SplitYearCareerTests extends BaseTest {
                         && !game.getClubById(c.getId()).getPlayers().isEmpty(), dataId + " has a squad");
                 primera.add(c.getId());
             }
-            assertEquals(12, clubs.stream().filter(id -> !primera.contains(id)).count(), "12 of the Metropolitano");
+            assertEquals(ForeignLeagues.split(ForeignLeagues.ARGENTINA, year).secondClubs(year) - primera.size(),
+                    clubs.stream().filter(id -> !primera.contains(id)).count(), "the rest from the Metropolitano");
         }
     }
 
