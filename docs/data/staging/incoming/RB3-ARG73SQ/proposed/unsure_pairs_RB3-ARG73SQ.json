@@ -1,0 +1,1379 @@
+[
+  {
+    "season": 1973,
+    "club": "racing-club-avellaneda",
+    "printed": "Ricardo Enrique TRONCONE",
+    "id": "ricardo-enrique-troncone-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "racing-club-avellaneda",
+    "printed": "Roberto Aldo SALVATIERRA",
+    "id": "roberto-aldo-salvatierra-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "racing-club-avellaneda",
+    "printed": "Oscar Miguel MALBERNAT",
+    "id": "oscar-miguel-malbernat-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "racing-club-avellaneda",
+    "printed": "Néstor Leonel SCOTTA",
+    "id": "nestor-leonel-scotta-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "racing-club-avellaneda",
+    "printed": "Francisco Amancio RIVADERO",
+    "id": "francisco-amancio-rivadero-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "racing-club-avellaneda",
+    "printed": "Ramón Roberto NOGUERA",
+    "id": "ramon-roberto-noguera-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "racing-club-avellaneda",
+    "printed": "José María GATTI",
+    "id": "jose-maria-gatti-1948",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "racing-club-avellaneda",
+    "printed": "Carlos Vicente SQUEO",
+    "id": "carlos-squeo-1948",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1973,
+    "club": "racing-club-avellaneda",
+    "printed": "Miguel Ángel TOJO",
+    "id": "miguel-angel-tojo-1943",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "racing-club-avellaneda",
+    "printed": "Oscar Victor TROSSERO",
+    "id": "oscar-victor-trossero-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "racing-club-avellaneda",
+    "printed": "Oscar Domingo BLANCO",
+    "id": "oscar-domingo-blanco-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "colon-santa-fe",
+    "printed": "Raúl Armando GUEREÑO",
+    "id": "raul-armando-guereno-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "colon-santa-fe",
+    "printed": "Mario Héctor LAMBERTI",
+    "id": "mario-hector-lamberti-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "all-boys",
+    "printed": "Rubén Ramón PAIRA",
+    "id": "ruben-ramon-paira-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "all-boys",
+    "printed": "Rubén Norberto Diaz",
+    "id": "ruben-norberto-diaz-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "all-boys",
+    "printed": "Valentín Horacio SANCHEZ",
+    "id": "valentin-horacio-sanchez-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "all-boys",
+    "printed": "Omar Valentín BARGAS",
+    "id": "omar-valentin-bargas-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "all-boys",
+    "printed": "Luis Norberto BELVEDERE",
+    "id": "luis-norberto-belvedere-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "all-boys",
+    "printed": "Roberto PEREYRA",
+    "id": "roberto-pereyra-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "all-boys",
+    "printed": "José Santos ROMERO",
+    "id": "jose-santos-romero-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "all-boys",
+    "printed": "Victorino José VEGA",
+    "id": "victorino-jose-vega-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "all-boys",
+    "printed": "Jorge Alberto DRAGO",
+    "id": "jorge-alberto-drago-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "all-boys",
+    "printed": "Orlando Enrique GENOLET",
+    "id": "orlando-enrique-genolet-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "all-boys",
+    "printed": "Orlando Ramón GIMENEZ",
+    "id": "orlando-ramon-gimenez-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "all-boys",
+    "printed": "Juan Carlos LO BELLO",
+    "id": "juan-carlos-lo-bello-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "all-boys",
+    "printed": "Rubén Jorge IGLESIAS",
+    "id": "ruben-jorge-iglesias-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "all-boys",
+    "printed": "Luis Adolfo CONTA",
+    "id": "luis-adolfo-conta-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "all-boys",
+    "printed": "Ricardo Alberto GARCIA",
+    "id": "ricardo-alberto-garcia-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "all-boys",
+    "printed": "Carlos Raúl PANIZO",
+    "id": "carlos-raul-panizo-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "all-boys",
+    "printed": "Raúl Armando GUEREÑO",
+    "id": "raul-armando-guereno-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "san-lorenzo-de-almagro",
+    "printed": "Carlos José VEGLIO",
+    "id": "carlos-veglio-1946",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1973,
+    "club": "san-lorenzo-de-almagro",
+    "printed": "Oscar Alberto ORTIZ",
+    "id": "oscar-ortiz-1953",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1973,
+    "club": "san-lorenzo-de-almagro",
+    "printed": "Héctor Horacio SCOTTA",
+    "id": "hector-scotta-1950",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1973,
+    "club": "san-lorenzo-de-almagro",
+    "printed": "Jorge Mario OLGUIN",
+    "id": "jorge-olguin-1952",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1973,
+    "club": "san-lorenzo-de-almagro",
+    "printed": "Rubén Osvaldo DIAZ",
+    "id": "ruben-osvaldo-diaz-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "chacarita-juniors",
+    "printed": "Miguel Ángel CONVERTI",
+    "id": "miguel-angel-converti-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "chacarita-juniors",
+    "printed": "Ricardo José DE RIENZO",
+    "id": "ricardo-jose-de-rienzo-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "chacarita-juniors",
+    "printed": "Daniel Pedro CANTERO",
+    "id": "daniel-pedro-cantero-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "chacarita-juniors",
+    "printed": "Juan Carlos GUZMAN",
+    "id": "juan-carlos-guzman-1941",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "chacarita-juniors",
+    "printed": "Carlos Alberto CAPUTO",
+    "id": "carlos-alberto-caputo-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "chacarita-juniors",
+    "printed": "Roberto José SANTIAGO",
+    "id": "roberto-jose-santiago-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "ferro-carril-oeste",
+    "printed": "Héctor Ángel ARREGUI",
+    "id": "hector-arregui-1950",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1973,
+    "club": "ferro-carril-oeste",
+    "printed": "Juan Domingo Antonio ROCCHIA",
+    "id": "juan-domingo-antonio-rocchia-1951",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "ferro-carril-oeste",
+    "printed": "Carlos Ernesto ORIOLO",
+    "id": "carlos-ernesto-oriolo-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "ferro-carril-oeste",
+    "printed": "Juan Carlos NOCELLA",
+    "id": "juan-carlos-nocella-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "ferro-carril-oeste",
+    "printed": "Oscar Enrique HAACK",
+    "id": "oscar-enrique-haack-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "ferro-carril-oeste",
+    "printed": "Ernesto SUAREZ",
+    "id": "ernesto-suarez-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "ferro-carril-oeste",
+    "printed": "Pedro Rafael CONFESOR",
+    "id": "pedro-rafael-confesor-1945",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "ferro-carril-oeste",
+    "printed": "Pedro Vicente PATTI",
+    "id": "pedro-vicente-patti-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "ferro-carril-oeste",
+    "printed": "Norberto Ricardo GALLUZZO",
+    "id": "norberto-ricardo-galluzzo-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "ferro-carril-oeste",
+    "printed": "Jorge Mario ETCHETO",
+    "id": "jorge-mario-etcheto-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "estudiantes-la-plata",
+    "printed": "Rubén Délfor BEDOGNI",
+    "id": "ruben-bedogni-1944",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1973,
+    "club": "estudiantes-la-plata",
+    "printed": "Abraham Jorge AMADO",
+    "id": "abraham-jorge-amado-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "estudiantes-la-plata",
+    "printed": "Rubén Horacio GALLETTI",
+    "id": "ruben-horacio-galletti-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "estudiantes-la-plata",
+    "printed": "Ignacio Ramón PEÑA",
+    "id": "ignacio-ramon-pena-1949",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "estudiantes-la-plata",
+    "printed": "Dante MIRCOLI",
+    "id": "dante-mircoli-1947",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "estudiantes-la-plata",
+    "printed": "Daniel Mario ROMEO",
+    "id": "daniel-romeo-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1973,
+    "club": "estudiantes-la-plata",
+    "printed": "Juan Carlos CROCCI",
+    "id": "juan-carlos-crocci-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "estudiantes-la-plata",
+    "printed": "Carlos Alberto PANDOLFI",
+    "id": "carlos-alberto-pandolfi-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "newells-old-boys",
+    "printed": "Manuel Rosendo MAGAN",
+    "id": "manuel-rosendo-magan-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "newells-old-boys",
+    "printed": "José Luis PAVONI",
+    "id": "jose-luis-pavoni-1954",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "newells-old-boys",
+    "printed": "Eduardo Enrique ZOTTOLA",
+    "id": "eduardo-enrique-zottola-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "newells-old-boys",
+    "printed": "Héctor Mario BENTRON",
+    "id": "hector-mario-bentron-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "newells-old-boys",
+    "printed": "Hugo Daniel PROMANZIO",
+    "id": "hugo-daniel-promanzio-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "club-atletico-huracan",
+    "printed": "René Orlando HOUSEMAN",
+    "id": "rene-houseman-1953",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1973,
+    "club": "club-atletico-huracan",
+    "printed": "Carlos Alberto BABINGTON",
+    "id": "carlos-babington-1949",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1973,
+    "club": "club-atletico-huracan",
+    "printed": "Francisco Leónidas Nicolás DEL VALLE",
+    "id": "francisco-leonidas-nicolas-del-valle-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "argentinos-juniors",
+    "printed": "Carlos Alberto MONTENEGRO",
+    "id": "carlos-alberto-montenegro-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "argentinos-juniors",
+    "printed": "Carlos Ángel LOPEZ",
+    "id": "carlos-angel-lopez-1952",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "river-plate-buenos-aires",
+    "printed": "Reinaldo Carlos MERLO",
+    "id": "reinaldo-merlo-1950",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1973,
+    "club": "river-plate-buenos-aires",
+    "printed": "Enrique Ernesto WOLFF",
+    "id": "enrique-wolff-1949",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1973,
+    "club": "river-plate-buenos-aires",
+    "printed": "Norberto Osvaldo ALONSO",
+    "id": "norberto-alonso-1953",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1973,
+    "club": "river-plate-buenos-aires",
+    "printed": "Edgardo Roberto DI MEOLA",
+    "id": "edgardo-roberto-di-meola-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "river-plate-buenos-aires",
+    "printed": "Ernesto Enrique MASTRANGELO",
+    "id": "ernesto-mastrangelo-1948",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1973,
+    "club": "river-plate-buenos-aires",
+    "printed": "Daniel Germán ONEGA",
+    "id": "daniel-onega-1945",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1973,
+    "club": "river-plate-buenos-aires",
+    "printed": "Carlos Alberto MARTINEZ",
+    "id": "carlos-alberto-martinez-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "river-plate-buenos-aires",
+    "printed": "Sergio CIERRA",
+    "id": "sergio-cierra-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "river-plate-buenos-aires",
+    "printed": "Jorge Omar VAZQUEZ",
+    "id": "jorge-vazquez-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1973,
+    "club": "river-plate-buenos-aires",
+    "printed": "Ubaldo Matildo FILLOL",
+    "id": "ubaldo-fillol-1950",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1973,
+    "club": "river-plate-buenos-aires",
+    "printed": "Carlos José BARISIO",
+    "id": "carlos-barisio-1951",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1973,
+    "club": "boca-juniors",
+    "printed": "Jorge José BENITEZ",
+    "id": "jorge-benitez-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1973,
+    "club": "boca-juniors",
+    "printed": "Vicente Alberto PERNIA",
+    "id": "vicente-pernia-1949",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1973,
+    "club": "boca-juniors",
+    "printed": "Alberto César TARANTINI",
+    "id": "alberto-tarantini-1955",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1973,
+    "club": "boca-juniors",
+    "printed": "Carlos Alfredo GUERINI",
+    "id": "carlos-alfredo-guerini-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "boca-juniors",
+    "printed": "Andrés Arturo BERTOLOTTI",
+    "id": "andres-arturo-bertolotti-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "boca-juniors",
+    "printed": "Toribio Ramón ADORNO",
+    "id": "toribio-ramon-adorno-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "rosario-central",
+    "printed": "Carlos Daniel AIMAR",
+    "id": "carlos-aimar-1950",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1973,
+    "club": "rosario-central",
+    "printed": "Aurelio José PASCUTTINI",
+    "id": "aurelio-pascuttini-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1973,
+    "club": "rosario-central",
+    "printed": "Roberto Cecilio Raúl CABRAL",
+    "id": "roberto-cecilio-raul-cabral-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "rosario-central",
+    "printed": "Ángel Antonio LANDUCCI",
+    "id": "angel-landucci-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1973,
+    "club": "rosario-central",
+    "printed": "Luis Alberto GIRIBET",
+    "id": "luis-giribet-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1973,
+    "club": "rosario-central",
+    "printed": "Mario Estanislao KILLER",
+    "id": "mario-killer-1951",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1973,
+    "club": "rosario-central",
+    "printed": "Miguel Ángel LAINO",
+    "id": "miguel-angel-laino-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "gimnasia-y-esgrima-la-plata",
+    "printed": "Carlos Alberto DELLA SAVIA",
+    "id": "carlos-alberto-della-savia-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "gimnasia-y-esgrima-la-plata",
+    "printed": "Carlos Alberto BULLA",
+    "id": "carlos-alberto-bulla-1943",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "gimnasia-y-esgrima-la-plata",
+    "printed": "Mario Enrique ZANOTTI",
+    "id": "mario-enrique-zanotti-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "gimnasia-y-esgrima-la-plata",
+    "printed": "Hugo RIVERO",
+    "id": "hugo-rivero-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "gimnasia-y-esgrima-la-plata",
+    "printed": "Aldo Virgilio VILLAGRA",
+    "id": "aldo-virgilio-villagra-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "gimnasia-y-esgrima-la-plata",
+    "printed": "Eduardo Roberto MARASCO",
+    "id": "eduardo-marasco-1865-2",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1973,
+    "club": "gimnasia-y-esgrima-la-plata",
+    "printed": "Pedro Alfredo GALLINA",
+    "id": "pedro-alfredo-gallina-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "velez-sarsfield",
+    "printed": "Carlos Alberto FENOY",
+    "id": "carlos-alberto-fenoy-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "velez-sarsfield",
+    "printed": "Daniel José TAGLIANI",
+    "id": "daniel-jose-tagliani-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "velez-sarsfield",
+    "printed": "Rodolfo Antonio FUCCENECO",
+    "id": "rodolfo-antonio-fucceneco-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "velez-sarsfield",
+    "printed": "Oscar Ramón FORNARI",
+    "id": "oscar-fornari-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "velez-sarsfield",
+    "printed": "Roberto Domingo RIESTRA",
+    "id": "roberto-domingo-riestra-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "velez-sarsfield",
+    "printed": "Rubén Alberto FLORES",
+    "id": "ruben-alberto-flores-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "velez-sarsfield",
+    "printed": "Agustín Guillermo VILLAR DUARTE",
+    "id": "agustin-guillermo-villar-duarte-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "club-atletico-atlanta",
+    "printed": "Osvaldo CORTES",
+    "id": "osvaldo-roberto-cortes-1950",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1973,
+    "club": "club-atletico-atlanta",
+    "printed": "Miguel Ángel Salvador PAPPALARDO",
+    "id": "miguel-angel-salvador-pappalardo-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "club-atletico-atlanta",
+    "printed": "Ramón Gerardo LEDESMA",
+    "id": "ramon-gerardo-ledesma-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "club-atletico-atlanta",
+    "printed": "Miguel Ramón JESUS",
+    "id": "miguel-jesus-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1973,
+    "club": "club-atletico-independiente",
+    "printed": "Eduardo Antonio COMMISSO",
+    "id": "eduardo-commisso-1948",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1973,
+    "club": "club-atletico-independiente",
+    "printed": "Ricardo Elbio PAVONI",
+    "id": "ricardo-pavoni-1943",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1973,
+    "club": "club-atletico-independiente",
+    "printed": "Agustín Alberto BALBUENA",
+    "id": "agustin-balbuena-1945",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1973,
+    "club": "club-atletico-independiente",
+    "printed": "Francisco Pedro Manuel SA",
+    "id": "francisco-sa-1945",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1973,
+    "club": "club-atletico-independiente",
+    "printed": "Alejandro Estanislao SEMENEWICZ",
+    "id": "alejandro-semenewicz-1949",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1973,
+    "club": "club-atletico-independiente",
+    "printed": "Mario Rubén MENDOZA",
+    "id": "mario-mendoza-1949",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1973,
+    "club": "club-atletico-independiente",
+    "printed": "Ricardo Enrique BOCHINI",
+    "id": "ricardo-bochini-1954",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1973,
+    "club": "club-atletico-independiente",
+    "printed": "Eduardo Andrés MAGLIONI",
+    "id": "eduardo-maglioni-1946",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1973,
+    "club": "club-atletico-independiente",
+    "printed": "Héctor Jesús MARTINEZ",
+    "id": "hector-martinez-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1973,
+    "club": "club-atletico-independiente",
+    "printed": "Hugo José SAGGIORATTO",
+    "id": "hugo-saggioratto-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1973,
+    "club": "club-atletico-independiente",
+    "printed": "Carlos Alfredo GAY",
+    "id": "carlos-gay-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1973,
+    "club": "club-atletico-independiente",
+    "printed": "Juan Carlos MERLO",
+    "id": "juan-carlos-merlo-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "club-atletico-independiente",
+    "printed": "Osvaldo Miguel CARRICA",
+    "id": "osvaldo-carrica-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1973,
+    "club": "club-atletico-independiente",
+    "printed": "Ricardo César RUIZ MORENO",
+    "id": "ricardo-ruiz-moreno-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1973,
+    "club": "juventud-antoniana-salta",
+    "printed": "Ricardo Aniceto ROLDAN",
+    "id": "ricardo-aniceto-roldan-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "juventud-antoniana-salta",
+    "printed": "Pedro Oscar ALBORNOZ",
+    "id": "pedro-albornoz-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1973,
+    "club": "juventud-antoniana-salta",
+    "printed": "Ramón ROBLEDO",
+    "id": "ramon-robledo-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "juventud-antoniana-salta",
+    "printed": "Miguel Ramón JESUS",
+    "id": "miguel-ramon-jesus-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "juventud-antoniana-salta",
+    "printed": "Antonio SANSEVERINO",
+    "id": "antonio-sanseverino-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "cipolletti",
+    "printed": "Néstor José DELLA CECA",
+    "id": "nestor-jose-della-ceca-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "cipolletti",
+    "printed": "Marcelo Aníbal URTIAGA",
+    "id": "marcelo-anibal-urtiaga-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "cipolletti",
+    "printed": "Juan Eleuterio FLORES",
+    "id": "juan-eleuterio-flores-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "club-atletico-san-martin-mendoza",
+    "printed": "Juan Carlos PEREYRA",
+    "id": "juan-carlos-pereyra-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "club-atletico-san-martin-mendoza",
+    "printed": "Marcos Noé BECERRA",
+    "id": "marcos-noe-becerra-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "instituto-atletico-central-cordoba",
+    "printed": "Daniel Alberto WILLINGTON",
+    "id": "daniel-alberto-willington-1942",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "instituto-atletico-central-cordoba",
+    "printed": "Mario Roberto CARBALLO",
+    "id": "mario-roberto-carballo-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "instituto-atletico-central-cordoba",
+    "printed": "Miguel Ángel SALDAÑO",
+    "id": "miguel-angel-saldano-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "instituto-atletico-central-cordoba",
+    "printed": "Jorge Ramón BAEZ",
+    "id": "jorge-ramon-baez-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "club-atletico-san-martin-tucuman",
+    "printed": "Gualberto Vidal MUGIONE",
+    "id": "gualberto-vidal-mugione-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "club-atletico-san-martin-tucuman",
+    "printed": "Jorge Ubaldo TRAVERSO",
+    "id": "jorge-ubaldo-traverso-u",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "club-atletico-san-martin-tucuman",
+    "printed": "Luis Alberto CASSANO",
+    "id": "luis-alberto-cassano-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "club-atletico-san-martin-tucuman",
+    "printed": "Jorge Omar BERRIO",
+    "id": "jorge-omar-berrio-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "club-atletico-san-martin-tucuman",
+    "printed": "Ricardo Julio VILLA",
+    "id": "ricardo-julio-villa-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "san-lorenzo-mar-del-plata-1965",
+    "printed": "José MESSINA",
+    "id": "jose-messina-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "san-lorenzo-mar-del-plata-1965",
+    "printed": "Horacio Enrique TEISAIRE",
+    "id": "horacio-enrique-teisaire-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "san-lorenzo-mar-del-plata-1965",
+    "printed": "Néstor Aníbal BARU",
+    "id": "nestor-anibal-baru-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "san-lorenzo-mar-del-plata-1965",
+    "printed": "Norberto ETCHEVERRY",
+    "id": "norberto-etcheverry-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "san-lorenzo-mar-del-plata-1965",
+    "printed": "José Néstor MEIJA",
+    "id": "jose-nestor-meija-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "kimberley-mar-del-plata",
+    "printed": "Rubén MONTERO",
+    "id": "ruben-montero-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "kimberley-mar-del-plata",
+    "printed": "José Enrique OCAÑO",
+    "id": "jose-enrique-ocano-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "club-atletico-tucuman",
+    "printed": "Alberto Rubén GONZALEZ",
+    "id": "alberto-ruben-gonzalez-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "club-atletico-tucuman",
+    "printed": "José Demetrio SOLORZANO",
+    "id": "jose-demetrio-solorzano-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "club-atletico-tucuman",
+    "printed": "Francisco Antonio RUIZ",
+    "id": "francisco-antonio-ruiz-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "club-atletico-tucuman",
+    "printed": "Orlando Antonio ESPECHE",
+    "id": "orlando-antonio-espeche-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "club-atletico-tucuman",
+    "printed": "Juan Francisco CASTRO",
+    "id": "juan-francisco-castro-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "club-atletico-tucuman",
+    "printed": "Juan Carlos DIAZ",
+    "id": "juan-carlos-diaz-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "club-atletico-tucuman",
+    "printed": "Carlos Rafael CABALLERO",
+    "id": "carlos-rafaelcaballero-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "club-atletico-belgrano",
+    "printed": "Jorge Inocencio TEIJON",
+    "id": "jorge-inocencio-teijon-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "club-sportivo-independiente-rivadavia",
+    "printed": "Juan Carlos IBAÑEZ",
+    "id": "juan-carlos-ibanez-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "club-sportivo-independiente-rivadavia",
+    "printed": "José Héctor CABALEIRO",
+    "id": "jose-hector-cabaleiro-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "club-sportivo-independiente-rivadavia",
+    "printed": "Eusebio IBAÑEZ",
+    "id": "eusebio-ibanez-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "club-sportivo-independiente-rivadavia",
+    "printed": "Carlos Secundino BENITEZ",
+    "id": "carlos-secundino-benitez-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "club-sportivo-independiente-rivadavia",
+    "printed": "Cayetano Alberto Santos GUAYAMA",
+    "id": "cayetano-alberto-santos-guayama-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "club-sportivo-independiente-rivadavia",
+    "printed": "Victor Antonio LEGROTAGLIE",
+    "id": "victor-antonio-legrotaglie-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "club-sportivo-independiente-rivadavia",
+    "printed": "Ángel Ramón AGUIRRE",
+    "id": "angel-ramon-aguirre-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "club-sportivo-independiente-rivadavia",
+    "printed": "Eduardo Miguel MENDEZ",
+    "id": "eduardo-miguel-mendez-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "club-sportivo-independiente-rivadavia",
+    "printed": "Juan Carlos SOTO",
+    "id": "juan-carlos-soto-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "club-sportivo-independiente-rivadavia",
+    "printed": "Héctor Alfredo MILLICAY",
+    "id": "hector-alfredo-millicay-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "club-sportivo-independiente-rivadavia",
+    "printed": "Carlos Eduardo CAMARGO",
+    "id": "carlos-eduardo-camargo-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "club-sportivo-desamparados",
+    "printed": "Ernesto CZENTORYCKY",
+    "id": "ernesto-czentorycky-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "club-sportivo-desamparados",
+    "printed": "Jorge José PARDO",
+    "id": "jorge-jose-pardo-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "gimnasia-y-esgrima-de-jujuy",
+    "printed": "Juan de la Cruz KAIRUZ",
+    "id": "juan-de-la-cruz-kairuz-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "gimnasia-y-esgrima-de-jujuy",
+    "printed": "Raúl de la Cruz CHAPARRO",
+    "id": "raul-de-la-cruz-chaparro-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "gimnasia-y-esgrima-de-jujuy",
+    "printed": "José Miguel SANCHEZ",
+    "id": "jose-miguel-sanchez-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "gimnasia-y-esgrima-de-jujuy",
+    "printed": "Juan Carlos LUGANO",
+    "id": "juan-carlos-lugano-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "gimnasia-y-esgrima-de-jujuy",
+    "printed": "Miguel Ángel ARIGONI",
+    "id": "miguel-angel-arigoni-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "gimnasia-y-esgrima-de-jujuy",
+    "printed": "Enrique MASSEI",
+    "id": "enrique-massei-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "gimnasia-y-esgrima-de-jujuy",
+    "printed": "José María TORMO",
+    "id": "jose-maria-tormo-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "gimnasia-y-esgrima-de-jujuy",
+    "printed": "José Daniel VALENCIA",
+    "id": "jose-daniel-valencia-1955",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "gimnasia-y-esgrima-de-jujuy",
+    "printed": "Oscar José OCHOAIZPUR",
+    "id": "oscar-jose-ochoaizpur-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "gimnasia-y-esgrima-de-jujuy",
+    "printed": "Carlos SANCHEZ",
+    "id": "carlos-sanchez-1922",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "chaco-for-ever",
+    "printed": "Atilano GONZALEZ",
+    "id": "atilano-gonzalez-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "chaco-for-ever",
+    "printed": "Marcos ORIBE FRETES",
+    "id": "marcos-oribe-fretes-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "chaco-for-ever",
+    "printed": "Pablo Daniel CACERES",
+    "id": "pablo-daniel-caceres-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "chaco-for-ever",
+    "printed": "Miguel Ángel VARGAS",
+    "id": "miguel-angel-vargas-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "chaco-for-ever",
+    "printed": "Héctor Isaac RODRIGUEZ",
+    "id": "hector-isaac-rodriguez-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "chaco-for-ever",
+    "printed": "Orlando Enrique GENOLET",
+    "id": "orlando-enrique-genolet-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "chaco-for-ever",
+    "printed": "Julio César DI MEOLA",
+    "id": "julio-cesar-di-meola-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1973,
+    "club": "chacarita-juniors",
+    "printed": "Miguel Ángel GIACHELLO",
+    "id": "miguel-angel-giachello-1865-2",
+    "kind": "same-name-at-two-clubs-in-1973",
+    "other_club": "club-atletico-independiente",
+    "shared_id": "miguel-angel-giachello-1865"
+  },
+  {
+    "season": 1973,
+    "club": "chacarita-juniors",
+    "printed": "Ramón OJEDA",
+    "id": "ramon-ojeda-1865-2",
+    "kind": "same-name-at-two-clubs-in-1973",
+    "other_club": "gimnasia-y-esgrima-de-jujuy",
+    "shared_id": "ramon-ojeda-1865"
+  },
+  {
+    "season": 1973,
+    "club": "river-plate-buenos-aires",
+    "printed": "Hugo Osvaldo PENA",
+    "id": "hugo-osvaldo-pena-1865-2",
+    "kind": "same-name-at-two-clubs-in-1973",
+    "other_club": "argentinos-juniors",
+    "shared_id": "hugo-osvaldo-pena-1865"
+  },
+  {
+    "season": 1973,
+    "club": "san-lorenzo-mar-del-plata-1965",
+    "printed": "Juan José LOPEZ",
+    "id": "juan-jose-lopez-1865",
+    "kind": "same-name-at-two-clubs-in-1973",
+    "other_club": "river-plate-buenos-aires",
+    "shared_id": "juan-jose-lopez-1950"
+  },
+  {
+    "season": 1973,
+    "club": "chaco-for-ever",
+    "printed": "PABLINO",
+    "id": null,
+    "kind": "mononym-not-staged",
+    "starts": 0,
+    "subs": 1
+  },
+  {
+    "season": 1973,
+    "club": "chaco-for-ever",
+    "printed": "PUJOL",
+    "id": null,
+    "kind": "mononym-not-staged",
+    "starts": 5,
+    "subs": 0
+  }
+]

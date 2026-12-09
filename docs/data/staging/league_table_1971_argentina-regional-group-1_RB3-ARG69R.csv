@@ -1,0 +1,4 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1971,1,guarani-antonio-franco-misiones-ar-unresolved,3,1,1,0,7,2,3,Qualified; Torneo Regional 1971 GROUP 1; RSSSF prints G=3 but W+D+L=2 and only 2 matches are printed for this club,SRC:https://www.rsssf.org/tablesa/argint71.html
+1971,2,atletico-uruguay-entre-rios-ar-unresolved,3,1,0,1,1,5,2,Torneo Regional 1971 GROUP 1; RSSSF prints G=3 but W+D+L=2 and only 2 matches are printed for this club,SRC:https://www.rsssf.org/tablesa/argint71.html
+1971,3,coronel-aguirre-rosario-ar-unresolved,3,0,1,1,2,3,1,Torneo Regional 1971 GROUP 1; RSSSF prints G=3 but W+D+L=2 and only 2 matches are printed for this club,SRC:https://www.rsssf.org/tablesa/argint71.html

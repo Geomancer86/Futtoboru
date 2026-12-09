@@ -1,0 +1,17 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1987-88,1,club-almagro,30,15,8,7,45,26,38,Championship Playoff,SRC:https://www.rsssf.org/tablesa/arg3-88.html
+1987-88,2,talleres-remedios-de-escalada,30,13,12,5,38,23,38,Championship Playoff; position not printed (tied on points with the row above); listing order used,SRC:https://www.rsssf.org/tablesa/arg3-88.html
+1987-88,3,nueva-chicago,30,16,16,4,40,25,36,"Qualified Torneo Zonal Noroeste; re-sum difference: won printed 16, results 10, points printed 36, 2W+D 48",SRC:https://www.rsssf.org/tablesa/arg3-88.html
+1987-88,4,club-deportivo-moron,30,13,10,7,34,27,36,Qualified Torneo Zonal Noroeste,SRC:https://www.rsssf.org/tablesa/arg3-88.html
+1987-88,5,club-atletico-san-miguel,30,12,11,7,40,34,35,to Torneo Reducido,SRC:https://www.rsssf.org/tablesa/arg3-88.html
+1987-88,6,arsenal-de-sarandi,30,10,11,9,41,38,31,to Torneo Reducido,SRC:https://www.rsssf.org/tablesa/arg3-88.html
+1987-88,7,club-el-porvenir,30,7,17,6,30,28,31,to Torneo Reducido,SRC:https://www.rsssf.org/tablesa/arg3-88.html
+1987-88,8,club-atletico-atlanta,30,10,9,11,35,38,29,"to Torneo Reducido; re-sum difference: won printed 10, results 9, drawn printed 9, results 10, ga printed 38, results 39",SRC:https://www.rsssf.org/tablesa/arg3-88.html
+1987-88,9,estudiantes-buenos-aires,30,10,8,12,36,33,28,to Torneo Reducido,SRC:https://www.rsssf.org/tablesa/arg3-88.html
+1987-88,10,all-boys,30,10,8,12,32,44,28,to Torneo Reducido,SRC:https://www.rsssf.org/tablesa/arg3-88.html
+1987-88,11,villa-dalmine,30,9,9,12,32,31,27,to Torneo Reducido,SRC:https://www.rsssf.org/tablesa/arg3-88.html
+1987-88,12,deportivo-merlo-ar-unresolved,30,10,7,13,41,45,27,to Torneo Reducido,SRC:https://www.rsssf.org/tablesa/arg3-88.html
+1987-88,13,argentino-de-rosario-ar-unresolved,30,6,14,10,30,39,26,Relegation Tournament; worst average,SRC:https://www.rsssf.org/tablesa/arg3-88.html
+1987-88,14,berazategui-ar-unresolved,30,9,7,14,30,41,25,Relegation Tournament; worst average,SRC:https://www.rsssf.org/tablesa/arg3-88.html
+1987-88,15,deportivo-laferrere-ar-unresolved,30,7,10,13,24,41,24,"re-sum difference: drawn printed 10, results 11, lost printed 13, results 12, gf printed 24, results 25",SRC:https://www.rsssf.org/tablesa/arg3-88.html
+1987-88,16,club-atletico-defensores-de-belgrano,30,5,11,14,28,43,21,,SRC:https://www.rsssf.org/tablesa/arg3-88.html

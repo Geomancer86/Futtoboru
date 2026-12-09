@@ -1,0 +1,19 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1998-99,1,defensores-de-cambaceres-1965,17,15,1,1,45,14,46,Clausura Champions,SRC:https://www.rsssf.org/tablesa/arg4-99.html
+1998-99,2,villa-dalmine,17,10,3,4,32,18,33,,SRC:https://www.rsssf.org/tablesa/arg4-99.html
+1998-99,3,club-atletico-colegiales-argentina,17,9,5,3,24,16,32,,SRC:https://www.rsssf.org/tablesa/arg4-99.html
+1998-99,4,canuelas-ar-unresolved,17,7,3,7,21,27,24,,SRC:https://www.rsssf.org/tablesa/arg4-99.html
+1998-99,5,san-martin-de-burzaco-ar-unresolved,17,6,5,6,24,20,23,,SRC:https://www.rsssf.org/tablesa/arg4-99.html
+1998-99,6,ituzaingo-1965,17,6,5,6,17,19,23,,SRC:https://www.rsssf.org/tablesa/arg4-99.html
+1998-99,7,deportivo-paraguayo-1965,17,6,5,6,24,27,23,,SRC:https://www.rsssf.org/tablesa/arg4-99.html
+1998-99,8,lujan-1965,17,4,10,3,22,19,22,,SRC:https://www.rsssf.org/tablesa/arg4-99.html
+1998-99,9,excursionistas-buenos-aires,17,5,7,5,23,24,22,,SRC:https://www.rsssf.org/tablesa/arg4-99.html
+1998-99,10,jj-urquiza-1965,17,5,5,7,15,19,20,,SRC:https://www.rsssf.org/tablesa/arg4-99.html
+1998-99,11,club-atletico-defensores-unidos,17,6,2,9,25,33,20,,SRC:https://www.rsssf.org/tablesa/arg4-99.html
+1998-99,12,comunicaciones-buenos-aires-1965,17,6,8,3,27,13,19,(footnote *); re-sum from printed results differs (G W D L GF GA P): 17-6-8-3-27-13-20; printed table differs from the printed results; kept as printed (6 points deducted ([*]) applied to the re-sum),SRC:https://www.rsssf.org/tablesa/arg4-99.html
+1998-99,13,liniers-1965,17,3,9,5,24,22,18,,SRC:https://www.rsssf.org/tablesa/arg4-99.html
+1998-99,14,barracas-central,17,5,3,9,26,29,18,,SRC:https://www.rsssf.org/tablesa/arg4-99.html
+1998-99,15,deportivo-merlo-ar-unresolved,17,4,6,7,18,22,18,,SRC:https://www.rsssf.org/tablesa/arg4-99.html
+1998-99,16,deportivo-riestra,17,4,5,8,16,26,17,,SRC:https://www.rsssf.org/tablesa/arg4-99.html
+1998-99,17,juventud-unida-san-miguel-1965,17,2,10,5,18,25,16,,SRC:https://www.rsssf.org/tablesa/arg4-99.html
+1998-99,18,lugano-ar-unresolved,17,4,0,13,19,47,12,,SRC:https://www.rsssf.org/tablesa/arg4-99.html

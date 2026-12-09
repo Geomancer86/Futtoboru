@@ -1,0 +1,821 @@
+[
+  {
+    "id": "abel-jorge-perez-1865",
+    "firstName": "Abel Jorge",
+    "lastName": "Pérez",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg69.html"
+    ],
+    "notes": "RB3-ARG67F: printed \"Abel Jorge Pérez\" in the XI of met1969-final (Chacarita Juniors, RSSSF argentina 1969 page; es Wikipedia final annex where listed). Birth unprinted on the pages read: 1865 is the staging placeholder (Burnley precedent, D30). Country = argentina as the club's country (nationality not printed)."
+  },
+  {
+    "id": "alberto-jose-fanesi-1948",
+    "firstName": "Alberto José",
+    "lastName": "Fanesi",
+    "born": "1948-02-16",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4712019",
+      "https://es.wikipedia.org/wiki/Alberto_Fanesi",
+      "https://www.rsssf.org/tablesa/arg70.html",
+      "https://www.rsssf.org/tablesa/arg71.html",
+      "https://es.wikipedia.org/wiki/Anexo:Final_del_Campeonato_Nacional_1971_(Argentina)"
+    ],
+    "notes": "RB3-ARG67F: printed \"Alberto José Fanesi\" in the XI of nac1970-final, nac1971-final (Rosario Central, RSSSF argentina 1970, 1971 page; es Wikipedia final annex where listed). Printed variants: Alberto José Fanesi, Alberto Fanesi. Birth 1948-02-16 from Wikidata Q4712019 (exact label, footballer, the P54 club list holds ['Club Atlético Huracán / Club Atlético Huracán', 'Club Atlético Rosario Central / Club Atlético Rosario Central', 'Club Deportivo Armenio / Deportivo Armenio', 'Quilmes Atlético Club / Quilmes Atlético Club']); time precision 11. Country = argentina as the club's country (nationality not printed)."
+  },
+  {
+    "id": "alberto-jesus-gomez-1865",
+    "firstName": "Alberto Jesús",
+    "lastName": "Gómez",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg70.html"
+    ],
+    "notes": "RB3-ARG67F: printed \"Alberto Jesús Gómez\" in the XI of nac1970-final (Rosario Central, RSSSF argentina 1970 page; es Wikipedia final annex where listed). Birth unprinted on the pages read: 1865 is the staging placeholder (Burnley precedent, D30). Country = argentina as the club's country (nationality not printed)."
+  },
+  {
+    "id": "aldo-fernando-rodriguez-1865",
+    "firstName": "Aldo Fernando",
+    "lastName": "Rodríguez",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg72.html"
+    ],
+    "notes": "RB3-ARG67F: printed \"Aldo Fernando Rodríguez\" in the XI of met1972-r30 (Atlanta, RSSSF argentina 1972 page; es Wikipedia final annex where listed). Birth unprinted on the pages read: 1865 is the staging placeholder (Burnley precedent, D30). Country = argentina as the club's country (nationality not printed)."
+  },
+  {
+    "id": "alejandro-juan-onnis-1865",
+    "firstName": "Alejandro Juan",
+    "lastName": "Onnis",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg72.html"
+    ],
+    "notes": "RB3-ARG67F: printed \"Alejandro Juan Onnis\" in the XI of met1972-r30 (Atlanta, RSSSF argentina 1972 page; es Wikipedia final annex where listed). Birth unprinted on the pages read: 1865 is the staging placeholder (Burnley precedent, D30). Country = argentina as the club's country (nationality not printed)."
+  },
+  {
+    "id": "angel-roberto-ferreyra-1865",
+    "firstName": "Ángel Roberto",
+    "lastName": "Ferreyra",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg72.html"
+    ],
+    "notes": "RB3-ARG67F: printed \"Ángel Roberto Ferreyra\" in the XI of met1972-r30 (Atlanta, RSSSF argentina 1972 page; es Wikipedia final annex where listed). Birth unprinted on the pages read: 1865 is the staging placeholder (Burnley precedent, D30). Country = argentina as the club's country (nationality not printed)."
+  },
+  {
+    "id": "antonio-garcia-ameijenda-1948",
+    "firstName": "Antonio",
+    "lastName": "García Ameijenda",
+    "born": "1948-02-11",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5698397",
+      "https://es.wikipedia.org/wiki/Antonio_Garc%C3%ADa_Ameijenda",
+      "https://www.rsssf.org/tablesa/arg71.html",
+      "https://es.wikipedia.org/wiki/Anexo:Final_del_Campeonato_Nacional_1971_(Argentina)"
+    ],
+    "notes": "RB3-ARG67F: printed \"Antonio García Ameijenda\" in the XI of nac1971-final (San Lorenzo, RSSSF argentina 1971 page; es Wikipedia final annex where listed). Birth 1948-02-11 from Wikidata Q5698397 (exact label, footballer, the P54 club list holds ['Club Almagro / Club Almagro', 'Club Atlético Huracán / Club Atlético Huracán', 'Club Atlético San Lorenzo de Almagro / San Lorenzo de Almagro', 'Club Deportivo Armenio / Deportivo Armenio', 'Club Estudiantes de La Plata / Estudiantes de La Plata', 'Club de Gimnasia y Esgrima La Plata / Club de Gimnasia y Esgrima La Plata', 'UD Salamanca / Unión Deportiva Salamanca']); time precision 11. Country = argentina as the club's country (nationality not printed)."
+  },
+  {
+    "id": "antonio-roberto-cabrera-1865",
+    "firstName": "Antonio Roberto",
+    "lastName": "Cabrera",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg70.html"
+    ],
+    "notes": "RB3-ARG67F: printed \"Antonio Roberto Cabrera\" in the XI of nac1970-final (Boca Juniors, RSSSF argentina 1970 page; es Wikipedia final annex where listed). Birth unprinted on the pages read: 1865 is the staging placeholder (Burnley precedent, D30). Country = argentina as the club's country (nationality not printed)."
+  },
+  {
+    "id": "antonio-manilo-1865",
+    "firstName": "Antonio",
+    "lastName": "Manilo",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "RB3-ARG67F: printed \"Antonio Manilo\" in the XI of nac1967-r15 (Racing Club, RSSSF argentina 1967 page; es Wikipedia final annex where listed). Birth unprinted on the pages read: 1865 is the staging placeholder (Burnley precedent, D30). Country = argentina as the club's country (nationality not printed)."
+  },
+  {
+    "id": "antonio-roberto-moreyra-1865",
+    "firstName": "Antonio Roberto",
+    "lastName": "Moreyra",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg68.html"
+    ],
+    "notes": "RB3-ARG67F: printed \"Antonio Roberto Moreyra\" in the XI of nac1968-playoff3 (Vélez Sarsfield, RSSSF argentina 1968 page; es Wikipedia final annex where listed). Birth unprinted on the pages read: 1865 is the staging placeholder (Burnley precedent, D30). Country = argentina as the club's country (nationality not printed)."
+  },
+  {
+    "id": "carlos-aimar-1950",
+    "firstName": "Carlos",
+    "lastName": "Aimar",
+    "born": "1950-07-21",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2349748",
+      "https://es.wikipedia.org/wiki/Carlos_Aimar",
+      "https://www.rsssf.org/tablesa/arg71.html",
+      "https://es.wikipedia.org/wiki/Anexo:Final_del_Campeonato_Nacional_1971_(Argentina)"
+    ],
+    "notes": "RB3-ARG67F: printed \"Carlos Aimar\" in the XI of nac1971-final (Rosario Central, RSSSF argentina 1971 page; es Wikipedia final annex where listed). Birth 1950-07-21 from Wikidata Q2349748 (exact label, footballer, the P54 club list holds ['Club Atlético Rosario Central / Club Atlético Rosario Central', 'Club Atlético San Lorenzo de Almagro / San Lorenzo de Almagro']); time precision 11. Country = argentina as the club's country (nationality not printed)."
+  },
+  {
+    "id": "carlos-bianchi-1949",
+    "firstName": "Carlos",
+    "lastName": "Bianchi",
+    "born": "1949-04-26",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q449873",
+      "https://es.wikipedia.org/wiki/Carlos_Bianchi",
+      "https://www.rsssf.org/tablesa/arg68.html"
+    ],
+    "notes": "RB3-ARG67F: printed \"Carlos Bianchi\" in the XI of nac1968-playoff3 (Vélez Sarsfield, RSSSF argentina 1968 page; es Wikipedia final annex where listed). Birth 1949-04-26 from Wikidata Q449873 (exact label, footballer, the P54 club list holds ['Club Atlético Vélez Sarsfield / Club Atlético Vélez Sarsfield', 'Paris Saint-Germain FC / Paris Saint-Germain FC', 'RC Strasbourg Alsace / Racing Estrasburgo', 'Stade de Reims / Stade de Reims', 'selección de fútbol de Argentina / Argentina national football team']); time precision 11. Country = argentina as the club's country (nationality not printed)."
+  },
+  {
+    "id": "carlos-alberto-colman-1945",
+    "firstName": "Carlos Alberto",
+    "lastName": "Colman",
+    "born": "1945-09-02",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q20994790",
+      "https://es.wikipedia.org/wiki/Carlos_Colman",
+      "https://www.rsssf.org/tablesa/arg70.html",
+      "https://www.rsssf.org/tablesa/arg71.html",
+      "https://es.wikipedia.org/wiki/Anexo:Final_del_Campeonato_Nacional_1971_(Argentina)"
+    ],
+    "notes": "RB3-ARG67F: printed \"Carlos Alberto Colman\" in the XI of nac1970-final, nac1971-final (Rosario Central, RSSSF argentina 1970, 1971 page; es Wikipedia final annex where listed). Birth 1945-09-02 from Wikidata Q20994790 (exact label, footballer, the P54 club list holds ['Club Atlético Rosario Central / Club Atlético Rosario Central']); time precision 11. Country = argentina as the club's country (nationality not printed)."
+  },
+  {
+    "id": "carlos-angel-lopez-1952",
+    "firstName": "Carlos Ángel",
+    "lastName": "López",
+    "born": "1952-07-17",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q17623854",
+      "https://es.wikipedia.org/wiki/Carlos_%C3%81ngel_L%C3%B3pez",
+      "https://www.rsssf.org/tablesa/arg72.html"
+    ],
+    "notes": "RB3-ARG67F: printed \"Carlos Ángel López\" in the XI of nac1972-final (River Plate, RSSSF argentina 1972 page; es Wikipedia final annex where listed). Birth 1952-07-17 from Wikidata Q17623854 (exact label, footballer, the P54 club list holds ['Boca Juniors / Boca Juniors', 'Club Atlético Excursionistas / Club Atlético Excursionistas', 'Club Atlético River Plate / Club Atlético River Plate', 'Club Atlético Sarmiento / Club Atlético Sarmiento', 'Club Atlético Vélez Sarsfield / Club Atlético Vélez Sarsfield', 'Club Bolívar / Club Bolívar', 'Club Estudiantes de La Plata / Estudiantes de La Plata', 'Millonarios Fútbol Club / Millonarios', 'Racing Club / Racing Club', 'selección de fútbol de Argentina / Argentina national football team']); time precision 11. Country = argentina as the club's country (nationality not printed)."
+  },
+  {
+    "id": "carlos-manuel-morete-1952",
+    "firstName": "Carlos Manuel",
+    "lastName": "Morete",
+    "born": "1952-01-14",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q425629",
+      "https://es.wikipedia.org/wiki/Carlos_Morete",
+      "https://www.rsssf.org/tablesa/arg72.html"
+    ],
+    "notes": "RB3-ARG67F: printed \"Carlos Manuel Morete\" in the XI of nac1972-final (River Plate, RSSSF argentina 1972 page; es Wikipedia final annex where listed). Birth 1952-01-14 from Wikidata Q425629 (exact label, footballer, the P54 club list holds ['Argentina national under-20 football team / selección de fútbol sub-20 de Argentina', 'Argentinos Juniors / Asociación Atlética Argentinos Juniors', 'Boca Juniors / Boca Juniors', 'Club Atlético Independiente / Club Atlético Independiente', 'Club Atlético River Plate / Club Atlético River Plate', 'Sevilla FC / Sevilla Fútbol Club', 'Talleres de Córdoba / Talleres de Córdoba', 'UD Las Palmas / Unión Deportiva Las Palmas', 'selección de fútbol de Argentina / Argentina national football team']); time precision 11. Country = argentina as the club's country (nationality not printed)."
+  },
+  {
+    "id": "carlos-manuel-rodriguez-1865",
+    "firstName": "Carlos Manuel",
+    "lastName": "Rodríguez",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg69.html"
+    ],
+    "notes": "RB3-ARG67F: printed \"Carlos Manuel Rodríguez\" in the XI of nac1969-r17 (River Plate, RSSSF argentina 1969 page; es Wikipedia final annex where listed). Birth unprinted on the pages read: 1865 is the staging placeholder (Burnley precedent, D30). Country = argentina as the club's country (nationality not printed)."
+  },
+  {
+    "id": "eduardo-francisco-dreyer-1865",
+    "firstName": "Eduardo Francisco",
+    "lastName": "Dreyer",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg69.html"
+    ],
+    "notes": "RB3-ARG67F: printed \"Eduardo Francisco Dreyer\" in the XI of met1969-final (River Plate, RSSSF argentina 1969 page; es Wikipedia final annex where listed). Birth unprinted on the pages read: 1865 is the staging placeholder (Burnley precedent, D30). Country = argentina as the club's country (nationality not printed)."
+  },
+  {
+    "id": "eduardo-enrique-zottola-1865",
+    "firstName": "Eduardo Enrique",
+    "lastName": "Zóttola",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg68.html"
+    ],
+    "notes": "RB3-ARG67F: printed \"Eduardo Enrique Zóttola\" in the XI of nac1968-playoff3 (Vélez Sarsfield, RSSSF argentina 1968 page; es Wikipedia final annex where listed). Birth unprinted on the pages read: 1865 is the staging placeholder (Burnley precedent, D30). Country = argentina as the club's country (nationality not printed)."
+  },
+  {
+    "id": "franco-frassoldati-1945",
+    "firstName": "Franco",
+    "lastName": "Frassoldati",
+    "born": "1945-05-02",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3751330",
+      "https://es.wikipedia.org/wiki/Franco_Frassoldati",
+      "https://www.rsssf.org/tablesa/arg69.html"
+    ],
+    "notes": "RB3-ARG67F: printed \"Franco Frassoldati\" in the XI of met1969-final (Chacarita Juniors, RSSSF argentina 1969 page; es Wikipedia final annex where listed). Birth 1945-05-02 from Wikidata Q3751330 (exact label, footballer, the P54 club list holds ['Chacarita Juniors / Club Atlético Chacarita Juniors', 'Club Estudiantes de La Plata / Estudiantes de La Plata']); time precision 11. Country = argentina as the club's country (nationality not printed)."
+  },
+  {
+    "id": "hector-osvaldo-lopez-1865",
+    "firstName": "Héctor Osvaldo",
+    "lastName": "López",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg72.html"
+    ],
+    "notes": "RB3-ARG67F: printed \"Héctor Osvaldo López\" in the XI of met1972-r30 (Atlanta, RSSSF argentina 1972 page; es Wikipedia final annex where listed). Birth unprinted on the pages read: 1865 is the staging placeholder (Burnley precedent, D30). Country = argentina as the club's country (nationality not printed)."
+  },
+  {
+    "id": "hector-scotta-1950",
+    "firstName": "Héctor",
+    "lastName": "Scotta",
+    "born": "1950-09-27",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2702352",
+      "https://es.wikipedia.org/wiki/H%C3%A9ctor_Scotta",
+      "https://www.rsssf.org/tablesa/arg71.html",
+      "https://es.wikipedia.org/wiki/Anexo:Final_del_Campeonato_Nacional_1971_(Argentina)"
+    ],
+    "notes": "RB3-ARG67F: printed \"Héctor Scotta\" in the XI of nac1971-final (San Lorenzo, RSSSF argentina 1971 page; es Wikipedia final annex where listed). Birth 1950-09-27 from Wikidata Q2702352 (exact label, footballer, the P54 club list holds ['Boca Juniors / Boca Juniors', 'Club Atletico All Boys / Club Atlético All Boys', 'Club Atlético Nueva Chicago / Club Atlético Nueva Chicago', 'Club Atlético San Lorenzo de Almagro / San Lorenzo de Almagro', 'Club Deportivo Armenio / Deportivo Armenio', 'Ferro Carril Oeste / Club Ferro Carril Oeste', 'Grêmio Foot-Ball Porto Alegrense / Grêmio FBPA', 'Sevilla FC / Sevilla Fútbol Club', 'Unión de Santa Fe / Club Atlético Unión', 'selección de fútbol de Argentina / Argentina national football team']); time precision 11. Country = argentina as the club's country (nationality not printed)."
+  },
+  {
+    "id": "horacio-rene-ibanez-1865",
+    "firstName": "Horacio René",
+    "lastName": "Ibáñez",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg72.html"
+    ],
+    "notes": "RB3-ARG67F: printed \"Horacio René Ibáñez\" in the XI of met1972-r30 (Atlanta, RSSSF argentina 1972 page; es Wikipedia final annex where listed). Birth unprinted on the pages read: 1865 is the staging placeholder (Burnley precedent, D30). Country = argentina as the club's country (nationality not printed)."
+  },
+  {
+    "id": "hugo-alberto-curioni-1946",
+    "firstName": "Hugo Alberto",
+    "lastName": "Curioni",
+    "born": "1946-10-11",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q889600",
+      "https://es.wikipedia.org/wiki/Hugo_Curioni",
+      "https://www.rsssf.org/tablesa/arg70.html"
+    ],
+    "notes": "RB3-ARG67F: printed \"Hugo Alberto Curioni\" in the XI of nac1970-final (Boca Juniors, RSSSF argentina 1970 page; es Wikipedia final annex where listed). Birth 1946-10-11 from Wikidata Q889600 (exact label, footballer, the P54 club list holds ['Boca Juniors / Boca Juniors', 'Club de Gimnasia y Esgrima La Plata / Club de Gimnasia y Esgrima La Plata', 'Espérance Sportive Troyes Aube Champagne / ES Troyes AC', 'Football Club Nantes / FC Nantes', 'Football Club de Metz / FC Metz', 'Instituto Atlético Central Córdoba / Instituto Atlético Central Córdoba', 'Montpellier Hérault Sport Club / Montpellier Hérault Sport Club', 'Toluca FC / Deportivo Toluca']); time precision 11. Country = argentina as the club's country (nationality not printed)."
+  },
+  {
+    "id": "hugo-daniel-promanzio-1865",
+    "firstName": "Hugo Daniel",
+    "lastName": "Promanzio",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg71.html",
+      "https://es.wikipedia.org/wiki/Anexo:Final_del_Campeonato_Nacional_1971_(Argentina)"
+    ],
+    "notes": "RB3-ARG67F: printed \"Hugo Daniel Promanzio\" in the XI of nac1971-final (San Lorenzo, RSSSF argentina 1971 page; es Wikipedia final annex where listed). Birth unprinted on the pages read: 1865 is the staging placeholder (Burnley precedent, D30). Country = argentina as the club's country (nationality not printed)."
+  },
+  {
+    "id": "ignacio-ramon-pena-1949",
+    "firstName": "Ignacio Ramón",
+    "lastName": "Peña",
+    "born": "1949-07-31",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q28069432",
+      "https://es.wikipedia.org/wiki/Ignacio_Ram%C3%B3n_Pe%C3%B1a",
+      "https://www.rsssf.org/tablesa/arg69.html"
+    ],
+    "notes": "RB3-ARG67F: printed \"Ignacio Ramón Peña\" in the XI of nac1969-r17 (Boca Juniors, RSSSF argentina 1969 page; es Wikipedia final annex where listed). Birth 1949-07-31 from Wikidata Q28069432 (exact label, footballer, the P54 club list holds ['Boca Juniors / Boca Juniors']); time precision 11. Country = argentina as the club's country (nationality not printed)."
+  },
+  {
+    "id": "jorge-jose-benitez-1950",
+    "firstName": "Jorge José",
+    "lastName": "Benítez",
+    "born": "1950-06-03",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2466949",
+      "https://es.wikipedia.org/wiki/Jorge_Jos%C3%A9_Ben%C3%ADtez",
+      "https://www.rsssf.org/tablesa/arg70.html"
+    ],
+    "notes": "RB3-ARG67F: printed \"Jorge José Benítez\" in the XI of met1970-r21 (Racing Club, RSSSF argentina 1970 page; es Wikipedia final annex where listed). Birth 1950-06-03 from Wikidata Q2466949 (exact label, footballer, the P54 club list holds ['Boca Juniors / Boca Juniors', 'Deportivo Cali / Deportivo Cali', 'Guaraní Antonio Franco / Guaraní Antonio Franco', 'Racing Club / Racing Club', 'Unión de Santa Fe / Club Atlético Unión', 'selección de fútbol de Argentina / Argentina national football team']); time precision 11. Country = argentina as the club's country (nationality not printed)."
+  },
+  {
+    "id": "jorge-eduardo-dominichi-1947",
+    "firstName": "Jorge Eduardo",
+    "lastName": "Dominichi",
+    "born": "1947-03-31",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1703800",
+      "https://es.wikipedia.org/wiki/Jorge_Dominichi",
+      "https://www.rsssf.org/tablesa/arg69.html",
+      "https://www.rsssf.org/tablesa/arg72.html"
+    ],
+    "notes": "RB3-ARG67F: printed \"Jorge Eduardo Dominichi\" in the XI of nac1969-r17, nac1972-final (River Plate, RSSSF argentina 1969, 1972 page; es Wikipedia final annex where listed). Birth 1947-03-31 from Wikidata Q1703800 (exact label, footballer, the P54 club list holds ['Argentina national under-20 football team / selección de fútbol sub-20 de Argentina', 'Club Atlético River Plate / Club Atlético River Plate', 'Club de Gimnasia y Esgrima La Plata / Club de Gimnasia y Esgrima La Plata', 'Córdoba CF / Córdoba Club de Fútbol', 'Elche CF / Elche Club de Fútbol', 'selección de fútbol de Argentina / Argentina national football team']); time precision 11. Country = argentina as the club's country (nationality not printed)."
+  },
+  {
+    "id": "jorge-alberto-gomez-1865",
+    "firstName": "Jorge Alberto",
+    "lastName": "Gómez",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg69.html"
+    ],
+    "notes": "RB3-ARG67F: printed \"Jorge Alberto Gómez\" in the XI of met1969-final (Chacarita Juniors, RSSSF argentina 1969 page; es Wikipedia final annex where listed). Birth unprinted on the pages read: 1865 is the staging placeholder (Burnley precedent, D30). Country = argentina as the club's country (nationality not printed)."
+  },
+  {
+    "id": "jorge-recio-1865",
+    "firstName": "Jorge",
+    "lastName": "Recio",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg69.html"
+    ],
+    "notes": "RB3-ARG67F: printed \"Jorge Recio\" in the XI of met1969-final, nac1969-r17 (River Plate, RSSSF argentina 1969 page; es Wikipedia final annex where listed). Birth unprinted on the pages read: 1865 is the staging placeholder (Burnley precedent, D30). Country = argentina as the club's country (nationality not printed)."
+  },
+  {
+    "id": "jorge-vazquez-1865",
+    "firstName": "Jorge",
+    "lastName": "Vázquez",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg72.html"
+    ],
+    "notes": "RB3-ARG67F: printed \"Jorge Vázquez\" in the XI of nac1972-final (River Plate, RSSSF argentina 1972 page; es Wikipedia final annex where listed). Birth unprinted on the pages read: 1865 is the staging placeholder (Burnley precedent, D30). Country = argentina as the club's country (nationality not printed)."
+  },
+  {
+    "id": "jose-jorge-gonzalez-1944",
+    "firstName": "José Jorge",
+    "lastName": "González",
+    "born": "1944-06-27",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5935352",
+      "https://es.wikipedia.org/wiki/Jos%C3%A9_Jorge_Gonz%C3%A1lez",
+      "https://www.rsssf.org/tablesa/arg70.html",
+      "https://www.rsssf.org/tablesa/arg71.html",
+      "https://es.wikipedia.org/wiki/Anexo:Final_del_Campeonato_Nacional_1971_(Argentina)"
+    ],
+    "notes": "RB3-ARG67F: printed \"José Jorge González\" in the XI of nac1970-final, nac1971-final (Rosario Central, RSSSF argentina 1970, 1971 page; es Wikipedia final annex where listed). Birth 1944-06-27 from Wikidata Q5935352 (exact label, footballer, the P54 club list holds ['Club Atlético Rosario Central / Club Atlético Rosario Central', 'Club Atlético Vélez Sarsfield / Club Atlético Vélez Sarsfield']); time precision 11. Country uruguay as printed by es Wikipedia (flag URU) in the 1971 Rosario Central XI."
+  },
+  {
+    "id": "juan-domingo-antonio-rocchia-1951",
+    "firstName": "Juan Domingo Antonio",
+    "lastName": "Rocchia",
+    "born": "1951-06-13",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6299624",
+      "https://es.wikipedia.org/wiki/Juan_Domingo_Rocchia",
+      "https://www.rsssf.org/tablesa/arg70.html"
+    ],
+    "notes": "RB3-ARG67F: printed \"Juan Domingo Antonio Rocchia\" in the XI of met1970-r21 (Racing Club, RSSSF argentina 1970 page; es Wikipedia final annex where listed). Birth 1951-06-13 from Wikidata Q6299624 (exact label, footballer, the P54 club list holds ['Ferro Carril Oeste / Club Ferro Carril Oeste', 'Racing Club / Racing Club', 'selección de fútbol de Argentina / Argentina national football team']); time precision 11. Country = argentina as the club's country (nationality not printed)."
+  },
+  {
+    "id": "juan-carlos-garcia-sangenis-1865",
+    "firstName": "Juan Carlos",
+    "lastName": "García Sangenis",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg70.html"
+    ],
+    "notes": "RB3-ARG67F: printed \"Juan Carlos García Sangenis\" in the XI of met1970-r21 (Racing Club, RSSSF argentina 1970 page; es Wikipedia final annex where listed). Birth unprinted on the pages read: 1865 is the staging placeholder (Burnley precedent, D30). Country = argentina as the club's country (nationality not printed)."
+  },
+  {
+    "id": "julio-antonio-correa-1945",
+    "firstName": "Julio Antonio",
+    "lastName": "Correa",
+    "born": "1945-01-20",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q20983582",
+      "https://es.wikipedia.org/wiki/Julio_Antonio_Correa",
+      "https://www.rsssf.org/tablesa/arg72.html"
+    ],
+    "notes": "RB3-ARG67F: printed \"Julio Antonio Correa\" in the XI of met1972-r30 (Atlanta, RSSSF argentina 1972 page; es Wikipedia final annex where listed). Birth 1945-01-20 from Wikidata Q20983582 (exact label, footballer, the P54 club list holds ['Club Atlético Atlanta / Club Atlético Atlanta', 'Club Atlético Rosario Central / Club Atlético Rosario Central']); time precision 11. Country = argentina as the club's country (nationality not printed)."
+  },
+  {
+    "id": "julio-guillermo-melendez-1942",
+    "firstName": "Julio Guillermo",
+    "lastName": "Meléndez",
+    "born": "1942-04-11",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2665730",
+      "https://es.wikipedia.org/wiki/Julio_Mel%C3%A9ndez_Calder%C3%B3n",
+      "https://www.rsssf.org/tablesa/arg69.html",
+      "https://www.rsssf.org/tablesa/arg70.html"
+    ],
+    "notes": "RB3-ARG67F: printed \"Julio Guillermo Meléndez\" in the XI of nac1969-r17, nac1970-final (Boca Juniors, RSSSF argentina 1969, 1970 page; es Wikipedia final annex where listed). Birth 1942-04-11 from Wikidata Q2665730 (exact label, footballer, the P54 club list holds ['Atlético Chalaco / Club Atlético Chalaco', 'Boca Juniors / Boca Juniors', 'Club Atletico Defensor Lima 1931 / Club Atlético Defensor Lima 1931', 'Club Juan Aurich / Club Juan Aurich', 'Club Sport José Pardo / José Pardo de Tumán', 'Defensor Arica / Club Defensor Arica', 'Sport Boys / Sport Boys Association', \"selección de fútbol del Perú / Peru men's national football team\"]); time precision 11. Country = argentina as the club's country (nationality not printed)."
+  },
+  {
+    "id": "leonardo-luis-recupero-1865",
+    "firstName": "Leonardo Luis",
+    "lastName": "Recúpero",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg69.html"
+    ],
+    "notes": "RB3-ARG67F: printed \"Leonardo Luis Recúpero\" in the XI of met1969-final (Chacarita Juniors, RSSSF argentina 1969 page; es Wikipedia final annex where listed). Birth unprinted on the pages read: 1865 is the staging placeholder (Burnley precedent, D30). Country = argentina as the club's country (nationality not printed)."
+  },
+  {
+    "id": "luciano-figueroa-1865",
+    "firstName": "Luciano",
+    "lastName": "Figueroa",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg72.html"
+    ],
+    "notes": "RB3-ARG67F: printed \"Luciano Figueroa\" in the XI of met1972-r30, nac1972-final (San Lorenzo, RSSSF argentina 1972 page; es Wikipedia final annex where listed). Birth unprinted on the pages read: 1865 is the staging placeholder (Burnley precedent, D30). Country = argentina as the club's country (nationality not printed)."
+  },
+  {
+    "id": "mario-killer-1951",
+    "firstName": "Mario",
+    "lastName": "Killer",
+    "born": "1951-08-15",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3848700",
+      "https://es.wikipedia.org/wiki/Mario_Killer",
+      "https://www.rsssf.org/tablesa/arg71.html",
+      "https://es.wikipedia.org/wiki/Anexo:Final_del_Campeonato_Nacional_1971_(Argentina)"
+    ],
+    "notes": "RB3-ARG67F: printed \"Mario Killer\" in the XI of nac1971-final (Rosario Central, RSSSF argentina 1971 page; es Wikipedia final annex where listed). Birth 1951-08-15 from Wikidata Q3848700 (exact label, footballer, the P54 club list holds ['Club Atlético Belgrano / Club Atlético Belgrano', 'Club Atlético Independiente / Club Atlético Independiente', \"Club Atlético Newell’s Old Boys / Newell's Old Boys\", 'Club Atlético Rosario Central / Club Atlético Rosario Central', 'Real Betis Balompié / Real Betis Balompié', 'Sporting de Gijón / Real Sporting de Gijón', 'selección de fútbol de Argentina / Argentina national football team']); time precision 11. Country = argentina as the club's country (nationality not printed)."
+  },
+  {
+    "id": "mario-lorenzo-nogara-1865",
+    "firstName": "Mario Lorenzo",
+    "lastName": "Nogara",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg68.html"
+    ],
+    "notes": "RB3-ARG67F: printed \"Mario Lorenzo Nogara\" in the XI of nac1968-playoff3 (Vélez Sarsfield, RSSSF argentina 1968 page; es Wikipedia final annex where listed). Birth unprinted on the pages read: 1865 is the staging placeholder (Burnley precedent, D30). Country = argentina as the club's country (nationality not printed)."
+  },
+  {
+    "id": "miguel-angel-bustos-1946",
+    "firstName": "Miguel Ángel",
+    "lastName": "Bustos",
+    "born": "1946-12-21",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q20013658",
+      "https://es.wikipedia.org/wiki/Miguel_Bustos",
+      "https://www.rsssf.org/tablesa/arg70.html",
+      "https://www.rsssf.org/tablesa/arg71.html",
+      "https://es.wikipedia.org/wiki/Anexo:Final_del_Campeonato_Nacional_1971_(Argentina)"
+    ],
+    "notes": "RB3-ARG67F: printed \"Miguel Ángel Bustos\" in the XI of nac1970-final, nac1971-final (Rosario Central, RSSSF argentina 1970, 1971 page; es Wikipedia final annex where listed). Printed variants: Miguel Ángel Bustos, Miguel Bustos. Birth 1946-12-21 from Wikidata Q20013658 (exact label, footballer, the P54 club list holds ['Club Atlético Rosario Central / Club Atlético Rosario Central', 'Club Universitario de Deportes / Club Universitario de Deportes']); time precision 11. Country = argentina as the club's country (nationality not printed)."
+  },
+  {
+    "id": "miguel-jesus-1865",
+    "firstName": "Miguel",
+    "lastName": "Jesús",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg72.html"
+    ],
+    "notes": "RB3-ARG67F: printed \"Miguel Jesús\" in the XI of met1972-r30 (Atlanta, RSSSF argentina 1972 page; es Wikipedia final annex where listed). Birth unprinted on the pages read: 1865 is the staging placeholder (Burnley precedent, D30). Country = argentina as the club's country (nationality not printed)."
+  },
+  {
+    "id": "miguel-alberto-nicolau-1946",
+    "firstName": "Miguel Alberto",
+    "lastName": "Nicolau",
+    "born": "1946-06-20",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q28068599",
+      "https://es.wikipedia.org/wiki/Miguel_Nicolau",
+      "https://www.rsssf.org/tablesa/arg70.html"
+    ],
+    "notes": "RB3-ARG67F: printed \"Miguel Alberto Nicolau\" in the XI of nac1970-final (Boca Juniors, RSSSF argentina 1970 page; es Wikipedia final annex where listed). Birth 1946-06-20 from Wikidata Q28068599 (exact label, footballer, the P54 club list holds ['Boca Juniors / Boca Juniors']); time precision 11. Country = argentina as the club's country (nationality not printed)."
+  },
+  {
+    "id": "miguel-angel-pecoraro-1865",
+    "firstName": "Miguel Ángel",
+    "lastName": "Pecoraro",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg72.html"
+    ],
+    "notes": "RB3-ARG67F: printed \"Miguel Ángel Pecoraro\" in the XI of met1972-r30 (Atlanta, RSSSF argentina 1972 page; es Wikipedia final annex where listed). Birth unprinted on the pages read: 1865 is the staging placeholder (Burnley precedent, D30). Country = argentina as the club's country (nationality not printed)."
+  },
+  {
+    "id": "orlando-jose-medina-1865",
+    "firstName": "Orlando José",
+    "lastName": "Medina",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg69.html"
+    ],
+    "notes": "RB3-ARG67F: printed \"Orlando José Medina\" in the XI of nac1969-r17 (Boca Juniors, RSSSF argentina 1969 page; es Wikipedia final annex where listed). Birth unprinted on the pages read: 1865 is the staging placeholder (Burnley precedent, D30). Country = argentina as the club's country (nationality not printed)."
+  },
+  {
+    "id": "oscar-pedro-gomez-1865",
+    "firstName": "Oscar Pedro",
+    "lastName": "Gómez",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "RB3-ARG67F: printed \"Oscar Pedro Gómez\" in the XI of met1967-final (Racing Club, RSSSF argentina 1967 page; es Wikipedia final annex where listed). Birth unprinted on the pages read: 1865 is the staging placeholder (Burnley precedent, D30). Country = argentina as the club's country (nationality not printed)."
+  },
+  {
+    "id": "osvaldo-cerqueiro-1865",
+    "firstName": "Osvaldo",
+    "lastName": "Cerqueiro",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg72.html"
+    ],
+    "notes": "RB3-ARG67F: printed \"Osvaldo Cerqueiro\" in the XI of met1972-r30 (Atlanta, RSSSF argentina 1972 page; es Wikipedia final annex where listed). Birth unprinted on the pages read: 1865 is the staging placeholder (Burnley precedent, D30). Country = argentina as the club's country (nationality not printed)."
+  },
+  {
+    "id": "osvaldo-roberto-cortes-1950",
+    "firstName": "Osvaldo Roberto",
+    "lastName": "Cortés",
+    "born": "1950-06-06",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16298524",
+      "https://es.wikipedia.org/wiki/Osvaldo_Cort%C3%A9s",
+      "https://www.rsssf.org/tablesa/arg72.html"
+    ],
+    "notes": "RB3-ARG67F: printed \"Osvaldo Roberto Cortés\" in the XI of met1972-r30 (Atlanta, RSSSF argentina 1972 page; es Wikipedia final annex where listed). Birth 1950-06-06 from Wikidata Q16298524 (exact label, footballer, the P54 club list holds ['Club Atletico All Boys / Club Atlético All Boys', 'Club Atlético Atlanta / Club Atlético Atlanta', 'Club Atlético Huracán / Club Atlético Huracán', 'Club Atlético Platense / Club Atlético Platense', 'Club Atlético Temperley / Club Atlético Temperley', 'Elche CF / Elche Club de Fútbol', 'Real Valladolid / Real Valladolid Club de Fútbol', 'selección de fútbol de Argentina / Argentina national football team']); time precision 11. Country = argentina as the club's country (nationality not printed)."
+  },
+  {
+    "id": "osvaldo-jose-lamelza-1865",
+    "firstName": "Osvaldo José",
+    "lastName": "Lamelza",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg70.html"
+    ],
+    "notes": "RB3-ARG67F: printed \"Osvaldo José Lamelza\" in the XI of met1970-r21 (Racing Club, RSSSF argentina 1970 page; es Wikipedia final annex where listed). Birth unprinted on the pages read: 1865 is the staging placeholder (Burnley precedent, D30). Country = argentina as the club's country (nationality not printed)."
+  },
+  {
+    "id": "ramon-cesar-boveda-1949",
+    "firstName": "Ramón César",
+    "lastName": "Bóveda",
+    "born": "1949-03-18",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7290451",
+      "https://es.wikipedia.org/wiki/Ram%C3%B3n_B%C3%B3veda",
+      "https://www.rsssf.org/tablesa/arg70.html",
+      "https://www.rsssf.org/tablesa/arg71.html",
+      "https://es.wikipedia.org/wiki/Anexo:Final_del_Campeonato_Nacional_1971_(Argentina)"
+    ],
+    "notes": "RB3-ARG67F: printed \"Ramón César Bóveda\" in the XI of nac1970-final, nac1971-final (Rosario Central, RSSSF argentina 1970, 1971 page; es Wikipedia final annex where listed). Printed variants: Ramón César Bóveda, Ramón Bóveda. Birth 1949-03-18 from Wikidata Q7290451 (exact label, footballer, the P54 club list holds ['Atlético Nacional / Atlético Nacional', 'Club Atlético Platense / Club Atlético Platense', 'Club Atlético Rosario Central / Club Atlético Rosario Central', 'Club Atlético Sarmiento / Club Atlético Sarmiento', 'selección de fútbol de Argentina / Argentina national football team']); time precision 11. Country = argentina as the club's country (nationality not printed)."
+  },
+  {
+    "id": "raul-alberto-giustozzi-1865",
+    "firstName": "Raúl Alberto",
+    "lastName": "Giustozzi",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg72.html"
+    ],
+    "notes": "RB3-ARG67F: printed \"Raúl Alberto Giustozzi\" in the XI of nac1972-final (River Plate, RSSSF argentina 1972 page; es Wikipedia final annex where listed). Birth unprinted on the pages read: 1865 is the staging placeholder (Burnley precedent, D30). Country = argentina as the club's country (nationality not printed)."
+  },
+  {
+    "id": "rene-martin-daulte-1865",
+    "firstName": "René Martín",
+    "lastName": "Daulte",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg72.html"
+    ],
+    "notes": "RB3-ARG67F: printed \"René Martín Daulte\" in the XI of nac1972-final (River Plate, RSSSF argentina 1972 page; es Wikipedia final annex where listed). Birth unprinted on the pages read: 1865 is the staging placeholder (Burnley precedent, D30). Country = argentina as the club's country (nationality not printed)."
+  },
+  {
+    "id": "ricardo-omar-montivero-1865",
+    "firstName": "Ricardo Omar",
+    "lastName": "Montivero",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg69.html"
+    ],
+    "notes": "RB3-ARG67F: printed \"Ricardo Omar Montivero\" in the XI of nac1969-r17 (River Plate, RSSSF argentina 1969 page; es Wikipedia final annex where listed). Birth unprinted on the pages read: 1865 is the staging placeholder (Burnley precedent, D30). Country = argentina as the club's country (nationality not printed)."
+  },
+  {
+    "id": "ricardo-nestor-rezza-1865",
+    "firstName": "Ricardo Néstor",
+    "lastName": "Rezza",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg71.html",
+      "https://www.rsssf.org/tablesa/arg72.html",
+      "https://es.wikipedia.org/wiki/Anexo:Final_del_Campeonato_Nacional_1971_(Argentina)"
+    ],
+    "notes": "RB3-ARG67F: printed \"Ricardo Néstor Rezza\" in the XI of met1972-r30, nac1971-final, nac1972-final (San Lorenzo, RSSSF argentina 1971, 1972 page; es Wikipedia final annex where listed). Printed variants: Ricardo Néstor Rezza, Ricardo Rezza. Birth unprinted on the pages read: 1865 is the staging placeholder (Burnley precedent, D30). Country = argentina as the club's country (nationality not printed)."
+  },
+  {
+    "id": "roberto-jorge-dalessandro-1865",
+    "firstName": "Roberto Jorge",
+    "lastName": "D'Alessandro",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg72.html"
+    ],
+    "notes": "RB3-ARG67F: printed \"Roberto Jorge D'Alessandro\" in the XI of met1972-r30 (San Lorenzo, RSSSF argentina 1972 page; es Wikipedia final annex where listed). Birth unprinted on the pages read: 1865 is the staging placeholder (Burnley precedent, D30). Country = argentina as the club's country (nationality not printed)."
+  },
+  {
+    "id": "roberto-mario-esposito-1865",
+    "firstName": "Roberto Mario",
+    "lastName": "Espósito",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg72.html"
+    ],
+    "notes": "RB3-ARG67F: printed \"Roberto Mario Espósito\" in the XI of met1972-r30, nac1972-final (San Lorenzo, RSSSF argentina 1972 page; es Wikipedia final annex where listed). Birth unprinted on the pages read: 1865 is the staging placeholder (Burnley precedent, D30). Country = argentina as the club's country (nationality not printed)."
+  },
+  {
+    "id": "roberto-artemio-gramajo-1947",
+    "firstName": "Roberto Artemio",
+    "lastName": "Gramajo",
+    "born": "1947-07-28",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6109772",
+      "https://es.wikipedia.org/wiki/Roberto_Gramajo",
+      "https://www.rsssf.org/tablesa/arg70.html",
+      "https://www.rsssf.org/tablesa/arg71.html",
+      "https://es.wikipedia.org/wiki/Anexo:Final_del_Campeonato_Nacional_1971_(Argentina)"
+    ],
+    "notes": "RB3-ARG67F: printed \"Roberto Artemio Gramajo\" in the XI of nac1970-final, nac1971-final (Rosario Central, RSSSF argentina 1970, 1971 page; es Wikipedia final annex where listed). Printed variants: Roberto Artemio Gramajo, Roberto Gramajo. Birth 1947-07-28 from Wikidata Q6109772 (exact label, footballer, the P54 club list holds ['Club Atlético Rosario Central / Club Atlético Rosario Central']); time precision 11. Country = argentina as the club's country (nationality not printed)."
+  },
+  {
+    "id": "roberto-gutierrez-1865",
+    "firstName": "Roberto",
+    "lastName": "Gutiérrez",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg69.html"
+    ],
+    "notes": "RB3-ARG67F: printed \"Roberto Gutiérrez\" in the XI of met1969-final (River Plate, RSSSF argentina 1969 page; es Wikipedia final annex where listed). Birth unprinted on the pages read: 1865 is the staging placeholder (Burnley precedent, D30). Country = argentina as the club's country (nationality not printed)."
+  },
+  {
+    "id": "rodolfo-orife-1865",
+    "firstName": "Rodolfo",
+    "lastName": "Orife",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg69.html"
+    ],
+    "notes": "RB3-ARG67F: printed \"Rodolfo Orife\" in the XI of met1969-final (Chacarita Juniors, RSSSF argentina 1969 page; es Wikipedia final annex where listed). Birth unprinted on the pages read: 1865 is the staging placeholder (Burnley precedent, D30). Country = argentina as the club's country (nationality not printed)."
+  },
+  {
+    "id": "rodolfo-vilanoba-1865",
+    "firstName": "Rodolfo",
+    "lastName": "Vilanoba",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "RB3-ARG67F: printed \"Rodolfo Vilanoba\" in the XI of nac1967-r15 (Racing Club, RSSSF argentina 1967 page; es Wikipedia final annex where listed). Birth unprinted on the pages read: 1865 is the staging placeholder (Burnley precedent, D30). Country = argentina as the club's country (nationality not printed)."
+  },
+  {
+    "id": "sergio-bismark-villar-1944",
+    "firstName": "Sergio Bismark",
+    "lastName": "Villar",
+    "born": "1944-01-05",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7454195",
+      "https://es.wikipedia.org/wiki/Sergio_Villar",
+      "https://www.rsssf.org/tablesa/arg68.html",
+      "https://www.rsssf.org/tablesa/arg72.html"
+    ],
+    "notes": "RB3-ARG67F: printed \"Sergio Bismark Villar\" in the XI of met1968-final, nac1972-final (San Lorenzo, RSSSF argentina 1968, 1972 page; es Wikipedia final annex where listed). Birth 1944-01-05 from Wikidata Q7454195 (exact label, footballer, the P54 club list holds ['Club Atletico All Boys / Club Atlético All Boys', 'Club Atlético San Lorenzo de Almagro / San Lorenzo de Almagro', 'Club Sportivo Cerrito / Club Sportivo Cerrito', 'Defensor Sporting Club / Defensor Sporting Club']); time precision 11. Country = argentina as the club's country (nationality not printed)."
+  },
+  {
+    "id": "victor-rodolfo-marchetti-1950",
+    "firstName": "Víctor Rodolfo",
+    "lastName": "Marchetti",
+    "born": "1950",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3564464",
+      "https://es.wikipedia.org/wiki/V%C3%ADctor_Marchetti",
+      "https://www.rsssf.org/tablesa/arg69.html"
+    ],
+    "notes": "RB3-ARG67F: printed \"Víctor Rodolfo Marchetti\" in the XI of nac1969-r17 (River Plate, RSSSF argentina 1969 page; es Wikipedia final annex where listed). Birth 1950 from Wikidata Q3564464 (exact label, footballer, the P54 club list holds ['Club Atlético River Plate / Club Atlético River Plate', 'Club Atlético Rosario Central / Club Atlético Rosario Central', 'Unión de Santa Fe / Club Atlético Unión']); time precision 9. Country = argentina as the club's country (nationality not printed)."
+  },
+  {
+    "id": "victorio-nicolas-cocco-1946",
+    "firstName": "Victorio Nicolás",
+    "lastName": "Cocco",
+    "born": "1946-03-23",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7927424",
+      "https://es.wikipedia.org/wiki/Victorio_Cocco",
+      "https://www.rsssf.org/tablesa/arg68.html",
+      "https://www.rsssf.org/tablesa/arg72.html"
+    ],
+    "notes": "RB3-ARG67F: printed \"Victorio Nicolás Cocco\" in the XI of met1968-final, met1972-r30, nac1972-final (San Lorenzo, RSSSF argentina 1968, 1972 page; es Wikipedia final annex where listed). Birth 1946-03-23 from Wikidata Q7927424 (exact label, footballer, the P54 club list holds ['Boca Juniors / Boca Juniors', 'Club Atlético Atlanta / Club Atlético Atlanta', 'Club Atlético River Plate / Club Atlético River Plate', 'Club Atlético San Lorenzo de Almagro / San Lorenzo de Almagro', 'Cúcuta Deportivo / Cúcuta Deportivo', 'Deportivo de A Coruña / Real Club Deportivo de A Coruña', 'Unión de Santa Fe / Club Atlético Unión', 'selección de fútbol de Argentina / Argentina national football team']); time precision 11. Country = argentina as the club's country (nationality not printed)."
+  }
+]

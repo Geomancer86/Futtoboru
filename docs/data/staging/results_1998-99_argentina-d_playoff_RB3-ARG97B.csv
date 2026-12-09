@@ -1,0 +1,15 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+1999-06-19,victoriano-arenas-1965,argentino-de-merlo-ar-unresolved,0,2,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,championship-final,leg1,
+1999-06-26,argentino-de-merlo-ar-unresolved,victoriano-arenas-1965,1,0,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,championship-final,leg2,printed in capitals (the side that went through): ARGENTINO DE MERLO
+1999-06-19,sacachispas-1965,villa-san-carlos-ar-unresolved,1,2,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,second-promotion-playoff,r1-leg1,
+1999-06-19,club-atletico-ferrocarril-midland,claypole-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,second-promotion-playoff,r1-leg1,
+1999-06-19,sportivo-barracas,fenix-buenos-aires-1965,0,3,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,second-promotion-playoff,r1-leg1,
+1999-06-26,villa-san-carlos-ar-unresolved,sacachispas-1965,2,0,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,second-promotion-playoff,r1-leg2,printed in capitals (the side that went through): VILLA SAN CARLOS
+1999-06-26,claypole-ar-unresolved,club-atletico-ferrocarril-midland,1,4,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,second-promotion-playoff,r1-leg2,printed: [Abandoned at 84' because of incidents. Score allowed to stand]; printed in capitals (the side that went through): MIDLAND
+1999-06-26,fenix-buenos-aires-1965,sportivo-barracas,3,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,second-promotion-playoff,r1-leg2,printed in capitals (the side that went through): FÉNIX
+1999-07-03,fenix-buenos-aires-1965,villa-san-carlos-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,second-promotion-playoff,sf-leg1,
+1999-07-03,club-atletico-ferrocarril-midland,victoriano-arenas-1965,0,0,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,second-promotion-playoff,sf-leg1,
+1999-07-10,villa-san-carlos-ar-unresolved,fenix-buenos-aires-1965,6,0,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,second-promotion-playoff,sf-leg2,printed in capitals (the side that went through): VILLA SAN CARLOS
+1999-07-10,victoriano-arenas-1965,club-atletico-ferrocarril-midland,1,2,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,second-promotion-playoff,sf-leg2,printed in capitals (the side that went through): MIDLAND
+1999-07-17,club-atletico-ferrocarril-midland,villa-san-carlos-ar-unresolved,3,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,second-promotion-playoff,final-leg1,
+1999-07-24,villa-san-carlos-ar-unresolved,club-atletico-ferrocarril-midland,3,2,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,second-promotion-playoff,final-leg2,printed in capitals (the side that went through): MIDLAND

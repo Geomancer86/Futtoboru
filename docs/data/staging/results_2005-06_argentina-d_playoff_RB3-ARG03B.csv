@@ -1,0 +1,13 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2006-04-30,liniers-1965,ituzaingo-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg5-06.html,Almirante Brown,championship-final,leg1,
+2006-05-06,ituzaingo-1965,liniers-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg5-06.html,Dep. Morón,championship-final,leg2,as printed: 4-3 pen
+2006-04-28,atlas-ar-unresolved,berazategui-ar-unresolved,0,2,,SRC:https://www.rsssf.org/tablesa/arg5-06.html,Fénix,reducido-promotion-playoff-qualifying,first-phase-leg1,as printed: at Fénix
+2006-04-30,club-atletico-defensores-unidos,leandro-n-alem-1965,1,2,,SRC:https://www.rsssf.org/tablesa/arg5-06.html,,reducido-promotion-playoff-qualifying,first-phase-leg1,
+2006-05-06,berazategui-ar-unresolved,atlas-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg5-06.html,El Porvenir,reducido-promotion-playoff-qualifying,first-phase-leg2,as printed: at El Porvenir
+2006-05-06,leandro-n-alem-1965,club-atletico-defensores-unidos,1,0,,SRC:https://www.rsssf.org/tablesa/arg5-06.html,,reducido-promotion-playoff-qualifying,first-phase-leg2,
+2006-05-14,leandro-n-alem-1965,berazategui-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg5-06.html,Argentino (Merlo),reducido-promotion-playoff-qualifying,second-phase-leg1,
+2006-05-20,berazategui-ar-unresolved,leandro-n-alem-1965,0,1,,SRC:https://www.rsssf.org/tablesa/arg5-06.html,Quilems,reducido-promotion-playoff-qualifying,second-phase-leg2,
+2006-05-25,leandro-n-alem-1965,liniers-1965,3,1,,SRC:https://www.rsssf.org/tablesa/arg5-06.html,Argentino (Merlo),reducido-promotion-playoff-qualifying,final-leg1,
+2006-05-28,liniers-1965,leandro-n-alem-1965,2,1,,SRC:https://www.rsssf.org/tablesa/arg5-06.html,Almirante Brown,reducido-promotion-playoff-qualifying,final-leg2,as printed: aet
+2006-06-01,leandro-n-alem-1965,villa-san-carlos-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg5-06.html,Argentino (Merlo),promotion-relegation-playoff,leg1,
+2006-06-04,villa-san-carlos-ar-unresolved,leandro-n-alem-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg5-06.html,,promotion-relegation-playoff,leg2,

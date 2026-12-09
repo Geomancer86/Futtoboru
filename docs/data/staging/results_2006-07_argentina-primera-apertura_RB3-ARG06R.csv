@@ -1,0 +1,191 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2006-08-04,racing-club-avellaneda,nueva-chicago,2,0,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,1,scorers as printed: Facundo Sava (2)
+2006-08-05,arsenal-de-sarandi,gimnasia-y-esgrima-la-plata,3,1,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,1,"scorers as printed: Santiago Raymonda, Juan Pablo Caffa, Lucas Valdemarín; Martín Cardetti"
+2006-08-05,colon-santa-fe,club-atletico-independiente,1,4,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,1,"scorers as printed: Esteban Fuertes (pen); Sergio Orteman, Germán Denis, Rodrigo Díaz, Daniel Montenegro (pen)"
+2006-08-06,gimnasia-y-esgrima-de-jujuy,san-lorenzo-de-almagro,0,1,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,1,scorers as printed: Jonathan Bottinelli
+2006-08-06,newells-old-boys,velez-sarsfield,3,0,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,1,"scorers as printed: Oscar Cardozo, Santiago Salcedo (2)"
+2006-08-06,argentinos-juniors,godoy-cruz-antonio-tomba,1,0,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,1,scorers as printed: Jorge Quinteros
+2006-08-06,quilmes-cricket-club,estudiantes-la-plata,0,1,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,1,scorers as printed: Mariano Pavone
+2006-08-06,boca-juniors,banfield-athletic-club,3,0,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,1,"scorers as printed: Martín Palermo (2), Sebastián Battaglia"
+2006-08-06,club-atletico-lanus,river-plate-buenos-aires,0,2,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,1,scorers as printed: Gonzalo Higuaín (2)
+2006-08-06,club-atletico-belgrano,rosario-central,1,0,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,1,scorers as printed: Jorge Cervera
+2006-08-11,nueva-chicago,argentinos-juniors,3,2,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,2,"scorers as printed: Federico Higuain (pen), Cristian Pellerano (2); Matías Caruzzo, Cristian Ledesma"
+2006-08-12,san-lorenzo-de-almagro,colon-santa-fe,5,0,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,2,"scorers as printed: Osmar Ferreyra (2), Roberto Jiménez (2), Ezequiel Lavezzi"
+2006-08-12,rosario-central,boca-juniors,1,2,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,2,"scorers as printed: Ariel Garcé; Juan Krupoviesa, Daniel Díaz"
+2006-08-12,club-atletico-independiente,club-atletico-belgrano,3,1,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,2,"scorers as printed: Rodrigo Díaz, Gastón Machín, Germán Denis; Matías Gigli"
+2006-08-13,gimnasia-y-esgrima-la-plata,quilmes-cricket-club,3,2,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,2,"scorers as printed: Martín Cardetti, Santiago Silva, Nicolás Cabrera; Juan Fernández di Alesio, Carlos Luna"
+2006-08-13,estudiantes-la-plata,gimnasia-y-esgrima-de-jujuy,1,0,,SRC:https://www.rsssf.org/tablesa/arg07.html,Quilmes,apertura,2,printed venue note: [at Quilmes]; scorers as printed: José Luis Calderón
+2006-08-13,river-plate-buenos-aires,newells-old-boys,3,3,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,2,"scorers as printed: Marcelo Gallardo (pen), Fernando Belluschi, Eduardo Tuzzio; Santiago Salcedo, Oscar Cardozo (2)"
+2006-08-13,velez-sarsfield,racing-club-avellaneda,0,0,,SRC:https://www.rsssf.org/tablesa/arg07.html,San Lorenzo,apertura,2,printed venue note: [at San Lorenzo]
+2006-08-13,banfield-athletic-club,club-atletico-lanus,1,1,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,2,"scorers as printed: Josemir Lujambio (pen), Claudio Graf"
+2006-10-25,godoy-cruz-antonio-tomba,arsenal-de-sarandi,2,1,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,2,"first part 2006-08-12 (printed as its own line): abandoned at 0-0 in 17'; stored once under the date of the continuation, final score as printed there; printed: remaining 73'; scorers as printed: Franco Mendoza, Mauro Poy; Santiago Raymonda"
+2006-08-18,banfield-athletic-club,rosario-central,1,1,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,3,scorers as printed: Martín Andrizzi; Cristian González (pen)
+2006-08-18,club-atletico-belgrano,san-lorenzo-de-almagro,2,2,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,3,"scorers as printed: Matías Gigli, Ezequiel Arriola; Pablo Quatrocchi, Ezequiel Lavezzi"
+2006-08-19,boca-juniors,club-atletico-independiente,1,0,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,3,scorers as printed: Matías Silvestre
+2006-08-19,arsenal-de-sarandi,nueva-chicago,2,0,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,3,"scorers as printed: Mauro Obolo, Santiago Raymonda"
+2006-08-20,argentinos-juniors,velez-sarsfield,0,1,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,3,scorers as printed: Mauro Zárate
+2006-08-20,quilmes-cricket-club,godoy-cruz-antonio-tomba,0,0,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,3,
+2006-08-20,colon-santa-fe,estudiantes-la-plata,0,2,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,3,scorers as printed: Mariano Pavone (2)
+2006-08-20,gimnasia-y-esgrima-de-jujuy,gimnasia-y-esgrima-la-plata,3,1,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,3,"scorers as printed: Marcelo Quinteros, Gabriel Ramón, Ariel Colzera; Diego Herner"
+2006-08-20,newells-old-boys,club-atletico-lanus,0,1,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,3,scorers as printed: Marcos Aguirre
+2006-08-20,racing-club-avellaneda,river-plate-buenos-aires,3,1,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,3,"scorers as printed: Gonzalo Bergessio, Facundo Sava, Adrián Bastía; Ariel Ortega"
+2006-08-25,club-atletico-lanus,rosario-central,1,2,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,4,"scorers as printed: Claudio Graf; Marco Ruben, Leonardo Borzani"
+2006-08-25,velez-sarsfield,arsenal-de-sarandi,0,0,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,4,
+2006-08-26,godoy-cruz-antonio-tomba,gimnasia-y-esgrima-de-jujuy,0,0,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,4,
+2006-08-26,nueva-chicago,quilmes-cricket-club,2,1,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,4,"scorers as printed: Hernán Mattiuzzo, Mariano Donda; Pablo Giménez (pen)"
+2006-08-26,newells-old-boys,racing-club-avellaneda,0,0,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,4,
+2006-08-27,club-atletico-independiente,banfield-athletic-club,2,1,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,4,scorers as printed: Daniel Montenegro (2); Héctor Silva
+2006-08-27,estudiantes-la-plata,club-atletico-belgrano,1,2,,SRC:https://www.rsssf.org/tablesa/arg07.html,Quilmes,apertura,4,"printed venue note: [at Quilmes]; scorers as printed: Juan Sebastián Verón; Paolo Frangipane, Juan José Serrizuela"
+2006-08-27,san-lorenzo-de-almagro,boca-juniors,1,7,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,4,"scorers as printed: Santiago Hirsig; Rodrigo Palacio (2), Martín Palermo (3), Neri Cardozo, Andrés Franzoia"
+2006-08-27,gimnasia-y-esgrima-la-plata,colon-santa-fe,3,2,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,4,"scorers as printed: Andrés Guglielminpietro, Luciano Leguizamón (2); Claudio Enría (2)"
+2006-08-27,river-plate-buenos-aires,argentinos-juniors,2,0,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,4,scorers as printed: Gonzalo Higuaín
+2006-09-01,argentinos-juniors,newells-old-boys,0,0,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,5,
+2006-09-02,rosario-central,club-atletico-independiente,2,2,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,5,"scorers as printed: Paulo Wanchope (2); Emiliano Armenteros, Daniel Montenegro"
+2006-09-02,banfield-athletic-club,san-lorenzo-de-almagro,1,2,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,5,scorers as printed: Marcos Galarza; Andrés Silvera (2)
+2006-09-03,quilmes-cricket-club,velez-sarsfield,0,3,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,5,"scorers as printed: Lucas Castromán, Mauro Zárate (2)"
+2006-09-03,colon-santa-fe,godoy-cruz-antonio-tomba,2,0,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,5,scorers as printed: Gastón Esmerado (2)
+2006-09-03,gimnasia-y-esgrima-de-jujuy,nueva-chicago,3,0,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,5,"scorers as printed: Gustavo Balvorín, Darío Gandín (2)"
+2006-09-03,racing-club-avellaneda,club-atletico-lanus,0,1,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,5,scorers as printed: Marcos Aguirre
+2006-09-03,boca-juniors,estudiantes-la-plata,2,0,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,5,"scorers as printed: Rodrigo Palacio, Martín Palermo"
+2006-09-03,club-atletico-belgrano,gimnasia-y-esgrima-la-plata,1,0,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,5,scorers as printed: Juan José Serrizuela
+2006-09-03,arsenal-de-sarandi,river-plate-buenos-aires,0,2,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,5,"scorers as printed: Fernando Belluschi, Ariel Ortega (pen)"
+2006-09-08,estudiantes-la-plata,banfield-athletic-club,0,0,,SRC:https://www.rsssf.org/tablesa/arg07.html,Quilmes,apertura,6,printed venue note: [at Quilmes]
+2006-09-08,san-lorenzo-de-almagro,rosario-central,3,1,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,6,"scorers as printed: Darío Bottinelli, Andrés Silvera (2); Marco Ruben"
+2006-09-09,velez-sarsfield,gimnasia-y-esgrima-de-jujuy,2,0,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,6,"scorers as printed: Mauro Zárate, Ariel Broggi"
+2006-09-09,racing-club-avellaneda,argentinos-juniors,2,3,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,6,"scorers as printed: Gonzalo Bergessio, Sebastián Romero; Leonel Nuñez (3)"
+2006-09-09,godoy-cruz-antonio-tomba,club-atletico-belgrano,1,1,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,6,scorers as printed: Enzo Pérez; Mariano Campodónico
+2006-09-10,club-atletico-lanus,club-atletico-independiente,2,4,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,6,"scorers as printed: Claudio Graf, Mauricio Romero; Daniel Montenegro (2), Germán Denis, Vladimir Marín"
+2006-09-10,river-plate-buenos-aires,quilmes-cricket-club,2,1,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,6,"scorers as printed: Gonzalo Higuaín, Paulo Ferrari; José Chatruc"
+2006-09-10,nueva-chicago,colon-santa-fe,1,0,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,6,scorers as printed: Federico Higuaín
+2006-09-10,newells-old-boys,arsenal-de-sarandi,2,2,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,6,"scorers as printed: Germán Rivera, Oscar Cardozo; Mauro Obolo, Carlos Castiglione"
+2006-11-08,gimnasia-y-esgrima-la-plata,boca-juniors,1,4,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,6,"first part 2006-09-10 (printed as its own line): abandoned at 1-0 in 45'; first part scorers as printed: Santiago Silva (pen); stored once under the date of the continuation, final score as printed there; printed: remaining 45'; scorers as printed: Santiago Silva (pen); Martín Palermo, Rodrigo Palacio (2), Guillermo Marino"
+2006-09-15,quilmes-cricket-club,newells-old-boys,2,3,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,7,"scorers as printed: Pablo Giménez, Fernando Crosa; Oscar Cardozo (3)"
+2006-09-16,arsenal-de-sarandi,racing-club-avellaneda,3,2,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,7,"scorers as printed: Jorge Ortiz, Mauro Obolo, Juan Pablo Caffa; Gonzalo Bergessio, Maximiliano Moralez"
+2006-09-16,argentinos-juniors,club-atletico-lanus,1,3,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,7,"scorers as printed: Gabriel Hauche; Sebastián Salomón, Claudio Graf, Rodrigo Archubi"
+2006-09-17,rosario-central,estudiantes-la-plata,1,0,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,7,scorers as printed: Paulo Wanchope
+2006-09-17,banfield-athletic-club,gimnasia-y-esgrima-la-plata,0,0,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,7,
+2006-09-17,club-atletico-independiente,san-lorenzo-de-almagro,0,1,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,7,scorers as printed: Andrés Silvera
+2006-09-17,gimnasia-y-esgrima-de-jujuy,river-plate-buenos-aires,1,2,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,7,"scorers as printed: Darío Gandín; Fernando Belluschi, Nicolás Domingo"
+2006-09-17,club-atletico-belgrano,nueva-chicago,1,1,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,7,scorers as printed: Mariano Campodónico; César Carranza
+2006-09-17,boca-juniors,godoy-cruz-antonio-tomba,0,0,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,7,
+2006-10-25,colon-santa-fe,velez-sarsfield,1,0,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,7,"first part 2006-09-16 (printed as its own line): abandoned at 1-0 in 42'; first part scorers as printed: Sebastián Malandra; stored once under the date of the continuation, final score as printed there; printed: remaining 48'; scorers as printed: Sebastián Malandra"
+2006-09-22,estudiantes-la-plata,club-atletico-independiente,2,1,,SRC:https://www.rsssf.org/tablesa/arg07.html,Quilmes,apertura,8,"printed venue note: [at Quilmes]; scorers as printed: José Luis Calderón, Agustín Alayes; Ismael Sosa"
+2006-09-23,argentinos-juniors,arsenal-de-sarandi,1,2,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,8,"scorers as printed: Leonel Nuñez; Juan Pablo Caffa, Lucas Valdemarín"
+2006-09-23,velez-sarsfield,club-atletico-belgrano,2,0,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,8,"scorers as printed: Lucas Castromán, Iván Moreno y Fabianesi"
+2006-09-23,club-atletico-lanus,san-lorenzo-de-almagro,2,0,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,8,scorers as printed: Maximiliano Velázquez (2)
+2006-09-24,racing-club-avellaneda,quilmes-cricket-club,1,0,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,8,scorers as printed: Alfredo González (og)
+2006-09-24,newells-old-boys,gimnasia-y-esgrima-de-jujuy,1,0,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,8,scorers as printed: Santiago Salcedo
+2006-09-24,godoy-cruz-antonio-tomba,banfield-athletic-club,1,3,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,8,"scorers as printed: Hernán Buján; Silvio González, Josemir Lujambio, Fabián Santana"
+2006-09-24,gimnasia-y-esgrima-la-plata,rosario-central,0,1,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,8,scorers as printed: Germán Alemanno
+2006-09-24,nueva-chicago,boca-juniors,0,1,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,8,scorers as printed: Neri Cardozo
+2006-09-24,river-plate-buenos-aires,colon-santa-fe,1,1,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,8,scorers as printed: Federico Domínguez; Rubén Ramírez
+2006-09-29,colon-santa-fe,newells-old-boys,1,1,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,9,scorers as printed: Rubén Ramírez; Carlos Araujo
+2006-09-30,gimnasia-y-esgrima-de-jujuy,racing-club-avellaneda,0,3,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,9,"scorers as printed: Facundo Sava (2), Maximiliano Moralez"
+2006-09-30,san-lorenzo-de-almagro,estudiantes-la-plata,0,1,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,9,scorers as printed: Pablo Álvarez
+2006-09-30,banfield-athletic-club,nueva-chicago,1,1,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,9,scorers as printed: Silvio González; Federico Higuain
+2006-10-01,arsenal-de-sarandi,club-atletico-lanus,1,1,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,9,scorers as printed: Javier Yacuzzi; Rodrigo Archubi
+2006-10-01,club-atletico-independiente,gimnasia-y-esgrima-la-plata,3,0,,SRC:https://www.rsssf.org/tablesa/arg07.html,Racing,apertura,9,"printed venue note: [at Racing]; scorers as printed: Ismael Sosa, Daniel Montenegro, Sergio Orteman"
+2006-10-01,quilmes-cricket-club,argentinos-juniors,2,2,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,9,"scorers as printed: José Chatruc, Eduardo Bustos Montoya; Juan Avendaño, Leonel Núñez"
+2006-10-01,rosario-central,godoy-cruz-antonio-tomba,1,1,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,9,scorers as printed: Cristian González; Luis Torresi
+2006-10-01,boca-juniors,velez-sarsfield,3,2,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,9,"scorers as printed: Fernando Gago, Rodrigo Palacio (2); Maximiliano Pellegrino, Mauro Zárate"
+2006-10-01,club-atletico-belgrano,river-plate-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,9,scorers as printed: Ezequiel Arriola; Marcelo Gallardo (pen)
+2006-10-06,nueva-chicago,rosario-central,0,3,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,10,"scorers as printed: Marco Ruben, Gonzalo Belloso, Leonardo Borzani"
+2006-10-06,gimnasia-y-esgrima-la-plata,san-lorenzo-de-almagro,3,2,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,10,"scorers as printed: Santiago Silva (2), Roberto Cornejo (pen); Andrés Silvera, Diego Rivero"
+2006-10-07,argentinos-juniors,gimnasia-y-esgrima-de-jujuy,2,1,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,10,"scorers as printed: Leonel Núñez, Gabriel Hauche; Gustavo Balvorín"
+2006-10-07,arsenal-de-sarandi,quilmes-cricket-club,2,1,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,10,"scorers as printed: Alejandro Gómez, Lucas Valdemarín; Diego Torres"
+2006-10-07,godoy-cruz-antonio-tomba,club-atletico-independiente,3,1,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,10,"scorers as printed: Mauro Poy, Hernán Buján, Diego Villar; Daniel Montenegro"
+2006-10-07,velez-sarsfield,banfield-athletic-club,2,2,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,10,"scorers as printed: Mariano Uglessich, Mauro Zárate; Cristian Bardaro (2)"
+2006-10-07,club-atletico-lanus,estudiantes-la-plata,0,3,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,10,"scorers as printed: Mariano Pavone (2), Juan Cominges"
+2006-10-08,racing-club-avellaneda,colon-santa-fe,2,1,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,10,"scorers as printed: Maximiliano Moralez, Gonzalo Bergessio; Germán Rivarola"
+2006-10-08,newells-old-boys,club-atletico-belgrano,0,1,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,10,scorers as printed: Franco Peppino
+2006-10-08,river-plate-buenos-aires,boca-juniors,3,1,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,10,"scorers as printed: Gonzalo Higuain (2), Ernesto Farías; Rodrigo Palacio"
+2006-10-13,rosario-central,velez-sarsfield,1,2,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,11,"scorers as printed: Marco Ruben; Hernán Pellerano, Mauro Zárate"
+2006-10-14,colon-santa-fe,argentinos-juniors,3,1,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,11,scorers as printed: Rubén Ramírez (2) Giovanni Hernández (pen); Franco Niell
+2006-10-14,club-atletico-independiente,nueva-chicago,3,2,,SRC:https://www.rsssf.org/tablesa/arg07.html,Racing,apertura,11,printed venue note: [at Racing]; scorers as printed: Ismael Sosa (3); Federico Higuain (2)
+2006-10-14,quilmes-cricket-club,club-atletico-lanus,1,2,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,11,"scorers as printed: Sebastián Rusculleda; Sebastián Hoyos, Diego Manicero"
+2006-10-15,estudiantes-la-plata,gimnasia-y-esgrima-la-plata,7,0,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,11,"scorers as printed: Diego Galván (2), José Luis Calderón (3), Mariano Pavone, Pablo Lugüercio"
+2006-10-15,gimnasia-y-esgrima-de-jujuy,arsenal-de-sarandi,0,0,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,11,
+2006-10-15,club-atletico-belgrano,racing-club-avellaneda,0,1,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,11,scorers as printed: Maximiliano Moralez
+2006-10-15,san-lorenzo-de-almagro,godoy-cruz-antonio-tomba,3,0,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,11,"scorers as printed: Andrés Silvera, Ezequiel Lavezzi, Cristian Tula"
+2006-10-15,banfield-athletic-club,river-plate-buenos-aires,0,1,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,11,scorers as printed: Ernesto Farías
+2006-10-15,boca-juniors,newells-old-boys,3,1,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,11,"scorers as printed: Guillermo Barros Schelotto, Daniel Díaz, Nicolás Bertolo; Oscar Cardozo"
+2006-10-20,nueva-chicago,san-lorenzo-de-almagro,2,1,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,12,scorers as printed: Cristian Pellerano (2); Jonathan Bottinelli
+2006-10-21,arsenal-de-sarandi,colon-santa-fe,2,1,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,12,"scorers as printed: Jorge Ortiz, Lucas Valdemarín; Freddy Grisales"
+2006-10-21,velez-sarsfield,club-atletico-independiente,2,1,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,12,"scorers as printed: Mariano Uglessich, Iván Moreno y Fabianesi; Germán Denis"
+2006-10-22,godoy-cruz-antonio-tomba,estudiantes-la-plata,1,3,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,12,"scorers as printed: Gustavo Pinto; Agustín Alayes, José Sosa, Mariano Pavone"
+2006-10-22,club-atletico-lanus,gimnasia-y-esgrima-la-plata,0,1,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,12,scorers as printed: Santiago Silva
+2006-10-22,quilmes-cricket-club,gimnasia-y-esgrima-de-jujuy,2,0,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,12,"scorers as printed: Sebastián Rusculleda, Diego Torres (pen)"
+2006-10-22,newells-old-boys,banfield-athletic-club,0,0,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,12,
+2006-10-22,argentinos-juniors,club-atletico-belgrano,2,1,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,12,"scorers as printed: Leonel Núñez, Sebastián Carrera; Paolo Frangipane"
+2006-10-22,river-plate-buenos-aires,rosario-central,2,0,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,12,"scorers as printed: Marcelo Gallardo (pen), Radamel Falcao García"
+2006-11-01,racing-club-avellaneda,boca-juniors,0,0,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,12,
+2006-10-27,gimnasia-y-esgrima-de-jujuy,club-atletico-lanus,2,0,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,13,scorers as printed: Gustavo Balvorín (2)
+2006-10-28,estudiantes-la-plata,nueva-chicago,2,1,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,13,"scorers as printed: Mariano Pavone, Adrián González (og); Federico Higuain"
+2006-10-28,san-lorenzo-de-almagro,velez-sarsfield,2,2,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,13,"scorers as printed: Osmar Ferreyra, Roberto Jiménez; Mauro Zárate (2)"
+2006-10-29,rosario-central,newells-old-boys,4,1,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,13,"scorers as printed: Eduardo Coudet, Paulo Wanchope, Marco Rubén, Christian González; Carlos Araujo"
+2006-10-29,gimnasia-y-esgrima-la-plata,godoy-cruz-antonio-tomba,2,1,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,13,scorers as printed: Lucas Landa (2); Franco Mendoza
+2006-10-29,colon-santa-fe,quilmes-cricket-club,0,0,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,13,
+2006-10-29,club-atletico-belgrano,arsenal-de-sarandi,0,1,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,13,scorers as printed: Mauro Obolo
+2006-10-29,club-atletico-independiente,river-plate-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg07.html,Racing,apertura,13,printed venue note: [at Racing]
+2006-10-29,boca-juniors,argentinos-juniors,2,1,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,13,"scorers as printed: Juan Krupoviesa, Mauro Boselli; Sebastián Carrera"
+2006-11-08,banfield-athletic-club,racing-club-avellaneda,3,2,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,13,"scorers as printed: Ricardo Pagés, Martín Andrizzi (2); Loenardo Grimi, Luis Benítez"
+2006-11-03,argentinos-juniors,banfield-athletic-club,1,1,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,14,scorers as printed: Leonel Núñez; Josemir Lujambio
+2006-11-04,racing-club-avellaneda,rosario-central,1,1,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,14,scorers as printed: Gonzalo Bergessio; Ricardo Moreira
+2006-11-04,velez-sarsfield,estudiantes-la-plata,0,1,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,14,scorers as printed: Agustín Alayes
+2006-11-05,newells-old-boys,club-atletico-independiente,0,1,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,14,scorers as printed: Germán Denis
+2006-11-05,river-plate-buenos-aires,san-lorenzo-de-almagro,5,0,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,14,"scorers as printed: Víctor Zapata (2) Ernesto Farías (2), Ariel Ortega"
+2006-11-05,gimnasia-y-esgrima-de-jujuy,colon-santa-fe,2,0,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,14,"scorers as printed: Gustavo Balvorín, Marcelo Quinteros"
+2006-11-05,nueva-chicago,gimnasia-y-esgrima-la-plata,2,2,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,14,"scorers as printed: Omar Zarif, Federico Higuain; Santiago Silva (2)"
+2006-11-05,club-atletico-lanus,godoy-cruz-antonio-tomba,3,3,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,14,"scorers as printed: Claudio Graf (2), Marcos Aguirre; Luis Torresi, Franco Mendoza, Darío Salomón"
+2006-11-05,quilmes-cricket-club,club-atletico-belgrano,2,3,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,14,"scorers as printed: Eduardo Bustos Montoya, Diego Torres; Mario Bolatti, Ezequiel Arriola, Paolo Frangipane"
+2006-11-05,arsenal-de-sarandi,boca-juniors,1,2,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,14,"scorers as printed: Santiago Raymonda; Mauro Boselli, Rodrigo Palacio"
+2006-11-11,banfield-athletic-club,arsenal-de-sarandi,1,2,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,15,"scorers as printed: Silvio González; Alejandro Gómez, Juan Pablo Caffa"
+2006-11-11,estudiantes-la-plata,river-plate-buenos-aires,3,1,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,15,"scorers as printed: Agustín Alayes, Leandro Benítez, Federico Lussenhoff (og); Cristian Nasuti"
+2006-11-12,gimnasia-y-esgrima-la-plata,velez-sarsfield,0,3,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,15,"scorers as printed: Emiliano Papa, Maximiliano Pellegrino, Mauro Zárate"
+2006-11-12,club-atletico-belgrano,gimnasia-y-esgrima-de-jujuy,0,1,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,15,scorers as printed: Darío Gandín
+2006-11-12,rosario-central,argentinos-juniors,2,1,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,15,scorers as printed: Damián Ledesma (2); Gonzalo Choy
+2006-11-12,colon-santa-fe,club-atletico-lanus,1,3,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,15,"scorers as printed: Gastón Esmerado; Lautaro Acosta, Claudio Graf, Sebastián Leto"
+2006-11-12,boca-juniors,quilmes-cricket-club,3,1,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,15,"scorers as printed: Martín Palermo (2), Rodrigo Palacio; Sebastián Rusculleda"
+2006-11-12,godoy-cruz-antonio-tomba,nueva-chicago,4,0,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,15,"scorers as printed: Diego Villar (2), Mariano Torresi (pen), Gabriel Vallés"
+2006-11-12,club-atletico-independiente,racing-club-avellaneda,2,0,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,15,printed: abandoned at 2-0 in 64' due to crowd trouble; result stood; scorers as printed: Daniel Montenegro (2)
+2006-11-12,san-lorenzo-de-almagro,newells-old-boys,2,1,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,15,scorers as printed: Roberto Jiménez (2); Cristian Ansaldi
+2006-11-17,argentinos-juniors,club-atletico-independiente,2,0,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,16,"scorers as printed: Gonzalo Choy, Germán Denis (og); printed round note: [away fans banned from all matches]"
+2006-11-18,arsenal-de-sarandi,rosario-central,1,0,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,16,scorers as printed: Andrés Pérez; printed round note: [away fans banned from all matches]
+2006-11-18,velez-sarsfield,godoy-cruz-antonio-tomba,2,0,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,16,scorers as printed: Mauro Zárate (2); printed round note: [away fans banned from all matches]
+2006-11-18,club-atletico-lanus,nueva-chicago,1,0,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,16,scorers as printed: Claudio Graf; printed round note: [away fans banned from all matches]
+2006-11-18,newells-old-boys,estudiantes-la-plata,1,2,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,16,"scorers as printed: Oscar Cardozo (pen); José Calderón, Pablo Piatti; printed round note: [away fans banned from all matches]"
+2006-11-19,colon-santa-fe,club-atletico-belgrano,2,0,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,16,"scorers as printed: Claudio Enría, Rubén Ramírez; printed round note: [away fans banned from all matches]"
+2006-11-19,quilmes-cricket-club,banfield-athletic-club,1,2,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,16,scorers as printed: Diego Torres (pen); Darío Cvitanich (2); printed round note: [away fans banned from all matches]
+2006-11-19,river-plate-buenos-aires,gimnasia-y-esgrima-la-plata,2,0,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,16,"scorers as printed: Marcelo Gallardo, Gonzalo Higuaín; printed round note: [away fans banned from all matches]"
+2006-11-19,gimnasia-y-esgrima-de-jujuy,boca-juniors,1,2,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,16,"scorers as printed: Gabriel Ramón; Neri Cardozo, Daniel Díaz; printed round note: [away fans banned from all matches]"
+2007-02-21,racing-club-avellaneda,san-lorenzo-de-almagro,0,1,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,16,printed round note: [away fans banned from all matches]
+2006-11-24,rosario-central,quilmes-cricket-club,4,2,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,17,"scorers as printed: Angel di María, Marco Rubén (2), Gonzalo De Porras; Rodrigo Soria, Gustavo Ibáñez"
+2006-11-24,san-lorenzo-de-almagro,argentinos-juniors,0,0,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,17,
+2006-11-25,nueva-chicago,velez-sarsfield,1,1,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,17,scorers as printed: Federico Higuaín; Juan Manuel Varea
+2006-11-25,estudiantes-la-plata,racing-club-avellaneda,2,0,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,17,"scorers as printed: Diego Galván, Gonzalo Saucedo"
+2006-11-26,club-atletico-independiente,arsenal-de-sarandi,2,1,,SRC:https://www.rsssf.org/tablesa/arg07.html,Racing,apertura,17,printed venue note: [at Racing]; scorers as printed: Leandro Gioda (2); Santiago Raymonda
+2006-11-26,godoy-cruz-antonio-tomba,river-plate-buenos-aires,0,1,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,17,scorers as printed: Fernando Belluschi
+2006-11-26,club-atletico-belgrano,club-atletico-lanus,1,1,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,17,scorers as printed: Mariano Bolatti; Marcos Aguirre
+2006-11-26,gimnasia-y-esgrima-la-plata,newells-old-boys,2,1,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,17,"scorers as printed: Lucas Landa, Santiago Silva; Cristian Ansaldi"
+2006-11-26,banfield-athletic-club,gimnasia-y-esgrima-de-jujuy,1,2,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,17,"scorers as printed: Cristian Lucchetti; Darío Gandín, Ricardo Gómez"
+2006-11-26,boca-juniors,colon-santa-fe,4,1,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,17,"scorers as printed: Nery Cardozo, Guillermo Marino, Rodrigo Palacio (2); Giovanni Hernández"
+2006-12-01,quilmes-cricket-club,club-atletico-independiente,1,3,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,18,"scorers as printed: Bustos Montoya; David Abraham, Sergio Orteman, German Denis"
+2006-12-01,club-atletico-lanus,velez-sarsfield,2,0,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,18,"scorers as printed: Santiago Hoyos, Agustín Pelletieri"
+2006-12-02,arsenal-de-sarandi,san-lorenzo-de-almagro,2,2,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,18,"scorers as printed: Lucas Valdemarín (2); Pablo Quatrocchi, Andrés Silvera"
+2006-12-02,colon-santa-fe,banfield-athletic-club,3,0,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,18,"scorers as printed: Rubén Ramírez, Claudio Enría, Freddy Grisales"
+2006-12-02,racing-club-avellaneda,gimnasia-y-esgrima-la-plata,3,1,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,18,"scorers as printed: Facundo Sava (2), Gonzalo Bergessio; Santiago Silvai"
+2006-12-02,newells-old-boys,godoy-cruz-antonio-tomba,2,2,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,18,"scorers as printed: Santiago Salcedo, Oscar Cardozo; Mariano Torresi, Mauro Poy"
+2006-12-03,river-plate-buenos-aires,nueva-chicago,1,2,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,18,"scorers as printed: Ernesto Farías; Federico Higuaín, Jorge Martínez"
+2006-12-03,gimnasia-y-esgrima-de-jujuy,rosario-central,1,0,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,18,scorers as printed: Javier García
+2006-12-03,club-atletico-belgrano,boca-juniors,1,0,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,18,scorers as printed: Franco Peppino
+2006-12-03,argentinos-juniors,estudiantes-la-plata,2,2,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,18,"scorers as printed: Jorge Quinteros, Choy González; Mariano Pavone, Juan S. Verón"
+2006-12-08,club-atletico-independiente,gimnasia-y-esgrima-de-jujuy,1,2,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,19,"scorers as printed: Federico González; Gustavo Balvorín, Darío Gandín"
+2006-12-08,san-lorenzo-de-almagro,quilmes-cricket-club,2,4,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,19,"scorers as printed: Adrián González (2); Héctor Vidal Sosa (2), Estéban García, Damián Musto"
+2006-12-09,godoy-cruz-antonio-tomba,racing-club-avellaneda,0,0,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,19,
+2006-12-09,gimnasia-y-esgrima-la-plata,argentinos-juniors,1,0,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,19,scorers as printed: Héctor Romero
+2006-12-09,nueva-chicago,newells-old-boys,2,1,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,19,"scorers as printed: Jorge Martínez, Federico Higuaín (pen); Oscar Cardozo"
+2006-12-10,rosario-central,colon-santa-fe,3,0,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,19,"scorers as printed: Germán Alemano, Paulo Wanchope, Emilio Zelaya"
+2006-12-10,velez-sarsfield,river-plate-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,19,scorers as printed: Lucas Castromán; Gonzalo Higuaín
+2006-12-10,estudiantes-la-plata,arsenal-de-sarandi,2,0,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,19,"scorers as printed: Agustín Alayes, Mariano Pavone"
+2006-12-10,banfield-athletic-club,club-atletico-belgrano,3,1,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,19,"scorers as printed: Cristian Lucchetti (pen), Gerónimo Barrales, Julio Barraza; Juan José Serrizuela (pen)"
+2006-12-10,boca-juniors,club-atletico-lanus,1,2,,SRC:https://www.rsssf.org/tablesa/arg07.html,,apertura,19,"scorers as printed: Martín Palermo (pen); Claudio Graf, Rodrigo Archubi"

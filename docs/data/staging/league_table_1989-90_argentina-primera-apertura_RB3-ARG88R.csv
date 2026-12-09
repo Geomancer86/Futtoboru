@@ -1,0 +1,21 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1989-90,1,club-atletico-independiente,19,9,8,2,33,20,26,"printed note: to Liguilla Pre-Libertadores; page inconsistency kept as printed: re-sum from the printed results gives gf 32 (printed 33), ga 16 (printed 20)",SRC:https://www.rsssf.org/tablesa/arg90.html
+1989-90,2,river-plate-buenos-aires,19,10,5,4,24,13,25,"page inconsistency kept as printed: re-sum from the printed results gives gf 19 (printed 24), ga 8 (printed 13)",SRC:https://www.rsssf.org/tablesa/arg90.html
+1989-90,3,deportivo-espanol-buenos-aires,19,10,3,6,32,25,23,"printed note: to Liguilla Pre-Libertadores; page inconsistency kept as printed: re-sum from the printed results gives gf 27 (printed 32), ga 20 (printed 25)",SRC:https://www.rsssf.org/tablesa/arg90.html
+1989-90,4,rosario-central,19,8,7,4,26,21,23,"page inconsistency kept as printed: re-sum from the printed results gives gf 21 (printed 26), ga 16 (printed 21)",SRC:https://www.rsssf.org/tablesa/arg90.html
+1989-90,5,gimnasia-y-esgrima-la-plata,19,7,8,4,21,16,22,"page inconsistency kept as printed: re-sum from the printed results gives gf 16 (printed 21), ga 11 (printed 16)",SRC:https://www.rsssf.org/tablesa/arg90.html
+1989-90,6,racing-club-avellaneda,19,6,10,3,27,25,22,"page inconsistency kept as printed: re-sum from the printed results gives gf 22 (printed 27), ga 20 (printed 25)",SRC:https://www.rsssf.org/tablesa/arg90.html
+1989-90,7,boca-juniors,19,4,12,3,27,24,20,"page inconsistency kept as printed: re-sum from the printed results gives gf 22 (printed 27), ga 19 (printed 24)",SRC:https://www.rsssf.org/tablesa/arg90.html
+1989-90,8,newells-old-boys,19,5,9,5,23,23,19,"page inconsistency kept as printed: re-sum from the printed results gives gf 18 (printed 23), ga 18 (printed 23)",SRC:https://www.rsssf.org/tablesa/arg90.html
+1989-90,9,club-atletico-union-santa-fe,19,4,11,4,28,29,19,"page inconsistency kept as printed: re-sum from the printed results gives gf 23 (printed 28), ga 24 (printed 29)",SRC:https://www.rsssf.org/tablesa/arg90.html
+1989-90,10,talleres-cordoba,19,4,10,5,24,25,18,"page inconsistency kept as printed: re-sum from the printed results gives gf 19 (printed 24), ga 20 (printed 25)",SRC:https://www.rsssf.org/tablesa/arg90.html
+1989-90,11,estudiantes-la-plata,19,4,10,5,23,25,18,"page inconsistency kept as printed: re-sum from the printed results gives gf 18 (printed 23), ga 20 (printed 25)",SRC:https://www.rsssf.org/tablesa/arg90.html
+1989-90,12,argentinos-juniors,19,6,5,8,27,27,17,"page inconsistency kept as printed: re-sum from the printed results gives gf 22 (printed 27), ga 22 (printed 27)",SRC:https://www.rsssf.org/tablesa/arg90.html
+1989-90,13,velez-sarsfield,19,5,7,7,21,22,17,"page inconsistency kept as printed: re-sum from the printed results gives gf 16 (printed 21), ga 17 (printed 22)",SRC:https://www.rsssf.org/tablesa/arg90.html
+1989-90,14,ferro-carril-oeste,19,4,9,6,13,14,17,"page inconsistency kept as printed: re-sum from the printed results gives gf 8 (printed 13), ga 9 (printed 14)",SRC:https://www.rsssf.org/tablesa/arg90.html
+1989-90,15,instituto-atletico-central-cordoba,19,5,7,7,22,24,17,"page inconsistency kept as printed: re-sum from the printed results gives gf 18 (printed 22), ga 23 (printed 24)",SRC:https://www.rsssf.org/tablesa/arg90.html
+1989-90,16,platense,19,5,7,7,20,22,17,"page inconsistency kept as printed: re-sum from the printed results gives gf 15 (printed 20), ga 17 (printed 22)",SRC:https://www.rsssf.org/tablesa/arg90.html
+1989-90,17,deportivo-mandiyu,19,4,9,6,19,26,17,"page inconsistency kept as printed: re-sum from the printed results gives gf 14 (printed 19), ga 21 (printed 26)",SRC:https://www.rsssf.org/tablesa/arg90.html
+1989-90,18,san-lorenzo-de-almagro,19,3,9,7,22,31,15,"page inconsistency kept as printed: re-sum from the printed results gives gf 17 (printed 22), ga 26 (printed 31)",SRC:https://www.rsssf.org/tablesa/arg90.html
+1989-90,19,racing-cordoba-1965,19,4,6,9,20,28,14,"page inconsistency kept as printed: re-sum from the printed results gives gf 15 (printed 20), ga 23 (printed 28)",SRC:https://www.rsssf.org/tablesa/arg90.html
+1989-90,20,chaco-for-ever,19,4,6,9,26,38,14,"page inconsistency kept as printed: re-sum from the printed results gives gf 21 (printed 26), ga 33 (printed 38)",SRC:https://www.rsssf.org/tablesa/arg90.html

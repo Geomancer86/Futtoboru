@@ -1,0 +1,21 @@
+season,pos,club_id,pts_2007-08,pts_2008-09,pts_2009-10,pts_total,matches_played,average,status,source,average_computed,note
+2009-10,1,club-atletico-de-rafaela,53,62,63,178,104,1.561,,SRC:https://www.rsssf.org/tablesa/arg2-2010.html,1.7115,"printed average 1,561 != total/MP 1.7115"
+2009-10,2,club-atletico-belgrano,56,62,57,175,104,1.535,,SRC:https://www.rsssf.org/tablesa/arg2-2010.html,1.6827,"printed average 1,535 != total/MP 1.6827"
+2009-10,3,club-atletico-san-martin-tucuman,66,0,50,116,76,1.526,,SRC:https://www.rsssf.org/tablesa/arg2-2010.html,1.5263,
+2009-10,4,quilmes-cricket-club,55,51,64,170,104,1.491,,SRC:https://www.rsssf.org/tablesa/arg2-2010.html,1.6346,"page marks Metropolitana (M); printed average 1,491 != total/MP 1.6346"
+2009-10,5,all-boys,0,50,63,113,76,1.487,,SRC:https://www.rsssf.org/tablesa/arg2-2010.html,1.4868,page marks Metropolitana (M)
+2009-10,6,club-atletico-olimpo,0,40,71,111,76,1.461,,SRC:https://www.rsssf.org/tablesa/arg2-2010.html,1.4605,
+2009-10,7,instituto-atletico-central-cordoba,43,59,60,162,104,1.421,,SRC:https://www.rsssf.org/tablesa/arg2-2010.html,1.5577,"printed average 1,421 != total/MP 1.5577"
+2009-10,8,gimnasia-y-esgrima-de-jujuy,0,0,54,54,38,1.421,,SRC:https://www.rsssf.org/tablesa/arg2-2010.html,1.4211,
+2009-10,9,club-atletico-union-santa-fe,56,49,53,158,104,1.386,,SRC:https://www.rsssf.org/tablesa/arg2-2010.html,1.5192,"page marks Metropolitana (M); printed average 1,386 != total/MP 1.5192"
+2009-10,10,club-atletico-san-martin-san-juan,0,49,56,105,76,1.382,,SRC:https://www.rsssf.org/tablesa/arg2-2010.html,1.3816,
+2009-10,11,ferro-carril-oeste,51,52,49,152,104,1.333,,SRC:https://www.rsssf.org/tablesa/arg2-2010.html,1.4615,"page marks Metropolitana (M); printed average 1,333 != total/MP 1.4615"
+2009-10,12,tiro-federal-rosario,54,50,44,148,104,1.298,,SRC:https://www.rsssf.org/tablesa/arg2-2010.html,1.4231,"printed average 1,298 != total/MP 1.4231"
+2009-10,13,aldosivi,48,57,42,147,104,1.289,,SRC:https://www.rsssf.org/tablesa/arg2-2010.html,1.4135,"printed average 1,289 != total/MP 1.4135"
+2009-10,14,defensa-y-justicia,43,49,52,144,104,1.263,,SRC:https://www.rsssf.org/tablesa/arg2-2010.html,1.3846,"page marks Metropolitana (M); printed average 1,263 != total/MP 1.3846"
+2009-10,15,boca-unidos-corrientes-ar-unresolved,0,0,48,48,38,1.263,,SRC:https://www.rsssf.org/tablesa/arg2-2010.html,1.2632,
+2009-10,16,club-sportivo-independiente-rivadavia,47,50,47,144,104,1.263,,SRC:https://www.rsssf.org/tablesa/arg2-2010.html,1.3846,"printed average 1,263 != total/MP 1.3846"
+2009-10,17,deportivo-merlo-ar-unresolved,0,0,46,46,38,1.211,Relegation Playoff,SRC:https://www.rsssf.org/tablesa/arg2-2010.html,1.2105,page marks Metropolitana (M)
+2009-10,18,comision-actividades-infantiles-ar-unresolved,51,36,43,130,104,1.140,Relegation Playoff,SRC:https://www.rsssf.org/tablesa/arg2-2010.html,1.2500,"printed average 1,140 != total/MP 1.2500"
+2009-10,19,platense,42,37,47,126,104,1.105,Relegated,SRC:https://www.rsssf.org/tablesa/arg2-2010.html,1.2115,"page marks Metropolitana (M); printed average 1,105 != total/MP 1.2115"
+2009-10,20,sportivo-italiano-ar-unresolved,0,0,22,22,38,0.579,Relegated,SRC:https://www.rsssf.org/tablesa/arg2-2010.html,0.5789,page marks Metropolitana (M)

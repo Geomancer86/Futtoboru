@@ -1,0 +1,29 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2023,1,river-plate-buenos-aires,27,19,4,4,50,20,61,"printed note: (Belgrano, C); second printed copy of the table: (Champion / 2024 Libertadores); ""Table with all tie breaks"" printed: P 61, Gd 30, Gf 50, FP1 918, FP2 995",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,2,talleres-cordoba,27,14,8,5,42,23,50,"printed note: (Córdoba, X); ""Table with all tie breaks"" printed: P 50, Gd 19, Gf 42, FP1 922, FP2 996",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,3,san-lorenzo-de-almagro,27,12,10,5,23,13,46,"printed note: (Flores, C); ""Table with all tie breaks"" printed: P 46, Gd 10, Gf 23, FP1 894, FP2 990",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,4,club-atletico-lanus,27,12,9,6,38,27,45,"printed note: (Lanús Este, B); ""Table with all tie breaks"" printed: P 45, Gd 11, Gf 38, FP1 896, FP2 989",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,5,estudiantes-la-plata,27,12,9,6,35,24,45,"printed note: (La Plata, B); ""Table with all tie breaks"" printed: P 45, Gd 11, Gf 35, FP1 945, FP2 1000",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,6,defensa-y-justicia,27,12,8,7,36,23,44,"printed note: (Florencio Varela, B); ""Table with all tie breaks"" printed: P 44, Gd 13, Gf 36, FP1 901, FP2 993",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,7,boca-juniors,27,13,5,9,33,24,44,"printed note: (La Boca, C); ""Table with all tie breaks"" printed: P 44, Gd 9, Gf 33, FP1 865, FP2 987",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,8,rosario-central,27,10,12,5,36,29,42,"printed note: (Rosario, S); ""Table with all tie breaks"" printed: P 42, Gd 7, Gf 36, FP1 896, FP2 992",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,9,godoy-cruz-antonio-tomba,27,11,8,8,37,32,41,"printed note: (Godoy Cruz, M); ""Table with all tie breaks"" printed: P 41, Gd 5, Gf 37, FP1 893, FP2 993",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,10,argentinos-juniors,27,11,7,9,31,22,40,"printed note: (La Paternal, C); ""Table with all tie breaks"" printed: P 40, Gd 9, Gf 31, FP1 889, FP2 989",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,11,club-atletico-tucuman,27,9,10,8,25,27,37,"printed note: (San Miguel de Tucumán, T); ""Table with all tie breaks"" printed: P 37, Gd -2, Gf 25, FP1 909, FP2 995",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,12,racing-club-avellaneda,27,9,9,9,36,35,36,"printed note: (Avellaneda, B); ""Table with all tie breaks"" printed: P 36, Gd 1, Gf 36, FP1 911, FP2 995",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,13,club-atletico-belgrano,27,10,6,11,20,26,36,"printed note: (Córdoba, X); ""Table with all tie breaks"" printed: P 36, Gd -6, Gf 20, FP1 904, FP2 990",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,14,newells-old-boys,27,8,11,8,24,24,35,"printed note: (Rosario, S); ""Table with all tie breaks"" printed: P 35, Gd 0, Gf 24, FP1 903, FP2 992",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,15,barracas-central,27,8,11,8,25,30,35,"printed note: (Barracas, C); ""Table with all tie breaks"" printed: P 35, Gd -5, Gf 25, FP1 949, FP2 997",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,16,club-atletico-tigre,27,9,7,11,27,29,34,"printed note: (Victoria, B); ""Table with all tie breaks"" printed: P 34, Gd -2, Gf 27, FP1 941, FP2 997",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,17,platense,27,9,7,11,26,29,34,"printed note: (Florida, B); ""Table with all tie breaks"" printed: P 34, Gd -3, Gf 26, FP1 922, FP2 998",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,18,instituto-atletico-central-cordoba,27,8,8,11,24,35,32,"printed note: (Córdoba, X); ""Table with all tie breaks"" printed: P 32, Gd -11, Gf 24, FP1 921, FP2 997",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,19,club-atletico-sarmiento-junin,27,7,9,11,23,26,30,"printed note: (Junín, B); ""Table with all tie breaks"" printed: P 30, Gd -3, Gf 23, FP1 894, FP2 991",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,20,club-atletico-union-santa-fe,27,6,12,9,19,25,30,"printed note: (Santa Fe, S); ""Table with all tie breaks"" printed: P 30, Gd -6, Gf 19, FP1 890, FP2 991",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,21,banfield-athletic-club,27,7,9,11,21,32,30,"printed note: (Banfield, B); ""Table with all tie breaks"" printed: P 30, Gd -11, Gf 21, FP1 901, FP2 993",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,22,gimnasia-y-esgrima-la-plata,27,7,9,11,24,38,30,"printed note: (La Plata, B); ""Table with all tie breaks"" printed: P 30, Gd -14, Gf 24, FP1 901, FP2 993",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,23,club-atletico-central-cordoba-santiago-del-estero,27,7,8,12,20,30,29,"printed note: (Santiago del Estero, G); ""Table with all tie breaks"" printed: P 29, Gd -10, Gf 20, FP1 942, FP2 998",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,24,club-atletico-independiente,27,6,10,11,23,32,28,"printed note: (Avellaneda, B); ""Table with all tie breaks"" printed: P 28, Gd -9, Gf 23, FP1 890, FP2 990",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,25,velez-sarsfield,27,5,12,10,24,27,27,"printed note: (Liniers, C); ""Table with all tie breaks"" printed: P 27, Gd -3, Gf 24, FP1 923, FP2 995",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,26,club-atletico-huracan,27,6,7,14,18,29,25,"printed note: (Parque de los Patricios, C); ""Table with all tie breaks"" printed: P 25, Gd -11, Gf 18, FP1 895, FP2 991",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,27,colon-santa-fe,27,4,13,10,20,33,25,"printed note: (Santa Fe, S); ""Table with all tie breaks"" printed: P 25, Gd -13, Gf 20, FP1 890, FP2 990",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,28,arsenal-de-sarandi,27,6,4,17,18,34,22,"printed note: (Sarandí, B); ""Table with all tie breaks"" printed: P 22, Gd -16, Gf 18, FP1 915, FP2 996",SRC:https://www.rsssf.org/tablesa/arg2023.html

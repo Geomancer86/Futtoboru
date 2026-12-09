@@ -1,0 +1,21 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2014,1,racing-club-avellaneda,19,13,2,4,30,16,41,"printed note: [Avellaneda, PBA]",SRC:https://www.rsssf.org/tablesa/arg2015.html
+2014,2,river-plate-buenos-aires,19,11,6,2,34,13,39,"printed note: [Belgrano, CABA]",SRC:https://www.rsssf.org/tablesa/arg2015.html
+2014,3,club-atletico-lanus,19,10,5,4,28,23,35,"printed note: [Lanús, PBA]",SRC:https://www.rsssf.org/tablesa/arg2015.html
+2014,4,club-atletico-independiente,19,10,3,6,31,29,33,"printed note: [Avellaneda, PBA]",SRC:https://www.rsssf.org/tablesa/arg2015.html
+2014,5,boca-juniors,19,9,4,6,25,23,31,"printed note: [La Boca, CABA]",SRC:https://www.rsssf.org/tablesa/arg2015.html
+2014,6,estudiantes-la-plata,19,9,4,6,23,23,31,"printed note: [La Plata, PBA]",SRC:https://www.rsssf.org/tablesa/arg2015.html
+2014,7,club-atletico-tigre,19,8,2,9,30,26,26,"printed note: [Victoria, PBA]",SRC:https://www.rsssf.org/tablesa/arg2015.html
+2014,8,san-lorenzo-de-almagro,19,8,2,9,26,22,26,"printed note: [Monserrat, CABA]",SRC:https://www.rsssf.org/tablesa/arg2015.html
+2014,9,arsenal-de-sarandi,19,7,5,7,27,25,26,"printed note: [Sarandí, PBA]",SRC:https://www.rsssf.org/tablesa/arg2015.html
+2014,10,club-atletico-belgrano,19,7,4,8,26,26,25,"printed note: [Córdoba, Córdoba]",SRC:https://www.rsssf.org/tablesa/arg2015.html
+2014,11,velez-sarsfield,19,7,4,8,21,22,25,"printed note: [Liniers, CABA]",SRC:https://www.rsssf.org/tablesa/arg2015.html
+2014,12,newells-old-boys,19,6,7,6,21,24,25,"printed note: [Rosario, Santa Fe]",SRC:https://www.rsssf.org/tablesa/arg2015.html
+2014,13,club-atletico-de-rafaela,19,7,4,8,25,29,25,"printed note: [Rafaela, Santa Fe]",SRC:https://www.rsssf.org/tablesa/arg2015.html
+2014,14,gimnasia-y-esgrima-la-plata,19,6,6,7,16,15,24,"printed note: [La Plata, PBA]",SRC:https://www.rsssf.org/tablesa/arg2015.html
+2014,15,rosario-central,19,6,3,10,21,28,21,"printed note: [Rosario, Santa Fe]",SRC:https://www.rsssf.org/tablesa/arg2015.html
+2014,16,godoy-cruz-antonio-tomba,19,5,6,8,31,39,21,"printed note: [Godoy Cruz, Mendoza]",SRC:https://www.rsssf.org/tablesa/arg2015.html
+2014,17,banfield-athletic-club,19,5,5,9,25,25,20,"printed note: [Banfield, PBA]",SRC:https://www.rsssf.org/tablesa/arg2015.html
+2014,18,defensa-y-justicia,19,5,5,9,19,30,20,"printed note: [Florencio Varela, PBA]",SRC:https://www.rsssf.org/tablesa/arg2015.html
+2014,19,club-atletico-olimpo,19,4,7,8,15,22,19,"printed note: [Bahía Blanca, PBA]",SRC:https://www.rsssf.org/tablesa/arg2015.html
+2014,20,quilmes-cricket-club,19,2,6,11,17,31,12,"printed note: [Quilmes, PBA]",SRC:https://www.rsssf.org/tablesa/arg2015.html

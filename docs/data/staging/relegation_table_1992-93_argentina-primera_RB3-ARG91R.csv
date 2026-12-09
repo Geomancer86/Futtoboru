@@ -1,0 +1,21 @@
+season,pos,club_id,pts_1990-91,pts_1991-92,pts_1992-93,pts_total,seasons_played,average,status,source,printed_points,printed_matches,average_computed
+1992-93,1,boca-juniors,51,50,48,149,3,1.307,the page prints 3 season columns (1990-91/1991-92/1992-93),SRC:https://www.rsssf.org/tablesa/arg93.html,51+50+48,114,1.3070
+1992-93,2,river-plate-buenos-aires,45,55,46,146,3,1.281,the page prints 3 season columns (1990-91/1991-92/1992-93),SRC:https://www.rsssf.org/tablesa/arg93.html,45+55+46,114,1.2807
+1992-93,3,velez-sarsfield,45,48,48,141,3,1.237,the page prints 3 season columns (1990-91/1991-92/1992-93),SRC:https://www.rsssf.org/tablesa/arg93.html,45+48+48,114,1.2368
+1992-93,4,san-lorenzo-de-almagro,45,34,45,124,3,1.088,the page prints 3 season columns (1990-91/1991-92/1992-93),SRC:https://www.rsssf.org/tablesa/arg93.html,45+34+45,114,1.0877
+1992-93,5,club-atletico-independiente,40,36,41,117,3,1.026,the page prints 3 season columns (1990-91/1991-92/1992-93),SRC:https://www.rsssf.org/tablesa/arg93.html,40+36+41,114,1.0263
+1992-93,6,newells-old-boys,48,44,25,117,3,1.026,the page prints 3 season columns (1990-91/1991-92/1992-93),SRC:https://www.rsssf.org/tablesa/arg93.html,48+44+25,114,1.0263
+1992-93,7,club-atletico-huracan,40,38,43,121,3,1.061,the page prints 3 season columns (1990-91/1991-92/1992-93),SRC:https://www.rsssf.org/tablesa/arg93.html,40+38+43,114,1.0614
+1992-93,8,racing-club-avellaneda,40,39,36,115,3,1.009,the page prints 3 season columns (1990-91/1991-92/1992-93),SRC:https://www.rsssf.org/tablesa/arg93.html,40+39+36,114,1.0088
+1992-93,9,deportivo-espanol-buenos-aires,28,45,41,114,3,1.000,the page prints 3 season columns (1990-91/1991-92/1992-93),SRC:https://www.rsssf.org/tablesa/arg93.html,28+45+41,114,1.0000
+1992-93,10,ferro-carril-oeste,38,37,38,113,3,0.991,the page prints 3 season columns (1990-91/1991-92/1992-93),SRC:https://www.rsssf.org/tablesa/arg93.html,38+37+38,114,0.9912
+1992-93,11,club-atletico-lanus,,,37,37,1,0.974,the page prints 3 season columns (1990-91/1991-92/1992-93),SRC:https://www.rsssf.org/tablesa/arg93.html,++37,38,0.9737
+1992-93,12,rosario-central,39,34,37,110,3,0.965,the page prints 3 season columns (1990-91/1991-92/1992-93),SRC:https://www.rsssf.org/tablesa/arg93.html,39+34+37,114,0.9649
+1992-93,13,club-atletico-belgrano,,35,38,73,2,0.961,the page prints 3 season columns (1990-91/1991-92/1992-93),SRC:https://www.rsssf.org/tablesa/arg93.html,+35+38,76,0.9605
+1992-93,14,deportivo-mandiyu,38,33,37,108,3,0.947,the page prints 3 season columns (1990-91/1991-92/1992-93),SRC:https://www.rsssf.org/tablesa/arg93.html,38+33+37,114,0.9474
+1992-93,15,gimnasia-y-esgrima-la-plata,33,41,34,108,3,0.947,the page prints 3 season columns (1990-91/1991-92/1992-93),SRC:https://www.rsssf.org/tablesa/arg93.html,33+41+34,114,0.9474
+1992-93,16,estudiantes-la-plata,39,29,38,106,3,0.930,the page prints 3 season columns (1990-91/1991-92/1992-93),SRC:https://www.rsssf.org/tablesa/arg93.html,39+29+38,114,0.9298
+1992-93,17,platense,35,42,28,105,3,0.921,the page prints 3 season columns (1990-91/1991-92/1992-93),SRC:https://www.rsssf.org/tablesa/arg93.html,35+42+28,114,0.9211
+1992-93,18,argentinos-juniors,36,35,33,104,3,0.912,the page prints 3 season columns (1990-91/1991-92/1992-93),SRC:https://www.rsssf.org/tablesa/arg93.html,36+35+33,114,0.9123
+1992-93,19,talleres-cordoba,29,37,31,97,3,0.851,printed: Relegated; the page prints 3 season columns (1990-91/1991-92/1992-93),SRC:https://www.rsssf.org/tablesa/arg93.html,29+37+31,114,0.8509
+1992-93,20,club-atletico-san-martin-tucuman,,,30,30,1,0.789,printed: Relegated; the page prints 3 season columns (1990-91/1991-92/1992-93),SRC:https://www.rsssf.org/tablesa/arg93.html,++30,38,0.7895

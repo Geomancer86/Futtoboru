@@ -1,0 +1,16 @@
+{
+  "rows": [],
+  "anchors": [
+    {
+      "country": "Argentina",
+      "season": "1962",
+      "fact": "transfer fee paid by River Plate to Atlanta for Hugo Orlando Gatti (plus five players in the deal)",
+      "value": "23.000.000",
+      "unit": "pesos de la epoca (the article also prints about u$s 173.500 at the exchange rate of the time)",
+      "year": "1962",
+      "source": "https://www.cronista.com/negocios/hugo-orlando-gatti-el-loco-un-adelantado-del-arco-y-tambien-del-marketing-deportivo",
+      "confidence": "unverified",
+      "note": "OUTSIDE 1964-66: printed year is December 1962, kept as the nearest printed fee and flagged. Cronista article: 'millones de pesos de la epoca' plus five players (not named). One source; the printed US$ conversion is the article's own."
+    }
+  ]
+}

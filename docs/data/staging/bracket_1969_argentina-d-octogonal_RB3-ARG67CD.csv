@@ -1,0 +1,8 @@
+season,round,club_a_id,scores_a,club_b_id,scores_b,note,source
+1969,QF1,club-atletico-defensores-unidos,4,deportivo-merlo-ar-unresolved,3,scores as printed in the bracket (single value or two values; leg/aggregate not stated),SRC:https://es.wikipedia.org/wiki/Campeonato_de_División_Superior_de_Fútbol_Aficionado_1969
+1969,SF1,club-atletico-defensores-unidos,7,pirana-buenos-aires-1965,4,scores as printed in the bracket (single value or two values; leg/aggregate not stated),SRC:https://es.wikipedia.org/wiki/Campeonato_de_División_Superior_de_Fútbol_Aficionado_1969
+1969,QF2,pirana-buenos-aires-1965,3,villa-san-carlos-ar-unresolved,2,scores as printed in the bracket (single value or two values; leg/aggregate not stated),SRC:https://es.wikipedia.org/wiki/Campeonato_de_División_Superior_de_Fútbol_Aficionado_1969
+1969,F,club-atletico-defensores-unidos,3,sportivo-barracas,1,scores as printed in the bracket (single value or two values; leg/aggregate not stated),SRC:https://es.wikipedia.org/wiki/Campeonato_de_División_Superior_de_Fútbol_Aficionado_1969
+1969,QF3,sportivo-barracas,5,central-argentino-san-martin-1965,4,scores as printed in the bracket (single value or two values; leg/aggregate not stated),SRC:https://es.wikipedia.org/wiki/Campeonato_de_División_Superior_de_Fútbol_Aficionado_1969
+1969,SF2,sportivo-barracas,4,porteno-ac-1965,3,scores as printed in the bracket (single value or two values; leg/aggregate not stated),SRC:https://es.wikipedia.org/wiki/Campeonato_de_División_Superior_de_Fútbol_Aficionado_1969
+1969,QF4,general-lamadrid-1965,0,porteno-ac-1965,6,scores as printed in the bracket (single value or two values; leg/aggregate not stated),SRC:https://es.wikipedia.org/wiki/Campeonato_de_División_Superior_de_Fútbol_Aficionado_1969

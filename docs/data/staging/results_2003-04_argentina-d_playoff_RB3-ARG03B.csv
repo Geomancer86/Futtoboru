@@ -1,0 +1,17 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2004-05-08,yupanqui-ar-unresolved,club-atletico-defensores-unidos,0,1,,SRC:https://www.rsssf.org/tablesa/arg5-04.html,,championship-playoff,leg1,
+2004-05-08,barracas-bolivar-ar-unresolved,leandro-n-alem-1965,3,1,,SRC:https://www.rsssf.org/tablesa/arg5-04.html,,championship-playoff,leg1,
+2004-05-08,fenix-buenos-aires-1965,victoriano-arenas-1965,0,0,,SRC:https://www.rsssf.org/tablesa/arg5-04.html,,championship-playoff,leg1,
+2004-05-08,puerto-nuevo-ar-unresolved,berazategui-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg5-04.html,,championship-playoff,leg1,
+2004-05-15,club-atletico-defensores-unidos,yupanqui-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/arg5-04.html,,championship-playoff,leg2,as printed: Agg: 1-1 / 3-1 on Penalty Kicks; printed in capitals (the side that went through): DEFENSORES UNIDOS
+2004-05-15,leandro-n-alem-1965,barracas-bolivar-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg5-04.html,,championship-playoff,leg2,as printed: Agg: 2-3; printed in capitals (the side that went through): BARRACAS BOLÍVAR
+2004-05-15,victoriano-arenas-1965,fenix-buenos-aires-1965,0,2,,SRC:https://www.rsssf.org/tablesa/arg5-04.html,,championship-playoff,leg2,printed in capitals (the side that went through): FÉNIX
+2004-05-15,berazategui-ar-unresolved,puerto-nuevo-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg5-04.html,,championship-playoff,leg2,as printed: Agg: 2-2 / 1-3 on Penalty Kicks; printed in capitals (the side that went through): PUERTO NUEVO
+2004-05-22,barracas-bolivar-ar-unresolved,club-atletico-defensores-unidos,1,0,,SRC:https://www.rsssf.org/tablesa/arg5-04.html,,championship-playoff,semi-finals-leg1,
+2004-05-22,puerto-nuevo-ar-unresolved,fenix-buenos-aires-1965,0,0,,SRC:https://www.rsssf.org/tablesa/arg5-04.html,,championship-playoff,semi-finals-leg1,
+2004-05-29,club-atletico-defensores-unidos,barracas-bolivar-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg5-04.html,,championship-playoff,semi-finals-leg2,printed in capitals (the side that went through): BARRACAS BOLÍVAR
+2004-05-30,fenix-buenos-aires-1965,puerto-nuevo-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg5-04.html,,championship-playoff,semi-finals-leg2,as printed: Aet; printed in capitals (the side that went through): FÉNIX
+2004-06-05,barracas-bolivar-ar-unresolved,fenix-buenos-aires-1965,2,2,,SRC:https://www.rsssf.org/tablesa/arg5-04.html,,championship-playoff,final-leg1,
+2004-06-12,fenix-buenos-aires-1965,barracas-bolivar-ar-unresolved,3,4,,SRC:https://www.rsssf.org/tablesa/arg5-04.html,,championship-playoff,final-leg2,printed in capitals (the side that went through): BARRACAS BOLÍVAR
+2004-06-19,fenix-buenos-aires-1965,ituzaingo-1965,1,0,,SRC:https://www.rsssf.org/tablesa/arg5-04.html,,promotion-playoff,leg1,
+2004-06-28,ituzaingo-1965,fenix-buenos-aires-1965,1,0,,SRC:https://www.rsssf.org/tablesa/arg5-04.html,,promotion-playoff,leg2,as printed: Agg: 1-1 / Ituzaingó qualified on better record; printed in capitals (the side that went through): ITUZAINGÓ

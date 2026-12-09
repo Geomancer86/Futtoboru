@@ -1,0 +1,16 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2023-10-14,excursionistas-buenos-aires,san-martin-de-burzaco-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg2023.html,"Diego Armando Maradona, Villa General Mitre, C",championship,,
+2023-10-14,atlas-ar-unresolved,club-atletico-ferrocarril-midland,1,1,,SRC:https://www.rsssf.org/tablesa/arg2023.html,"Ricardo Puga, Las Malvinas, B",reducido-fourth-promotion-quarter-finals,,
+2023-10-14,claypole-ar-unresolved,jj-urquiza-1965,1,3,,SRC:https://www.rsssf.org/tablesa/arg2023.html,"Rodolfo Vicente Capocasa, Claypole, B",reducido-fourth-promotion-quarter-finals,,
+2023-10-14,general-lamadrid-1965,sportivo-italiano-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg2023.html,"Enrique Sexto, Villa Devoto, C",reducido-fourth-promotion-quarter-finals,,
+2023-10-14,real-pilar-ar-unresolved,liniers-1965,1,2,,SRC:https://www.rsssf.org/tablesa/arg2023.html,"Municipal Carlos Barraza, Pilar, B",reducido-fourth-promotion-quarter-finals,,
+2023-10-28,sportivo-italiano-ar-unresolved,general-lamadrid-1965,2,2,,SRC:https://www.rsssf.org/tablesa/arg2023.html,"República de Italia, Ciudad Evita, B",reducido-fourth-promotion-quarter-finals,,printed note: pso; decided on penalties 5-4 (home-away)
+2023-10-29,jj-urquiza-1965,claypole-ar-unresolved,4,0,,SRC:https://www.rsssf.org/tablesa/arg2023.html,"Ramón Roque Martín, El Libertador, B",reducido-fourth-promotion-quarter-finals,,
+2023-10-29,club-atletico-ferrocarril-midland,atlas-ar-unresolved,5,0,,SRC:https://www.rsssf.org/tablesa/arg2023.html,"Ciudad de Libertad, Libertad, B",reducido-fourth-promotion-quarter-finals,,
+2023-10-29,liniers-1965,real-pilar-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg2023.html,"Juan Antonio Arias, San Justo, B",reducido-fourth-promotion-quarter-finals,,
+2023-11-05,jj-urquiza-1965,liniers-1965,0,1,,SRC:https://www.rsssf.org/tablesa/arg2023.html,"Ramón Roque Martín, El Libertador, B",reducido-fourth-promotion-semi-finals,,
+2023-11-05,sportivo-italiano-ar-unresolved,club-atletico-ferrocarril-midland,0,1,,SRC:https://www.rsssf.org/tablesa/arg2023.html,"República de Italia, Ciudad Evita, B",reducido-fourth-promotion-semi-finals,,
+2023-11-12,club-atletico-ferrocarril-midland,sportivo-italiano-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg2023.html,"Ciudad de Libertad, Libertad, B",reducido-fourth-promotion-semi-finals,,
+2023-11-12,liniers-1965,jj-urquiza-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg2023.html,"Juan Antonio Arias, San Justo, B",reducido-fourth-promotion-semi-finals,,
+2023-11-20,club-atletico-ferrocarril-midland,liniers-1965,2,0,,SRC:https://www.rsssf.org/tablesa/arg2023.html,"Ciudad de Libertad, Libertad, B",reducido-fourth-promotion-final,,
+2023-11-25,liniers-1965,club-atletico-ferrocarril-midland,1,3,,SRC:https://www.rsssf.org/tablesa/arg2023.html,"Juan Antonio Arias, San Justo, B",reducido-fourth-promotion-final,,

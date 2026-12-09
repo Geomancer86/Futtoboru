@@ -1,0 +1,5 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1984-85,1,ramon-santamarina-tandil-ar-unresolved,6,4,1,1,11,7,9,printed: [Qualified to Nacional]; table of first-stage/group-1-final,SRC:https://www.rsssf.org/tablesa/argint85.html
+1984-85,2,douglas-haig-pergamino-ar-unresolved,6,4,0,2,14,11,8,table of first-stage/group-1-final,SRC:https://www.rsssf.org/tablesa/argint85.html
+1984-85,3,loma-negra-olavarria-ar-unresolved,6,2,2,2,10,10,6,table of first-stage/group-1-final,SRC:https://www.rsssf.org/tablesa/argint85.html
+1984-85,4,mercedes-del-progreso-mercedes-ar-unresolved,6,0,1,5,9,16,1,table of first-stage/group-1-final,SRC:https://www.rsssf.org/tablesa/argint85.html

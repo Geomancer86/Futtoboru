@@ -1,0 +1,20 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1995-96,1,club-almagro,18,12,6,0,43,14,42,to Championship Playoff,SRC:https://www.rsssf.org/tablesa/arg3-96.html
+1995-96,2,estudiantes-buenos-aires,18,12,4,2,38,18,37,"Estudiantes (Bs.As.) and Colegiales deducted 3 points.; re-sum points 40, printed 37: the printed deduction of 3 points ([*] Estudiantes (Bs.As.) and Colegiales deducted 3 points.)",SRC:https://www.rsssf.org/tablesa/arg3-96.html
+1995-96,3,club-atletico-temperley,18,10,5,3,30,18,35,,SRC:https://www.rsssf.org/tablesa/arg3-96.html
+1995-96,4,deportivo-italiano-buenos-aires,18,10,3,5,41,19,33,,SRC:https://www.rsssf.org/tablesa/arg3-96.html
+1995-96,5,club-atletico-sarmiento-junin,18,7,7,4,26,17,28,,SRC:https://www.rsssf.org/tablesa/arg3-96.html
+1995-96,6,club-atletico-san-miguel,18,7,5,6,34,26,26,,SRC:https://www.rsssf.org/tablesa/arg3-96.html
+1995-96,7,deportivo-laferrere-ar-unresolved,18,6,8,4,27,29,26,,SRC:https://www.rsssf.org/tablesa/arg3-96.html
+1995-96,8,defensa-y-justicia,18,6,7,5,17,21,25,,SRC:https://www.rsssf.org/tablesa/arg3-96.html
+1995-96,9,club-tristan-suarez,18,6,6,6,25,23,24,,SRC:https://www.rsssf.org/tablesa/arg3-96.html
+1995-96,10,argentino-de-rosario-ar-unresolved,18,6,5,7,33,28,23,,SRC:https://www.rsssf.org/tablesa/arg3-96.html
+1995-96,11,talleres-remedios-de-escalada,18,5,8,5,19,25,23,,SRC:https://www.rsssf.org/tablesa/arg3-96.html
+1995-96,12,argentino-de-quilmes,18,6,2,10,17,18,20,,SRC:https://www.rsssf.org/tablesa/arg3-96.html
+1995-96,13,club-atletico-defensores-unidos,18,4,8,6,19,25,20,,SRC:https://www.rsssf.org/tablesa/arg3-96.html
+1995-96,14,club-atletico-defensores-de-belgrano,18,3,10,5,17,23,19,re-sum from printed results differs (G W D L GF GA P): 18-3-11-4-17-23-20; printed table kept as printed,SRC:https://www.rsssf.org/tablesa/arg3-96.html
+1995-96,15,sportivo-dock-sud,18,3,7,8,21,30,16,,SRC:https://www.rsssf.org/tablesa/arg3-96.html
+1995-96,16,defensores-de-cambaceres-1965,18,4,4,10,21,33,16,,SRC:https://www.rsssf.org/tablesa/arg3-96.html
+1995-96,17,deportivo-armenio-ar-unresolved,18,3,6,9,17,32,15,,SRC:https://www.rsssf.org/tablesa/arg3-96.html
+1995-96,18,club-el-porvenir,18,2,8,8,19,27,14,,SRC:https://www.rsssf.org/tablesa/arg3-96.html
+1995-96,19,club-atletico-colegiales-argentina,18,2,3,13,15,53,6,Estudiantes (Bs.As.) and Colegiales deducted 3 points.; re-sum from printed results differs (G W D L GF GA P): 18-2-4-12-15-53-10; printed table kept as printed,SRC:https://www.rsssf.org/tablesa/arg3-96.html

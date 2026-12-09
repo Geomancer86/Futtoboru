@@ -1,0 +1,5 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1984,1,club-atletico-belgrano,6,4,1,1,8,4,9,Qualified; Nacional 1984 Group C,SRC:https://www.rsssf.org/tablesa/arg84.html
+1984,2,rosario-central,6,3,2,1,9,6,8,Qualified; Nacional 1984 Group C,SRC:https://www.rsssf.org/tablesa/arg84.html
+1984,3,velez-sarsfield,6,2,2,2,9,6,6,Nacional 1984 Group C,SRC:https://www.rsssf.org/tablesa/arg84.html
+1984,4,club-atletico-central-norte-salta,6,0,1,5,2,12,1,Nacional 1984 Group C,SRC:https://www.rsssf.org/tablesa/arg84.html

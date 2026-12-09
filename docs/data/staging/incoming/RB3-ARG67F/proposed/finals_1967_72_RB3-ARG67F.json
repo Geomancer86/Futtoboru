@@ -1,0 +1,2419 @@
+{
+ "batch": "RB3-ARG67F",
+ "note": "Match facts as printed by RSSSF (O. J. Gorgazzi) with es Wikipedia final annexes as the second source. One record per match.",
+ "matches": [
+  {
+   "id": "met-1967-semifinal-1",
+   "competition": "metropolitano",
+   "season": 1967,
+   "stage": "semifinal",
+   "date": "1967-08-03",
+   "homeClub": "estudiantes-la-plata",
+   "awayClub": "platense",
+   "score": {
+    "home": 4,
+    "away": 3,
+    "afterExtraTime": false,
+    "penalties": null
+   },
+   "venue": "Boca Juniors (La Bombonera, es Wikipedia)",
+   "referee": null,
+   "scorers": {
+    "home": "",
+    "away": ""
+   },
+   "attendance": {
+    "rsssf": null,
+    "esWikipedia": null
+   },
+   "sources": [
+    "https://www.rsssf.org/tablesa/arg67.html",
+    "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1967_(Argentina)"
+   ],
+   "confidence": "unverified",
+   "notes": "RSSSF prints no scorers, referee or attendance. Winner Estudiantes (LP)."
+  },
+  {
+   "id": "met-1967-semifinal-2",
+   "competition": "metropolitano",
+   "season": 1967,
+   "stage": "semifinal",
+   "date": "1967-08-04",
+   "homeClub": "racing-club-avellaneda",
+   "awayClub": "club-atletico-independiente",
+   "score": {
+    "home": 2,
+    "away": 0,
+    "afterExtraTime": false,
+    "penalties": null
+   },
+   "venue": "El Cilindro (Racing, es Wikipedia; RSSSF prints no venue)",
+   "referee": null,
+   "scorers": {
+    "home": "",
+    "away": ""
+   },
+   "attendance": {
+    "rsssf": null,
+    "esWikipedia": null
+   },
+   "sources": [
+    "https://www.rsssf.org/tablesa/arg67.html",
+    "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1967_(Argentina)"
+   ],
+   "confidence": "unverified",
+   "notes": "es Wikipedia marks the score \"(t.s.)\" (after extra time); RSSSF prints no extra-time mark. No scorers/referee printed."
+  },
+  {
+   "id": "met-1967-final",
+   "competition": "metropolitano",
+   "season": 1967,
+   "stage": "final",
+   "date": "1967-08-06",
+   "homeClub": "estudiantes-la-plata",
+   "awayClub": "racing-club-avellaneda",
+   "score": {
+    "home": 3,
+    "away": 0,
+    "afterExtraTime": false,
+    "penalties": null
+   },
+   "venue": "San Lorenzo de Almagro (El Gasometro), Buenos Aires",
+   "referee": "Guillermo Nimo",
+   "scorers": {
+    "home": "Madero 52, Veron 69, Ribaudo 72",
+    "away": ""
+   },
+   "attendance": {
+    "rsssf": "59,453 tickets",
+    "esWikipedia": "59,453"
+   },
+   "sources": [
+    "https://www.rsssf.org/tablesa/arg67.html",
+    "https://es.wikipedia.org/wiki/Anexo:Final_del_Campeonato_Metropolitano_1967_(Argentina)"
+   ],
+   "confidence": "verified",
+   "notes": "Printed home/away order: Estudiantes (LP) 3-0 Racing Club (RSSSF); es Wikipedia lists Racing as team 1. Estudiantes champion. es Wikipedia infobox says 23 December, its own text and RSSSF say 6 August. Estudiantes coach Osvaldo Zubeldia and Racing coach Juan Jose Pizzuti are named by es Wikipedia, not by RSSSF.",
+   "lineups": {
+    "estudiantes-la-plata": [
+     {
+      "printed": "Alberto José Poletti",
+      "role": "start",
+      "id": "alberto-jose-poletti-1946"
+     },
+     {
+      "printed": "Ramón Alberto Aguirre Suárez",
+      "role": "start",
+      "id": "ramon-aguirre-suarez-1944"
+     },
+     {
+      "printed": "Hugo Spadaro",
+      "role": "start",
+      "id": "hugo-spadaro-1865"
+     },
+     {
+      "printed": "Oscar Miguel Malbernat",
+      "role": "start",
+      "id": "oscar-malbernat-1944"
+     },
+     {
+      "printed": "Raúl Horacio Madero",
+      "role": "start",
+      "id": "raul-horacio-madero-1939"
+     },
+     {
+      "printed": "Carlos Oscar Pachamé",
+      "role": "start",
+      "id": "carlos-pachame-1944"
+     },
+     {
+      "printed": "Felipe Ribaudo",
+      "role": "start",
+      "id": "felipe-ribaudo-1865"
+     },
+     {
+      "printed": "Carlos Salvador Bilardo",
+      "role": "start",
+      "id": "carlos-bilardo-1865"
+     },
+     {
+      "printed": "Marcos Norberto Conigliario",
+      "role": "start",
+      "id": "marcos-conigliaro-1942"
+     },
+     {
+      "printed": "Juan Miguel Echecopar",
+      "role": "start",
+      "id": "juan-echecopar-1946"
+     },
+     {
+      "printed": "Juan Ramón Verón",
+      "role": "start",
+      "id": "juan-ramon-veron-1944"
+     }
+    ],
+    "racing-club-avellaneda": [
+     {
+      "printed": "Antonino Rodolfo Spilinga",
+      "role": "start",
+      "id": "antonino-rodolfo-spilinga-1865"
+     },
+     {
+      "printed": "Oscar Pedro Gómez",
+      "role": "start",
+      "id": "oscar-pedro-gomez-1865"
+     },
+     {
+      "printed": "Nelson Pedro Chabay",
+      "role": "start",
+      "id": "nelson-chabay-1865"
+     },
+     {
+      "printed": "Oscar Raimundo Martín",
+      "role": "start",
+      "id": "oscar-raimundo-martin-1934"
+     },
+     {
+      "printed": "Miguel Ángel Mori",
+      "role": "start",
+      "id": "miguel-mori-1943"
+     },
+     {
+      "printed": "Alfio Basile",
+      "role": "start",
+      "id": "alfio-basile-1943"
+     },
+     {
+      "printed": "João Cardoso Esteves",
+      "role": "start",
+      "id": "joao-cardoso-1865"
+     },
+     {
+      "printed": "Fernando David Parenti",
+      "role": "start",
+      "id": "fernando-parenti-1865"
+     },
+     {
+      "printed": "Norberto Santiago Raffo",
+      "role": "start",
+      "id": "norberto-raffo-1939"
+     },
+     {
+      "printed": "Juan José Rodríguez",
+      "role": "start",
+      "id": "juan-jose-rodriguez-1937"
+     },
+     {
+      "printed": "Humberto Dionisio Maschio",
+      "role": "start",
+      "id": "humberto-maschio-1937"
+     }
+    ]
+   },
+   "coaches": {},
+   "lineupNote": "Order as printed by RSSSF (goalkeeper first, then as the page lists them); positions are not staged."
+  },
+  {
+   "id": "nac-1967-round15-decider",
+   "competition": "nacional",
+   "season": 1967,
+   "stage": "last-round (title decider)",
+   "date": "1967-12-17",
+   "homeClub": "club-atletico-independiente",
+   "awayClub": "racing-club-avellaneda",
+   "score": {
+    "home": 4,
+    "away": 0,
+    "afterExtraTime": false,
+    "penalties": null
+   },
+   "venue": null,
+   "referee": "Duval Goicoechea",
+   "scorers": {
+    "home": "Tarabini 47 pen, Artime 55, 68, Savoy 88",
+    "away": ""
+   },
+   "attendance": {
+    "rsssf": "13,477 tickets",
+    "esWikipedia": null
+   },
+   "sources": [
+    "https://www.rsssf.org/tablesa/arg67.html",
+    "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
+   ],
+   "confidence": "unverified",
+   "notes": "Independiente (Avellaneda) won the Nacional on this round (26 pts, Estudiantes LP 24). RSSSF prints no venue. Independiente line-up as printed, Racing line-up as printed.",
+   "lineups": {
+    "club-atletico-independiente": [
+     {
+      "printed": "Miguel Ángel Santoro",
+      "role": "start",
+      "id": "miguel-angel-santoro-1942"
+     },
+     {
+      "printed": "Idalino Monges",
+      "role": "start",
+      "id": "idalino-monges-1940"
+     },
+     {
+      "printed": "Ricardo Elbio Pavoni",
+      "role": "start",
+      "id": "ricardo-pavoni-1943"
+     },
+     {
+      "printed": "Roberto Oscar Ferreiro",
+      "role": "start",
+      "id": "roberto-ferreiro-1935"
+     },
+     {
+      "printed": "José Omar Pastoriza",
+      "role": "start",
+      "id": "jose-pastoriza-1942"
+     },
+     {
+      "printed": "David Acevedo",
+      "role": "start",
+      "id": "david-acevedo-1937"
+     },
+     {
+      "printed": "Raúl Emilio Bernao",
+      "role": "start",
+      "id": "raul-bernao-1941"
+     },
+     {
+      "printed": "Osvaldo Luis Mura",
+      "role": "start",
+      "id": "osvaldo-mura-1942"
+     },
+     {
+      "printed": "Luis Artime",
+      "role": "start",
+      "id": "luis-artime-1938"
+     },
+     {
+      "printed": "Raúl Armando Savoy",
+      "role": "start",
+      "id": "raul-savoy-1940"
+     },
+     {
+      "printed": "Roberto Aníbal Tarabini",
+      "role": "start",
+      "id": "roberto-tarabini-1865"
+     }
+    ],
+    "racing-club-avellaneda": [
+     {
+      "printed": "Agustín Mario Cejas",
+      "role": "start",
+      "id": "agustin-cejas-1945"
+     },
+     {
+      "printed": "Rodolfo Vilanoba",
+      "role": "start",
+      "id": "rodolfo-vilanoba-1865"
+     },
+     {
+      "printed": "Antonio Manilo",
+      "role": "start",
+      "id": "antonio-manilo-1865"
+     },
+     {
+      "printed": "Oscar Raimundo Martín",
+      "role": "start",
+      "id": "oscar-raimundo-martin-1934"
+     },
+     {
+      "printed": "Nelson Pedro Chabay",
+      "role": "start",
+      "id": "nelson-chabay-1865"
+     },
+     {
+      "printed": "Enrique Ernesto Wolff",
+      "role": "start",
+      "id": "enrique-wolff-1949"
+     },
+     {
+      "printed": "Fernando David Parenti",
+      "role": "start",
+      "id": "fernando-parenti-1865"
+     },
+     {
+      "printed": "Miguel Ángel Mori",
+      "role": "start",
+      "id": "miguel-mori-1943"
+     },
+     {
+      "printed": "Juan Carlos Cárdenas",
+      "role": "start",
+      "id": "juan-carlos-cardenas-1945"
+     },
+     {
+      "printed": "Juan José Rodríguez",
+      "role": "start",
+      "id": "juan-jose-rodriguez-1937"
+     },
+     {
+      "printed": "Norberto Santiago Raffo",
+      "role": "start",
+      "id": "norberto-raffo-1939"
+     }
+    ]
+   },
+   "coaches": {},
+   "lineupNote": "Order as printed by RSSSF (goalkeeper first, then as the page lists them); positions are not staged."
+  },
+  {
+   "id": "met-1968-semifinal-1",
+   "competition": "metropolitano",
+   "season": 1968,
+   "stage": "semifinal",
+   "date": "1968-07-31",
+   "homeClub": "san-lorenzo-de-almagro",
+   "awayClub": "river-plate-buenos-aires",
+   "score": {
+    "home": 3,
+    "away": 1,
+    "afterExtraTime": false,
+    "penalties": null
+   },
+   "venue": "Racing Club (El Cilindro)",
+   "referee": null,
+   "scorers": {
+    "home": "",
+    "away": ""
+   },
+   "attendance": {
+    "rsssf": null,
+    "esWikipedia": null
+   },
+   "sources": [
+    "https://www.rsssf.org/tablesa/arg68.html"
+   ],
+   "confidence": "unverified",
+   "notes": "No scorers printed."
+  },
+  {
+   "id": "met-1968-semifinal-2",
+   "competition": "metropolitano",
+   "season": 1968,
+   "stage": "semifinal",
+   "date": "1968-08-01",
+   "homeClub": "velez-sarsfield",
+   "awayClub": "estudiantes-la-plata",
+   "score": {
+    "home": 0,
+    "away": 1,
+    "afterExtraTime": false,
+    "penalties": null
+   },
+   "venue": "Racing Club (El Cilindro)",
+   "referee": null,
+   "scorers": {
+    "home": "",
+    "away": ""
+   },
+   "attendance": {
+    "rsssf": null,
+    "esWikipedia": null
+   },
+   "sources": [
+    "https://www.rsssf.org/tablesa/arg68.html"
+   ],
+   "confidence": "unverified",
+   "notes": "No scorers printed."
+  },
+  {
+   "id": "met-1968-final",
+   "competition": "metropolitano",
+   "season": 1968,
+   "stage": "final",
+   "date": "1968-08-04",
+   "homeClub": "san-lorenzo-de-almagro",
+   "awayClub": "estudiantes-la-plata",
+   "score": {
+    "home": 2,
+    "away": 1,
+    "afterExtraTime": true,
+    "penalties": null
+   },
+   "venue": "River Plate (El Monumental), Buenos Aires",
+   "referee": "Miguel Angel Francisco Comesana",
+   "scorers": {
+    "home": "Veglio 67, Fischer 100",
+    "away": "Veron 47"
+   },
+   "attendance": {
+    "rsssf": "47,347 tickets",
+    "esWikipedia": "47,347"
+   },
+   "sources": [
+    "https://www.rsssf.org/tablesa/arg68.html",
+    "https://es.wikipedia.org/wiki/Anexo:Final_del_Campeonato_Metropolitano_1968_(Argentina)"
+   ],
+   "confidence": "verified",
+   "notes": "After extra time. San Lorenzo champion (unbeaten in the group stage).",
+   "lineups": {
+    "san-lorenzo-de-almagro": [
+     {
+      "printed": "Carlos Adolfo Buttice",
+      "role": "start",
+      "id": "carlos-adolfo-buttice-1942"
+     },
+     {
+      "printed": "Oscar Osvaldo Calics",
+      "role": "start",
+      "id": "oscar-calics-1939"
+     },
+     {
+      "printed": "Antonio Rosl",
+      "role": "start",
+      "id": "antonio-rosl-1944"
+     },
+     {
+      "printed": "Sergio Bismark Villar",
+      "role": "start",
+      "id": "sergio-bismark-villar-1944"
+     },
+     {
+      "printed": "Victorio Nicolás Cocco",
+      "role": "start",
+      "id": "victorio-nicolas-cocco-1946"
+     },
+     {
+      "printed": "Rafael José Albrecht",
+      "role": "start",
+      "id": "rafael-albrecht-1941"
+     },
+     {
+      "printed": "Pedro Alexis González",
+      "role": "start",
+      "id": "pedro-gonzalez-1865"
+     },
+     {
+      "printed": "Alberto Rendo",
+      "role": "start",
+      "id": "alberto-rendo-1940"
+     },
+     {
+      "printed": "Rodolfo José Fischer",
+      "role": "start",
+      "id": "rodolfo-fischer-1944"
+     },
+     {
+      "printed": "Roberto Telch",
+      "role": "start",
+      "id": "roberto-telch-1943"
+     },
+     {
+      "printed": "Carlos José Veglio",
+      "role": "start",
+      "id": "carlos-veglio-1946"
+     }
+    ],
+    "estudiantes-la-plata": [
+     {
+      "printed": "Alberto José Poletti",
+      "role": "start",
+      "id": "alberto-jose-poletti-1946"
+     },
+     {
+      "printed": "Néstor Togneri",
+      "role": "start",
+      "id": "nestor-togneri-1942"
+     },
+     {
+      "printed": "José Hugo Medina",
+      "role": "start",
+      "id": "jose-hugo-medina-1945"
+     },
+     {
+      "printed": "Oscar Miguel Malbernat",
+      "role": "start",
+      "id": "oscar-malbernat-1944"
+     },
+     {
+      "printed": "Carlos Oscar Pachamé",
+      "role": "start",
+      "id": "carlos-pachame-1944"
+     },
+     {
+      "printed": "Raúl Horacio Madero",
+      "role": "start",
+      "id": "raul-horacio-madero-1939"
+     },
+     {
+      "printed": "Juan Miguel Echecopar",
+      "role": "start",
+      "id": "juan-echecopar-1946"
+     },
+     {
+      "printed": "Carlos Salvador Bilardo",
+      "role": "start",
+      "id": "carlos-bilardo-1865"
+     },
+     {
+      "printed": "Marcos Norberto Conigliario",
+      "role": "start",
+      "id": "marcos-conigliaro-1942"
+     },
+     {
+      "printed": "Eduardo Raúl Flores",
+      "role": "start",
+      "id": "eduardo-flores-1944"
+     },
+     {
+      "printed": "Juan Ramón Verón",
+      "role": "start",
+      "id": "juan-ramon-veron-1944"
+     }
+    ]
+   },
+   "coaches": {},
+   "lineupNote": "Order as printed by RSSSF (goalkeeper first, then as the page lists them); positions are not staged."
+  },
+  {
+   "id": "nac-1968-playoff-1",
+   "competition": "nacional",
+   "season": 1968,
+   "stage": "three-way playoff (match 1)",
+   "date": "1968-12-19",
+   "homeClub": "river-plate-buenos-aires",
+   "awayClub": "racing-club-avellaneda",
+   "score": {
+    "home": 2,
+    "away": 0,
+    "afterExtraTime": false,
+    "penalties": null
+   },
+   "venue": "San Lorenzo de Almagro",
+   "referee": null,
+   "scorers": {
+    "home": "",
+    "away": ""
+   },
+   "attendance": {
+    "rsssf": null,
+    "esWikipedia": null
+   },
+   "sources": [
+    "https://www.rsssf.org/tablesa/arg68.html"
+   ],
+   "confidence": "unverified",
+   "notes": "Velez Sarsfield, River Plate and Racing tied on 22 points. No scorers printed."
+  },
+  {
+   "id": "nac-1968-playoff-2",
+   "competition": "nacional",
+   "season": 1968,
+   "stage": "three-way playoff (match 2)",
+   "date": "1968-12-22",
+   "homeClub": "river-plate-buenos-aires",
+   "awayClub": "velez-sarsfield",
+   "score": {
+    "home": 1,
+    "away": 1,
+    "afterExtraTime": false,
+    "penalties": null
+   },
+   "venue": "San Lorenzo de Almagro",
+   "referee": null,
+   "scorers": {
+    "home": "",
+    "away": ""
+   },
+   "attendance": {
+    "rsssf": null,
+    "esWikipedia": null
+   },
+   "sources": [
+    "https://www.rsssf.org/tablesa/arg68.html"
+   ],
+   "confidence": "unverified",
+   "notes": "No scorers printed."
+  },
+  {
+   "id": "nac-1968-playoff-3",
+   "competition": "nacional",
+   "season": 1968,
+   "stage": "three-way playoff (match 3, decider)",
+   "date": "1968-12-29",
+   "homeClub": "racing-club-avellaneda",
+   "awayClub": "velez-sarsfield",
+   "score": {
+    "home": 2,
+    "away": 4,
+    "afterExtraTime": false,
+    "penalties": null
+   },
+   "venue": "San Lorenzo de Almagro",
+   "referee": "Jorge Alvarez",
+   "scorers": {
+    "home": "Maschio 23, Martinoli 88",
+    "away": "Moreyra 3, Wehbe 55, 81, Wehbe 89 pen"
+   },
+   "attendance": {
+    "rsssf": "26,807 tickets",
+    "esWikipedia": null
+   },
+   "sources": [
+    "https://www.rsssf.org/tablesa/arg68.html",
+    "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)"
+   ],
+   "confidence": "unverified",
+   "notes": "Velez Sarsfield champion. RSSSF prints Carlos Bianchi replacing Mario Nogara at 45 (Velez). Coaches as printed: Juan Jose Pizzuti (Racing), Manuel Ernesto Giudice (Velez).",
+   "lineups": {
+    "racing-club-avellaneda": [
+     {
+      "printed": "Agustín Mario Cejas",
+      "role": "start",
+      "id": "agustin-cejas-1945"
+     },
+     {
+      "printed": "Roberto Alfredo Perfumo",
+      "role": "start",
+      "id": "roberto-perfumo-1942"
+     },
+     {
+      "printed": "Rubén Osvaldo Díaz",
+      "role": "start",
+      "id": "ruben-oswaldo-diaz-1865"
+     },
+     {
+      "printed": "Nelson Pedro Chabay",
+      "role": "start",
+      "id": "nelson-chabay-1865"
+     },
+     {
+      "printed": "Miguel Ángel Mori",
+      "role": "start",
+      "id": "miguel-mori-1943"
+     },
+     {
+      "printed": "Alfio Basile",
+      "role": "start",
+      "id": "alfio-basile-1943"
+     },
+     {
+      "printed": "Jaime Donald Martinoli",
+      "role": "start",
+      "id": "jaime-donald-martinoli-1940"
+     },
+     {
+      "printed": "Juan Carlos Rulli",
+      "role": "start",
+      "id": "juan-carlos-rulli-1937"
+     },
+     {
+      "printed": "Juan Carlos Cárdenas",
+      "role": "start",
+      "id": "juan-carlos-cardenas-1945"
+     },
+     {
+      "printed": "Roberto Marcelo Salomone",
+      "role": "start",
+      "id": "roberto-salomone-1865"
+     },
+     {
+      "printed": "Humberto Dionisio Maschio",
+      "role": "start",
+      "id": "humberto-maschio-1937"
+     }
+    ],
+    "velez-sarsfield": [
+     {
+      "printed": "José Miguel Marín",
+      "role": "start",
+      "id": "jose-marin-1865"
+     },
+     {
+      "printed": "Iselín Santos Ovejero",
+      "role": "start",
+      "id": "iselin-ovejero-1865"
+     },
+     {
+      "printed": "Luis María Atela",
+      "role": "start",
+      "id": "luis-atela-1865"
+     },
+     {
+      "printed": "Luis Gregorio Gallo",
+      "role": "start",
+      "id": "luis-gallo-1865"
+     },
+     {
+      "printed": "José Demetrio Solórzano",
+      "role": "start",
+      "id": "jose-solorzano-1865"
+     },
+     {
+      "printed": "Eduardo Enrique Zóttola",
+      "role": "start",
+      "id": "eduardo-enrique-zottola-1865"
+     },
+     {
+      "printed": "José Luis Luna",
+      "role": "start",
+      "id": "jose-luis-luna-1940"
+     },
+     {
+      "printed": "Antonio Roberto Moreyra",
+      "role": "start",
+      "id": "antonio-roberto-moreyra-1865"
+     },
+     {
+      "printed": "Omar Wehbe",
+      "role": "start",
+      "id": "omar-wehbe-1944"
+     },
+     {
+      "printed": "Daniel Alberto Willington",
+      "role": "start",
+      "id": "daniel-alberto-willington-1942"
+     },
+     {
+      "printed": "Mario Lorenzo Nogara",
+      "role": "start",
+      "id": "mario-lorenzo-nogara-1865"
+     },
+     {
+      "printed": "Carlos Bianchi",
+      "role": "sub",
+      "id": "carlos-bianchi-1949",
+      "minute": 45
+     }
+    ]
+   },
+   "coaches": {
+    "racing-club-avellaneda": "Juan José Pizzuti",
+    "velez-sarsfield": "Manuel Ernesto Giúdice"
+   },
+   "lineupNote": "Order as printed by RSSSF (goalkeeper first, then as the page lists them); positions are not staged."
+  },
+  {
+   "id": "met-1969-semifinal-1",
+   "competition": "metropolitano",
+   "season": 1969,
+   "stage": "semifinal",
+   "date": "1969-07-02",
+   "homeClub": "chacarita-juniors",
+   "awayClub": "racing-club-avellaneda",
+   "score": {
+    "home": 1,
+    "away": 0,
+    "afterExtraTime": false,
+    "penalties": null
+   },
+   "venue": "Boca Juniors",
+   "referee": null,
+   "scorers": {
+    "home": "",
+    "away": ""
+   },
+   "attendance": {
+    "rsssf": null,
+    "esWikipedia": null
+   },
+   "sources": [
+    "https://www.rsssf.org/tablesa/arg69.html"
+   ],
+   "confidence": "unverified",
+   "notes": "No scorers printed."
+  },
+  {
+   "id": "met-1969-semifinal-2",
+   "competition": "metropolitano",
+   "season": 1969,
+   "stage": "semifinal",
+   "date": "1969-07-03",
+   "homeClub": "boca-juniors",
+   "awayClub": "river-plate-buenos-aires",
+   "score": {
+    "home": 0,
+    "away": 0,
+    "afterExtraTime": true,
+    "penalties": null
+   },
+   "venue": "Racing Club (El Cilindro)",
+   "referee": null,
+   "scorers": {
+    "home": "",
+    "away": ""
+   },
+   "attendance": {
+    "rsssf": null,
+    "esWikipedia": null
+   },
+   "sources": [
+    "https://www.rsssf.org/tablesa/arg69.html"
+   ],
+   "confidence": "unverified",
+   "notes": "After extra time; River Plate advanced on goals scored in the championship (35 v 34) per RSSSF."
+  },
+  {
+   "id": "met-1969-final",
+   "competition": "metropolitano",
+   "season": 1969,
+   "stage": "final",
+   "date": "1969-07-06",
+   "homeClub": "chacarita-juniors",
+   "awayClub": "river-plate-buenos-aires",
+   "score": {
+    "home": 4,
+    "away": 1,
+    "afterExtraTime": false,
+    "penalties": null
+   },
+   "venue": "Racing Club (El Cilindro), Avellaneda",
+   "referee": "Roberto Barreiro",
+   "scorers": {
+    "home": "Neumann 12, 37, Marcos 47, Frassoldati 56",
+    "away": "Trebucq 18"
+   },
+   "attendance": {
+    "rsssf": "64,441 tickets",
+    "esWikipedia": "64,441"
+   },
+   "sources": [
+    "https://www.rsssf.org/tablesa/arg69.html",
+    "https://es.wikipedia.org/wiki/Anexo:Final_del_Campeonato_Metropolitano_1969_(Argentina)"
+   ],
+   "confidence": "verified",
+   "notes": "RSSSF scorer spelling \"Frassoldatti\" in the score line and \"Frassoldati\" in the XI; es Wikipedia prints \"Frasoldatti\". Chacarita Juniors champion.",
+   "lineups": {
+    "chacarita-juniors": [
+     {
+      "printed": "Eliseo Jorge Petrocelli",
+      "role": "start",
+      "id": "eliseo-jorge-petrocelli-1865"
+     },
+     {
+      "printed": "Abel Jorge Pérez",
+      "role": "start",
+      "id": "abel-jorge-perez-1865"
+     },
+     {
+      "printed": "Franco Frassoldati",
+      "role": "start",
+      "id": "franco-frassoldati-1945"
+     },
+     {
+      "printed": "Jorge Alberto Gómez",
+      "role": "start",
+      "id": "jorge-alberto-gomez-1865"
+     },
+     {
+      "printed": "Raúl Alberto Poncio",
+      "role": "start",
+      "id": "raul-poncio-1865"
+     },
+     {
+      "printed": "Ángel Hugo Bargas",
+      "role": "start",
+      "id": "angel-bargas-1865"
+     },
+     {
+      "printed": "Ángel Alberto Marcos",
+      "role": "start",
+      "id": "angel-marcos-1943"
+     },
+     {
+      "printed": "Leonardo Luis Recúpero",
+      "role": "start",
+      "id": "leonardo-luis-recupero-1865"
+     },
+     {
+      "printed": "Rodolfo Orife",
+      "role": "start",
+      "id": "rodolfo-orife-1865"
+     },
+     {
+      "printed": "Juan Carlos Puntorero",
+      "role": "start",
+      "id": "juan-carlos-puntorero-1942"
+     },
+     {
+      "printed": "Horacio Neumann",
+      "role": "start",
+      "id": "horacio-neumann-1946"
+     }
+    ],
+    "river-plate-buenos-aires": [
+     {
+      "printed": "Hugo Raúl Carballo",
+      "role": "start",
+      "id": "hugo-raul-carballo-1865"
+     },
+     {
+      "printed": "Miguel Ángel López",
+      "role": "start",
+      "id": "miguel-angel-lopez-1942"
+     },
+     {
+      "printed": "Abel Omar Vieytez",
+      "role": "start",
+      "id": "abel-vieytez-1865"
+     },
+     {
+      "printed": "Roberto Oscar Ferreiro",
+      "role": "start",
+      "id": "roberto-ferreiro-1935"
+     },
+     {
+      "printed": "Jorge Recio",
+      "role": "start",
+      "id": "jorge-recio-1865"
+     },
+     {
+      "printed": "Juan Carlos Guzmán",
+      "role": "start",
+      "id": "juan-carlos-guzman-1941"
+     },
+     {
+      "printed": "Juan Carlos Trebucq",
+      "role": "start",
+      "id": "juan-carlos-trebucq-1945"
+     },
+     {
+      "printed": "Eduardo Francisco Dreyer",
+      "role": "start",
+      "id": "eduardo-francisco-dreyer-1865"
+     },
+     {
+      "printed": "Daniel Germán Onega",
+      "role": "start",
+      "id": "daniel-onega-1945"
+     },
+     {
+      "printed": "Roberto Gutiérrez",
+      "role": "start",
+      "id": "roberto-gutierrez-1865"
+     },
+     {
+      "printed": "Oscar Más",
+      "role": "start",
+      "id": "oscar-mas-1946"
+     }
+    ]
+   },
+   "coaches": {},
+   "lineupNote": "Order as printed by RSSSF (goalkeeper first, then as the page lists them); positions are not staged."
+  },
+  {
+   "id": "nac-1969-round17-decider",
+   "competition": "nacional",
+   "season": 1969,
+   "stage": "last-round (title decider)",
+   "date": "1969-12-14",
+   "homeClub": "river-plate-buenos-aires",
+   "awayClub": "boca-juniors",
+   "score": {
+    "home": 2,
+    "away": 2,
+    "afterExtraTime": false,
+    "penalties": null
+   },
+   "venue": null,
+   "referee": "Oscar Veiro",
+   "scorers": {
+    "home": "Mas 38, Marchetti 67",
+    "away": "Madurga 12, 35"
+   },
+   "attendance": {
+    "rsssf": "33,052 tickets",
+    "esWikipedia": null
+   },
+   "sources": [
+    "https://www.rsssf.org/tablesa/arg69.html",
+    "https://es.wikipedia.org/wiki/Campeonato_Nacional_1969_(Argentina)"
+   ],
+   "confidence": "unverified",
+   "notes": "Boca Juniors won the Nacional on this round (29 pts; River Plate and San Lorenzo 27). RSSSF prints no venue. Dominichi replaced Vieytez at 45 (River).",
+   "lineups": {
+    "river-plate-buenos-aires": [
+     {
+      "printed": "José Alberto Pérez",
+      "role": "start",
+      "id": "jose-alberto-perez-1947"
+     },
+     {
+      "printed": "Miguel Ángel López",
+      "role": "start",
+      "id": "miguel-angel-lopez-1942"
+     },
+     {
+      "printed": "Abel Omar Vieytez",
+      "role": "start",
+      "id": "abel-vieytez-1865"
+     },
+     {
+      "printed": "Roberto Oscar Ferreiro",
+      "role": "start",
+      "id": "roberto-ferreiro-1935"
+     },
+     {
+      "printed": "Reinaldo Carlos Merlo",
+      "role": "start",
+      "id": "reinaldo-merlo-1950"
+     },
+     {
+      "printed": "Jorge Recio",
+      "role": "start",
+      "id": "jorge-recio-1865"
+     },
+     {
+      "printed": "Ricardo Omar Montivero",
+      "role": "start",
+      "id": "ricardo-omar-montivero-1865"
+     },
+     {
+      "printed": "Carlos Manuel Rodríguez",
+      "role": "start",
+      "id": "carlos-manuel-rodriguez-1865"
+     },
+     {
+      "printed": "Juan Carlos Trebucq",
+      "role": "start",
+      "id": "juan-carlos-trebucq-1945"
+     },
+     {
+      "printed": "Víctor Rodolfo Marchetti",
+      "role": "start",
+      "id": "victor-rodolfo-marchetti-1950"
+     },
+     {
+      "printed": "Oscar Más",
+      "role": "start",
+      "id": "oscar-mas-1946"
+     },
+     {
+      "printed": "Jorge Eduardo Dominichi",
+      "role": "sub",
+      "id": "jorge-eduardo-dominichi-1947",
+      "minute": 45
+     }
+    ],
+    "boca-juniors": [
+     {
+      "printed": "Rubén Omar Sánchez",
+      "role": "start",
+      "id": "ruben-omar-sanchez-1865"
+     },
+     {
+      "printed": "Julio Guillermo Meléndez",
+      "role": "start",
+      "id": "julio-guillermo-melendez-1942"
+     },
+     {
+      "printed": "Silvio Marzolini",
+      "role": "start",
+      "id": "silvio-marzolini-1940"
+     },
+     {
+      "printed": "Rubén José Suñe",
+      "role": "start",
+      "id": "ruben-sune-1947"
+     },
+     {
+      "printed": "Norberto Rubén Madurga",
+      "role": "start",
+      "id": "norberto-madurga-1944"
+     },
+     {
+      "printed": "Roberto Domingo Rogel",
+      "role": "start",
+      "id": "roberto-domingo-rogel-1944"
+     },
+     {
+      "printed": "Ramón Héctor Ponce",
+      "role": "start",
+      "id": "ramon-ponce-1948"
+     },
+     {
+      "printed": "Orlando José Medina",
+      "role": "start",
+      "id": "orlando-jose-medina-1865"
+     },
+     {
+      "printed": "Ángel Clemente Rojas",
+      "role": "start",
+      "id": "angel-clemente-rojas-1865"
+     },
+     {
+      "printed": "Raúl Armando Savoy",
+      "role": "start",
+      "id": "raul-savoy-1940"
+     },
+     {
+      "printed": "Ignacio Ramón Peña",
+      "role": "start",
+      "id": "ignacio-ramon-pena-1949"
+     }
+    ]
+   },
+   "coaches": {},
+   "lineupNote": "Order as printed by RSSSF (goalkeeper first, then as the page lists them); positions are not staged."
+  },
+  {
+   "id": "nac-1969-second-place-playoff-leg1",
+   "competition": "nacional",
+   "season": 1969,
+   "stage": "second-place playoff (leg 1)",
+   "date": "1969-12-17",
+   "homeClub": "san-lorenzo-de-almagro",
+   "awayClub": "river-plate-buenos-aires",
+   "score": {
+    "home": 0,
+    "away": 1,
+    "afterExtraTime": false,
+    "penalties": null
+   },
+   "venue": "Velez Sarsfield",
+   "referee": null,
+   "scorers": {
+    "home": "",
+    "away": ""
+   },
+   "attendance": {
+    "rsssf": null,
+    "esWikipedia": null
+   },
+   "sources": [
+    "https://www.rsssf.org/tablesa/arg69.html"
+   ],
+   "confidence": "unverified",
+   "notes": "Playoff for 2nd place, River Plate and San Lorenzo tied on 27. No scorers printed."
+  },
+  {
+   "id": "nac-1969-second-place-playoff-leg2",
+   "competition": "nacional",
+   "season": 1969,
+   "stage": "second-place playoff (leg 2)",
+   "date": "1969-12-21",
+   "homeClub": "river-plate-buenos-aires",
+   "awayClub": "san-lorenzo-de-almagro",
+   "score": {
+    "home": 3,
+    "away": 2,
+    "afterExtraTime": false,
+    "penalties": null
+   },
+   "venue": "Racing Club (El Cilindro)",
+   "referee": null,
+   "scorers": {
+    "home": "",
+    "away": ""
+   },
+   "attendance": {
+    "rsssf": null,
+    "esWikipedia": null
+   },
+   "sources": [
+    "https://www.rsssf.org/tablesa/arg69.html"
+   ],
+   "confidence": "unverified",
+   "notes": "River Plate 4-2 on aggregate. No scorers printed."
+  },
+  {
+   "id": "met-1970-round21-decider",
+   "competition": "metropolitano",
+   "season": 1970,
+   "stage": "last-round (title decider)",
+   "date": "1970-07-27",
+   "homeClub": "racing-club-avellaneda",
+   "awayClub": "club-atletico-independiente",
+   "score": {
+    "home": 2,
+    "away": 3,
+    "afterExtraTime": false,
+    "penalties": null
+   },
+   "venue": null,
+   "referee": "Humberto Oreste Dellacasa",
+   "scorers": {
+    "home": "Benitez 8, Perfumo 32",
+    "away": "Tarabini 22 pen, Maglioni 37, Yazalde 80"
+   },
+   "attendance": {
+    "rsssf": "34,503 tickets",
+    "esWikipedia": null
+   },
+   "sources": [
+    "https://www.rsssf.org/tablesa/arg70.html"
+   ],
+   "confidence": "unverified",
+   "notes": "Independiente champion on goals scored (27 pts, tied with River Plate). Date 27 Jul is the \"[Jul 27]\" block heading on the page. Squeo (Racing) and Pavoni (Independiente) both sent out at 76 as printed. Racing coach Juan Eulogio Urriolabeitia, Independiente coach Manuel Ernesto Giudice as printed.",
+   "lineups": {
+    "racing-club-avellaneda": [
+     {
+      "printed": "Agustín Mario Cejas",
+      "role": "start",
+      "id": "agustin-cejas-1945"
+     },
+     {
+      "printed": "Roberto Alfredo Perfumo",
+      "role": "start",
+      "id": "roberto-perfumo-1942"
+     },
+     {
+      "printed": "Rubén Osvaldo Díaz",
+      "role": "start",
+      "id": "ruben-oswaldo-diaz-1865"
+     },
+     {
+      "printed": "Enrique Ernesto Wolff",
+      "role": "start",
+      "id": "enrique-wolff-1949"
+     },
+     {
+      "printed": "Roberto Rodolfo Aguirre",
+      "role": "start",
+      "id": "roberto-aguirre-1942"
+     },
+     {
+      "printed": "Juan Domingo Antonio Rocchia",
+      "role": "start",
+      "id": "juan-domingo-antonio-rocchia-1951"
+     },
+     {
+      "printed": "Osvaldo José Lamelza",
+      "role": "start",
+      "id": "osvaldo-jose-lamelza-1865"
+     },
+     {
+      "printed": "Carlos Vicente Squeo",
+      "role": "start",
+      "id": "carlos-squeo-1948"
+     },
+     {
+      "printed": "Juan Carlos Cárdenas",
+      "role": "start",
+      "id": "juan-carlos-cardenas-1945"
+     },
+     {
+      "printed": "Jorge José Benítez",
+      "role": "start",
+      "id": "jorge-jose-benitez-1950"
+     },
+     {
+      "printed": "Jorge Domínguez",
+      "role": "start",
+      "id": "jorge-dominguez-1865"
+     },
+     {
+      "printed": "Juan Carlos García Sangenis",
+      "role": "sub",
+      "id": "juan-carlos-garcia-sangenis-1865",
+      "minute": 77
+     }
+    ],
+    "club-atletico-independiente": [
+     {
+      "printed": "Miguel Ángel Santoro",
+      "role": "start",
+      "id": "miguel-angel-santoro-1942"
+     },
+     {
+      "printed": "Idalino Monges",
+      "role": "start",
+      "id": "idalino-monges-1940"
+     },
+     {
+      "printed": "Ricardo Elbio Pavoni",
+      "role": "start",
+      "id": "ricardo-pavoni-1943"
+     },
+     {
+      "printed": "Eduardo Alberto Commisso",
+      "role": "start",
+      "id": "eduardo-commisso-1948"
+     },
+     {
+      "printed": "Miguel Ángel Raimondo",
+      "role": "start",
+      "id": "miguel-angel-raimondo-1943"
+     },
+     {
+      "printed": "Luis Garisto",
+      "role": "start",
+      "id": "luis-garisto-1945"
+     },
+     {
+      "printed": "Eduardo Andrés Maglioni",
+      "role": "start",
+      "id": "eduardo-maglioni-1946"
+     },
+     {
+      "printed": "José Omar Pastoriza",
+      "role": "start",
+      "id": "jose-pastoriza-1942"
+     },
+     {
+      "printed": "Héctor Casimiro Yazalde",
+      "role": "start",
+      "id": "hector-yazalde-1946"
+     },
+     {
+      "printed": "Vicente de la Mata II",
+      "role": "start",
+      "id": "vicente-de-la-mata-1944"
+     },
+     {
+      "printed": "Roberto Aníbal Tarabini",
+      "role": "start",
+      "id": "roberto-tarabini-1865"
+     },
+     {
+      "printed": "Alejandro Estanislao Semenewicz",
+      "role": "sub",
+      "id": "alejandro-semenewicz-1949",
+      "minute": 77
+     },
+     {
+      "printed": "Dante Mírcoli",
+      "role": "sub",
+      "id": "dante-mircoli-1947",
+      "minute": 77
+     }
+    ]
+   },
+   "coaches": {
+    "racing-club-avellaneda": "Juan Eulogio Urriolabeitía",
+    "club-atletico-independiente": "Manuel Ernesto Giúdice"
+   },
+   "lineupNote": "Order as printed by RSSSF (goalkeeper first, then as the page lists them); positions are not staged."
+  },
+  {
+   "id": "nac-1970-semifinal-1",
+   "competition": "nacional",
+   "season": 1970,
+   "stage": "semifinal",
+   "date": "1970-12-19",
+   "homeClub": "rosario-central",
+   "awayClub": "gimnasia-y-esgrima-la-plata",
+   "score": {
+    "home": 3,
+    "away": 0,
+    "afterExtraTime": false,
+    "penalties": null
+   },
+   "venue": "Newell's Old Boys",
+   "referee": null,
+   "scorers": {
+    "home": "",
+    "away": ""
+   },
+   "attendance": {
+    "rsssf": null,
+    "esWikipedia": null
+   },
+   "sources": [
+    "https://www.rsssf.org/tablesa/arg70.html",
+    "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)"
+   ],
+   "confidence": "unverified",
+   "notes": "No scorers printed."
+  },
+  {
+   "id": "nac-1970-semifinal-2",
+   "competition": "nacional",
+   "season": 1970,
+   "stage": "semifinal",
+   "date": "1970-12-20",
+   "homeClub": "boca-juniors",
+   "awayClub": "chacarita-juniors",
+   "score": {
+    "home": 2,
+    "away": 0,
+    "afterExtraTime": false,
+    "penalties": null
+   },
+   "venue": "Racing Club (El Cilindro)",
+   "referee": null,
+   "scorers": {
+    "home": "",
+    "away": ""
+   },
+   "attendance": {
+    "rsssf": null,
+    "esWikipedia": null
+   },
+   "sources": [
+    "https://www.rsssf.org/tablesa/arg70.html",
+    "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)"
+   ],
+   "confidence": "unverified",
+   "notes": "No scorers printed."
+  },
+  {
+   "id": "nac-1970-final",
+   "competition": "nacional",
+   "season": 1970,
+   "stage": "final",
+   "date": "1970-12-23",
+   "homeClub": "boca-juniors",
+   "awayClub": "rosario-central",
+   "score": {
+    "home": 2,
+    "away": 1,
+    "afterExtraTime": true,
+    "penalties": null
+   },
+   "venue": "River Plate (El Monumental), Buenos Aires",
+   "referee": "Angel Norberto Coerezza",
+   "scorers": {
+    "home": "Rojas 79, Coch 109",
+    "away": "Landucci 40"
+   },
+   "attendance": {
+    "rsssf": null,
+    "esWikipedia": null
+   },
+   "sources": [
+    "https://www.rsssf.org/tablesa/arg70.html",
+    "https://es.wikipedia.org/wiki/Anexo:Final_del_Campeonato_Nacional_1970_(Argentina)"
+   ],
+   "confidence": "unverified",
+   "notes": "After extra time. es Wikipedia scorer minutes differ: Rojas 80, Coch 108, Landucci 41. RSSSF prints no attendance for this final; the es Wikipedia annex prints none in the fields read. Coaches as printed: Jose Maria Silvero (Boca), Angel Tulio Zof (Rosario Central).",
+   "lineups": {
+    "boca-juniors": [
+     {
+      "printed": "Antonio Roma",
+      "role": "start",
+      "id": "antonio-roma-1932"
+     },
+     {
+      "printed": "Julio Guillermo Meléndez",
+      "role": "start",
+      "id": "julio-guillermo-melendez-1942"
+     },
+     {
+      "printed": "Silvio Marzolini",
+      "role": "start",
+      "id": "silvio-marzolini-1940"
+     },
+     {
+      "printed": "Rubén José Suñé",
+      "role": "start",
+      "id": "ruben-sune-1947"
+     },
+     {
+      "printed": "Norberto Rubén Madurga",
+      "role": "start",
+      "id": "norberto-madurga-1944"
+     },
+     {
+      "printed": "Miguel Alberto Nicolau",
+      "role": "start",
+      "id": "miguel-alberto-nicolau-1946"
+     },
+     {
+      "printed": "Jorge Antonio Coch",
+      "role": "start",
+      "id": "jorge-coch-1865"
+     },
+     {
+      "printed": "José Rubén Palacios",
+      "role": "start",
+      "id": "jose-palacios-1865"
+     },
+     {
+      "printed": "Hugo Alberto Curioni",
+      "role": "start",
+      "id": "hugo-alberto-curioni-1946"
+     },
+     {
+      "printed": "Ángel Clemente Rojas",
+      "role": "start",
+      "id": "angel-clemente-rojas-1865"
+     },
+     {
+      "printed": "Oscar Antono Pianetti",
+      "role": "start",
+      "id": "oscar-pianetti-1942"
+     },
+     {
+      "printed": "Raúl Armando Savoy",
+      "role": "sub",
+      "id": "raul-savoy-1940",
+      "minute": 59
+     },
+     {
+      "printed": "Antonio Roberto Cabrera",
+      "role": "sub",
+      "id": "antonio-roberto-cabrera-1865",
+      "minute": 96
+     }
+    ],
+    "rosario-central": [
+     {
+      "printed": "Ramón Quiroga",
+      "role": "start",
+      "id": "ramon-quiroga-1950"
+     },
+     {
+      "printed": "Alberto José Fanesi",
+      "role": "start",
+      "id": "alberto-jose-fanesi-1948"
+     },
+     {
+      "printed": "Jorge Carrascosa",
+      "role": "start",
+      "id": "jorge-carrascosa-1948"
+     },
+     {
+      "printed": "Jorge José González",
+      "role": "start",
+      "id": "jose-jorge-gonzalez-1944",
+      "canonicalName": "José Jorge González"
+     },
+     {
+      "printed": "Ángel Antonio Landucci",
+      "role": "start",
+      "id": "angel-landucci-1865"
+     },
+     {
+      "printed": "José Agustín Mesiano",
+      "role": "start",
+      "id": "jose-agustin-mesiano-1942"
+     },
+     {
+      "printed": "Ramón César Bóveda",
+      "role": "start",
+      "id": "ramon-cesar-boveda-1949"
+     },
+     {
+      "printed": "Miguel Ángel Bustos",
+      "role": "start",
+      "id": "miguel-angel-bustos-1946"
+     },
+     {
+      "printed": "Aldo Pedro Poy",
+      "role": "start",
+      "id": "aldo-pedro-poy-1945"
+     },
+     {
+      "printed": "Alberto Jesús Gómez",
+      "role": "start",
+      "id": "alberto-jesus-gomez-1865"
+     },
+     {
+      "printed": "Roberto Artemio Gramajo",
+      "role": "start",
+      "id": "roberto-artemio-gramajo-1947"
+     },
+     {
+      "printed": "Carlos Alberto Colman",
+      "role": "sub",
+      "id": "carlos-alberto-colman-1945",
+      "minute": 90
+     },
+     {
+      "printed": "Agustín Alberto Balbuena",
+      "role": "sub",
+      "id": "agustin-balbuena-1945",
+      "minute": 68
+     }
+    ]
+   },
+   "coaches": {
+    "boca-juniors": "José María Silvero",
+    "rosario-central": "Ángel Tulio Zoff"
+   },
+   "lineupNote": "Order as printed by RSSSF (goalkeeper first, then as the page lists them); positions are not staged."
+  },
+  {
+   "id": "met-1971-round38-decider",
+   "competition": "metropolitano",
+   "season": 1971,
+   "stage": "last-round (title decider)",
+   "date": "1971-10-03",
+   "homeClub": "club-atletico-independiente",
+   "awayClub": "gimnasia-y-esgrima-la-plata",
+   "score": {
+    "home": 2,
+    "away": 0,
+    "afterExtraTime": false,
+    "penalties": null
+   },
+   "venue": null,
+   "referee": "Barreiro",
+   "scorers": {
+    "home": "Maglioni, Pastoriza",
+    "away": ""
+   },
+   "attendance": {
+    "rsssf": "5.716 tickets (printed with a point as thousands separator)",
+    "esWikipedia": null
+   },
+   "sources": [
+    "https://www.rsssf.org/tablesa/arg71.html"
+   ],
+   "confidence": "unverified",
+   "notes": "Independiente won the Metropolitano on this round (50 pts, Velez Sarsfield 49). Line-ups on the page are surnames only (see lineup surnames); substitutes in brackets as printed: Giachello for Maglioni, Adorno for Mircoli (Independiente), Aguayo for Maldonado (Gimnasia LP).",
+   "lineups": {
+    "club-atletico-independiente": [
+     {
+      "printed": "Medina",
+      "role": "start",
+      "id": null
+     },
+     {
+      "printed": "M.A. López",
+      "role": "start",
+      "id": "miguel-angel-lopez-1942"
+     },
+     {
+      "printed": "Pavoni",
+      "role": "start",
+      "id": "ricardo-pavoni-1943"
+     },
+     {
+      "printed": "Sá",
+      "role": "start",
+      "id": "francisco-sa-1945"
+     },
+     {
+      "printed": "Raimondo",
+      "role": "start",
+      "id": "miguel-angel-raimondo-1943"
+     },
+     {
+      "printed": "Garisto",
+      "role": "start",
+      "id": "luis-garisto-1945"
+     },
+     {
+      "printed": "Balbuena",
+      "role": "start",
+      "id": "agustin-balbuena-1945"
+     },
+     {
+      "printed": "Pastoriza",
+      "role": "start",
+      "id": "jose-pastoriza-1942"
+     },
+     {
+      "printed": "Maglioni",
+      "role": "start",
+      "id": "eduardo-maglioni-1946"
+     },
+     {
+      "printed": "Semenewich",
+      "role": "start",
+      "id": "alejandro-semenewicz-1949"
+     },
+     {
+      "printed": "Mircoli",
+      "role": "start",
+      "id": "dante-mircoli-1947"
+     },
+     {
+      "printed": "Giachello",
+      "role": "sub (for Maglioni)",
+      "id": "miguel-angel-giachello-1865"
+     },
+     {
+      "printed": "Adorno",
+      "role": "sub (for Mircoli)",
+      "id": null
+     }
+    ],
+    "gimnasia-y-esgrima-la-plata": [
+     {
+      "printed": "Gatti",
+      "role": "start",
+      "id": null
+     },
+     {
+      "printed": "Gottfrit",
+      "role": "start",
+      "id": null
+     },
+     {
+      "printed": "Leonardi",
+      "role": "start",
+      "id": null
+     },
+     {
+      "printed": "Gonzalo",
+      "role": "start",
+      "id": null
+     },
+     {
+      "printed": "Zywica",
+      "role": "start",
+      "id": null
+     },
+     {
+      "printed": "Pérez",
+      "role": "start",
+      "id": null
+     },
+     {
+      "printed": "Montivero",
+      "role": "start",
+      "id": null
+     },
+     {
+      "printed": "Maldonado",
+      "role": "start",
+      "id": null
+     },
+     {
+      "printed": "Roselli",
+      "role": "start",
+      "id": null
+     },
+     {
+      "printed": "Meija",
+      "role": "start",
+      "id": null
+     },
+     {
+      "printed": "Montagnoli",
+      "role": "start",
+      "id": null
+     },
+     {
+      "printed": "Aguayo",
+      "role": "sub (for Maldonado)",
+      "id": null
+     }
+    ]
+   },
+   "coaches": {},
+   "lineupNote": "RSSSF prints surnames only; ids only where one staged man of that club has the surname."
+  },
+  {
+   "id": "nac-1971-semifinal-1",
+   "competition": "nacional",
+   "season": 1971,
+   "stage": "semifinal",
+   "date": "1971-12-18",
+   "homeClub": "club-atletico-independiente",
+   "awayClub": "san-lorenzo-de-almagro",
+   "score": {
+    "home": 2,
+    "away": 2,
+    "afterExtraTime": true,
+    "penalties": "6-7"
+   },
+   "venue": "River Plate (El Monumental)",
+   "referee": null,
+   "scorers": {
+    "home": "Semenewicz, Maglioni",
+    "away": "Ayala, Fischer"
+   },
+   "attendance": {
+    "rsssf": null,
+    "esWikipedia": null
+   },
+   "sources": [
+    "https://www.rsssf.org/tablesa/arg71.html",
+    "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)"
+   ],
+   "confidence": "unverified",
+   "notes": "RSSSF prints [6]2-2[7]: San Lorenzo won 7-6 on penalties after extra time. No scorer minutes printed."
+  },
+  {
+   "id": "nac-1971-semifinal-2",
+   "competition": "nacional",
+   "season": 1971,
+   "stage": "semifinal",
+   "date": "1971-12-19",
+   "homeClub": "rosario-central",
+   "awayClub": "newells-old-boys",
+   "score": {
+    "home": 1,
+    "away": 0,
+    "afterExtraTime": false,
+    "penalties": null
+   },
+   "venue": "River Plate (El Monumental)",
+   "referee": null,
+   "scorers": {
+    "home": "Poy",
+    "away": ""
+   },
+   "attendance": {
+    "rsssf": null,
+    "esWikipedia": null
+   },
+   "sources": [
+    "https://www.rsssf.org/tablesa/arg71.html",
+    "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)"
+   ],
+   "confidence": "unverified",
+   "notes": "No scorer minute printed."
+  },
+  {
+   "id": "nac-1971-final",
+   "competition": "nacional",
+   "season": 1971,
+   "stage": "final",
+   "date": "1971-12-22",
+   "homeClub": "rosario-central",
+   "awayClub": "san-lorenzo-de-almagro",
+   "score": {
+    "home": 2,
+    "away": 1,
+    "afterExtraTime": false,
+    "penalties": null
+   },
+   "venue": "Newell's Old Boys ground (Rosario)",
+   "referee": "Oscar Veiro",
+   "scorers": {
+    "home": "Gramajo 17, Colman 23",
+    "away": "Scotta 5"
+   },
+   "attendance": {
+    "rsssf": "31.915 tickets (printed with a point as thousands separator)",
+    "esWikipedia": "31,915"
+   },
+   "sources": [
+    "https://www.rsssf.org/tablesa/arg71.html",
+    "https://es.wikipedia.org/wiki/Anexo:Final_del_Campeonato_Nacional_1971_(Argentina)"
+   ],
+   "confidence": "verified",
+   "notes": "RSSSF prints Gramajo and Colman and Scotta without minutes; the minutes (17, 23, 5) are es Wikipedia. es Wikipedia names the referee Arturo Ithurralde in its match box but Oscar Antonio Veiro in the Ficha; RSSSF prints \"Veiro\" (Oscar Veiro in the other years). Line-up names are the es Wikipedia article names; RSSSF prints surnames.",
+   "lineups": {
+    "rosario-central": [
+     {
+      "printed": "Norberto Menutti",
+      "role": "start",
+      "id": "norberto-americo-menutti-1943"
+     },
+     {
+      "printed": "Aurelio Pascuttini",
+      "role": "start",
+      "id": "aurelio-pascuttini-1865"
+     },
+     {
+      "printed": "Mario Killer",
+      "role": "start",
+      "id": "mario-killer-1951"
+     },
+     {
+      "printed": "José Jorge González",
+      "role": "start",
+      "id": "jose-jorge-gonzalez-1944"
+     },
+     {
+      "printed": "Ángel Landucci",
+      "role": "start",
+      "id": "angel-landucci-1865"
+     },
+     {
+      "printed": "Alberto Fanesi",
+      "role": "start",
+      "id": "alberto-jose-fanesi-1948"
+     },
+     {
+      "printed": "Ramón Bóveda",
+      "role": "start",
+      "id": "ramon-cesar-boveda-1949"
+     },
+     {
+      "printed": "Carlos Aimar",
+      "role": "start",
+      "id": "carlos-aimar-1950"
+     },
+     {
+      "printed": "Aldo Poy",
+      "role": "start",
+      "id": "aldo-poy-1945"
+     },
+     {
+      "printed": "Carlos Colman",
+      "role": "start",
+      "id": "carlos-alberto-colman-1945",
+      "canonicalName": "Carlos Alberto Colman"
+     },
+     {
+      "printed": "Roberto Gramajo",
+      "role": "start",
+      "id": "roberto-artemio-gramajo-1947"
+     },
+     {
+      "printed": "Miguel Bustos",
+      "role": "sub",
+      "id": "miguel-angel-bustos-1946"
+     }
+    ],
+    "san-lorenzo-de-almagro": [
+     {
+      "printed": "Agustín Irusta",
+      "role": "start",
+      "id": "agustin-enrique-irusta-1942"
+     },
+     {
+      "printed": "Ricardo Rezza",
+      "role": "start",
+      "id": "ricardo-nestor-rezza-1865"
+     },
+     {
+      "printed": "Antonio Rosl",
+      "role": "start",
+      "id": "antonio-rosl-1944"
+     },
+     {
+      "printed": "Rubén Glaría",
+      "role": "start",
+      "id": "ruben-glaria-1948"
+     },
+     {
+      "printed": "Roberto Telch",
+      "role": "start",
+      "id": "roberto-telch-1943"
+     },
+     {
+      "printed": "Ramón Heredia",
+      "role": "start",
+      "id": "ramon-heredia-1951"
+     },
+     {
+      "printed": "Héctor Scotta",
+      "role": "start",
+      "id": "hector-scotta-1950"
+     },
+     {
+      "printed": "Enrique Chazarreta",
+      "role": "start",
+      "id": "enrique-chazarreta-1947"
+     },
+     {
+      "printed": "Rodolfo Fischer",
+      "role": "start",
+      "id": "rodolfo-fischer-1944"
+     },
+     {
+      "printed": "Antonio García Ameijenda",
+      "role": "start",
+      "id": "antonio-garcia-ameijenda-1948"
+     },
+     {
+      "printed": "Rubén Ayala",
+      "role": "start",
+      "id": "ruben-ayala-1950"
+     },
+     {
+      "printed": "Hugo Daniel Promanzio",
+      "role": "sub",
+      "id": "hugo-daniel-promanzio-1865"
+     }
+    ]
+   },
+   "coaches": {
+    "rosario-central": "Ángel Labruna",
+    "san-lorenzo-de-almagro": "Rogelio Domínguez"
+   },
+   "lineupNote": "Order as printed by RSSSF (goalkeeper first, then as the page lists them); positions are not staged."
+  },
+  {
+   "id": "pre-libertadores-1971",
+   "competition": "nacional",
+   "season": 1971,
+   "stage": "pre-Libertadores match",
+   "date": "1971-12-29",
+   "homeClub": "club-atletico-independiente",
+   "awayClub": "san-lorenzo-de-almagro",
+   "score": {
+    "home": 1,
+    "away": 0,
+    "afterExtraTime": false,
+    "penalties": null
+   },
+   "venue": "Boca Juniors",
+   "referee": null,
+   "scorers": {
+    "home": "Pastoriza",
+    "away": ""
+   },
+   "attendance": {
+    "rsssf": null,
+    "esWikipedia": null
+   },
+   "sources": [
+    "https://www.rsssf.org/tablesa/arg71.html"
+   ],
+   "confidence": "unverified",
+   "notes": "Independiente (Metropolitano champion) v San Lorenzo (Nacional runner-up) for the 1972 Libertadores place; Independiente qualified."
+  },
+  {
+   "id": "met-1972-round30-decider",
+   "competition": "metropolitano",
+   "season": 1972,
+   "stage": "last-round (title decider)",
+   "date": "1972-09-01",
+   "homeClub": "san-lorenzo-de-almagro",
+   "awayClub": "club-atletico-atlanta",
+   "score": {
+    "home": 1,
+    "away": 1,
+    "afterExtraTime": false,
+    "penalties": null
+   },
+   "venue": null,
+   "referee": "Oscar Veiro",
+   "scorers": {
+    "home": "Telch 40",
+    "away": "Ibanez 89"
+   },
+   "attendance": {
+    "rsssf": "7,486 tickets",
+    "esWikipedia": null
+   },
+   "sources": [
+    "https://www.rsssf.org/tablesa/arg72.html"
+   ],
+   "confidence": "unverified",
+   "notes": "San Lorenzo champion on this round (49 pts). RSSSF prints no venue. Sanfilippo replaced by Figueroa at 65 (San Lorenzo); Jesus replaced by Rodriguez at 75, Ibanez replaced by Ferreyra at 89 (Atlanta). Coaches as printed: Juan Carlos Lorenzo (San Lorenzo), Rodolfo Carlos Betinotti (Atlanta).",
+   "lineups": {
+    "san-lorenzo-de-almagro": [
+     {
+      "printed": "Roberto Jorge D'Alessandro",
+      "role": "start",
+      "id": "roberto-jorge-dalessandro-1865"
+     },
+     {
+      "printed": "Ricardo Néstor Rezza",
+      "role": "start",
+      "id": "ricardo-nestor-rezza-1865"
+     },
+     {
+      "printed": "Antonio Rosl",
+      "role": "start",
+      "id": "antonio-rosl-1944"
+     },
+     {
+      "printed": "Rubén Oscar Glaría",
+      "role": "start",
+      "id": "ruben-glaria-1948"
+     },
+     {
+      "printed": "Roberto Telch",
+      "role": "start",
+      "id": "roberto-telch-1943"
+     },
+     {
+      "printed": "Ramón Armando Heredia",
+      "role": "start",
+      "id": "ramon-heredia-1951"
+     },
+     {
+      "printed": "Enrique Salvador Chazarreta",
+      "role": "start",
+      "id": "enrique-chazarreta-1947"
+     },
+     {
+      "printed": "Roberto Mario Espósito",
+      "role": "start",
+      "id": "roberto-mario-esposito-1865"
+     },
+     {
+      "printed": "Rubén Hugo Ayala",
+      "role": "start",
+      "id": "ruben-ayala-1950"
+     },
+     {
+      "printed": "Victorio Nicolás Cocco",
+      "role": "start",
+      "id": "victorio-nicolas-cocco-1946"
+     },
+     {
+      "printed": "José Francisco Sanfilippo",
+      "role": "start",
+      "id": "jose-sanfilippo-1935"
+     },
+     {
+      "printed": "Luciano Figueroa",
+      "role": "sub",
+      "id": "luciano-figueroa-1865",
+      "minute": 65
+     }
+    ],
+    "club-atletico-atlanta": [
+     {
+      "printed": "Hugo Raúl Carballo",
+      "role": "start",
+      "id": "hugo-raul-carballo-1865"
+     },
+     {
+      "printed": "Miguel Ángel Pecoraro",
+      "role": "start",
+      "id": "miguel-angel-pecoraro-1865"
+     },
+     {
+      "printed": "Héctor Osvaldo López",
+      "role": "start",
+      "id": "hector-osvaldo-lopez-1865"
+     },
+     {
+      "printed": "Osvaldo Roberto Cortés",
+      "role": "start",
+      "id": "osvaldo-roberto-cortes-1950"
+     },
+     {
+      "printed": "Julio Antonio Correa",
+      "role": "start",
+      "id": "julio-antonio-correa-1945"
+     },
+     {
+      "printed": "Santiago Rico",
+      "role": "start",
+      "id": "santiago-rico-1865"
+     },
+     {
+      "printed": "Osvaldo Cerqueiro",
+      "role": "start",
+      "id": "osvaldo-cerqueiro-1865"
+     },
+     {
+      "printed": "Miguel Jesús",
+      "role": "start",
+      "id": "miguel-jesus-1865"
+     },
+     {
+      "printed": "Rubén Andrés Cano",
+      "role": "start",
+      "id": "ruben-cano-1951"
+     },
+     {
+      "printed": "Alejandro Juan Onnis",
+      "role": "start",
+      "id": "alejandro-juan-onnis-1865"
+     },
+     {
+      "printed": "Horacio René Ibáñez",
+      "role": "start",
+      "id": "horacio-rene-ibanez-1865"
+     },
+     {
+      "printed": "Aldo Fernando Rodríguez",
+      "role": "sub",
+      "id": "aldo-fernando-rodriguez-1865",
+      "minute": 75
+     },
+     {
+      "printed": "Ángel Roberto Ferreyra",
+      "role": "sub",
+      "id": "angel-roberto-ferreyra-1865",
+      "minute": 89
+     }
+    ]
+   },
+   "coaches": {
+    "san-lorenzo-de-almagro": "Juan Carlos Lorenzo",
+    "club-atletico-atlanta": "Rodolfo Carlos Betinotti"
+   },
+   "lineupNote": "Order as printed by RSSSF (goalkeeper first, then as the page lists them); positions are not staged."
+  },
+  {
+   "id": "nac-1972-semifinal",
+   "competition": "nacional",
+   "season": 1972,
+   "stage": "semifinal",
+   "date": "1972-12-13",
+   "homeClub": "river-plate-buenos-aires",
+   "awayClub": "boca-juniors",
+   "score": {
+    "home": 3,
+    "away": 2,
+    "afterExtraTime": false,
+    "penalties": null
+   },
+   "venue": "Velez Sarsfield (Jose Amalfitani)",
+   "referee": null,
+   "scorers": {
+    "home": "",
+    "away": ""
+   },
+   "attendance": {
+    "rsssf": null,
+    "esWikipedia": null
+   },
+   "sources": [
+    "https://www.rsssf.org/tablesa/arg72.html",
+    "https://es.wikipedia.org/wiki/Campeonato_Nacional_1972_(Argentina)"
+   ],
+   "confidence": "unverified",
+   "notes": "No scorers printed."
+  },
+  {
+   "id": "nac-1972-final",
+   "competition": "nacional",
+   "season": 1972,
+   "stage": "final",
+   "date": "1972-12-17",
+   "homeClub": "san-lorenzo-de-almagro",
+   "awayClub": "river-plate-buenos-aires",
+   "score": {
+    "home": 1,
+    "away": 0,
+    "afterExtraTime": true,
+    "penalties": null
+   },
+   "venue": "Velez Sarsfield (Jose Amalfitani), Buenos Aires",
+   "referee": "Roberto Goicoechea",
+   "scorers": {
+    "home": "Figueroa 102",
+    "away": ""
+   },
+   "attendance": {
+    "rsssf": "53,000 tickets",
+    "esWikipedia": "53,000"
+   },
+   "sources": [
+    "https://www.rsssf.org/tablesa/arg72.html",
+    "https://es.wikipedia.org/wiki/Anexo:Final_del_Campeonato_Nacional_1972_(Argentina)"
+   ],
+   "confidence": "verified",
+   "notes": "After extra time; es Wikipedia prints Figueroa at 100. Linesmen as printed: Arturo Andres Ithurralde, Oscar Veiro. Jorge Vazquez booked at 22 (River). Coaches: Juan Carlos Lorenzo (San Lorenzo), Juan Eulogio Urriolabeitia (River Plate).",
+   "lineups": {
+    "san-lorenzo-de-almagro": [
+     {
+      "printed": "Agustín Enrique Irusta",
+      "role": "start",
+      "id": "agustin-enrique-irusta-1942"
+     },
+     {
+      "printed": "Ricardo Néstor Rezza",
+      "role": "start",
+      "id": "ricardo-nestor-rezza-1865"
+     },
+     {
+      "printed": "Antonio Rosl",
+      "role": "start",
+      "id": "antonio-rosl-1944"
+     },
+     {
+      "printed": "Sergio Bismark Villar",
+      "role": "start",
+      "id": "sergio-bismark-villar-1944"
+     },
+     {
+      "printed": "Roberto Mario Espósito",
+      "role": "start",
+      "id": "roberto-mario-esposito-1865"
+     },
+     {
+      "printed": "Ramón Armando Heredia",
+      "role": "start",
+      "id": "ramon-heredia-1951"
+     },
+     {
+      "printed": "Luciano Figueroa",
+      "role": "start",
+      "id": "luciano-figueroa-1865"
+     },
+     {
+      "printed": "Roberto Telch",
+      "role": "start",
+      "id": "roberto-telch-1943"
+     },
+     {
+      "printed": "Rubén Hugo Ayala",
+      "role": "start",
+      "id": "ruben-ayala-1950"
+     },
+     {
+      "printed": "Victorio Nicolás Cocco",
+      "role": "start",
+      "id": "victorio-nicolas-cocco-1946"
+     },
+     {
+      "printed": "Enrique Salvadro Chazarreta",
+      "role": "start",
+      "id": "enrique-chazarreta-1947"
+     },
+     {
+      "printed": "Oscar Alberto Ortiz",
+      "role": "sub",
+      "id": "oscar-ortiz-1953",
+      "minute": 115
+     },
+     {
+      "printed": "José Francisco Sanfilippo",
+      "role": "sub",
+      "id": "jose-sanfilippo-1935",
+      "minute": 115
+     }
+    ],
+    "river-plate-buenos-aires": [
+     {
+      "printed": "José Alberto Pérez",
+      "role": "start",
+      "id": "jose-alberto-perez-1947"
+     },
+     {
+      "printed": "Jorge Eduardo Dominichi",
+      "role": "start",
+      "id": "jorge-eduardo-dominichi-1947"
+     },
+     {
+      "printed": "Raúl Alberto Giustozzi",
+      "role": "start",
+      "id": "raul-alberto-giustozzi-1865"
+     },
+     {
+      "printed": "Osvaldo Alejandro Pérez",
+      "role": "start",
+      "id": "osvaldo-perez-1942"
+     },
+     {
+      "printed": "Jorge Vázquez",
+      "role": "start",
+      "id": "jorge-vazquez-1865"
+     },
+     {
+      "printed": "René Martín Daulte",
+      "role": "start",
+      "id": "rene-martin-daulte-1865"
+     },
+     {
+      "printed": "Ernesto Enrique Mastrángelo",
+      "role": "start",
+      "id": "ernesto-mastrangelo-1948"
+     },
+     {
+      "printed": "Juan José López",
+      "role": "start",
+      "id": "juan-jose-lopez-1950"
+     },
+     {
+      "printed": "Carlos Manuel Morete",
+      "role": "start",
+      "id": "carlos-manuel-morete-1952"
+     },
+     {
+      "printed": "Norberto Osvaldo Alonso",
+      "role": "start",
+      "id": "norberto-alonso-1953"
+     },
+     {
+      "printed": "Oscar Más",
+      "role": "start",
+      "id": "oscar-mas-1946"
+     },
+     {
+      "printed": "Carlos Ángel López",
+      "role": "sub",
+      "id": "carlos-angel-lopez-1952",
+      "minute": 59
+     },
+     {
+      "printed": "Néstor Leonel Scotta",
+      "role": "sub",
+      "id": "nestor-scotta-1948",
+      "minute": 72
+     }
+    ]
+   },
+   "coaches": {
+    "san-lorenzo-de-almagro": "Juan Carlos Lorenzo",
+    "river-plate-buenos-aires": "Juan Eulogio Urriolabeitía"
+   },
+   "lineupNote": "Order as printed by RSSSF (goalkeeper first, then as the page lists them); positions are not staged."
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1989-90,1,river-plate-buenos-aires,38,20,13,5,48,20,53,printed note: Champion,SRC:https://www.rsssf.org/tablesa/arg90.html
+1989-90,2,club-atletico-independiente,38,16,14,8,54,36,46,printed note: to Liguilla Pre-Libertadores; 1° Apertura 1989,SRC:https://www.rsssf.org/tablesa/arg90.html
+1989-90,3,boca-juniors,38,11,21,6,49,35,43,"printed note: to Liguilla Pre-Libertadores; page inconsistency kept as printed: re-sum from the printed results gives ga 36 (printed 35); possible cause (not printed): Newell's 1-2 Boca (round 29, suspended in 89', not continued) counted 0-2 in the table",SRC:https://www.rsssf.org/tablesa/arg90.html
+1989-90,4,rosario-central,38,16,13,9,45,36,43,"printed note: to Liguilla Pre-Libertadores; printed points include a deduction of 2 (re-sum 45 - 2 = 43); Ga includes the 0-1 charged to both sides in Rosario Central 1-0 Newell's (round 38, suspended)",SRC:https://www.rsssf.org/tablesa/arg90.html
+1989-90,5,velez-sarsfield,38,14,14,10,46,32,42,,SRC:https://www.rsssf.org/tablesa/arg90.html
+1989-90,6,ferro-carril-oeste,38,11,17,10,24,20,39,,SRC:https://www.rsssf.org/tablesa/arg90.html
+1989-90,7,gimnasia-y-esgrima-la-plata,38,12,15,11,34,31,39,,SRC:https://www.rsssf.org/tablesa/arg90.html
+1989-90,8,racing-club-avellaneda,38,11,17,10,34,34,39,,SRC:https://www.rsssf.org/tablesa/arg90.html
+1989-90,9,argentinos-juniors,38,13,12,13,42,40,38,,SRC:https://www.rsssf.org/tablesa/arg90.html
+1989-90,10,deportivo-mandiyu,38,11,14,13,40,40,36,,SRC:https://www.rsssf.org/tablesa/arg90.html
+1989-90,11,talleres-cordoba,38,12,14,12,45,46,36,printed points include a deduction of 2 (re-sum 38 - 2 = 36),SRC:https://www.rsssf.org/tablesa/arg90.html
+1989-90,12,newells-old-boys,38,12,14,12,40,43,36,"page inconsistency kept as printed: re-sum from the printed results gives gf 41 (printed 40); possible cause (not printed): Newell's 1-2 Boca (round 29, suspended in 89', not continued) counted 0-2 in the table; printed points include a deduction of 2 (re-sum 38 - 2 = 36); Ga includes the 0-1 charged to both sides in Rosario Central 1-0 Newell's (round 38, suspended)",SRC:https://www.rsssf.org/tablesa/arg90.html
+1989-90,13,club-atletico-union-santa-fe,38,10,16,12,40,43,36,,SRC:https://www.rsssf.org/tablesa/arg90.html
+1989-90,14,platense,38,13,10,15,35,40,36,,SRC:https://www.rsssf.org/tablesa/arg90.html
+1989-90,15,san-lorenzo-de-almagro,38,10,15,13,44,50,35,,SRC:https://www.rsssf.org/tablesa/arg90.html
+1989-90,16,estudiantes-la-plata,38,7,20,11,34,39,34,,SRC:https://www.rsssf.org/tablesa/arg90.html
+1989-90,17,chaco-for-ever,38,10,12,16,40,56,32,printed note: Relegation Playoff; worst average,SRC:https://www.rsssf.org/tablesa/arg90.html
+1989-90,18,racing-cordoba-1965,38,11,10,17,32,48,32,printed note: Relegation Playoff; worst average,SRC:https://www.rsssf.org/tablesa/arg90.html
+1989-90,19,deportivo-espanol-buenos-aires,38,12,7,19,39,53,31,printed note: to Liguilla Pre-Libertadores; 3° Apertura 1989,SRC:https://www.rsssf.org/tablesa/arg90.html
+1989-90,20,instituto-atletico-central-cordoba,38,8,10,20,31,56,26,printed note: Relegated; worst average,SRC:https://www.rsssf.org/tablesa/arg90.html

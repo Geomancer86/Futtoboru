@@ -1,0 +1,55 @@
+[
+  {
+    "club": "club-atletico-independiente",
+    "players": [
+      "miguel-angel-lopez-1942",
+      "ricardo-pavoni-1943",
+      "francisco-sa-1945",
+      "miguel-angel-raimondo-1943",
+      "luis-garisto-1945",
+      "agustin-balbuena-1945",
+      "jose-pastoriza-1942",
+      "eduardo-maglioni-1946",
+      "alejandro-semenewicz-1949",
+      "dante-mircoli-1947",
+      "miguel-angel-giachello-1865"
+    ],
+    "notes": "RB3-ARG67F: men printed in the line-ups of Metropolitano 1971 last round (3 Oct) (RSSSF argentina 1971 page https://www.rsssf.org/tablesa/arg71.html). Not a full club squad: only the men of these matches (starters and the substitutes named). Slot order is not a position. The 3 Oct 1971 XI is printed with surnames only: Medina (goalkeeper) and Adorno are not staged (no unique staged man of that name at the club)."
+  },
+  {
+    "club": "rosario-central",
+    "players": [
+      "norberto-americo-menutti-1943",
+      "aurelio-pascuttini-1865",
+      "mario-killer-1951",
+      "jose-jorge-gonzalez-1944",
+      "angel-landucci-1865",
+      "alberto-jose-fanesi-1948",
+      "ramon-cesar-boveda-1949",
+      "carlos-aimar-1950",
+      "aldo-poy-1945",
+      "carlos-alberto-colman-1945",
+      "roberto-artemio-gramajo-1947",
+      "miguel-angel-bustos-1946"
+    ],
+    "notes": "RB3-ARG67F: men printed in the line-ups of Nacional 1971 final (22 Dec) (RSSSF argentina 1971 page https://www.rsssf.org/tablesa/arg71.html, es Wikipedia final annex for the 1971 Nacional final). Not a full club squad: only the men of these matches (starters and the substitutes named). Slot order is not a position."
+  },
+  {
+    "club": "san-lorenzo-de-almagro",
+    "players": [
+      "agustin-enrique-irusta-1942",
+      "ricardo-nestor-rezza-1865",
+      "antonio-rosl-1944",
+      "ruben-glaria-1948",
+      "roberto-telch-1943",
+      "ramon-heredia-1951",
+      "hector-scotta-1950",
+      "enrique-chazarreta-1947",
+      "rodolfo-fischer-1944",
+      "antonio-garcia-ameijenda-1948",
+      "ruben-ayala-1950",
+      "hugo-daniel-promanzio-1865"
+    ],
+    "notes": "RB3-ARG67F: men printed in the line-ups of Nacional 1971 final (22 Dec) (RSSSF argentina 1971 page https://www.rsssf.org/tablesa/arg71.html, es Wikipedia final annex for the 1971 Nacional final). Not a full club squad: only the men of these matches (starters and the substitutes named). Slot order is not a position."
+  }
+]

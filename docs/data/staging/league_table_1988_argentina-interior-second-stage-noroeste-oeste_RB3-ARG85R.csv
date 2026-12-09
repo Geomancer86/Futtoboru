@@ -1,0 +1,5 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1988,1,sarmiento-leones-ar-unresolved,6,2,3,1,5,4,7,printed: [Qualified]; table of second-stage/noroeste/Oeste,SRC:https://www.rsssf.org/tablesa/argint88.html
+1988,2,club-atletico-guemes,6,3,1,2,6,6,7,"printed: [Qualified]; table of second-stage/noroeste/Oeste; printed table differs from the results: W printed 3 results 2, L printed 2 results 3, P printed 7 results 5",SRC:https://www.rsssf.org/tablesa/argint88.html
+1988,3,argentino-marcos-juarez-ar-unresolved,6,2,2,2,5,6,6,table of second-stage/noroeste/Oeste,SRC:https://www.rsssf.org/tablesa/argint88.html
+1988,4,tiro-federal-belen-ar-unresolved,6,1,2,3,3,3,4,"table of second-stage/noroeste/Oeste; printed table differs from the results: W printed 1 results 2, L printed 3 results 2, P printed 4 results 6",SRC:https://www.rsssf.org/tablesa/argint88.html

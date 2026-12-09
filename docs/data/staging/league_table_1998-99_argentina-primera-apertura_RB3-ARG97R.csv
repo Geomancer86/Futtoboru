@@ -1,0 +1,21 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1998-99,1,boca-juniors,19,13,6,0,45,18,45,"printed note: Apertura Champions; printed W-D-L/gf-ga differ from the results re-sum: results give P19 W13 D6 L0 gf-ga 45-17, printed P19 W13 D6 L0 45-18; results kept as printed",SRC:https://www.rsssf.org/tablesa/arg99.html
+1998-99,2,gimnasia-y-esgrima-la-plata,19,10,6,3,31,23,36,,SRC:https://www.rsssf.org/tablesa/arg99.html
+1998-99,3,racing-club-avellaneda,19,9,6,4,39,29,33,,SRC:https://www.rsssf.org/tablesa/arg99.html
+1998-99,4,club-atletico-lanus,19,8,6,5,20,20,30,,SRC:https://www.rsssf.org/tablesa/arg99.html
+1998-99,5,colon-santa-fe,19,7,5,7,28,27,26,,SRC:https://www.rsssf.org/tablesa/arg99.html
+1998-99,6,san-lorenzo-de-almagro,19,6,7,6,40,35,25,,SRC:https://www.rsssf.org/tablesa/arg99.html
+1998-99,7,argentinos-juniors,19,5,10,4,31,27,25,,SRC:https://www.rsssf.org/tablesa/arg99.html
+1998-99,8,newells-old-boys,19,6,7,6,22,21,25,"printed W-D-L/gf-ga differ from the results re-sum: results give P19 W6 D7 L6 gf-ga 21-21, printed P19 W6 D7 L6 22-21; results kept as printed",SRC:https://www.rsssf.org/tablesa/arg99.html
+1998-99,9,club-atletico-union-santa-fe,19,6,7,6,32,34,25,,SRC:https://www.rsssf.org/tablesa/arg99.html
+1998-99,10,rosario-central,19,6,7,6,26,28,25,,SRC:https://www.rsssf.org/tablesa/arg99.html
+1998-99,11,velez-sarsfield,19,6,6,7,26,26,24,,SRC:https://www.rsssf.org/tablesa/arg99.html
+1998-99,12,estudiantes-la-plata,19,6,6,7,22,23,24,,SRC:https://www.rsssf.org/tablesa/arg99.html
+1998-99,13,talleres-cordoba,19,7,3,9,28,33,24,,SRC:https://www.rsssf.org/tablesa/arg99.html
+1998-99,14,gimnasia-y-esgrima-de-jujuy,19,4,10,5,31,30,22,,SRC:https://www.rsssf.org/tablesa/arg99.html
+1998-99,15,river-plate-buenos-aires,19,5,7,7,27,27,22,,SRC:https://www.rsssf.org/tablesa/arg99.html
+1998-99,16,club-atletico-independiente,19,4,10,5,26,26,22,,SRC:https://www.rsssf.org/tablesa/arg99.html
+1998-99,17,ferro-carril-oeste,19,5,5,9,24,31,20,,SRC:https://www.rsssf.org/tablesa/arg99.html
+1998-99,18,club-atletico-huracan,19,5,5,9,29,42,20,,SRC:https://www.rsssf.org/tablesa/arg99.html
+1998-99,19,club-atletico-belgrano,19,4,7,8,22,31,19,,SRC:https://www.rsssf.org/tablesa/arg99.html
+1998-99,20,platense,19,3,4,12,21,39,13,,SRC:https://www.rsssf.org/tablesa/arg99.html

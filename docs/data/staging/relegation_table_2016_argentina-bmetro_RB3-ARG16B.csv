@@ -1,0 +1,21 @@
+season,pos,club_id,pts_2013-14,pts_2014,pts_2015,pts_2016,pts_total,matches_played,average,status,source,average_computed,printed_matches,goal_average,note
+2016,1,club-atletico-defensores-de-belgrano,61,,79,23,102,61,1.672,,SRC:https://www.rsssf.org/tablesa/arg2016.html,1.6721,40+20+42+19,,printed total 102 != sum of the printed columns 163
+2016,2,club-atletico-atlanta,65,16,73,35,189,121,1.561,,SRC:https://www.rsssf.org/tablesa/arg2016.html,1.5620,40+20+42+19,,
+2016,3,estudiantes-buenos-aires,48,41,80,18,187,121,1.545,,SRC:https://www.rsssf.org/tablesa/arg2016.html,1.5455,40+20+42+19,,
+2016,4,club-deportivo-moron,56,31,62,32,181,121,1.495,,SRC:https://www.rsssf.org/tablesa/arg2016.html,1.4959,40+20+42+19,1.229,
+2016,5,barracas-central,58,33,64,26,181,121,1.495,,SRC:https://www.rsssf.org/tablesa/arg2016.html,1.4959,40+20+42+19,1.179,
+2016,6,flandria-1965,35,,54,37,91,61,1.491,,SRC:https://www.rsssf.org/tablesa/arg2016.html,1.4918,40+20+42+19,,printed total 91 != sum of the printed columns 126
+2016,7,talleres-remedios-de-escalada,,,,28,28,19,1.473,,SRC:https://www.rsssf.org/tablesa/arg2016.html,1.4737,40+20+42+19,,
+2016,8,club-tristan-suarez,51,39,58,27,175,121,1.446,,SRC:https://www.rsssf.org/tablesa/arg2016.html,1.4463,40+20+42+19,,
+2016,9,platense,64,23,57,22,166,121,1.371,,SRC:https://www.rsssf.org/tablesa/arg2016.html,1.3719,40+20+42+19,,
+2016,10,club-atletico-san-telmo,,,,26,26,19,1.368,,SRC:https://www.rsssf.org/tablesa/arg2016.html,1.3684,40+20+42+19,,
+2016,11,fenix-buenos-aires-1965,60,15,53,32,160,121,1.322,,SRC:https://www.rsssf.org/tablesa/arg2016.html,1.3223,40+20+42+19,,
+2016,12,club-atletico-acassuso,47,37,47,20,151,121,1.247,,SRC:https://www.rsssf.org/tablesa/arg2016.html,1.2479,40+20+42+19,,
+2016,13,club-almirante-brown,,32,43,22,97,81,1.197,,SRC:https://www.rsssf.org/tablesa/arg2016.html,1.1975,40+20+42+19,,
+2016,14,deportivo-riestra,,,51,22,73,61,1.196,,SRC:https://www.rsssf.org/tablesa/arg2016.html,1.1967,40+20+42+19,,
+2016,15,villa-san-carlos-ar-unresolved,,31,42,23,96,81,1.185,,SRC:https://www.rsssf.org/tablesa/arg2016.html,1.1852,40+20+42+19,,
+2016,16,comunicaciones-buenos-aires-1965,44,19,51,26,140,121,1.157,,SRC:https://www.rsssf.org/tablesa/arg2016.html,1.1570,40+20+42+19,0.906,
+2016,17,uai-urquiza-ar-unresolved,47,26,45,22,140,121,1.157,,SRC:https://www.rsssf.org/tablesa/arg2016.html,1.1570,40+20+42+19,0.800,
+2016,18,deportivo-espanol-buenos-aires,,26,44,22,92,81,1.135,,SRC:https://www.rsssf.org/tablesa/arg2016.html,1.1358,40+20+42+19,,
+2016,19,club-atletico-colegiales-argentina,30,18,56,32,136,121,1.123,,SRC:https://www.rsssf.org/tablesa/arg2016.html,1.1240,40+20+42+19,,
+2016,20,deportivo-armenio-ar-unresolved,47,22,46,16,131,121,1.082,Relegated,SRC:https://www.rsssf.org/tablesa/arg2016.html,1.0826,40+20+42+19,,

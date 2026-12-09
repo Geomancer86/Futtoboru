@@ -1,0 +1,7 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+1970-08-02,estudiantes-la-plata,chacarita-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg70.html,Atlanta,petit,1,
+1970-08-02,quilmes-cricket-club,club-atletico-huracan,1,0,,SRC:https://www.rsssf.org/tablesa/arg70.html,Racing Club,petit,1,
+1970-08-09,club-atletico-huracan,estudiantes-la-plata,1,2,,SRC:https://www.rsssf.org/tablesa/arg70.html,Vélez Sarsfield,petit,2,
+1970-08-09,quilmes-cricket-club,chacarita-juniors,0,0,,SRC:https://www.rsssf.org/tablesa/arg70.html,Atlanta,petit,2,
+1970-08-16,chacarita-juniors,club-atletico-huracan,2,1,,SRC:https://www.rsssf.org/tablesa/arg70.html,Vélez Sarsfield,petit,3,
+1970-08-16,estudiantes-la-plata,quilmes-cricket-club,1,1,,SRC:https://www.rsssf.org/tablesa/arg70.html,Boca Juniors,petit,3,

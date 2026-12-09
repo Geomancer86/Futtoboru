@@ -1,0 +1,19 @@
+season,pos,club_id,pts_2000-01,pts_2001-02,pts_2002-03,pts_total,matches_played,average,status,source,average_computed
+2002-03,1,argentino-de-merlo-ar-unresolved,56,68,53,177,102,1.735,,SRC:https://www.rsssf.org/tablesa/arg4-03.html,1.7353
+2002-03,2,club-atletico-colegiales-argentina,,56,62,118,68,1.735,,SRC:https://www.rsssf.org/tablesa/arg4-03.html,1.7353
+2002-03,3,villa-dalmine,50,50,62,162,102,1.588,,SRC:https://www.rsssf.org/tablesa/arg4-03.html,1.5882
+2002-03,4,club-atletico-acassuso,,57,49,106,68,1.558,,SRC:https://www.rsssf.org/tablesa/arg4-03.html,1.5588
+2002-03,5,excursionistas-buenos-aires,60,52,46,158,102,1.549,,SRC:https://www.rsssf.org/tablesa/arg4-03.html,1.5490
+2002-03,6,sportivo-dock-sud,49,58,49,156,102,1.529,,SRC:https://www.rsssf.org/tablesa/arg4-03.html,1.5294
+2002-03,7,ituzaingo-1965,55,,45,100,68,1.470,[*],SRC:https://www.rsssf.org/tablesa/arg4-03.html,1.4706
+2002-03,8,villa-san-carlos-ar-unresolved,,,50,50,34,1.470,,SRC:https://www.rsssf.org/tablesa/arg4-03.html,1.4706
+2002-03,9,comunicaciones-buenos-aires-1965,35,62,48,145,102,1.421,,SRC:https://www.rsssf.org/tablesa/arg4-03.html,1.4216
+2002-03,10,barracas-central,37,45,49,131,102,1.284,,SRC:https://www.rsssf.org/tablesa/arg4-03.html,1.2843
+2002-03,11,general-lamadrid-1965,51,33,47,131,102,1.284,,SRC:https://www.rsssf.org/tablesa/arg4-03.html,1.2843
+2002-03,12,lujan-1965,38,47,44,129,102,1.264,,SRC:https://www.rsssf.org/tablesa/arg4-03.html,1.2647
+2002-03,13,canuelas-ar-unresolved,53,35,39,127,102,1.245,,SRC:https://www.rsssf.org/tablesa/arg4-03.html,1.2451
+2002-03,14,san-martin-de-burzaco-ar-unresolved,56,32,37,125,102,1.225,,SRC:https://www.rsssf.org/tablesa/arg4-03.html,1.2255
+2002-03,15,jj-urquiza-1965,57,30,36,123,102,1.205,,SRC:https://www.rsssf.org/tablesa/arg4-03.html,1.2059
+2002-03,16,deportivo-merlo-ar-unresolved,,,40,40,34,1.176,,SRC:https://www.rsssf.org/tablesa/arg4-03.html,1.1765
+2002-03,17,liniers-1965,44,38,32,114,102,1.117,Relegation Playoff,SRC:https://www.rsssf.org/tablesa/arg4-03.html,1.1176
+2002-03,18,berazategui-ar-unresolved,,41,34,75,68,1.102,Relegated,SRC:https://www.rsssf.org/tablesa/arg4-03.html,1.1029

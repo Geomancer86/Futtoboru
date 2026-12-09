@@ -1,0 +1,21 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2006-07,1,club-atletico-olimpo,38,23,9,6,65,31,78,(Buenos Aires) Champions,SRC:https://www.rsssf.org/tablesa/arg2-07.html
+2006-07,2,club-atletico-san-martin-san-juan,38,18,15,5,51,30,69,(San Juan) Second Promotion Playoff,SRC:https://www.rsssf.org/tablesa/arg2-07.html
+2006-07,3,club-atletico-huracan,38,19,12,7,62,46,69,(Buenos Aires) Second Promotion Playoff,SRC:https://www.rsssf.org/tablesa/arg2-07.html
+2006-07,4,club-atletico-de-rafaela,38,19,11,8,51,31,68,(Santa Fe) Reducido,SRC:https://www.rsssf.org/tablesa/arg2-07.html
+2006-07,5,club-atletico-tigre,38,18,13,7,48,32,67,(Buenos Aires) Reducido,SRC:https://www.rsssf.org/tablesa/arg2-07.html
+2006-07,6,chacarita-juniors,38,16,13,9,43,30,61,(Buenos Aires) Reducido,SRC:https://www.rsssf.org/tablesa/arg2-07.html
+2006-07,7,platense,38,18,7,13,50,39,61,(Buenos Aires) Reducido,SRC:https://www.rsssf.org/tablesa/arg2-07.html
+2006-07,8,club-atletico-union-santa-fe,38,15,12,11,45,33,57,(Santa Fe),SRC:https://www.rsssf.org/tablesa/arg2-07.html
+2006-07,9,defensa-y-justicia,38,15,12,11,39,35,57,(Buenos Aires),SRC:https://www.rsssf.org/tablesa/arg2-07.html
+2006-07,10,club-almagro,37,12,13,12,43,52,49,(Buenos Aires); re-sum from printed results differs (P W D L GF GA Pts): 38 12 13 13 44 55 49; printed table differs from the printed results; kept as printed,SRC:https://www.rsssf.org/tablesa/arg2-07.html
+2006-07,11,comision-actividades-infantiles-ar-unresolved,38,11,12,15,43,43,45,(Chubut),SRC:https://www.rsssf.org/tablesa/arg2-07.html
+2006-07,12,aldosivi,38,12,9,17,44,57,45,(Buenos Aires),SRC:https://www.rsssf.org/tablesa/arg2-07.html
+2006-07,13,club-atletico-san-martin-tucuman,38,10,14,14,38,49,44,(Tucumán),SRC:https://www.rsssf.org/tablesa/arg2-07.html
+2006-07,14,instituto-atletico-central-cordoba,38,12,7,19,38,52,43,(Córdoba),SRC:https://www.rsssf.org/tablesa/arg2-07.html
+2006-07,15,tiro-federal-rosario,38,8,15,15,35,43,39,(Santa Fe),SRC:https://www.rsssf.org/tablesa/arg2-07.html
+2006-07,16,huracan-tres-arroyos-ar-unresolved,38,9,11,18,36,56,38,(Buenos Aires),SRC:https://www.rsssf.org/tablesa/arg2-07.html
+2006-07,17,ferro-carril-oeste,37,8,12,17,24,40,36,(Buenos Aires); re-sum from printed results differs (P W D L GF GA Pts): 38 9 12 17 27 41 39; printed table differs from the printed results; kept as printed,SRC:https://www.rsssf.org/tablesa/arg2-07.html
+2006-07,18,sportivo-ben-hur-ar-unresolved,38,10,6,22,41,62,36,(Santa Fe),SRC:https://www.rsssf.org/tablesa/arg2-07.html
+2006-07,19,villa-mitre-ar-unresolved,38,7,12,19,40,57,33,(Buenos Aires),SRC:https://www.rsssf.org/tablesa/arg2-07.html
+2006-07,20,talleres-cordoba,38,5,13,20,34,52,26,[-2] (Córdoba); printed points 26 != 3W+D (28); points printed 26 = re-sum 28 minus 2 points deducted (page NB),SRC:https://www.rsssf.org/tablesa/arg2-07.html

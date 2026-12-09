@@ -1,0 +1,15 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+1987-05-10,banfield-athletic-club,club-atletico-independiente,1,0,,SRC:https://www.rsssf.org/tablesa/arg87.html,Huracán,quarterfinal,leg1,
+1987-05-10,club-atletico-belgrano,newells-old-boys,0,0,,SRC:https://www.rsssf.org/tablesa/arg87.html,,quarterfinal,leg1,"stray ""0"" after the away name printed"
+1987-05-10,deportivo-armenio-ar-unresolved,boca-juniors,2,4,,SRC:https://www.rsssf.org/tablesa/arg87.html,Vélez Sarsfield,quarterfinal,leg1,
+1987-05-10,racing-club-avellaneda,ferro-carril-oeste,0,0,,SRC:https://www.rsssf.org/tablesa/arg87.html,,quarterfinal,leg1,
+1987-05-17,boca-juniors,deportivo-armenio-ar-unresolved,2,2,,SRC:https://www.rsssf.org/tablesa/arg87.html,,quarterfinal,leg2,
+1987-05-17,ferro-carril-oeste,racing-club-avellaneda,2,1,,SRC:https://www.rsssf.org/tablesa/arg87.html,,quarterfinal,leg2,aet
+1987-05-17,club-atletico-independiente,banfield-athletic-club,2,0,,SRC:https://www.rsssf.org/tablesa/arg87.html,,quarterfinal,leg2,
+1987-05-17,newells-old-boys,club-atletico-belgrano,2,0,,SRC:https://www.rsssf.org/tablesa/arg87.html,,quarterfinal,leg2,
+1987-05-24,ferro-carril-oeste,club-atletico-independiente,0,1,,SRC:https://www.rsssf.org/tablesa/arg87.html,,semifinal,leg1,
+1987-05-24,newells-old-boys,boca-juniors,0,1,,SRC:https://www.rsssf.org/tablesa/arg87.html,,semifinal,leg1,
+1987-05-31,boca-juniors,newells-old-boys,5,2,,SRC:https://www.rsssf.org/tablesa/arg87.html,,semifinal,leg2,
+1987-05-31,club-atletico-independiente,ferro-carril-oeste,0,0,,SRC:https://www.rsssf.org/tablesa/arg87.html,,semifinal,leg2,
+1987-06-07,club-atletico-independiente,boca-juniors,2,2,,SRC:https://www.rsssf.org/tablesa/arg87.html,,final,leg1,
+1987-06-14,boca-juniors,club-atletico-independiente,1,2,,SRC:https://www.rsssf.org/tablesa/arg87.html,,final,leg2,

@@ -1,0 +1,13 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+1999-06-26,deportivo-italiano-buenos-aires,club-tristan-suarez,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,second-promotion-playoff,r1-leg1,
+1999-06-26,deportivo-armenio-ar-unresolved,club-atletico-temperley,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,second-promotion-playoff,r1-leg1,
+1999-06-26,club-atletico-san-telmo,brown-de-adrogue-1965,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,second-promotion-playoff,r1-leg1,
+1999-07-03,club-tristan-suarez,deportivo-italiano-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,second-promotion-playoff,r1-leg2,printed in capitals (the side that went through): DEPORTIVO ITALIANO
+1999-07-03,club-atletico-temperley,deportivo-armenio-ar-unresolved,3,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,second-promotion-playoff,r1-leg2,printed in capitals (the side that went through): TEMPERLEY
+1999-07-03,brown-de-adrogue-1965,club-atletico-san-telmo,1,2,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,second-promotion-playoff,r1-leg2,printed in capitals (the side that went through): SAN TELMO
+1999-07-10,deportivo-italiano-buenos-aires,club-atletico-defensores-de-belgrano,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,second-promotion-playoff,sf-leg1,
+1999-07-10,club-atletico-san-telmo,club-atletico-temperley,3,5,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,second-promotion-playoff,sf-leg1,
+1999-07-17,club-atletico-defensores-de-belgrano,deportivo-italiano-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,second-promotion-playoff,sf-leg2,printed in capitals (the side that went through): DEFENSORES DE BELGRANO
+1999-07-17,club-atletico-temperley,club-atletico-san-telmo,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,second-promotion-playoff,sf-leg2,printed in capitals (the side that went through): TEMPERLEY
+1999-07-24,club-atletico-temperley,club-atletico-defensores-de-belgrano,2,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,second-promotion-playoff,final-leg1,
+1999-07-31,club-atletico-defensores-de-belgrano,club-atletico-temperley,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,second-promotion-playoff,final-leg2,printed in capitals (the side that went through): TEMPERLEY

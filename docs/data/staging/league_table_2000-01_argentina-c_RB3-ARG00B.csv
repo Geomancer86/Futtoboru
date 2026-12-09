@@ -1,0 +1,19 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2000-01,1,jj-urquiza-1965,34,15,12,7,53,37,57,First Round Promotion Playoff,SRC:https://www.rsssf.org/tablesa/arg4-01.html
+2000-01,2,argentino-de-merlo-ar-unresolved,34,15,11,8,44,32,56,First Round Promotion Playoff,SRC:https://www.rsssf.org/tablesa/arg4-01.html
+2000-01,3,san-martin-de-burzaco-ar-unresolved,34,16,8,10,45,37,56,First Round Promotion Playoff,SRC:https://www.rsssf.org/tablesa/arg4-01.html
+2000-01,4,ituzaingo-1965,34,14,13,7,52,36,55,First Round Promotion Playoff,SRC:https://www.rsssf.org/tablesa/arg4-01.html
+2000-01,5,excursionistas-buenos-aires,34,16,15,3,68,44,53,Semifinal Promotion Playoff [*]; 3 points deducted ([*]) applied to the re-sum; re-sum from printed results differs (G W D L GF GA P): 34-16-15-3-68-43-60; printed table differs from the printed results; kept as printed; printed points differ from 3W+D -3,SRC:https://www.rsssf.org/tablesa/arg4-01.html
+2000-01,6,canuelas-ar-unresolved,34,15,8,11,60,44,53,Semifinal Promotion Playoff; re-sum from printed results differs (G W D L GF GA P): 34-15-8-11-59-44-53; printed table differs from the printed results; kept as printed,SRC:https://www.rsssf.org/tablesa/arg4-01.html
+2000-01,7,general-lamadrid-1965,34,13,12,9,44,29,51,First Round Promotion Playoff,SRC:https://www.rsssf.org/tablesa/arg4-01.html
+2000-01,8,villa-dalmine,34,13,11,10,53,47,50,First Round Promotion Playoff,SRC:https://www.rsssf.org/tablesa/arg4-01.html
+2000-01,9,sportivo-dock-sud,34,12,13,9,44,38,49,First Round Promotion Playoff,SRC:https://www.rsssf.org/tablesa/arg4-01.html
+2000-01,10,deportivo-laferrere-ar-unresolved,34,11,15,8,51,38,48,First Round Promotion Playoff,SRC:https://www.rsssf.org/tablesa/arg4-01.html
+2000-01,11,liniers-1965,34,11,11,12,45,43,44,re-sum from printed results differs (G W D L GF GA P): 34-11-11-12-45-42-44; printed table differs from the printed results; kept as printed,SRC:https://www.rsssf.org/tablesa/arg4-01.html
+2000-01,12,club-atletico-ferrocarril-midland,34,11,7,16,43,46,40,,SRC:https://www.rsssf.org/tablesa/arg4-01.html
+2000-01,13,lujan-1965,34,8,14,12,44,48,38,re-sum from printed results differs (G W D L GF GA P): 34-8-15-11-44-47-39; printed table differs from the printed results; kept as printed,SRC:https://www.rsssf.org/tablesa/arg4-01.html
+2000-01,14,barracas-central,34,8,13,13,30,41,37,,SRC:https://www.rsssf.org/tablesa/arg4-01.html
+2000-01,15,comunicaciones-buenos-aires-1965,34,9,8,17,27,46,35,re-sum from printed results differs (G W D L GF GA P): 34-9-8-17-27-45-35; printed table differs from the printed results; kept as printed,SRC:https://www.rsssf.org/tablesa/arg4-01.html
+2000-01,16,sacachispas-1965,34,9,8,17,41,67,32,[*]; 3 points deducted ([*]) applied to the re-sum; re-sum from printed results differs (G W D L GF GA P): 34-9-9-16-41-66-33; printed table differs from the printed results; kept as printed,SRC:https://www.rsssf.org/tablesa/arg4-01.html
+2000-01,17,deportivo-riestra,34,5,16,13,32,50,31,,SRC:https://www.rsssf.org/tablesa/arg4-01.html
+2000-01,18,leandro-n-alem-1965,34,3,7,24,31,88,16,,SRC:https://www.rsssf.org/tablesa/arg4-01.html

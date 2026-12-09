@@ -1,0 +1,65 @@
+{
+  "batch": "RB3-ARG09CL",
+  "pairs": [
+    {
+      "a": "ferrocarril-urquiza",
+      "b": "uai-urquiza-ar-unresolved",
+      "question": "Is UAI Urquiza (2009 on) the Ferrocarril Urquiza of the 1986-88 Primera D stub?",
+      "evidence": "Folded, probable: es article says the club founded 1950 as Ferrocarril Urquiza merged with Club Deportivo UAI in Aug 2009. Whether the game should keep one id (with nameHistory) or split at the 2009 merger is the PM's call."
+    },
+    {
+      "a": "real-pilar",
+      "b": "pilar-1965",
+      "question": "Is Real Pilar (founded 2017) related to the 1960s Pilar of Primera D?",
+      "evidence": "Not related: Real Pilar was founded 17 Feb 2017 as a new club; `pilar-1965` is a 1966 Primera D participant. New record."
+    },
+    {
+      "a": "club-mercedes-mercedes",
+      "b": "atletico-mercedes",
+      "question": "Which Mercedes (Buenos Aires) is the 2022-23 Primera D \"Mercedes\"?",
+      "evidence": "Folded to Club Mercedes (founded 1875, invited to the AFA in April 2022 and placed in the Primera D). `atletico-mercedes` (RB3-ARG85CL stub, 1988) and `del-progreso-mercedes` were not read as the same."
+    },
+    {
+      "a": "atletico-parana",
+      "b": "atletico-parana-san-nicolas",
+      "question": "Atlético Paraná of the 2015-17 B Nacional versus the San Nicolás and Zárate namesakes.",
+      "evidence": "Folded to the Paraná (Entre Ríos) club by the es lead listing Primera B Nacional 2015, 2016 and 2016/17."
+    },
+    {
+      "a": "independiente-villa-obrera",
+      "b": "independiente-uaq-sin-identificar",
+      "question": "Is \"Independiente (UAQ)\" Independiente Villa Obrera (Chimbas)?",
+      "evidence": "By the span only (III 2002/03 exactly); the letters UAQ are not expanded by RSSSF. Probable, not verified."
+    },
+    {
+      "a": "talleres-perico",
+      "b": "talleres-ssj-sin-identificar",
+      "question": "Is \"Talleres (SSJ)\" Talleres de Perico (Jujuy)?",
+      "evidence": "By the span (III from 2002/03, promoted 2001-02); SSJ not expanded. Probable."
+    },
+    {
+      "a": "huracan-san-rafael",
+      "b": "huracan-afa-sin-identificar",
+      "question": "Is \"Huracán (AFA)\" Huracán de San Rafael?",
+      "evidence": "By the exact span III 1995/96-2001/02; AFA not expanded. Probable."
+    },
+    {
+      "a": "union-sunchales",
+      "b": "union-raf-sin-identificar",
+      "question": "Is \"Unión (Raf)\" Unión de Sunchales (Liga Rafaelina)?",
+      "evidence": "By the span III from 2003/04; \"Raf\" read as the Liga Rafaelina (my inference). Probable."
+    },
+    {
+      "a": "ferrocarril-concordia",
+      "b": "ferrocarril-sud-tandil",
+      "question": "Is bare \"Ferrocarril\" (III 1995/96-97/98) Concordia or Ferrocarril Sud (Tandil)?",
+      "evidence": "argclub bare \"FERROCARRIL\" = Concordia with that exact span; Tandil has no such span. Probable."
+    },
+    {
+      "a": "sportivo-general-san-martin-formosa",
+      "b": "general-san-martin-ar-sin-identificar",
+      "question": "Is bare \"General San Martín\" (III 1995/96-96/97) the Formosa club?",
+      "evidence": "argclub exact span and the same founding date as the staged id. Probable."
+    }
+  ]
+}

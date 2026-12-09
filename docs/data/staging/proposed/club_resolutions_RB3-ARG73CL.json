@@ -1,0 +1,1827 @@
+{
+  "batch": "RB3-ARG73CL",
+  "note": "Maps each -ar-unresolved id used in RB3-ARG73R (Metropolitano/Nacional/Regional 1973-76) to a new club of incoming clubs.json or to another id. uses = number of id uses in the RB3-ARG73R CSVs (653 in all). No id maps to a club already staged: every one of the 84 is a club no staged record covers (checked against top-level staging clubs and RB3-ARG67F clubs.json).",
+  "resolutions": [
+    {
+      "unresolvedId": "jorge-newbery-junin-ar-unresolved",
+      "uses": 76,
+      "seasons": [
+        1973,
+        1974,
+        1975,
+        1976
+      ],
+      "resolution": "new club",
+      "clubId": "jorge-newbery-junin",
+      "name": "Jorge Newbery (Junín)",
+      "town": "Junín",
+      "province": "Buenos Aires",
+      "founded": 1913,
+      "foundedText": "13 Jan 1913",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Jorge_Newbery_(Jun%C3%ADn)",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_73",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_74",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_75",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_76",
+        "https://www.rsssf.org/tablesa/argint73.html",
+        "https://www.rsssf.org/tablesa/argint74.html",
+        "https://www.rsssf.org/tablesa/argint75.html",
+        "https://www.rsssf.org/tablesa/argint76.html"
+      ],
+      "notes": "Liga Deportiva del Oeste (es Wikipedia Regional 1975/76 tables). Not Jorge Newbery of Comodoro Rivadavia (own id)."
+    },
+    {
+      "unresolvedId": "atletico-regina-rio-negro-ar-unresolved",
+      "uses": 32,
+      "seasons": [
+        1973,
+        1974
+      ],
+      "resolution": "new club",
+      "clubId": "atletico-regina",
+      "name": "Atlético Regina",
+      "town": "Villa Regina",
+      "province": "Río Negro",
+      "founded": 1928,
+      "foundedText": "1 Feb 1928",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Regina",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_73",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_74",
+        "https://www.rsssf.org/tablesa/argint73.html",
+        "https://www.rsssf.org/tablesa/argint74.html"
+      ],
+      "notes": "Printed 'Atletico Regina (Rio Negro)' by RSSSF; es Wikipedia: Villa Regina, Liga Deportiva Confluencia; the article says it played the Campeonato Nacional 1974."
+    },
+    {
+      "unresolvedId": "huracan-san-rafael-ar-unresolved",
+      "uses": 30,
+      "seasons": [
+        1974,
+        1976
+      ],
+      "resolution": "new club",
+      "clubId": "huracan-san-rafael",
+      "name": "Huracán (San Rafael)",
+      "town": "San Rafael",
+      "province": "Mendoza",
+      "founded": 1925,
+      "foundedText": "15 Nov 1925",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Hurac%C3%A1n_(San_Rafael)",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_74",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_76",
+        "https://www.rsssf.org/tablesa/argint74.html",
+        "https://www.rsssf.org/tablesa/argint76.html"
+      ],
+      "notes": "es Wikipedia 'Club Huracán (San Rafael)': infobox founding 15 Nov 1925 but the article lead says 25 Nov 1990 (printed conflict, 1925 kept from the infobox; a refounding is possible, not stated). Liga Sanrafaelina de Fútbol. 'Huracan (SR)' of RB3-ARG73R = this club (assumption confirmed: es Wikipedia 1974 and 1976 tables list Huracán, San Rafael, Mendoza). Not Huracán of Las Heras or Z."
+    },
+    {
+      "unresolvedId": "altos-hornos-zapla-jujuy-ar-unresolved",
+      "uses": 28,
+      "seasons": [
+        1974
+      ],
+      "resolution": "new club",
+      "clubId": "altos-hornos-zapla-palpala",
+      "name": "Altos Hornos Zapla",
+      "town": "Palpalá",
+      "province": "Jujuy",
+      "founded": 1947,
+      "foundedText": "4 Jan 1947",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_Cultural_y_Deportiva_Altos_Hornos_Zapla",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_74",
+        "https://www.rsssf.org/tablesa/argint74.html"
+      ],
+      "notes": "Colours black and white (infobox); ground Emilio Fabrizzi. RSSSF prints 'Altos Hornos Zapla (Jujuy)'; the town is Palpalá (es Wikipedia 1974 Regional table and club article)."
+    },
+    {
+      "unresolvedId": "atletico-ledesma-libertador-general-san-martin-ar-unresolved",
+      "uses": 28,
+      "seasons": [
+        1975,
+        1976
+      ],
+      "resolution": "new club",
+      "clubId": "atletico-ledesma-libertador-general-san-martin",
+      "name": "Atlético Ledesma",
+      "town": "Libertador General San Martín",
+      "province": "Jujuy",
+      "founded": 1928,
+      "foundedText": "2 Dec 1928",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Ledesma",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_75",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_76",
+        "https://www.rsssf.org/tablesa/argint75.html",
+        "https://www.rsssf.org/tablesa/argint76.html"
+      ],
+      "notes": "Founded as Club Atlético Ingenio Ledesma by the Ledesma company from a merger of Juventud Unida and Unión Ledesma (article lead). es Wikipedia Regional 1975/76 tables print 'Club Atlético Ledesma, Libertador Gral. San Martín, Liga Regional Jujeña': this settles the RB3-ARG73R assumption (Atletico Ledesma (GSM/LGSM/Jujuy), Ledesma (GSM) and bare Atletico Ledesma = one club) as correct."
+    },
+    {
+      "unresolvedId": "puerto-comercial-bahia-blanca-ar-unresolved",
+      "uses": 26,
+      "seasons": [
+        1974
+      ],
+      "resolution": "new club",
+      "clubId": "puerto-comercial-ingeniero-white",
+      "name": "Puerto Comercial",
+      "town": "Ingeniero White (Bahía Blanca)",
+      "province": "Buenos Aires",
+      "founded": 1915,
+      "foundedText": "1 Aug 1915",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Puerto_Comercial",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_74",
+        "https://www.rsssf.org/tablesa/argint74.html"
+      ],
+      "notes": "RSSSF prints 'Puerto Comercial (Bahia Blanca)/(BB)'; es Wikipedia 1974 Regional table places it in Ingeniero White (club article: 'Club Atlético Puerto Comercial de Ingeniero White'). A different club from the staged `club-huracan-ingeniero-white` (same port town)."
+    },
+    {
+      "unresolvedId": "ferrocarril-concordia-ar-unresolved",
+      "uses": 20,
+      "seasons": [
+        1974,
+        1975,
+        1976
+      ],
+      "resolution": "new club",
+      "clubId": "ferrocarril-concordia",
+      "name": "Ferrocarril (Concordia)",
+      "town": "Concordia",
+      "province": "Entre Ríos",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_74",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_75",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_76",
+        "https://www.rsssf.org/tablesa/argint74.html",
+        "https://www.rsssf.org/tablesa/argint75.html",
+        "https://www.rsssf.org/tablesa/argint76.html"
+      ],
+      "notes": "es Wikipedia Regional 1975/76 tables: 'Club Atlético Ferrocarril, Concordia, Liga Concordiense de Fútbol'. No es Wikipedia club article found by search/prefix search."
+    },
+    {
+      "unresolvedId": "atletico-parana-san-nicolas-ar-unresolved",
+      "uses": 18,
+      "seasons": [
+        1973,
+        1974
+      ],
+      "resolution": "new club",
+      "clubId": "atletico-parana-san-nicolas",
+      "name": "Atlético Paraná (San Nicolás)",
+      "town": "San Nicolás de los Arroyos",
+      "province": "Buenos Aires",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_73",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_74",
+        "https://www.rsssf.org/tablesa/argint73.html",
+        "https://www.rsssf.org/tablesa/argint74.html"
+      ],
+      "notes": "es Wikipedia Regional 1973/74 tables: 'Atlético Paraná, San Nicolás de los Arroyos, Buenos Aires'. Not the Paraná (Entre Ríos) club (staged `atletico-parana`). No club article found."
+    },
+    {
+      "unresolvedId": "centenario-neuquen-ar-unresolved",
+      "uses": 18,
+      "seasons": [
+        1973,
+        1974,
+        1976
+      ],
+      "resolution": "new club",
+      "clubId": "centenario-neuquen",
+      "name": "Centenario (Neuquén)",
+      "town": "Centenario",
+      "province": "Neuquén",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_73",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_74",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_76",
+        "https://www.rsssf.org/tablesa/argint73.html",
+        "https://www.rsssf.org/tablesa/argint74.html",
+        "https://www.rsssf.org/tablesa/argint76.html"
+      ],
+      "notes": "Printed 'Centenario' / 'Centenario (Neuquen)'; es Wikipedia Regional 1973/74 tables: Centenario, Neuquén; 1976 table names 'Asociación Deportiva Centenario' (Liga de Fútbol del Neuquén). The article 'Asociación Deportiva Centenario' gives founding 13 Jun 1977, after the 1973-76 entries, so the identity of the 1973-76 club with that association is NOT confirmed; no founding year staged."
+    },
+    {
+      "unresolvedId": "boxing-club-rio-gallegos-ar-unresolved",
+      "uses": 16,
+      "seasons": [
+        1973,
+        1974,
+        1976
+      ],
+      "resolution": "new club",
+      "clubId": "boxing-club-rio-gallegos",
+      "name": "Boxing Club (Río Gallegos)",
+      "town": "Río Gallegos",
+      "province": "Santa Cruz",
+      "founded": 1920,
+      "foundedText": "23 Aug 1920",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_Atl%C3%A9tico_Boxing_Club",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_73",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_74",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_76",
+        "https://www.rsssf.org/tablesa/argint73.html",
+        "https://www.rsssf.org/tablesa/argint74.html",
+        "https://www.rsssf.org/tablesa/argint76.html"
+      ],
+      "notes": "Liga de Fútbol Sur de Santa Cruz (1976 table)."
+    },
+    {
+      "unresolvedId": "colon-san-justo-ar-unresolved",
+      "uses": 16,
+      "seasons": [
+        1973,
+        1974,
+        1975
+      ],
+      "resolution": "new club",
+      "clubId": "colon-san-justo",
+      "name": "Colón (San Justo)",
+      "town": "San Justo",
+      "province": "Santa Fe",
+      "founded": 1912,
+      "foundedText": "1 May 1912",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Col%C3%B3n_(San_Justo)",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_73",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_74",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_75",
+        "https://www.rsssf.org/tablesa/argint73.html",
+        "https://www.rsssf.org/tablesa/argint74.html",
+        "https://www.rsssf.org/tablesa/argint75.html"
+      ],
+      "notes": "Colours red and white; Liga Santafesina de Fútbol. Not Colón de Santa Fe (staged `colon-santa-fe`)."
+    },
+    {
+      "unresolvedId": "huracan-tres-arroyos-ar-unresolved",
+      "uses": 14,
+      "seasons": [
+        1973,
+        1974,
+        1975
+      ],
+      "resolution": "new club",
+      "clubId": "huracan-tres-arroyos",
+      "name": "Huracán (Tres Arroyos)",
+      "town": "Tres Arroyos",
+      "province": "Buenos Aires",
+      "founded": 1923,
+      "foundedText": "3 Jan 1923",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Hurac%C3%A1n_(Tres_Arroyos)",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_73",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_74",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_75",
+        "https://www.rsssf.org/tablesa/argint73.html",
+        "https://www.rsssf.org/tablesa/argint74.html",
+        "https://www.rsssf.org/tablesa/argint75.html"
+      ],
+      "notes": "Colours white and red; Liga Tresarroyense."
+    },
+    {
+      "unresolvedId": "juventud-pergamino-ar-unresolved",
+      "uses": 12,
+      "seasons": [
+        1974,
+        1975,
+        1976
+      ],
+      "resolution": "new club",
+      "clubId": "juventud-pergamino",
+      "name": "Juventud (Pergamino)",
+      "town": "Pergamino",
+      "province": "Buenos Aires",
+      "founded": 1946,
+      "foundedText": "13 Jul 1946",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Juventud_(Pergamino)",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_74",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_75",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_76",
+        "https://www.rsssf.org/tablesa/argint74.html",
+        "https://www.rsssf.org/tablesa/argint75.html",
+        "https://www.rsssf.org/tablesa/argint76.html"
+      ],
+      "notes": "Liga de Fútbol de Pergamino."
+    },
+    {
+      "unresolvedId": "loma-negra-olavarria-ar-unresolved",
+      "uses": 10,
+      "seasons": [
+        1973,
+        1976
+      ],
+      "resolution": "new club",
+      "clubId": "loma-negra-olavarria",
+      "name": "Loma Negra (Olavarría)",
+      "town": "Olavarría",
+      "province": "Buenos Aires",
+      "founded": 1929,
+      "foundedText": "31 May 1929",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Loma_Negra",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_73",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_76",
+        "https://www.rsssf.org/tablesa/argint73.html",
+        "https://www.rsssf.org/tablesa/argint76.html"
+      ],
+      "notes": "Liga de Fútbol de Olavarría (1976 table). CONFLICT: es Wikipedia's Regional 1973 table prints the 1973 entrant as 'Loma Negra, Barker (Tandil)', RSSSF 1973 prints 'Loma Negra (Olavarria)', and the 1976 Wikipedia table and the club article say Olavarría. Folded to one club as RB3-ARG73R did; whether 1973 was a Barker club is unresolved."
+    },
+    {
+      "unresolvedId": "boca-juniors-azul-ar-unresolved",
+      "uses": 10,
+      "seasons": [
+        1973,
+        1974,
+        1975
+      ],
+      "resolution": "new club",
+      "clubId": "boca-juniors-azul",
+      "name": "Boca Juniors (Azul)",
+      "town": "Azul",
+      "province": "Buenos Aires",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_73",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_74",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_75",
+        "https://www.rsssf.org/tablesa/argint73.html",
+        "https://www.rsssf.org/tablesa/argint74.html",
+        "https://www.rsssf.org/tablesa/argint75.html"
+      ],
+      "notes": "es Wikipedia Regional 1973 table: 'Boca Juniors, Azul, Buenos Aires'; 1975: Liga de Fútbol de Azul. No club article found (search returns only the Buenos Aires club)."
+    },
+    {
+      "unresolvedId": "atletico-riojano-la-rioja-ar-unresolved",
+      "uses": 10,
+      "seasons": [
+        1973,
+        1974
+      ],
+      "resolution": "new club",
+      "clubId": "atletico-riojano-la-rioja",
+      "name": "Atlético Riojano",
+      "town": "La Rioja",
+      "province": "La Rioja",
+      "founded": 1918,
+      "foundedText": "10 Oct 1918",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Atl%C3%A9tico_Riojano_(Argentina)",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_73",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_74",
+        "https://www.rsssf.org/tablesa/argint73.html",
+        "https://www.rsssf.org/tablesa/argint74.html"
+      ],
+      "notes": "Colours red and white; ground Carlos Augusto Mercado Luna."
+    },
+    {
+      "unresolvedId": "el-ciclon-carmen-de-patagones-ar-unresolved",
+      "uses": 10,
+      "seasons": [
+        1974,
+        1976
+      ],
+      "resolution": "new club",
+      "clubId": "el-ciclon-carmen-de-patagones",
+      "name": "El Ciclón (Carmen de Patagones)",
+      "town": "Carmen de Patagones",
+      "province": "Buenos Aires",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_74",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_75",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_76",
+        "https://www.rsssf.org/tablesa/argint74.html",
+        "https://www.rsssf.org/tablesa/argint76.html"
+      ],
+      "notes": "es Wikipedia Regional 1975/76 tables: 'Club El Ciclón, Carmen de Patagones, Buenos Aires', league printed Liga Rionegrina de Fútbol. The 1989 club 'Club Social y Deportivo Patagones' is a different (later) club. No article for El Ciclón found."
+    },
+    {
+      "unresolvedId": "rivadavia-necochea-ar-unresolved",
+      "uses": 8,
+      "seasons": [
+        1973
+      ],
+      "resolution": "new club",
+      "clubId": "rivadavia-necochea",
+      "name": "Rivadavia (Necochea)",
+      "town": "Necochea",
+      "province": "Buenos Aires",
+      "founded": 1913,
+      "foundedText": "1 Mar 1913",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Rivadavia",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_73",
+        "https://www.rsssf.org/tablesa/argint73.html"
+      ],
+      "notes": "Oldest club of Necochea, originally founded as Trincheri (article lead); blue and white; Liga Necochense."
+    },
+    {
+      "unresolvedId": "racing-gualeguaychu-ar-unresolved",
+      "uses": 8,
+      "seasons": [
+        1973,
+        1975,
+        1976
+      ],
+      "resolution": "new club",
+      "clubId": "racing-gualeguaychu",
+      "name": "Racing Club (Gualeguaychú)",
+      "town": "Gualeguaychú",
+      "province": "Entre Ríos",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_73",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_75",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_76",
+        "https://www.rsssf.org/tablesa/argint73.html",
+        "https://www.rsssf.org/tablesa/argint75.html",
+        "https://www.rsssf.org/tablesa/argint76.html"
+      ],
+      "notes": "es Wikipedia Regional 1973/75/76 tables: 'Racing Club, Gualeguaychú, Liga Departamental de Fútbol de Gualeguaychú'. No club article found."
+    },
+    {
+      "unresolvedId": "defensores-de-formosa-formosa-ar-unresolved",
+      "uses": 8,
+      "seasons": [
+        1973
+      ],
+      "resolution": "new club",
+      "clubId": "defensores-de-formosa",
+      "name": "Defensores de Formosa",
+      "town": "Formosa",
+      "province": "Formosa",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_73",
+        "https://www.rsssf.org/tablesa/argint73.html"
+      ],
+      "notes": "es Wikipedia Regional 1973 table: 'Defensores de Formosa, Formosa'. No club article found."
+    },
+    {
+      "unresolvedId": "huracan-goya-ar-unresolved",
+      "uses": 8,
+      "seasons": [
+        1973,
+        1974
+      ],
+      "resolution": "new club",
+      "clubId": "huracan-goya",
+      "name": "Huracán (Goya)",
+      "town": "Goya",
+      "province": "Corrientes",
+      "founded": 1923,
+      "foundedText": "1 Jun 1923",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Hurac%C3%A1n_Football_Club_(Goya)",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_73",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_74",
+        "https://www.rsssf.org/tablesa/argint73.html",
+        "https://www.rsssf.org/tablesa/argint74.html"
+      ],
+      "notes": "Celeste and white; Liga Goyana."
+    },
+    {
+      "unresolvedId": "ramon-santamarina-tandil-ar-unresolved",
+      "uses": 8,
+      "seasons": [
+        1974
+      ],
+      "resolution": "new club",
+      "clubId": "ramon-santamarina-tandil",
+      "name": "Ramón Santamarina",
+      "town": "Tandil",
+      "province": "Buenos Aires",
+      "founded": 1913,
+      "foundedText": "20 Dec 1913",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_y_Biblioteca_Ram%C3%B3n_Santamarina",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_74",
+        "https://www.rsssf.org/tablesa/argint74.html"
+      ],
+      "notes": "Founded as Club Atlético Independencia, renamed a month later (article lead); yellow and black."
+    },
+    {
+      "unresolvedId": "gimnasia-y-esgrima-concepcion-del-uruguay-ar-unresolved",
+      "uses": 8,
+      "seasons": [
+        1974
+      ],
+      "resolution": "new club",
+      "clubId": "gimnasia-y-esgrima-concepcion-del-uruguay",
+      "name": "Gimnasia y Esgrima (Concepción del Uruguay)",
+      "town": "Concepción del Uruguay",
+      "province": "Entre Ríos",
+      "founded": 1917,
+      "foundedText": "8 Feb 1917",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Gimnasia_y_Esgrima_(Concepci%C3%B3n_del_Uruguay)",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_74",
+        "https://www.rsssf.org/tablesa/argint74.html"
+      ],
+      "notes": "Celeste and white (article lead); ground Manuel y Ramón Núñez. Not the Gimnasia clubs of La Plata, Jujuy, Mendoza or Buenos Aires."
+    },
+    {
+      "unresolvedId": "san-martin-formosa-ar-unresolved",
+      "uses": 8,
+      "seasons": [
+        1974,
+        1975
+      ],
+      "resolution": "new club",
+      "clubId": "sportivo-general-san-martin-formosa",
+      "name": "San Martín (Formosa)",
+      "town": "Formosa",
+      "province": "Formosa",
+      "founded": 1941,
+      "foundedText": "8 Apr 1941",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Sportivo_General_San_Mart%C3%ADn",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_74",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_75",
+        "https://www.rsssf.org/tablesa/argint74.html",
+        "https://www.rsssf.org/tablesa/argint75.html"
+      ],
+      "notes": "es Wikipedia Regional 1974 table 'San Martín, Ciudad de Formosa', 1975 'General San Martín, Formosa, Liga Formoseña'. Different from `sportivo-patria-formosa`, `defensores-de-formosa` and `1-de-mayo-formosa`."
+    },
+    {
+      "unresolvedId": "sportivo-alvarez-rosario-ar-unresolved",
+      "uses": 8,
+      "seasons": [
+        1975,
+        1976
+      ],
+      "resolution": "new club",
+      "clubId": "sportivo-alvarez",
+      "name": "Sportivo Álvarez",
+      "town": "Álvarez",
+      "province": "Santa Fe",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_75",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_76",
+        "https://www.rsssf.org/tablesa/argint75.html",
+        "https://www.rsssf.org/tablesa/argint76.html"
+      ],
+      "notes": "RSSSF prints 'Sportivo Alvarez (Rosario)'; es Wikipedia Regional 1975/76 tables name the club 'Sportivo Fútbol Club', locality Álvarez, league Asociación Rosarina de Fútbol. Álvarez is a comuna of Departamento Rosario, Santa Fe (es Wikipedia 'Álvarez (Santa Fe)'). No club article found."
+    },
+    {
+      "unresolvedId": "atletico-argentino-mendoza-ar-unresolved",
+      "uses": 8,
+      "seasons": [
+        1976
+      ],
+      "resolution": "new club",
+      "clubId": "atletico-argentino-mendoza",
+      "name": "Atlético Argentino (Mendoza)",
+      "town": "San José (Guaymallén)",
+      "province": "Mendoza",
+      "founded": 1924,
+      "foundedText": "10 Jan 1924",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Argentino_(Mendoza)",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_76",
+        "https://www.rsssf.org/tablesa/argint76.html"
+      ],
+      "notes": "Celeste and white; ground Mauricio Serra; Liga Mendocina. Printed 'Atletico Argentino (Mendoza)'; the locality is San José, Guaymallén."
+    },
+    {
+      "unresolvedId": "estudiantes-olavarria-ar-unresolved",
+      "uses": 6,
+      "seasons": [
+        1973
+      ],
+      "resolution": "new club",
+      "clubId": "estudiantes-olavarria",
+      "name": "Estudiantes (Olavarría)",
+      "town": "Olavarría",
+      "province": "Buenos Aires",
+      "founded": 1912,
+      "foundedText": "12 Apr 1912",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Estudiantes_(Olavarr%C3%ADa)",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_73",
+        "https://www.rsssf.org/tablesa/argint73.html"
+      ],
+      "notes": "Black and white."
+    },
+    {
+      "unresolvedId": "comunicaciones-concordia-ar-unresolved",
+      "uses": 6,
+      "seasons": [
+        1973
+      ],
+      "resolution": "new club",
+      "clubId": "comunicaciones-concordia",
+      "name": "Comunicaciones (Concordia)",
+      "town": "Concordia",
+      "province": "Entre Ríos",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_73",
+        "https://www.rsssf.org/tablesa/argint73.html"
+      ],
+      "notes": "es Wikipedia Regional 1973 table: 'Comunicaciones, Concordia'. Not Comunicaciones of Paso de los Libres (staged `comunicaciones-paso-de-los-libres`). No club article found."
+    },
+    {
+      "unresolvedId": "andrade-rivadavia-ar-unresolved",
+      "uses": 6,
+      "seasons": [
+        1973
+      ],
+      "resolution": "new club",
+      "clubId": "deportivo-andrade-rivadavia",
+      "name": "Deportivo Andrade",
+      "town": "Rivadavia",
+      "province": "Mendoza",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_73",
+        "https://www.rsssf.org/tablesa/argint73.html"
+      ],
+      "notes": "RSSSF prints 'Andrade (Rivadavia)'; es Wikipedia Regional 1973 table: 'Deportivo Andrade, Rivadavia, Mendoza' (group Centro). No club article found."
+    },
+    {
+      "unresolvedId": "agua-y-energia-santiago-del-estero-ar-unresolved",
+      "uses": 6,
+      "seasons": [
+        1973
+      ],
+      "resolution": "new club",
+      "clubId": "agua-y-energia-la-banda",
+      "name": "Agua y Energía (La Banda)",
+      "town": "La Banda",
+      "province": "Santiago del Estero",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_73",
+        "https://www.rsssf.org/tablesa/argint73.html"
+      ],
+      "notes": "RSSSF prints 'Agua y Energia (Santiago del Estero)/(SdE)'; es Wikipedia Regional 1973 table gives the town as La Banda (province Santiago del Estero), so the id differs from the RB3-ARG73R slug. No club article found."
+    },
+    {
+      "unresolvedId": "atletico-palermo-necochea-ar-unresolved",
+      "uses": 6,
+      "seasons": [
+        1974
+      ],
+      "resolution": "new club",
+      "clubId": "atletico-palermo-necochea",
+      "name": "Atlético Palermo (Necochea)",
+      "town": "Necochea",
+      "province": "Buenos Aires",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_74",
+        "https://www.rsssf.org/tablesa/argint74.html"
+      ],
+      "notes": "es Wikipedia Regional 1974 table prints just 'Palermo, Necochea'; RSSSF prints 'Atletico Palermo (Necochea)'. No club article found."
+    },
+    {
+      "unresolvedId": "huracan-trelew-ar-unresolved",
+      "uses": 6,
+      "seasons": [
+        1974,
+        1976
+      ],
+      "resolution": "new club",
+      "clubId": "huracan-trelew",
+      "name": "Huracán (Trelew)",
+      "town": "Trelew",
+      "province": "Chubut",
+      "founded": 1945,
+      "foundedText": "12 Oct 1945",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Hurac%C3%A1n_(Trelew)",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_74",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_76",
+        "https://www.rsssf.org/tablesa/argint74.html",
+        "https://www.rsssf.org/tablesa/argint76.html"
+      ],
+      "notes": "Red and white; Liga de Fútbol Valle del Chubut (1976 table)."
+    },
+    {
+      "unresolvedId": "pringles-villa-mercedes-ar-unresolved",
+      "uses": 6,
+      "seasons": [
+        1974
+      ],
+      "resolution": "new club",
+      "clubId": "pringles-villa-mercedes",
+      "name": "Pringles (Villa Mercedes)",
+      "town": "Villa Mercedes",
+      "province": "San Luis",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_74",
+        "https://www.rsssf.org/tablesa/argint74.html"
+      ],
+      "notes": "es Wikipedia Regional 1974 table: 'Pringles, Villa Mercedes, San Luis'. No club article found."
+    },
+    {
+      "unresolvedId": "pacifico-general-alvear-ar-unresolved",
+      "uses": 6,
+      "seasons": [
+        1975,
+        1976
+      ],
+      "resolution": "new club",
+      "clubId": "pacifico-general-alvear",
+      "name": "Pacífico (General Alvear)",
+      "town": "General Alvear",
+      "province": "Mendoza",
+      "founded": 1922,
+      "foundedText": "22 Sep 1922",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sport_Club_Pac%C3%ADfico",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_75",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_76",
+        "https://www.rsssf.org/tablesa/argint75.html",
+        "https://www.rsssf.org/tablesa/argint76.html"
+      ],
+      "notes": "Infobox gives 22 Sep 1922, the article lead 24 Sep 1922 (day conflict, year agrees). Liga Alvearense. Not `pacifico-neuquen`."
+    },
+    {
+      "unresolvedId": "sarmiento-resistencia-ar-unresolved",
+      "uses": 6,
+      "seasons": [
+        1975,
+        1976
+      ],
+      "resolution": "new club",
+      "clubId": "sarmiento-resistencia",
+      "name": "Sarmiento (Resistencia)",
+      "town": "Resistencia",
+      "province": "Chaco",
+      "founded": 1910,
+      "foundedText": "24 Sep 1910",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Sarmiento_(Resistencia)",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_75",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_76",
+        "https://www.rsssf.org/tablesa/argint75.html",
+        "https://www.rsssf.org/tablesa/argint76.html"
+      ],
+      "notes": "Liga Chaqueña de Fútbol. Not Sarmiento of Catamarca (staged `sarmiento-catamarca`) or Junín."
+    },
+    {
+      "unresolvedId": "sportivo-pedal-san-rafael-ar-unresolved",
+      "uses": 6,
+      "seasons": [
+        1975
+      ],
+      "resolution": "new club",
+      "clubId": "sportivo-pedal-san-rafael",
+      "name": "Sportivo Pedal",
+      "town": "San Rafael",
+      "province": "Mendoza",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_75",
+        "https://www.rsssf.org/tablesa/argint75.html"
+      ],
+      "notes": "es Wikipedia Regional 1975 table: 'Sportivo Pedal, San Rafael, Liga Sanrafaelina de Fútbol'. No club article found."
+    },
+    {
+      "unresolvedId": "excursionistas-tandil-ar-unresolved",
+      "uses": 6,
+      "seasons": [
+        1976
+      ],
+      "resolution": "new club",
+      "clubId": "excursionistas-tandil",
+      "name": "Excursionistas (Tandil)",
+      "town": "Tandil",
+      "province": "Buenos Aires",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_76",
+        "https://www.rsssf.org/tablesa/argint76.html"
+      ],
+      "notes": "es Wikipedia Regional 1976 table: 'Club Social y Deportivo Excursionistas, Tandil, Liga Tandilense de fútbol'. The article 'Club Atlético Excursionistas' is the Buenos Aires club (staged `excursionistas-buenos-aires`), not this one."
+    },
+    {
+      "unresolvedId": "atletico-pergamino-ar-unresolved",
+      "uses": 4,
+      "seasons": [
+        1973
+      ],
+      "resolution": "new club",
+      "clubId": "atletico-pergamino",
+      "name": "Atlético Pergamino",
+      "town": "Pergamino",
+      "province": "Buenos Aires",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_73",
+        "https://www.rsssf.org/tablesa/argint73.html"
+      ],
+      "notes": "es Wikipedia Regional 1973 table: 'Atlético Pergamino, Pergamino'. No club article found (search points to Juventud and Douglas Haig)."
+    },
+    {
+      "unresolvedId": "germinal-rawson-ar-unresolved",
+      "uses": 4,
+      "seasons": [
+        1973
+      ],
+      "resolution": "new club",
+      "clubId": "germinal-rawson",
+      "name": "Germinal (Rawson)",
+      "town": "Rawson",
+      "province": "Chubut",
+      "founded": 1922,
+      "foundedText": "3 Sep 1922",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Germinal",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_73",
+        "https://www.rsssf.org/tablesa/argint73.html"
+      ],
+      "notes": "Ground El Fortín."
+    },
+    {
+      "unresolvedId": "jorge-newbery-comodoro-rivadavia-ar-unresolved",
+      "uses": 4,
+      "seasons": [
+        1973
+      ],
+      "resolution": "new club",
+      "clubId": "jorge-newbery-comodoro-rivadavia",
+      "name": "Jorge Newbery (Comodoro Rivadavia)",
+      "town": "Comodoro Rivadavia",
+      "province": "Chubut",
+      "founded": 1924,
+      "foundedText": "19 Apr 1924",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Jorge_Newbery_(Comodoro_Rivadavia)",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_73",
+        "https://www.rsssf.org/tablesa/argint73.html"
+      ],
+      "notes": "Ground La Madriguera. Distinct from `huracan-comodoro-rivadavia` and `talleres-juniors-comodoro-rivadavia`."
+    },
+    {
+      "unresolvedId": "defensores-de-las-paredes-san-rafael-ar-unresolved",
+      "uses": 4,
+      "seasons": [
+        1973
+      ],
+      "resolution": "new club",
+      "clubId": "defensores-de-las-paredes",
+      "name": "Defensores de Las Paredes",
+      "town": "Las Paredes (San Rafael)",
+      "province": "Mendoza",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_73",
+        "https://www.rsssf.org/tablesa/argint73.html"
+      ],
+      "notes": "RSSSF prints 'Defensores de Las Paredes (San Rafael)'; es Wikipedia Regional 1973 table 'Defensores Las Paredes, Las Paredes, Mendoza'; Las Paredes is a district of Departamento San Rafael (es Wikipedia 'Las Paredes (Mendoza)'). No club article found."
+    },
+    {
+      "unresolvedId": "atenas-rio-iv-ar-unresolved",
+      "uses": 4,
+      "seasons": [
+        1973
+      ],
+      "resolution": "new club",
+      "clubId": "atenas-rio-cuarto",
+      "name": "Atenas (Río Cuarto)",
+      "town": "Río Cuarto",
+      "province": "Córdoba",
+      "founded": 1916,
+      "foundedText": "9 Jul 1916",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Sportivo_y_Biblioteca_Atenas",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_73",
+        "https://www.rsssf.org/tablesa/argint73.html"
+      ],
+      "notes": "RSSSF prints 'Atenas (Rio IV)', i.e. Río Cuarto; nickname Los Albos del Imperio; ground 9 de Julio."
+    },
+    {
+      "unresolvedId": "racing-olavarria-ar-unresolved",
+      "uses": 4,
+      "seasons": [
+        1974
+      ],
+      "resolution": "new club",
+      "clubId": "racing-olavarria",
+      "name": "Racing (Olavarría)",
+      "town": "Olavarría",
+      "province": "Buenos Aires",
+      "founded": 1916,
+      "foundedText": "16 Apr 1916",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Racing_Athletic_Club",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_74",
+        "https://www.rsssf.org/tablesa/argint74.html"
+      ],
+      "notes": "Official name spelt without the H (article lead); es Wikipedia Regional 1974 table 'Racing, Olavarría'."
+    },
+    {
+      "unresolvedId": "sportivo-black-river-gualeguaychu-ar-unresolved",
+      "uses": 4,
+      "seasons": [
+        1974
+      ],
+      "resolution": "new club",
+      "clubId": "black-river-gualeguaychu",
+      "name": "Sportivo Black River",
+      "town": "Gualeguaychú",
+      "province": "Entre Ríos",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_74",
+        "https://www.rsssf.org/tablesa/argint74.html"
+      ],
+      "notes": "RSSSF prints 'Sportivo Black River (Gualeguaychu)'/'Sp.Black River (G)'; es Wikipedia Regional 1974 table prints 'Black River, Gualeguaychú, Entre Ríos'. No club article found."
+    },
+    {
+      "unresolvedId": "atletico-junin-mendoza-ar-unresolved",
+      "uses": 4,
+      "seasons": [
+        1974
+      ],
+      "resolution": "new club",
+      "clubId": "atletico-junin-mendoza",
+      "name": "Atlético Junín (Mendoza)",
+      "town": "Junín",
+      "province": "Mendoza",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_74",
+        "https://www.rsssf.org/tablesa/argint74.html"
+      ],
+      "notes": "es Wikipedia Regional 1974 table prints 'Junín, Junín' in group Centro (province column Mendoza by row grouping, with Huracán San Rafael); RSSSF 1974 prints both 'Junin (Mendoza)' and 'Atletico Junin (Mendoza)/(Mza)', which supports the RB3-ARG73R assumption that they are one club (the page itself uses both forms). No club article found."
+    },
+    {
+      "unresolvedId": "estudiantes-santiago-del-estero-ar-unresolved",
+      "uses": 4,
+      "seasons": [
+        1974
+      ],
+      "resolution": "new club",
+      "clubId": "estudiantes-santiago-del-estero",
+      "name": "Estudiantes (Santiago del Estero)",
+      "town": "Santiago del Estero",
+      "province": "Santiago del Estero",
+      "founded": 1913,
+      "foundedText": "1 Apr 1913",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Estudiantes_(Santiago_del_Estero)",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_74",
+        "https://www.rsssf.org/tablesa/argint74.html"
+      ],
+      "notes": "Nickname Estuky; ground Dr Andrés Vergottini."
+    },
+    {
+      "unresolvedId": "rivadavia-villa-maria-ar-unresolved",
+      "uses": 4,
+      "seasons": [
+        1975
+      ],
+      "resolution": "new club",
+      "clubId": "rivadavia-arroyo-cabral",
+      "name": "Rivadavia (Arroyo Cabral)",
+      "town": "Arroyo Cabral",
+      "province": "Córdoba",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_75",
+        "https://www.rsssf.org/tablesa/argint75.html"
+      ],
+      "notes": "RSSSF prints 'Rivadavia (Villa Maria)'; es Wikipedia Regional 1975 table: 'Club Atlético y Biblioteca Rivadavia, Arroyo Cabral, Córdoba, Liga Villamariense de Fútbol' and first-stage 'C.A.y B. Rivadavia (Arroyo Cabral)'. Villa María is the league town, so the id differs from the RB3-ARG73R slug. No club article found."
+    },
+    {
+      "unresolvedId": "colegiales-villa-mercedes-ar-unresolved",
+      "uses": 4,
+      "seasons": [
+        1975,
+        1976
+      ],
+      "resolution": "new club",
+      "clubId": "colegiales-villa-mercedes",
+      "name": "Colegiales (Villa Mercedes)",
+      "town": "Villa Mercedes",
+      "province": "San Luis",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_75",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_76",
+        "https://www.rsssf.org/tablesa/argint75.html",
+        "https://www.rsssf.org/tablesa/argint76.html"
+      ],
+      "notes": "es Wikipedia Regional 1975/76 tables: 'Club Atlético Colegiales, Villa Mercedes, San Luis, Liga de Fútbol de Villa Mercedes (S.L.)'. The es Wikipedia page 'Club Atlético Colegiales (Argentina)' is a disambiguation page; no per-club article read. Not the Buenos Aires `club-atletico-colegiales-argentina`."
+    },
+    {
+      "unresolvedId": "paso-de-los-andes-rivadavia-ar-unresolved",
+      "uses": 4,
+      "seasons": [
+        1975
+      ],
+      "resolution": "new club",
+      "clubId": "paso-de-los-andes-rivadavia",
+      "name": "Paso de los Andes (Rivadavia)",
+      "town": "Rivadavia",
+      "province": "Mendoza",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_75",
+        "https://www.rsssf.org/tablesa/argint75.html"
+      ],
+      "notes": "es Wikipedia Regional 1975 table: 'Paso de los Andes, Rivadavia, Liga Rivadaviense de Fútbol'. The es Wikipedia article 'Paso de los Andes' is the 1819 Colombian military campaign (not this club). No club article found."
+    },
+    {
+      "unresolvedId": "famailla-tucuman-ar-unresolved",
+      "uses": 4,
+      "seasons": [
+        1975
+      ],
+      "resolution": "new club",
+      "clubId": "famailla-tucuman",
+      "name": "Atlético Famaillá",
+      "town": "Famaillá",
+      "province": "Tucumán",
+      "founded": 1908,
+      "foundedText": "8 Jun 1908",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Famaill%C3%A1",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_75",
+        "https://www.rsssf.org/tablesa/argint75.html"
+      ],
+      "notes": "Infobox name 'Club Social y Deportivo Atlético Famaillá', article title 'Club Atlético Famaillá'; ground Ricardo Bochini; Liga Tucumana."
+    },
+    {
+      "unresolvedId": "talleres-caleta-olivia-ar-unresolved",
+      "uses": 4,
+      "seasons": [
+        1975
+      ],
+      "resolution": "new club",
+      "clubId": "talleres-caleta-olivia",
+      "name": "Talleres (Caleta Olivia)",
+      "town": "Caleta Olivia",
+      "province": "Santa Cruz",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_75",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_76",
+        "https://www.rsssf.org/tablesa/argint75.html"
+      ],
+      "notes": "es Wikipedia Regional 1975/76 tables: Liga de Fútbol Norte de Santa Cruz. No club article found. Distinct from `talleres-canadon-seco-santa-cruz`."
+    },
+    {
+      "unresolvedId": "juventud-unida-plaza-huincul-ar-unresolved",
+      "uses": 4,
+      "seasons": [
+        1975,
+        1976
+      ],
+      "resolution": "new club",
+      "clubId": "juventud-unida-plaza-huincul",
+      "name": "Juventud Unida (Plaza Huincul)",
+      "town": "Plaza Huincul",
+      "province": "Neuquén",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_75",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_76",
+        "https://www.rsssf.org/tablesa/argint75.html",
+        "https://www.rsssf.org/tablesa/argint76.html"
+      ],
+      "notes": "es Wikipedia Regional 1975 table 'Juventud Unida, Plaza Huincul'; the 1976 table names 'Club Social y Deportivo Juventud Unida' and prints the tie as 'Juventud Unida (Centenario) v Centenario'. No club article found."
+    },
+    {
+      "unresolvedId": "deportivo-union-catamarca-ar-unresolved",
+      "uses": 4,
+      "seasons": [
+        1975
+      ],
+      "resolution": "new club",
+      "clubId": "deportivo-union-catamarca",
+      "name": "Deportivo Unión (Catamarca)",
+      "town": "San Fernando del Valle de Catamarca",
+      "province": "Catamarca",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_75",
+        "https://www.rsssf.org/tablesa/argint75.html"
+      ],
+      "notes": "es Wikipedia Regional 1975 table: 'Deportivo Unión, Catamarca, Liga Catamarqueña de Fútbol'. No club article found (search finds only 'Club Unión Aconquija', another club)."
+    },
+    {
+      "unresolvedId": "estacion-quequen-necochea-ar-unresolved",
+      "uses": 4,
+      "seasons": [
+        1975,
+        1976
+      ],
+      "resolution": "new club",
+      "clubId": "estacion-quequen",
+      "name": "Estación Quequén",
+      "town": "Quequén (Necochea)",
+      "province": "Buenos Aires",
+      "founded": 1969,
+      "foundedText": "18 Oct 1969",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Estaci%C3%B3n_Quequ%C3%A9n",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_75",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_76",
+        "https://www.rsssf.org/tablesa/argint75.html",
+        "https://www.rsssf.org/tablesa/argint76.html"
+      ],
+      "notes": "Founded in the merger of Juventud Unida and Progresista (article lead). es Wikipedia Regional 1975 group D lists it as Quequén, Liga Necochense: this settles the RB3-ARG73R assumption that RSSSF's 1975 'Estacion Quequen (Neuquen)' is the Necochea club (RSSSF's own 1976 page prints '(Necochea)')."
+    },
+    {
+      "unresolvedId": "racing-tandil-ar-unresolved",
+      "uses": 4,
+      "seasons": [
+        1975
+      ],
+      "resolution": "new club",
+      "clubId": "racing-gardey",
+      "name": "Racing Club (Gardey)",
+      "town": "Gardey",
+      "province": "Buenos Aires",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_75",
+        "https://www.rsssf.org/tablesa/argint75.html"
+      ],
+      "notes": "RSSSF prints 'Racing (Tandil)'; es Wikipedia Regional 1975 group D: 'Racing Club, Gardey' (league printed 'Liga de Fútbol'). Gardey is a locality of the partido of Tandil (es Wikipedia 'Gardey'). No club article found."
+    },
+    {
+      "unresolvedId": "boca-juniors-tres-arroyos-ar-unresolved",
+      "uses": 4,
+      "seasons": [
+        1976
+      ],
+      "resolution": "new club",
+      "clubId": "boca-juniors-tres-arroyos",
+      "name": "Boca Juniors (Tres Arroyos)",
+      "town": "Tres Arroyos",
+      "province": "Buenos Aires",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_76",
+        "https://www.rsssf.org/tablesa/argint76.html"
+      ],
+      "notes": "es Wikipedia Regional 1976 group A: 'Club Atlético Boca Juniors, Tres Arroyos, Liga Regional Tresarroyense de fútbol'. No club article found."
+    },
+    {
+      "unresolvedId": "alumni-villa-maria-ar-unresolved",
+      "uses": 4,
+      "seasons": [
+        1976
+      ],
+      "resolution": "new club",
+      "clubId": "alumni-villa-maria",
+      "name": "Alumni (Villa María)",
+      "town": "Villa María",
+      "province": "Córdoba",
+      "founded": 1934,
+      "foundedText": "4 Apr 1934",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Alumni_(Villa_Mar%C3%ADa)",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_76",
+        "https://www.rsssf.org/tablesa/argint76.html"
+      ],
+      "notes": "Nickname El Fortinero; Liga Villamariense."
+    },
+    {
+      "unresolvedId": "santa-rosa-concepcion-ar-unresolved",
+      "uses": 4,
+      "seasons": [
+        1976
+      ],
+      "resolution": "new club",
+      "clubId": "santa-rosa-santa-rosa-y-los-rojo",
+      "name": "Santa Rosa (Tucumán)",
+      "town": "Santa Rosa y Los Rojo",
+      "province": "Tucumán",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_76",
+        "https://www.rsssf.org/tablesa/argint76.html"
+      ],
+      "notes": "RSSSF prints 'Santa Rosa (Concepcion)'; es Wikipedia Regional 1976 lists 'Club Atlético Santa Rosa, Santa Rosa y Los Rojo' in group H with the Tucumán club Concepción F.C. and the 1976 first-stage tie reads 'Concepción F.C. v Santa Rosa (Tucumán)'. The es Wikipedia article 'Club Atlético Santa Rosa' is the La Pampa club (founded 1923) and is NOT this club. Town and province come from that table only. Not `concepcion-tucuman`."
+    },
+    {
+      "unresolvedId": "alumni-azul-ar-unresolved",
+      "uses": 4,
+      "seasons": [
+        1976
+      ],
+      "resolution": "new club",
+      "clubId": "alumni-azuleno-azul",
+      "name": "Alumni Azuleño",
+      "town": "Azul",
+      "province": "Buenos Aires",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_76",
+        "https://www.rsssf.org/tablesa/argint76.html"
+      ],
+      "notes": "RSSSF prints 'Alumni (Azul)'; es Wikipedia Regional 1976 group A: 'Club Alumni Azuleño, Azul, Liga de Fútbol de Azul'. The article 'Alumni Athletic Club' is the Buenos Aires club, not this one. No club article found."
+    },
+    {
+      "unresolvedId": "defensores-unidos-de-pampa-alegria-roque-saenz-pena-ar-unresolved",
+      "uses": 4,
+      "seasons": [
+        1976
+      ],
+      "resolution": "new club",
+      "clubId": "defensores-unidos-pampa-alegria",
+      "name": "Defensores Unidos de Pampa Alegría",
+      "town": "Pampa Alegría (Presidencia Roque Sáenz Peña)",
+      "province": "Chaco",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_76",
+        "https://www.rsssf.org/tablesa/argint76.html"
+      ],
+      "notes": "RSSSF 1976 prints 'Defensores Unidos de Pampa Alegria (Roque Saenz Peña)'; es Wikipedia Regional 1976 group D prints 'Club Deportivo Unión, Pampa Alegría, Liga Saenzpeñense de Fútbol' in the same slot, and the 1975 table has 'Unión, Sáenz Peña' of the same league: possibly one club (see unsure pair with `union-roque-saenz-pena`). Kept as RSSSF prints it. Not the staged `club-atletico-defensores-unidos`."
+    },
+    {
+      "unresolvedId": "banda-norte-rio-cuarto-ar-unresolved",
+      "uses": 4,
+      "seasons": [
+        1976
+      ],
+      "resolution": "new club",
+      "clubId": "banda-norte-rio-cuarto",
+      "name": "Banda Norte",
+      "town": "Río Cuarto",
+      "province": "Córdoba",
+      "founded": 1952,
+      "foundedText": "1 Jun 1952",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_Atl%C3%A9tica_Banda_Norte",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_76",
+        "https://www.rsssf.org/tablesa/argint76.html"
+      ],
+      "notes": "Polysport association (article lead); Liga Regional de Fútbol de Río Cuarto."
+    },
+    {
+      "unresolvedId": "independiente-cruz-del-eje-ar-unresolved",
+      "uses": 2,
+      "seasons": [
+        1975
+      ],
+      "resolution": "new club",
+      "clubId": "independiente-cruz-del-eje",
+      "name": "Independiente (Cruz del Eje)",
+      "town": "Cruz del Eje",
+      "province": "Córdoba",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_75",
+        "https://www.rsssf.org/tablesa/argint75.html"
+      ],
+      "notes": "es Wikipedia Regional 1975 group A: 'Club Atlético Independiente, Cruz del Eje, Liga Cruzdelejeña de Fútbol'. No club article found."
+    },
+    {
+      "unresolvedId": "deportivo-huracan-rio-tercero-ar-unresolved",
+      "uses": 2,
+      "seasons": [
+        1975
+      ],
+      "resolution": "new club",
+      "clubId": "deportivo-huracan-tancacha",
+      "name": "Deportivo Huracán (Tancacha)",
+      "town": "Tancacha",
+      "province": "Córdoba",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_75",
+        "https://www.rsssf.org/tablesa/argint75.html"
+      ],
+      "notes": "RSSSF prints 'Deportivo Huracan (Rio Tercero)/(RIII)'; es Wikipedia Regional 1975 group A: 'Club Deportivo Huracán, Tancacha, Liga Regional Riotercerense de Fútbol' (first stage 'Deportivo Huracán (Tancacha)'): Río Tercero is the league, the town is Tancacha (Córdoba, Departamento Tercero Arriba per es Wikipedia 'Tancacha'). No club article found."
+    },
+    {
+      "unresolvedId": "juan-manuel-teran-aguilares-ar-unresolved",
+      "uses": 2,
+      "seasons": [
+        1975
+      ],
+      "resolution": "new club",
+      "clubId": "juan-manuel-teran-aguilares",
+      "name": "Juan Manuel Terán",
+      "town": "Aguilares",
+      "province": "Tucumán",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_75",
+        "https://www.rsssf.org/tablesa/argint75.html"
+      ],
+      "notes": "es Wikipedia Regional 1975 group C: 'Juan Manuel Terán, Aguilares'; province from the group (Tucumán clubs). No club article found."
+    },
+    {
+      "unresolvedId": "teatro-municipal-san-nicolas-ar-unresolved",
+      "uses": 2,
+      "seasons": [
+        1975
+      ],
+      "resolution": "new club",
+      "clubId": "teatro-municipal-san-nicolas",
+      "name": "Teatro Municipal (San Nicolás)",
+      "town": "San Nicolás de los Arroyos",
+      "province": "Buenos Aires",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_75",
+        "https://www.rsssf.org/tablesa/argint75.html"
+      ],
+      "notes": "es Wikipedia Regional 1975 group D: 'Teatro Municipal, San Nicolás, Liga Nicoleña de Fútbol'. The es Wikipedia article 'Teatro Municipal de San Nicolás' is the 1908 theatre building, not the football club. No club article found."
+    },
+    {
+      "unresolvedId": "cemento-san-martin-olavarria-ar-unresolved",
+      "uses": 2,
+      "seasons": [
+        1975
+      ],
+      "resolution": "new club",
+      "clubId": "cemento-san-martin-sierras-bayas",
+      "name": "Cemento San Martín",
+      "town": "Sierras Bayas (Olavarría)",
+      "province": "Buenos Aires",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_75",
+        "https://www.rsssf.org/tablesa/argint75.html"
+      ],
+      "notes": "RSSSF prints 'Cemento San Martin (Olavarria)'; es Wikipedia Regional 1975 group D: 'Cemento San Martín, Sierras Bayas, Liga de Fútbol de Olavarría'. No club article found."
+    },
+    {
+      "unresolvedId": "union-roque-saenz-pena-ar-unresolved",
+      "uses": 2,
+      "seasons": [
+        1975
+      ],
+      "resolution": "new club",
+      "clubId": "union-roque-saenz-pena",
+      "name": "Unión (Roque Sáenz Peña)",
+      "town": "Presidencia Roque Sáenz Peña",
+      "province": "Chaco",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_75",
+        "https://www.rsssf.org/tablesa/argint75.html"
+      ],
+      "notes": "es Wikipedia Regional 1975 group E: 'Unión, Sáenz Peña, Liga Saenzpeñense de Fútbol'. See the unsure pair with `defensores-unidos-pampa-alegria`. No club article found."
+    },
+    {
+      "unresolvedId": "sauce-colon-ar-unresolved",
+      "uses": 2,
+      "seasons": [
+        1975
+      ],
+      "resolution": "new club",
+      "clubId": "sauce-colon",
+      "name": "Sauce (Colón)",
+      "town": "Colón",
+      "province": "Entre Ríos",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_75",
+        "https://www.rsssf.org/tablesa/argint75.html"
+      ],
+      "notes": "es Wikipedia Regional 1975 group E: 'Sauce, Colón, Liga Departamental de Fútbol de Colón' (Colón, Entre Ríos). No club article found."
+    },
+    {
+      "unresolvedId": "deportivo-roca-rio-negro-ar-unresolved",
+      "uses": 2,
+      "seasons": [
+        1975
+      ],
+      "resolution": "new club",
+      "clubId": "deportivo-roca-general-roca",
+      "name": "Deportivo Roca",
+      "town": "General Roca",
+      "province": "Río Negro",
+      "founded": 1974,
+      "foundedText": "1 Sep 1974",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_General_Roca",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_75",
+        "https://www.rsssf.org/tablesa/argint75.html"
+      ],
+      "notes": "Founded 1 Sep 1974 by a merger (article lead), so the 1975 Regional was among its first national entries."
+    },
+    {
+      "unresolvedId": "gaiman-f-c-trelew-ar-unresolved",
+      "uses": 2,
+      "seasons": [
+        1975
+      ],
+      "resolution": "new club",
+      "clubId": "gaiman-futbol-club",
+      "name": "Gaiman Fútbol Club",
+      "town": "Gaiman",
+      "province": "Chubut",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_75",
+        "https://www.rsssf.org/tablesa/argint75.html"
+      ],
+      "notes": "RSSSF prints 'Gaiman F.C.(Trelew)'; es Wikipedia Regional 1975 group F: 'Gaiman Fútbol Club, Gaiman, Liga de Fútbol Valle del Chubut'. No club article found."
+    },
+    {
+      "unresolvedId": "hispano-americano-rio-gallegos-ar-unresolved",
+      "uses": 2,
+      "seasons": [
+        1975
+      ],
+      "resolution": "new club",
+      "clubId": "hispano-americano-rio-gallegos",
+      "name": "Hispano Americano (Río Gallegos)",
+      "town": "Río Gallegos",
+      "province": "Santa Cruz",
+      "founded": 1925,
+      "foundedText": "17 Dec 1925",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Deportivo_Hispano_Americano",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_75",
+        "https://www.rsssf.org/tablesa/argint75.html"
+      ],
+      "notes": "Colours sky blue, white and gold; best known nationally for basketball (article lead)."
+    },
+    {
+      "unresolvedId": "sporting-punta-alta-ar-unresolved",
+      "uses": 2,
+      "seasons": [
+        1975
+      ],
+      "resolution": "new club",
+      "clubId": "sporting-punta-alta",
+      "name": "Sporting (Punta Alta)",
+      "town": "Punta Alta (Coronel Rosales)",
+      "province": "Buenos Aires",
+      "founded": 1925,
+      "foundedText": "25 Feb 1925",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Sporting",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_75",
+        "https://www.rsssf.org/tablesa/argint75.html"
+      ],
+      "notes": "Red and black; ground Enrique Mendizabal; Liga del Sur. Distinct from the staged `rosario-puerto-belgrano-punta-alta`."
+    },
+    {
+      "unresolvedId": "penarol-parana-ar-unresolved",
+      "uses": 2,
+      "seasons": [
+        1975
+      ],
+      "resolution": "new club",
+      "clubId": "penarol-parana",
+      "name": "Peñarol (Paraná)",
+      "town": "Paraná",
+      "province": "Entre Ríos",
+      "founded": 1926,
+      "foundedText": "18 Nov 1926",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Pe%C3%B1arol_(Paran%C3%A1)",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_75",
+        "https://www.rsssf.org/tablesa/argint75.html"
+      ],
+      "notes": "Liga Paranaense de Fútbol."
+    },
+    {
+      "unresolvedId": "el-ciclon-viedma-ar-unresolved",
+      "uses": 2,
+      "seasons": [
+        1975
+      ],
+      "resolution": "same club as another unresolved id",
+      "clubId": "el-ciclon-carmen-de-patagones",
+      "confidence": "probable",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1975",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1975",
+        "https://www.rsssf.org/tablesa/argint75.html"
+      ],
+      "notes": "RSSSF 1975 prints 'El Ciclon (Viedma)'; es Wikipedia Regional 1975 group F (Liga Rionegrina de Fútbol) prints 'Club El Ciclón, Carmen de Patagones, Buenos Aires'. Viedma and Carmen de Patagones face each other across the Río Negro; same league slot, same name, so folded into `el-ciclon-carmen-de-patagones` (probable, no club article read)."
+    },
+    {
+      "unresolvedId": "protto-hermanos-san-nicolas-ar-unresolved",
+      "uses": 2,
+      "seasons": [
+        1976
+      ],
+      "resolution": "new club",
+      "clubId": "protto-hermanos-san-nicolas",
+      "name": "Protto Hermanos",
+      "town": "San Nicolás de los Arroyos",
+      "province": "Buenos Aires",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_76",
+        "https://www.rsssf.org/tablesa/argint76.html"
+      ],
+      "notes": "es Wikipedia Regional 1976 group A: 'Club Protto Hermanos, San Nicolás, Liga Nicoleña de Fútbol'. No club article found."
+    },
+    {
+      "unresolvedId": "el-nacional-santa-fe-ar-unresolved",
+      "uses": 2,
+      "seasons": [
+        1976
+      ],
+      "resolution": "new club",
+      "clubId": "nacional-santa-fe",
+      "name": "Nacional (Santa Fe)",
+      "town": "Santa Fe",
+      "province": "Santa Fe",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_76",
+        "https://www.rsssf.org/tablesa/argint76.html"
+      ],
+      "notes": "RSSSF prints 'El Nacional (Santa Fe)'; es Wikipedia Regional 1976 group D: 'Club Nacional, Santa Fe, Liga Santafesina de Fútbol' (first-stage tie 'Nacional (Santa Fe)'). Not the Buenos Aires `nacional-buenos-aires`. No club article found."
+    },
+    {
+      "unresolvedId": "9-de-julio-rio-tercero-ar-unresolved",
+      "uses": 2,
+      "seasons": [
+        1976
+      ],
+      "resolution": "new club",
+      "clubId": "9-de-julio-rio-tercero",
+      "name": "9 de Julio (Río Tercero)",
+      "town": "Río Tercero",
+      "province": "Córdoba",
+      "founded": 1927,
+      "foundedText": "11 Aug 1927",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Sportivo_9_de_Julio",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_76",
+        "https://www.rsssf.org/tablesa/argint76.html"
+      ],
+      "notes": "Nicknamed Patriotas; Liga Regional Riotercerense."
+    },
+    {
+      "unresolvedId": "deportivo-la-central-rivadavia-ar-unresolved",
+      "uses": 2,
+      "seasons": [
+        1976
+      ],
+      "resolution": "new club",
+      "clubId": "deportivo-la-central-rivadavia",
+      "name": "Deportivo La Central (Rivadavia)",
+      "town": "La Central (Rivadavia)",
+      "province": "Mendoza",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_76",
+        "https://www.rsssf.org/tablesa/argint76.html"
+      ],
+      "notes": "es Wikipedia Regional 1976 group F: 'Club Deportivo La Central, La Central, Liga Rivadaviense de Fútbol'; first-stage tie 'Deportivo La Central (Mendoza)'. No club article found."
+    },
+    {
+      "unresolvedId": "concepcion-tucuman-ar-unresolved",
+      "uses": 2,
+      "seasons": [
+        1976
+      ],
+      "resolution": "new club",
+      "clubId": "concepcion-futbol-club-tucuman",
+      "name": "Concepción Fútbol Club",
+      "town": "Concepción",
+      "province": "Tucumán",
+      "founded": 1927,
+      "foundedText": "20 Jan 1927",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Concepci%C3%B3n_F%C3%BAtbol_Club",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_76",
+        "https://www.rsssf.org/tablesa/argint76.html"
+      ],
+      "notes": "Black and white; ground Antonio Guillén; Liga Tucumana. Not `santa-rosa-santa-rosa-y-los-rojo`."
+    },
+    {
+      "unresolvedId": "defensores-de-colon-entre-rios-ar-unresolved",
+      "uses": 2,
+      "seasons": [
+        1976
+      ],
+      "resolution": "new club",
+      "clubId": "defensores-de-colon-entre-rios",
+      "name": "Defensores de Colón",
+      "town": "Colón",
+      "province": "Entre Ríos",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_76",
+        "https://www.rsssf.org/tablesa/argint76.html"
+      ],
+      "notes": "es Wikipedia Regional 1976 group C: 'Club Defensores de Colón, Colón, Liga Departamental de Fútbol de Colón' (Colón, Entre Ríos). No club article found."
+    },
+    {
+      "unresolvedId": "talleres-cruz-del-eje-ar-unresolved",
+      "uses": 2,
+      "seasons": [
+        1976
+      ],
+      "resolution": "new club",
+      "clubId": "talleres-cruz-del-eje",
+      "name": "Talleres (Cruz del Eje)",
+      "town": "Cruz del Eje",
+      "province": "Córdoba",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_76",
+        "https://www.rsssf.org/tablesa/argint76.html"
+      ],
+      "notes": "es Wikipedia Regional 1976 group E: 'Club Atlético Talleres, Cruz del Eje, Liga Cruzdelejeña de Fútbol'. No club article found. Not Talleres of Córdoba."
+    },
+    {
+      "unresolvedId": "benjamin-matienzo-goya-ar-unresolved",
+      "uses": 2,
+      "seasons": [
+        1976
+      ],
+      "resolution": "new club",
+      "clubId": "benjamin-matienzo-goya",
+      "name": "Benjamín Matienzo (Goya)",
+      "town": "Goya",
+      "province": "Corrientes",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_76",
+        "https://www.rsssf.org/tablesa/argint76.html"
+      ],
+      "notes": "es Wikipedia Regional 1976 group C: 'Club Sportivo Benjamín Matienzo, Goya, Liga Goyana de Fútbol'. No club article found (the es page 'Benjamín Matienzo' is not the club)."
+    },
+    {
+      "unresolvedId": "atletico-posadas-misiones-ar-unresolved",
+      "uses": 2,
+      "seasons": [
+        1976
+      ],
+      "resolution": "new club",
+      "clubId": "atletico-posadas-misiones",
+      "name": "Atlético Posadas",
+      "town": "Posadas",
+      "province": "Misiones",
+      "founded": 1912,
+      "foundedText": "9 Sep 1912",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Posadas",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_76",
+        "https://www.rsssf.org/tablesa/argint76.html"
+      ],
+      "notes": "Oldest club of the Liga Posadeña (article lead); white and black."
+    },
+    {
+      "unresolvedId": "juventud-unida-goya-ar-unresolved",
+      "uses": 1,
+      "seasons": [
+        1975
+      ],
+      "resolution": "new club",
+      "clubId": "juventud-unida-goya",
+      "name": "Juventud Unida (Goya)",
+      "town": "Goya",
+      "province": "Corrientes",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_75",
+        "https://www.rsssf.org/tablesa/argint75.html"
+      ],
+      "notes": "es Wikipedia Regional 1975 group E: 'Juventud Unida, Goya, Liga Goyana de Fútbol'. No club article found."
+    }
+  ]
+}

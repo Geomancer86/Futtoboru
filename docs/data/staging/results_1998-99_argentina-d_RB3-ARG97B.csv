@@ -1,0 +1,211 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+1998-09-05,argentino-de-merlo-ar-unresolved,puerto-nuevo-ar-unresolved,3,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,1,
+1998-09-05,centro-espanol-villa-sarmiento-1965,sportivo-barracas,2,0,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,1,
+1998-09-05,sacachispas-1965,yupanqui-ar-unresolved,2,3,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,1,
+1998-09-05,muniz-ar-unresolved,ferrocarril-urquiza-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,1,
+1998-09-05,villa-san-carlos-ar-unresolved,victoriano-arenas-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,1,
+1998-10-07,claypole-ar-unresolved,club-atletico-ferrocarril-midland,1,2,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,1,
+1998-10-28,central-ballester-ar-unresolved,fenix-buenos-aires-1965,0,4,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,1,
+1998-09-12,victoriano-arenas-1965,muniz-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,2,
+1998-09-12,ferrocarril-urquiza-ar-unresolved,claypole-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,2,
+1998-09-12,club-atletico-ferrocarril-midland,sacachispas-1965,0,0,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,2,
+1998-09-12,yupanqui-ar-unresolved,centro-espanol-villa-sarmiento-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,2,
+1998-09-12,sportivo-barracas,argentino-de-merlo-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,2,
+1998-09-12,puerto-nuevo-ar-unresolved,centro-espanol-villa-sarmiento-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,2,"printed typo kept: Centro Español is printed twice in round 2 (also Yupanqui 1-1 Centro Español) and Central Ballester is missing from the round; the intended away side is probably Central Ballester (the printed Apertura table gives Central Ballester 14 matches, the results only 13)"
+1998-09-12,fenix-buenos-aires-1965,club-atletico-acassuso,3,2,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,2,
+1998-09-19,club-atletico-acassuso,puerto-nuevo-ar-unresolved,0,2,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,3,
+1998-09-19,central-ballester-ar-unresolved,sportivo-barracas,0,2,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,3,
+1998-09-19,argentino-de-merlo-ar-unresolved,yupanqui-ar-unresolved,4,0,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,3,
+1998-09-19,centro-espanol-villa-sarmiento-1965,club-atletico-ferrocarril-midland,2,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,3,
+1998-09-19,sacachispas-1965,ferrocarril-urquiza-ar-unresolved,3,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,3,
+1998-09-19,claypole-ar-unresolved,victoriano-arenas-1965,3,2,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,3,
+1998-09-19,muniz-ar-unresolved,villa-san-carlos-ar-unresolved,2,2,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,3,
+1998-09-26,villa-san-carlos-ar-unresolved,claypole-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,4,"round date window printed [Sep 26-29]; first day staged, match day not printed"
+1998-09-26,victoriano-arenas-1965,sacachispas-1965,1,3,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,4,"round date window printed [Sep 26-29]; first day staged, match day not printed"
+1998-09-26,ferrocarril-urquiza-ar-unresolved,centro-espanol-villa-sarmiento-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,4,"round date window printed [Sep 26-29]; first day staged, match day not printed"
+1998-09-26,club-atletico-ferrocarril-midland,argentino-de-merlo-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,4,"round date window printed [Sep 26-29]; first day staged, match day not printed"
+1998-09-26,yupanqui-ar-unresolved,central-ballester-ar-unresolved,1,2,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,4,"round date window printed [Sep 26-29]; first day staged, match day not printed"
+1998-09-26,sportivo-barracas,club-atletico-acassuso,1,2,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,4,"round date window printed [Sep 26-29]; first day staged, match day not printed"
+1998-09-26,puerto-nuevo-ar-unresolved,fenix-buenos-aires-1965,2,2,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,4,"round date window printed [Sep 26-29]; first day staged, match day not printed"
+1998-10-03,fenix-buenos-aires-1965,sportivo-barracas,1,2,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,5,
+1998-10-03,club-atletico-acassuso,yupanqui-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,5,
+1998-10-03,central-ballester-ar-unresolved,club-atletico-ferrocarril-midland,1,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,5,
+1998-10-03,argentino-de-merlo-ar-unresolved,ferrocarril-urquiza-ar-unresolved,5,0,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,5,
+1998-10-03,centro-espanol-villa-sarmiento-1965,victoriano-arenas-1965,0,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,5,
+1998-10-03,sacachispas-1965,villa-san-carlos-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,5,
+1998-10-03,claypole-ar-unresolved,muniz-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,5,
+1998-10-10,muniz-ar-unresolved,sacachispas-1965,0,2,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,6,
+1998-10-10,villa-san-carlos-ar-unresolved,centro-espanol-villa-sarmiento-1965,0,0,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,6,
+1998-10-10,victoriano-arenas-1965,argentino-de-merlo-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,6,
+1998-10-10,ferrocarril-urquiza-ar-unresolved,central-ballester-ar-unresolved,3,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,6,
+1998-10-10,club-atletico-ferrocarril-midland,club-atletico-acassuso,1,0,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,6,
+1998-10-10,yupanqui-ar-unresolved,fenix-buenos-aires-1965,2,5,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,6,
+1998-10-10,sportivo-barracas,puerto-nuevo-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,6,
+1998-10-17,puerto-nuevo-ar-unresolved,yupanqui-ar-unresolved,2,2,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,7,"round date window printed [Oct 17-20]; first day staged, match day not printed"
+1998-10-17,fenix-buenos-aires-1965,club-atletico-ferrocarril-midland,1,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,7,"round date window printed [Oct 17-20]; first day staged, match day not printed"
+1998-10-17,club-atletico-acassuso,ferrocarril-urquiza-ar-unresolved,0,3,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,7,"round date window printed [Oct 17-20]; first day staged, match day not printed"
+1998-10-17,central-ballester-ar-unresolved,victoriano-arenas-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,7,"round date window printed [Oct 17-20]; first day staged, match day not printed"
+1998-10-17,argentino-de-merlo-ar-unresolved,villa-san-carlos-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,7,"round date window printed [Oct 17-20]; first day staged, match day not printed"
+1998-10-17,centro-espanol-villa-sarmiento-1965,muniz-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,7,"round date window printed [Oct 17-20]; first day staged, match day not printed"
+1998-10-17,sacachispas-1965,claypole-ar-unresolved,1,2,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,7,"round date window printed [Oct 17-20]; first day staged, match day not printed"
+1998-10-24,claypole-ar-unresolved,centro-espanol-villa-sarmiento-1965,0,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,8,
+1998-10-24,muniz-ar-unresolved,argentino-de-merlo-ar-unresolved,0,2,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,8,
+1998-10-24,villa-san-carlos-ar-unresolved,central-ballester-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,8,
+1998-10-24,victoriano-arenas-1965,club-atletico-acassuso,2,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,8,
+1998-10-24,ferrocarril-urquiza-ar-unresolved,fenix-buenos-aires-1965,1,3,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,8,
+1998-10-24,club-atletico-ferrocarril-midland,puerto-nuevo-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,8,
+1998-10-24,yupanqui-ar-unresolved,sportivo-barracas,3,3,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,8,
+1998-10-31,sportivo-barracas,club-atletico-ferrocarril-midland,2,2,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,9,
+1998-10-31,puerto-nuevo-ar-unresolved,ferrocarril-urquiza-ar-unresolved,4,0,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,9,
+1998-10-31,fenix-buenos-aires-1965,victoriano-arenas-1965,3,0,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,9,
+1998-10-31,club-atletico-acassuso,villa-san-carlos-ar-unresolved,1,6,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,9,
+1998-10-31,argentino-de-merlo-ar-unresolved,claypole-ar-unresolved,4,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,9,
+1998-10-31,centro-espanol-villa-sarmiento-1965,sacachispas-1965,0,2,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,9,
+1998-12-02,central-ballester-ar-unresolved,muniz-ar-unresolved,4,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,9,
+1998-11-21,sacachispas-1965,argentino-de-merlo-ar-unresolved,0,2,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,10,
+1998-11-21,claypole-ar-unresolved,central-ballester-ar-unresolved,3,0,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,10,
+1998-11-21,muniz-ar-unresolved,club-atletico-acassuso,1,2,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,10,
+1998-11-21,villa-san-carlos-ar-unresolved,fenix-buenos-aires-1965,4,6,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,10,
+1998-11-21,victoriano-arenas-1965,puerto-nuevo-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,10,
+1998-11-21,ferrocarril-urquiza-ar-unresolved,sportivo-barracas,3,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,10,
+1998-11-21,club-atletico-ferrocarril-midland,yupanqui-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,10,
+1998-11-28,yupanqui-ar-unresolved,ferrocarril-urquiza-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,11,
+1998-11-28,sportivo-barracas,victoriano-arenas-1965,0,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,11,
+1998-11-28,puerto-nuevo-ar-unresolved,villa-san-carlos-ar-unresolved,1,2,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,11,
+1998-11-28,fenix-buenos-aires-1965,muniz-ar-unresolved,6,0,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,11,
+1998-11-28,club-atletico-acassuso,claypole-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,11,
+1998-11-28,central-ballester-ar-unresolved,sacachispas-1965,0,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,11,
+1998-11-28,argentino-de-merlo-ar-unresolved,centro-espanol-villa-sarmiento-1965,2,2,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,11,
+1998-12-05,centro-espanol-villa-sarmiento-1965,central-ballester-ar-unresolved,3,0,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,12,
+1998-12-05,sacachispas-1965,club-atletico-acassuso,3,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,12,
+1998-12-05,claypole-ar-unresolved,fenix-buenos-aires-1965,0,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,12,
+1998-12-05,muniz-ar-unresolved,puerto-nuevo-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,12,
+1998-12-05,villa-san-carlos-ar-unresolved,sportivo-barracas,2,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,12,
+1998-12-05,victoriano-arenas-1965,yupanqui-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,12,
+1998-12-05,ferrocarril-urquiza-ar-unresolved,club-atletico-ferrocarril-midland,2,0,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,12,
+1999-03-06,club-atletico-ferrocarril-midland,victoriano-arenas-1965,0,0,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,13,"round date window printed [Mar 6-9]; first day staged, match day not printed"
+1999-03-06,yupanqui-ar-unresolved,villa-san-carlos-ar-unresolved,0,4,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,13,"round date window printed [Mar 6-9]; first day staged, match day not printed"
+1999-03-06,sportivo-barracas,muniz-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,13,"round date window printed [Mar 6-9]; first day staged, match day not printed"
+1999-03-06,puerto-nuevo-ar-unresolved,claypole-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,13,"round date window printed [Mar 6-9]; first day staged, match day not printed"
+1999-03-06,fenix-buenos-aires-1965,sacachispas-1965,7,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,13,"round date window printed [Mar 6-9]; first day staged, match day not printed"
+1999-03-06,club-atletico-acassuso,centro-espanol-villa-sarmiento-1965,5,0,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,13,"round date window printed [Mar 6-9]; first day staged, match day not printed"
+1999-03-06,central-ballester-ar-unresolved,argentino-de-merlo-ar-unresolved,1,2,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,13,"round date window printed [Mar 6-9]; first day staged, match day not printed"
+1999-03-13,argentino-de-merlo-ar-unresolved,club-atletico-acassuso,4,2,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,14,
+1999-03-13,centro-espanol-villa-sarmiento-1965,fenix-buenos-aires-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,14,
+1999-03-13,sacachispas-1965,puerto-nuevo-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,14,
+1999-03-13,claypole-ar-unresolved,sportivo-barracas,1,0,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,14,
+1999-03-13,muniz-ar-unresolved,yupanqui-ar-unresolved,2,2,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,14,
+1999-03-13,villa-san-carlos-ar-unresolved,club-atletico-ferrocarril-midland,3,3,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,14,
+1999-03-13,victoriano-arenas-1965,ferrocarril-urquiza-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,14,
+1999-03-20,ferrocarril-urquiza-ar-unresolved,villa-san-carlos-ar-unresolved,1,4,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,15,
+1999-03-20,club-atletico-ferrocarril-midland,muniz-ar-unresolved,8,2,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,15,
+1999-03-20,yupanqui-ar-unresolved,claypole-ar-unresolved,2,4,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,15,
+1999-03-20,sportivo-barracas,sacachispas-1965,2,0,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,15,
+1999-03-20,puerto-nuevo-ar-unresolved,centro-espanol-villa-sarmiento-1965,4,5,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,15,
+1999-03-20,fenix-buenos-aires-1965,argentino-de-merlo-ar-unresolved,1,2,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,15,
+1999-03-20,club-atletico-acassuso,central-ballester-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,apertura,15,
+1999-03-27,fenix-buenos-aires-1965,central-ballester-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,1,
+1999-03-27,sportivo-barracas,centro-espanol-villa-sarmiento-1965,3,0,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,1,
+1999-03-27,yupanqui-ar-unresolved,sacachispas-1965,1,3,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,1,
+1999-03-27,club-atletico-ferrocarril-midland,claypole-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,1,
+1999-03-27,ferrocarril-urquiza-ar-unresolved,muniz-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,1,
+1999-03-27,victoriano-arenas-1965,villa-san-carlos-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,1,
+1999-06-02,puerto-nuevo-ar-unresolved,argentino-de-merlo-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,1,
+1999-04-03,claypole-ar-unresolved,ferrocarril-urquiza-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,2,
+1999-04-03,sacachispas-1965,club-atletico-ferrocarril-midland,1,5,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,2,
+1999-04-03,argentino-de-merlo-ar-unresolved,sportivo-barracas,5,0,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,2,
+1999-04-03,central-ballester-ar-unresolved,puerto-nuevo-ar-unresolved,3,0,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,2,
+1999-04-03,club-atletico-acassuso,fenix-buenos-aires-1965,0,0,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,2,
+1999-05-05,centro-espanol-villa-sarmiento-1965,yupanqui-ar-unresolved,3,2,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,2,
+1999-05-05,muniz-ar-unresolved,victoriano-arenas-1965,0,6,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,2,
+1999-04-10,puerto-nuevo-ar-unresolved,club-atletico-acassuso,0,0,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,3,
+1999-04-10,sportivo-barracas,central-ballester-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,3,
+1999-04-10,club-atletico-ferrocarril-midland,centro-espanol-villa-sarmiento-1965,2,0,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,3,
+1999-04-10,ferrocarril-urquiza-ar-unresolved,sacachispas-1965,0,0,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,3,
+1999-04-10,victoriano-arenas-1965,claypole-ar-unresolved,7,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,3,
+1999-04-10,villa-san-carlos-ar-unresolved,muniz-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,3,
+1999-05-18,yupanqui-ar-unresolved,argentino-de-merlo-ar-unresolved,0,5,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,3,
+1999-04-14,claypole-ar-unresolved,villa-san-carlos-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,4,
+1999-04-14,argentino-de-merlo-ar-unresolved,club-atletico-ferrocarril-midland,2,2,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,4,
+1999-04-14,central-ballester-ar-unresolved,yupanqui-ar-unresolved,1,2,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,4,
+1999-04-14,club-atletico-acassuso,sportivo-barracas,1,2,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,4,
+1999-04-14,fenix-buenos-aires-1965,puerto-nuevo-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,4,
+1999-05-19,sacachispas-1965,victoriano-arenas-1965,0,4,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,4,
+1999-05-20,centro-espanol-villa-sarmiento-1965,ferrocarril-urquiza-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,4,
+1999-04-17,sportivo-barracas,fenix-buenos-aires-1965,6,0,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,5,
+1999-04-17,club-atletico-ferrocarril-midland,central-ballester-ar-unresolved,3,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,5,
+1999-04-17,ferrocarril-urquiza-ar-unresolved,argentino-de-merlo-ar-unresolved,0,3,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,5,
+1999-04-17,victoriano-arenas-1965,centro-espanol-villa-sarmiento-1965,6,2,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,5,
+1999-04-17,villa-san-carlos-ar-unresolved,sacachispas-1965,2,3,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,5,
+1999-04-17,muniz-ar-unresolved,claypole-ar-unresolved,2,4,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,5,
+1999-06-03,yupanqui-ar-unresolved,club-atletico-acassuso,1,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,5,
+1999-04-24,argentino-de-merlo-ar-unresolved,victoriano-arenas-1965,0,2,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,6,
+1999-04-24,central-ballester-ar-unresolved,ferrocarril-urquiza-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,6,
+1999-04-24,club-atletico-acassuso,club-atletico-ferrocarril-midland,1,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,6,
+1999-04-24,fenix-buenos-aires-1965,yupanqui-ar-unresolved,5,2,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,6,
+1999-04-24,puerto-nuevo-ar-unresolved,sportivo-barracas,0,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,6,
+1999-06-08,centro-espanol-villa-sarmiento-1965,villa-san-carlos-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,6,
+1999-06-09,sacachispas-1965,muniz-ar-unresolved,1,3,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,6,
+1999-05-02,club-atletico-ferrocarril-midland,fenix-buenos-aires-1965,1,0,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,7,
+1999-05-02,ferrocarril-urquiza-ar-unresolved,club-atletico-acassuso,0,2,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,7,
+1999-05-02,victoriano-arenas-1965,central-ballester-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,7,
+1999-05-02,villa-san-carlos-ar-unresolved,argentino-de-merlo-ar-unresolved,3,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,7,
+1999-05-02,claypole-ar-unresolved,sacachispas-1965,0,0,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,7,
+1999-06-02,muniz-ar-unresolved,centro-espanol-villa-sarmiento-1965,3,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,7,
+1999-06-08,yupanqui-ar-unresolved,puerto-nuevo-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,7,
+1999-05-07,centro-espanol-villa-sarmiento-1965,claypole-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,8,"round date window printed [May 7-8]; first day staged, match day not printed"
+1999-05-07,argentino-de-merlo-ar-unresolved,muniz-ar-unresolved,3,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,8,"round date window printed [May 7-8]; first day staged, match day not printed"
+1999-05-07,central-ballester-ar-unresolved,villa-san-carlos-ar-unresolved,1,2,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,8,"round date window printed [May 7-8]; first day staged, match day not printed"
+1999-05-07,club-atletico-acassuso,victoriano-arenas-1965,0,2,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,8,"round date window printed [May 7-8]; first day staged, match day not printed"
+1999-05-07,fenix-buenos-aires-1965,ferrocarril-urquiza-ar-unresolved,4,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,8,"round date window printed [May 7-8]; first day staged, match day not printed"
+1999-05-07,puerto-nuevo-ar-unresolved,club-atletico-ferrocarril-midland,1,3,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,8,"round date window printed [May 7-8]; first day staged, match day not printed"
+1999-06-10,sportivo-barracas,yupanqui-ar-unresolved,4,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,8,
+1999-05-12,club-atletico-ferrocarril-midland,sportivo-barracas,0,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,9,
+1999-05-12,ferrocarril-urquiza-ar-unresolved,puerto-nuevo-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,9,
+1999-05-12,victoriano-arenas-1965,fenix-buenos-aires-1965,4,3,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,9,
+1999-05-12,villa-san-carlos-ar-unresolved,club-atletico-acassuso,3,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,9,
+1999-05-12,muniz-ar-unresolved,central-ballester-ar-unresolved,1,2,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,9,
+1999-05-12,claypole-ar-unresolved,argentino-de-merlo-ar-unresolved,0,2,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,9,
+1999-05-12,sacachispas-1965,centro-espanol-villa-sarmiento-1965,2,0,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,9,
+1999-05-15,argentino-de-merlo-ar-unresolved,sacachispas-1965,5,0,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,10,
+1999-05-15,central-ballester-ar-unresolved,claypole-ar-unresolved,1,3,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,10,
+1999-05-15,club-atletico-acassuso,muniz-ar-unresolved,1,3,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,10,
+1999-05-15,fenix-buenos-aires-1965,villa-san-carlos-ar-unresolved,2,2,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,10,
+1999-05-15,puerto-nuevo-ar-unresolved,victoriano-arenas-1965,1,2,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,10,
+1999-05-15,sportivo-barracas,ferrocarril-urquiza-ar-unresolved,4,0,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,10,
+1999-05-15,yupanqui-ar-unresolved,club-atletico-ferrocarril-midland,1,2,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,10,
+1999-05-22,ferrocarril-urquiza-ar-unresolved,yupanqui-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,11,
+1999-05-22,victoriano-arenas-1965,sportivo-barracas,0,0,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,11,
+1999-05-22,villa-san-carlos-ar-unresolved,puerto-nuevo-ar-unresolved,4,0,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,11,
+1999-05-22,muniz-ar-unresolved,fenix-buenos-aires-1965,0,0,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,11,
+1999-05-22,claypole-ar-unresolved,club-atletico-acassuso,3,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,11,
+1999-05-22,sacachispas-1965,central-ballester-ar-unresolved,3,2,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,11,
+1999-05-22,centro-espanol-villa-sarmiento-1965,argentino-de-merlo-ar-unresolved,1,2,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,11,
+1999-05-26,club-atletico-acassuso,sacachispas-1965,3,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,12,"round date window printed [May 26-27]; first day staged, match day not printed"
+1999-05-26,puerto-nuevo-ar-unresolved,muniz-ar-unresolved,0,2,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,12,"round date window printed [May 26-27]; first day staged, match day not printed"
+1999-05-26,sportivo-barracas,villa-san-carlos-ar-unresolved,0,4,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,12,"round date window printed [May 26-27]; first day staged, match day not printed"
+1999-05-26,yupanqui-ar-unresolved,victoriano-arenas-1965,0,5,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,12,"round date window printed [May 26-27]; first day staged, match day not printed"
+1999-05-26,club-atletico-ferrocarril-midland,ferrocarril-urquiza-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,12,"round date window printed [May 26-27]; first day staged, match day not printed"
+1999-06-01,fenix-buenos-aires-1965,claypole-ar-unresolved,3,2,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,12,
+1999-06-16,central-ballester-ar-unresolved,centro-espanol-villa-sarmiento-1965,3,2,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,12,
+1999-05-29,victoriano-arenas-1965,club-atletico-ferrocarril-midland,3,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,13,"printed ""awd"" (no played score in the row); the abandoned score is stored; printed: [Abandoned 3-1 at 61' because of incidents] [Awarded 0-1 to Victoriano Arenas and 0-1 to Midland]"
+1999-05-29,villa-san-carlos-ar-unresolved,yupanqui-ar-unresolved,8,2,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,13,
+1999-05-29,muniz-ar-unresolved,sportivo-barracas,1,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,13,
+1999-05-29,claypole-ar-unresolved,puerto-nuevo-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,13,
+1999-05-29,sacachispas-1965,fenix-buenos-aires-1965,0,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,13,
+1999-05-29,argentino-de-merlo-ar-unresolved,central-ballester-ar-unresolved,3,0,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,13,
+1999-06-10,centro-espanol-villa-sarmiento-1965,club-atletico-acassuso,1,2,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,13,
+1999-06-05,club-atletico-acassuso,argentino-de-merlo-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,14,"round date window printed [Jun 5-6]; first day staged, match day not printed"
+1999-06-05,fenix-buenos-aires-1965,centro-espanol-villa-sarmiento-1965,3,0,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,14,"round date window printed [Jun 5-6]; first day staged, match day not printed"
+1999-06-05,puerto-nuevo-ar-unresolved,sacachispas-1965,0,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,14,"round date window printed [Jun 5-6]; first day staged, match day not printed"
+1999-06-05,sportivo-barracas,claypole-ar-unresolved,6,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,14,"round date window printed [Jun 5-6]; first day staged, match day not printed"
+1999-06-05,yupanqui-ar-unresolved,muniz-ar-unresolved,1,2,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,14,"round date window printed [Jun 5-6]; first day staged, match day not printed"
+1999-06-05,club-atletico-ferrocarril-midland,villa-san-carlos-ar-unresolved,3,3,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,14,"round date window printed [Jun 5-6]; first day staged, match day not printed"
+1999-06-05,ferrocarril-urquiza-ar-unresolved,victoriano-arenas-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,14,"round date window printed [Jun 5-6]; first day staged, match day not printed"
+1999-06-12,villa-san-carlos-ar-unresolved,ferrocarril-urquiza-ar-unresolved,3,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,15,
+1999-06-12,muniz-ar-unresolved,club-atletico-ferrocarril-midland,3,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,15,
+1999-06-12,claypole-ar-unresolved,yupanqui-ar-unresolved,3,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,15,
+1999-06-12,sacachispas-1965,sportivo-barracas,2,0,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,15,
+1999-06-12,centro-espanol-villa-sarmiento-1965,puerto-nuevo-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,15,
+1999-06-12,argentino-de-merlo-ar-unresolved,fenix-buenos-aires-1965,3,4,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,15,
+1999-06-12,central-ballester-ar-unresolved,club-atletico-acassuso,1,0,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,,clausura,15,

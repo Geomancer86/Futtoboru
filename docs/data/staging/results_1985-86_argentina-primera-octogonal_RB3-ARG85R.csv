@@ -1,0 +1,16 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+1986-06-04,club-atletico-huracan,club-atletico-lanus,2,0,,SRC:https://www.rsssf.org/tablesa/arg86.html,Ferro Carril Oeste,quarterfinal,leg1,
+1986-06-04,club-atletico-los-andes,deportivo-armenio-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg86.html,Independiente,quarterfinal,leg1,
+1986-06-04,banfield-athletic-club,defensa-y-justicia,2,0,,SRC:https://www.rsssf.org/tablesa/arg86.html,Atlanta,quarterfinal,leg1,
+1986-06-04,deportivo-italiano-buenos-aires,club-atletico-tigre,2,0,,SRC:https://www.rsssf.org/tablesa/arg86.html,River Plate,quarterfinal,leg1,
+1986-06-07,club-atletico-lanus,club-atletico-huracan,2,3,,SRC:https://www.rsssf.org/tablesa/arg86.html,River Plate,quarterfinal,leg2,
+1986-06-07,deportivo-armenio-ar-unresolved,club-atletico-los-andes,2,2,,SRC:https://www.rsssf.org/tablesa/arg86.html,Atlanta,quarterfinal,leg2,aet
+1986-06-07,defensa-y-justicia,banfield-athletic-club,2,2,,SRC:https://www.rsssf.org/tablesa/arg86.html,Independiente,quarterfinal,leg2,
+1986-06-07,club-atletico-tigre,deportivo-italiano-buenos-aires,1,2,,SRC:https://www.rsssf.org/tablesa/arg86.html,Ferro Carril Oeste,quarterfinal,leg2,
+1986-06-11,club-atletico-huracan,club-atletico-los-andes,1,0,,SRC:https://www.rsssf.org/tablesa/arg86.html,Vélez Sarsfield,semifinal,leg1,
+1986-06-11,deportivo-italiano-buenos-aires,banfield-athletic-club,1,1,,SRC:https://www.rsssf.org/tablesa/arg86.html,Ferro Carril Oeste,semifinal,leg1,
+1986-06-14,club-atletico-los-andes,club-atletico-huracan,1,3,,SRC:https://www.rsssf.org/tablesa/arg86.html,Independiente,semifinal,leg2,
+1986-06-14,banfield-athletic-club,deportivo-italiano-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg86.html,Vélez Sarsfield,semifinal,leg2,penalties 3-4 (home-away as printed)
+1986-06-18,deportivo-italiano-buenos-aires,club-atletico-huracan,1,0,,SRC:https://www.rsssf.org/tablesa/arg86.html,Ferro Carril Oeste,final,leg1,
+1986-06-21,club-atletico-huracan,deportivo-italiano-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg86.html,Vélez Sarsfield,final,leg2,
+1986-06-21,deportivo-italiano-buenos-aires,club-atletico-huracan,2,2,,SRC:https://www.rsssf.org/tablesa/arg86.html,Vélez Sarsfield,final,playoff,penalties 4-2 (home-away as printed)

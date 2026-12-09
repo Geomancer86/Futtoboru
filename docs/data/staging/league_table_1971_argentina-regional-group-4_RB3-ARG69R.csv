@@ -1,0 +1,5 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1971,1,club-atletico-central-cordoba-santiago-del-estero,6,5,0,1,16,5,10,Qualified; Torneo Regional 1971 GROUP 4,SRC:https://www.rsssf.org/tablesa/argint71.html
+1971,2,club-sportivo-desamparados,6,4,1,1,12,2,9,Torneo Regional 1971 GROUP 4,SRC:https://www.rsssf.org/tablesa/argint71.html
+1971,3,defensores-del-oeste-san-luis-ar-unresolved,6,1,2,3,5,17,4,Torneo Regional 1971 GROUP 4,SRC:https://www.rsssf.org/tablesa/argint71.html
+1971,4,union-la-rioja-ar-unresolved,6,0,1,5,3,12,1,Torneo Regional 1971 GROUP 4,SRC:https://www.rsssf.org/tablesa/argint71.html

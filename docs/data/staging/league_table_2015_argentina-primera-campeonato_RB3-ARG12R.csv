@@ -1,0 +1,31 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2015,1,boca-juniors,30,20,4,6,49,26,64,"printed note: (La Boca, CABA); second printed copy of the table: (Champion, Libertadores 2016, Supercopa)",SRC:https://www.rsssf.org/tablesa/arg2015a.html
+2015,2,san-lorenzo-de-almagro,30,18,7,5,44,20,61,"printed note: (Monserrat, CABA); second printed copy of the table: (Libertadores 2016, Supercopa)",SRC:https://www.rsssf.org/tablesa/arg2015a.html
+2015,3,rosario-central,30,16,11,3,47,26,59,"printed note: (Rosario, Santa Fe); second printed copy of the table: (Libertadores 2016)",SRC:https://www.rsssf.org/tablesa/arg2015a.html
+2015,4,racing-club-avellaneda,30,16,9,5,40,23,57,"printed note: (Avellaneda, PBA); second printed copy of the table: (Pre Libertadores)",SRC:https://www.rsssf.org/tablesa/arg2015a.html
+2015,5,club-atletico-independiente,30,14,12,4,44,22,54,"printed note: (Avellaneda, PBA); second printed copy of the table: (Pre Libertadores)",SRC:https://www.rsssf.org/tablesa/arg2015a.html
+2015,6,club-atletico-belgrano,30,14,9,7,33,23,51,"printed note: (Córdoba, Córdoba); second printed copy of the table: (Pre Libertadores)",SRC:https://www.rsssf.org/tablesa/arg2015a.html
+2015,7,estudiantes-la-plata,30,14,9,7,34,28,51,"printed note: (La Plata, PBA); second printed copy of the table: (Pre Libertadores)",SRC:https://www.rsssf.org/tablesa/arg2015a.html
+2015,8,banfield-athletic-club,30,14,8,8,38,32,50,"printed note: (Banfield, PBA); second printed copy of the table: (Pre Sudamericana)",SRC:https://www.rsssf.org/tablesa/arg2015a.html
+2015,9,river-plate-buenos-aires,30,13,10,7,46,33,49,"printed note: (Belgrano, CABA); second printed copy of the table: (Libertadores 2016)",SRC:https://www.rsssf.org/tablesa/arg2015a.html
+2015,10,club-atletico-tigre,30,12,10,8,32,25,46,"printed note: (Victoria, PBA); second printed copy of the table: (Pre Sudamericana)",SRC:https://www.rsssf.org/tablesa/arg2015a.html
+2015,11,quilmes-cricket-club,30,13,6,11,38,37,45,"printed note: (Quilmes, PBA); second printed copy of the table: (Pre Sudamericana)",SRC:https://www.rsssf.org/tablesa/arg2015a.html
+2015,12,gimnasia-y-esgrima-la-plata,30,12,8,10,41,38,44,"printed note: (La Plata, PBA); second printed copy of the table: (Pre Sudamericana)",SRC:https://www.rsssf.org/tablesa/arg2015a.html
+2015,13,club-atletico-lanus,30,10,12,8,33,29,42,"printed note: (Lanús, PBA); second printed copy of the table: (Pre Sudamericana)",SRC:https://www.rsssf.org/tablesa/arg2015a.html
+2015,14,club-atletico-union-santa-fe,30,9,14,7,38,37,41,"printed note: (Santa Fe, Santa Fe); second printed copy of the table: (Pre Sudamericana)",SRC:https://www.rsssf.org/tablesa/arg2015a.html
+2015,15,aldosivi,30,11,7,12,37,40,40,"printed note: (Mar del Plata, PBA); second printed copy of the table: (Pre Sudamericana)",SRC:https://www.rsssf.org/tablesa/arg2015a.html
+2015,16,newells-old-boys,30,10,10,10,27,30,40,"printed note: (Rosario, Santa Fe); second printed copy of the table: (Pre Sudamericana)",SRC:https://www.rsssf.org/tablesa/arg2015a.html
+2015,17,club-atletico-san-martin-san-juan,30,8,13,9,32,34,37,"printed note: (San Juan, San Juan); second printed copy of the table: (Pre Sudamericana)",SRC:https://www.rsssf.org/tablesa/arg2015a.html
+2015,18,club-atletico-olimpo,30,8,12,10,23,26,36,"printed note: (Bahía Blanca, PBA); second printed copy of the table: (Pre Sudamericana)",SRC:https://www.rsssf.org/tablesa/arg2015a.html
+2015,19,colon-santa-fe,30,7,13,10,26,31,34,"printed note: (Santa Fe, Santa Fe); second printed copy of the table: (Pre Sudamericana)",SRC:https://www.rsssf.org/tablesa/arg2015a.html
+2015,20,argentinos-juniors,30,8,9,13,30,38,33,"printed note: (La Paternal, CABA); second printed copy of the table: (Pre Sudamericana)",SRC:https://www.rsssf.org/tablesa/arg2015a.html
+2015,21,defensa-y-justicia,30,8,8,14,27,31,32,"printed note: (Florencio Varela, PBA)",SRC:https://www.rsssf.org/tablesa/arg2015a.html
+2015,22,godoy-cruz-antonio-tomba,30,8,8,14,32,40,32,"printed note: (Godoy Cruz, Mendoza)",SRC:https://www.rsssf.org/tablesa/arg2015a.html
+2015,23,club-atletico-huracan,30,6,12,12,29,37,30,"printed note: (Parque Patricios, CABA); second printed copy of the table: (Libertadores 2016)",SRC:https://www.rsssf.org/tablesa/arg2015a.html
+2015,24,club-atletico-sarmiento-junin,30,7,9,14,24,34,30,"printed note: (Junín, PBA)",SRC:https://www.rsssf.org/tablesa/arg2015a.html
+2015,25,club-atletico-temperley,30,6,12,12,19,29,30,"printed note: (Turdera, PBA)",SRC:https://www.rsssf.org/tablesa/arg2015a.html
+2015,26,nueva-chicago,30,7,8,15,29,38,29,"printed note: (Mataderos, CABA); second printed copy of the table: (Relegated)",SRC:https://www.rsssf.org/tablesa/arg2015a.html
+2015,27,velez-sarsfield,30,7,8,15,27,37,29,"printed note: (Liniers, CABA)",SRC:https://www.rsssf.org/tablesa/arg2015a.html
+2015,28,arsenal-de-sarandi,30,7,6,17,25,44,27,"printed note: (Sarandí, PBA)",SRC:https://www.rsssf.org/tablesa/arg2015a.html
+2015,29,club-atletico-de-rafaela,30,4,11,15,29,51,23,"printed note: (Rafaela, Santa Fe)",SRC:https://www.rsssf.org/tablesa/arg2015a.html
+2015,30,amd-personal-de-crucero-del-norte,30,3,5,22,21,55,14,"printed note: (Posadas, Misiones); second printed copy of the table: (Relegated)",SRC:https://www.rsssf.org/tablesa/arg2015a.html

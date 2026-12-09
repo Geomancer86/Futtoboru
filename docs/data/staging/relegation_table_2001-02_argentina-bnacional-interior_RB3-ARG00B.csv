@@ -1,0 +1,15 @@
+season,pos,club_id,pts_1999-2000,pts_2000-01,pts_2001-02,pts_total,matches_played,average,status,source,average_computed
+2001-02,1,instituto-atletico-central-cordoba,,71,59,130,70,1.857,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,1.8571
+2001-02,2,gimnasia-y-esgrima-concepcion-del-uruguay,47,55,64,166,100,1.660,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,1.6600
+2001-02,3,huracan-tres-arroyos-ar-unresolved,,,63,63,38,1.657,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,1.6579
+2001-02,4,club-atletico-san-martin-san-juan,49,50,57,156,100,1.560,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,1.5600
+2001-02,5,club-atletico-de-rafaela,51,45,59,155,100,1.550,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,1.5500
+2001-02,6,gimnasia-y-esgrima-de-jujuy,,50,58,108,70,1.542,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,1.5429
+2001-02,7,club-atletico-san-martin-mendoza,50,51,50,151,100,1.510,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,1.5100
+2001-02,8,juventud-antoniana-salta,46,43,51,140,100,1.400,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,1.4000
+2001-02,9,almirante-brown-arrecifes-ar-unresolved,40,50,44,134,100,1.340,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,1.3400
+2001-02,10,godoy-cruz-antonio-tomba,43,44,47,134,100,1.340,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,1.3400
+2001-02,11,racing-cordoba-1965,38,52,43,133,100,1.330,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,1.3300
+2001-02,12,villa-mitre-ar-unresolved,41,43,44,128,100,1.280,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,1.2800
+2001-02,13,club-sportivo-independiente-rivadavia,45,35,44,124,100,1.240,Relegated,SRC:https://www.rsssf.org/tablesa/arg2-02.html,1.2400
+2001-02,14,club-atletico-tucuman,29,43,33,105,100,1.050,Relegated,SRC:https://www.rsssf.org/tablesa/arg2-02.html,1.0500

@@ -1,0 +1,21 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1994-95,1,san-lorenzo-de-almagro,19,14,2,3,31,12,30,printed note: Champion,SRC:https://www.rsssf.org/tablesa/arg95.html
+1994-95,2,gimnasia-y-esgrima-la-plata,19,12,5,2,29,13,29,,SRC:https://www.rsssf.org/tablesa/arg95.html
+1994-95,3,velez-sarsfield,19,12,4,3,31,13,28,,SRC:https://www.rsssf.org/tablesa/arg95.html
+1994-95,4,boca-juniors,19,9,6,4,33,19,24,,SRC:https://www.rsssf.org/tablesa/arg95.html
+1994-95,5,deportivo-espanol-buenos-aires,19,10,4,5,27,13,24,,SRC:https://www.rsssf.org/tablesa/arg95.html
+1994-95,6,racing-club-avellaneda,19,6,8,5,20,19,20,,SRC:https://www.rsssf.org/tablesa/arg95.html
+1994-95,7,rosario-central,19,5,9,5,29,23,19,,SRC:https://www.rsssf.org/tablesa/arg95.html
+1994-95,8,platense,19,4,11,4,15,14,19,,SRC:https://www.rsssf.org/tablesa/arg95.html
+1994-95,9,club-atletico-lanus,19,7,4,8,21,19,18,,SRC:https://www.rsssf.org/tablesa/arg95.html
+1994-95,10,river-plate-buenos-aires,19,7,4,8,29,30,18,,SRC:https://www.rsssf.org/tablesa/arg95.html
+1994-95,11,club-atletico-independiente,19,7,4,8,24,26,18,,SRC:https://www.rsssf.org/tablesa/arg95.html
+1994-95,12,gimnasia-y-esgrima-de-jujuy,19,4,9,6,19,23,17,,SRC:https://www.rsssf.org/tablesa/arg95.html
+1994-95,13,banfield-athletic-club,19,5,6,8,17,22,16,,SRC:https://www.rsssf.org/tablesa/arg95.html
+1994-95,14,ferro-carril-oeste,19,4,8,7,12,20,16,,SRC:https://www.rsssf.org/tablesa/arg95.html
+1994-95,15,newells-old-boys,19,5,5,9,21,27,15,,SRC:https://www.rsssf.org/tablesa/arg95.html
+1994-95,16,talleres-cordoba,19,3,9,7,20,29,15,printed note: Relegated; worst average,SRC:https://www.rsssf.org/tablesa/arg95.html
+1994-95,17,club-atletico-belgrano,19,5,5,9,12,26,15,,SRC:https://www.rsssf.org/tablesa/arg95.html
+1994-95,18,deportivo-mandiyu,19,3,8,8,18,27,14,printed note: Relegated; worst average,SRC:https://www.rsssf.org/tablesa/arg95.html
+1994-95,19,club-atletico-huracan,19,3,7,9,20,35,13,,SRC:https://www.rsssf.org/tablesa/arg95.html
+1994-95,20,argentinos-juniors,19,2,8,9,18,36,12,,SRC:https://www.rsssf.org/tablesa/arg95.html

@@ -1,0 +1,19 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1986-87,1,quilmes-cricket-club,34,20,8,6,60,21,48,Promoted to Second Division,SRC:https://www.rsssf.org/tablesa/arg3-87.html
+1986-87,2,club-almirante-brown,34,19,7,8,55,31,45,Qualified Torneo Zonal Sureste,SRC:https://www.rsssf.org/tablesa/arg3-87.html
+1986-87,3,estudiantes-buenos-aires,34,17,10,7,57,34,44,Qualified Torneo Zonal Noroeste,SRC:https://www.rsssf.org/tablesa/arg3-87.html
+1986-87,4,arsenal-de-sarandi,34,18,8,8,52,34,44,Qualified Torneo Zonal Noroeste,SRC:https://www.rsssf.org/tablesa/arg3-87.html
+1986-87,5,villa-dalmine,34,17,9,8,50,28,43,Qualified Torneo Zonal Sureste,SRC:https://www.rsssf.org/tablesa/arg3-87.html
+1986-87,6,club-deportivo-moron,34,12,17,5,44,34,41,,SRC:https://www.rsssf.org/tablesa/arg3-87.html
+1986-87,7,club-almagro,34,15,11,8,43,33,41,,SRC:https://www.rsssf.org/tablesa/arg3-87.html
+1986-87,8,nueva-chicago,34,15,10,9,65,48,40,"re-sum difference: won printed 15, results 14, drawn printed 10, results 11, gf printed 65, results 64",SRC:https://www.rsssf.org/tablesa/arg3-87.html
+1986-87,9,club-atletico-san-miguel,34,14,12,8,46,34,40,,SRC:https://www.rsssf.org/tablesa/arg3-87.html
+1986-87,10,deportivo-merlo-ar-unresolved,34,11,10,13,35,43,32,"re-sum difference: drawn printed 10, results 9, lost printed 13, results 14, gf printed 35, results 34",SRC:https://www.rsssf.org/tablesa/arg3-87.html
+1986-87,11,club-el-porvenir,34,11,9,14,29,29,31,,SRC:https://www.rsssf.org/tablesa/arg3-87.html
+1986-87,12,all-boys,34,9,13,12,39,42,31,"re-sum difference: drawn printed 13, results 14, lost printed 12, results 11, ga printed 42, results 41",SRC:https://www.rsssf.org/tablesa/arg3-87.html
+1986-87,13,club-atletico-defensores-de-belgrano,34,9,12,13,43,55,30,"re-sum difference: won printed 9, results 10, lost printed 13, results 12, gf printed 43, results 44, ga printed 55, results 54",SRC:https://www.rsssf.org/tablesa/arg3-87.html
+1986-87,14,club-atletico-atlanta,34,10,10,14,31,46,30,,SRC:https://www.rsssf.org/tablesa/arg3-87.html
+1986-87,15,berazategui-ar-unresolved,34,7,12,15,36,57,26,"re-sum difference: won printed 7, results 6, drawn printed 12, results 13, ga printed 57, results 58",SRC:https://www.rsssf.org/tablesa/arg3-87.html
+1986-87,16,argentino-de-rosario-ar-unresolved,34,6,10,18,29,49,22,,SRC:https://www.rsssf.org/tablesa/arg3-87.html
+1986-87,17,comunicaciones-buenos-aires-1965,34,2,8,24,18,59,12,Relegated; worst average,SRC:https://www.rsssf.org/tablesa/arg3-87.html
+1986-87,18,sportivo-dock-sud,34,3,6,25,16,71,12,Relegated; worst average,SRC:https://www.rsssf.org/tablesa/arg3-87.html

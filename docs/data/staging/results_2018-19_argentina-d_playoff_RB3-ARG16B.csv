@@ -1,0 +1,11 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2019-05-18,argentino-de-rosario-ar-unresolved,claypole-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg2019.html,"José Martín Olaeta, Rosario, S",reducido,quarterfinals,
+2019-05-18,puerto-nuevo-ar-unresolved,centro-espanol-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/arg2019.html,"Rubén Carlos Vallejos, Campana, B",reducido,quarterfinals,
+2019-05-18,liniers-1965,juventud-unida-san-miguel-1965,1,0,,SRC:https://www.rsssf.org/tablesa/arg2019.html,"Juan Antonio Arias, San Justo, B",reducido,quarterfinals,
+2019-05-18,real-pilar-ar-unresolved,atlas-ar-unresolved,4,1,,SRC:https://www.rsssf.org/tablesa/arg2019.html,"Municipal Carlos Barraza, Pilar, B",reducido,quarterfinals,
+2019-05-25,argentino-de-rosario-ar-unresolved,real-pilar-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg2019.html,"José Martín Olaeta, Rosario, S",reducido,semifinals-leg1,
+2019-05-25,centro-espanol-ar-unresolved,liniers-1965,0,2,,SRC:https://www.rsssf.org/tablesa/arg2019.html,"José María Moraños, Tapiales, B",reducido,semifinals-leg1,
+2019-06-01,liniers-1965,centro-espanol-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg2019.html,"Juan Antonio Arias, San Justo, B",reducido,semifinals-leg2,
+2019-06-01,real-pilar-ar-unresolved,argentino-de-rosario-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg2019.html,"Municipal Carlos Barraza, Pilar, B",reducido,semifinals-leg2,
+2019-06-08,real-pilar-ar-unresolved,liniers-1965,2,0,,SRC:https://www.rsssf.org/tablesa/arg2019.html,"Municipal Carlos Barraza, Pilar, B",reducido,final-leg1,
+2019-06-15,liniers-1965,real-pilar-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg2019.html,"Juan Antonio Arias, San Justo, B",reducido,final-leg2,

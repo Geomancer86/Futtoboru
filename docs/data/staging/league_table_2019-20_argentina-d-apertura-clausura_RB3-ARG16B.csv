@@ -1,0 +1,15 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2019-20,1,liniers-1965,19,14,1,4,31,17,42,"(First promotion - Qualification stage); printed points 42 differ from 3W+D of the printed results (43), difference -1",SRC:https://www.rsssf.org/tablesa/arg2020.html
+2019-20,2,atlas-ar-unresolved,19,11,3,5,26,14,36,(First promotion - Qualification stage),SRC:https://www.rsssf.org/tablesa/arg2020.html
+2019-20,3,claypole-ar-unresolved,17,9,4,4,20,11,31,(First promotion - Qualification stage),SRC:https://www.rsssf.org/tablesa/arg2020.html
+2019-20,4,sportivo-barracas,19,8,7,4,24,18,31,(First promotion - Qualification stage),SRC:https://www.rsssf.org/tablesa/arg2020.html
+2019-20,5,defensores-de-cambaceres-1965,19,8,5,6,34,26,29,(First promotion - Qualification stage),SRC:https://www.rsssf.org/tablesa/arg2020.html
+2019-20,6,deportivo-paraguayo-1965,18,8,4,6,23,19,28,(First promotion - Qualification stage),SRC:https://www.rsssf.org/tablesa/arg2020.html
+2019-20,7,lugano-ar-unresolved,19,5,10,4,12,14,25,(First promotion - Qualification stage),SRC:https://www.rsssf.org/tablesa/arg2020.html
+2019-20,8,juventud-unida-san-miguel-1965,19,7,3,9,21,28,24,(Second promotion - Qualification stage),SRC:https://www.rsssf.org/tablesa/arg2020.html
+2019-20,9,yupanqui-ar-unresolved,19,5,7,7,19,19,22,(Second promotion - Qualification stage),SRC:https://www.rsssf.org/tablesa/arg2020.html
+2019-20,10,centro-espanol-ar-unresolved,18,5,6,7,18,22,21,(Second promotion - Qualification stage),SRC:https://www.rsssf.org/tablesa/arg2020.html
+2019-20,11,puerto-nuevo-ar-unresolved,18,5,5,8,14,22,20,(Second promotion - Qualification stage),SRC:https://www.rsssf.org/tablesa/arg2020.html
+2019-20,12,central-ballester-ar-unresolved,19,4,6,9,17,24,12,"(Second promotion - Qualification stage); printed points 12 differ from 3W+D of the printed results (18), difference -6",SRC:https://www.rsssf.org/tablesa/arg2020.html
+2019-20,13,argentino-de-rosario-ar-unresolved,19,3,5,11,11,23,14,(Second promotion - Qualification stage),SRC:https://www.rsssf.org/tablesa/arg2020.html
+2019-20,14,muniz-ar-unresolved,18,3,4,11,12,25,13,(Second promotion - Qualification stage),SRC:https://www.rsssf.org/tablesa/arg2020.html

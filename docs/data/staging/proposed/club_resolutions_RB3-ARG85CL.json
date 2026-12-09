@@ -1,0 +1,3185 @@
+{
+  "batch": "RB3-ARG85CL",
+  "note": "Maps each -ar-unresolved id used by RB3-ARG85R/85B/85CD/88R/88B and not resolved by RB3-ARG73CL/77CL/81CL to a club id (shape of RB3-ARG81CL). uses = id uses in the CSVs of those five batches; seasons = season labels of the files.",
+  "resolutions": [
+    {
+      "unresolvedId": "8-de-diciembre-laguna-blanca-ar-unresolved",
+      "uses": 8,
+      "seasons": [
+        "1988"
+      ],
+      "resolution": "new club",
+      "clubId": "8-de-diciembre-laguna-blanca",
+      "name": "8 de Diciembre (Laguna Blanca)",
+      "town": "Laguna Blanca",
+      "province": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint88.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: Laguna Blanca. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "abrojal-pilar-ar-unresolved",
+      "uses": 12,
+      "seasons": [
+        "1986-87"
+      ],
+      "resolution": "new club",
+      "clubId": "abrojal-pilar",
+      "name": "Abrojal (Pilar)",
+      "town": "Pilar",
+      "province": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint87.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: Pilar. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "acerias-bragado-bragado-ar-unresolved",
+      "uses": 10,
+      "seasons": [
+        "1984-85"
+      ],
+      "resolution": "new club",
+      "clubId": "acerias-bragado-bragado",
+      "name": "Acerías Bragado (Bragado)",
+      "town": "Bragado",
+      "province": "Buenos Aires",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint85.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: Bragado, Buenos Aires. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "alem-obera-ar-unresolved",
+      "uses": 20,
+      "seasons": [
+        "1986-87"
+      ],
+      "resolution": "new club",
+      "clubId": "alem-obera",
+      "name": "Alem (Oberá)",
+      "town": "Oberá",
+      "province": "Misiones",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint87.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: Oberá, Misiones. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "alianza-deportivo-colon-cordoba-ar-unresolved",
+      "uses": 18,
+      "seasons": [
+        "1986-87"
+      ],
+      "resolution": "new club",
+      "clubId": "alianza-deportivo-colon-cordoba",
+      "name": "Alianza Dep. Colón (Córdoba)",
+      "town": "Córdoba",
+      "province": "Córdoba",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint87.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: Córdoba, Córdoba. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "all-boys-la-pampa-ar-unresolved",
+      "uses": 14,
+      "seasons": [
+        "1988"
+      ],
+      "resolution": "same club as an existing id",
+      "clubId": "all-boys-santa-rosa",
+      "confidence": "probable",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint88.html"
+      ],
+      "notes": "RB3-ARG85CL: printed \"All Boys (La Pampa)\" (RB3-ARG85R). Same club as `all-boys-santa-rosa` by name and town."
+    },
+    {
+      "unresolvedId": "almafuerte-canada-de-gomez-ar-unresolved",
+      "uses": 8,
+      "seasons": [
+        "1984-85"
+      ],
+      "resolution": "new club",
+      "clubId": "almafuerte-canada-de-gomez",
+      "name": "Almafuerte (Cañada de Gomez)",
+      "town": "Cañada de Gómez",
+      "province": "Santa Fe",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint85.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: Cañada de Gómez, Santa Fe. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "almirante-brown-ar-unresolved",
+      "uses": 8,
+      "seasons": [
+        "1986-87",
+        "1987-88"
+      ],
+      "resolution": "new club",
+      "clubId": "almirante-brown",
+      "name": "Almirante Brown (Zonal Sureste)",
+      "town": null,
+      "province": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint87.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: not printed. RSSSF prints only the name. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "almirante-brown-tucuman-ar-unresolved",
+      "uses": 8,
+      "seasons": [
+        "1988"
+      ],
+      "resolution": "new club",
+      "clubId": "almirante-brown-tucuman",
+      "name": "Almirante Brown (Tucumán)",
+      "town": "Lules",
+      "province": "Tucumán",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Almirante_Brown_(Lules)",
+        "https://www.rsssf.org/tablesa/argint88.html"
+      ],
+      "notes": "RB3-ARG85CL: Argentine club of the 1985-88 Interior/Primera B/C/D pages (RSSSF). Town: Lules, Tucumán. Es Wikipedia club article \"Club Atlético Almirante Brown (Lules)\": founded 7 Feb 1919. Taken because the lead names the same town/league as the printed form.",
+      "founded": 1919,
+      "foundedText": "7 Feb 1919"
+    },
+    {
+      "unresolvedId": "apinta-mercedes-ar-unresolved",
+      "uses": 26,
+      "seasons": [
+        "1984-85",
+        "1988"
+      ],
+      "resolution": "new club",
+      "clubId": "apinta-mercedes",
+      "name": "APINTA (Mercedes)",
+      "town": "Mercedes",
+      "province": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint85.html",
+        "https://www.rsssf.org/tablesa/argint88.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: Mercedes. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "argentino-de-merlo-ar-unresolved",
+      "uses": 136,
+      "seasons": [
+        "1985",
+        "1986",
+        "1986-87",
+        "1987-88",
+        "1988-89"
+      ],
+      "resolution": "new club",
+      "clubId": "argentino-de-merlo",
+      "name": "Argentino de Merlo (Merlo)",
+      "town": "Merlo",
+      "province": "Buenos Aires",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Argentino_(Merlo)",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_C_1986-87_(Argentina)",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_C_1987-88_(Argentina)",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_C_1986_(Argentina)",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_D_1985"
+      ],
+      "notes": "RB3-ARG85CL: Argentine club of the 1985-88 Interior/Primera B/C/D pages (RSSSF). Town: Merlo, Buenos Aires. Es Wikipedia club article \"Club Atlético Argentino (Merlo)\": founded 30 Aug 1906. Taken because the lead names the same town/league as the printed form.",
+      "founded": 1906,
+      "foundedText": "30 Aug 1906"
+    },
+    {
+      "unresolvedId": "argentino-de-rosario-ar-unresolved",
+      "uses": 206,
+      "seasons": [
+        "1985",
+        "1986",
+        "1986-87",
+        "1987-88",
+        "1988-89",
+        "1990-91"
+      ],
+      "resolution": "new club",
+      "clubId": "argentino-de-rosario",
+      "name": "Argentino de Rosario (Rosario)",
+      "town": "Rosario",
+      "province": "Santa Fe",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Argentino_(Rosario)",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_C_1987-88_(Argentina)",
+        "https://www.rsssf.org/tablesa/arg2-85.html",
+        "https://www.rsssf.org/tablesa/arg2-87.html",
+        "https://www.rsssf.org/tablesa/arg3-87.html"
+      ],
+      "notes": "RB3-ARG85CL: Argentine club of the 1985-88 Interior/Primera B/C/D pages (RSSSF). Town: Rosario, Santa Fe. Es Wikipedia club article \"Club Atlético Argentino (Rosario)\": founded 15 Jan 1912. Taken because the lead names the same town/league as the printed form.",
+      "founded": 1912,
+      "foundedText": "15 Jan 1912"
+    },
+    {
+      "unresolvedId": "argentino-del-sur-trelew-ar-unresolved",
+      "uses": 2,
+      "seasons": [
+        "1987-88"
+      ],
+      "resolution": "same club as another new record of this batch",
+      "clubId": "argentinos-del-sud-trelew",
+      "confidence": "probable",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg3-88.html"
+      ],
+      "notes": "RB3-ARG85CL: printed \"Argentino del Sur (Trelew)\" (RB3-ARG85B). Same club as `argentinos-del-sud-trelew` by name and town."
+    },
+    {
+      "unresolvedId": "argentino-marcos-juarez-ar-unresolved",
+      "uses": 34,
+      "seasons": [
+        "1986-87",
+        "1988"
+      ],
+      "resolution": "new club",
+      "clubId": "argentino-marcos-juarez",
+      "name": "Argentino (Marcos Juárez)",
+      "town": "Marcos Juárez",
+      "province": "Córdoba",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Argentino_(Marcos_Ju%C3%A1rez)",
+        "https://www.rsssf.org/tablesa/argint87.html",
+        "https://www.rsssf.org/tablesa/argint88.html"
+      ],
+      "notes": "RB3-ARG85CL: Argentine club of the 1985-88 Interior/Primera B/C/D pages (RSSSF). Town: Marcos Juárez, Córdoba. Es Wikipedia club article \"Club Atlético Argentino (Marcos Juárez)\": founded 9 Jul 1906. Taken because the lead names the same town/league as the printed form.",
+      "founded": 1906,
+      "foundedText": "9 Jul 1906"
+    },
+    {
+      "unresolvedId": "argentino-oeste-san-nicolas-ar-unresolved",
+      "uses": 35,
+      "seasons": [
+        "1986-87",
+        "1988",
+        "1989-90"
+      ],
+      "resolution": "new club",
+      "clubId": "argentino-oeste-san-nicolas",
+      "name": "Argentino Oeste (San Nicolas)",
+      "town": "San Nicolás de los Arroyos",
+      "province": "Buenos Aires",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg3-87.html",
+        "https://www.rsssf.org/tablesa/arg3-90.html",
+        "https://www.rsssf.org/tablesa/argint87.html",
+        "https://www.rsssf.org/tablesa/argint88.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85B, RB3-ARG85R, RB3-ARG88B). Town: San Nicolás de los Arroyos, Buenos Aires. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "argentino-pehuajo-ar-unresolved",
+      "uses": 13,
+      "seasons": [
+        "1988"
+      ],
+      "resolution": "new club",
+      "clubId": "argentino-pehuajo",
+      "name": "Argentino (Pehuajó)",
+      "town": "Pehuajó",
+      "province": "Buenos Aires",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint88.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: Pehuajó, Buenos Aires. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "argentino-san-carlos-centro-ar-unresolved",
+      "uses": 9,
+      "seasons": [
+        "1986-87"
+      ],
+      "resolution": "new club",
+      "clubId": "argentino-san-carlos-centro",
+      "name": "Argentino (San Carlos Centro)",
+      "town": "San Carlos Centro",
+      "province": "Santa Fe",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint87.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: San Carlos Centro, Santa Fe. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "argentino-san-nicolas-ar-unresolved",
+      "uses": 4,
+      "seasons": [
+        "1986"
+      ],
+      "resolution": "new club",
+      "clubId": "argentino-san-nicolas",
+      "name": "Argentino (San Nicolás)",
+      "town": "San Nicolás de los Arroyos",
+      "province": "Buenos Aires",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint86.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: San Nicolás de los Arroyos, Buenos Aires. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "argentinos-del-sud-trelew-ar-unresolved",
+      "uses": 16,
+      "seasons": [
+        "1988"
+      ],
+      "resolution": "new club",
+      "clubId": "argentinos-del-sud-trelew",
+      "name": "Argentinos del Sud (Trelew)",
+      "town": "Trelew",
+      "province": "Chubut",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Argentinos_del_Sud",
+        "https://www.rsssf.org/tablesa/argint88.html"
+      ],
+      "notes": "RB3-ARG85CL: Argentine club of the 1985-88 Interior/Primera B/C/D pages (RSSSF). Town: Trelew, Chubut. Es Wikipedia club article \"Club Social y Deportivo Argentinos del Sud\": founded 25 May 1930. Taken because the lead names the same town/league as the printed form.",
+      "founded": 1930,
+      "foundedText": "25 May 1930"
+    },
+    {
+      "unresolvedId": "arroyo-seco-a-c-santa-fe-ar-unresolved",
+      "uses": 18,
+      "seasons": [
+        "1986-87"
+      ],
+      "resolution": "new club",
+      "clubId": "arroyo-seco-a-c-santa-fe",
+      "name": "Arroyo Seco A.C. (Santa Fe)",
+      "town": "Arroyo Seco",
+      "province": "Santa Fe",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint87.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: Arroyo Seco, Santa Fe. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "arsenal-ar-unresolved",
+      "uses": 5,
+      "seasons": [
+        "1986-87"
+      ],
+      "resolution": "same club as an existing id",
+      "clubId": "arsenal-de-sarandi",
+      "confidence": "probable",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint87.html"
+      ],
+      "notes": "RB3-ARG85CL: printed \"Arsenal\" (RB3-ARG85R). Same club as `arsenal-de-sarandi` by name and town."
+    },
+    {
+      "unresolvedId": "atletico-2-de-mayo-dos-de-mayo-ar-unresolved",
+      "uses": 3,
+      "seasons": [
+        "1986-87"
+      ],
+      "resolution": "new club",
+      "clubId": "atletico-2-de-mayo-dos-de-mayo",
+      "name": "Atlético 2 de Mayo (Dos de Mayo)",
+      "town": "Dos de Mayo",
+      "province": "Misiones",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint87.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: Dos de Mayo, Misiones. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "atletico-argentino-tres-lomas-ar-unresolved",
+      "uses": 12,
+      "seasons": [
+        "1986-87"
+      ],
+      "resolution": "new club",
+      "clubId": "atletico-argentino-tres-lomas",
+      "name": "Atlético Argentino (Tres Lomas)",
+      "town": "Tres Lomas",
+      "province": "Buenos Aires",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint87.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: Tres Lomas, Buenos Aires. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "atletico-ceres-union-ceres-ar-unresolved",
+      "uses": 8,
+      "seasons": [
+        "1986-87"
+      ],
+      "resolution": "new club",
+      "clubId": "atletico-ceres-union-ceres",
+      "name": "Atlético Ceres (Unión Ceres)",
+      "town": "Ceres",
+      "province": "Santa Fe",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint87.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: Ceres, Santa Fe. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "atletico-colegiales-san-luis-ar-unresolved",
+      "uses": 5,
+      "seasons": [
+        "1986-87"
+      ],
+      "resolution": "same club as an existing id",
+      "clubId": "colegiales-villa-mercedes",
+      "confidence": "probable",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg3-87.html",
+        "https://www.rsssf.org/tablesa/argint87.html"
+      ],
+      "notes": "RB3-ARG85CL: printed \"Atlético Colegiales (San Luis)\" (RB3-ARG85B, RB3-ARG85R). Same club as `colegiales-villa-mercedes` by name and town."
+    },
+    {
+      "unresolvedId": "atletico-el-carmen-jujuy-ar-unresolved",
+      "uses": 12,
+      "seasons": [
+        "1984-85"
+      ],
+      "resolution": "new club",
+      "clubId": "atletico-el-carmen-jujuy",
+      "name": "Atlético El Carmen (Jujuy)",
+      "town": "El Carmen",
+      "province": "Jujuy",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint85.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: El Carmen, Jujuy. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "atletico-ledesma-libertador-gral-san-martin-ar-unresolved",
+      "uses": 32,
+      "seasons": [
+        "1984-85",
+        "1986-87"
+      ],
+      "resolution": "same club as an existing id",
+      "clubId": "atletico-ledesma-libertador-general-san-martin",
+      "confidence": "probable",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint85.html",
+        "https://www.rsssf.org/tablesa/argint87.html"
+      ],
+      "notes": "RB3-ARG85CL: printed \"Atlético Ledesma (Libertador Gral. San Martín)\" (RB3-ARG85R). Same club as `atletico-ledesma-libertador-general-san-martin` by name and town."
+    },
+    {
+      "unresolvedId": "atletico-mercedes-ar-unresolved",
+      "uses": 13,
+      "seasons": [
+        "1988"
+      ],
+      "resolution": "new club",
+      "clubId": "atletico-mercedes",
+      "name": "Atlético Mercedes (Mercedes)",
+      "town": "Mercedes",
+      "province": "Buenos Aires",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint88.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: Mercedes, Buenos Aires. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "atletico-mercedes-mercedes-ar-unresolved",
+      "uses": 8,
+      "seasons": [
+        "1986-87"
+      ],
+      "resolution": "same club as another new record of this batch",
+      "clubId": "atletico-mercedes",
+      "confidence": "probable",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint87.html"
+      ],
+      "notes": "RB3-ARG85CL: printed \"Atlético Mercedes (Mercedes)\" (RB3-ARG85R). Same club as `atletico-mercedes` by name and town."
+    },
+    {
+      "unresolvedId": "atletico-rio-grande-ar-unresolved",
+      "uses": 10,
+      "seasons": [
+        "1988"
+      ],
+      "resolution": "new club",
+      "clubId": "atletico-rio-grande",
+      "name": "Atlético Río Grande (Río Grande)",
+      "town": "Río Grande",
+      "province": "Tierra del Fuego",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint88.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: Río Grande, Tierra del Fuego. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "atletico-salta-salta-ar-unresolved",
+      "uses": 20,
+      "seasons": [
+        "1986"
+      ],
+      "resolution": "new club",
+      "clubId": "atletico-salta-salta",
+      "name": "Atlético Salta (Salta)",
+      "town": "Salta",
+      "province": "Salta",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint86.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: Salta, Salta. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "atletico-san-lorenzo-monte-caseros-ar-unresolved",
+      "uses": 8,
+      "seasons": [
+        "1986-87"
+      ],
+      "resolution": "new club",
+      "clubId": "atletico-san-lorenzo-monte-caseros",
+      "name": "Atl.San Lorenzo (Monte Caseros)",
+      "town": "Monte Caseros",
+      "province": "Corrientes",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint87.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: Monte Caseros, Corrientes. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "atletico-san-martin-mendoza-ar-unresolved",
+      "uses": 2,
+      "seasons": [
+        "1986"
+      ],
+      "resolution": "new club",
+      "clubId": "atletico-san-martin-mendoza",
+      "name": "Atlético San Martín (Mendoza)",
+      "town": null,
+      "province": "Mendoza",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint86.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: not printed, Mendoza. RSSSF prints only the name. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "atletico-sauce-colon-er-ar-unresolved",
+      "uses": 5,
+      "seasons": [
+        "1986-87"
+      ],
+      "resolution": "same club as an existing id",
+      "clubId": "sauce-colon",
+      "confidence": "probable",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint87.html"
+      ],
+      "notes": "RB3-ARG85CL: printed \"Atlético Sauce (Colón ER)\" (RB3-ARG85R). Same club as `sauce-colon` by name and town."
+    },
+    {
+      "unresolvedId": "atletico-uruguay-c-del-uruguay-ar-unresolved",
+      "uses": 10,
+      "seasons": [
+        "1986-87"
+      ],
+      "resolution": "new club",
+      "clubId": "atletico-uruguay-c-del-uruguay",
+      "name": "Atlético Uruguay (C.del Uruguay)",
+      "town": "Concepción del Uruguay",
+      "province": "Entre Ríos",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Uruguay",
+        "https://www.rsssf.org/tablesa/argint87.html"
+      ],
+      "notes": "RB3-ARG85CL: Argentine club of the 1985-88 Interior/Primera B/C/D pages (RSSSF). Town: Concepción del Uruguay, Entre Ríos. Es Wikipedia club article \"Club Atlético Uruguay\": founded 1 Sep 1904. Taken because the lead names the same town/league as the printed form.",
+      "founded": 1904,
+      "foundedText": "1 Sep 1904"
+    },
+    {
+      "unresolvedId": "atletico-villegas-gral-villegas-ar-unresolved",
+      "uses": 11,
+      "seasons": [
+        "1986-87"
+      ],
+      "resolution": "new club",
+      "clubId": "atletico-villegas-gral-villegas",
+      "name": "Atlético Villegas (Gral.Villegas)",
+      "town": "General Villegas",
+      "province": "Buenos Aires",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint87.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: General Villegas, Buenos Aires. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "azul-atheltic-azul-ar-unresolved",
+      "uses": 10,
+      "seasons": [
+        "1984-85"
+      ],
+      "resolution": "new club",
+      "clubId": "azul-atheltic-azul",
+      "name": "Azul Atheltic (Azul)",
+      "town": "Azul",
+      "province": "Buenos Aires",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint85.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: Azul, Buenos Aires. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "banco-provincia-paso-de-los-libres-ar-unresolved",
+      "uses": 14,
+      "seasons": [
+        "1984-85"
+      ],
+      "resolution": "new club",
+      "clubId": "banco-provincia-paso-de-los-libres",
+      "name": "Banco Provincia (Paso de los Libres)",
+      "town": "Paso de los Libres",
+      "province": "Corrientes",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint85.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: Paso de los Libres, Corrientes. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "bancruz-ar-unresolved",
+      "uses": 2,
+      "seasons": [
+        "1989-90"
+      ],
+      "resolution": "same club as an existing id",
+      "clubId": "bancruz-rio-gallegos",
+      "confidence": "probable",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg3-90.html"
+      ],
+      "notes": "RB3-ARG85CL: printed \"Bancruz (Río Gallegos)\" (RB3-ARG88B). Same club as `bancruz-rio-gallegos` by name and town."
+    },
+    {
+      "unresolvedId": "banda-norte-rio-iv-ar-unresolved",
+      "uses": 10,
+      "seasons": [
+        "1984-85"
+      ],
+      "resolution": "same club as an existing id",
+      "clubId": "banda-norte-rio-cuarto",
+      "confidence": "probable",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint85.html"
+      ],
+      "notes": "RB3-ARG85CL: printed \"Banda Norte (Río IV)\" (RB3-ARG85R). Same club as `banda-norte-rio-cuarto` by name and town."
+    },
+    {
+      "unresolvedId": "barraca-paso-de-los-libres-ar-unresolved",
+      "uses": 8,
+      "seasons": [
+        "1986-87"
+      ],
+      "resolution": "new club",
+      "clubId": "barraca-paso-de-los-libres",
+      "name": "Barraca (Paso de los Libres)",
+      "town": "Paso de los Libres",
+      "province": "Corrientes",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint87.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: Paso de los Libres, Corrientes. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "barrio-obrero-el-dorado-ar-unresolved",
+      "uses": 8,
+      "seasons": [
+        "1988"
+      ],
+      "resolution": "new club",
+      "clubId": "barrio-obrero-el-dorado",
+      "name": "Barrio Obrero (El Dorado)",
+      "town": "El Dorado",
+      "province": "Misiones",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint88.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: El Dorado, Misiones. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "belgrano-parana-ar-unresolved",
+      "uses": 36,
+      "seasons": [
+        "1986-87",
+        "1987-88",
+        "1988"
+      ],
+      "resolution": "new club",
+      "clubId": "belgrano-parana",
+      "name": "Belgrano (Paraná)",
+      "town": "Paraná",
+      "province": "Entre Ríos",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Belgrano_(Paran%C3%A1)",
+        "https://www.rsssf.org/tablesa/arg3-88.html",
+        "https://www.rsssf.org/tablesa/argint87.html",
+        "https://www.rsssf.org/tablesa/argint88.html"
+      ],
+      "notes": "RB3-ARG85CL: Argentine club of the 1985-88 Interior/Primera B/C/D pages (RSSSF). Town: Paraná, Entre Ríos. Es Wikipedia club article \"Club Atlético Belgrano (Paraná)\": founded 10 Jun 1911. Taken because the lead names the same town/league as the printed form.",
+      "founded": 1911,
+      "foundedText": "10 Jun 1911"
+    },
+    {
+      "unresolvedId": "berazategui-ar-unresolved",
+      "uses": 174,
+      "seasons": [
+        "1985",
+        "1986",
+        "1986-87",
+        "1987-88",
+        "1988-89",
+        "1990-91"
+      ],
+      "resolution": "new club",
+      "clubId": "berazategui",
+      "name": "Berazategui (Berazategui)",
+      "town": "Berazategui",
+      "province": "Buenos Aires",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Deportivo_Berazategui",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_C_1986-87_(Argentina)",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_C_1987-88_(Argentina)",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_C_1985_(Argentina)",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_C_1986_(Argentina)"
+      ],
+      "notes": "RB3-ARG85CL: Argentine club of the 1985-88 Interior/Primera B/C/D pages (RSSSF). Town: Berazategui, Buenos Aires. Es Wikipedia club article \"Club Deportivo Berazategui\": founding date not printed in the lead. Taken because the lead names the same town/league as the printed form."
+    },
+    {
+      "unresolvedId": "bernardo-ohiggings-rio-grande-ar-unresolved",
+      "uses": 10,
+      "seasons": [
+        "1986-87"
+      ],
+      "resolution": "new club",
+      "clubId": "bernardo-ohiggings-rio-grande",
+      "name": "Bernardo O'Higgings (Río Grande)",
+      "town": "Río Grande",
+      "province": "Tierra del Fuego",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint87.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: Río Grande, Tierra del Fuego. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "boca-juniors-anatuya-ar-unresolved",
+      "uses": 15,
+      "seasons": [
+        "1984-85",
+        "1986-87"
+      ],
+      "resolution": "new club",
+      "clubId": "boca-juniors-anatuya",
+      "name": "Boca Juniors (Añatuya)",
+      "town": "Añatuya",
+      "province": "Santiago del Estero",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint85.html",
+        "https://www.rsssf.org/tablesa/argint87.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: Añatuya, Santiago del Estero. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "boca-rio-gallegos-ar-unresolved",
+      "uses": 10,
+      "seasons": [
+        "1988"
+      ],
+      "resolution": "new club",
+      "clubId": "boca-rio-gallegos",
+      "name": "Boca (Río Gallegos)",
+      "town": "Río Gallegos",
+      "province": "Santa Cruz",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Boca_R%C3%ADo_Gallegos",
+        "https://www.rsssf.org/tablesa/argint88.html"
+      ],
+      "notes": "RB3-ARG85CL: Argentine club of the 1985-88 Interior/Primera B/C/D pages (RSSSF). Town: Río Gallegos, Santa Cruz. Es Wikipedia club article \"Club Boca Río Gallegos\": founded 1945. Taken because the lead names the same town/league as the printed form.",
+      "founded": 1945,
+      "foundedText": "1945"
+    },
+    {
+      "unresolvedId": "calchaqui-salta-ar-unresolved",
+      "uses": 20,
+      "seasons": [
+        "1986"
+      ],
+      "resolution": "new club",
+      "clubId": "calchaqui-salta",
+      "name": "Calchaquí (Salta)",
+      "town": null,
+      "province": "Salta",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint86.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: not printed, Salta. RSSSF prints only the name. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "canuelas-ar-unresolved",
+      "uses": 42,
+      "seasons": [
+        "1985",
+        "1986",
+        "1986-87",
+        "1987-88"
+      ],
+      "resolution": "new club",
+      "clubId": "canuelas",
+      "name": "Cañuelas (Cañuelas)",
+      "town": "Cañuelas",
+      "province": "Buenos Aires",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Ca%C3%B1uelas_F%C3%BAtbol_Club",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_1986-87",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_1987-88",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_D_1985",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_D_1986"
+      ],
+      "notes": "RB3-ARG85CL: Argentine club of the 1985-88 Interior/Primera B/C/D pages (RSSSF). Town: Cañuelas, Buenos Aires. Es Wikipedia club article \"Cañuelas Fútbol Club\": founding date not printed in the lead. Taken because the lead names the same town/league as the printed form."
+    },
+    {
+      "unresolvedId": "central-argentino-santiago-del-estero-ar-unresolved",
+      "uses": 20,
+      "seasons": [
+        "1986"
+      ],
+      "resolution": "new club",
+      "clubId": "central-argentino-santiago-del-estero",
+      "name": "Central Argentino",
+      "town": "La Banda",
+      "province": "Santiago del Estero",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Central_Argentino_(La_Banda)",
+        "https://www.rsssf.org/tablesa/argint86.html"
+      ],
+      "notes": "RB3-ARG85CL: Argentine club of the 1985-88 Interior/Primera B/C/D pages (RSSSF). Town: La Banda, Santiago del Estero. Es Wikipedia club article \"Club Atlético Central Argentino (La Banda)\": founded 12 Oct 1913. Taken because the lead names the same town/league as the printed form.",
+      "founded": 1913,
+      "foundedText": "12 Oct 1913"
+    },
+    {
+      "unresolvedId": "central-ballester-ar-unresolved",
+      "uses": 44,
+      "seasons": [
+        "1985",
+        "1986",
+        "1986-87",
+        "1987-88",
+        "1988-89"
+      ],
+      "resolution": "new club",
+      "clubId": "central-ballester",
+      "name": "Central Ballester (Villa Ballester)",
+      "town": "Villa Ballester",
+      "province": "Buenos Aires",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Central_Ballester",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_1986-87",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_1987-88",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_D_1985",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_D_1986"
+      ],
+      "notes": "RB3-ARG85CL: Argentine club of the 1985-88 Interior/Primera B/C/D pages (RSSSF). Town: Villa Ballester, Buenos Aires. Es Wikipedia club article \"Club Social y Deportivo Central Ballester\": founded 26 Oct 1974. Taken because the lead names the same town/league as the printed form.",
+      "founded": 1974,
+      "foundedText": "26 Oct 1974"
+    },
+    {
+      "unresolvedId": "centro-deportivo-rivadavia-mendoza-ar-unresolved",
+      "uses": 2,
+      "seasons": [
+        "1986"
+      ],
+      "resolution": "new club",
+      "clubId": "centro-deportivo-rivadavia-mendoza",
+      "name": "Centro Deportivo Rivadavia (Mendoza)",
+      "town": null,
+      "province": "Mendoza",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint86.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: not printed, Mendoza. RSSSF prints only the name. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "chanarense-chanar-ladeado-ar-unresolved",
+      "uses": 8,
+      "seasons": [
+        "1984-85"
+      ],
+      "resolution": "new club",
+      "clubId": "chanarense-chanar-ladeado",
+      "name": "Chañarense (Chañar Ladeado)",
+      "town": "Chañar Ladeado",
+      "province": "Santa Fe",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint85.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: Chañar Ladeado, Santa Fe. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "claypole-ar-unresolved",
+      "uses": 119,
+      "seasons": [
+        "1985",
+        "1986",
+        "1986-87",
+        "1987-88"
+      ],
+      "resolution": "new club",
+      "clubId": "claypole",
+      "name": "Claypole (Claypole)",
+      "town": "Claypole",
+      "province": "Buenos Aires",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Claypole",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_C_1986-87_(Argentina)",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_C_1987-88_(Argentina)",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_1986-87",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_D_1985"
+      ],
+      "notes": "RB3-ARG85CL: Argentine club of the 1985-88 Interior/Primera B/C/D pages (RSSSF). Town: Claypole, Buenos Aires. Es Wikipedia club article \"Club Atlético Claypole\": founded 1 Oct 1923. Taken because the lead names the same town/league as the printed form.",
+      "founded": 1923,
+      "foundedText": "1 Oct 1923"
+    },
+    {
+      "unresolvedId": "clodomira-santiago-del-estero-ar-unresolved",
+      "uses": 20,
+      "seasons": [
+        "1986"
+      ],
+      "resolution": "new club",
+      "clubId": "clodomira-santiago-del-estero",
+      "name": "Clodomira",
+      "town": "Clodomira",
+      "province": "Santiago del Estero",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Clodomira",
+        "https://www.rsssf.org/tablesa/argint86.html"
+      ],
+      "notes": "RB3-ARG85CL: Argentine club of the 1985-88 Interior/Primera B/C/D pages (RSSSF). Town: Clodomira, Santiago del Estero. Es Wikipedia club article \"Club Atlético Clodomira\": founding date not printed in the lead. Taken because the lead names the same town/league as the printed form."
+    },
+    {
+      "unresolvedId": "comercio-central-unidos-santiago-del-estero-ar-unresolved",
+      "uses": 20,
+      "seasons": [
+        "1986"
+      ],
+      "resolution": "new club",
+      "clubId": "comercio-central-unidos-santiago-del-estero",
+      "name": "Comercio Central Unidos",
+      "town": "Santiago del Estero",
+      "province": "Santiago del Estero",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Comercio_Central_Unidos",
+        "https://www.rsssf.org/tablesa/argint86.html"
+      ],
+      "notes": "RB3-ARG85CL: Argentine club of the 1985-88 Interior/Primera B/C/D pages (RSSSF). Town: Santiago del Estero, Santiago del Estero. Es Wikipedia club article \"Club Comercio Central Unidos\": founded 29 Mar 1932. Taken because the lead names the same town/league as the printed form.",
+      "founded": 1932,
+      "foundedText": "29 Mar 1932"
+    },
+    {
+      "unresolvedId": "concepcion-futbol-club-tucuman-ar-unresolved",
+      "uses": 22,
+      "seasons": [
+        "1985-86",
+        "1986-87"
+      ],
+      "resolution": "same club as an existing id",
+      "clubId": "concepcion-futbol-club-tucuman",
+      "confidence": "unverified",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg86.html",
+        "https://www.rsssf.org/tablesa/argint87.html"
+      ],
+      "notes": "RB3-ARG85CL: printed \"Concepción FC (Tucumán)\" (RB3-ARG85R). Same club as `concepcion-futbol-club-tucuman` by name and town."
+    },
+    {
+      "unresolvedId": "defensores-de-esquiu-valle-viejo-ar-unresolved",
+      "uses": 22,
+      "seasons": [
+        "1986-87"
+      ],
+      "resolution": "new club",
+      "clubId": "defensores-de-esquiu-valle-viejo",
+      "name": "Defensores de Esquiú (Valle Viejo)",
+      "town": "Valle Viejo",
+      "province": "Catamarca",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint87.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: Valle Viejo, Catamarca. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "deportivo-aberastain-san-juan-ar-unresolved",
+      "uses": 18,
+      "seasons": [
+        "1986-87"
+      ],
+      "resolution": "new club",
+      "clubId": "deportivo-aberastain-san-juan",
+      "name": "Deportivo Aberastain (San Juan)",
+      "town": "San Juan",
+      "province": "San Juan",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint87.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: San Juan, San Juan. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "deportivo-argentino-pehuajo-ar-unresolved",
+      "uses": 10,
+      "seasons": [
+        "1984-85"
+      ],
+      "resolution": "same club as another new record of this batch",
+      "clubId": "argentino-pehuajo",
+      "confidence": "probable",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint85.html"
+      ],
+      "notes": "RB3-ARG85CL: printed \"Deportivo Argentino (Pehuajó)\" (RB3-ARG85R). Same club as `argentino-pehuajo` by name and town."
+    },
+    {
+      "unresolvedId": "deportivo-armenio-ar-unresolved",
+      "uses": 286,
+      "seasons": [
+        "1985",
+        "1985-86",
+        "1986",
+        "1986-87",
+        "1987-88",
+        "1988-89",
+        "1989-90",
+        "1990-91"
+      ],
+      "resolution": "new club",
+      "clubId": "deportivo-armenio",
+      "name": "Deportivo Armenio (Ingeniero Maschwitz)",
+      "town": "Buenos Aires",
+      "province": "Buenos Aires",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Deportivo_Armenio",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_C_1985_(Argentina)",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_C_1986_(Argentina)",
+        "https://www.rsssf.org/tablesa/arg2-87.html",
+        "https://www.rsssf.org/tablesa/arg2-90.html"
+      ],
+      "notes": "RB3-ARG85CL: Argentine club of the 1985-88 Interior/Primera B/C/D pages (RSSSF). Town: Buenos Aires, Buenos Aires. Es Wikipedia club article \"Club Deportivo Armenio\": founded 2 Nov 1962. Taken because the lead names the same town/league as the printed form.",
+      "founded": 1962,
+      "foundedText": "2 Nov 1962"
+    },
+    {
+      "unresolvedId": "deportivo-galaxia-puerto-iguazu-ar-unresolved",
+      "uses": 2,
+      "seasons": [
+        "1990-91"
+      ],
+      "resolution": "new club",
+      "clubId": "deportivo-galaxia-puerto-iguazu",
+      "name": "Deportivo Galaxia (Puerto Iguazú)",
+      "town": "Puerto Iguazú",
+      "province": "Misiones",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg3-91.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG88B). Town: Puerto Iguazú, Misiones. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "deportivo-guaymallen-mendoza-ar-unresolved",
+      "uses": 2,
+      "seasons": [
+        "1986"
+      ],
+      "resolution": "new club",
+      "clubId": "deportivo-guaymallen-mendoza",
+      "name": "Deportivo Guaymallén",
+      "town": "Guaymallén",
+      "province": "Mendoza",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Deportivo_y_Social_Guaymall%C3%A9n",
+        "https://www.rsssf.org/tablesa/argint86.html"
+      ],
+      "notes": "RB3-ARG85CL: Argentine club of the 1985-88 Interior/Primera B/C/D pages (RSSSF). Town: Guaymallén, Mendoza. Es Wikipedia club article \"Club Deportivo y Social Guaymallén\": founding date not printed in the lead. Taken because the lead names the same town/league as the printed form."
+    },
+    {
+      "unresolvedId": "deportivo-la-dulce-estacion-la-dulce-ar-unresolved",
+      "uses": 11,
+      "seasons": [
+        "1986-87"
+      ],
+      "resolution": "new club",
+      "clubId": "deportivo-la-dulce-estacion-la-dulce",
+      "name": "Dep. La Dulce (Est.La Dulce)",
+      "town": "Estación La Dulce",
+      "province": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint87.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: Estación La Dulce. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "deportivo-laferrere-ar-unresolved",
+      "uses": 239,
+      "seasons": [
+        "1985",
+        "1986",
+        "1986-87",
+        "1987-88",
+        "1988-89",
+        "1989-90",
+        "1990-91"
+      ],
+      "resolution": "new club",
+      "clubId": "deportivo-laferrere",
+      "name": "Deportivo Laferrere (Laferrere)",
+      "town": "Gregorio de Laferrère",
+      "province": "Buenos Aires",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Social_y_Cultural_Deportivo_Laferrere",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_C_1986-87_(Argentina)",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_C_1987-88_(Argentina)",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_1986-87",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_D_1985"
+      ],
+      "notes": "RB3-ARG85CL: Argentine club of the 1985-88 Interior/Primera B/C/D pages (RSSSF). Town: Gregorio de Laferrère, Buenos Aires. Es Wikipedia club article \"Club Social y Cultural Deportivo Laferrere\": founded 9 Jul 1956. Taken because the lead names the same town/league as the printed form.",
+      "founded": 1956,
+      "foundedText": "9 Jul 1956"
+    },
+    {
+      "unresolvedId": "deportivo-merlo-ar-unresolved",
+      "uses": 243,
+      "seasons": [
+        "1985",
+        "1986",
+        "1986-87",
+        "1987-88",
+        "1988-89",
+        "1989-90",
+        "1990-91"
+      ],
+      "resolution": "new club",
+      "clubId": "deportivo-merlo",
+      "name": "Deportivo Merlo (Merlo)",
+      "town": "Merlo",
+      "province": "Buenos Aires",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Merlo",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_C_1986-87_(Argentina)",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_C_1985_(Argentina)",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_C_1986_(Argentina)",
+        "https://www.rsssf.org/tablesa/arg3-87.html"
+      ],
+      "notes": "RB3-ARG85CL: Argentine club of the 1985-88 Interior/Primera B/C/D pages (RSSSF). Town: Merlo, Buenos Aires. Es Wikipedia club article \"Club Social y Deportivo Merlo\": founded 8 Oct 1954. Taken because the lead names the same town/league as the printed form.",
+      "founded": 1954,
+      "foundedText": "8 Oct 1954"
+    },
+    {
+      "unresolvedId": "deportivo-norte-mar-del-plata-ar-unresolved",
+      "uses": 15,
+      "seasons": [
+        "1988",
+        "1988-89"
+      ],
+      "resolution": "new club",
+      "clubId": "deportivo-norte-mar-del-plata",
+      "name": "Deportivo Norte (Mar del Plata)",
+      "town": "Mar del Plata",
+      "province": "Buenos Aires",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Deportivo_Norte",
+        "https://www.rsssf.org/tablesa/arg3-89.html",
+        "https://www.rsssf.org/tablesa/argint88.html"
+      ],
+      "notes": "RB3-ARG85CL: Argentine club of the 1985-88 Interior/Primera B/C/D pages (RSSSF). Town: Mar del Plata, Buenos Aires. Es Wikipedia club article \"Club Deportivo Norte\": founding date not printed in the lead. Taken because the lead names the same town/league as the printed form."
+    },
+    {
+      "unresolvedId": "deportivo-tabacal-salta-ar-unresolved",
+      "uses": 20,
+      "seasons": [
+        "1986-87"
+      ],
+      "resolution": "same club as an existing id",
+      "clubId": "deportivo-tabacal-el-bermejo",
+      "confidence": "probable",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint87.html"
+      ],
+      "notes": "RB3-ARG85CL: printed \"Deportivo Tabacal (Salta)\" (RB3-ARG85R). Same club as `deportivo-tabacal-el-bermejo` by name and town."
+    },
+    {
+      "unresolvedId": "deportivo-urdinarrain-ar-unresolved",
+      "uses": 10,
+      "seasons": [
+        "1986-87"
+      ],
+      "resolution": "new club",
+      "clubId": "deportivo-urdinarrain",
+      "name": "Deportivo Urdinarrain (Urdinarrain)",
+      "town": "Urdinarrain",
+      "province": "Entre Ríos",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint87.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: Urdinarrain, Entre Ríos. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "dos-leones-frias-ar-unresolved",
+      "uses": 12,
+      "seasons": [
+        "1984-85"
+      ],
+      "resolution": "new club",
+      "clubId": "dos-leones-frias",
+      "name": "Dos Leones (Frías)",
+      "town": "Frías",
+      "province": "Santiago del Estero",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint85.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: Frías, Santiago del Estero. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "douglas-haig-ar-unresolved",
+      "uses": 229,
+      "seasons": [
+        "1985",
+        "1986-87",
+        "1987-88",
+        "1988-89",
+        "1989-90",
+        "1990-91"
+      ],
+      "resolution": "same club as an existing id",
+      "clubId": "douglas-haig-pergamino",
+      "confidence": "probable",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg2-87.html",
+        "https://www.rsssf.org/tablesa/arg2-88.html",
+        "https://www.rsssf.org/tablesa/arg2-89.html",
+        "https://www.rsssf.org/tablesa/arg2-90.html",
+        "https://www.rsssf.org/tablesa/arg2-91.html",
+        "https://www.rsssf.org/tablesa/argall.html"
+      ],
+      "notes": "RB3-ARG85CL: printed \"Douglas Haig (Pergamino)\" (RB3-ARG85B, RB3-ARG88B). Same club as `douglas-haig-pergamino` by name and town."
+    },
+    {
+      "unresolvedId": "el-expreso-el-trebol-ar-unresolved",
+      "uses": 26,
+      "seasons": [
+        "1986-87"
+      ],
+      "resolution": "new club",
+      "clubId": "el-expreso-el-trebol",
+      "name": "El Expreso (El Trébol)",
+      "town": "El Trébol",
+      "province": "Santa Fe",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint87.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: El Trébol, Santa Fe. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "el-expreso-san-jorge-ar-unresolved",
+      "uses": 8,
+      "seasons": [
+        "1984-85"
+      ],
+      "resolution": "new club",
+      "clubId": "el-expreso-san-jorge",
+      "name": "El Expreso (San Jorge)",
+      "town": "San Jorge",
+      "province": "Santa Fe",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint85.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: San Jorge, Santa Fe. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "el-linqueno-lincoln-ar-unresolved",
+      "uses": 12,
+      "seasons": [
+        "1986",
+        "1986-87"
+      ],
+      "resolution": "new club",
+      "clubId": "el-linqueno-lincoln",
+      "name": "El Linqueño (Lincoln)",
+      "town": "Lincoln",
+      "province": "Buenos Aires",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_El_Linque%C3%B1o",
+        "https://www.rsssf.org/tablesa/argint86.html",
+        "https://www.rsssf.org/tablesa/argint87.html"
+      ],
+      "notes": "RB3-ARG85CL: Argentine club of the 1985-88 Interior/Primera B/C/D pages (RSSSF). Town: Lincoln, Buenos Aires. Es Wikipedia club article \"Club Atlético El Linqueño\": founded 1915. Taken because the lead names the same town/league as the printed form.",
+      "founded": 1915,
+      "foundedText": "1915"
+    },
+    {
+      "unresolvedId": "el-ortondo-venado-tuerto-ar-unresolved",
+      "uses": 8,
+      "seasons": [
+        "1984-85"
+      ],
+      "resolution": "new club",
+      "clubId": "el-ortondo-venado-tuerto",
+      "name": "El Ortondo (Venado Tuerto)",
+      "town": "Venado Tuerto",
+      "province": "Santa Fe",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint85.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: Venado Tuerto, Santa Fe. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "el-porvenir-ar-unresolved",
+      "uses": 3,
+      "seasons": [
+        "1988"
+      ],
+      "resolution": "new club",
+      "clubId": "el-porvenir",
+      "name": "El Porvenir",
+      "town": "Gerli",
+      "province": "Buenos Aires",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_El_Porvenir",
+        "https://www.rsssf.org/tablesa/argint88.html"
+      ],
+      "notes": "RB3-ARG85CL: Argentine club of the 1985-88 Interior/Primera B/C/D pages (RSSSF). Town: Gerli, Buenos Aires. Es Wikipedia club article \"Club El Porvenir\": founded 11 Sep 1915. Taken because the lead names the same town/league as the printed form.",
+      "founded": 1915,
+      "foundedText": "11 Sep 1915"
+    },
+    {
+      "unresolvedId": "empalme-villa-constitucion-ar-unresolved",
+      "uses": 8,
+      "seasons": [
+        "1984-85"
+      ],
+      "resolution": "new club",
+      "clubId": "empalme-villa-constitucion",
+      "name": "Empalme (Villa Constitución)",
+      "town": "Empalme Villa Constitución",
+      "province": "Santa Fe",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Empalme",
+        "https://www.rsssf.org/tablesa/argint85.html"
+      ],
+      "notes": "RB3-ARG85CL: Argentine club of the 1985-88 Interior/Primera B/C/D pages (RSSSF). Town: Empalme Villa Constitución, Santa Fe. Es Wikipedia club article \"Club Atlético Empalme\": founded 11 Nov 1911. Taken because the lead names the same town/league as the printed form.",
+      "founded": 1911,
+      "foundedText": "11 Nov 1911"
+    },
+    {
+      "unresolvedId": "estrella-del-sur-caleta-olivia-ar-unresolved",
+      "uses": 10,
+      "seasons": [
+        "1986-87"
+      ],
+      "resolution": "new club",
+      "clubId": "estrella-del-sur-caleta-olivia",
+      "name": "Estrella del Sur (Caleta Olivia)",
+      "town": "Caleta Olivia",
+      "province": "Santa Cruz",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint87.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: Caleta Olivia, Santa Cruz. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "estudiantes-unidos-pehuajo-ar-unresolved",
+      "uses": 12,
+      "seasons": [
+        "1986-87"
+      ],
+      "resolution": "new club",
+      "clubId": "estudiantes-unidos-pehuajo",
+      "name": "Estudiantes Unidos (Pehuajó)",
+      "town": "Pehuajó",
+      "province": "Buenos Aires",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint87.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: Pehuajó, Buenos Aires. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "ever-ready-dolores-ar-unresolved",
+      "uses": 12,
+      "seasons": [
+        "1986-87"
+      ],
+      "resolution": "new club",
+      "clubId": "ever-ready-dolores",
+      "name": "Ever Ready (Dolores)",
+      "town": "Dolores",
+      "province": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint87.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: Dolores. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "fatima-viedma-ar-unresolved",
+      "uses": 8,
+      "seasons": [
+        "1986-87"
+      ],
+      "resolution": "new club",
+      "clubId": "fatima-viedma",
+      "name": "Fátima (Viedma)",
+      "town": "Viedma",
+      "province": "Río Negro",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint87.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: Viedma, Río Negro. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "fernandez-oro-ar-unresolved",
+      "uses": 3,
+      "seasons": [
+        "1989-90"
+      ],
+      "resolution": "new club",
+      "clubId": "fernandez-oro",
+      "name": "Fernández Oro (Fernández Oro)",
+      "town": "General Fernández Oro",
+      "province": "Río Negro",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg2-90.html",
+        "https://www.rsssf.org/tablesa/arg3-90.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG88B). Town: General Fernández Oro, Río Negro. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "ferro-general-pico-ar-unresolved",
+      "uses": 3,
+      "seasons": [
+        "1986"
+      ],
+      "resolution": "same club as an existing id",
+      "clubId": "ferro-carril-oeste-general-pico",
+      "confidence": "probable",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint86.html"
+      ],
+      "notes": "RB3-ARG85CL: printed \"Ferro (General Pico)\" (RB3-ARG85R). Same club as `ferro-carril-oeste-general-pico` by name and town."
+    },
+    {
+      "unresolvedId": "ferrocarril-oeste-trenque-lauquen-ar-unresolved",
+      "uses": 23,
+      "seasons": [
+        "1986-87"
+      ],
+      "resolution": "new club",
+      "clubId": "ferrocarril-oeste-trenque-lauquen",
+      "name": "Ferrocarril Oeste (Trenque Lauquen)",
+      "town": "Trenque Lauquen",
+      "province": "Buenos Aires",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint87.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: Trenque Lauquen, Buenos Aires. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "ferrocarril-urquiza-ar-unresolved",
+      "uses": 42,
+      "seasons": [
+        "1985",
+        "1986",
+        "1986-87",
+        "1987-88",
+        "1988-89"
+      ],
+      "resolution": "new club",
+      "clubId": "ferrocarril-urquiza",
+      "name": "Ferrocarril Urquiza (Villa Lynch)",
+      "town": null,
+      "province": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_1986-87",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_1987-88",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_D_1985",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_D_1986",
+        "https://es.wikipedia.org/wiki/Primera_D_(Argentina)"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85CD, RB3-ARG88B). Town: not printed. RSSSF prints only the name. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "ferroviario-corrientes-ar-unresolved",
+      "uses": 14,
+      "seasons": [
+        "1984-85"
+      ],
+      "resolution": "new club",
+      "clubId": "ferroviario-corrientes",
+      "name": "Ferroviario (Corrientes)",
+      "town": "Corrientes",
+      "province": "Corrientes",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Ferroviario_Corrientes_F%C3%BAtbol_Club",
+        "https://www.rsssf.org/tablesa/argint85.html"
+      ],
+      "notes": "RB3-ARG85CL: Argentine club of the 1985-88 Interior/Primera B/C/D pages (RSSSF). Town: Corrientes, Corrientes. Es Wikipedia club article \"Ferroviario Corrientes Fútbol Club\": founded 28 Jul 1938. Taken because the lead names the same town/league as the printed form.",
+      "founded": 1938,
+      "foundedText": "28 Jul 1938"
+    },
+    {
+      "unresolvedId": "general-belgrano-tapiales-ar-unresolved",
+      "uses": 37,
+      "seasons": [
+        "1985",
+        "1986",
+        "1986-87",
+        "1987-88"
+      ],
+      "resolution": "new club",
+      "clubId": "general-belgrano-tapiales",
+      "name": "Lugano (General Belgrano, Tapiales)",
+      "town": "Tapiales",
+      "province": "Buenos Aires",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Lugano",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_1986-87",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_1987-88",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_D_1985",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_D_1986"
+      ],
+      "notes": "RB3-ARG85CL: RB3-ARG85CD maps the Primera D 1986-88 \"Lugano\" (ground José María Moraños, Tapiales) to `general-belgrano-tapiales-ar-unresolved`: same town and ground, and the 1986 Apertura points match. Es Wikipedia club article \"Club Atlético Lugano\" fills the record: founded 18 Nov 1915, seat in Villa Lugano (Buenos Aires city), ground José María Moraños in Tapiales (La Matanza), Primera D champion 1987/88. The article does not print the name General Belgrano: that link stays an unsure pair.",
+      "founded": 1915,
+      "foundedText": "18 Nov 1915"
+    },
+    {
+      "unresolvedId": "general-guemes-rosario-de-la-frontera-ar-unresolved",
+      "uses": 12,
+      "seasons": [
+        "1984-85"
+      ],
+      "resolution": "new club",
+      "clubId": "general-guemes-rosario-de-la-frontera",
+      "name": "General Güemes (Rosario de la Frontera)",
+      "town": "Rosario de la Frontera",
+      "province": "Salta",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint85.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: Rosario de la Frontera, Salta. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "germinal-trelew-ar-unresolved",
+      "uses": 8,
+      "seasons": [
+        "1984-85"
+      ],
+      "resolution": "same club as an existing id",
+      "clubId": "germinal-rawson",
+      "confidence": "probable",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint85.html"
+      ],
+      "notes": "RB3-ARG85CL: printed \"Germinal (Trelew)\" (RB3-ARG85R). Same club as `germinal-rawson` by name and town."
+    },
+    {
+      "unresolvedId": "godoy-cruz-a-t-mendoza-ar-unresolved",
+      "uses": 2,
+      "seasons": [
+        "1986"
+      ],
+      "resolution": "same club as an existing id",
+      "clubId": "godoy-cruz-antonio-tomba",
+      "confidence": "probable",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint86.html"
+      ],
+      "notes": "RB3-ARG85CL: printed \"Godoy Cruz A.T.\" (RB3-ARG85R). Same club as `godoy-cruz-antonio-tomba` by name and town."
+    },
+    {
+      "unresolvedId": "grupo-universitario-tandil-ar-unresolved",
+      "uses": 15,
+      "seasons": [
+        "1986-87"
+      ],
+      "resolution": "new club",
+      "clubId": "grupo-universitario-tandil",
+      "name": "Grupo Universitario (Tandil)",
+      "town": "Tandil",
+      "province": "Buenos Aires",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Grupo_Universitario_(Tandil)",
+        "https://www.rsssf.org/tablesa/argint87.html"
+      ],
+      "notes": "RB3-ARG85CL: Argentine club of the 1985-88 Interior/Primera B/C/D pages (RSSSF). Town: Tandil, Buenos Aires. Es Wikipedia club article \"Club Grupo Universitario (Tandil)\": founding date not printed in the lead. Taken because the lead names the same town/league as the printed form."
+    },
+    {
+      "unresolvedId": "gutierrez-sport-club-mendoza-ar-unresolved",
+      "uses": 1,
+      "seasons": [
+        "1988-89"
+      ],
+      "resolution": "new club",
+      "clubId": "gutierrez-sport-club-mendoza",
+      "name": "Gutiérrez Sport Club (Mendoza)",
+      "town": "General Gutiérrez, Maipú",
+      "province": "Mendoza",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Guti%C3%A9rrez_Sport_Club",
+        "https://www.rsssf.org/tablesa/arg2-89.html"
+      ],
+      "notes": "RB3-ARG85CL: Argentine club of the 1985-88 Interior/Primera B/C/D pages (RSSSF). Town: General Gutiérrez, Maipú, Mendoza. Es Wikipedia club article \"Gutiérrez Sport Club\": founded 17 Jun 1923. Taken because the lead names the same town/league as the printed form.",
+      "founded": 1923,
+      "foundedText": "17 Jun 1923"
+    },
+    {
+      "unresolvedId": "huahuel-niyeo-ing-jacobacci-ar-unresolved",
+      "uses": 11,
+      "seasons": [
+        "1986-87"
+      ],
+      "resolution": "new club",
+      "clubId": "huahuel-niyeo-ing-jacobacci",
+      "name": "Huahuel Niyeo (Ing.Jacobacci)",
+      "town": "Ingeniero Jacobacci",
+      "province": "Río Negro",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint87.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: Ingeniero Jacobacci, Río Negro. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "huracan-chabas-ar-unresolved",
+      "uses": 8,
+      "seasons": [
+        "1986-87"
+      ],
+      "resolution": "same club as an existing id",
+      "clubId": "huracan-de-chabas-casilda",
+      "confidence": "probable",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint87.html"
+      ],
+      "notes": "RB3-ARG85CL: printed \"Huracán (Chabas)\" (RB3-ARG85R). Same club as `huracan-de-chabas-casilda` by name and town."
+    },
+    {
+      "unresolvedId": "huracan-fc-goya-ar-unresolved",
+      "uses": 8,
+      "seasons": [
+        "1986-87"
+      ],
+      "resolution": "same club as an existing id",
+      "clubId": "huracan-goya",
+      "confidence": "probable",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint87.html"
+      ],
+      "notes": "RB3-ARG85CL: printed \"Huracán FC (Goya)\" (RB3-ARG85R). Same club as `huracan-goya` by name and town."
+    },
+    {
+      "unresolvedId": "huracan-las-heras-mendoza-ar-unresolved",
+      "uses": 14,
+      "seasons": [
+        "1985",
+        "1986"
+      ],
+      "resolution": "new club",
+      "clubId": "huracan-las-heras-mendoza",
+      "name": "Huracán Las Heras (Mendoza)",
+      "town": "Las Heras",
+      "province": "Mendoza",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Hurac%C3%A1n_Las_Heras",
+        "https://www.rsssf.org/tablesa/arg85.html",
+        "https://www.rsssf.org/tablesa/argint85.html",
+        "https://www.rsssf.org/tablesa/argint86.html"
+      ],
+      "notes": "RB3-ARG85CL: Argentine club of the 1985-88 Interior/Primera B/C/D pages (RSSSF). Town: Las Heras, Mendoza. Es Wikipedia club article \"Club Atlético Huracán Las Heras\": founded 24 Dec 1939. Taken because the lead names the same town/league as the printed form.",
+      "founded": 1939,
+      "foundedText": "24 Dec 1939"
+    },
+    {
+      "unresolvedId": "independiente-daireaux-ar-unresolved",
+      "uses": 12,
+      "seasons": [
+        "1986-87"
+      ],
+      "resolution": "new club",
+      "clubId": "independiente-daireaux",
+      "name": "Independiente (Daireaux)",
+      "town": "Daireaux",
+      "province": "Buenos Aires",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint87.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: Daireaux, Buenos Aires. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "independiente-la-rioja-ar-unresolved",
+      "uses": 12,
+      "seasons": [
+        "1984-85"
+      ],
+      "resolution": "new club",
+      "clubId": "independiente-la-rioja",
+      "name": "Independiente (La Rioja)",
+      "town": "La Rioja",
+      "province": "La Rioja",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Independiente_(La_Rioja)",
+        "https://www.rsssf.org/tablesa/argint85.html"
+      ],
+      "notes": "RB3-ARG85CL: Argentine club of the 1985-88 Interior/Primera B/C/D pages (RSSSF). Town: La Rioja, La Rioja. Es Wikipedia club article \"Club Atlético Independiente (La Rioja)\": founding date not printed in the lead. Taken because the lead names the same town/league as the printed form."
+    },
+    {
+      "unresolvedId": "independiente-rio-gallegos-ar-unresolved",
+      "uses": 8,
+      "seasons": [
+        "1984-85"
+      ],
+      "resolution": "new club",
+      "clubId": "independiente-rio-gallegos",
+      "name": "Independiente (Río Gallegos)",
+      "town": "Río Gallegos",
+      "province": "Santa Cruz",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint85.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: Río Gallegos, Santa Cruz. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "independiente-san-jose-ar-unresolved",
+      "uses": 12,
+      "seasons": [
+        "1986-87"
+      ],
+      "resolution": "new club",
+      "clubId": "independiente-san-jose",
+      "name": "Independiente (San José)",
+      "town": "San José",
+      "province": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint87.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: San José. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "independiente-villa-obrera-ar-unresolved",
+      "uses": 9,
+      "seasons": [
+        "1986"
+      ],
+      "resolution": "new club",
+      "clubId": "independiente-villa-obrera",
+      "name": "Independiente (Villa Obrera)",
+      "town": "Villa Obrera, Chimbas",
+      "province": "San Juan",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Independiente_Villa_Obrera",
+        "https://www.rsssf.org/tablesa/argint86.html"
+      ],
+      "notes": "RB3-ARG85CL: Argentine club of the 1985-88 Interior/Primera B/C/D pages (RSSSF). Town: Villa Obrera, Chimbas, San Juan. Es Wikipedia club article \"Club Atlético Independiente Villa Obrera\": founded 11 Sep 1935. Taken because the lead names the same town/league as the printed form.",
+      "founded": 1935,
+      "foundedText": "11 Sep 1935"
+    },
+    {
+      "unresolvedId": "joaquin-v-gonzalez-chilecito-ar-unresolved",
+      "uses": 10,
+      "seasons": [
+        "1984-85"
+      ],
+      "resolution": "new club",
+      "clubId": "joaquin-v-gonzalez-chilecito",
+      "name": "Joaquín V. Gonzalez (Chilecito)",
+      "town": "Chilecito",
+      "province": "La Rioja",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint85.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: Chilecito, La Rioja. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "jorge-newbery-tandil-ar-unresolved",
+      "uses": 4,
+      "seasons": [
+        "1986"
+      ],
+      "resolution": "new club",
+      "clubId": "jorge-newbery-tandil",
+      "name": "Jorge Newbery (Tandil)",
+      "town": "Tandil",
+      "province": "Buenos Aires",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint86.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: Tandil, Buenos Aires. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "jorge-newbery-tucuman-ar-unresolved",
+      "uses": 38,
+      "seasons": [
+        "1984-85",
+        "1986-87",
+        "1988"
+      ],
+      "resolution": "same club as an existing id",
+      "clubId": "jorge-newbery-aguilares",
+      "confidence": "probable",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint85.html",
+        "https://www.rsssf.org/tablesa/argint87.html",
+        "https://www.rsssf.org/tablesa/argint88.html"
+      ],
+      "notes": "RB3-ARG85CL: printed \"Jorge Newbery (Tucumán)\" (RB3-ARG85R). Same club as `jorge-newbery-aguilares` by name and town."
+    },
+    {
+      "unresolvedId": "juventud-unida-charata-ar-unresolved",
+      "uses": 23,
+      "seasons": [
+        "1986-87"
+      ],
+      "resolution": "new club",
+      "clubId": "juventud-unida-charata",
+      "name": "Juventud Unida (Charata)",
+      "town": "Charata",
+      "province": "Chaco",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint87.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: Charata, Chaco. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "juventud-unida-humboldt-ar-unresolved",
+      "uses": 8,
+      "seasons": [
+        "1986-87"
+      ],
+      "resolution": "new club",
+      "clubId": "juventud-unida-humboldt",
+      "name": "Juventud Unida (Humboldt)",
+      "town": "Humboldt",
+      "province": "Santa Fe",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint87.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: Humboldt, Santa Fe. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "libertad-salta-ar-unresolved",
+      "uses": 20,
+      "seasons": [
+        "1986"
+      ],
+      "resolution": "new club",
+      "clubId": "libertad-salta",
+      "name": "Libertad (Salta)",
+      "town": null,
+      "province": "Salta",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint86.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: not printed, Salta. RSSSF prints only the name. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "los-del-clan-gral-madariaga-ar-unresolved",
+      "uses": 12,
+      "seasons": [
+        "1986-87"
+      ],
+      "resolution": "new club",
+      "clubId": "los-del-clan-gral-madariaga",
+      "name": "Los del Clan (Gral.Madariaga)",
+      "town": "General Madariaga",
+      "province": "Buenos Aires",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint87.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: General Madariaga, Buenos Aires. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "lujan-sport-club-mendoza-ar-unresolved",
+      "uses": 2,
+      "seasons": [
+        "1986"
+      ],
+      "resolution": "new club",
+      "clubId": "lujan-sport-club-mendoza",
+      "name": "Luján Sport Club",
+      "town": "Luján de Cuyo",
+      "province": "Mendoza",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Luj%C3%A1n_Sport_Club",
+        "https://www.rsssf.org/tablesa/argint86.html"
+      ],
+      "notes": "RB3-ARG85CL: Argentine club of the 1985-88 Interior/Primera B/C/D pages (RSSSF). Town: Luján de Cuyo, Mendoza. Es Wikipedia club article \"Luján Sport Club\": founded 15 Jul 1922. Taken because the lead names the same town/league as the printed form.",
+      "founded": 1922,
+      "foundedText": "15 Jul 1922"
+    },
+    {
+      "unresolvedId": "maria-grande-maria-grande-ar-unresolved",
+      "uses": 11,
+      "seasons": [
+        "1986-87"
+      ],
+      "resolution": "new club",
+      "clubId": "maria-grande-maria-grande",
+      "name": "María Grande (María Grande)",
+      "town": "María Grande",
+      "province": "Entre Ríos",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint87.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: María Grande, Entre Ríos. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "mechita-mechita-ar-unresolved",
+      "uses": 12,
+      "seasons": [
+        "1986-87"
+      ],
+      "resolution": "new club",
+      "clubId": "mechita-mechita",
+      "name": "Mechita (Mechita)",
+      "town": "Mechita",
+      "province": "Buenos Aires",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint87.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: Mechita, Buenos Aires. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "mercedes-del-progreso-mercedes-ar-unresolved",
+      "uses": 17,
+      "seasons": [
+        "1984-85"
+      ],
+      "resolution": "new club",
+      "clubId": "mercedes-del-progreso-mercedes",
+      "name": "Mercedes del Progreso (Mercedes)",
+      "town": "Mercedes",
+      "province": "Buenos Aires",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint85.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: Mercedes, Buenos Aires. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "mitre-salta-ar-unresolved",
+      "uses": 20,
+      "seasons": [
+        "1986"
+      ],
+      "resolution": "new club",
+      "clubId": "mitre-salta",
+      "name": "Mitre (Salta)",
+      "town": null,
+      "province": "Salta",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint86.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: not printed, Salta. RSSSF prints only the name. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "muniz-ar-unresolved",
+      "uses": 89,
+      "seasons": [
+        "1985",
+        "1986",
+        "1986-87",
+        "1987-88",
+        "1988-89"
+      ],
+      "resolution": "new club",
+      "clubId": "muniz",
+      "name": "Muñiz (Muñiz)",
+      "town": "Muñiz, San Miguel",
+      "province": "Buenos Aires",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Social_Cultural_y_Deportivo_Mu%C3%B1iz",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_C_1987-88_(Argentina)",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_1986-87",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_1987-88",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_C_1985_(Argentina)"
+      ],
+      "notes": "RB3-ARG85CL: Argentine club of the 1985-88 Interior/Primera B/C/D pages (RSSSF). Town: Muñiz, San Miguel, Buenos Aires. Es Wikipedia club article \"Club Social Cultural y Deportivo Muñiz\": founded 9 Jul 1932. Taken because the lead names the same town/league as the printed form.",
+      "founded": 1932,
+      "foundedText": "9 Jul 1932"
+    },
+    {
+      "unresolvedId": "pacifico-neuquen-ar-unresolved",
+      "uses": 10,
+      "seasons": [
+        "1988"
+      ],
+      "resolution": "same club as an existing id",
+      "clubId": "pacifico-neuquen",
+      "confidence": "probable",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint88.html"
+      ],
+      "notes": "RB3-ARG85CL: printed \"Pacífico (Neuquén)\" (RB3-ARG85R). Same club as `pacifico-neuquen` by name and town."
+    },
+    {
+      "unresolvedId": "parana-fc-san-pedro-ar-unresolved",
+      "uses": 21,
+      "seasons": [
+        "1984-85",
+        "1986-87"
+      ],
+      "resolution": "same club as an existing id",
+      "clubId": "parana-san-pedro",
+      "confidence": "probable",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint85.html",
+        "https://www.rsssf.org/tablesa/argint87.html"
+      ],
+      "notes": "RB3-ARG85CL: printed \"Paraná FC (San Pedro)\" (RB3-ARG85R). Same club as `parana-san-pedro` by name and town."
+    },
+    {
+      "unresolvedId": "patronato-parana-ar-unresolved",
+      "uses": 8,
+      "seasons": [
+        "1984-85"
+      ],
+      "resolution": "same club as an existing id",
+      "clubId": "club-atletico-patronato",
+      "confidence": "probable",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint85.html"
+      ],
+      "notes": "RB3-ARG85CL: printed \"Patronato (Paraná)\" (RB3-ARG85R). Same club as `club-atletico-patronato` by name and town."
+    },
+    {
+      "unresolvedId": "pellegrini-salta-ar-unresolved",
+      "uses": 20,
+      "seasons": [
+        "1986"
+      ],
+      "resolution": "new club",
+      "clubId": "pellegrini-salta",
+      "name": "Pellegrini (Salta)",
+      "town": null,
+      "province": "Salta",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint86.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: not printed, Salta. RSSSF prints only the name. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "penarol-belen-ar-unresolved",
+      "uses": 6,
+      "seasons": [
+        "1986-87"
+      ],
+      "resolution": "new club",
+      "clubId": "penarol-belen",
+      "name": "Peñarol (Belén)",
+      "town": "Belén",
+      "province": "Catamarca",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint87.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: Belén, Catamarca. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "penarol-mar-del-plata-ar-unresolved",
+      "uses": 4,
+      "seasons": [
+        "1986"
+      ],
+      "resolution": "new club",
+      "clubId": "penarol-mar-del-plata",
+      "name": "Peñarol (Mar del Plata)",
+      "town": "Mar del Plata",
+      "province": "Buenos Aires",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint86.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: Mar del Plata, Buenos Aires. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "petrolero-austral-rio-gallegos-ar-unresolved",
+      "uses": 10,
+      "seasons": [
+        "1986-87"
+      ],
+      "resolution": "new club",
+      "clubId": "petrolero-austral-rio-gallegos",
+      "name": "Petrolero Austral (Río Gallegos)",
+      "town": "Río Gallegos",
+      "province": "Santa Cruz",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint87.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: Río Gallegos, Santa Cruz. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "petroquimica-comodoro-rivadavia-ar-unresolved",
+      "uses": 2,
+      "seasons": [
+        "1990-91"
+      ],
+      "resolution": "new club",
+      "clubId": "petroquimica-comodoro-rivadavia",
+      "name": "Petroquímica (Comodoro Rivadavia)",
+      "town": "Comodoro Rivadavia",
+      "province": "Chubut",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg3-91.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG88B). Town: Comodoro Rivadavia, Chubut. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "prospero-palazzo-comodoro-rivadavia-ar-unresolved",
+      "uses": 2,
+      "seasons": [
+        "1988-89"
+      ],
+      "resolution": "new club",
+      "clubId": "prospero-palazzo-comodoro-rivadavia",
+      "name": "Próspero Palazzo (Comodoro Rivadavia)",
+      "town": "Comodoro Rivadavia",
+      "province": "Chubut",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg3-89.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG88B). Town: Comodoro Rivadavia, Chubut. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "provincial-pergamino-ar-unresolved",
+      "uses": 8,
+      "seasons": [
+        "1988"
+      ],
+      "resolution": "new club",
+      "clubId": "provincial-pergamino",
+      "name": "Provincial (Pergamino)",
+      "town": "Pergamino",
+      "province": "Buenos Aires",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint88.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: Pergamino, Buenos Aires. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "puerto-italiano-ar-unresolved",
+      "uses": 41,
+      "seasons": [
+        "1985",
+        "1986",
+        "1986-87",
+        "1987-88",
+        "1988-89"
+      ],
+      "resolution": "same club as another new record of this batch",
+      "clubId": "puerto-nuevo-campana",
+      "confidence": "probable",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_1986-87",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_1987-88",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_D_1985",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_D_1986",
+        "https://es.wikipedia.org/wiki/Primera_D_(Argentina)",
+        "https://www.rsssf.org/tablesa/argall.html"
+      ],
+      "notes": "RB3-ARG85CL: printed \"Puerto Nuevo (Campana)\" (RB3-ARG85CD, RB3-ARG88B). Same club as `puerto-nuevo-campana` by name and town."
+    },
+    {
+      "unresolvedId": "puerto-nuevo-campana-ar-unresolved",
+      "uses": 0,
+      "seasons": [
+        "1981",
+        "1982",
+        "1983"
+      ],
+      "resolution": "new club",
+      "clubId": "puerto-nuevo-campana",
+      "name": "Puerto Nuevo (Campana)",
+      "town": "Campana",
+      "province": "Buenos Aires",
+      "founded": 1939,
+      "foundedText": "12 Oct 1939",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Puerto_Nuevo",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_D_1981",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_1986-87",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_1987-88",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_D_1985"
+      ],
+      "notes": "Used by RB3-ARG81CD only (not in the five batches of this lane); resolved here as the fold target of puerto-italiano-ar-unresolved. RB3-ARG85CL: Argentine Primera D club of Campana, Buenos Aires. Es Wikipedia club article \"Club Atlético Puerto Nuevo\": founded 12 Oct 1939; Primera D Apertura 1993 champion. RB3-ARG81CD footnote: Puerto Nuevo renamed itself Puerto Italiano in 1984, so `puerto-nuevo-campana-ar-unresolved` (1981-83) and `puerto-italiano-ar-unresolved` (1984-88) are one club; the article itself does not print the rename."
+    },
+    {
+      "unresolvedId": "quilmes-tres-arroyos-ar-unresolved",
+      "uses": 12,
+      "seasons": [
+        "1986-87"
+      ],
+      "resolution": "new club",
+      "clubId": "quilmes-tres-arroyos",
+      "name": "Quilmes (Tres Arroyos)",
+      "town": "Tres Arroyos",
+      "province": "Buenos Aires",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Quilmes_(Tres_Arroyos)",
+        "https://www.rsssf.org/tablesa/argint87.html"
+      ],
+      "notes": "RB3-ARG85CL: Argentine club of the 1985-88 Interior/Primera B/C/D pages (RSSSF). Town: Tres Arroyos, Buenos Aires. Es Wikipedia club article \"Club Quilmes (Tres Arroyos)\": founded 1929. Taken because the lead names the same town/league as the printed form.",
+      "founded": 1929,
+      "foundedText": "1929"
+    },
+    {
+      "unresolvedId": "racing-club-colon-ar-unresolved",
+      "uses": 12,
+      "seasons": [
+        "1986-87"
+      ],
+      "resolution": "new club",
+      "clubId": "racing-club-colon",
+      "name": "Racing Club (Colón)",
+      "town": "Colón",
+      "province": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint87.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: Colón. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "racing-club-reconquista-ar-unresolved",
+      "uses": 8,
+      "seasons": [
+        "1986-87"
+      ],
+      "resolution": "same club as an existing id",
+      "clubId": "racing-reconquista",
+      "confidence": "probable",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint87.html"
+      ],
+      "notes": "RB3-ARG85CL: printed \"Racing Club (Reconquista)\" (RB3-ARG85R). Same club as `racing-reconquista` by name and town."
+    },
+    {
+      "unresolvedId": "regional-chaco-ar-unresolved",
+      "uses": 3,
+      "seasons": [
+        "1986"
+      ],
+      "resolution": "new club",
+      "clubId": "regional-chaco",
+      "name": "Regional",
+      "town": "Resistencia",
+      "province": "Chaco",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Regional",
+        "https://www.rsssf.org/tablesa/argint86.html"
+      ],
+      "notes": "RB3-ARG85CL: Argentine club of the 1985-88 Interior/Primera B/C/D pages (RSSSF). Town: Resistencia, Chaco. Es Wikipedia club article \"Club Atlético Regional\": founded 12 Oct 1933. Taken because the lead names the same town/league as the printed form.",
+      "founded": 1933,
+      "foundedText": "12 Oct 1933"
+    },
+    {
+      "unresolvedId": "rivadavia-san-antonio-de-areco-ar-unresolved",
+      "uses": 12,
+      "seasons": [
+        "1986-87"
+      ],
+      "resolution": "new club",
+      "clubId": "rivadavia-san-antonio-de-areco",
+      "name": "Rivadavia (San Antonio de Areco)",
+      "town": "San Antonio de Areco",
+      "province": "Buenos Aires",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint87.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: San Antonio de Areco, Buenos Aires. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "rolando-hertelendy-clorinda-ar-unresolved",
+      "uses": 12,
+      "seasons": [
+        "1984-85"
+      ],
+      "resolution": "new club",
+      "clubId": "rolando-hertelendy-clorinda",
+      "name": "Rolando Hertelendy (Clorinda)",
+      "town": "Clorinda",
+      "province": "Formosa",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint85.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: Clorinda, Formosa. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "san-francisco-arrecifes-ar-unresolved",
+      "uses": 12,
+      "seasons": [
+        "1986-87"
+      ],
+      "resolution": "new club",
+      "clubId": "san-francisco-arrecifes",
+      "name": "San Francisco (Arrecifes)",
+      "town": "Arrecifes",
+      "province": "Buenos Aires",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint87.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: Arrecifes, Buenos Aires. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "san-lorenzo-lujan-ar-unresolved",
+      "uses": 12,
+      "seasons": [
+        "1986-87"
+      ],
+      "resolution": "new club",
+      "clubId": "san-lorenzo-lujan",
+      "name": "San Lorenzo (Luján)",
+      "town": "Luján",
+      "province": "Buenos Aires",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint87.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: Luján, Buenos Aires. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "san-lorenzo-p-roque-saenz-pena-ar-unresolved",
+      "uses": 6,
+      "seasons": [
+        "1986-87"
+      ],
+      "resolution": "new club",
+      "clubId": "san-lorenzo-p-roque-saenz-pena",
+      "name": "San Lorenzo (P.Roque Saenz Peña)",
+      "town": "Presidencia Roque Sáenz Peña",
+      "province": "Chaco",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint87.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: Presidencia Roque Sáenz Peña, Chaco. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "san-lorenzo-viedma-ar-unresolved",
+      "uses": 8,
+      "seasons": [
+        "1984-85"
+      ],
+      "resolution": "new club",
+      "clubId": "san-lorenzo-viedma",
+      "name": "San Lorenzo (Viedma)",
+      "town": "Viedma",
+      "province": "Río Negro",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint85.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: Viedma, Río Negro. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "san-martin-ameghino-ar-unresolved",
+      "uses": 8,
+      "seasons": [
+        "1988"
+      ],
+      "resolution": "new club",
+      "clubId": "san-martin-ameghino",
+      "name": "San Martín (Ameghino)",
+      "town": "Ameghino",
+      "province": "Buenos Aires",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint88.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: Ameghino, Buenos Aires. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "san-martin-de-burzaco-ar-unresolved",
+      "uses": 62,
+      "seasons": [
+        "1985",
+        "1986",
+        "1986-87",
+        "1987-88"
+      ],
+      "resolution": "new club",
+      "clubId": "san-martin-de-burzaco",
+      "name": "San Martín (Burzaco)",
+      "town": "Burzaco",
+      "province": "Buenos Aires",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_San_Mart%C3%ADn",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_1986-87",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_1987-88",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_C_1985_(Argentina)",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_C_1986_(Argentina)"
+      ],
+      "notes": "RB3-ARG85CL: Argentine club of the 1985-88 Interior/Primera B/C/D pages (RSSSF). Town: Burzaco, Buenos Aires. Es Wikipedia club article \"Club Social y Deportivo San Martín\": founded 1 May 1936. Taken because the lead names the same town/league as the printed form.",
+      "founded": 1936,
+      "foundedText": "1 May 1936"
+    },
+    {
+      "unresolvedId": "san-martin-salta-ar-unresolved",
+      "uses": 20,
+      "seasons": [
+        "1986"
+      ],
+      "resolution": "new club",
+      "clubId": "san-martin-salta",
+      "name": "San Martín (Salta)",
+      "town": null,
+      "province": "Salta",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint86.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: not printed, Salta. RSSSF prints only the name. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "sarmiento-catamarca-ar-unresolved",
+      "uses": 6,
+      "seasons": [
+        "1988-89",
+        "1989-90",
+        "1990-91"
+      ],
+      "resolution": "same club as an existing id",
+      "clubId": "sarmiento-catamarca",
+      "confidence": "probable",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg3-89.html",
+        "https://www.rsssf.org/tablesa/arg3-90.html",
+        "https://www.rsssf.org/tablesa/arg3-91.html"
+      ],
+      "notes": "RB3-ARG85CL: printed \"Sarmiento (Catamarca)\" (RB3-ARG88B). Same club as `sarmiento-catamarca` by name and town."
+    },
+    {
+      "unresolvedId": "sarmiento-esperanza-ar-unresolved",
+      "uses": 8,
+      "seasons": [
+        "1984-85"
+      ],
+      "resolution": "new club",
+      "clubId": "sarmiento-esperanza",
+      "name": "Sarmiento (Esperanza)",
+      "town": "Esperanza",
+      "province": "Santa Fe",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint85.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: Esperanza, Santa Fe. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "sarmiento-leones-ar-unresolved",
+      "uses": 25,
+      "seasons": [
+        "1987-88",
+        "1988"
+      ],
+      "resolution": "same club as an existing id",
+      "clubId": "aeronautico-sarmiento-bell-ville",
+      "confidence": "probable",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg3-88.html",
+        "https://www.rsssf.org/tablesa/argint88.html"
+      ],
+      "notes": "RB3-ARG85CL: printed \"Sarmiento (Leones)\" (RB3-ARG85B, RB3-ARG85R). Same club as `aeronautico-sarmiento-bell-ville` by name and town."
+    },
+    {
+      "unresolvedId": "sauce-colon-er-ar-unresolved",
+      "uses": 28,
+      "seasons": [
+        "1986-87"
+      ],
+      "resolution": "same club as an existing id",
+      "clubId": "sauce-colon",
+      "confidence": "probable",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint87.html"
+      ],
+      "notes": "RB3-ARG85CL: printed \"Sauce (Colón - ER)\" (RB3-ARG85R). Same club as `sauce-colon` by name and town."
+    },
+    {
+      "unresolvedId": "social-vespucio-general-mosconi-ar-unresolved",
+      "uses": 8,
+      "seasons": [
+        "1988"
+      ],
+      "resolution": "new club",
+      "clubId": "social-vespucio-general-mosconi",
+      "name": "Social Vespucio (General Mosconi)",
+      "town": "General Mosconi",
+      "province": "Salta",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint88.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: General Mosconi, Salta. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "sol-de-america-campana-ar-unresolved",
+      "uses": 12,
+      "seasons": [
+        "1986-87"
+      ],
+      "resolution": "new club",
+      "clubId": "sol-de-america-campana",
+      "name": "Sol de América (Campana)",
+      "town": "Campana",
+      "province": "Buenos Aires",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint87.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: Campana, Buenos Aires. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "sol-de-america-formosa-ar-unresolved",
+      "uses": 13,
+      "seasons": [
+        "1988"
+      ],
+      "resolution": "new club",
+      "clubId": "sol-de-america-formosa",
+      "name": "Sol de América (Formosa)",
+      "town": "Formosa",
+      "province": "Formosa",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Sol_de_Am%C3%A9rica_(Formosa)",
+        "https://www.rsssf.org/tablesa/argint88.html"
+      ],
+      "notes": "RB3-ARG85CL: Argentine club of the 1985-88 Interior/Primera B/C/D pages (RSSSF). Town: Formosa, Formosa. Es Wikipedia club article \"Club Sol de América (Formosa)\": founding date not printed in the lead. Taken because the lead names the same town/league as the printed form."
+    },
+    {
+      "unresolvedId": "sol-de-mayo-viedma-ar-unresolved",
+      "uses": 25,
+      "seasons": [
+        "1986-87",
+        "1988"
+      ],
+      "resolution": "same club as an existing id",
+      "clubId": "sol-de-mayo-viedma",
+      "confidence": "probable",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint87.html",
+        "https://www.rsssf.org/tablesa/argint88.html"
+      ],
+      "notes": "RB3-ARG85CL: printed \"Sol de Mayo (Viedma)\" (RB3-ARG85R). Same club as `sol-de-mayo-viedma` by name and town."
+    },
+    {
+      "unresolvedId": "sp-gral-san-martin-formosa-ar-unresolved",
+      "uses": 2,
+      "seasons": [
+        "1989-90"
+      ],
+      "resolution": "same club as an existing id",
+      "clubId": "sportivo-general-san-martin-formosa",
+      "confidence": "probable",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg3-90.html"
+      ],
+      "notes": "RB3-ARG85CL: printed \"Sportivo General San Martín (Formosa)\" (RB3-ARG88B). Same club as `sportivo-general-san-martin-formosa` by name and town."
+    },
+    {
+      "unresolvedId": "sportivo-baradero-ar-unresolved",
+      "uses": 8,
+      "seasons": [
+        "1988"
+      ],
+      "resolution": "new club",
+      "clubId": "sportivo-baradero",
+      "name": "Sportivo Baradero (Baradero)",
+      "town": "Baradero",
+      "province": "Buenos Aires",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint88.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: Baradero, Buenos Aires. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "sportivo-desamparados-san-juan-ar-unresolved",
+      "uses": 16,
+      "seasons": [
+        "1986",
+        "1988"
+      ],
+      "resolution": "new club",
+      "clubId": "sportivo-desamparados-san-juan",
+      "name": "Sportivo Desamparados (San Juan)",
+      "town": "San Juan",
+      "province": "San Juan",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Sportivo_Desamparados",
+        "https://www.rsssf.org/tablesa/argint86.html",
+        "https://www.rsssf.org/tablesa/argint88.html"
+      ],
+      "notes": "RB3-ARG85CL: Argentine club of the 1985-88 Interior/Primera B/C/D pages (RSSSF). Town: San Juan, San Juan. Es Wikipedia club article \"Club Sportivo Desamparados\": founded 10 Sep 1919. Taken because the lead names the same town/league as the printed form.",
+      "founded": 1919,
+      "foundedText": "10 Sep 1919"
+    },
+    {
+      "unresolvedId": "sportivo-norte-rafaela-ar-unresolved",
+      "uses": 15,
+      "seasons": [
+        "1984-85"
+      ],
+      "resolution": "new club",
+      "clubId": "sportivo-norte-rafaela",
+      "name": "Sportivo Norte (Rafaela)",
+      "town": "Rafaela",
+      "province": "Santa Fe",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint85.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: Rafaela, Santa Fe. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "sportivo-penarol-san-juan-ar-unresolved",
+      "uses": 9,
+      "seasons": [
+        "1986"
+      ],
+      "resolution": "same club as an existing id",
+      "clubId": "penarol-san-juan",
+      "confidence": "probable",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint86.html"
+      ],
+      "notes": "RB3-ARG85CL: printed \"Sportivo Peñarol\" (RB3-ARG85R). Same club as `penarol-san-juan` by name and town."
+    },
+    {
+      "unresolvedId": "sportivo-piazza-azul-ar-unresolved",
+      "uses": 23,
+      "seasons": [
+        "1986-87"
+      ],
+      "resolution": "new club",
+      "clubId": "sportivo-piazza-azul",
+      "name": "Sportivo Piazza (Azul)",
+      "town": "Azul",
+      "province": "Buenos Aires",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint87.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: Azul, Buenos Aires. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "sportivo-roque-saenz-pena-ar-unresolved",
+      "uses": 12,
+      "seasons": [
+        "1984-85"
+      ],
+      "resolution": "same club as an existing id",
+      "clubId": "sportivo-roque-saenz-pena-chaco",
+      "confidence": "probable",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint85.html"
+      ],
+      "notes": "RB3-ARG85CL: printed \"Sportivo (Roque Saenz Peña)\" (RB3-ARG85R). Same club as `sportivo-roque-saenz-pena-chaco` by name and town."
+    },
+    {
+      "unresolvedId": "talleres-de-perico-jujuy-ar-unresolved",
+      "uses": 19,
+      "seasons": [
+        "1987-88",
+        "1988"
+      ],
+      "resolution": "same club as another new record of this batch",
+      "clubId": "talleres-perico",
+      "confidence": "probable",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg3-88.html",
+        "https://www.rsssf.org/tablesa/argint88.html"
+      ],
+      "notes": "RB3-ARG85CL: printed \"Talleres de Perico (Jujuy)\" (RB3-ARG85B, RB3-ARG85R). Same club as `talleres-perico` by name and town."
+    },
+    {
+      "unresolvedId": "talleres-frias-ar-unresolved",
+      "uses": 30,
+      "seasons": [
+        "1986-87",
+        "1988"
+      ],
+      "resolution": "new club",
+      "clubId": "talleres-frias",
+      "name": "Talleres (Frías)",
+      "town": "Frías",
+      "province": "Santiago del Estero",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Talleres_(Fr%C3%ADas)",
+        "https://www.rsssf.org/tablesa/argint87.html",
+        "https://www.rsssf.org/tablesa/argint88.html"
+      ],
+      "notes": "RB3-ARG85CL: Argentine club of the 1985-88 Interior/Primera B/C/D pages (RSSSF). Town: Frías, Santiago del Estero. Es Wikipedia club article \"Club Atlético Talleres (Frías)\": founded 15 Mar 1919. Taken because the lead names the same town/league as the printed form.",
+      "founded": 1919,
+      "foundedText": "15 Mar 1919"
+    },
+    {
+      "unresolvedId": "talleres-perico-ar-unresolved",
+      "uses": 4,
+      "seasons": [
+        "1986"
+      ],
+      "resolution": "new club",
+      "clubId": "talleres-perico",
+      "name": "Talleres (Perico)",
+      "town": "Perico",
+      "province": "Jujuy",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Talleres_(Perico)",
+        "https://www.rsssf.org/tablesa/argint86.html"
+      ],
+      "notes": "RB3-ARG85CL: Argentine club of the 1985-88 Interior/Primera B/C/D pages (RSSSF). Town: Perico, Jujuy. Es Wikipedia club article \"Club Atlético Talleres (Perico)\": founded 4 Apr 1944. Taken because the lead names the same town/league as the printed form.",
+      "founded": 1944,
+      "foundedText": "4 Apr 1944"
+    },
+    {
+      "unresolvedId": "tiro-federal-belen-ar-unresolved",
+      "uses": 15,
+      "seasons": [
+        "1988"
+      ],
+      "resolution": "new club",
+      "clubId": "tiro-federal-belen",
+      "name": "Tiro Federal (Belén)",
+      "town": "Belén",
+      "province": "Catamarca",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint88.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: Belén, Catamarca. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "traficos-old-boys-pergamino-ar-unresolved",
+      "uses": 13,
+      "seasons": [
+        "1986-87"
+      ],
+      "resolution": "new club",
+      "clubId": "traficos-old-boys-pergamino",
+      "name": "Traficos Old Boys (Pergamino)",
+      "town": "Pergamino",
+      "province": "Buenos Aires",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint87.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: Pergamino, Buenos Aires. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "tres-acequias-rivadavia-ar-unresolved",
+      "uses": 12,
+      "seasons": [
+        "1984-85"
+      ],
+      "resolution": "new club",
+      "clubId": "tres-acequias-rivadavia",
+      "name": "Tres Acequias (Rivadavia)",
+      "town": "Rivadavia",
+      "province": "Mendoza",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint85.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: Rivadavia, Mendoza. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "tres-algarrobos-tres-algarrobos-ar-unresolved",
+      "uses": 11,
+      "seasons": [
+        "1986-87"
+      ],
+      "resolution": "new club",
+      "clubId": "tres-algarrobos-tres-algarrobos",
+      "name": "Tres Algarrobos (Tres Algarrobos)",
+      "town": "Tres Algarrobos",
+      "province": "Buenos Aires",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint87.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: Tres Algarrobos, Buenos Aires. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "tricolores-la-plata-ar-unresolved",
+      "uses": 10,
+      "seasons": [
+        "1984-85"
+      ],
+      "resolution": "new club",
+      "clubId": "tricolores-la-plata",
+      "name": "Tricolores (La Plata)",
+      "town": "La Plata",
+      "province": "Buenos Aires",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint85.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: La Plata, Buenos Aires. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "trinidad-san-juan-ar-unresolved",
+      "uses": 11,
+      "seasons": [
+        "1986"
+      ],
+      "resolution": "new club",
+      "clubId": "trinidad-san-juan",
+      "name": "Trinidad",
+      "town": "Rawson",
+      "province": "San Juan",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Trinidad",
+        "https://www.rsssf.org/tablesa/argint86.html"
+      ],
+      "notes": "RB3-ARG85CL: Argentine club of the 1985-88 Interior/Primera B/C/D pages (RSSSF). Town: Rawson, San Juan. Es Wikipedia club article \"Club Atlético Trinidad\": founded 10 Mar 1980. Taken because the lead names the same town/league as the printed form.",
+      "founded": 1980,
+      "foundedText": "10 Mar 1980"
+    },
+    {
+      "unresolvedId": "tunuyan-sport-club-mendoza-ar-unresolved",
+      "uses": 12,
+      "seasons": [
+        "1984-85"
+      ],
+      "resolution": "new club",
+      "clubId": "tunuyan-sport-club-mendoza",
+      "name": "Tunuyán Sport Club (Mendoza)",
+      "town": "Tunuyán",
+      "province": "Mendoza",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint85.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: Tunuyán, Mendoza. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "unidos-de-olmos-lisandro-olmos-ar-unresolved",
+      "uses": 12,
+      "seasons": [
+        "1986-87"
+      ],
+      "resolution": "new club",
+      "clubId": "unidos-de-olmos-lisandro-olmos",
+      "name": "Unidos de Olmos (Lisandro Olmos)",
+      "town": "Lisandro Olmos, La Plata",
+      "province": "Buenos Aires",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Vecinal_Unidos_de_Olmos",
+        "https://www.rsssf.org/tablesa/argint87.html"
+      ],
+      "notes": "RB3-ARG85CL: Argentine club of the 1985-88 Interior/Primera B/C/D pages (RSSSF). Town: Lisandro Olmos, La Plata, Buenos Aires. Es Wikipedia club article \"Centro Vecinal Unidos de Olmos\": founding date not printed in the lead. Taken because the lead names the same town/league as the printed form."
+    },
+    {
+      "unresolvedId": "union-ceres-ar-unresolved",
+      "uses": 10,
+      "seasons": [
+        "1988"
+      ],
+      "resolution": "new club",
+      "clubId": "union-ceres",
+      "name": "Unión (Ceres)",
+      "town": "Ceres",
+      "province": "Santa Fe",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint88.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: Ceres, Santa Fe. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "union-deportivo-catriel-cipolletti-ar-unresolved",
+      "uses": 10,
+      "seasons": [
+        "1988"
+      ],
+      "resolution": "new club",
+      "clubId": "union-deportivo-catriel-cipolletti",
+      "name": "Unión Deportiva Catriel (Cipolletti)",
+      "town": "Cipolletti",
+      "province": "Río Negro",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint88.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: Cipolletti, Río Negro. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "union-la-rioja-ar-unresolved",
+      "uses": 20,
+      "seasons": [
+        "1986-87"
+      ],
+      "resolution": "same club as an existing id",
+      "clubId": "union-la-rioja",
+      "confidence": "probable",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint87.html"
+      ],
+      "notes": "RB3-ARG85CL: printed \"Unión (La Rioja)\" (RB3-ARG85R). Same club as `union-la-rioja` by name and town."
+    },
+    {
+      "unresolvedId": "union-progresista-villa-angela-ar-unresolved",
+      "uses": 6,
+      "seasons": [
+        "1986-87"
+      ],
+      "resolution": "new club",
+      "clubId": "union-progresista-villa-angela",
+      "name": "Unión Progresista (Villa Angela)",
+      "town": "Villa Ángela",
+      "province": "Chaco",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Uni%C3%B3n_Progresista",
+        "https://www.rsssf.org/tablesa/argint87.html"
+      ],
+      "notes": "RB3-ARG85CL: Argentine club of the 1985-88 Interior/Primera B/C/D pages (RSSSF). Town: Villa Ángela, Chaco. Es Wikipedia club article \"Club Unión Progresista\": founded 24 Aug 1926. Taken because the lead names the same town/league as the printed form.",
+      "founded": 1926,
+      "foundedText": "24 Aug 1926"
+    },
+    {
+      "unresolvedId": "union-santiago-santiago-del-estero-ar-unresolved",
+      "uses": 20,
+      "seasons": [
+        "1986"
+      ],
+      "resolution": "new club",
+      "clubId": "union-santiago-santiago-del-estero",
+      "name": "Unión Santiago",
+      "town": "Santiago del Estero",
+      "province": "Santiago del Estero",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Uni%C3%B3n_Santiago",
+        "https://www.rsssf.org/tablesa/argint86.html"
+      ],
+      "notes": "RB3-ARG85CL: Argentine club of the 1985-88 Interior/Primera B/C/D pages (RSSSF). Town: Santiago del Estero, Santiago del Estero. Es Wikipedia club article \"Club Atlético Unión Santiago\": founded 19 Dec 1982. Taken because the lead names the same town/league as the printed form.",
+      "founded": 1982,
+      "foundedText": "19 Dec 1982"
+    },
+    {
+      "unresolvedId": "universitario-tandil-ar-unresolved",
+      "uses": 9,
+      "seasons": [
+        "1986-87"
+      ],
+      "resolution": "same club as another new record of this batch",
+      "clubId": "grupo-universitario-tandil",
+      "confidence": "probable",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg3-87.html",
+        "https://www.rsssf.org/tablesa/argint87.html"
+      ],
+      "notes": "RB3-ARG85CL: printed \"Universitario (Tandil)\" (RB3-ARG85B, RB3-ARG85R). Same club as `grupo-universitario-tandil` by name and town."
+    },
+    {
+      "unresolvedId": "villa-san-antonio-salta-ar-unresolved",
+      "uses": 20,
+      "seasons": [
+        "1986"
+      ],
+      "resolution": "new club",
+      "clubId": "villa-san-antonio-salta",
+      "name": "Villa San Antonio",
+      "town": "Salta",
+      "province": "Salta",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Deportivo_Villa_San_Antonio",
+        "https://www.rsssf.org/tablesa/argint86.html"
+      ],
+      "notes": "RB3-ARG85CL: Argentine club of the 1985-88 Interior/Primera B/C/D pages (RSSSF). Town: Salta, Salta. Es Wikipedia club article \"Club Deportivo Villa San Antonio\": founded 17 Aug 1950. Taken because the lead names the same town/league as the printed form.",
+      "founded": 1950,
+      "foundedText": "17 Aug 1950"
+    },
+    {
+      "unresolvedId": "villa-san-carlos-ar-unresolved",
+      "uses": 85,
+      "seasons": [
+        "1985",
+        "1986",
+        "1986-87",
+        "1987-88"
+      ],
+      "resolution": "new club",
+      "clubId": "villa-san-carlos",
+      "name": "Villa San Carlos (Berisso)",
+      "town": "Berisso",
+      "province": "Buenos Aires",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Villa_San_Carlos",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_C_1986-87_(Argentina)",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_C_1987-88_(Argentina)",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_1986-87",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_1987-88"
+      ],
+      "notes": "RB3-ARG85CL: Argentine club of the 1985-88 Interior/Primera B/C/D pages (RSSSF). Town: Berisso, Buenos Aires. Es Wikipedia club article \"Club Atlético Villa San Carlos\": founded 25 Apr 1925. Taken because the lead names the same town/league as the printed form.",
+      "founded": 1925,
+      "foundedText": "25 Apr 1925"
+    },
+    {
+      "unresolvedId": "villa-union-santiago-del-estero-ar-unresolved",
+      "uses": 20,
+      "seasons": [
+        "1986"
+      ],
+      "resolution": "new club",
+      "clubId": "villa-union-santiago-del-estero",
+      "name": "Villa Unión (Santiago del Estero)",
+      "town": null,
+      "province": "Santiago del Estero",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint86.html"
+      ],
+      "notes": "RB3-ARG85CL stub (RB3-ARG85R). Town: not printed, Santiago del Estero. RSSSF prints only the name. No es Wikipedia club article found for it (MediaWiki search plus about 30 title guesses: Club Atlético / Club / Club Deportivo / Club Sportivo / Club Social y Deportivo ... + name, + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "yupanqui-ar-unresolved",
+      "uses": 41,
+      "seasons": [
+        "1985",
+        "1986",
+        "1986-87",
+        "1987-88"
+      ],
+      "resolution": "new club",
+      "clubId": "yupanqui",
+      "name": "Yupanqui (Ciudad Evita)",
+      "town": "Villa Lugano",
+      "province": "Ciudad Autónoma de Buenos Aires",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Yupanqui",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_1986-87",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_1987-88",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_D_1985",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_D_1986"
+      ],
+      "notes": "RB3-ARG85CL: Argentine club of the 1985-88 Interior/Primera B/C/D pages (RSSSF). Town: Villa Lugano, Ciudad Autónoma de Buenos Aires. Es Wikipedia club article \"Club Social y Deportivo Yupanqui\": founded 1935. Taken because the lead names the same town/league as the printed form.",
+      "founded": 1935,
+      "foundedText": "1935"
+    }
+  ]
+}

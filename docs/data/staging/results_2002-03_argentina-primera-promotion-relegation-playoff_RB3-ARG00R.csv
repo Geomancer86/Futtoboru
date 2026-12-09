@@ -1,0 +1,5 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2003-07-09,argentinos-juniors,nueva-chicago,0,1,,SRC:https://www.rsssf.org/tablesa/arg03.html,,promotion-relegation-playoff,first-leg,scorers as printed: Ceballos
+2003-07-09,club-atletico-san-martin-mendoza,talleres-cordoba,0,1,,SRC:https://www.rsssf.org/tablesa/arg03.html,,promotion-relegation-playoff,first-leg,scorers as printed: González
+2003-07-13,nueva-chicago,argentinos-juniors,2,0,,SRC:https://www.rsssf.org/tablesa/arg03.html,,promotion-relegation-playoff,second-leg,printed in capitals (the side that went through): NUEVA CHICAGO; scorers as printed: Santana (2)
+2003-07-13,talleres-cordoba,club-atletico-san-martin-mendoza,1,0,,SRC:https://www.rsssf.org/tablesa/arg03.html,,promotion-relegation-playoff,second-leg,printed in capitals (the side that went through): TALLERES (CBA); scorers as printed: Real

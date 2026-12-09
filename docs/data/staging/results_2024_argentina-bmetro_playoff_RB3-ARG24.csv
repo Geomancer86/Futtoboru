@@ -1,0 +1,16 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2024-11-09,club-atletico-los-andes,club-atletico-colegiales-argentina,0,0,,SRC:https://www.rsssf.org/tablesa/arg2024.html,"Eduardo Gallardón, Lomas de Zamora, B",promotion-final,,
+2024-11-16,club-atletico-colegiales-argentina,club-atletico-los-andes,2,0,,SRC:https://www.rsssf.org/tablesa/arg2024.html,"Club Atlético Colegiales, Florida Oeste, B",promotion-final,,
+2024-11-08,excursionistas-buenos-aires,club-atletico-ferrocarril-midland,1,1,,SRC:https://www.rsssf.org/tablesa/arg2024.html,"Coliseo del Bajo Belgrano, Belgrano, C",reducido-first-phase,,
+2024-11-10,argentino-de-merlo-ar-unresolved,argentino-de-quilmes,0,1,,SRC:https://www.rsssf.org/tablesa/arg2024.html,"Don Juan Carlos Brieva, Merlo, B",reducido-first-phase,,
+2024-11-10,sportivo-dock-sud,deportivo-armenio-ar-unresolved,0,2,,SRC:https://www.rsssf.org/tablesa/arg2024.html,"Estadio de los Inmigrantes, Dock Sud, B",reducido-first-phase,,
+2024-11-16,deportivo-armenio-ar-unresolved,sportivo-dock-sud,1,0,,SRC:https://www.rsssf.org/tablesa/arg2024.html,"República de Armenia, Ingeniero Maschwitz, B",reducido-first-phase,,
+2024-11-17,argentino-de-quilmes,argentino-de-merlo-ar-unresolved,3,1,,SRC:https://www.rsssf.org/tablesa/arg2024.html,"Argentino de Quilmes, Quilmes, B",reducido-first-phase,,
+2024-11-17,club-atletico-ferrocarril-midland,excursionistas-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg2024.html,"Ciudad de Libertad, Libertad, B",reducido-first-phase,,decided on penalties 2-4 (home-away); printed note: pso
+2024-11-23,excursionistas-buenos-aires,argentino-de-quilmes,0,0,,SRC:https://www.rsssf.org/tablesa/arg2024.html,"Coliseo del Bajo Belgrano, Belgrano, C",reducido-semi-finals,,
+2024-11-24,club-atletico-los-andes,deportivo-armenio-ar-unresolved,,,,SRC:https://www.rsssf.org/tablesa/arg2024.html,"abandoned at 0-0 in 59m, remaining time on 26 Nov, Eduardo Gallardón, Lomas de Zamora, B",reducido-semi-finals,,printed without a score: -
+2024-11-26,club-atletico-los-andes,deportivo-armenio-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/arg2024.html,"Eduardo Gallardón, Lomas de Zamora, B",reducido-semi-finals,,printed note: remaining time from 24 Nov
+2024-12-01,deportivo-armenio-ar-unresolved,club-atletico-los-andes,1,3,,SRC:https://www.rsssf.org/tablesa/arg2024.html,"República de Armenia, Ingeniero Maschwitz, B",reducido-semi-finals,,
+2024-12-02,argentino-de-quilmes,excursionistas-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg2024.html,"Argentino de Quilmes, Quilmes, B",reducido-semi-finals,,
+2024-12-07,club-atletico-los-andes,argentino-de-quilmes,1,0,,SRC:https://www.rsssf.org/tablesa/arg2024.html,"Eduardo Gallardón, Lomas de Zamora, B",reducido-final,,
+2024-12-14,argentino-de-quilmes,club-atletico-los-andes,1,0,,SRC:https://www.rsssf.org/tablesa/arg2024.html,"Argentino de Quilmes, Quilmes, B",reducido-final,,decided on penalties 4-5 (home-away); printed note: pso

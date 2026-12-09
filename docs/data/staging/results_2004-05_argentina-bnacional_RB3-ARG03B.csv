@@ -1,0 +1,381 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2004-08-12,nueva-chicago,tiro-federal-rosario,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,1,
+2004-08-14,club-atletico-sarmiento-junin,club-atletico-belgrano,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,1,
+2004-08-14,godoy-cruz-antonio-tomba,gimnasia-y-esgrima-de-jujuy,2,3,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,1,
+2004-08-14,defensa-y-justicia,comision-actividades-infantiles-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,1,
+2004-08-14,chacarita-juniors,club-atletico-union-santa-fe,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,1,
+2004-08-14,talleres-cordoba,club-el-porvenir,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,1,
+2004-08-14,club-atletico-defensores-de-belgrano,racing-cordoba-1965,2,3,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,1,
+2004-08-15,club-atletico-san-martin-san-juan,ferro-carril-oeste,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,1,
+2004-08-15,juventud-antoniana-salta,club-atletico-san-martin-mendoza,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,1,
+2004-08-16,club-atletico-de-rafaela,club-atletico-huracan,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,1,
+2004-08-19,talleres-cordoba,club-atletico-sarmiento-junin,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,2,
+2004-08-21,club-el-porvenir,club-atletico-de-rafaela,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,2,
+2004-08-21,club-atletico-huracan,juventud-antoniana-salta,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,2,
+2004-08-21,club-atletico-union-santa-fe,club-atletico-defensores-de-belgrano,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,2,
+2004-08-21,ferro-carril-oeste,defensa-y-justicia,4,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,2,
+2004-08-21,comision-actividades-infantiles-ar-unresolved,godoy-cruz-antonio-tomba,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,2,
+2004-08-21,tiro-federal-rosario,club-atletico-belgrano,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,2,
+2004-08-22,club-atletico-san-martin-mendoza,chacarita-juniors,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,2,
+2004-08-22,gimnasia-y-esgrima-de-jujuy,nueva-chicago,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,2,
+2004-08-23,racing-cordoba-1965,club-atletico-san-martin-san-juan,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,2,
+2004-08-26,juventud-antoniana-salta,club-el-porvenir,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,3,
+2004-08-28,club-atletico-sarmiento-junin,tiro-federal-rosario,2,4,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,3,
+2004-08-28,club-atletico-belgrano,gimnasia-y-esgrima-de-jujuy,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,3,
+2004-08-28,nueva-chicago,comision-actividades-infantiles-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,3,
+2004-08-28,godoy-cruz-antonio-tomba,ferro-carril-oeste,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,3,
+2004-08-28,defensa-y-justicia,racing-cordoba-1965,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,3,
+2004-08-28,club-atletico-defensores-de-belgrano,club-atletico-san-martin-mendoza,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,3,
+2004-08-28,club-atletico-de-rafaela,talleres-cordoba,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,3,
+2004-08-29,club-atletico-san-martin-san-juan,club-atletico-union-santa-fe,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,3,
+2004-08-30,chacarita-juniors,club-atletico-huracan,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,3,
+2004-09-02,ferro-carril-oeste,nueva-chicago,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,4,
+2004-09-03,club-atletico-de-rafaela,club-atletico-sarmiento-junin,4,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,4,
+2004-09-03,racing-cordoba-1965,godoy-cruz-antonio-tomba,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,4,
+2004-09-04,club-atletico-huracan,club-atletico-defensores-de-belgrano,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,4,
+2004-09-04,comision-actividades-infantiles-ar-unresolved,club-atletico-belgrano,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,4,
+2004-09-05,talleres-cordoba,juventud-antoniana-salta,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,4,
+2004-09-05,club-atletico-san-martin-mendoza,club-atletico-san-martin-san-juan,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,4,
+2004-09-05,club-atletico-union-santa-fe,defensa-y-justicia,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,4,
+2004-09-05,gimnasia-y-esgrima-de-jujuy,tiro-federal-rosario,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,4,
+2004-09-06,club-el-porvenir,chacarita-juniors,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,4,
+2004-09-09,club-atletico-san-martin-san-juan,club-atletico-huracan,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,5,
+2004-09-10,juventud-antoniana-salta,club-atletico-de-rafaela,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,5,
+2004-09-11,club-atletico-sarmiento-junin,gimnasia-y-esgrima-de-jujuy,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,5,
+2004-09-11,tiro-federal-rosario,comision-actividades-infantiles-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,5,
+2004-09-11,nueva-chicago,racing-cordoba-1965,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,5,
+2004-09-11,godoy-cruz-antonio-tomba,club-atletico-union-santa-fe,5,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,5,
+2004-09-11,defensa-y-justicia,club-atletico-san-martin-mendoza,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,5,
+2004-09-11,club-atletico-defensores-de-belgrano,club-el-porvenir,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,5,
+2004-09-11,chacarita-juniors,talleres-cordoba,1,4,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,5,
+2004-09-13,club-atletico-belgrano,ferro-carril-oeste,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,5,
+2004-09-16,club-atletico-union-santa-fe,nueva-chicago,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,6,
+2004-09-17,juventud-antoniana-salta,club-atletico-sarmiento-junin,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,6,
+2004-09-18,club-el-porvenir,club-atletico-san-martin-san-juan,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,6,
+2004-09-18,racing-cordoba-1965,club-atletico-belgrano,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,6,
+2004-09-18,ferro-carril-oeste,tiro-federal-rosario,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,6,
+2004-09-18,comision-actividades-infantiles-ar-unresolved,gimnasia-y-esgrima-de-jujuy,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,6,
+2004-09-19,talleres-cordoba,club-atletico-defensores-de-belgrano,0,3,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,6,
+2004-09-19,club-atletico-huracan,defensa-y-justicia,0,4,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,6,
+2004-09-19,club-atletico-san-martin-mendoza,godoy-cruz-antonio-tomba,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,6,
+2004-09-20,club-atletico-de-rafaela,chacarita-juniors,0,3,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,6,
+2004-09-24,gimnasia-y-esgrima-de-jujuy,ferro-carril-oeste,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,7,
+2004-09-24,club-atletico-san-martin-san-juan,talleres-cordoba,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,7,
+2004-09-25,club-atletico-sarmiento-junin,comision-actividades-infantiles-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,7,
+2004-09-25,tiro-federal-rosario,racing-cordoba-1965,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,7,
+2004-09-25,club-atletico-belgrano,club-atletico-union-santa-fe,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,7,
+2004-09-25,nueva-chicago,club-atletico-san-martin-mendoza,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,7,
+2004-09-25,defensa-y-justicia,club-el-porvenir,1,3,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,7,
+2004-09-25,club-atletico-defensores-de-belgrano,club-atletico-de-rafaela,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,7,
+2004-09-25,chacarita-juniors,juventud-antoniana-salta,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,7,
+2004-09-27,godoy-cruz-antonio-tomba,club-atletico-huracan,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,7,
+2004-09-30,club-atletico-san-martin-mendoza,club-atletico-belgrano,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,8,
+2004-10-01,juventud-antoniana-salta,club-atletico-defensores-de-belgrano,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,8,
+2004-10-01,club-atletico-de-rafaela,club-atletico-san-martin-san-juan,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,8,
+2004-10-01,racing-cordoba-1965,gimnasia-y-esgrima-de-jujuy,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,8,
+2004-10-01,ferro-carril-oeste,comision-actividades-infantiles-ar-unresolved,1,3,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,8,
+2004-10-02,chacarita-juniors,club-atletico-sarmiento-junin,2,3,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,8,
+2004-10-02,club-el-porvenir,godoy-cruz-antonio-tomba,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,8,
+2004-10-02,club-atletico-huracan,nueva-chicago,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,8,
+2004-10-02,club-atletico-union-santa-fe,tiro-federal-rosario,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,8,
+2004-10-04,talleres-cordoba,defensa-y-justicia,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,8,
+2004-10-07,club-atletico-defensores-de-belgrano,chacarita-juniors,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,9,
+2004-10-08,nueva-chicago,club-el-porvenir,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,9,
+2004-10-08,club-atletico-san-martin-san-juan,juventud-antoniana-salta,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,9,
+2004-10-09,godoy-cruz-antonio-tomba,talleres-cordoba,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,9,
+2004-10-10,comision-actividades-infantiles-ar-unresolved,racing-cordoba-1965,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,9,
+2004-10-10,gimnasia-y-esgrima-de-jujuy,club-atletico-union-santa-fe,3,2,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,9,
+2004-10-10,tiro-federal-rosario,club-atletico-san-martin-mendoza,5,2,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,9,
+2004-10-10,club-atletico-belgrano,club-atletico-huracan,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,9,
+2004-10-10,defensa-y-justicia,club-atletico-de-rafaela,1,3,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,9,
+2004-10-11,club-atletico-sarmiento-junin,ferro-carril-oeste,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,9,
+2004-10-15,juventud-antoniana-salta,defensa-y-justicia,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,10,
+2004-10-15,club-atletico-de-rafaela,godoy-cruz-antonio-tomba,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,10,
+2004-10-16,club-atletico-defensores-de-belgrano,club-atletico-sarmiento-junin,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,10,
+2004-10-16,chacarita-juniors,club-atletico-san-martin-san-juan,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,10,
+2004-10-16,club-el-porvenir,club-atletico-belgrano,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,10,
+2004-10-16,club-atletico-huracan,tiro-federal-rosario,1,4,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,10,
+2004-10-16,club-atletico-union-santa-fe,comision-actividades-infantiles-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,10,
+2004-10-17,talleres-cordoba,nueva-chicago,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,10,
+2004-10-17,club-atletico-san-martin-mendoza,gimnasia-y-esgrima-de-jujuy,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,10,
+2004-10-18,racing-cordoba-1965,ferro-carril-oeste,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,10,
+2004-10-21,defensa-y-justicia,chacarita-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,11,
+2004-10-22,club-atletico-san-martin-san-juan,club-atletico-defensores-de-belgrano,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,11,
+2004-10-23,club-atletico-sarmiento-junin,racing-cordoba-1965,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,11,
+2004-10-23,comision-actividades-infantiles-ar-unresolved,club-atletico-san-martin-mendoza,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,11,
+2004-10-23,tiro-federal-rosario,club-el-porvenir,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,11,
+2004-10-23,club-atletico-belgrano,talleres-cordoba,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,11,
+2004-10-23,nueva-chicago,club-atletico-de-rafaela,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,11,
+2004-10-23,godoy-cruz-antonio-tomba,juventud-antoniana-salta,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,11,
+2004-10-25,ferro-carril-oeste,club-atletico-union-santa-fe,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,11,
+2004-10-25,gimnasia-y-esgrima-de-jujuy,club-atletico-huracan,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,11,
+2004-10-28,juventud-antoniana-salta,nueva-chicago,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,12,
+2004-10-29,club-atletico-san-martin-san-juan,club-atletico-sarmiento-junin,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,12,
+2004-10-29,club-atletico-de-rafaela,club-atletico-belgrano,4,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,12,
+2004-10-30,club-atletico-defensores-de-belgrano,defensa-y-justicia,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,12,
+2004-10-30,chacarita-juniors,godoy-cruz-antonio-tomba,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,12,
+2004-10-30,club-el-porvenir,gimnasia-y-esgrima-de-jujuy,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,12,
+2004-10-30,club-atletico-huracan,comision-actividades-infantiles-ar-unresolved,4,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,12,
+2004-10-30,club-atletico-union-santa-fe,racing-cordoba-1965,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,12,
+2004-10-31,club-atletico-san-martin-mendoza,ferro-carril-oeste,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,12,
+2004-11-01,talleres-cordoba,tiro-federal-rosario,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,12,
+2004-11-04,ferro-carril-oeste,club-atletico-huracan,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,13,
+2004-11-05,racing-cordoba-1965,club-atletico-san-martin-mendoza,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,13,
+2004-11-06,club-atletico-sarmiento-junin,club-atletico-union-santa-fe,2,5,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,13,
+2004-11-06,comision-actividades-infantiles-ar-unresolved,club-el-porvenir,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,13,
+2004-11-06,gimnasia-y-esgrima-de-jujuy,talleres-cordoba,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,13,
+2004-11-06,club-atletico-belgrano,juventud-antoniana-salta,4,2,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,13,
+2004-11-06,nueva-chicago,chacarita-juniors,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,13,
+2004-11-06,godoy-cruz-antonio-tomba,club-atletico-defensores-de-belgrano,5,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,13,
+2004-11-06,defensa-y-justicia,club-atletico-san-martin-san-juan,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,13,
+2004-11-08,tiro-federal-rosario,club-atletico-de-rafaela,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,13,
+2004-11-11,chacarita-juniors,club-atletico-belgrano,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,14,
+2004-11-13,club-atletico-de-rafaela,gimnasia-y-esgrima-de-jujuy,3,2,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,14,
+2004-11-14,defensa-y-justicia,club-atletico-sarmiento-junin,4,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,14,
+2004-11-14,club-atletico-san-martin-san-juan,godoy-cruz-antonio-tomba,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,14,
+2004-11-14,juventud-antoniana-salta,tiro-federal-rosario,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,14,
+2004-11-14,talleres-cordoba,comision-actividades-infantiles-ar-unresolved,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,14,
+2004-11-14,club-atletico-san-martin-mendoza,club-atletico-union-santa-fe,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,14,
+2004-11-14,club-atletico-huracan,racing-cordoba-1965,4,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,14,
+2004-11-14,club-el-porvenir,ferro-carril-oeste,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,14,
+2004-11-15,club-atletico-defensores-de-belgrano,nueva-chicago,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,14,
+2004-11-18,ferro-carril-oeste,talleres-cordoba,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,15,
+2004-11-19,godoy-cruz-antonio-tomba,defensa-y-justicia,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,15,
+2004-11-20,club-atletico-sarmiento-junin,club-atletico-san-martin-mendoza,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,15,
+2004-11-20,club-atletico-union-santa-fe,club-atletico-huracan,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,15,
+2004-11-20,racing-cordoba-1965,club-el-porvenir,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,15,
+2004-11-20,comision-actividades-infantiles-ar-unresolved,club-atletico-de-rafaela,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,15,
+2004-11-20,nueva-chicago,club-atletico-san-martin-san-juan,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,15,
+2004-11-21,gimnasia-y-esgrima-de-jujuy,juventud-antoniana-salta,4,2,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,15,
+2004-11-21,club-atletico-belgrano,club-atletico-defensores-de-belgrano,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,15,
+2004-11-22,tiro-federal-rosario,chacarita-juniors,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,15,
+2004-11-25,club-el-porvenir,club-atletico-union-santa-fe,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,16,
+2004-11-26,club-atletico-san-martin-san-juan,club-atletico-belgrano,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,16,
+2004-11-27,godoy-cruz-antonio-tomba,club-atletico-sarmiento-junin,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,16,
+2004-11-27,club-atletico-defensores-de-belgrano,tiro-federal-rosario,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,16,
+2004-11-27,chacarita-juniors,gimnasia-y-esgrima-de-jujuy,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,16,
+2004-11-27,club-atletico-huracan,club-atletico-san-martin-mendoza,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,16,
+2004-11-28,defensa-y-justicia,nueva-chicago,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,16,
+2004-11-28,juventud-antoniana-salta,comision-actividades-infantiles-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,16,
+2004-11-28,talleres-cordoba,racing-cordoba-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,16,
+2004-11-29,club-atletico-de-rafaela,ferro-carril-oeste,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,16,
+2004-12-02,nueva-chicago,godoy-cruz-antonio-tomba,2,3,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,17,
+2004-12-03,club-atletico-san-martin-mendoza,club-el-porvenir,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,17,
+2004-12-04,club-atletico-sarmiento-junin,club-atletico-huracan,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,17,
+2004-12-04,racing-cordoba-1965,club-atletico-de-rafaela,3,3,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,17,
+2004-12-04,ferro-carril-oeste,juventud-antoniana-salta,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,17,
+2004-12-04,comision-actividades-infantiles-ar-unresolved,chacarita-juniors,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,17,
+2004-12-04,tiro-federal-rosario,club-atletico-san-martin-san-juan,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,17,
+2004-12-04,club-atletico-belgrano,defensa-y-justicia,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,17,
+2004-12-05,gimnasia-y-esgrima-de-jujuy,club-atletico-defensores-de-belgrano,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,17,
+2004-12-06,club-atletico-union-santa-fe,talleres-cordoba,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,17,
+2004-12-09,chacarita-juniors,ferro-carril-oeste,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,18,
+2004-12-10,juventud-antoniana-salta,racing-cordoba-1965,2,5,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,18,
+2004-12-11,nueva-chicago,club-atletico-sarmiento-junin,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,18,
+2004-12-11,godoy-cruz-antonio-tomba,club-atletico-belgrano,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,18,
+2004-12-11,defensa-y-justicia,tiro-federal-rosario,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,18,
+2004-12-11,club-atletico-san-martin-san-juan,gimnasia-y-esgrima-de-jujuy,4,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,18,
+2004-12-11,club-atletico-defensores-de-belgrano,comision-actividades-infantiles-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,18,
+2004-12-11,club-el-porvenir,club-atletico-huracan,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,18,
+2004-12-12,talleres-cordoba,club-atletico-san-martin-mendoza,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,18,
+2004-12-13,club-atletico-de-rafaela,club-atletico-union-santa-fe,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,18,
+2004-12-16,racing-cordoba-1965,chacarita-juniors,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,19,
+2004-12-17,club-atletico-union-santa-fe,juventud-antoniana-salta,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,19,
+2004-12-18,club-atletico-sarmiento-junin,club-el-porvenir,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,19,
+2004-12-18,club-atletico-huracan,talleres-cordoba,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,19,
+2004-12-18,club-atletico-san-martin-mendoza,club-atletico-de-rafaela,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,19,
+2004-12-18,ferro-carril-oeste,club-atletico-defensores-de-belgrano,2,4,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,19,
+2004-12-18,comision-actividades-infantiles-ar-unresolved,club-atletico-san-martin-san-juan,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,19,
+2004-12-18,gimnasia-y-esgrima-de-jujuy,defensa-y-justicia,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,19,
+2004-12-18,tiro-federal-rosario,godoy-cruz-antonio-tomba,4,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,19,
+2004-12-18,club-atletico-belgrano,nueva-chicago,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,apertura,19,
+2005-02-04,tiro-federal-rosario,nueva-chicago,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,1,as printed: Claudio Filosa 56
+2005-02-04,gimnasia-y-esgrima-de-jujuy,godoy-cruz-antonio-tomba,4,3,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,1,"as printed: Daniel Juárez 47, Julian Kmet 56, Marcelo Quinteros 64, Gabriel Ramón 82; Matías Gigli 16, 62, Leopoldo de la Vega 37"
+2005-02-04,club-atletico-san-martin-mendoza,juventud-antoniana-salta,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,1,"as printed: Carlos Coria 52, Leonardo Abálsamo 64"
+2005-02-05,comision-actividades-infantiles-ar-unresolved,defensa-y-justicia,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,1,as printed: José Tabares 8
+2005-02-05,club-el-porvenir,talleres-cordoba,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,1,as printed: Gastón Tosi 7; Héctor Silva 31
+2005-02-05,club-atletico-huracan,club-atletico-de-rafaela,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,1,"as printed: Nahuel Fioretto 62; Franco Mendoza 28p, 61"
+2005-02-05,club-atletico-union-santa-fe,chacarita-juniors,4,4,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,1,"as printed: César Pereyra 32, 45, 80, Daniel Bazán Vera 75; Leonardo Ramos 15, Luis Cerutti 48, Nicolás Sartori 52, Ignacio Piatti 62"
+2005-02-05,racing-cordoba-1965,club-atletico-defensores-de-belgrano,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,1,"as printed: Darío Zárate 50; Matías Oyola 19, 39"
+2005-02-06,club-atletico-belgrano,club-atletico-sarmiento-junin,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,1,"as printed: Adrián Avalos 33, Ezequiel Arriola 67, Maximiliano Bevacqua 79"
+2005-02-07,ferro-carril-oeste,club-atletico-san-martin-san-juan,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,1,"as printed: Juan Pablo Caffa 38; Cristian Verón 24, Cristian Favre 75"
+2005-02-10,club-atletico-defensores-de-belgrano,club-atletico-union-santa-fe,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,2,as printed: Daniel Bazán Vera 83
+2005-02-11,club-atletico-de-rafaela,club-el-porvenir,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,2,as printed: Sergio Marclay 75
+2005-02-11,club-atletico-sarmiento-junin,talleres-cordoba,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,2,as printed: Eduardo Escobar 58; Héctor Silva 24
+2005-02-11,club-atletico-san-martin-san-juan,racing-cordoba-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,2,as printed: Rubén Ferrer 82; Mauro Poy 18
+2005-02-12,nueva-chicago,gimnasia-y-esgrima-de-jujuy,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,2,"as printed: Uriel Pérez 18, 57; Daniel Juárez 4, 83"
+2005-02-12,defensa-y-justicia,ferro-carril-oeste,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,2,as printed: Cristian Saboredo 51; Mariano Campodónico 26pen
+2005-02-12,chacarita-juniors,club-atletico-san-martin-mendoza,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,2,as printed: Ignacio Piatti 83; Cristian Zárate 73
+2005-02-12,godoy-cruz-antonio-tomba,comision-actividades-infantiles-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,2,
+2005-02-13,juventud-antoniana-salta,club-atletico-huracan,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,2,as printed: Cristian Alfaro 34pen
+2005-02-14,club-atletico-belgrano,tiro-federal-rosario,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,2,as printed: Raúl Gordillo 63
+2005-02-17,club-el-porvenir,juventud-antoniana-salta,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,3,"as printed: Miguel Abad 42, Leonel Natalicchio 67; Hernán Boyero 70"
+2005-02-18,club-atletico-union-santa-fe,club-atletico-san-martin-san-juan,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,3,"as printed: Sebastián García 19, César Pereyra 44; Rubén Ferrer 78"
+2005-02-18,racing-cordoba-1965,defensa-y-justicia,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,3,as printed: Daniel Kesman 63
+2005-02-18,club-atletico-san-martin-mendoza,club-atletico-defensores-de-belgrano,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,3,"as printed: Gastón Negri 9, Carlos Coria 61, Leonardo Abálsamo 74"
+2005-02-19,comision-actividades-infantiles-ar-unresolved,nueva-chicago,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,3,"as printed: Víctor Zwenger 47, Martín Cabrera 49; Uriel Pérez 87"
+2005-02-19,club-atletico-huracan,chacarita-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,3,as printed: Nahuel Fioretto 85; Facundo Parra 47
+2005-02-19,tiro-federal-rosario,club-atletico-sarmiento-junin,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,3,
+2005-02-19,ferro-carril-oeste,godoy-cruz-antonio-tomba,4,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,3,"as printed: Mariano Campodónico 43, 45pen, Diego Cochas 46, Iván Juárez 88; Daniel Giménez 21"
+2005-02-20,gimnasia-y-esgrima-de-jujuy,club-atletico-belgrano,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,3,as printed: Aquilino Villalba 19
+2005-02-21,talleres-cordoba,club-atletico-de-rafaela,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,3,as printed: Héctor Silva 75; Néstor Agotegaray 91
+2005-02-24,nueva-chicago,ferro-carril-oeste,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,4,as printed: Fabricio Simone 38; Mariano Campodónico 53
+2005-02-25,club-atletico-san-martin-san-juan,club-atletico-san-martin-mendoza,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,4,"as printed: Rubén Ferrer 37; Cristian Zárate 1, Gastón Negri 53"
+2005-02-26,club-atletico-defensores-de-belgrano,club-atletico-huracan,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,4,as printed: Darío Marra 31
+2005-02-26,tiro-federal-rosario,gimnasia-y-esgrima-de-jujuy,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,4,as printed: Pablo Vacaría 28; Gustavo Balvorín 19p
+2005-02-26,defensa-y-justicia,club-atletico-union-santa-fe,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,4,as printed: Gonzalo Klusener 14; Roberto Trotta 87p
+2005-02-26,godoy-cruz-antonio-tomba,racing-cordoba-1965,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,4,"as printed: Matías Gigli 49, Leopoldo de la Vega 88; Darío Gigena 69p"
+2005-02-26,club-atletico-sarmiento-junin,club-atletico-de-rafaela,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,4,as printed: Fernando Sánchez 40; Fernando Méndez 57
+2005-02-27,juventud-antoniana-salta,talleres-cordoba,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,4,"as printed: Alex Rodríguez 7; Hernán Biasotto 24, Héctor Silva 91"
+2005-02-27,club-atletico-belgrano,comision-actividades-infantiles-ar-unresolved,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,4,"as printed: Matías Porcari 60, Maximiliano Bevacqua 80; Franco Asencio 38, José Tabares 66"
+2005-02-28,chacarita-juniors,club-el-porvenir,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,4,as printed: Gabriel Marra 29og; Gastón Tosi 69
+2005-03-03,club-atletico-de-rafaela,juventud-antoniana-salta,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,5,"as printed: Franco Mendoza 19, Sergio Marclay 64; Alex Rodríguez 66"
+2005-03-04,club-atletico-union-santa-fe,godoy-cruz-antonio-tomba,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,5,
+2005-03-04,racing-cordoba-1965,nueva-chicago,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,5,
+2005-03-05,comision-actividades-infantiles-ar-unresolved,tiro-federal-rosario,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,5,
+2005-03-05,ferro-carril-oeste,club-atletico-belgrano,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,5,as printed: Diego Cochas 10; Fernando Gatti 30
+2005-03-05,club-atletico-huracan,club-atletico-san-martin-san-juan,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,5,as printed: Nahuel Fioretto 91
+2005-03-05,club-el-porvenir,club-atletico-defensores-de-belgrano,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,5,as printed: Juan Fontana 63
+2005-03-06,gimnasia-y-esgrima-de-jujuy,club-atletico-sarmiento-junin,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,5,"as printed: Gonzalo Martínez 3og, Aquilino Villalba 25; Fernando Ochoaizpur 46"
+2005-03-06,talleres-cordoba,chacarita-juniors,5,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,5,"as printed: Facundo Erpen 30, Cristian Devaillis 37, Gustavo Bartelt 44, Héctor Silva 54pen, Marco Ballarino 71; Darío Fernández 82"
+2005-03-07,club-atletico-san-martin-mendoza,defensa-y-justicia,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,5,as printed: Gastón Negri 78
+2005-03-10,club-atletico-defensores-de-belgrano,talleres-cordoba,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,6,"as printed: Gustavo Dueña 2, Gustavo Rivadeneira 46; Gustavo Bartelt 16, Facundo Erpen 26"
+2005-03-11,gimnasia-y-esgrima-de-jujuy,comision-actividades-infantiles-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,6,
+2005-03-12,chacarita-juniors,club-atletico-de-rafaela,4,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,6,"as printed: Alejandro Meloño 39, 49, Jorge Casanova 68, Víctor Figueroa 72"
+2005-03-12,nueva-chicago,club-atletico-union-santa-fe,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,6,
+2005-03-12,club-atletico-sarmiento-junin,juventud-antoniana-salta,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,6,"as printed: Alex Rodríguez 57, Gastón Coyette 67"
+2005-03-13,defensa-y-justicia,club-atletico-huracan,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,6,
+2005-03-13,godoy-cruz-antonio-tomba,club-atletico-san-martin-mendoza,3,3,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,6,"as printed: Daniel Giménez 25, 45, Leonardo Iglesias 94; Lucas Nardi 7, Maximiliano Blanco 30pen, Cristian Zárate 49"
+2005-03-13,club-atletico-belgrano,racing-cordoba-1965,1,4,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,6,"as printed: Maximiliano Bevacqua 40; Darío Gigena 36, 80, Daniel Kesman 44, Mauro Poy 61"
+2005-03-13,club-atletico-san-martin-san-juan,club-el-porvenir,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,6,
+2005-03-14,tiro-federal-rosario,ferro-carril-oeste,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,6,as printed: Rubén Ramírez 33; Ezequiel Miralles 17
+2005-03-17,club-atletico-union-santa-fe,club-atletico-belgrano,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,7,"as printed: Roberto Trotta 57pen; Leonardo Torres 28, Norberto Fernández 48"
+2005-03-18,club-atletico-de-rafaela,club-atletico-defensores-de-belgrano,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,7,"as printed: Leandro Mánquez 50, Gabriel Tomassini 55, Franco Mendoza 62; Matías Oyola 15"
+2005-03-19,comision-actividades-infantiles-ar-unresolved,club-atletico-sarmiento-junin,5,3,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,7,"as printed: José Tabares 35pen, 51, 89, Alexis Cabrera 45, 68; Luciano Lo Bianco 55, Eduardo Escobar 70, Mauricio Ferradas 83"
+2005-03-19,club-atletico-san-martin-mendoza,nueva-chicago,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,7,"as printed: Sergio Comba 55; Julio Serrano 27, 69"
+2005-03-19,club-el-porvenir,defensa-y-justicia,0,4,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,7,"as printed: Omar Zarif 17, Gastón Martínez 22, Sergio Sánchez 31, 45"
+2005-03-19,club-atletico-huracan,godoy-cruz-antonio-tomba,2,3,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,7,"as printed: Nahuel Fioretto 13, Sebastián Cobelli 14; Matías Gigli 46, 80, Gustavo Lillo 63"
+2005-03-19,juventud-antoniana-salta,chacarita-juniors,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,7,
+2005-03-19,racing-cordoba-1965,tiro-federal-rosario,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,7,"as printed: Federico Astudillo 89, Cristian Guaymas 94"
+2005-03-20,talleres-cordoba,club-atletico-san-martin-san-juan,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,7,as printed: Martín Sánchez 10
+2005-03-21,ferro-carril-oeste,gimnasia-y-esgrima-de-jujuy,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,7,as printed: Ezequiel Miralles 89; Gustavo Balvorín 75
+2005-03-24,club-atletico-sarmiento-junin,chacarita-juniors,1,3,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,8,"as printed: Mauricio Ferradas 7; Leonardo Ramos 74, 92, Víctor Figueroa 80"
+2005-03-25,club-atletico-belgrano,club-atletico-san-martin-mendoza,4,3,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,8,"as printed: Sebastián Vezzani 31, Maximiliano Bevacqua 38, 82, Leonardo Torres 54pen; Mariano Sardi 27, Israel Damonte 40, Carlos Coria 43"
+2005-03-26,godoy-cruz-antonio-tomba,club-el-porvenir,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,8,"as printed: Leonardo Iglesias 39, Daniel Giménez 71; Leonel Martens 29"
+2005-03-26,defensa-y-justicia,talleres-cordoba,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,8,
+2005-03-27,nueva-chicago,club-atletico-huracan,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,8,"as printed: abandoned in 90' at 0-2 - Daniel Osvaldo 57, Alejandro Alonso 75; result stood; Nueva Chicago had 9 points deducted as punishment"
+2005-03-27,club-atletico-defensores-de-belgrano,juventud-antoniana-salta,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,8,
+2005-03-27,comision-actividades-infantiles-ar-unresolved,ferro-carril-oeste,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,8,"as printed: Martín Cabrera 5, Lucas Rodríguez 62; David Ramírez 29"
+2005-03-27,tiro-federal-rosario,club-atletico-union-santa-fe,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,8,"as printed: Rubén Ramírez 26, Martín Valli 62; Marcos Bolzán 9, Mariano Martínez 70"
+2005-03-27,gimnasia-y-esgrima-de-jujuy,racing-cordoba-1965,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,8,"as printed: Daniel Juárez 11, Gustavo Balvorín 52"
+2005-03-27,club-atletico-san-martin-san-juan,club-atletico-de-rafaela,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,8,as printed: Juan Casado 82pen; Néstor Agotegaray 23
+2005-03-31,talleres-cordoba,godoy-cruz-antonio-tomba,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,9,"as printed: Héctor Silva 55pen, 75; Matías Gigli 2"
+2005-04-01,club-atletico-de-rafaela,defensa-y-justicia,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,9,"as printed: Franco Mendoza 51, 80; Sergio Sánchez 7, Cristian Saboredo 74"
+2005-04-02,club-atletico-huracan,club-atletico-belgrano,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,9,as printed: Mariano Juan 49
+2005-04-02,chacarita-juniors,club-atletico-defensores-de-belgrano,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,9,"as printed: Leonardo Ramos 85pen; Cristian Vella 49, Matías Oyola 54"
+2005-04-02,club-el-porvenir,nueva-chicago,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,9,as printed: Roberto Demus 46; Ernesto Marchisio 44
+2005-04-02,club-atletico-san-martin-mendoza,tiro-federal-rosario,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,9,
+2005-04-02,club-atletico-union-santa-fe,gimnasia-y-esgrima-de-jujuy,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,9,as printed: César Pereyra 61; Esteban Gil 76
+2005-04-02,racing-cordoba-1965,comision-actividades-infantiles-ar-unresolved,3,3,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,9,"as printed: Víctor Zwenger 4og, Cristian Guaymas 45, Darío Gigena 55; José Tabares 22, 82, Franco Asencio 46"
+2005-04-03,juventud-antoniana-salta,club-atletico-san-martin-san-juan,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,9,as printed: Cristian Alfaro 67; Alejandro Schiaparelli 31
+2005-04-04,ferro-carril-oeste,club-atletico-sarmiento-junin,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,9,as printed: David Ramìrez 51
+2005-04-07,gimnasia-y-esgrima-de-jujuy,club-atletico-san-martin-mendoza,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,10,"as printed: Julián Kmet 47, Gustavo Balvorín 71; Lucas Nardi 23"
+2005-04-09,nueva-chicago,talleres-cordoba,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,10,"as printed: Nicolás Guevara 11, 79, Fabricio Simone 17; Hernán Biasotto 9"
+2005-04-09,defensa-y-justicia,juventud-antoniana-salta,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,10,as printed: Cristian Saboredo 45pen
+2005-04-09,club-atletico-sarmiento-junin,club-atletico-defensores-de-belgrano,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,10,"as printed: Mauricio Ferradas 32, Federico Poggi 49, Fernando Fayart 62"
+2005-04-09,ferro-carril-oeste,racing-cordoba-1965,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,10,
+2005-04-09,godoy-cruz-antonio-tomba,club-atletico-de-rafaela,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,10,"as printed: Matías Gigli 10, Hernán Maisterra 27, Leonardo Iglesias 55; Franco Mendoza 83"
+2005-04-09,club-atletico-san-martin-san-juan,chacarita-juniors,4,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,10,"as printed: Carlos Castilla 44, Rubén Ferrer 46, 72, 75; Facundo Parra 45"
+2005-04-10,comision-actividades-infantiles-ar-unresolved,club-atletico-union-santa-fe,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,10,
+2005-04-10,club-atletico-belgrano,club-el-porvenir,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,10,"as printed: Maximiliano Bevaqcua 28, Ezequiel Arriola 47"
+2005-04-11,tiro-federal-rosario,club-atletico-huracan,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,10,"as printed: Cristian Cellay 11og, Javier García 17; Mariano Juan 27"
+2005-04-14,club-atletico-de-rafaela,nueva-chicago,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,11,"as printed: Sergio Marclay 8, Daniel Cigogna 68; Nicolás Sánchez 72, Julio Serrano 76"
+2005-04-15,racing-cordoba-1965,club-atletico-sarmiento-junin,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,11,"as printed: Darío Zárate 40, Mauro Poy 48; Eduardo Escobar 23"
+2005-04-16,chacarita-juniors,defensa-y-justicia,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,11,"as printed: Darío Fernández 23, Esteban Herrera 27pen, Alejandro Arébalo 33og"
+2005-04-16,club-atletico-defensores-de-belgrano,club-atletico-san-martin-san-juan,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,11,as printed: Martín Ortíz 90
+2005-04-16,club-el-porvenir,tiro-federal-rosario,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,11,
+2005-04-16,talleres-cordoba,club-atletico-belgrano,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,11,
+2005-04-16,club-atletico-union-santa-fe,ferro-carril-oeste,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,11,as printed: Marcelo Mosset 72; Gastón Oyola 11
+2005-04-17,juventud-antoniana-salta,godoy-cruz-antonio-tomba,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,11,as printed: Carlos Ciavarelli 83; Matías Gigli 40
+2005-04-17,club-atletico-san-martin-mendoza,comision-actividades-infantiles-ar-unresolved,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,11,"as printed: Lucas Nardi 70; Víctor Zwenger 11, José Tabares 92"
+2005-04-18,club-atletico-huracan,gimnasia-y-esgrima-de-jujuy,0,4,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,11,"as printed: Gustavo Balvorín 21, 75pen, Daniel Juárez 73, Gabriel Roth 81"
+2005-04-21,godoy-cruz-antonio-tomba,chacarita-juniors,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,12,
+2005-04-22,racing-cordoba-1965,club-atletico-union-santa-fe,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,12,"as printed: Darío Gigena 10, Federico Astudillo 13; Germán Peirotti 54, Daniel Bazán Vera 78"
+2005-04-23,defensa-y-justicia,club-atletico-defensores-de-belgrano,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,12,as printed: Cristian Saboredo 30pen; Cristian Pellerano 10
+2005-04-23,ferro-carril-oeste,club-atletico-san-martin-mendoza,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,12,"as printed: Juan Pablo Caffa 23, Juan Mugabure 85"
+2005-04-23,club-atletico-sarmiento-junin,club-atletico-san-martin-san-juan,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,12,
+2005-04-23,tiro-federal-rosario,talleres-cordoba,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,12,"as printed: Rubén Ramírez 20, 57; Ezequiel Lázaro 7"
+2005-04-23,nueva-chicago,juventud-antoniana-salta,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,12,"as printed: Fabricio Simone 26; Cristian Alfaro 18, Gastón Coyette 61"
+2005-04-24,comision-actividades-infantiles-ar-unresolved,club-atletico-huracan,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,12,as printed: Adrián Barbona 51
+2005-04-24,gimnasia-y-esgrima-de-jujuy,club-el-porvenir,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,12,"as printed: Gustavo Balvorín 52pen, Marcelo Quinteros 95"
+2005-04-25,club-atletico-belgrano,club-atletico-de-rafaela,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,12,
+2005-04-28,talleres-cordoba,gimnasia-y-esgrima-de-jujuy,3,2,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,13,"as printed: Marcelo Simó 1, 8, Gustavo Bartelt 14; Alejandro González 31, Daniel Juárez 42pen"
+2005-04-29,chacarita-juniors,nueva-chicago,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,13,"as printed: Darío Fernández 80, Luis Cerutti 88"
+2005-04-29,club-el-porvenir,comision-actividades-infantiles-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,13,"as printed: Héctor Mellado 54, 64"
+2005-04-29,club-atletico-defensores-de-belgrano,godoy-cruz-antonio-tomba,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,13,as printed: Josimar Mosquera 53
+2005-04-29,club-atletico-union-santa-fe,club-atletico-sarmiento-junin,3,2,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,13,"as printed: Roberto Trotta 21, Daniel Bazán Vera 47, 66; Mauricio Ferradas 64, Eduardo Escobar 90"
+2005-04-29,club-atletico-san-martin-mendoza,racing-cordoba-1965,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,13,"as printed: Carlos Coria 34, 54; Diego Alassia 69"
+2005-04-30,juventud-antoniana-salta,club-atletico-belgrano,4,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,13,"as printed: Gastón Coyette 4, Miguel Velarde 9, Ivàn Delfino 60, Carlos Duré 73; Maximiliano Bevacqua 28"
+2005-04-30,club-atletico-san-martin-san-juan,defensa-y-justicia,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,13,
+2005-04-30,club-atletico-de-rafaela,tiro-federal-rosario,5,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,13,"as printed: Jorge Galleguillo 8, Gonzalo del Bono 10, Daniel Cicogna 31, 58, Franco Mendoza 40"
+2005-05-02,club-atletico-huracan,ferro-carril-oeste,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,13,"as printed: Joaquìn Larribey 11; Gastón Oyola 72, Juan Mugabure 89"
+2005-05-05,gimnasia-y-esgrima-de-jujuy,club-atletico-de-rafaela,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,14,"as printed: Gonzalo del Bono 64, Leandro Mánquez 87"
+2005-05-06,club-atletico-union-santa-fe,club-atletico-san-martin-mendoza,1,4,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,14,"as printed: César Pereyra 23; Pablo López 11, Gastón Negri 32, Carlos Coria 35, Miguel Prado 85"
+2005-05-07,ferro-carril-oeste,club-el-porvenir,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,14,
+2005-05-07,club-atletico-sarmiento-junin,defensa-y-justicia,6,3,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,14,"as printed: Eduardo Escobar 42, 58, Carlos Llamos 72, Mauricio Ferradas 73, Luciano Lo Bianco 85, 89; Juan Carlos Zuleta 10, 87, David Jara 48"
+2005-05-07,tiro-federal-rosario,juventud-antoniana-salta,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,14,"as printed: Javier García 24, Rubén Rámirez 33; Cristian Alfaro 39, Ricardo Gómez 75"
+2005-05-07,godoy-cruz-antonio-tomba,club-atletico-san-martin-san-juan,1,3,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,14,"as printed: Josimar Mosquera 8; Angel Puertas 4, Lucas Wilchez 49, Carlos Castilla 90"
+2005-05-07,club-atletico-belgrano,chacarita-juniors,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,14,as printed: Leonardo Ramos 78pen
+2005-05-08,comision-actividades-infantiles-ar-unresolved,talleres-cordoba,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,14,
+2005-05-08,racing-cordoba-1965,club-atletico-huracan,1,3,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,14,"as printed: Federico Astudillo 1; Nahuel Fioretto 47+, 89, Martín Asencio 68"
+2005-05-09,nueva-chicago,club-atletico-defensores-de-belgrano,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,14,"as printed: Marcelo Torres Mozzoni 76og, Nicolás Guevara 89; Matías Oyola 7, Juan Ignacio Ríos 56"
+2005-05-12,club-atletico-huracan,club-atletico-union-santa-fe,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,15,"as printed: Ignacio Anívole 46, Nahuel Fioretto 88pen"
+2005-05-13,club-atletico-san-martin-mendoza,club-atletico-sarmiento-junin,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,15,as printed: Leonardo Abálsamo 63; Adrián Giampietri 35pen
+2005-05-14,chacarita-juniors,tiro-federal-rosario,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,15,as printed: Rubén Ramírez 30
+2005-05-14,defensa-y-justicia,godoy-cruz-antonio-tomba,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,15,as printed: Juan Carlos Zuleta 32; Daniel Giménez 74
+2005-05-14,club-el-porvenir,racing-cordoba-1965,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,15,as printed: Leonel Martens 90pen
+2005-05-15,talleres-cordoba,ferro-carril-oeste,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,15,as printed: Emanuel Giménez 88; Guillermo Doelvers 82
+2005-05-15,club-atletico-defensores-de-belgrano,club-atletico-belgrano,2,3,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,15,"as printed: Matías Oyola 2, Ornaldo Claut 83; Gastón Turus 46, Matías Porcari 54, Emanuel Ossés 88"
+2005-05-15,juventud-antoniana-salta,gimnasia-y-esgrima-de-jujuy,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,15,as printed: Diego Ledesma 33
+2005-05-15,club-atletico-san-martin-san-juan,nueva-chicago,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,15,as printed: Angel Puertas 22
+2005-05-16,club-atletico-de-rafaela,comision-actividades-infantiles-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,15,
+2005-05-19,gimnasia-y-esgrima-de-jujuy,chacarita-juniors,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,16,"as printed: Julian Kmet 13, Daniel Ramasco 61, Gabriel Roth 63"
+2005-05-21,tiro-federal-rosario,club-atletico-defensores-de-belgrano,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,16,as printed: Matìas Oyola 32
+2005-05-21,club-atletico-sarmiento-junin,godoy-cruz-antonio-tomba,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,16,"as printed: Luciano Lo Bianco 27, 84, Eduardo Escobar 60"
+2005-05-21,ferro-carril-oeste,club-atletico-de-rafaela,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,16,"as printed: Mariano Campodónico 40, Juan Pablo Caffa 70, Guillermo Doelvers 83"
+2005-05-21,racing-cordoba-1965,talleres-cordoba,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,16,as printed: Federico Astudillo 30; Hèctor Silva 83
+2005-05-22,comision-actividades-infantiles-ar-unresolved,juventud-antoniana-salta,3,3,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,16,"as printed: José Tabares 47, 81pen, Martín Cabrera 82; Cristian Alfaro 27, Carlos Ciavarelli 68, Alex Rodríguez 93"
+2005-05-22,club-atletico-union-santa-fe,club-el-porvenir,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,16,as printed: Daniel Bazán Vera 30
+2005-05-22,club-atletico-san-martin-mendoza,club-atletico-huracan,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,16,"as printed: Pablo López 1, Carlos Coria 31; Joaquín Larrivey 15, Leandro Grimi 56"
+2005-05-22,club-atletico-belgrano,club-atletico-san-martin-san-juan,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,16,as printed: Franco Peppino 46
+2005-05-24,nueva-chicago,defensa-y-justicia,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,16,
+2005-05-26,club-atletico-de-rafaela,racing-cordoba-1965,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,17,as printed: Daniel Kesman 12og
+2005-05-28,club-el-porvenir,club-atletico-san-martin-mendoza,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,17,as printed: Sebastián Morquio 38; Leonardo Abálsamo 80
+2005-05-28,defensa-y-justicia,club-atletico-belgrano,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,17,as printed: Sebastián Pena 44pen
+2005-05-28,club-atletico-defensores-de-belgrano,gimnasia-y-esgrima-de-jujuy,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,17,as printed: Gustavo Balvorín 50
+2005-05-28,godoy-cruz-antonio-tomba,nueva-chicago,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,17,as printed: Enzo Cappa 28
+2005-05-28,chacarita-juniors,comision-actividades-infantiles-ar-unresolved,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,17,"as printed: Cristian Bustos 20, Martín Cabrera 40 | Abandoned in 46' due to Chacarita fan's pitch invasion. Result stood, further decision will later be announced by Tribunal de Disciplina"
+2005-05-29,talleres-cordoba,club-atletico-union-santa-fe,4,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,17,"as printed: Héctor Silva 14, 35, Ezequiel Lázaro 47, Hernán Biasotto 58"
+2005-05-29,juventud-antoniana-salta,ferro-carril-oeste,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,17,as printed: Gastón Coyette 50
+2005-05-29,club-atletico-san-martin-san-juan,tiro-federal-rosario,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,17,as printed: Diego Romano 43
+2005-05-30,club-atletico-huracan,club-atletico-sarmiento-junin,4,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,17,"as printed: Juan Manuel García 21og, Alejandro Alonso 25, Daniel Osvaldo 72, Nicolás Hernández 80; Mauricio Ferradas 69"
+2005-06-02,tiro-federal-rosario,defensa-y-justicia,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,18,as printed: Raúl Gordillo 15
+2005-06-05,gimnasia-y-esgrima-de-jujuy,club-atletico-san-martin-san-juan,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,18,"as printed: Gustavo Balvorín 10, 43pen"
+2005-06-05,comision-actividades-infantiles-ar-unresolved,club-atletico-defensores-de-belgrano,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,18,"as printed: Cristian Bustos 64, Ricardo Chavarri 67; Gonzalo Gaitán 37"
+2005-06-05,ferro-carril-oeste,chacarita-juniors,2,3,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,18,"as printed: Iván Juárez 12, Mariano Campodónico 79; Luis Cerutti 55, Alejandro Meloño 67, Leonardo Ramos 92pen"
+2005-06-05,racing-cordoba-1965,juventud-antoniana-salta,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,18,as printed: Daniel Albornos 81; Iván Delfino 18
+2005-06-05,club-atletico-huracan,club-el-porvenir,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,18,"as printed: Leandro Grimi 29, Joaquín Larrivey 67, Nahuel Fioretto 90pen; Sebastián Morquio 77"
+2005-06-05,club-atletico-sarmiento-junin,nueva-chicago,0,3,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,18,"as printed: Ramiro Leone 7, Germán Basualdo 10, Mariano Donda 70"
+2005-06-05,club-atletico-san-martin-mendoza,talleres-cordoba,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,18,
+2005-06-05,club-atletico-union-santa-fe,club-atletico-de-rafaela,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,18,"as printed: Marcos Bolzán 45, Daniel Bazán Vera 70; Franco Mendoza 40"
+2005-06-06,club-atletico-belgrano,godoy-cruz-antonio-tomba,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,18,as printed: Hernán Fernández 19
+2005-06-18,godoy-cruz-antonio-tomba,tiro-federal-rosario,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,19,
+2005-06-18,chacarita-juniors,racing-cordoba-1965,4,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,19,"as printed: Luis Cerutti 6, 20, Ignacio Piatti 27, 60; Gustavo Bordicio 21"
+2005-06-18,juventud-antoniana-salta,club-atletico-union-santa-fe,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,19,as printed: Cristian Alfaro 11; Roberto Battión 41
+2005-06-18,club-atletico-san-martin-san-juan,comision-actividades-infantiles-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,19,as printed: Mauricio Piersimone 41; Víctor Zwenger 94
+2005-06-18,talleres-cordoba,club-atletico-huracan,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,19,"as printed: Héctor Silva 32, Ezequiel Lázaro 53"
+2005-06-18,nueva-chicago,club-atletico-belgrano,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,19,"as printed: Mariano Donda 15, Nicolás Guevara 39"
+2005-06-18,club-el-porvenir,club-atletico-sarmiento-junin,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,19,"as printed: Héctor Mellado 55, Marcelo Couceiro 62, Néstor Torres 66; Carlos Llamos 90"
+2005-06-18,club-atletico-de-rafaela,club-atletico-san-martin-mendoza,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,19,as printed: Diego Villalba 92; Pablo López 80
+2005-06-18,club-atletico-defensores-de-belgrano,ferro-carril-oeste,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,19,"as printed: Leonardo Pekarnik 64, 69, Juan Ignacio Ríos 90; Mariano Campodónico 41"
+2005-06-18,defensa-y-justicia,gimnasia-y-esgrima-de-jujuy,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-05.html,,clausura,19,as printed: Ricardo Romeo 12

@@ -1,0 +1,16 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+1972-12-14,club-atletico-atlanta,estudiantes-la-plata,1,2,,SRC:https://www.rsssf.org/tablesa/arg72.html,Quilmes,reclas,1,
+1972-12-14,banfield-athletic-club,club-atletico-lanus,3,1,,SRC:https://www.rsssf.org/tablesa/arg72.html,Los Andes (LdZ),reclas,1,
+1972-12-14,gimnasia-y-esgrima-la-plata,ferro-carril-oeste,2,3,,SRC:https://www.rsssf.org/tablesa/arg72.html,Racing Club,reclas,1,
+1972-12-17,ferro-carril-oeste,banfield-athletic-club,3,3,,SRC:https://www.rsssf.org/tablesa/arg72.html,Boca Juniors,reclas,2,
+1972-12-17,gimnasia-y-esgrima-la-plata,club-atletico-atlanta,1,4,,SRC:https://www.rsssf.org/tablesa/arg72.html,Quilmes,reclas,2,
+1972-12-17,club-atletico-lanus,estudiantes-la-plata,0,0,,SRC:https://www.rsssf.org/tablesa/arg72.html,Banfield,reclas,2,
+1972-12-20,club-atletico-atlanta,club-atletico-lanus,2,1,,SRC:https://www.rsssf.org/tablesa/arg72.html,San Lorenzo de Almagro,reclas,3,
+1972-12-20,banfield-athletic-club,gimnasia-y-esgrima-la-plata,2,2,,SRC:https://www.rsssf.org/tablesa/arg72.html,Quilmes,reclas,3,
+1972-12-20,estudiantes-la-plata,ferro-carril-oeste,0,4,,SRC:https://www.rsssf.org/tablesa/arg72.html,Boca Juniors,reclas,3,
+1972-12-23,banfield-athletic-club,club-atletico-atlanta,3,3,,SRC:https://www.rsssf.org/tablesa/arg72.html,San Lorenzo de Almagro,reclas,4,
+1972-12-23,ferro-carril-oeste,club-atletico-lanus,1,1,,SRC:https://www.rsssf.org/tablesa/arg72.html,Boca Juniors,reclas,4,
+1972-12-27,gimnasia-y-esgrima-la-plata,estudiantes-la-plata,2,2,,SRC:https://www.rsssf.org/tablesa/arg72.html,Quilmes,reclas,4,remaining 28'
+1972-12-30,club-atletico-atlanta,ferro-carril-oeste,4,5,,SRC:https://www.rsssf.org/tablesa/arg72.html,All Boys (BA),reclas,5,
+1972-12-30,estudiantes-la-plata,banfield-athletic-club,0,4,,SRC:https://www.rsssf.org/tablesa/arg72.html,San Lorenzo de Almagro,reclas,5,
+1972-12-30,club-atletico-lanus,gimnasia-y-esgrima-la-plata,1,2,,SRC:https://www.rsssf.org/tablesa/arg72.html,Quilmes,reclas,5,

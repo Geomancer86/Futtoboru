@@ -1,0 +1,15 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2023,1,racing-club-avellaneda,14,6,6,2,22,16,24,printed tie-break columns GD 6 GF 22 FP1 958 FP2 998; printed note: (Quarter-finals),SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,2,godoy-cruz-antonio-tomba,14,5,7,2,14,9,22,printed tie-break columns GD 5 GF 14 FP1 955 FP2 998; printed note: (Quarter-finals),SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,3,club-atletico-belgrano,14,5,6,3,20,18,21,printed tie-break columns GD 2 GF 20 FP1 957 FP2 998; printed note: (Quarter-finals),SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,4,platense,14,5,5,4,13,16,20,printed tie-break columns GD -3 GF 13 FP1 956 FP2 998; printed note: (Quarter-finals),SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,5,club-atletico-central-cordoba-santiago-del-estero,14,5,4,5,11,14,19,printed tie-break columns GD -3 GF 11 FP1 963 FP2 998,SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,6,newells-old-boys,14,5,3,6,14,10,18,printed tie-break columns GD 4 GF 14 FP1 934 FP2 994,SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,7,boca-juniors,14,5,3,6,17,16,18,printed tie-break columns GD 1 GF 17 FP1 955 FP2 999,SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,8,san-lorenzo-de-almagro,14,3,9,2,11,11,18,printed tie-break columns GD 0 GF 11 FP1 926 FP2 990,SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,9,estudiantes-la-plata,14,4,5,5,11,13,17,printed tie-break columns GD -2 GF 11 FP1 955 FP2 997,SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,10,club-atletico-sarmiento-junin,14,3,7,4,8,8,16,printed tie-break columns GD 0 GF 8 FP1 929 FP2 994,SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,11,club-atletico-union-santa-fe,14,3,7,4,10,13,16,printed tie-break columns GD -3 GF 10 FP1 956 FP2 997,SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,12,defensa-y-justicia,14,3,5,6,12,16,14,printed tie-break columns GD -4 GF 12 FP1 957 FP2 999,SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,13,club-atletico-tigre,14,3,4,7,8,13,13,printed tie-break columns GD -5 GF 8 FP1 973 FP2 1000,SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,14,club-atletico-lanus,14,2,6,6,9,14,12,printed tie-break columns GD -5 GF 9 FP1 944 FP2 993,SRC:https://www.rsssf.org/tablesa/arg2023.html

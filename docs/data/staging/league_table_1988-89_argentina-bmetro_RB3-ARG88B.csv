@@ -1,0 +1,17 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1988-89,1,villa-dalmine,30,19,8,3,40,13,46,Promoted to Nacional B,SRC:https://www.rsssf.org/tablesa/arg3-89.html
+1988-89,2,argentino-de-rosario-ar-unresolved,30,14,10,6,39,26,38,Relegated; worst average,SRC:https://www.rsssf.org/tablesa/arg3-89.html
+1988-89,3,central-cordoba-rosario,30,14,8,8,41,35,36,Qualified Torneo Zonal Sureste,SRC:https://www.rsssf.org/tablesa/arg3-89.html
+1988-89,4,estudiantes-buenos-aires,30,11,12,7,41,34,34,Qualified Torneo Zonal Noroeste,SRC:https://www.rsssf.org/tablesa/arg3-89.html
+1988-89,5,deportivo-laferrere-ar-unresolved,30,14,8,8,34,27,34,Qualified Torneo Zonal Noroeste; printed footnote: Deportivo Laferrere 2 points deducted.; re-sum from printed results differs (G W D L GF GA P): 30-14-8-8-34-27-36; explained: 2 points deducted (printed),SRC:https://www.rsssf.org/tablesa/arg3-89.html
+1988-89,6,club-atletico-atlanta,30,12,10,8,39,38,34,to Torneo Reducido,SRC:https://www.rsssf.org/tablesa/arg3-89.html
+1988-89,7,club-deportivo-moron,30,11,8,11,41,40,30,to Torneo Reducido,SRC:https://www.rsssf.org/tablesa/arg3-89.html
+1988-89,8,club-atletico-defensores-de-belgrano,30,9,12,9,32,32,30,to Torneo Reducido,SRC:https://www.rsssf.org/tablesa/arg3-89.html
+1988-89,9,deportivo-merlo-ar-unresolved,30,9,11,10,34,37,29,to Torneo Reducido,SRC:https://www.rsssf.org/tablesa/arg3-89.html
+1988-89,10,club-atletico-san-miguel,30,8,12,10,34,31,28,to Torneo Reducido,SRC:https://www.rsssf.org/tablesa/arg3-89.html
+1988-89,11,nueva-chicago,30,8,10,12,39,31,26,"to Torneo Reducido; re-sum from printed results differs (G W D L GF GA P): 30-8-10-12-39-41-26; printed GA 31 vs results 41: the printed table sums to GF 550 / GA 540, so the printed GA is a typo; results re-sum fits GF=GA",SRC:https://www.rsssf.org/tablesa/arg3-89.html
+1988-89,12,club-almagro,30,8,10,12,25,31,26,to Torneo Reducido,SRC:https://www.rsssf.org/tablesa/arg3-89.html
+1988-89,13,club-atletico-defensores-unidos,30,8,9,13,27,42,25,Relegated; worst average,SRC:https://www.rsssf.org/tablesa/arg3-89.html
+1988-89,14,all-boys,30,7,9,14,35,42,23,to Torneo Reducido,SRC:https://www.rsssf.org/tablesa/arg3-89.html
+1988-89,15,arsenal-de-sarandi,30,6,10,14,31,40,22,to Torneo Reducido,SRC:https://www.rsssf.org/tablesa/arg3-89.html
+1988-89,16,club-el-porvenir,30,3,11,16,18,41,17,to Torneo Reducido,SRC:https://www.rsssf.org/tablesa/arg3-89.html

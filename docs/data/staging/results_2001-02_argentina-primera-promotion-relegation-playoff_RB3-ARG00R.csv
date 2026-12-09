@@ -1,0 +1,5 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2002-05-23,huracan-tres-arroyos-ar-unresolved,club-atletico-lanus,1,2,,SRC:https://www.rsssf.org/tablesa/arg02.html,,promotion-relegation-playoff,first-leg,"scorers as printed: García - Romero, López"
+2002-05-23,gimnasia-y-esgrima-concepcion-del-uruguay-ar-unresolved,club-atletico-union-santa-fe,3,1,,SRC:https://www.rsssf.org/tablesa/arg02.html,,promotion-relegation-playoff,first-leg,"scorers as printed: Leguizamón, Fontana, Vendakis - Nto. Fernández"
+2002-05-26,club-atletico-lanus,huracan-tres-arroyos-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg02.html,,promotion-relegation-playoff,second-leg,printed in capitals (the side that went through): LANÚS; scorers as printed: Hoyos - García
+2002-05-26,club-atletico-union-santa-fe,gimnasia-y-esgrima-concepcion-del-uruguay-ar-unresolved,3,0,,SRC:https://www.rsssf.org/tablesa/arg02.html,,promotion-relegation-playoff,second-leg,"printed: Agg: 4-3; printed in capitals (the side that went through): UNIÓN (SF); scorers as printed: Pérezlindo, Mazzoni, Israilevich"

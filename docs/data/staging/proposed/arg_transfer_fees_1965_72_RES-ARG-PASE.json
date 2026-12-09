@@ -1,0 +1,143 @@
+{
+  "batch": "RES-ARG-PASE",
+  "topic": "Argentine Primera 1965-72: dated transfer fees (m$n) and fee-less transfer movements as printed",
+  "answer": "No dated fee 1965-72 found. The one fee read (Gatti) has no printed year and is before 1965; Sivori 1957 is already in RP-ARG65MONEY. The AFA Cronicas name movements without fees.",
+  "fees": [
+    {
+      "player": "Hugo Orlando Gatti",
+      "from": null,
+      "to": "River Plate",
+      "fee": "23 millones de pesos más cinco jugadores",
+      "currency": "pesos de la época (m$n not named)",
+      "date": null,
+      "date_note": "the article says 'en diciembre de ese año' without naming the year (context: 1962 debut, 1963 cover); outside 1965-72 either way",
+      "quote": "El millonario pagó 23 millones de pesos de la época, más cinco jugadores, por el pase.",
+      "source": "https://www.cronista.com/negocios/hugo-orlando-gatti-el-loco-un-adelantado-del-arco-y-tambien-del-marketing-deportivo",
+      "verified": "read once; year unreadable. RP-ARG65MONEY lists Gatti 1963 vs 1964 (disagreement kept)"
+    }
+  ],
+  "movements_no_fee": [
+    {
+      "season": "1965",
+      "player": "Rojas (Tanque)",
+      "from": "Gimnasia y Esgrima (La Plata)",
+      "to": "Boca Juniors",
+      "fee": "not printed",
+      "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+      "page": 2,
+      "verified": "two PyMuPDF passes"
+    },
+    {
+      "season": "1965",
+      "player": "Sacchi; Menotti",
+      "from": "Racing Club",
+      "to": "Boca Juniors",
+      "fee": "not printed",
+      "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+      "page": 2,
+      "verified": "two PyMuPDF passes; es Wikipedia (Menotti) says the pair were bought in the 1965 winter market and that a sum was invested, amount not printed"
+    },
+    {
+      "season": "1966",
+      "player": "Bordón (Paraguayan)",
+      "from": "not printed",
+      "to": "River Plate",
+      "fee": "not printed",
+      "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf",
+      "page": 2,
+      "verified": "two PyMuPDF passes; a search summary of worldfootball.net dated his River arrival Jan 1967 from Olimpia (page not read): disagreement kept"
+    },
+    {
+      "season": "1966",
+      "player": "Guzmán",
+      "from": "Independiente",
+      "to": "River Plate",
+      "fee": "not printed",
+      "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf",
+      "page": 2,
+      "verified": "two PyMuPDF passes"
+    },
+    {
+      "season": "1966",
+      "player": "Vieitez; D'Ambrosio",
+      "from": "Argentinos Juniors",
+      "to": "River Plate",
+      "fee": "not printed",
+      "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf",
+      "page": 2,
+      "verified": "two PyMuPDF passes"
+    },
+    {
+      "season": "1966",
+      "player": "Humberto Dionisio Maschio",
+      "from": "Italy (club not printed)",
+      "to": "Racing Club",
+      "fee": "not printed",
+      "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf",
+      "page": 2,
+      "verified": "two PyMuPDF passes (returned after almost a decade in Italy)"
+    },
+    {
+      "season": "1971",
+      "player": "Alfio Basile",
+      "from": "Racing Club",
+      "to": "Huracán",
+      "fee": "not printed",
+      "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1971.pdf",
+      "page": 2,
+      "verified": "two PyMuPDF passes"
+    },
+    {
+      "season": "1971",
+      "player": "Doval (Loco)",
+      "from": "Flamengo (Brazil)",
+      "to": "Huracán",
+      "fee": "not printed",
+      "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1971.pdf",
+      "page": 2,
+      "verified": "two PyMuPDF passes"
+    },
+    {
+      "season": "1971",
+      "player": "Poletti",
+      "from": "Estudiantes (La Plata)",
+      "to": "Huracán",
+      "fee": "not printed",
+      "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1971.pdf",
+      "page": 2,
+      "verified": "two PyMuPDF passes"
+    },
+    {
+      "season": "1971",
+      "player": "Miguel Angel López; Pancho Sá",
+      "from": "River Plate",
+      "to": "Independiente",
+      "fee": "not printed",
+      "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1971.pdf",
+      "page": 2,
+      "verified": "two PyMuPDF passes"
+    },
+    {
+      "season": "1971",
+      "player": "Mencho Balbuena",
+      "from": "Rosario Central",
+      "to": "Independiente",
+      "fee": "not printed",
+      "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1971.pdf",
+      "page": 2,
+      "verified": "two PyMuPDF passes; the chronicle also says there were no big transfers in 1971"
+    }
+  ],
+  "unusable_leads": [
+    "Matosas 33 million (River from Penarol, 1964), Sanfilippo 25 million (Boca from San Lorenzo, 1962), Menotti 16 million (1964): search-result summaries of dead elgrafico.com.ar pages only; not read, not rows, outside the window anyway",
+    "Chacarita asked 30 million for Bargas (1970): search summary of dead elgrafico.com.ar only, not read; whether it was concluded is unknown",
+    "Sivori 10 million pesos 1957: already in money_1965_RP-ARG65MONEY.json"
+  ],
+  "dead_or_empty": [
+    "90min Argentine fees list: nothing before 1980",
+    "TiempoAr laburantes: no fees",
+    "en Wikipedia Carlos Babington: no fee",
+    "AFA Cronicas 1967, 1969, 1970, 1972: no transfer or pase text",
+    "cihf.com.ar Boletin10 (pdf): nothing relevant"
+  ]
+}

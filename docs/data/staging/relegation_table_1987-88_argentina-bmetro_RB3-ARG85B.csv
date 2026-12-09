@@ -1,0 +1,17 @@
+season,pos,club_id,pts_1985,pts_ap1986,pts_1986-87,pts_1987-88,pts_total,matches_played,average,status,source,average_computed
+1987-88,1,talleres-remedios-de-escalada,,,,38,38,30,1.267,,SRC:https://www.rsssf.org/tablesa/arg3-88.html,1.2667
+1987-88,2,club-almagro,,,41,38,79,64,1.234,,SRC:https://www.rsssf.org/tablesa/arg3-88.html,1.2344
+1987-88,3,arsenal-de-sarandi,,,44,31,75,64,1.172,,SRC:https://www.rsssf.org/tablesa/arg3-88.html,1.1719
+1987-88,4,club-atletico-san-miguel,49,16,40,35,140,124,1.129,,SRC:https://www.rsssf.org/tablesa/arg3-88.html,1.1290
+1987-88,5,estudiantes-buenos-aires,45,18,44,28,135,124,1.089,,SRC:https://www.rsssf.org/tablesa/arg3-88.html,1.0887
+1987-88,6,club-deportivo-moron,37,19,41,36,133,124,1.073,,SRC:https://www.rsssf.org/tablesa/arg3-88.html,1.0726
+1987-88,7,nueva-chicago,41,16,40,36,133,124,1.073,,SRC:https://www.rsssf.org/tablesa/arg3-88.html,1.0726
+1987-88,8,villa-dalmine,42,14,43,27,126,124,1.016,,SRC:https://www.rsssf.org/tablesa/arg3-88.html,1.0161
+1987-88,9,club-atletico-atlanta,47,19,30,29,125,124,1.008,,SRC:https://www.rsssf.org/tablesa/arg3-88.html,1.0081
+1987-88,10,deportivo-merlo-ar-unresolved,,,32,27,59,64,0.922,,SRC:https://www.rsssf.org/tablesa/arg3-88.html,0.9219
+1987-88,11,all-boys,40,15,31,28,114,124,0.919,,SRC:https://www.rsssf.org/tablesa/arg3-88.html,0.9194
+1987-88,12,club-el-porvenir,35,17,31,31,114,124,0.919,,SRC:https://www.rsssf.org/tablesa/arg3-88.html,0.9194
+1987-88,13,club-atletico-defensores-de-belgrano,46,14,30,21,111,124,0.895,,SRC:https://www.rsssf.org/tablesa/arg3-88.html,0.8952
+1987-88,14,deportivo-laferrere-ar-unresolved,,,,24,24,30,0.800,,SRC:https://www.rsssf.org/tablesa/arg3-88.html,0.8000
+1987-88,15,berazategui-ar-unresolved,,,26,25,51,64,0.797,Relegation Tournament,SRC:https://www.rsssf.org/tablesa/arg3-88.html,0.7969
+1987-88,16,argentino-de-rosario-ar-unresolved,34,8,22,26,90,124,0.726,Relegation Tournament,SRC:https://www.rsssf.org/tablesa/arg3-88.html,0.7258

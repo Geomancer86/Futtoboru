@@ -1,0 +1,4 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+1969-07-01,gimnasia-y-esgrima-la-plata,club-atletico-union-santa-fe,0,3,,SRC:https://www.rsssf.org/tablesa/arg69.html,Racing Club,petit,1,
+1969-07-02,newells-old-boys,rosario-central,1,0,,SRC:https://www.rsssf.org/tablesa/arg69.html,,petit,1,
+1969-07-05,club-atletico-union-santa-fe,newells-old-boys,4,3,,SRC:https://www.rsssf.org/tablesa/arg69.html,San Lorenzo de Almagro,petit,2,aet

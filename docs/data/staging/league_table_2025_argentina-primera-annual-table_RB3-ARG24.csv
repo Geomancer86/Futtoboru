@@ -1,0 +1,31 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2025,1,rosario-central,32,18,12,2,40,16,66,printed note: (Annual champion and Libertadores 2026 as best team in the Final Standing),SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,2,boca-juniors,32,18,8,6,52,23,62,printed note: (Libertadores 2026 as second best team in the Final Standing),SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,3,argentinos-juniors,32,16,9,7,42,22,57,printed note: (Libertadores 2026 as third best team in the Final Standing),SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,4,river-plate-buenos-aires,32,14,11,7,41,24,53,printed note: (2026 Copa Sudamericana),SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,5,racing-club-avellaneda,32,16,5,11,42,29,53,printed note: (2026 Copa Sudamericana),SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,6,deportivo-riestra,32,13,13,6,32,19,52,printed note: (2026 Copa Sudamericana),SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,7,san-lorenzo-de-almagro,32,13,12,7,27,21,51,printed note: (2026 Copa Sudamericana),SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,8,club-atletico-lanus,32,13,11,8,33,24,50,printed note: (Libertadores 2026 as Conmebol Sudamericana champion),SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,9,club-atletico-tigre,32,13,10,9,32,25,49,printed note: (2026 Copa Sudamericana),SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,10,barracas-central,32,12,13,7,39,35,49,printed note: (2026 Copa Sudamericana),SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,11,club-atletico-independiente,32,12,11,9,37,25,47,,SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,12,club-atletico-huracan,32,12,11,9,29,27,47,,SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,13,club-sportivo-independiente-rivadavia,32,10,13,9,34,34,43,printed note: (Libertadores 2026 as Copa Argentina champion),SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,14,club-atletico-central-cordoba-santiago-del-estero,32,10,12,10,38,33,42,,SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,15,estudiantes-la-plata,32,11,9,12,35,37,42,printed note: (Libertadores 2026 as Clausura champion),SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,16,velez-sarsfield,32,11,7,14,26,34,40,,SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,17,club-atletico-union-santa-fe,32,9,12,11,31,30,39,,SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,18,defensa-y-justicia,32,10,8,14,32,41,38,,SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,19,gimnasia-y-esgrima-la-plata,32,11,5,16,23,34,38,,SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,20,club-atletico-belgrano,32,7,16,9,26,34,37,,SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,21,banfield-athletic-club,32,9,8,15,29,40,35,,SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,22,platense,32,8,11,13,25,36,35,printed note: (Libertadores 2026 as Apertura champion),SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,23,club-atletico-sarmiento-junin,32,7,14,11,24,36,35,,SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,24,talleres-cordoba,32,7,13,12,20,27,34,,SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,25,club-atletico-tucuman,32,10,4,18,34,43,34,,SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,26,instituto-atletico-central-cordoba,32,8,10,14,25,37,34,,SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,27,newells-old-boys,32,8,9,15,25,38,33,,SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,28,aldosivi,32,9,6,17,31,46,33,,SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,29,godoy-cruz-antonio-tomba,32,4,17,11,19,37,29,printed note: (Second relegation),SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,30,club-atletico-san-martin-san-juan,32,6,10,16,18,34,28,printed note: (Relegation by average),SRC:https://www.rsssf.org/tablesa/arg2025.html

@@ -1,0 +1,23 @@
+season,pos,club_id,pts_1988-89,pts_1989-90,pts_1990-91,pts_total,matches_played,average,status,source,average_computed
+1990-91,1,club-atletico-belgrano,50,47,52,149,126,1.183,,SRC:https://www.rsssf.org/tablesa/arg2-91.html,1.1825
+1990-91,2,club-atletico-san-martin-tucuman,,48,48,96,84,1.143,,SRC:https://www.rsssf.org/tablesa/arg2-91.html,1.1429
+1990-91,3,quilmes-cricket-club,37,53,54,144,126,1.143,,SRC:https://www.rsssf.org/tablesa/arg2-91.html,1.1429
+1990-91,4,club-atletico-tucuman,45,43,52,140,126,1.111,,SRC:https://www.rsssf.org/tablesa/arg2-91.html,1.1111
+1990-91,5,banfield-athletic-club,44,46,47,137,126,1.087,,SRC:https://www.rsssf.org/tablesa/arg2-91.html,1.0873
+1990-91,6,club-almirante-brown,51,39,46,136,126,1.079,,SRC:https://www.rsssf.org/tablesa/arg2-91.html,1.0794
+1990-91,7,club-atletico-de-rafaela,,47,42,89,84,1.060,,SRC:https://www.rsssf.org/tablesa/arg2-91.html,1.0595
+1990-91,8,instituto-atletico-central-cordoba,,,44,44,42,1.048,,SRC:https://www.rsssf.org/tablesa/arg2-91.html,1.0476
+1990-91,9,colon-santa-fe,50,45,36,131,126,1.040,,SRC:https://www.rsssf.org/tablesa/arg2-91.html,1.0397
+1990-91,10,club-deportivo-moron,,,43,43,42,1.024,,SRC:https://www.rsssf.org/tablesa/arg2-91.html,1.0238
+1990-91,11,douglas-haig-ar-unresolved,32,51,44,127,126,1.008,,SRC:https://www.rsssf.org/tablesa/arg2-91.html,1.0079
+1990-91,12,deportivo-italiano-buenos-aires,46,46,34,126,126,1.000,,SRC:https://www.rsssf.org/tablesa/arg2-91.html,1.0000
+1990-91,13,villa-dalmine,,44,39,83,84,0.988,,SRC:https://www.rsssf.org/tablesa/arg2-91.html,0.9881
+1990-91,14,talleres-remedios-de-escalada,48,35,41,124,126,0.984,,SRC:https://www.rsssf.org/tablesa/arg2-91.html,0.9841
+1990-91,15,defensa-y-justicia,49,35,38,122,126,0.968,,SRC:https://www.rsssf.org/tablesa/arg2-91.html,0.9683
+1990-91,16,racing-cordoba-1965,,,40,40,42,0.952,,SRC:https://www.rsssf.org/tablesa/arg2-91.html,0.9524
+1990-91,17,deportivo-laferrere-ar-unresolved,,,39,39,42,0.929,,SRC:https://www.rsssf.org/tablesa/arg2-91.html,0.9286
+1990-91,18,club-deportivo-maipu,43,35,38,116,126,0.921,,SRC:https://www.rsssf.org/tablesa/arg2-91.html,0.9206
+1990-91,19,club-atletico-central-cordoba-santiago-del-estero,43,37,33,113,126,0.897,Relegation playoff,SRC:https://www.rsssf.org/tablesa/arg2-91.html,0.8968
+1990-91,20,club-atletico-tigre,30,41,42,113,126,0.897,Relegation playoff,SRC:https://www.rsssf.org/tablesa/arg2-91.html,0.8968
+1990-91,21,cipolletti,28,33,48,109,126,0.865,Relegated,SRC:https://www.rsssf.org/tablesa/arg2-91.html,0.8651
+1990-91,22,club-atletico-atlanta,,,16,16,42,0.381,Relegated,SRC:https://www.rsssf.org/tablesa/arg2-91.html,0.3810

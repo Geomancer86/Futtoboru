@@ -1,0 +1,14 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2000-01,1,quilmes-cricket-club,24,15,5,4,46,18,50,First Promotion Playoff,SRC:https://www.rsssf.org/tablesa/arg2-01.html
+2000-01,2,banfield-athletic-club,24,14,7,3,41,19,49,First Promotion Playoff [*]; [*] printed: 3 points originally deducted were returned,SRC:https://www.rsssf.org/tablesa/arg2-01.html
+2000-01,3,arsenal-de-sarandi,24,13,5,6,30,21,44,Second Promotion Playoff,SRC:https://www.rsssf.org/tablesa/arg2-01.html
+2000-01,4,nueva-chicago,24,10,7,7,40,36,37,Second Promotion Playoff,SRC:https://www.rsssf.org/tablesa/arg2-01.html
+2000-01,5,platense,24,9,6,9,32,25,33,Second Promotion Playoff; re-sum from printed results differs (G W D L GF GA P): 24-9-6-9-33-26-33; printed table differs from the printed results; kept as printed,SRC:https://www.rsssf.org/tablesa/arg2-01.html
+2000-01,6,central-cordoba-rosario,24,8,7,9,20,23,31,Second Promotion Playoff,SRC:https://www.rsssf.org/tablesa/arg2-01.html
+2000-01,7,all-boys,24,8,6,10,20,31,30,,SRC:https://www.rsssf.org/tablesa/arg2-01.html
+2000-01,8,defensa-y-justicia,24,8,5,11,29,31,29,,SRC:https://www.rsssf.org/tablesa/arg2-01.html
+2000-01,9,club-atletico-san-miguel,24,6,10,8,27,37,28,,SRC:https://www.rsssf.org/tablesa/arg2-01.html
+2000-01,10,club-atletico-tigre,24,5,11,8,18,22,26,,SRC:https://www.rsssf.org/tablesa/arg2-01.html
+2000-01,11,estudiantes-buenos-aires,24,5,9,10,22,35,24,,SRC:https://www.rsssf.org/tablesa/arg2-01.html
+2000-01,12,club-el-porvenir,24,2,13,9,17,27,19,,SRC:https://www.rsssf.org/tablesa/arg2-01.html
+2000-01,13,ferro-carril-oeste,24,3,9,12,22,39,18,,SRC:https://www.rsssf.org/tablesa/arg2-01.html

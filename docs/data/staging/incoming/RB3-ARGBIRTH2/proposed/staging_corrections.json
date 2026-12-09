@@ -1,0 +1,2785 @@
+[
+  {
+    "kind": "person",
+    "id": "angel-antonio-landucci-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1948-01-23",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6173242"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG65SC): staged \"Angel Antonio Landucci\" (rosario-central); Wikidata Q6173242 \"Angel Landucci\": P569 1948-01-23, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink %C3%81ngel_Landucci (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "Rosario"
+  },
+  {
+    "kind": "person",
+    "id": "antonio-hector-garabal-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1934-10-17",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5698380"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG65SC): staged \"Antonio Héctor Garabal\" (ferro-carril-oeste); Wikidata Q5698380 \"Antonio Garabal\": P569 1934-10-17, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Antonio_Garabal (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "carlos-manuel-morete-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1952-01-14",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q425629"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG65SC): staged \"Carlos Manuel Morete\" (river-plate-buenos-aires); Wikidata Q425629 \"Carlos Manuel Morete Markov\": P569 1952-01-14, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Carlos_Morete (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Munro"
+  },
+  {
+    "kind": "person",
+    "id": "carlos-maria-garcia-cambon-chacarita-juniors-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1949-03-27",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5042118"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG65SC): staged \"Carlos María Garcia Cambon\" (chacarita-juniors); Wikidata Q5042118 \"Carlos Garcia Cambon\": P569 1949-03-27, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Carlos_Mar%C3%ADa_Garc%C3%ADa_Camb%C3%B3n (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "ernesto-mastrangelo-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1948-07-05",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3057275"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG65SC): staged \"Ernesto Mastrangelo\" (river-plate-buenos-aires); Wikidata Q3057275 \"Ernesto Mastrangelo\": P569 1948-07-05, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Ernesto_Mastr%C3%A1ngelo (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Rufino"
+  },
+  {
+    "kind": "person",
+    "id": "geronimo-luis-saccardi-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1949-10-01",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4405399"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG65SC): staged \"Gerónimo Luis Saccardi\" (ferro-carril-oeste); Wikidata Q4405399 \"Geronimo Saccardi\": P569 1949-10-01, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Ger%C3%B3nimo_Saccardi (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "hector-hugo-eugui-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1947-02-18",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q552316"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG65SC): staged \"Héctor Hugo Eugui\" (argentinos-juniors); Wikidata Q552316 \"Hector Hugo Eugui\": P569 1947-02-18, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink H%C3%A9ctor_Hugo_Eugui (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Mercedes"
+  },
+  {
+    "kind": "person",
+    "id": "horacio-raul-cordero-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1950-05-22",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5902337"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG65SC): staged \"Horacio Raúl Cordero\" (argentinos-juniors); Wikidata Q5902337 \"Horacio Cordero\": P569 1950-05-22, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Horacio_Cordero (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "hugo-alberto-curioni-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1946-10-11",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q889600"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG65SC): staged \"Hugo Alberto Curioni\" (boca-juniors); Wikidata Q889600 \"Hugo Alberto Curioni\": P569 1946-10-11, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Hugo_Curioni (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Bell Ville"
+  },
+  {
+    "kind": "person",
+    "id": "hugo-ernesto-zavagno-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1951",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q20016703"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG65SC): staged \"Hugo Ernesto Zavagno\" (rosario-central); Wikidata Q20016703 \"Hugo Ernesto Zavagno\": P569 1951-01-01 (year precision only), P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Hugo_Zavagno (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "Rosario"
+  },
+  {
+    "kind": "person",
+    "id": "hugo-oscar-coscia-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1952-10-12",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q390465"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG65SC): staged \"Hugo Oscar Coscia\" (estudiantes-la-plata); Wikidata Q390465 \"Hugo Coscia\": P569 1952-10-12, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Hugo_Coscia (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Chacabuco"
+  },
+  {
+    "kind": "person",
+    "id": "ignacio-ramon-pena-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1949-07-31",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q28069432"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG65SC): staged \"Ignacio Ramón Peña\" (boca-juniors); Wikidata Q28069432 \"Ignacio Ramón Peña\": P569 1949-07-31, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Ignacio_Ram%C3%B3n_Pe%C3%B1a (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "Clorinda"
+  },
+  {
+    "kind": "person",
+    "id": "jose-francisco-sanfilippo-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1935-05-04",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q552610"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG65SC): staged \"José Francisco Sanfilippo\" (san-lorenzo-de-almagro); Wikidata Q552610 \"Jose Francisco Sanfilippo\": P569 1935-05-04, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Jos%C3%A9_Sanfilippo (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "juan-domingo-rocchia-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1951-06-13",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6299624"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG65SC): staged \"Juan Domingo Rocchia\" (racing-club-avellaneda); Wikidata Q6299624 \"Juan Domingo Antonio Rocchia\": P569 1951-06-13, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Juan_Domingo_Rocchia (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Rafaela"
+  },
+  {
+    "kind": "person",
+    "id": "julio-daniel-asad-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1953-06-07",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2889208"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG65SC): staged \"Julio Daniel Asad\" (velez-sarsfield); Wikidata Q2889208 \"El Turco\": P569 1953-06-07, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Julio_Daniel_Asad (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "mario-ruben-mendoza-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1949-01-19",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16911640"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG65SC): staged \"Mario Rubén Mendoza\" (newells-old-boys); Wikidata Q16911640 \"Mario Mendoza\": P569 1949-01-19, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. No es Wikipedia sitelink.",
+    "confidence": "medium",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "norberto-osvaldo-alonso-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1953-01-04",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q94949"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG65SC): staged \"Norberto Osvaldo Alonso\" (river-plate-buenos-aires); Wikidata Q94949 \"Beto Alonso\": P569 1953-01-04, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Beto_Alonso (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Florida"
+  },
+  {
+    "kind": "person",
+    "id": "oscar-lopez-club-atletico-los-andes-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1939-04-07",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q23842925"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG65SC): staged \"Oscar López\" (club-atletico-los-andes); Wikidata Q23842925 \"Óscar Tomás López\": P569 1939-04-07, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. No es Wikipedia sitelink. The same entity also matches staged oscar-tomas-lopez-1865: probably one man under two ids, dedupe decision for the PM.",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "osvaldo-ruben-potente-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1951-11-16",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3357493"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG65SC): staged \"Osvaldo Rubén Potente\" (boca-juniors); Wikidata Q3357493 \"Osvaldo Potente\": P569 1951-11-16, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Osvaldo_Rub%C3%A9n_Potente (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "osvaldo-sosa-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1948-01-26",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7108079"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG65SC): staged \"Osvaldo Sosa\" (club-almagro); Wikidata Q7108079 \"Chiche Sosa\": P569 1948-01-26, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Osvaldo_Sosa (article not opened). The same entity also matches staged osvaldo-alberto-sosa-1865: probably one man under two ids, dedupe decision for the PM.",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "pedro-alfredo-gallina-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1949-03-30",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7159432"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG65SC): staged \"Pedro Alfredo Gallina\" (ferro-carril-oeste); Wikidata Q7159432 \"Pedro Alfredo Gallina\": P569 1949-03-30, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Pedro_Gallina (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "rafael-domingo-moreno-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1951-01-17",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q47495376"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG65SC): staged \"Rafael Domingo Moreno\" (argentinos-juniors); Wikidata Q47495376 \"Rafael Domingo Moreno\": P569 1951-01-17, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Rafael_Domingo_Moreno (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "Avellaneda"
+  },
+  {
+    "kind": "person",
+    "id": "victor-rodolfo-marchetti-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1950",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3564464"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG65SC): staged \"Victor Rodolfo Marchetti\" (river-plate-buenos-aires); Wikidata Q3564464 \"Victor Marchetti\": P569 1950-01-01 (year precision only), P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink V%C3%ADctor_Marchetti (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "Argentina"
+  },
+  {
+    "kind": "person",
+    "id": "luis-geronimo-lopez-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1945-05-19",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5983549"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG66SQ): staged \"Luis Gerónimo López\" (argentinos-juniors); Wikidata Q5983549 \"Luis Geronimo Lopez\": P569 1945-05-19, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Luis_Ger%C3%B3nimo_L%C3%B3pez (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "Córdoba"
+  },
+  {
+    "kind": "person",
+    "id": "luis-suarez-club-atletico-huracan-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1938-07-15",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q57245155"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG66SQ): staged \"Luis Suárez\" (club-atletico-huracan); Wikidata Q57245155 \"Luis Eduardo Suárez\": P569 1938-07-15, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Luis_Eduardo_Su%C3%A1rez (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "Adrogué"
+  },
+  {
+    "kind": "person",
+    "id": "jose-pla-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1945-09-07",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q43085014"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG66SQ): staged \"José Plá\" (boca-juniors); Wikidata Q43085014 \"Jose Antonio Pla\": P569 1945-09-07, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). No es Wikipedia sitelink.",
+    "confidence": "low",
+    "applied": false,
+    "place": "Rosario"
+  },
+  {
+    "kind": "person",
+    "id": "oscar-lopez-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1937-12-11",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7106114"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG66SQ): staged \"Oscar López\" (boca-juniors); Wikidata Q7106114 \"Oscar Lopez\": P569 1937-12-11, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Oscar_L%C3%B3pez_(entrenador) (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Lanús"
+  },
+  {
+    "kind": "person",
+    "id": "mario-ditro-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1936-08-17",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3941210"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG66SQ): staged \"Mario Ditro\" (boca-juniors); Wikidata Q3941210 \"Mario Roque Ditro\": P569 1936-08-17, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Roque_Ditro (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "ruben-omar-sanchez-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1945-07-29",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q27982993"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG66SQ): staged \"Rubén Omar Sánchez\" (boca-juniors); Wikidata Q27982993 \"Ruben Omar Sanchez\": P569 1945-07-29, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Rub%C3%A9n_Omar_S%C3%A1nchez (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "antonio-alcibar-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1944-12-30",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4776716"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG66SQ): staged \"Antonio Alcíbar\" (racing-club-avellaneda, newells-old-boys); Wikidata Q4776716 \"Antonio Justo Alcibar\": P569 1944-12-30, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. No es Wikipedia sitelink. The same entity also matches staged antonio-justo-alcibar-1865: probably one man under two ids, dedupe decision for the PM.",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Córdoba"
+  },
+  {
+    "kind": "person",
+    "id": "hugo-raul-carballo-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1944-04-23",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q15114499"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG66SQ): staged \"Hugo Raúl Carballo\" (club-atletico-atlanta, river-plate-buenos-aires); Wikidata Q15114499 \"Hugo Carballo\": P569 1944-04-23, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Hugo_Carballo (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "Resistencia"
+  },
+  {
+    "kind": "person",
+    "id": "juan-tourino-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1944-07-14",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3810813"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG66SQ): staged \"Juan Touriño\" (quilmes-cricket-club); Wikidata Q3810813 \"Juan Carlos Touriño\": P569 1944-07-14, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Juan_Carlos_Touri%C3%B1o (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Parque Patricios"
+  },
+  {
+    "kind": "person",
+    "id": "aurelio-pascuttini-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1944-03-19",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4822268"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG66SQ): staged \"Aurelio Pascuttini\" (rosario-central); Wikidata Q4822268 \"Aurelio Jose Pascuttini\": P569 1944-03-19, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Jos%C3%A9_Pascuttini (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Rosario"
+  },
+  {
+    "kind": "person",
+    "id": "juan-bordon-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1944-05-06",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q39081818"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG66SQ): staged \"Juan Bordón\" (river-plate-buenos-aires); Wikidata Q39081818 \"Juan Bordón\": P569 1944-05-06, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Juan_Bord%C3%B3n (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Paraguay"
+  },
+  {
+    "kind": "person",
+    "id": "ricardo-perez-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1944-08-29",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q18052363"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG66SQ): staged \"Ricardo Pérez\" (river-plate-buenos-aires); Wikidata Q18052363 \"Ricardo Perez\": P569 1944-08-29, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. No es Wikipedia sitelink. The same entity also matches staged ricardo-ramon-perez-1865, ricardo-santiago-perez-1865: probably one man under two ids, dedupe decision for the PM.",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "alberto-jesus-gomez-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1950-03-18",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4712066"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67F): staged \"Alberto Jesús Gómez\" (rosario-central); Wikidata Q4712066 \"Alberto Gomez\": P569 1950-03-18, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Alberto_G%C3%B3mez_Franzutti (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Rosario"
+  },
+  {
+    "kind": "person",
+    "id": "antonio-roberto-cabrera-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1943-10-17",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q17992399"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67F): staged \"Antonio Roberto Cabrera\" (boca-juniors); Wikidata Q17992399 \"Antonio Cabrera\": P569 1943-10-17, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. No es Wikipedia sitelink.",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "eduardo-francisco-dreyer-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1948-05-14",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4122136"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67F): staged \"Eduardo Francisco Dreyer\" (river-plate-buenos-aires); Wikidata Q4122136 \"Eduardo Francisco Dreyer\": P569 1948-05-14, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). No es Wikipedia sitelink.",
+    "confidence": "low",
+    "applied": false,
+    "place": "Córdoba"
+  },
+  {
+    "kind": "person",
+    "id": "ricardo-omar-montivero-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1946-04-30",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3430289"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67F): staged \"Ricardo Omar Montivero\" (river-plate-buenos-aires, gimnasia-y-esgrima-la-plata); Wikidata Q3430289 \"Ricardo Montivero\": P569 1946-04-30, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. No es Wikipedia sitelink.",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Santa Fe"
+  },
+  {
+    "kind": "person",
+    "id": "abel-omar-vieitez-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1942-12-07",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3603437"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Abel Omar Vieitez\" (river-plate-buenos-aires, club-atletico-lanus); Wikidata Q3603437 \"Abel Omar Vieitez\": P569 1942-12-07, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Abel_Vieytez (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "alberto-poletti-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1946-07-21",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q26924469"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Alberto Poletti\" (estudiantes-la-plata); Wikidata Q26924469 \"Alberto José Poletti\": P569 1946-07-21, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Alberto_Poletti (article not opened). The same entity also matches staged alberto-poletti-1865-2: probably one man under two ids, dedupe decision for the PM.",
+    "confidence": "low",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "alberto-poletti-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1946-07-21",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q26924469"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Alberto Poletti\" (estudiantes-la-plata); Wikidata Q26924469 \"Alberto José Poletti\": P569 1946-07-21, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Alberto_Poletti (article not opened). The same entity also matches staged alberto-poletti-1865: probably one man under two ids, dedupe decision for the PM.",
+    "confidence": "low",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "aldo-virgilio-villagra-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1944-11-27",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q20990934"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Aldo Virgilio Villagra\" (rosario-central); Wikidata Q20990934 \"Aldo Villagra\": P569 1944-11-27, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Aldo_Villagra (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "Colonias Unidas"
+  },
+  {
+    "kind": "person",
+    "id": "alejandro-estanislao-semenewicz-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1949-06-01",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3609448"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Alejandro Estanislao Semenewicz\" (club-deportivo-moron); Wikidata Q3609448 \"Alejandro Semenewicz\": P569 1949-06-01, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Alejandro_Semenewicz (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "angel-alberto-cappa-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1946-09-06",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1997484"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Ángel Alberto Cappa\" (club-atletico-olimpo); Wikidata Q1997484 \"Angel Cappa\": P569 1946-09-06, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink %C3%81ngel_Cappa (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Bahía Blanca"
+  },
+  {
+    "kind": "person",
+    "id": "angel-manuel-silva-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1943-03-05",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q20016591"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Ángel Manuel Silva\" (club-atletico-lanus); Wikidata Q20016591 \"Angel Silva\": P569 1943-03-05, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink %C3%81ngel_Silva (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "Ciudad de General San Martín"
+  },
+  {
+    "kind": "person",
+    "id": "antonio-borruto-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1946-03-05",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1461870"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Antonio Borruto\" (club-deportivo-moron); Wikidata Q1461870 \"Antonio Borruto\": P569 1946-03-05, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. No es Wikipedia sitelink.",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Roma"
+  },
+  {
+    "kind": "person",
+    "id": "antonio-justo-alcibar-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1944-12-30",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4776716"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Antonio Justo Alcibar\" (racing-club-avellaneda, nueva-chicago); Wikidata Q4776716 \"Antonio Justo Alcibar\": P569 1944-12-30, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. No es Wikipedia sitelink. The same entity also matches staged antonio-alcibar-1865: probably one man under two ids, dedupe decision for the PM.",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Córdoba"
+  },
+  {
+    "kind": "person",
+    "id": "antonio-roberto-villamor-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1935-11-27",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5396659"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Antonio Roberto Villamor\" (club-atletico-tigre); Wikidata Q5396659 \"Antonio Roberto Villamor\": P569 1935-11-27, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Antonio_Villamor (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "carlos-alberto-bulla-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1943-10-06",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5041679"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Carlos Alberto Bulla\" (platense); Wikidata Q5041679 \"Carlos Alberto Bulla\": P569 1943-10-06, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Carlos_Bulla (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Oliveros (santa Fe)"
+  },
+  {
+    "kind": "person",
+    "id": "carlos-alberto-della-savia-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1946-02-14",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5750138"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Carlos Alberto Della Savia\" (quilmes-cricket-club); Wikidata Q5750138 \"Carlos Alberto Della Savia\": P569 1946-02-14, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Carlos_Della_Savia (article not opened). The same entity also matches staged carlos-alberto-della-savia-1865-2: probably one man under two ids, dedupe decision for the PM.",
+    "confidence": "low",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "carlos-daniel-bayo-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1940-10-25",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5798196"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Carlos Daniel Bayo\" (river-plate-buenos-aires); Wikidata Q5798196 \"Carlos Daniel Bayo\": P569 1940-10-25, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Daniel_Carlos_Bayo (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "La Plata"
+  },
+  {
+    "kind": "person",
+    "id": "cesar-augusto-laraignee-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1949-02-10",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2008994"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"César Augusto Laraignee\" (river-plate-buenos-aires); Wikidata Q2008994 \"Cesar Augusto Laraignee\": P569 1949-02-10, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink C%C3%A9sar_Laraign%C3%A9e (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "dante-luis-garro-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1951-01-01",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5221166"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Dante Luis Garro\" (club-sportivo-independiente-rivadavia); Wikidata Q5221166 \"Dante Garro\": P569 1951-01-01, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. No es Wikipedia sitelink.",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Argentina"
+  },
+  {
+    "kind": "person",
+    "id": "delio-onnis-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1948-03-24",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q535142"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Delio Onnis\" (club-almagro); Wikidata Q535142 \"Delio Onnis\": P569 1948-03-24, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Delio_Onnis (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Giuliano di Roma"
+  },
+  {
+    "kind": "person",
+    "id": "enrique-jose-topini-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1939",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q20823078"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Enrique José Topini\" (platense); Wikidata Q20823078 \"Enrique Topini\": P569 1939-01-01 (year precision only), P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Enrique_Topini (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "Bahía Blanca"
+  },
+  {
+    "kind": "person",
+    "id": "enzo-gennoni-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1943-04-27",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q18644196"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Enzo Gennoni\" (rosario-central); Wikidata Q18644196 \"Enzo Gennoni\": P569 1943-04-27, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Enzo_Gennoni (article not opened). The same entity also matches staged enzo-gennoni-1865-2: probably one man under two ids, dedupe decision for the PM.",
+    "confidence": "low",
+    "applied": false,
+    "place": "Argentina"
+  },
+  {
+    "kind": "person",
+    "id": "enzo-gennoni-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1943-04-27",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q18644196"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Enzo Gennoni\" (rosario-central); Wikidata Q18644196 \"Enzo Gennoni\": P569 1943-04-27, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Enzo_Gennoni (article not opened). The same entity also matches staged enzo-gennoni-1865: probably one man under two ids, dedupe decision for the PM.",
+    "confidence": "low",
+    "applied": false,
+    "place": "Argentina"
+  },
+  {
+    "kind": "person",
+    "id": "hector-alberto-ostua-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1945-09-11",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q9006231"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Héctor Alberto Ostua\" (club-atletico-lanus); Wikidata Q9006231 \"Hector Ostua\": P569 1945-09-11, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink H%C3%A9ctor_Ost%C3%BAa (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "Lomas de Zamora"
+  },
+  {
+    "kind": "person",
+    "id": "hector-eugenio-toublanc-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1947-01-12",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q52920056"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Héctor Eugenio Toublanc\" (argentinos-juniors); Wikidata Q52920056 \"Héctor Eugenio Toublanc\": P569 1947-01-12, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). No es Wikipedia sitelink.",
+    "confidence": "low",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "hector-osvaldo-ochoa-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1942-07-05",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5963991"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Héctor Osvaldo Ochoa\" (club-deportivo-moron); Wikidata Q5963991 \"H. O. Ochoa\": P569 1942-07-05, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. No es Wikipedia sitelink.",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "hector-pignani-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1945-03-09",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5790444"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Héctor Pignani\" (rosario-central); Wikidata Q5790444 \"Hector Pignani\": P569 1945-03-09, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink H%C3%A9ctor_Pignani (article not opened). The same entity also matches staged hector-raul-pignani-1865: probably one man under two ids, dedupe decision for the PM.",
+    "confidence": "low",
+    "applied": false,
+    "place": "Rosario"
+  },
+  {
+    "kind": "person",
+    "id": "hector-raul-pignani-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1945-03-09",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5790444"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Héctor Raúl Pignani\" (river-plate-buenos-aires); Wikidata Q5790444 \"Hector Pignani\": P569 1945-03-09, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink H%C3%A9ctor_Pignani (article not opened). The same entity also matches staged hector-pignani-1865: probably one man under two ids, dedupe decision for the PM.",
+    "confidence": "low",
+    "applied": false,
+    "place": "Rosario"
+  },
+  {
+    "kind": "person",
+    "id": "hugo-mateos-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1945-06-02",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q17364420"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Hugo Mateos\" (rosario-central); Wikidata Q17364420 \"Hugo Mateos\": P569 1945-06-02, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Hugo_Mateos (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "Guillermo Enrique Hudson"
+  },
+  {
+    "kind": "person",
+    "id": "hugo-rivero-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1950-08-28",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5934415"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Hugo Rivero\" (platense); Wikidata Q5934415 \"Hugo Rivero\": P569 1950-08-28, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Hugo_Rivero (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "Uruguay"
+  },
+  {
+    "kind": "person",
+    "id": "isaac-francisco-andrade-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1936-07-13",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5492754"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Isaac Francisco Andrade\" (quilmes-cricket-club); Wikidata Q5492754 \"Isaac Andrade\": P569 1936-07-13, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Isaac_Andrade (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "Lima"
+  },
+  {
+    "kind": "person",
+    "id": "jorge-ainsa-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1945-10-22",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q20012956"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Jorge Ainsa\" (rosario-central); Wikidata Q20012956 \"Jorge Ainsa\": P569 1945-10-22, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Jorge_Ainsa (article not opened). The same entity also matches staged jorge-ainsa-1865-2: probably one man under two ids, dedupe decision for the PM.",
+    "confidence": "low",
+    "applied": false,
+    "place": "Granadero Baigorria"
+  },
+  {
+    "kind": "person",
+    "id": "jorge-ainsa-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1945-10-22",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q20012956"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Jorge Ainsa\" (rosario-central); Wikidata Q20012956 \"Jorge Ainsa\": P569 1945-10-22, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Jorge_Ainsa (article not opened). The same entity also matches staged jorge-ainsa-1865: probably one man under two ids, dedupe decision for the PM.",
+    "confidence": "low",
+    "applied": false,
+    "place": "Granadero Baigorria"
+  },
+  {
+    "kind": "person",
+    "id": "jorge-alberto-montemarani-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1946-01-01",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q55750345"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Jorge Alberto Montemarani\" (river-plate-buenos-aires); Wikidata Q55750345 \"Jorge Montemarani\": P569 1946-01-01, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). No es Wikipedia sitelink.",
+    "confidence": "low",
+    "applied": false,
+    "place": "Argentina"
+  },
+  {
+    "kind": "person",
+    "id": "jorge-ginarte-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1940-05-16",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6278053"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Jorge Ginarte\" (club-atletico-los-andes); Wikidata Q6278053 \"Ginarte\": P569 1940-05-16, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Jorge_Ginarte (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "jorge-hector-miranda-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1946-03-25",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q55640520"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Jorge Héctor Miranda\" (platense); Wikidata Q55640520 \"Jorge Miranda\": P569 1946-03-25, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Jorge_Miranda (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "jorge-jose-castiglia-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1947",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5934741"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Jorge José Castiglia\" (gimnasia-y-esgrima-la-plata); Wikidata Q5934741 \"Jorge Castiglia\": P569 1947-01-01 (year precision only), P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Jorge_Castiglia (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "jose-casares-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1938",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q20013891"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"José Casares\" (rosario-central); Wikidata Q20013891 \"Jose \"Chocha\" Casares\": P569 1938-01-01 (year precision only), P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Jos%C3%A9_Casares_(futbolista) (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "La Banda"
+  },
+  {
+    "kind": "person",
+    "id": "jose-hugo-medina-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1945-07-14",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q98446144"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"José Hugo Medina\" (estudiantes-la-plata); Wikidata Q98446144 \"José \"Tato\" Medina\": P569 1945-07-14, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Jos%C3%A9_Hugo_Medina (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "Campo Santo"
+  },
+  {
+    "kind": "person",
+    "id": "jose-nestor-meija-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1947",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5846444"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"José Néstor Meija\" (gimnasia-y-esgrima-la-plata); Wikidata Q5846444 \"Jose Nestor Meija\": P569 1947-01-01 (year precision only), P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Jos%C3%A9_N%C3%A9stor_Meija (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "Argentina"
+  },
+  {
+    "kind": "person",
+    "id": "juan-carlos-lo-bello-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1949-09-06",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q18644318"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Juan Carlos Lo Bello\" (rosario-central); Wikidata Q18644318 \"Juan Carlos Lo Bello\": P569 1949-09-06, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Juan_Carlos_Lo_Bello (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "Santa Fe"
+  },
+  {
+    "kind": "person",
+    "id": "juan-carlos-mameli-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1948-03-05",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16321242"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Juan Carlos Mameli\" (club-atletico-belgrano); Wikidata Q16321242 \"Juan Carlos Mameli\": P569 1948-03-05, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Juan_Carlos_Mamelli (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Recreo"
+  },
+  {
+    "kind": "person",
+    "id": "juan-carlos-murua-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1935-07-17",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5495521"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Juan Carlos Murua\" (platense); Wikidata Q5495521 \"Juan Carlos Murua\": P569 1935-07-17, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Juan_Carlos_Mur%C3%BAa (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "Argentina"
+  },
+  {
+    "kind": "person",
+    "id": "juan-echecopar-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1946-10-16",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6455758"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Juan Echecopar\" (estudiantes-la-plata); Wikidata Q6455758 \"Juan Echecopar\": P569 1946-10-16, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Juan_Echecopar (article not opened). The same entity also matches staged juan-echecopar-1865-2: probably one man under two ids, dedupe decision for the PM.",
+    "confidence": "low",
+    "applied": false,
+    "place": "Pergamino"
+  },
+  {
+    "kind": "person",
+    "id": "juan-echecopar-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1946-10-16",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6455758"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Juan Echecopar\" (estudiantes-la-plata); Wikidata Q6455758 \"Juan Echecopar\": P569 1946-10-16, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Juan_Echecopar (article not opened). The same entity also matches staged juan-echecopar-1865: probably one man under two ids, dedupe decision for the PM.",
+    "confidence": "low",
+    "applied": false,
+    "place": "Pergamino"
+  },
+  {
+    "kind": "person",
+    "id": "julio-alas-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1943-07-19",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5954916"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Julio Alas\" (boca-juniors); Wikidata Q5954916 \"Julio Alas\": P569 1943-07-19, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Julio_Alas (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "Oviedo"
+  },
+  {
+    "kind": "person",
+    "id": "julio-avelino-comesana-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1948-03-10",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3811162"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Julio Avelino Comesaña\" (gimnasia-y-esgrima-la-plata); Wikidata Q3811162 \"Julio Avelino Comesana\": P569 1948-03-10, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Julio_Comesa%C3%B1a (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Montevideo"
+  },
+  {
+    "kind": "person",
+    "id": "julio-enrique-cansillieri-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1950",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q131749561"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Julio Enrique Cansillieri\" (sportivo-guzman-1965); Wikidata Q131749561 \"Julio Cansillieri\": P569 1950-01-01 (year precision only), P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Julio_Cansillieri (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "San Miguel de Tucumán"
+  },
+  {
+    "kind": "person",
+    "id": "luis-adolfo-galvan-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1948-02-24",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q552167"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Luis Adolfo Galvan\" (talleres-cordoba); Wikidata Q552167 \"Luis Adolfo Galván\": P569 1948-02-24, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Luis_Galv%C3%A1n (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Fernández"
+  },
+  {
+    "kind": "person",
+    "id": "luis-giribet-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1946-12-08",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q20015260"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Luis Giribet\" (rosario-central); Wikidata Q20015260 \"Luis Alberto Giribet\": P569 1946-12-08, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Luis_Giribet (article not opened). The same entity also matches staged luis-giribet-1865-3: probably one man under two ids, dedupe decision for the PM.",
+    "confidence": "low",
+    "applied": false,
+    "place": "Rosario"
+  },
+  {
+    "kind": "person",
+    "id": "luis-giribet-1865-3",
+    "field": "born",
+    "old": "1865",
+    "new": "1946-12-08",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q20015260"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Luis Giribet\" (rosario-central); Wikidata Q20015260 \"Luis Alberto Giribet\": P569 1946-12-08, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Luis_Giribet (article not opened). The same entity also matches staged luis-giribet-1865-2: probably one man under two ids, dedupe decision for the PM.",
+    "confidence": "low",
+    "applied": false,
+    "place": "Rosario"
+  },
+  {
+    "kind": "person",
+    "id": "luis-maria-silvero-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1943-11-10",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q84603251"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Luis María Silvero\" (san-lorenzo-de-almagro); Wikidata Q84603251 \"Luis Silvero\": P569 1943-11-10, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). No es Wikipedia sitelink.",
+    "confidence": "low",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "luis-medina-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1940-10-10",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q93828596"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Luis Medina\" (platense); Wikidata Q93828596 \"Luis Medina\": P569 1940-10-10, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Luis_Medina (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "Machagai"
+  },
+  {
+    "kind": "person",
+    "id": "manuel-estanislao-ovejero-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1933-05-24",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q30903949"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Manuel Estanislao Ovejero\" (club-atletico-lanus); Wikidata Q30903949 \"Manuel Estanislao Ovejero Contreras\": P569 1933-05-24, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Manuel_Ovejero (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "Libertador General San Martín"
+  },
+  {
+    "kind": "person",
+    "id": "mario-nicasio-zanabria-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1948-10-01",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2064076"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Mario Nicasio Zanabria\" (newells-old-boys, club-atletico-union-santa-fe); Wikidata Q2064076 \"Mario Nicasio Zanabria\": P569 1948-10-01, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Mario_Zanabria (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Santa Fe"
+  },
+  {
+    "kind": "person",
+    "id": "mario-norberto-chaldu-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1942-06-06",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q612986"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Mario Norberto Chaldu\" (kimberley-mar-del-plata); Wikidata Q612986 \"Mario Chaldu\": P569 1942-06-06, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Mario_Chald%C3%BA (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "miguel-alberto-nicolau-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1946-06-20",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q28068599"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Miguel Alberto Nicolau\" (boca-juniors); Wikidata Q28068599 \"Miguel Alberto Nicolau\": P569 1946-06-20, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Miguel_Nicolau (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "Corral de Bustos"
+  },
+  {
+    "kind": "person",
+    "id": "miguel-angel-cobian-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1947-08-13",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q117573773"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Miguel Angel Cobian\" (colon-santa-fe, club-atletico-los-andes); Wikidata Q117573773 \"Miguel Ángel Cobián\": P569 1947-08-13, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Miguel_%C3%81ngel_Cobi%C3%A1n (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "miguel-angel-laino-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1948-06-22",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q20015564"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Miguel Angel Laino\" (club-atletico-atlanta); Wikidata Q20015564 \"Miguel Angel Laino\": P569 1948-06-22, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Miguel_Laino (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "miguel-angel-onzari-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1950-02-06",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6844426"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Miguel Ángel Onzari\" (velez-sarsfield); Wikidata Q6844426 \"Miguel Angel Onzari\": P569 1950-02-06, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Miguel_%C3%81ngel_Onzari (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "miguel-bustos-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1946-12-21",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q20013658"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Miguel Bustos\" (rosario-central); Wikidata Q20013658 \"Miguel Angel Bustos\": P569 1946-12-21, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Miguel_Bustos (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "Rosario"
+  },
+  {
+    "kind": "person",
+    "id": "nestor-leonel-scotta-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1948-04-07",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7071485"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Néstor Leonel Scotta\" (club-atletico-union-santa-fe, river-plate-buenos-aires); Wikidata Q7071485 \"Nestor Leonel Scotta\": P569 1948-04-07, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink N%C3%A9stor_Scotta (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "San Justo"
+  },
+  {
+    "kind": "person",
+    "id": "norberto-bautista-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1940-12-30",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16165376"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Norberto Bautista\" (rosario-central); Wikidata Q16165376 \"Norberto Bautista\": P569 1940-12-30, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Norberto_Bautista (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "Rosario"
+  },
+  {
+    "kind": "person",
+    "id": "norberto-ruben-madurga-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1944-12-29",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q60553"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Norberto Rubén Madurga\" (boca-juniors); Wikidata Q60553 \"Madurga\": P569 1944-12-29, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Norberto_Madurga (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "omar-wehbe-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1944-08-15",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3351914"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Omar Wehbe\" (velez-sarsfield); Wikidata Q3351914 \"Omar Wehbe\": P569 1944-08-15, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Omar_Wehbe (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "oscar-antonio-pianetti-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1942-10-01",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16614394"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Oscar Antonio Pianetti\" (boca-juniors); Wikidata Q16614394 \"Oscar Antonio Pianetti Obelar\": P569 1942-10-01, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Oscar_Pianetti (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "General Racedo"
+  },
+  {
+    "kind": "person",
+    "id": "oscar-pablo-rossi-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1930-07-27",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2032951"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Oscar Pablo Rossi\" (club-almagro); Wikidata Q2032951 \"Oscar Pablo Rossi\": P569 1930-07-27, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Oscar_Rossi (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "oscar-tomas-lopez-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1939-04-07",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q23842925"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Oscar Tomás Lopez\" (club-deportivo-moron); Wikidata Q23842925 \"Óscar Tomás López\": P569 1939-04-07, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. No es Wikipedia sitelink. The same entity also matches staged oscar-lopez-club-atletico-los-andes-1865: probably one man under two ids, dedupe decision for the PM.",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "osvaldo-luis-mura-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1942-03-14",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10342357"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Osvaldo Luis Mura\" (club-atletico-independiente); Wikidata Q10342357 \"Osvaldo Luis Mura\": P569 1942-03-14, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Osvaldo_Mura (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "Sarandí"
+  },
+  {
+    "kind": "person",
+    "id": "pedro-cambareri-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1940-05-04",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q20007556"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Pedro Cambareri\" (club-atletico-tigre); Wikidata Q20007556 \"Pedro Cambareri\": P569 1940-05-04, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. No es Wikipedia sitelink.",
+    "confidence": "medium",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "raul-armando-savoy-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1940-11-11",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6101038"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Raúl Armando Savoy\" (club-atletico-independiente); Wikidata Q6101038 \"Raul Armando Savoy\": P569 1940-11-11, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Ra%C3%BAl_Armando_Savoy (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "San Antonio de Areco"
+  },
+  {
+    "kind": "person",
+    "id": "ricardo-jose-de-rienzo-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1948-08-20",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16326111"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Ricardo José De Rienzo\" (club-atletico-huracan); Wikidata Q16326111 \"Ricardo Jose De Rienzo\": P569 1948-08-20, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Ricardo_Jos%C3%A9_De_Rienzo (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "Arroyo Seco"
+  },
+  {
+    "kind": "person",
+    "id": "ricardo-palma-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1945-08-01",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q20018205"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Ricardo Palma\" (rosario-central); Wikidata Q20018205 \"Ricardo Palma\": P569 1945-08-01, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Ricardo_Palma_(futbolista) (article not opened). The same entity also matches staged ricardo-palma-1865-2: probably one man under two ids, dedupe decision for the PM.",
+    "confidence": "low",
+    "applied": false,
+    "place": "Rosario"
+  },
+  {
+    "kind": "person",
+    "id": "ricardo-palma-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1945-08-01",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q20018205"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Ricardo Palma\" (rosario-central); Wikidata Q20018205 \"Ricardo Palma\": P569 1945-08-01, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Ricardo_Palma_(futbolista) (article not opened). The same entity also matches staged ricardo-palma-1865: probably one man under two ids, dedupe decision for the PM.",
+    "confidence": "low",
+    "applied": false,
+    "place": "Rosario"
+  },
+  {
+    "kind": "person",
+    "id": "ricardo-ramon-perez-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1944-08-29",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q18052363"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Ricardo Ramón Perez\" (ferro-carril-oeste, gimnasia-y-esgrima-la-plata); Wikidata Q18052363 \"Ricardo Perez\": P569 1944-08-29, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. No es Wikipedia sitelink. The same entity also matches staged ricardo-perez-1865-2, ricardo-santiago-perez-1865: probably one man under two ids, dedupe decision for the PM.",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "roberto-eulogio-lopez-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1940",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16625664"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Roberto Eulogio Lopez\" (club-sportivo-independiente-rivadavia); Wikidata Q16625664 \"Roberto Lopez\": P569 1940-01-01 (year precision only), P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Roberto_L%C3%B3pez_(futbolista) (article not opened). The same entity also matches staged roberto-eulogio-lopez-1865-2: probably one man under two ids, dedupe decision for the PM.",
+    "confidence": "low",
+    "applied": false,
+    "place": "San Nicolás de los Arroyos"
+  },
+  {
+    "kind": "person",
+    "id": "roberto-eulogio-lopez-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1940",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16625664"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Roberto Eulogio López\" (club-sportivo-independiente-rivadavia); Wikidata Q16625664 \"Roberto Lopez\": P569 1940-01-01 (year precision only), P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Roberto_L%C3%B3pez_(futbolista) (article not opened). The same entity also matches staged roberto-eulogio-lopez-1865: probably one man under two ids, dedupe decision for the PM.",
+    "confidence": "low",
+    "applied": false,
+    "place": "San Nicolás de los Arroyos"
+  },
+  {
+    "kind": "person",
+    "id": "roberto-gramajo-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1947-07-28",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6109772"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Roberto Gramajo\" (rosario-central); Wikidata Q6109772 \"Roberto Artemio Gramajo\": P569 1947-07-28, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Roberto_Gramajo (article not opened). The same entity also matches staged roberto-gramajo-1865-2: probably one man under two ids, dedupe decision for the PM.",
+    "confidence": "low",
+    "applied": false,
+    "place": "La Banda"
+  },
+  {
+    "kind": "person",
+    "id": "roberto-gramajo-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1947-07-28",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6109772"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Roberto Gramajo\" (rosario-central); Wikidata Q6109772 \"Roberto Artemio Gramajo\": P569 1947-07-28, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Roberto_Gramajo (article not opened). The same entity also matches staged roberto-gramajo-1865: probably one man under two ids, dedupe decision for the PM.",
+    "confidence": "low",
+    "applied": false,
+    "place": "La Banda"
+  },
+  {
+    "kind": "person",
+    "id": "roberto-jesus-puppo-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1937-01-15",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q50097058"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Roberto Jesús Puppo\" (argentinos-juniors); Wikidata Q50097058 \"Roberto Jesús Puppo\": P569 1937-01-15, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Roberto_Puppo (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "Rosario"
+  },
+  {
+    "kind": "person",
+    "id": "roberto-rodolfo-aguirre-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1942-02-10",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7351574"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Roberto Rodolfo Aguirre\" (banfield-athletic-club); Wikidata Q7351574 \"Roberto Aguirre\": P569 1942-02-10, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. No es Wikipedia sitelink.",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "rodolfo-alfredo-orife-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1947-11-12",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6110567"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Rodolfo Alfredo Orife\" (estudiantes-la-plata); Wikidata Q6110567 \"Rodolfo Orife\": P569 1947-11-12, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Rodolfo_Orife (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "Rosario"
+  },
+  {
+    "kind": "person",
+    "id": "rodolfo-vilanova-rumano-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1948-05-19",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6110606"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Rodolfo Vilanova Rumano\" (racing-club-avellaneda); Wikidata Q6110606 \"Rodolfo Vilanova\": P569 1948-05-19, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Rodolfo_Vilanova_Rumano (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Rosario"
+  },
+  {
+    "kind": "person",
+    "id": "ruben-oscar-pagnanini-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1949-01-31",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q714530"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Rubén Oscar Pagnanini\" (estudiantes-la-plata); Wikidata Q714530 \"Rubén Oscar Pagnanini\": P569 1949-01-31, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Rub%C3%A9n_Pagnanini (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "San Nicolás de los Arroyos"
+  },
+  {
+    "kind": "person",
+    "id": "tomas-rodolfo-cuellar-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1942-02-20",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q60173872"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Tomás Rodolfo Cuellar\" (racing-cordoba-1965); Wikidata Q60173872 \"Tomás Cuellar\": P569 1942-02-20, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Tom%C3%A1s_Cuellar (article not opened). The same entity also matches staged tomas-rodolfo-cuellar-1865-2: probably one man under two ids, dedupe decision for the PM.",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Córdoba"
+  },
+  {
+    "kind": "person",
+    "id": "tomas-rodolfo-cuellar-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1942-02-20",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q60173872"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG67SQ): staged \"Tomás Rodolfo Cuellar\" (club-atletico-belgrano); Wikidata Q60173872 \"Tomás Cuellar\": P569 1942-02-20, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Tom%C3%A1s_Cuellar (article not opened). The same entity also matches staged tomas-rodolfo-cuellar-1865: probably one man under two ids, dedupe decision for the PM.",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Córdoba"
+  },
+  {
+    "kind": "person",
+    "id": "alberto-pompeo-tardivo-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1946-01-13",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16943716"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG69SQ): staged \"Alberto Pompeo Tardivo\" (club-atletico-independiente, argentinos-juniors); Wikidata Q16943716 \"Alberto Tardivo\": P569 1946-01-13, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. No es Wikipedia sitelink.",
+    "confidence": "medium",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "andres-orlando-rebottaro-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1952-09-05",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4760255"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG69SQ): staged \"Andrés Orlando Rebottaro\" (newells-old-boys); Wikidata Q4760255 \"Andres Rebottaro\": P569 1952-09-05, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Andr%C3%A9s_Rebottaro (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Rosario"
+  },
+  {
+    "kind": "person",
+    "id": "anibal-francisco-cibeyra-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1949-06-29",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5484720"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG69SQ): staged \"Aníbal Francisco Cibeyra\" (river-plate-buenos-aires); Wikidata Q5484720 \"Aníbal Cibeyra\": P569 1949-06-29, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink An%C3%ADbal_Cibeyra (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "ataulfo-pablo-sanchez-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1943-03-16",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5710499"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG69SQ): staged \"Ataúlfo Pablo Sanchez\" (racing-club-avellaneda); Wikidata Q5710499 \"Ataulfo Sanchez\": P569 1943-03-16, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Ata%C3%BAlfo_S%C3%A1nchez (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "Zárate"
+  },
+  {
+    "kind": "person",
+    "id": "carlos-alberto-trullet-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1949-10-21",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5042726"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG69SQ): staged \"Carlos Alberto Trullet\" (estudiantes-la-plata, colon-santa-fe); Wikidata Q5042726 \"Carlos Alberto Trullet\": P569 1949-10-21, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Carlos_Trullet (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "El Trébol"
+  },
+  {
+    "kind": "person",
+    "id": "dougall-jose-montagnoli-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1953-05-21",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5489970"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG69SQ): staged \"Dougall José Montagnoli\" (quilmes-cricket-club); Wikidata Q5489970 \"Dougal José Montagnoli\": P569 1953-05-21, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Dougall_Montagnoli (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "Metz"
+  },
+  {
+    "kind": "person",
+    "id": "eduardo-anibal-anzarda-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1950-01-25",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5818971"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG69SQ): staged \"Eduardo Aníbal Anzarda\" (river-plate-buenos-aires); Wikidata Q5818971 \"Eduardo Anzarda\": P569 1950-01-25, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Eduardo_Anzarda (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "eduardo-miguel-solari-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1950-10-12",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16302537"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG69SQ): staged \"Eduardo Miguel Solari\" (rosario-central); Wikidata Q16302537 \"Eduardo Miguel Solari\": P569 1950-10-12, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Eduardo_Solari (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "Rosario"
+  },
+  {
+    "kind": "person",
+    "id": "fernando-oscar-cavalleri-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1949-09-08",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q41587059"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG69SQ): staged \"Fernando Oscar Cavalleri\" (gimnasia-y-esgrima-la-plata); Wikidata Q41587059 \"Fernando Cavalleri\": P569 1949-09-08, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Fernando_Cavalleri (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "Rosario"
+  },
+  {
+    "kind": "person",
+    "id": "francisco-pedro-manuel-sa-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1945-10-25",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q677135"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG69SQ): staged \"Francisco Pedro Manuel Sa\" (river-plate-buenos-aires); Wikidata Q677135 \"Francisco Pedro Manuel Sá\": P569 1945-10-25, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Francisco_S%C3%A1 (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Provincia de Formosa"
+  },
+  {
+    "kind": "person",
+    "id": "hector-alberto-diaz-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1948-08-10",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q20983588"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG69SQ): staged \"Héctor Alberto Diaz\" (rosario-central); Wikidata Q20983588 \"Hector Alberto Diaz\": P569 1948-08-10, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink H%C3%A9ctor_Alberto_D%C3%ADaz (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "Argentina"
+  },
+  {
+    "kind": "person",
+    "id": "heriberto-luis-correa-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1949-03-16",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3785206"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG69SQ): staged \"Heriberto Luis Correa\" (velez-sarsfield); Wikidata Q3785206 \"Heriberto Correa\": P569 1949-03-16, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Heriberto_Correa (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Asunción"
+  },
+  {
+    "kind": "person",
+    "id": "horacio-oscar-bongiovanni-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1950-08-08",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5902310"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG69SQ): staged \"Horacio Oscar Bongiovanni\" (boca-juniors); Wikidata Q5902310 \"Horacio Bongiovanni\": P569 1950-08-08, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Horacio_Bongiovanni (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "Rosario"
+  },
+  {
+    "kind": "person",
+    "id": "hugo-marcelino-gottfrit-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1951-01-09",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5933972"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG69SQ): staged \"Hugo Marcelino Gottfrit\" (gimnasia-y-esgrima-la-plata); Wikidata Q5933972 \"Hugo Gottfrit\": P569 1951-01-09, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. No es Wikipedia sitelink.",
+    "confidence": "medium",
+    "applied": false,
+    "place": "La Plata"
+  },
+  {
+    "kind": "person",
+    "id": "hugo-osvaldo-pena-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1951-11-28",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3787505"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG69SQ): staged \"Hugo Osvaldo Pena\" (argentinos-juniors); Wikidata Q3787505 \"Hugo Pena\": P569 1951-11-28, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Hugo_Pena (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "joaquin-pedro-martinez-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1950-05-26",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3179728"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG69SQ): staged \"Joaquín Pedro Martinez\" (river-plate-buenos-aires); Wikidata Q3179728 \"Joaquim Martinez\": P569 1950-05-26, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). No es Wikipedia sitelink.",
+    "confidence": "low",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "jorge-alberto-garello-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1948-12-06",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q20015211"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG69SQ): staged \"Jorge Alberto Garello\" (rosario-central); Wikidata Q20015211 \"Jorge Alberto Garello\": P569 1948-12-06, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Jorge_Garello (article not opened). The same entity also matches staged jorge-carlos-garello-1865: probably one man under two ids, dedupe decision for the PM.",
+    "confidence": "low",
+    "applied": false,
+    "place": "Argentina"
+  },
+  {
+    "kind": "person",
+    "id": "jorge-carlos-garello-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1948-12-06",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q20015211"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG69SQ): staged \"Jorge Carlos Garello\" (rosario-central); Wikidata Q20015211 \"Jorge Alberto Garello\": P569 1948-12-06, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Jorge_Garello (article not opened). The same entity also matches staged jorge-alberto-garello-1865: probably one man under two ids, dedupe decision for the PM.",
+    "confidence": "low",
+    "applied": false,
+    "place": "Argentina"
+  },
+  {
+    "kind": "person",
+    "id": "jorge-doval-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1949-02-14",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5934886"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG69SQ): staged \"Jorge Doval\" (platense); Wikidata Q5934886 \"Jorge Doval\": P569 1949-02-14, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Jorge_Doval (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "jorge-luis-ghiso-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1951-06-21",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6278239"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG69SQ): staged \"Jorge Luis Ghiso\" (river-plate-buenos-aires); Wikidata Q6278239 \"Ghiso\": P569 1951-06-21, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Jorge_Ghiso (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "jose-nestor-pekerman-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1949-09-03",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q315800"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG69SQ): staged \"José Néstor Pekerman\" (argentinos-juniors); Wikidata Q315800 \"Jose Nestor Pekerman\": P569 1949-09-03, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Jos%C3%A9_N%C3%A9stor_P%C3%A9kerman (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Villa Domínguez"
+  },
+  {
+    "kind": "person",
+    "id": "miguel-angel-mori-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1943-05-17",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6844684"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG69SQ): staged \"Miguel Ángel Mori\" (newells-old-boys); Wikidata Q6844684 \"Miguel Mori\": P569 1943-05-17, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Miguel_Mori (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "narciso-doval-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1944-01-04",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q542551"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG69SQ): staged \"Narciso Doval\" (club-atletico-huracan); Wikidata Q542551 \"Narciso Doval\": P569 1944-01-04, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Narciso_Horacio_Doval (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "nelson-alfredo-silva-pacheco-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1944-10-08",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6039702"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG69SQ): staged \"Nelson Alfredo Silva Pacheco\" (rosario-central); Wikidata Q6039702 \"Nelson Silva Pacheco\": P569 1944-10-08, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Nelson_Silva_Pacheco (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Las Piedras"
+  },
+  {
+    "kind": "person",
+    "id": "osvaldo-alberto-sosa-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1948-01-26",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7108079"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG69SQ): staged \"Osvaldo Alberto Sosa\" (club-atletico-independiente); Wikidata Q7108079 \"Chiche Sosa\": P569 1948-01-26, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Osvaldo_Sosa (article not opened). The same entity also matches staged osvaldo-sosa-1865: probably one man under two ids, dedupe decision for the PM.",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "pedro-andres-verde-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1949-03-12",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6070313"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG69SQ): staged \"Pedro Andrés Verde\" (estudiantes-la-plata); Wikidata Q6070313 \"Pedro Andrés Verde Erbetta\": P569 1949-03-12, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Pedro_Verde (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "General Pico"
+  },
+  {
+    "kind": "person",
+    "id": "ramon-alberto-zanabria-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1948-11-28",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q108383965"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG69SQ): staged \"Ramón Alberto Zanabria\" (club-atletico-los-andes, gimnasia-y-esgrima-la-plata); Wikidata Q108383965 \"Ramón Zanabria\": P569 1948-11-28, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Ram%C3%B3n_Zanabria (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Santa Fe"
+  },
+  {
+    "kind": "person",
+    "id": "raul-jose-nogues-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1952-02-26",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3419241"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG69SQ): staged \"Raúl José Nogues\" (chacarita-juniors); Wikidata Q3419241 \"Raul Nogues\": P569 1952-02-26, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. No es Wikipedia sitelink.",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "raul-marcos-longhi-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1952-05-17",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6101276"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG69SQ): staged \"Raúl Marcos Longhi\" (kimberley-mar-del-plata); Wikidata Q6101276 \"Raul Longhi\": P569 1952-05-17, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Ra%C3%BAl_Marcos_Longhi_Aizp%C3%BAn (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Mar del Plata"
+  },
+  {
+    "kind": "person",
+    "id": "ricardo-julio-villa-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1952-08-18",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q705946"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG69SQ): staged \"Ricardo Julio Villa\" (quilmes-cricket-club); Wikidata Q705946 \"Julio Ricardo Villa\": P569 1952-08-18, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Ricardo_Julio_Villa (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Roque Pérez"
+  },
+  {
+    "kind": "person",
+    "id": "ricardo-santiago-perez-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1944-08-29",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q18052363"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG69SQ): staged \"Ricardo Santiago Perez\" (gimnasia-y-esgrima-la-plata); Wikidata Q18052363 \"Ricardo Perez\": P569 1944-08-29, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. No es Wikipedia sitelink. The same entity also matches staged ricardo-perez-1865-2, ricardo-ramon-perez-1865: probably one man under two ids, dedupe decision for the PM.",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "roberto-hugo-carril-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1952-04-29",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q20013871"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG69SQ): staged \"Roberto Hugo Carril\" (rosario-central); Wikidata Q20013871 \"Roberto Carril\": P569 1952-04-29, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Roberto_Carril (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "San Nicolás de los Arroyos"
+  },
+  {
+    "kind": "person",
+    "id": "rolando-oscar-pierucci-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1948-05-21",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q19950484"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG69SQ): staged \"Rolando Oscar Pierucci\" (rosario-central); Wikidata Q19950484 \"Rolando Oscar Pierucci Torresi\": P569 1948-05-21, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Rolando_Pierucci (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "Rosario"
+  },
+  {
+    "kind": "person",
+    "id": "salvador-aurelio-antonio-pasini-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1952-02-09",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6117753"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG69SQ): staged \"Salvador Aurelio Antonio Pasini\" (san-lorenzo-de-almagro); Wikidata Q6117753 \"Salvador Antonio Aurelio Pasini\": P569 1952-02-09, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Salvador_Pasini (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "tomas-felipe-carlovich-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1946-04-19",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5485261"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG69SQ): staged \"Tomás Felipe Carlovich\" (rosario-central); Wikidata Q5485261 \"Tomas Carlovich\": P569 1946-04-19, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Trinche_Carlovich (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Rosario"
+  },
+  {
+    "kind": "person",
+    "id": "vicente-alberto-pernia-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1949-04-25",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3065508"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG69SQ): staged \"Vicente Alberto Pernia\" (estudiantes-la-plata); Wikidata Q3065508 \"Vicente Alberto Pernia\": P569 1949-04-25, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Vicente_Pern%C3%ADa (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Tandil"
+  },
+  {
+    "kind": "person",
+    "id": "abel-ernesto-herrera-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1955-05-09",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10407608"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG71SQ): staged \"Abel Ernesto Herrera\" (estudiantes-la-plata); Wikidata Q10407608 \"Abel Ernesto Herrera\": P569 1955-05-09, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Abel_Ernesto_Herrera (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Avellaneda"
+  },
+  {
+    "kind": "person",
+    "id": "alberto-domingo-romero-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1951",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q56285821"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG71SQ): staged \"Alberto Domingo Romero\" (boca-juniors); Wikidata Q56285821 \"Alberto Domingo Romero\": P569 1951-01-01 (year precision only), P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Alberto_Domingo_Romero (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "alfredo-raul-letanu-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1952-08-12",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q47217508"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG71SQ): staged \"Alfredo Raúl Letanu\" (boca-juniors); Wikidata Q47217508 \"Alfredo Letanú\": P569 1952-08-12, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Alfredo_Letan%C3%BA (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "Campana"
+  },
+  {
+    "kind": "person",
+    "id": "arsenio-julio-ribeca-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1951-10-10",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5706419"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG71SQ): staged \"Arsenio Julio Ribeca\" (newells-old-boys); Wikidata Q5706419 \"Arsenio Julio Ribeca\": P569 1951-10-10, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Arsenio_Ribeca (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "Rosario"
+  },
+  {
+    "kind": "person",
+    "id": "atilio-raul-herrera-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1951-01-21",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16534081"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG71SQ): staged \"Atilio Raúl Herrera\" (river-plate-buenos-aires); Wikidata Q16534081 \"Atilio Herrera\": P569 1951-01-21, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Atilio_Herrera (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "bernardo-patricio-cos-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1949-03-31",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3638773"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG71SQ): staged \"Bernardo Patricio Cos\" (club-atletico-belgrano); Wikidata Q3638773 \"Bernardo Cos\": P569 1949-03-31, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Bernardo_Cos (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Córdoba"
+  },
+  {
+    "kind": "person",
+    "id": "carlos-alberto-della-savia-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1946-02-14",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5750138"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG71SQ): staged \"Carlos Alberto Della Savia\" (river-plate-buenos-aires); Wikidata Q5750138 \"Carlos Alberto Della Savia\": P569 1946-02-14, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Carlos_Della_Savia (article not opened). The same entity also matches staged carlos-alberto-della-savia-1865: probably one man under two ids, dedupe decision for the PM.",
+    "confidence": "low",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "carlos-oscar-pachame-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1944-02-25",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5042458"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG71SQ): staged \"Carlos Oscar Pachame\" (boca-juniors); Wikidata Q5042458 \"Carlos Oscar Pachame\": P569 1944-02-25, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Carlos_Pacham%C3%A9 (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Fortín Olavarría"
+  },
+  {
+    "kind": "person",
+    "id": "carmelo-hector-giuliano-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1951-06-14",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5043380"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG71SQ): staged \"Carmelo Héctor Giuliano\" (club-atletico-independiente); Wikidata Q5043380 \"Carmelo Giuliano\": P569 1951-06-14, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Carmelo_Giuliano (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Avellaneda"
+  },
+  {
+    "kind": "person",
+    "id": "daniel-astegiano-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1952-08-27",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5798130"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG71SQ): staged \"Daniel Ricardo Astegiano\" (rosario-central); Wikidata Q5798130 \"Daniel Astegiano\": P569 1952-08-27, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Daniel_Astegiano (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "daniel-german-onega-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1945-03-17",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3014514"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG71SQ): staged \"Daniel Germán Onega\" (racing-club-avellaneda); Wikidata Q3014514 \"Daniel Onega\": P569 1945-03-17, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Daniel_Onega (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Las Parejas"
+  },
+  {
+    "kind": "person",
+    "id": "daniel-vicente-arico-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1951-09-02",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q20013184"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG71SQ): staged \"Daniel Vicente Arico\" (rosario-central); Wikidata Q20013184 \"Daniel Aricó\": P569 1951-09-02, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Daniel_Aric%C3%B3 (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "Puerto General San Martín"
+  },
+  {
+    "kind": "person",
+    "id": "eduardo-barrio-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1951-02-05",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q20983614"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG71SQ): staged \"Eduardo Barrio\" (rosario-central); Wikidata Q20983614 \"Eduardo Barrio\": P569 1951-02-05, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Eduardo_Barrio (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "Rosario"
+  },
+  {
+    "kind": "person",
+    "id": "enrique-bernardo-vidalle-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1952-05-07",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2459785"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG71SQ): staged \"Enrique Bernardo Vidalle\" (boca-juniors); Wikidata Q2459785 \"Enrique Vidalle\": P569 1952-05-07, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Enrique_Vidall%C3%A9 (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "enzo-ferrero-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1953-01-03",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5381504"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG71SQ): staged \"Enzo Ferrero\" (boca-juniors); Wikidata Q5381504 \"Enzo Ferrero\": P569 1953-01-03, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Enzo_Ferrero (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Campana"
+  },
+  {
+    "kind": "person",
+    "id": "enzo-hector-trossero-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1953-05-23",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q921404"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG71SQ): staged \"Enzo Héctor Trossero\" (colon-santa-fe); Wikidata Q921404 \"Enzo Trossero\": P569 1953-05-23, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Enzo_Trossero (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "ermindo-angel-onega-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1940-04-04",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1355956"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG71SQ): staged \"Ermindo Ángel Onega\" (velez-sarsfield); Wikidata Q1355956 \"Ermindo Onega\": P569 1940-04-04, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Ermindo_Onega (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Las Parejas"
+  },
+  {
+    "kind": "person",
+    "id": "gabriel-arias-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1952-05-23",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q20013183"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG71SQ): staged \"Gabriel Arias\" (rosario-central); Wikidata Q20013183 \"Gabriel Arias\": P569 1952-05-23, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Gabriel_Jos%C3%A9_Arias (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "Fray Luis Beltrán"
+  },
+  {
+    "kind": "person",
+    "id": "jorge-ernesto-trezeguet-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1951-05-13",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3183898"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG71SQ): staged \"Jorge Ernesto Trezeguet\" (chacarita-juniors); Wikidata Q3183898 \"Jorge Ernesto Trezeguet\": P569 1951-05-13, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Jorge_Trezeguet (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Morón"
+  },
+  {
+    "kind": "person",
+    "id": "jorge-ramon-caceres-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1948-01-07",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1156154"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG71SQ): staged \"Jorge Ramón Caceres\" (club-atletico-san-martin-tucuman); Wikidata Q1156154 \"Jorge Ramon Caceres\": P569 1948-01-07, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Jorge_Ram%C3%B3n_C%C3%A1ceres (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Ciudad de Santiago del Estero"
+  },
+  {
+    "kind": "person",
+    "id": "leopoldo-jacinto-luque-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1949-05-03",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q372086"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG71SQ): staged \"Leopoldo Jacinto Luque\" (rosario-central); Wikidata Q372086 \"Leopoldo Jacinto Luque\": P569 1949-05-03, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Leopoldo_Luque (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Santa Fe"
+  },
+  {
+    "kind": "person",
+    "id": "luis-adolfo-conta-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1950-01-06",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q19946974"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG71SQ): staged \"Luis Adolfo Conta\" (rosario-central); Wikidata Q19946974 \"Luis Adolfo Conta\": P569 1950-01-06, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Luis_Conta (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "Rosario"
+  },
+  {
+    "kind": "person",
+    "id": "luis-kadijevic-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1947",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6700754"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG71SQ): staged \"Luis Kadijevic\" (san-lorenzo-de-almagro); Wikidata Q6700754 \"Luis Kadijevic\": P569 1947-01-01 (year precision only), P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Luis_Kadijevic (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "Ramos Mejía"
+  },
+  {
+    "kind": "person",
+    "id": "luis-maria-carregado-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1950-10-19",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6700815"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG71SQ): staged \"Luis María Carregado\" (boca-juniors); Wikidata Q6700815 \"Luis Maria Carregado\": P569 1950-10-19, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Luis_Mar%C3%ADa_Carregado (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "mario-finarolli-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1953-01-31",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5998674"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG71SQ): staged \"Mario Finarolli\" (river-plate-buenos-aires); Wikidata Q5998674 \"Mario Finarolli\": P569 1953-01-31, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Mario_Finarolli (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "mario-rodolfo-carnevale-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1947-02-05",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16977473"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG71SQ): staged \"Mario Rodolfo Carnevale\" (gimnasia-y-esgrima-la-plata); Wikidata Q16977473 \"Mario Carnevale\": P569 1947-02-05, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. No es Wikipedia sitelink.",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Montalto Uffugo"
+  },
+  {
+    "kind": "person",
+    "id": "miguel-angel-bordon-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1952-10-27",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3857289"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG71SQ): staged \"Miguel Ángel Bordon\" (san-lorenzo-de-almagro); Wikidata Q3857289 \"Miguel Angel Bordon\": P569 1952-10-27, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Miguel_%C3%81ngel_Bord%C3%B3n (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Santa Fe"
+  },
+  {
+    "kind": "person",
+    "id": "nestor-martin-errea-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1939-04-27",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q11794288"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG71SQ): staged \"Néstor Martín Errea\" (banfield-athletic-club); Wikidata Q11794288 \"Nestor Errea\": P569 1939-04-27, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink N%C3%A9stor_Errea (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "norberto-horacio-d-angelo-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1955-02-16",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6044809"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG71SQ): staged \"Norberto Horacio D'Ángelo\" (club-atletico-lanus); Wikidata Q6044809 \"Norberto D'Angelo\": P569 1955-02-16, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Norberto_D%27Angelo (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "Avellaneda"
+  },
+  {
+    "kind": "person",
+    "id": "oscar-domingo-blanco-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1948-11-20",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q18417607"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG71SQ): staged \"Oscar Domingo Blanco\" (boca-juniors); Wikidata Q18417607 \"Oscar Blanco\": P569 1948-11-20, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Oscar_Blanco (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "Zárate"
+  },
+  {
+    "kind": "person",
+    "id": "oscar-miguel-malbernat-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1944-02-02",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q736584"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG71SQ): staged \"Oscar Miguel Malbernat\" (boca-juniors); Wikidata Q736584 \"Oscar Malbernat\": P569 1944-02-02, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Oscar_Malbernat (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "La Plata"
+  },
+  {
+    "kind": "person",
+    "id": "oscar-roberto-fabbiani-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1950-12-17",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1951833"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG71SQ): staged \"Oscar Roberto Fabbiani\" (club-atletico-san-martin-tucuman); Wikidata Q1951833 \"Oscar Fabbiani\": P569 1950-12-17, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Oscar_Fabbiani (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "oscar-victor-trossero-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1953-09-15",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3557622"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG71SQ): staged \"Oscar Victor Trossero\" (boca-juniors); Wikidata Q3557622 \"Oscar Trossero\": P569 1953-09-15, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Oscar_V%C3%ADctor_Trossero (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Gödeken"
+  },
+  {
+    "kind": "person",
+    "id": "osvaldo-norberto-santos-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1953-06-05",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3887016"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG71SQ): staged \"Osvaldo Norberto Santos\" (club-atletico-lanus); Wikidata Q3887016 \"Osvaldo Norberto Santos\": P569 1953-06-05, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Osvaldo_Santos (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Bahía Blanca"
+  },
+  {
+    "kind": "person",
+    "id": "pablo-de-las-mercedes-cardenas-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1949",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q28057707"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG71SQ): staged \"Pablo de las Mercedes Cardenas\" (juventud-antoniana-salta); Wikidata Q28057707 \"Pablo de las Mercedes Cardenas\": P569 1949-01-01 (year precision only), P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Pablo_de_las_Mercedes_C%C3%A1rdenas (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "Rosario de la Frontera"
+  },
+  {
+    "kind": "person",
+    "id": "rafael-zuviria-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1951-01-10",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1921258"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG71SQ): staged \"Rafael Damacio Zuviria\" (argentinos-juniors); Wikidata Q1921258 \"Rafael Zuviria\": P569 1951-01-10, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Rafael_Zuvir%C3%ADa (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Santa Fe"
+  },
+  {
+    "kind": "person",
+    "id": "raul-de-la-cruz-chaparro-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1953-05-03",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2408740"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG71SQ): staged \"Raúl de la Cruz Chaparro\" (san-lorenzo-de-almagro); Wikidata Q2408740 \"Raul Chaparro\": P569 1953-05-03, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Ra%C3%BAl_Chaparro (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Formosa"
+  },
+  {
+    "kind": "person",
+    "id": "roberto-luis-astudillo-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1950-12-27",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q20013229"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG71SQ): staged \"Roberto Luis Astudillo\" (rosario-central); Wikidata Q20013229 \"Roberto Astudillo\": P569 1950-12-27, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Roberto_Astudillo (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "Rosario"
+  },
+  {
+    "kind": "person",
+    "id": "ruben-norberto-rodriguez-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1951-11-27",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q20268323"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG71SQ): staged \"Rubén Norberto Rodriguez\" (rosario-central); Wikidata Q20268323 \"Ruben Norberto Rodriguez\": P569 1951-11-27, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink Rub%C3%A9n_Norberto_Rodr%C3%ADguez (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "Argentina"
+  },
+  {
+    "kind": "person",
+    "id": "ubaldo-matildo-fillol-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1950-07-21",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q140319"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG71SQ): staged \"Ubaldo Matildo Fillol\" (racing-club-avellaneda); Wikidata Q140319 \"Frosen de los Bosques\": P569 1950-07-21, P54 holds the staged club (one SPARQL query per club). P54 period dated and holds the staged season. es Wikipedia sitelink Ubaldo_Fillol (article not opened).",
+    "confidence": "medium",
+    "applied": false,
+    "place": "Monte"
+  },
+  {
+    "kind": "person",
+    "id": "victor-hugo-del-rio-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1953",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6165553"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG71SQ): staged \"Victor Hugo Del Rio\" (racing-club-avellaneda); Wikidata Q6165553 \"Victor Hugo del Rio\": P569 1953-01-01 (year precision only), P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink V%C3%ADctor_Hugo_del_R%C3%ADo (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "Buenos Aires"
+  },
+  {
+    "kind": "person",
+    "id": "victor-jorge-mancinelli-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1953-05-11",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q20015710"
+    ],
+    "notes": "RB3-ARGBIRTH2 (RB3-ARG71SQ): staged \"Victor Jorge Mancinelli\" (rosario-central); Wikidata Q20015710 \"Victor Mancinelli\": P569 1953-05-11, P54 holds the staged club (one SPARQL query per club). P54 statement for the staged club has no dates (name + club only). es Wikipedia sitelink V%C3%ADctor_Mancinelli (article not opened).",
+    "confidence": "low",
+    "applied": false,
+    "place": "San Lorenzo"
+  }
+]

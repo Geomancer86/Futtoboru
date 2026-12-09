@@ -1,0 +1,21 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2003-04,1,club-almagro,19,11,4,4,36,19,37,Clausura Winners,SRC:https://www.rsssf.org/tablesa/arg2-04.html
+2003-04,2,argentinos-juniors,19,11,3,5,28,18,36,,SRC:https://www.rsssf.org/tablesa/arg2-04.html
+2003-04,3,huracan-tres-arroyos-ar-unresolved,19,8,10,1,26,15,34,,SRC:https://www.rsssf.org/tablesa/arg2-04.html
+2003-04,4,godoy-cruz-antonio-tomba,19,9,6,4,26,21,33,,SRC:https://www.rsssf.org/tablesa/arg2-04.html
+2003-04,5,club-el-porvenir,19,9,4,6,26,16,31,,SRC:https://www.rsssf.org/tablesa/arg2-04.html
+2003-04,6,ferro-carril-oeste,19,9,3,7,20,19,30,,SRC:https://www.rsssf.org/tablesa/arg2-04.html
+2003-04,7,club-atletico-san-martin-san-juan,19,8,5,6,22,23,29,,SRC:https://www.rsssf.org/tablesa/arg2-04.html
+2003-04,8,club-atletico-belgrano,19,7,7,5,22,15,28,,SRC:https://www.rsssf.org/tablesa/arg2-04.html
+2003-04,9,club-atletico-huracan,19,7,7,5,31,28,28,,SRC:https://www.rsssf.org/tablesa/arg2-04.html
+2003-04,10,tiro-federal-rosario,19,8,3,8,27,26,27,,SRC:https://www.rsssf.org/tablesa/arg2-04.html
+2003-04,11,club-atletico-union-santa-fe,19,7,5,7,28,29,26,,SRC:https://www.rsssf.org/tablesa/arg2-04.html
+2003-04,12,club-atletico-los-andes,19,6,7,6,23,29,25,,SRC:https://www.rsssf.org/tablesa/arg2-04.html
+2003-04,13,instituto-atletico-central-cordoba,19,7,3,9,22,24,24,re-sum from printed results differs (P W D L GF GA Pts): 19-7-3-9-22-23-24; printed table differs from the printed results; kept as printed,SRC:https://www.rsssf.org/tablesa/arg2-04.html
+2003-04,14,gimnasia-y-esgrima-de-jujuy,19,6,4,9,26,32,22,,SRC:https://www.rsssf.org/tablesa/arg2-04.html
+2003-04,15,defensa-y-justicia,19,5,6,8,27,34,21,,SRC:https://www.rsssf.org/tablesa/arg2-04.html
+2003-04,16,comision-actividades-infantiles-ar-unresolved,19,6,2,11,22,24,20,re-sum from printed results differs (P W D L GF GA Pts): 19-6-2-11-23-25-20; printed table differs from the printed results; kept as printed,SRC:https://www.rsssf.org/tablesa/arg2-04.html
+2003-04,17,club-atletico-defensores-de-belgrano,19,5,5,9,21,26,20,,SRC:https://www.rsssf.org/tablesa/arg2-04.html
+2003-04,18,gimnasia-y-esgrima-concepcion-del-uruguay,19,5,4,10,25,32,19,,SRC:https://www.rsssf.org/tablesa/arg2-04.html
+2003-04,19,juventud-antoniana-salta,19,3,8,8,17,32,17,,SRC:https://www.rsssf.org/tablesa/arg2-04.html
+2003-04,20,club-atletico-san-martin-mendoza,19,3,4,12,16,30,13,,SRC:https://www.rsssf.org/tablesa/arg2-04.html

@@ -1,0 +1,4 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+1967-08-03,estudiantes-la-plata,platense,4,3,,SRC:https://www.rsssf.org/tablesa/arg67.html,Boca Juniors,semifinal,,
+1967-08-04,racing-club-avellaneda,club-atletico-independiente,2,0,,SRC:https://www.rsssf.org/tablesa/arg67.html,,semifinal,,
+1967-08-06,estudiantes-la-plata,racing-club-avellaneda,3,0,,SRC:https://www.rsssf.org/tablesa/arg67.html,San Lorenzo de Almagro,final,,

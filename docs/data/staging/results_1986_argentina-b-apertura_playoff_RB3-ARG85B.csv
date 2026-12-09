@@ -1,0 +1,16 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+1986-06-04,club-atletico-huracan,club-atletico-lanus,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-87.html,Ferro Carril Oeste,promotion-playoff-primera-a,qf-leg1,
+1986-06-04,club-atletico-los-andes,deportivo-armenio-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-87.html,Independiente,promotion-playoff-primera-a,qf-leg1,
+1986-06-04,banfield-athletic-club,defensa-y-justicia,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-87.html,Atlanta,promotion-playoff-primera-a,qf-leg1,
+1986-06-04,deportivo-italiano-buenos-aires,club-atletico-tigre,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-87.html,River Plate,promotion-playoff-primera-a,qf-leg1,
+1986-06-07,club-atletico-lanus,club-atletico-huracan,2,3,,SRC:https://www.rsssf.org/tablesa/arg2-87.html,River Plate,promotion-playoff-primera-a,qf-leg2,
+1986-06-07,deportivo-armenio-ar-unresolved,club-atletico-los-andes,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-87.html,Atlanta,promotion-playoff-primera-a,qf-leg2,after extra time
+1986-06-07,defensa-y-justicia,banfield-athletic-club,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-87.html,Independiente,promotion-playoff-primera-a,qf-leg2,
+1986-06-07,club-atletico-tigre,deportivo-italiano-buenos-aires,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-87.html,Ferro Carril Oeste,promotion-playoff-primera-a,qf-leg2,
+1986-06-11,club-atletico-huracan,club-atletico-los-andes,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-87.html,Vélez Sarsfield,promotion-playoff-primera-a,sf-leg1,
+1986-06-11,deportivo-italiano-buenos-aires,banfield-athletic-club,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-87.html,Ferro Carril Oeste,promotion-playoff-primera-a,sf-leg1,
+1986-06-14,club-atletico-los-andes,club-atletico-huracan,1,3,,SRC:https://www.rsssf.org/tablesa/arg2-87.html,Independiente,promotion-playoff-primera-a,sf-leg2,
+1986-06-14,banfield-athletic-club,deportivo-italiano-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-87.html,Vélez Sarsfield,promotion-playoff-primera-a,sf-leg2,penalties 3-4
+1986-06-18,deportivo-italiano-buenos-aires,club-atletico-huracan,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-87.html,Ferro Carril Oeste,promotion-playoff-primera-a,final-leg1,
+1986-06-21,club-atletico-huracan,deportivo-italiano-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-87.html,Vélez Sarsfield,promotion-playoff-primera-a,final-leg2,
+1986-06-24,deportivo-italiano-buenos-aires,club-atletico-huracan,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-87.html,Vélez Sarsfield,promotion-playoff-primera-a,final,penalties 4-2

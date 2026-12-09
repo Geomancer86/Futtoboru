@@ -1,0 +1,13 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2008-05-27,berazategui-ar-unresolved,deportivo-riestra,1,0,,SRC:https://www.rsssf.org/tablesa/arg5-08.html,Lanús,reducido-promotion-playoff-qualifying,quarterfinals,
+2008-05-27,argentino-de-quilmes,lugano-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg5-08.html,,reducido-promotion-playoff-qualifying,quarterfinals,
+2008-05-27,club-atletico-ferrocarril-midland,ituzaingo-1965,3,1,,SRC:https://www.rsssf.org/tablesa/arg5-08.html,,reducido-promotion-playoff-qualifying,quarterfinals,
+2008-05-27,liniers-1965,victoriano-arenas-1965,3,0,,SRC:https://www.rsssf.org/tablesa/arg5-08.html,,reducido-promotion-playoff-qualifying,quarterfinals,
+2008-06-01,club-atletico-ferrocarril-midland,argentino-de-quilmes,1,1,,SRC:https://www.rsssf.org/tablesa/arg5-08.html,,reducido-promotion-playoff-qualifying,semifinals-leg1,
+2008-06-01,liniers-1965,berazategui-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/arg5-08.html,,reducido-promotion-playoff-qualifying,semifinals-leg1,
+2008-06-04,argentino-de-quilmes,club-atletico-ferrocarril-midland,0,2,,SRC:https://www.rsssf.org/tablesa/arg5-08.html,,reducido-promotion-playoff-qualifying,semifinals-leg2,
+2008-06-04,berazategui-ar-unresolved,liniers-1965,3,1,,SRC:https://www.rsssf.org/tablesa/arg5-08.html,El Porvenir,reducido-promotion-playoff-qualifying,semifinals-leg2,
+2008-06-08,club-atletico-ferrocarril-midland,berazategui-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg5-08.html,,reducido-promotion-playoff-qualifying,final-leg1,
+2008-06-14,berazategui-ar-unresolved,club-atletico-ferrocarril-midland,2,0,,SRC:https://www.rsssf.org/tablesa/arg5-08.html,Lanús,reducido-promotion-playoff-qualifying,final-leg2,
+2008-06-22,berazategui-ar-unresolved,san-martin-de-burzaco-ar-unresolved,3,2,,SRC:https://www.rsssf.org/tablesa/arg5-08.html,,promotion-relegation-playoff,leg1,as printed: in La Plata
+2008-06-28,san-martin-de-burzaco-ar-unresolved,berazategui-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg5-08.html,Banfield,promotion-relegation-playoff,leg2,

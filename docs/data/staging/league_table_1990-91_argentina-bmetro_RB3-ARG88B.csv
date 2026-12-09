@@ -1,0 +1,17 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1990-91,1,central-cordoba-rosario,30,15,10,5,46,28,40,Promoted to Nacional B,SRC:https://www.rsssf.org/tablesa/arg3-91.html
+1990-91,2,club-almagro,30,15,9,6,49,32,39,Qualified Torneo Zonal Sureste,SRC:https://www.rsssf.org/tablesa/arg3-91.html
+1990-91,3,nueva-chicago,30,13,13,4,40,28,39,"Qualified Torneo Zonal Noroeste; re-sum from printed results differs (G W D L GF GA P): 30-13-13-4-40-27-39; printed GA 28 vs results 27 (one goal: table sums to GF 532 / GA 533); Almagro 2-0 Nueva Chicago suspended in 88, not continued, stored as printed",SRC:https://www.rsssf.org/tablesa/arg3-91.html
+1990-91,4,arsenal-de-sarandi,30,12,13,5,42,24,37,Qualified Torneo Zonal Noroeste,SRC:https://www.rsssf.org/tablesa/arg3-91.html
+1990-91,5,estudiantes-buenos-aires,30,12,9,9,35,35,33,Qualified Torneo Zonal Sureste,SRC:https://www.rsssf.org/tablesa/arg3-91.html
+1990-91,6,club-atletico-san-miguel,30,8,14,8,31,29,30,,SRC:https://www.rsssf.org/tablesa/arg3-91.html
+1990-91,7,argentino-de-rosario-ar-unresolved,30,10,9,11,29,28,29,,SRC:https://www.rsssf.org/tablesa/arg3-91.html
+1990-91,8,club-atletico-los-andes,30,9,11,10,28,32,29,,SRC:https://www.rsssf.org/tablesa/arg3-91.html
+1990-91,9,club-atletico-temperley,30,11,7,12,28,34,29,re-sum from printed results differs (G W D L GF GA P): 30-11-7-12-26-32-29; printed GF-GA 28-34 vs results 26-32 (a 2-goal fault in both columns),SRC:https://www.rsssf.org/tablesa/arg3-91.html
+1990-91,10,club-el-porvenir,30,7,14,9,31,35,28,,SRC:https://www.rsssf.org/tablesa/arg3-91.html
+1990-91,11,chacarita-juniors,30,9,9,12,33,35,27,,SRC:https://www.rsssf.org/tablesa/arg3-91.html
+1990-91,12,ituzaingo-1965,30,5,15,10,25,34,25,,SRC:https://www.rsssf.org/tablesa/arg3-91.html
+1990-91,13,deportivo-merlo-ar-unresolved,30,7,11,12,24,34,25,re-sum from printed results differs (G W D L GF GA P): 30-7-11-12-22-32-25; printed GF-GA 24-34 vs results 22-32 (a 2-goal fault in both columns),SRC:https://www.rsssf.org/tablesa/arg3-91.html
+1990-91,14,berazategui-ar-unresolved,30,7,11,12,28,39,25,Relegation Tournament; worst average,SRC:https://www.rsssf.org/tablesa/arg3-91.html
+1990-91,15,all-boys,30,6,12,12,29,40,22,printed footnote: All Boys 2 points deducted.; re-sum from printed results differs (G W D L GF GA P): 30-6-12-12-29-40-24; explained: 2 points deducted (printed),SRC:https://www.rsssf.org/tablesa/arg3-91.html
+1990-91,16,deportivo-armenio-ar-unresolved,30,7,7,16,34,46,21,Relegation Tournament; worst average,SRC:https://www.rsssf.org/tablesa/arg3-91.html

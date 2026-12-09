@@ -1,0 +1,421 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2012-08-04,club-almagro,barracas-central,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Tres de Febrero,season,1,kick-off as printed: 13:00
+2012-08-04,club-atletico-atlanta,club-atletico-defensores-de-belgrano,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),León Kolbovsky,season,1,kick-off as printed: 15:30
+2012-08-04,comunicaciones-buenos-aires-1965,estudiantes-buenos-aires,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Alfredo Ramos,season,1,kick-off as printed: 15:35
+2012-08-05,deportivo-armenio-ar-unresolved,club-atletico-colegiales-argentina,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Armenia,season,1,kick-off as printed: 15:30
+2012-08-05,club-tristan-suarez,club-atletico-san-telmo,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),20 de Octubre,season,1,
+2012-08-05,platense,villa-dalmine,2,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Ciudad de Vicente López,season,1,
+2012-08-05,central-cordoba-rosario,chacarita-juniors,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Gabino Sosa,season,1,
+2012-08-05,villa-san-carlos-ar-unresolved,brown-de-adrogue-1965,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Genacio Sálice,season,1,kick-off as printed: 15:35
+2012-08-05,club-atletico-temperley,flandria-1965,4,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Alfredo Beranger,season,1,
+2012-08-05,club-deportivo-moron,club-atletico-los-andes,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Francisco Urbano,season,1,kick-off as printed: 15:40
+2012-08-10,brown-de-adrogue-1965,club-almagro,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Lorenzo Arandilla,season,2,kick-off as printed: 15:30
+2012-08-10,club-atletico-san-telmo,club-deportivo-moron,1,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Dr. Osvaldo Baletto,season,2,
+2012-08-10,estudiantes-buenos-aires,club-tristan-suarez,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Ciudad de Caseros,season,2,kick-off as printed: 21:00
+2012-08-11,flandria-1965,villa-san-carlos-ar-unresolved,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Carlos V,season,2,kick-off as printed: 13:15
+2012-08-11,barracas-central,central-cordoba-rosario,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),"Claudio ""Chiqui"" Tapia",season,2,kick-off as printed: 15:30
+2012-08-12,club-atletico-colegiales-argentina,club-atletico-temperley,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Colegiales,season,2,kick-off as printed: 11:00
+2012-08-12,club-atletico-los-andes,club-atletico-acassuso,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Eduardo Gallardón,season,2,kick-off as printed: 15:30
+2012-08-12,villa-dalmine,comunicaciones-buenos-aires-1965,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Villa Dálmine,season,2,
+2012-08-14,chacarita-juniors,club-atletico-atlanta,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Chacarita Juniors,season,2,kick-off as printed: 15:35
+2012-08-14,club-atletico-defensores-de-belgrano,platense,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Juan Pasquale,season,2,kick-off as printed: 21:05
+2012-08-18,platense,chacarita-juniors,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Ciudad de Vicente López,season,3,kick-off as printed: 19:00
+2012-08-19,club-deportivo-moron,estudiantes-buenos-aires,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Francisco Urbano,season,3,kick-off as printed: 15:45
+2012-08-20,club-atletico-atlanta,barracas-central,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Don León Kolbovsky,season,3,kick-off as printed: 14:05
+2012-08-20,club-almagro,flandria-1965,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Tres de Febrero,season,3,kick-off as printed: 15:30
+2012-08-20,villa-san-carlos-ar-unresolved,club-atletico-colegiales-argentina,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Genacio Sálice,season,3,
+2012-08-20,comunicaciones-buenos-aires-1965,club-atletico-defensores-de-belgrano,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Alfredo Ramos,season,3,kick-off as printed: 15:35
+2012-08-21,club-atletico-acassuso,club-atletico-san-telmo,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Ciudad de Caseros,season,3,kick-off as printed: 15:30
+2012-08-21,club-tristan-suarez,villa-dalmine,1,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),20 de Octubre,season,3,
+2012-08-21,central-cordoba-rosario,brown-de-adrogue-1965,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Gabino Sosa,season,3,kick-off as printed: 19:00
+2012-08-21,club-atletico-temperley,deportivo-armenio-ar-unresolved,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Alfredo Beranger,season,3,kick-off as printed: 21:05
+2012-08-25,club-atletico-san-telmo,club-atletico-los-andes,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Dr. Osvaldo Baletto,season,4,kick-off as printed: 11:00
+2012-08-25,brown-de-adrogue-1965,club-atletico-atlanta,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Lorenzo Arandilla,season,4,kick-off as printed: 11:10
+2012-08-25,villa-dalmine,club-deportivo-moron,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Villa Dálmine,season,4,kick-off as printed: 13:00
+2012-08-25,club-atletico-colegiales-argentina,club-almagro,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Colegiales,season,4,kick-off as printed: 15:30
+2012-08-25,flandria-1965,central-cordoba-rosario,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Carlos V,season,4,kick-off as printed: 15:35
+2012-08-25,barracas-central,platense,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),"Claudio ""Chiqui"" Tapia",season,4,kick-off as printed: 15:40
+2012-08-25,club-atletico-defensores-de-belgrano,club-tristan-suarez,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Juan Pasquale,season,4,kick-off as printed: 20:10
+2012-08-26,deportivo-armenio-ar-unresolved,villa-san-carlos-ar-unresolved,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Armenia,season,4,kick-off as printed: 15:30
+2012-08-28,chacarita-juniors,comunicaciones-buenos-aires-1965,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Chacarita Juniors,season,4,kick-off as printed: 14:00
+2012-08-28,estudiantes-buenos-aires,club-atletico-acassuso,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Ciudad de Caseros,season,4,kick-off as printed: 21:05
+2012-08-31,platense,brown-de-adrogue-1965,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Ciudad de Vicente López,season,5,kick-off as printed: 21:10
+2012-09-01,club-tristan-suarez,chacarita-juniors,1,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),20 de Octubre,season,5,kick-off as printed: 13:00
+2012-09-01,comunicaciones-buenos-aires-1965,barracas-central,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Alfredo Ramos,season,5,kick-off as printed: 15:30
+2012-09-01,club-atletico-atlanta,flandria-1965,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Don León Kolvobsky,season,5,
+2012-09-01,villa-san-carlos-ar-unresolved,club-atletico-temperley,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Genacio Sálice,season,5,kick-off as printed: 15:45
+2012-09-02,club-atletico-los-andes,estudiantes-buenos-aires,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Eduardo Gallardón,season,5,kick-off as printed: 15:00
+2012-09-02,club-deportivo-moron,club-atletico-defensores-de-belgrano,3,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Francisco Urbano,season,5,kick-off as printed: 15:15
+2012-09-02,central-cordoba-rosario,club-atletico-colegiales-argentina,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Gabino Sosa,season,5,kick-off as printed: 15:35
+2012-09-02,club-almagro,deportivo-armenio-ar-unresolved,3,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Tres de Febrero,season,5,kick-off as printed: 19:00
+2012-09-04,club-atletico-acassuso,villa-dalmine,1,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Ciudad de Caseros,season,5,kick-off as printed: 21:00
+2012-09-07,club-atletico-colegiales-argentina,club-atletico-atlanta,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Colegiales,season,6,kick-off as printed: 15:30
+2012-09-07,deportivo-armenio-ar-unresolved,central-cordoba-rosario,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Armenia,season,6,kick-off as printed: 15:45
+2012-09-08,chacarita-juniors,club-deportivo-moron,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Chacarita Juniors,season,6,kick-off as printed: 11:00
+2012-09-08,club-atletico-temperley,club-almagro,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Alfredo Beranger,season,6,kick-off as printed: 15:30
+2012-09-08,barracas-central,club-tristan-suarez,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),"Claudio ""Chiqui"" Tapia",season,6,
+2012-09-08,club-atletico-defensores-de-belgrano,club-atletico-acassuso,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Juan Pasquale,season,6,
+2012-09-08,villa-dalmine,club-atletico-los-andes,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Villa Dálmine,season,6,
+2012-09-08,brown-de-adrogue-1965,comunicaciones-buenos-aires-1965,3,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Lorenzo Arandilla,season,6,kick-off as printed: 15:35
+2012-09-08,flandria-1965,platense,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Carlos V,season,6,kick-off as printed: 15:45
+2012-09-08,estudiantes-buenos-aires,club-atletico-san-telmo,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Ciudad de Caseros,season,6,kick-off as printed: 20:05
+2012-09-11,club-atletico-los-andes,club-atletico-defensores-de-belgrano,1,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Eduardo Gallardón,season,7,kick-off as printed: 15:05
+2012-09-11,club-atletico-san-telmo,villa-dalmine,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Dr. Osvaldo Baletto,season,7,kick-off as printed: 15:30
+2012-09-11,club-tristan-suarez,brown-de-adrogue-1965,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),20 de Octubre,season,7,
+2012-09-11,club-almagro,villa-san-carlos-ar-unresolved,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Tres de Febrero,season,7,
+2012-09-11,comunicaciones-buenos-aires-1965,flandria-1965,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Alfredo Ramos,season,7,kick-off as printed: 16:00
+2012-09-11,club-atletico-atlanta,deportivo-armenio-ar-unresolved,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Don León Kolbovsky,season,7,
+2012-09-12,club-atletico-acassuso,chacarita-juniors,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Ciudad de Caseros,season,7,kick-off as printed: 15:30
+2012-09-12,platense,club-atletico-colegiales-argentina,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Ciudad de Vicente López,season,7,kick-off as printed: 20:00
+2012-09-12,central-cordoba-rosario,club-atletico-temperley,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Gabino Sosa,season,7,kick-off as printed: 20:05
+2012-10-17,club-deportivo-moron,barracas-central,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Francisco Urbano,season,7,kick-off as printed: 21:00
+2012-09-15,deportivo-armenio-ar-unresolved,platense,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Armenia,season,8,kick-off as printed: 15:30
+2012-09-15,flandria-1965,club-tristan-suarez,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Carlos V,season,8,
+2012-09-15,villa-san-carlos-ar-unresolved,central-cordoba-rosario,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Genacio Sálice,season,8,kick-off as printed: 15:45
+2012-09-15,club-atletico-defensores-de-belgrano,club-atletico-san-telmo,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Juan Pasquale,season,8,kick-off as printed: 16:10
+2012-09-16,chacarita-juniors,club-atletico-los-andes,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Chacarita Juniors,season,8,kick-off as printed: 11:00
+2012-09-16,club-atletico-colegiales-argentina,comunicaciones-buenos-aires-1965,1,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Colegiales,season,8,kick-off as printed: 15:30
+2012-09-16,barracas-central,club-atletico-acassuso,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),"Claudio ""Chiqui"" Tapia",season,8,
+2012-09-17,villa-dalmine,estudiantes-buenos-aires,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Villa Dálmine,season,8,kick-off as printed: 15:10
+2012-09-18,brown-de-adrogue-1965,club-deportivo-moron,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Lorenzo Arandilla,season,8,kick-off as printed: 15:30
+2012-09-18,club-atletico-temperley,club-atletico-atlanta,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Alfredo Beranger,season,8,kick-off as printed: 21:10
+2012-09-21,estudiantes-buenos-aires,club-atletico-defensores-de-belgrano,1,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Ciudad de Caseros,season,9,kick-off as printed: 21:00
+2012-09-22,club-atletico-san-telmo,chacarita-juniors,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Dr. Osvaldo Baletto,season,9,kick-off as printed: 13:05
+2012-09-22,club-atletico-atlanta,villa-san-carlos-ar-unresolved,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Don León Kolbovsky,season,9,kick-off as printed: 15:05
+2012-09-22,comunicaciones-buenos-aires-1965,deportivo-armenio-ar-unresolved,2,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Alfredo Ramos,season,9,kick-off as printed: 15:30
+2012-09-22,platense,club-atletico-temperley,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Ciudad de Vicente López,season,9,kick-off as printed: 20:00
+2012-09-23,club-atletico-acassuso,brown-de-adrogue-1965,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Ciudad de Caseros,season,9,kick-off as printed: 15:30
+2012-09-24,club-tristan-suarez,club-atletico-colegiales-argentina,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),20 de Octubre,season,9,kick-off as printed: 15:05
+2012-09-24,central-cordoba-rosario,club-almagro,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Gabino Sosa,season,9,kick-off as printed: 15:30
+2012-09-24,club-atletico-los-andes,barracas-central,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Eduardo Gallardón,season,9,
+2012-09-24,club-deportivo-moron,flandria-1965,2,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Francisco Urbano,season,9,kick-off as printed: 21:00
+2012-09-28,club-atletico-temperley,comunicaciones-buenos-aires-1965,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Alfredo Beranger,season,10,kick-off as printed: 21:00
+2012-09-29,chacarita-juniors,estudiantes-buenos-aires,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Chacarita Juniors,season,10,kick-off as printed: 13:05
+2012-09-29,deportivo-armenio-ar-unresolved,club-tristan-suarez,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Armenia,season,10,kick-off as printed: 15:30
+2012-09-29,barracas-central,club-atletico-san-telmo,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),"Claudio ""Chiqui"" Tapia",season,10,
+2012-09-29,club-atletico-defensores-de-belgrano,villa-dalmine,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Juan Pasquale,season,10,kick-off as printed: 17:05
+2012-10-01,villa-san-carlos-ar-unresolved,platense,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Genacio Sálice,season,10,kick-off as printed: 15:30
+2012-10-01,brown-de-adrogue-1965,club-atletico-los-andes,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Lorenzo Arandilla,season,10,
+2012-10-01,club-atletico-colegiales-argentina,club-deportivo-moron,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Colegiales,season,10,
+2012-10-01,flandria-1965,club-atletico-acassuso,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Carlos V,season,10,
+2012-10-02,club-almagro,club-atletico-atlanta,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Tres de Febrero,season,10,kick-off as printed: 21:00
+2012-10-06,club-atletico-atlanta,central-cordoba-rosario,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Don León Kolbovsky,season,11,kick-off as printed: 13:15
+2012-10-06,villa-dalmine,chacarita-juniors,0,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Villa Dálmine,season,11,kick-off as printed: 15:10
+2012-10-06,estudiantes-buenos-aires,barracas-central,4,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Ciudad de Caseros,season,11,kick-off as printed: 15:30
+2012-10-06,comunicaciones-buenos-aires-1965,villa-san-carlos-ar-unresolved,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Alfredo Ramos,season,11,
+2012-10-06,club-atletico-los-andes,flandria-1965,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Eduardo Gallardón,season,11,
+2012-10-06,club-tristan-suarez,club-atletico-temperley,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),20 de Octubre,season,11,
+2012-10-06,platense,club-almagro,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Ciudad de Vicente López,season,11,kick-off as printed: 20:05
+2012-10-07,club-atletico-acassuso,club-atletico-colegiales-argentina,0,5,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Ciudad de Caseros,season,11,kick-off as printed: 15:30
+2012-10-08,club-deportivo-moron,deportivo-armenio-ar-unresolved,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Francisco Urbano,season,11,kick-off as printed: 20:30
+2012-10-09,club-atletico-san-telmo,brown-de-adrogue-1965,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Dr. Osvaldo Baletto,season,11,printed note: Partido suspendido por el mal estado del campo de juego. Se completó el 9 de octubre. | kick-off as printed: 15:30
+2012-10-13,villa-san-carlos-ar-unresolved,club-tristan-suarez,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Genacio Sálice,season,12,kick-off as printed: 15:10
+2012-10-13,barracas-central,villa-dalmine,0,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),"Claudio ""Chiqui"" Tapia",season,12,kick-off as printed: 15:30
+2012-10-13,flandria-1965,club-atletico-san-telmo,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Carlos V,season,12,kick-off as printed: 15:45
+2012-10-14,club-atletico-colegiales-argentina,club-atletico-los-andes,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Colegiales,season,12,kick-off as printed: 11:00
+2012-10-14,chacarita-juniors,club-atletico-defensores-de-belgrano,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Chacarita Juniors,season,12,kick-off as printed: 14:05
+2012-10-14,club-atletico-temperley,club-deportivo-moron,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Alfredo Beranger,season,12,kick-off as printed: 15:30
+2012-10-14,club-almagro,comunicaciones-buenos-aires-1965,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Tres de Febrero,season,12,
+2012-10-14,deportivo-armenio-ar-unresolved,club-atletico-acassuso,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Armenia,season,12,
+2012-10-14,brown-de-adrogue-1965,estudiantes-buenos-aires,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Lorenzo Arandilla,season,12,
+2012-10-14,central-cordoba-rosario,platense,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Gabino Sosa,season,12,kick-off as printed: 18:40
+2012-10-19,estudiantes-buenos-aires,flandria-1965,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Ciudad de Caseros,season,13,kick-off as printed: 15:30
+2012-10-19,club-atletico-san-telmo,club-atletico-colegiales-argentina,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Dr. Osvaldo Baletto,season,13,
+2012-10-19,club-tristan-suarez,club-almagro,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),20 de Octubre,season,13,
+2012-10-19,club-atletico-los-andes,deportivo-armenio-ar-unresolved,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Eduardo Gallardón,season,13,
+2012-10-19,villa-dalmine,brown-de-adrogue-1965,2,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Villa Dálmine,season,13,kick-off as printed: 21:10
+2012-10-19,platense,club-atletico-atlanta,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Ciudad de Vicente López,season,13,
+2012-10-20,club-atletico-acassuso,club-atletico-temperley,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Ciudad de Caseros,season,13,kick-off as printed: 13:05
+2012-10-20,comunicaciones-buenos-aires-1965,central-cordoba-rosario,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Alfredo Ramos,season,13,kick-off as printed: 15:35
+2012-10-20,club-atletico-defensores-de-belgrano,barracas-central,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Juan Pasquale,season,13,kick-off as printed: 19:30
+2012-10-21,club-deportivo-moron,villa-san-carlos-ar-unresolved,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Francisco Urbano,season,13,kick-off as printed: 20:15
+2012-10-23,club-atletico-colegiales-argentina,estudiantes-buenos-aires,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Colegiales,season,14,kick-off as printed: 15:30
+2012-10-23,club-atletico-atlanta,comunicaciones-buenos-aires-1965,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Don León Kolbovsky,season,14,
+2012-10-23,deportivo-armenio-ar-unresolved,club-atletico-san-telmo,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Armenia,season,14,
+2012-10-23,flandria-1965,villa-dalmine,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Carlos V,season,14,
+2012-10-23,barracas-central,chacarita-juniors,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),"Claudio ""Chiqui"" Tapia",season,14,
+2012-10-23,brown-de-adrogue-1965,club-atletico-defensores-de-belgrano,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Lorenzo Arandilla,season,14,
+2012-10-23,central-cordoba-rosario,club-tristan-suarez,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Gabino Sosa,season,14,kick-off as printed: 20:00
+2012-10-23,club-atletico-temperley,club-atletico-los-andes,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Alfredo Beranger,season,14,kick-off as printed: 21:05
+2012-10-24,club-almagro,club-deportivo-moron,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Tres de Febrero,season,14,kick-off as printed: 15:30
+2013-02-13,villa-san-carlos-ar-unresolved,club-atletico-acassuso,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Genacio Sálice,season,14,kick-off as printed: 17:00
+2012-10-27,chacarita-juniors,brown-de-adrogue-1965,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Chacarita Juniors,season,15,kick-off as printed: 11:00
+2012-10-27,comunicaciones-buenos-aires-1965,platense,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Alfredo Ramos,season,15,kick-off as printed: 13:05
+2012-10-27,villa-dalmine,club-atletico-colegiales-argentina,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Villa Dálmine,season,15,kick-off as printed: 15:30
+2012-10-27,club-atletico-defensores-de-belgrano,flandria-1965,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Juan Pasquale,season,15,
+2012-10-27,estudiantes-buenos-aires,deportivo-armenio-ar-unresolved,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Ciudad de Caseros,season,15,
+2012-10-27,club-atletico-san-telmo,club-atletico-temperley,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Dr. Osvaldo Baletto,season,15,
+2012-10-27,club-atletico-los-andes,villa-san-carlos-ar-unresolved,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Eduardo Gallardón,season,15,
+2012-10-28,club-atletico-acassuso,club-almagro,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Ciudad de Caseros,season,15,kick-off as printed: 11:00
+2012-10-28,club-tristan-suarez,club-atletico-atlanta,1,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),20 de Octubre,season,15,kick-off as printed: 15:30
+2012-10-30,club-deportivo-moron,central-cordoba-rosario,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Francisco Urbano,season,15,kick-off as printed: 21:05
+2012-11-02,platense,club-tristan-suarez,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Ciudad de Vicente López,season,16,kick-off as printed: 21:00
+2012-11-03,club-atletico-atlanta,club-deportivo-moron,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Don León Kolbovsky,season,16,kick-off as printed: 13:10
+2012-11-03,central-cordoba-rosario,club-atletico-acassuso,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Gabino Sosa,season,16,kick-off as printed: 14:30
+2012-11-03,brown-de-adrogue-1965,barracas-central,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Lorenzo Arandilla,season,16,kick-off as printed: 15:30
+2012-11-03,club-atletico-colegiales-argentina,club-atletico-defensores-de-belgrano,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Colegiales,season,16,
+2012-11-03,villa-san-carlos-ar-unresolved,club-atletico-san-telmo,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Genacio Sálice,season,16,
+2012-11-03,deportivo-armenio-ar-unresolved,villa-dalmine,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Armenia,season,16,kick-off as printed: 16:00
+2012-11-04,club-almagro,club-atletico-los-andes,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Tres de Febrero,season,16,kick-off as printed: 11:00
+2012-11-06,club-atletico-temperley,estudiantes-buenos-aires,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Alfredo Beranger,season,16,kick-off as printed: 21:05
+2013-02-13,flandria-1965,chacarita-juniors,4,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Carlos V,season,16,kick-off as printed: 17:00
+2012-11-10,barracas-central,flandria-1965,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),"Claudio ""Chiqui"" Tapia",season,17,kick-off as printed: 15:30
+2012-11-10,estudiantes-buenos-aires,villa-san-carlos-ar-unresolved,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Ciudad de Caseros,season,17,
+2012-11-10,club-tristan-suarez,comunicaciones-buenos-aires-1965,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),20 de Octubre,season,17,
+2012-11-10,club-atletico-los-andes,central-cordoba-rosario,1,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Eduardo Gallardón,season,17,kick-off as printed: 16:00
+2012-11-10,villa-dalmine,club-atletico-temperley,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Villa Dálmine,season,17,kick-off as printed: 19:00
+2012-11-11,club-atletico-acassuso,club-atletico-atlanta,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Ciudad de Caseros,season,17,kick-off as printed: 13:30
+2012-11-11,club-atletico-defensores-de-belgrano,deportivo-armenio-ar-unresolved,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Juan Pasquale,season,17,kick-off as printed: 15:30
+2012-11-11,chacarita-juniors,club-atletico-colegiales-argentina,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Chacarita Juniors,season,17,
+2012-11-13,club-deportivo-moron,platense,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Francisco Urbano,season,17,kick-off as printed: 21:55
+2013-02-13,club-atletico-san-telmo,club-almagro,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Dr. Osvaldo Baletto,season,17,kick-off as printed: 17:00
+2012-11-17,central-cordoba-rosario,club-atletico-san-telmo,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Gabino Sosa,season,18,kick-off as printed: 17:00
+2012-11-17,flandria-1965,brown-de-adrogue-1965,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Carlos V,season,18,
+2012-11-17,comunicaciones-buenos-aires-1965,club-deportivo-moron,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Alfredo Ramos,season,18,
+2012-11-17,club-atletico-atlanta,club-atletico-los-andes,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Don León Kolbovsky,season,18,kick-off as printed: 17:05
+2012-11-17,platense,club-atletico-acassuso,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Ciudad de Vicente López,season,18,kick-off as printed: 20:05
+2012-11-18,deportivo-armenio-ar-unresolved,chacarita-juniors,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Armenia,season,18,kick-off as printed: 17:00
+2012-11-18,club-atletico-colegiales-argentina,barracas-central,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Colegiales,season,18,
+2012-11-18,villa-san-carlos-ar-unresolved,villa-dalmine,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Genacio Sálice,season,18,
+2012-11-21,club-atletico-temperley,club-atletico-defensores-de-belgrano,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Alfredo Beranger,season,18,kick-off as printed: 19:00
+2012-11-22,club-almagro,estudiantes-buenos-aires,0,4,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Tres de Febrero,season,18,kick-off as printed: 17:00
+2012-11-23,club-atletico-acassuso,comunicaciones-buenos-aires-1965,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Ciudad de Caseros,season,19,kick-off as printed: 17:40
+2012-11-24,barracas-central,deportivo-armenio-ar-unresolved,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),"Claudio ""Chiqui"" Tapia",season,19,kick-off as printed: 17:00
+2012-11-25,club-atletico-defensores-de-belgrano,villa-san-carlos-ar-unresolved,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Juan Pasquale,season,19,kick-off as printed: 17:00
+2012-11-25,estudiantes-buenos-aires,central-cordoba-rosario,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Ciudad de Caseros,season,19,
+2012-11-25,club-atletico-los-andes,platense,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Eduardo Gallardón,season,19,
+2012-11-26,brown-de-adrogue-1965,club-atletico-colegiales-argentina,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Lorenzo Arandilla,season,19,kick-off as printed: 17:00
+2012-11-26,club-atletico-san-telmo,club-atletico-atlanta,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Dr. Osvaldo Baletto,season,19,
+2012-11-26,chacarita-juniors,club-atletico-temperley,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Chacarita Juniors,season,19,kick-off as printed: 20:00
+2012-11-26,villa-dalmine,club-almagro,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Villa Dálmine,season,19,kick-off as printed: 20:15
+2012-11-26,club-deportivo-moron,club-tristan-suarez,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Francisco Urbano,season,19,kick-off as printed: 21:00
+2012-11-28,comunicaciones-buenos-aires-1965,club-atletico-los-andes,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Alfredo Ramos,season,20,kick-off as printed: 17:00
+2012-11-29,club-tristan-suarez,club-atletico-acassuso,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),20 de Octubre,season,20,kick-off as printed: 17:00
+2012-11-29,deportivo-armenio-ar-unresolved,brown-de-adrogue-1965,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Armenia,season,20,
+2012-11-29,club-atletico-colegiales-argentina,flandria-1965,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Colegiales,season,20,
+2012-11-29,villa-san-carlos-ar-unresolved,chacarita-juniors,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Genacio Sálice,season,20,kick-off as printed: 17:15
+2012-11-29,club-atletico-atlanta,estudiantes-buenos-aires,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Don León Kolbovsky,season,20,kick-off as printed: 17:35
+2012-11-29,central-cordoba-rosario,villa-dalmine,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Gabino Sosa,season,20,kick-off as printed: 20:00
+2012-11-29,platense,club-atletico-san-telmo,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Ciudad de Vicente López,season,20,kick-off as printed: 21:00
+2012-11-29,club-atletico-temperley,barracas-central,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Alfredo Beranger,season,20,
+2012-11-29,club-almagro,club-atletico-defensores-de-belgrano,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Tres de Febrero,season,20,kick-off as printed: 21:10
+2012-12-02,estudiantes-buenos-aires,platense,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Ciudad de Caseros,season,21,kick-off as printed: 17:00
+2012-12-02,barracas-central,villa-san-carlos-ar-unresolved,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),"Claudio ""Chiqui"" Tapia",season,21,
+2012-12-02,club-atletico-los-andes,club-tristan-suarez,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Eduardo Gallardón,season,21,
+2012-12-03,chacarita-juniors,club-almagro,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Chacarita Juniors,season,21,kick-off as printed: 17:00
+2012-12-03,club-atletico-defensores-de-belgrano,central-cordoba-rosario,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Juan Pasquale,season,21,
+2012-12-03,flandria-1965,deportivo-armenio-ar-unresolved,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Carlos V,season,21,
+2012-12-03,club-atletico-san-telmo,comunicaciones-buenos-aires-1965,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Dr. Osvaldo Baletto,season,21,
+2012-12-03,club-atletico-acassuso,club-deportivo-moron,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Ciudad de Caseros,season,21,
+2012-12-04,brown-de-adrogue-1965,club-atletico-temperley,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Lorenzo Arandilla,season,21,kick-off as printed: 17:00
+2012-12-04,villa-dalmine,club-atletico-atlanta,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Villa Dálmine,season,21,kick-off as printed: 21:20
+2012-12-08,brown-de-adrogue-1965,villa-san-carlos-ar-unresolved,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Lorenzo Arandilla,season,22,kick-off as printed: 17:00
+2012-12-08,club-atletico-colegiales-argentina,deportivo-armenio-ar-unresolved,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Colegiales,season,22,
+2012-12-08,villa-dalmine,platense,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Villa Dálmine,season,22,kick-off as printed: 20:00
+2012-12-08,club-atletico-defensores-de-belgrano,club-atletico-atlanta,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Juan Pasquale,season,22,kick-off as printed: 20:35
+2012-12-09,club-atletico-los-andes,club-deportivo-moron,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Eduardo Gallardón,season,22,kick-off as printed: 17:00
+2012-12-09,chacarita-juniors,central-cordoba-rosario,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Chacarita Juniors,season,22,kick-off as printed: 20:00
+2012-12-10,barracas-central,club-almagro,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),"Claudio ""Chiqui"" Tapia",season,22,kick-off as printed: 17:00
+2012-12-10,flandria-1965,club-atletico-temperley,2,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Carlos V,season,22,kick-off as printed: 17:15
+2012-12-10,estudiantes-buenos-aires,comunicaciones-buenos-aires-1965,3,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Ciudad de Caseros,season,22,kick-off as printed: 21:00
+2013-02-20,club-atletico-san-telmo,club-tristan-suarez,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Dr. Osvaldo Baletto,season,22,kick-off as printed: 17:00
+2013-01-25,central-cordoba-rosario,barracas-central,3,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Gabino Sosa,season,23,kick-off as printed: 20:00
+2013-01-26,club-tristan-suarez,estudiantes-buenos-aires,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),20 de Octubre,season,23,kick-off as printed: 17:00
+2013-01-26,comunicaciones-buenos-aires-1965,villa-dalmine,3,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Alfredo Ramos,season,23,
+2013-01-26,club-atletico-temperley,club-atletico-colegiales-argentina,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Alfredo Beranger,season,23,kick-off as printed: 19:05
+2013-01-27,club-atletico-atlanta,chacarita-juniors,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Don León Kolbovsky,season,23,kick-off as printed: 17:05
+2013-01-27,club-almagro,brown-de-adrogue-1965,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Tres de Febrero,season,23,kick-off as printed: 19:05
+2013-01-28,villa-san-carlos-ar-unresolved,flandria-1965,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Genacio Sálice,season,23,kick-off as printed: 17:00
+2013-01-28,club-deportivo-moron,club-atletico-san-telmo,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Francisco Urbano,season,23,kick-off as printed: 21:00
+2013-01-28,platense,club-atletico-defensores-de-belgrano,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Ciudad de Vicente López,season,23,
+2013-01-29,club-atletico-acassuso,club-atletico-los-andes,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Ciudad de Caseros,season,23,kick-off as printed: 20:05
+2013-02-02,club-atletico-defensores-de-belgrano,comunicaciones-buenos-aires-1965,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Juan Pasquale,season,24,kick-off as printed: 17:00
+2013-02-02,barracas-central,club-atletico-atlanta,2,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),"Claudio ""Chiqui"" Tapia",season,24,
+2013-02-02,club-atletico-san-telmo,club-atletico-acassuso,4,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Dr. Osvaldo Baletto,season,24,
+2013-02-03,chacarita-juniors,platense,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Chacarita Juniors,season,24,kick-off as printed: 17:35
+2013-02-04,brown-de-adrogue-1965,central-cordoba-rosario,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Lorenzo Arandilla,season,24,kick-off as printed: 17:00
+2013-02-04,club-atletico-colegiales-argentina,villa-san-carlos-ar-unresolved,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Colegiales,season,24,
+2013-02-04,deportivo-armenio-ar-unresolved,club-atletico-temperley,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Armenia,season,24,
+2013-02-04,flandria-1965,club-almagro,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Carlos V,season,24,
+2013-02-04,villa-dalmine,club-tristan-suarez,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Villa Dálmine,season,24,kick-off as printed: 20:00
+2013-02-05,estudiantes-buenos-aires,club-deportivo-moron,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Ciudad de Caseros,season,24,kick-off as printed: 17:35
+2013-02-08,club-atletico-los-andes,club-atletico-san-telmo,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Eduardo Gallardón,season,25,kick-off as printed: 20:00
+2013-02-09,club-atletico-atlanta,brown-de-adrogue-1965,0,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Don León Kolbovsky,season,25,kick-off as printed: 17:00
+2013-02-09,club-tristan-suarez,club-atletico-defensores-de-belgrano,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),20 de Octubre,season,25,
+2013-02-09,comunicaciones-buenos-aires-1965,chacarita-juniors,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Alfredo Ramos,season,25,
+2013-02-09,central-cordoba-rosario,flandria-1965,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Gabino Sosa,season,25,kick-off as printed: 17:30
+2013-02-09,platense,barracas-central,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Ciudad de Vicente López,season,25,kick-off as printed: 19:00
+2013-02-10,club-almagro,club-atletico-colegiales-argentina,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Tres de Febrero,season,25,kick-off as printed: 17:00
+2013-02-10,villa-san-carlos-ar-unresolved,deportivo-armenio-ar-unresolved,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Genacio Sálice,season,25,
+2013-02-10,club-atletico-acassuso,estudiantes-buenos-aires,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Ciudad de Vicente López,season,25,printed note: Partido suspendido por intensas lluvias y falta de luz a los 26 minutos del ST. Se completo el miércoles 27 de marzo a las 11:00 horas.
+2013-02-12,club-deportivo-moron,villa-dalmine,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Francisco Urbano,season,25,kick-off as printed: 21:00
+2013-02-16,chacarita-juniors,club-tristan-suarez,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Chacarita Juniors,season,26,kick-off as printed: 17:00
+2013-02-16,barracas-central,comunicaciones-buenos-aires-1965,4,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),"Claudio ""Chiqui"" Tapia",season,26,
+2013-02-16,brown-de-adrogue-1965,platense,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Lorenzo Arandilla,season,26,
+2013-02-16,flandria-1965,club-atletico-atlanta,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Carlos V,season,26,
+2013-02-16,club-atletico-colegiales-argentina,central-cordoba-rosario,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Colegiales,season,26,
+2013-02-16,deportivo-armenio-ar-unresolved,club-almagro,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Armenia,season,26,
+2013-02-16,club-atletico-defensores-de-belgrano,club-deportivo-moron,0,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Juan Pasquale,season,26,
+2013-02-16,estudiantes-buenos-aires,club-atletico-los-andes,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Ciudad de Caseros,season,26,kick-off as printed: 17:05
+2013-02-16,club-atletico-temperley,villa-san-carlos-ar-unresolved,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Alfredo Beranger,season,26,kick-off as printed: 21:05
+2013-02-18,villa-dalmine,club-atletico-acassuso,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Villa Dálmine,season,26,kick-off as printed: 21:00
+2013-02-22,club-atletico-los-andes,villa-dalmine,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Eduardo Gallardón,season,27,kick-off as printed: 21:10
+2013-02-23,club-atletico-atlanta,club-atletico-colegiales-argentina,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Don León Kolbovsky,season,27,kick-off as printed: 17:00
+2013-02-23,club-tristan-suarez,barracas-central,1,4,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),20 de Octubre,season,27,
+2013-02-23,club-atletico-san-telmo,estudiantes-buenos-aires,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Dr. Osvaldo Baletto,season,27,
+2013-02-23,club-almagro,club-atletico-temperley,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Tres de Febrero,season,27,
+2013-02-23,comunicaciones-buenos-aires-1965,brown-de-adrogue-1965,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Alfredo Ramos,season,27,
+2013-02-23,platense,flandria-1965,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Ciudad de Vicente López,season,27,kick-off as printed: 18:35
+2013-02-23,central-cordoba-rosario,deportivo-armenio-ar-unresolved,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Gabino Sosa,season,27,printed note: Partido suspendido por incidentes causados público local. El partido se dio por terminado. | kick-off as printed: 19:05
+2013-02-23,club-deportivo-moron,chacarita-juniors,3,4,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Francisco Urbano,season,27,kick-off as printed: 19:10
+2013-02-24,club-atletico-acassuso,club-atletico-defensores-de-belgrano,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Ciudad de Caseros,season,27,kick-off as printed: 17:00
+2013-02-26,barracas-central,club-deportivo-moron,4,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),"Claudio ""Chiqui"" Tapia",season,28,kick-off as printed: 17:00
+2013-02-26,brown-de-adrogue-1965,club-tristan-suarez,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Lorenzo Arandilla,season,28,
+2013-02-26,club-atletico-colegiales-argentina,platense,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Colegiales,season,28,
+2013-02-26,villa-san-carlos-ar-unresolved,club-almagro,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Genacio Sálice,season,28,
+2013-02-26,flandria-1965,comunicaciones-buenos-aires-1965,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Carlos V,season,28,
+2013-02-26,deportivo-armenio-ar-unresolved,club-atletico-atlanta,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Armenia,season,28,kick-off as printed: 17:30
+2013-02-26,villa-dalmine,club-atletico-san-telmo,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Villa Dálmine,season,28,kick-off as printed: 21:00
+2013-02-27,chacarita-juniors,club-atletico-acassuso,5,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Chacarita Juniors,season,28,kick-off as printed: 17:00
+2013-02-27,club-atletico-defensores-de-belgrano,club-atletico-los-andes,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Juan Pasquale,season,28,
+2013-02-27,club-atletico-temperley,central-cordoba-rosario,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Alfredo Beranger,season,28,kick-off as printed: 21:00
+2013-03-01,club-deportivo-moron,brown-de-adrogue-1965,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Francisco Urbano,season,29,kick-off as printed: 20:10
+2013-03-02,comunicaciones-buenos-aires-1965,club-atletico-colegiales-argentina,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Alfredo Ramos,season,29,kick-off as printed: 17:00
+2013-03-02,club-atletico-atlanta,club-atletico-temperley,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Don León Kolbovsky,season,29,
+2013-03-02,club-tristan-suarez,flandria-1965,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),20 de Octubre,season,29,
+2013-03-02,estudiantes-buenos-aires,villa-dalmine,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Ciudad de Caseros,season,29,kick-off as printed: 19:05
+2013-03-03,club-atletico-acassuso,barracas-central,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Ciudad de Caseros,season,29,kick-off as printed: 17:00
+2013-03-03,central-cordoba-rosario,villa-san-carlos-ar-unresolved,1,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Gabino Sosa,season,29,
+2013-03-04,club-atletico-san-telmo,club-atletico-defensores-de-belgrano,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Dr. Osvaldo Baletto,season,29,kick-off as printed: 17:15
+2013-03-04,platense,deportivo-armenio-ar-unresolved,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Ciudad de Vicente López,season,29,kick-off as printed: 21:00
+2013-03-05,club-atletico-los-andes,chacarita-juniors,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Eduardo Gallardón,season,29,kick-off as printed: 21:00
+2013-03-09,flandria-1965,club-deportivo-moron,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Carlos V,season,30,kick-off as printed: 17:00
+2013-03-09,club-atletico-colegiales-argentina,club-tristan-suarez,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Colegiales,season,30,
+2013-03-09,deportivo-armenio-ar-unresolved,comunicaciones-buenos-aires-1965,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Armenia,season,30,
+2013-03-09,barracas-central,club-atletico-los-andes,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),"Claudio ""Chiqui"" Tapia",season,30,kick-off as printed: 17:05
+2013-03-09,club-atletico-defensores-de-belgrano,estudiantes-buenos-aires,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Juan Pasquale,season,30,kick-off as printed: 19:05
+2013-03-10,brown-de-adrogue-1965,club-atletico-acassuso,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Lorenzo Arandilla,season,30,kick-off as printed: 17:00
+2013-03-10,chacarita-juniors,club-atletico-san-telmo,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Chacarita Juniors,season,30,
+2013-03-10,villa-san-carlos-ar-unresolved,club-atletico-atlanta,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Genacio Sálice,season,30,
+2013-03-11,club-almagro,central-cordoba-rosario,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Tres de Febrero,season,30,kick-off as printed: 21:00
+2013-03-12,club-atletico-temperley,platense,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Alfredo Beranger,season,30,kick-off as printed: 21:05
+2013-03-16,club-atletico-atlanta,club-almagro,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Don León Kolbovsky,season,31,kick-off as printed: 13:05
+2013-03-16,club-atletico-san-telmo,barracas-central,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Dr. Osvaldo Baletto,season,31,kick-off as printed: 13:30
+2013-03-16,comunicaciones-buenos-aires-1965,club-atletico-temperley,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Alfredo Ramos,season,31,kick-off as printed: 15:30
+2013-03-16,club-tristan-suarez,deportivo-armenio-ar-unresolved,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),20 de Octubre,season,31,
+2013-03-16,club-atletico-los-andes,brown-de-adrogue-1965,0,4,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Eduardo Gallardón,season,31,kick-off as printed: 17:10
+2013-03-17,estudiantes-buenos-aires,chacarita-juniors,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Ciudad de Caseros,season,31,kick-off as printed: 11:00
+2013-03-17,platense,villa-san-carlos-ar-unresolved,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Ciudad de Vicente López,season,31,
+2013-03-17,villa-dalmine,club-atletico-defensores-de-belgrano,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Villa Dálmine,season,31,kick-off as printed: 20:00
+2013-03-18,club-atletico-acassuso,flandria-1965,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Ciudad de Caseros,season,31,kick-off as printed: 16:00
+2013-03-19,club-deportivo-moron,club-atletico-colegiales-argentina,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Francisco Urbano,season,31,kick-off as printed: 21:05
+2013-03-23,deportivo-armenio-ar-unresolved,club-deportivo-moron,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Armenia,season,32,kick-off as printed: 11:20
+2013-03-23,brown-de-adrogue-1965,club-atletico-san-telmo,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Lorenzo Arandilla,season,32,kick-off as printed: 12:30
+2013-03-23,club-almagro,platense,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Tres de Febrero,season,32,kick-off as printed: 14:05
+2013-03-23,barracas-central,estudiantes-buenos-aires,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),"Claudio ""Chiqui"" Tapia",season,32,kick-off as printed: 15:30
+2013-03-23,flandria-1965,club-atletico-los-andes,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Carlos V,season,32,
+2013-03-24,club-atletico-colegiales-argentina,club-atletico-acassuso,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Colegiales,season,32,kick-off as printed: 15:30
+2013-03-24,club-atletico-temperley,club-tristan-suarez,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Alfredo Beranger,season,32,
+2013-03-24,villa-san-carlos-ar-unresolved,comunicaciones-buenos-aires-1965,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Genacio Sálice,season,32,kick-off as printed: 15:40
+2013-03-24,central-cordoba-rosario,club-atletico-atlanta,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Gabino Sosa,season,32,kick-off as printed: 18:05
+2013-03-24,chacarita-juniors,villa-dalmine,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Chacarita Juniors,season,32,kick-off as printed: 20:10
+2013-03-29,club-tristan-suarez,villa-san-carlos-ar-unresolved,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),20 de Octubre,season,33,kick-off as printed: 15:30
+2013-03-29,villa-dalmine,barracas-central,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Villa Dálmine,season,33,
+2013-03-30,estudiantes-buenos-aires,brown-de-adrogue-1965,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Ciudad de Caseros,season,33,kick-off as printed: 11:00
+2013-03-30,club-atletico-san-telmo,flandria-1965,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Dr. Osvaldo Baletto,season,33,kick-off as printed: 12:00
+2013-03-30,comunicaciones-buenos-aires-1965,club-almagro,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Alfredo Ramos,season,33,kick-off as printed: 12:05
+2013-03-30,club-atletico-los-andes,club-atletico-colegiales-argentina,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Eduardo Gallardón,season,33,kick-off as printed: 16:00
+2013-03-31,club-atletico-acassuso,deportivo-armenio-ar-unresolved,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Ciudad de Caseros,season,33,kick-off as printed: 11:00
+2013-03-31,club-atletico-defensores-de-belgrano,chacarita-juniors,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Juan Pasquale,season,33,kick-off as printed: 18:05
+2013-04-01,platense,central-cordoba-rosario,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Ciudad de Vicente López,season,33,kick-off as printed: 19:00
+2013-04-24,club-deportivo-moron,club-atletico-temperley,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Francisco Urbano,season,33,kick-off as printed: 21:00
+2013-04-05,brown-de-adrogue-1965,villa-dalmine,4,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Lorenzo Arandilla,season,34,kick-off as printed: 15:30
+2013-04-06,villa-san-carlos-ar-unresolved,club-deportivo-moron,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Genacio Sálice,season,34,kick-off as printed: 12:00
+2013-04-06,deportivo-armenio-ar-unresolved,club-atletico-los-andes,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Armenia,season,34,kick-off as printed: 15:30
+2013-04-06,club-atletico-colegiales-argentina,club-atletico-san-telmo,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Colegiales,season,34,
+2013-04-06,central-cordoba-rosario,comunicaciones-buenos-aires-1965,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Gabino Sosa,season,34,
+2013-04-06,barracas-central,club-atletico-defensores-de-belgrano,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),"Claudio ""Chiqui"" Tapia",season,34,
+2013-04-06,club-atletico-atlanta,platense,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Tres de Febrero,season,34,kick-off as printed: 16:30
+2013-04-06,club-atletico-temperley,club-atletico-acassuso,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Alfredo Beranger,season,34,kick-off as printed: 21:00
+2013-04-08,club-almagro,club-tristan-suarez,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Tres de Febrero,season,34,kick-off as printed: 15:30
+2013-04-10,flandria-1965,estudiantes-buenos-aires,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Carlos V,season,34,kick-off as printed: 15:40
+2013-04-12,villa-san-carlos-ar-unresolved,club-atletico-los-andes,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Genacio Sálice,season,35,kick-off as printed: 15:30
+2013-04-12,club-almagro,club-atletico-acassuso,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Tres de Febrero,season,35,
+2013-04-12,central-cordoba-rosario,club-deportivo-moron,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Gabino Sosa,season,35,kick-off as printed: 19:00
+2013-04-12,platense,comunicaciones-buenos-aires-1965,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Ciudad de Vicente López,season,35,kick-off as printed: 20:00
+2013-04-12,club-atletico-temperley,club-atletico-san-telmo,4,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Alfredo Beranger,season,35,kick-off as printed: 21:00
+2013-04-13,deportivo-armenio-ar-unresolved,estudiantes-buenos-aires,1,4,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Armenia,season,35,kick-off as printed: 11:30
+2013-04-13,club-atletico-colegiales-argentina,villa-dalmine,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Colegiales,season,35,
+2013-04-13,flandria-1965,club-atletico-defensores-de-belgrano,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Carlos V,season,35,
+2013-04-13,brown-de-adrogue-1965,chacarita-juniors,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Lorenzo Arandilla,season,35,kick-off as printed: 13:05
+2013-04-13,club-atletico-atlanta,club-tristan-suarez,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Don León Kolbovsky,season,35,kick-off as printed: 15:35
+2013-04-16,chacarita-juniors,barracas-central,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Chacarita Juniors,season,36,kick-off as printed: 14:00
+2013-04-16,comunicaciones-buenos-aires-1965,club-atletico-atlanta,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Alfredo Ramos,season,36,kick-off as printed: 15:05
+2013-04-16,club-atletico-san-telmo,deportivo-armenio-ar-unresolved,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Dr. Osvaldo Baletto,season,36,kick-off as printed: 15:30
+2013-04-16,club-tristan-suarez,central-cordoba-rosario,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),20 de Octubre,season,36,
+2013-04-16,club-atletico-defensores-de-belgrano,brown-de-adrogue-1965,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Juan Pasquale,season,36,
+2013-04-16,club-atletico-los-andes,club-atletico-temperley,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Eduardo Gallardón,season,36,kick-off as printed: 20:05
+2013-04-16,club-deportivo-moron,club-almagro,1,4,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Francisco Urbano,season,36,kick-off as printed: 21:00
+2013-04-16,estudiantes-buenos-aires,club-atletico-colegiales-argentina,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Ciudad de Caseros,season,36,
+2013-04-16,villa-dalmine,flandria-1965,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Villa Dálmine,season,36,
+2013-04-17,club-atletico-acassuso,villa-san-carlos-ar-unresolved,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Ciudad de Caseros,season,36,kick-off as printed: 20:00
+2013-04-20,club-atletico-san-telmo,villa-san-carlos-ar-unresolved,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Dr. Osvaldo Baletto,season,37,kick-off as printed: 14:00
+2013-04-20,villa-dalmine,deportivo-armenio-ar-unresolved,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Villa Dálmine,season,37,kick-off as printed: 15:30
+2013-04-20,club-tristan-suarez,platense,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),20 de Octubre,season,37,
+2013-04-20,barracas-central,brown-de-adrogue-1965,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),"Claudio ""Chiqui"" Tapia",season,37,
+2013-04-20,club-atletico-defensores-de-belgrano,club-atletico-colegiales-argentina,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Juan Pasquale,season,37,kick-off as printed: 17:00
+2013-04-20,estudiantes-buenos-aires,club-atletico-temperley,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Ciudad de Caseros,season,37,kick-off as printed: 21:00
+2013-04-21,club-atletico-acassuso,central-cordoba-rosario,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Ciudad de Vicente López,season,37,kick-off as printed: 11:00
+2013-04-21,club-atletico-los-andes,club-almagro,1,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Eduardo Gallardón,season,37,kick-off as printed: 13:00
+2013-04-21,club-deportivo-moron,club-atletico-atlanta,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Francisco Urbano,season,37,
+2013-04-23,chacarita-juniors,flandria-1965,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Chacarita Juniors,season,37,kick-off as printed: 19:05
+2013-04-27,deportivo-armenio-ar-unresolved,club-atletico-defensores-de-belgrano,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Armenia,season,38,kick-off as printed: 11:00
+2013-04-27,club-atletico-atlanta,club-atletico-acassuso,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Don León Kolbovsky,season,38,kick-off as printed: 13:05
+2013-04-27,central-cordoba-rosario,club-atletico-los-andes,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Gabino Sosa,season,38,"printed note: Partido suspendido por invasión del público local. El Tribunal de Disciplina lo dio por terminado y con este resultado, Central Córdoba descendió a la Primera C. | kick-off as printed: 15:30"
+2013-04-27,comunicaciones-buenos-aires-1965,club-tristan-suarez,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Alfredo Ramos,season,38,
+2013-04-28,villa-san-carlos-ar-unresolved,estudiantes-buenos-aires,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Genacio Sálice,season,38,kick-off as printed: 15:30
+2013-04-29,flandria-1965,barracas-central,2,4,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Carlos V,season,38,kick-off as printed: 15:30
+2013-04-29,club-almagro,club-atletico-san-telmo,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Tres de Febrero,season,38,
+2013-04-30,club-atletico-colegiales-argentina,chacarita-juniors,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Armenia,season,38,kick-off as printed: 15:00
+2013-04-30,platense,club-deportivo-moron,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Ciudad de Vicente López,season,38,
+2013-04-30,club-atletico-temperley,villa-dalmine,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Alfredo Beranger,season,38,kick-off as printed: 21:10
+2013-05-04,club-atletico-san-telmo,central-cordoba-rosario,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Dr. Osvaldo Baletto,season,39,kick-off as printed: 13:00
+2013-05-04,brown-de-adrogue-1965,flandria-1965,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Lorenzo Arandilla,season,39,
+2013-05-04,club-atletico-acassuso,platense,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Armenia,season,39,kick-off as printed: 13:05
+2013-05-04,club-atletico-defensores-de-belgrano,club-atletico-temperley,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Juan Pasquale,season,39,kick-off as printed: 15:30
+2013-05-04,barracas-central,club-atletico-colegiales-argentina,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),"Claudio ""Chiqui"" Tapia",season,39,
+2013-05-04,villa-dalmine,villa-san-carlos-ar-unresolved,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Villa Dálmine,season,39,kick-off as printed: 17:05
+2013-05-04,club-deportivo-moron,comunicaciones-buenos-aires-1965,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Francisco Urbano,season,39,kick-off as printed: 21:00
+2013-05-06,chacarita-juniors,deportivo-armenio-ar-unresolved,0,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Chacarita Juniors,season,39,kick-off as printed: 20:00
+2013-05-07,estudiantes-buenos-aires,club-almagro,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Ciudad de Caseros,season,39,kick-off as printed: 15:05
+2013-05-07,club-atletico-los-andes,club-atletico-atlanta,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Eduardo Gallardón,season,39,kick-off as printed: 21:05
+2013-05-11,club-almagro,villa-dalmine,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Tres de Febrero,season,40,kick-off as printed: 11:00
+2013-05-11,club-tristan-suarez,club-deportivo-moron,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),20 de Octubre,season,40,
+2013-05-11,deportivo-armenio-ar-unresolved,barracas-central,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Armenia,season,40,kick-off as printed: 15:30
+2013-05-11,club-atletico-atlanta,club-atletico-san-telmo,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Don León Kolbovsky,season,40,
+2013-05-11,club-atletico-colegiales-argentina,brown-de-adrogue-1965,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Colegiales,season,40,
+2013-05-11,comunicaciones-buenos-aires-1965,club-atletico-acassuso,4,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Alfredo Ramos,season,40,
+2013-05-12,villa-san-carlos-ar-unresolved,club-atletico-defensores-de-belgrano,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Genacio Sálice,season,40,kick-off as printed: 15:30
+2013-05-12,platense,club-atletico-los-andes,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Ciudad de Vicente López,season,40,kick-off as printed: 20:15
+2013-05-13,central-cordoba-rosario,estudiantes-buenos-aires,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Gabino Sosa,season,40,kick-off as printed: 15:30
+2013-05-14,club-atletico-temperley,chacarita-juniors,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Alfredo Beranger,season,40,kick-off as printed: 21:10
+2013-05-17,villa-dalmine,central-cordoba-rosario,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Villa Dálmine,season,41,kick-off as printed: 21:00
+2013-05-18,chacarita-juniors,villa-san-carlos-ar-unresolved,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Chacarita Juniors,season,41,kick-off as printed: 11:05
+2013-05-18,brown-de-adrogue-1965,deportivo-armenio-ar-unresolved,1,4,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Lorenzo Arandilla,season,41,kick-off as printed: 13:00
+2013-05-18,club-atletico-san-telmo,platense,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Dr. Osvaldo Baletto,season,41,
+2013-05-18,flandria-1965,club-atletico-colegiales-argentina,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Carlos V,season,41,kick-off as printed: 15:30
+2013-05-18,barracas-central,club-atletico-temperley,4,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),"Claudio ""Chiqui"" Tapia",season,41,
+2013-05-18,club-atletico-defensores-de-belgrano,club-almagro,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Juan Pasquale,season,41,
+2013-05-18,estudiantes-buenos-aires,club-atletico-atlanta,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Ciudad de Caseros,season,41,kick-off as printed: 18:05
+2013-05-19,club-atletico-los-andes,comunicaciones-buenos-aires-1965,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Eduardo Gallardón,season,41,kick-off as printed: 20:00
+2013-05-21,club-atletico-acassuso,club-tristan-suarez,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Ciudad de Vicente López,season,41,kick-off as printed: 21:00
+2013-05-25,club-almagro,chacarita-juniors,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Tres de Febrero,season,42,kick-off as printed: 13:00
+2013-05-25,club-atletico-atlanta,villa-dalmine,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Don León Kolbovsky,season,42,
+2013-05-25,club-atletico-temperley,brown-de-adrogue-1965,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Alfredo Beranger,season,42,
+2013-05-25,villa-san-carlos-ar-unresolved,barracas-central,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Genacio Sálice,season,42,kick-off as printed: 13:05
+2013-05-25,platense,estudiantes-buenos-aires,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Ciudad de Vicente López,season,42,kick-off as printed: 13:10
+2013-05-25,central-cordoba-rosario,club-atletico-defensores-de-belgrano,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Gabino Sosa,season,42,kick-off as printed: 15:30
+2013-05-25,comunicaciones-buenos-aires-1965,club-atletico-san-telmo,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Alfredo Ramos,season,42,
+2013-05-25,deportivo-armenio-ar-unresolved,flandria-1965,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Armenia,season,42,
+2013-05-25,club-tristan-suarez,club-atletico-los-andes,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),20 de Octubre,season,42,
+2013-05-26,club-deportivo-moron,club-atletico-acassuso,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_B_2012-13_(Argentina),Francisco Urbano,season,42,kick-off as printed: 17:00

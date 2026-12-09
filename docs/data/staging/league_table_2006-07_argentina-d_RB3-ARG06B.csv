@@ -1,0 +1,19 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2006-07,1,berazategui-ar-unresolved,34,22,6,6,71,33,72,Apertura Winners,SRC:https://www.rsssf.org/tablesa/arg5-07.html
+2006-07,2,leandro-n-alem-1965,34,21,8,5,66,31,68,[-3] Clausura Winners; printed points 68 != 3W+D (71); points printed 68 = re-sum 71 minus 3 points deducted (page NB),SRC:https://www.rsssf.org/tablesa/arg5-07.html
+2006-07,3,atlas-ar-unresolved,34,17,7,10,50,40,58,Semifinals Reducido,SRC:https://www.rsssf.org/tablesa/arg5-07.html
+2006-07,4,liniers-1965,34,16,8,10,52,31,56,Reducido,SRC:https://www.rsssf.org/tablesa/arg5-07.html
+2006-07,5,juventud-unida-san-miguel-1965,34,15,10,9,55,45,55,Reducido,SRC:https://www.rsssf.org/tablesa/arg5-07.html
+2006-07,6,victoriano-arenas-1965,34,15,8,11,55,44,53,Reducido,SRC:https://www.rsssf.org/tablesa/arg5-07.html
+2006-07,7,argentino-de-quilmes,34,14,11,9,38,33,53,Reducido,SRC:https://www.rsssf.org/tablesa/arg5-07.html
+2006-07,8,club-atletico-ferrocarril-midland,34,18,7,9,47,36,52,[-9] Reducido; printed points 52 != 3W+D (61); points printed 52 = re-sum 61 minus 9 points deducted (page NB),SRC:https://www.rsssf.org/tablesa/arg5-07.html
+2006-07,9,club-atletico-defensores-unidos,34,14,9,11,41,37,51,Reducido,SRC:https://www.rsssf.org/tablesa/arg5-07.html
+2006-07,10,deportivo-paraguayo-1965,34,13,10,11,37,37,49,,SRC:https://www.rsssf.org/tablesa/arg5-07.html
+2006-07,11,yupanqui-ar-unresolved,34,13,8,13,43,34,47,,SRC:https://www.rsssf.org/tablesa/arg5-07.html
+2006-07,12,lugano-ar-unresolved,34,8,12,14,36,47,36,,SRC:https://www.rsssf.org/tablesa/arg5-07.html
+2006-07,13,ferrocarril-urquiza-ar-unresolved,34,9,9,16,29,42,36,,SRC:https://www.rsssf.org/tablesa/arg5-07.html
+2006-07,14,claypole-ar-unresolved,34,8,9,17,39,58,33,,SRC:https://www.rsssf.org/tablesa/arg5-07.html
+2006-07,15,central-ballester-ar-unresolved,34,8,8,18,37,56,32,,SRC:https://www.rsssf.org/tablesa/arg5-07.html
+2006-07,16,deportivo-riestra,34,7,10,17,34,52,31,,SRC:https://www.rsssf.org/tablesa/arg5-07.html
+2006-07,17,centro-espanol-ar-unresolved,34,6,7,21,38,75,25,,SRC:https://www.rsssf.org/tablesa/arg5-07.html
+2006-07,18,puerto-nuevo-ar-unresolved,34,5,7,22,40,77,22,,SRC:https://www.rsssf.org/tablesa/arg5-07.html

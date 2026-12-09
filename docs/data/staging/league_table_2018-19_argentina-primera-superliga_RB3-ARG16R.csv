@@ -1,0 +1,27 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2018-19,1,racing-club-avellaneda,25,17,6,2,43,16,57,"printed note: (Avellaneda, B); second printed copy of the table: Champion     Libertadores 2020",SRC:https://www.rsssf.org/tablesa/arg2019.html
+2018-19,2,defensa-y-justicia,25,15,8,2,33,18,53,"printed note: (Florencio Varela, B); second printed copy of the table: Libertadores 2020",SRC:https://www.rsssf.org/tablesa/arg2019.html
+2018-19,3,boca-juniors,25,15,6,4,42,18,51,"printed note: (La Boca, C); second printed copy of the table: Libertadores 2020",SRC:https://www.rsssf.org/tablesa/arg2019.html
+2018-19,4,river-plate-buenos-aires,25,13,6,6,42,21,45,"printed note: (Belgrano, C); second printed copy of the table: Libertadores 2020 as Copa Argentina champion",SRC:https://www.rsssf.org/tablesa/arg2019.html
+2018-19,5,club-atletico-tucuman,25,12,6,7,36,29,42,"printed note: (San Miguel de Tucumán, T); second printed copy of the table: Libertadores 2020",SRC:https://www.rsssf.org/tablesa/arg2019.html
+2018-19,6,velez-sarsfield,25,11,7,7,34,25,40,"printed note: (Liniers, C); second printed copy of the table: Sudamericana 2020",SRC:https://www.rsssf.org/tablesa/arg2019.html
+2018-19,7,club-atletico-independiente,25,10,8,7,35,28,38,"printed note: (Avellaneda, B); second printed copy of the table: Sudamericana 2020",SRC:https://www.rsssf.org/tablesa/arg2019.html
+2018-19,8,club-atletico-union-santa-fe,25,9,9,7,29,24,36,"printed note: (Santa Fe, S); second printed copy of the table: Sudamericana 2020",SRC:https://www.rsssf.org/tablesa/arg2019.html
+2018-19,9,club-atletico-tigre,25,9,9,7,39,42,36,"printed note: (Victoria, B); second printed copy of the table: Relegation   Libertadores 2020 as Copa de la Superliga champion",SRC:https://www.rsssf.org/tablesa/arg2019.html
+2018-19,10,club-atletico-huracan,25,9,8,8,28,28,35,"printed note: (Parque de los Patricios, C); second printed copy of the table: Sudamericana 2020; printed notes under the table: Apr 8: CA Huracán: SAF decided to deduct 6 points at the end of the championship. | CA Huracán: SAF decided to suspend conditionally the sanction of Apr 8.",SRC:https://www.rsssf.org/tablesa/arg2019.html
+2018-19,11,club-atletico-lanus,25,9,7,9,27,32,34,"printed note: (Lanús Este, B); second printed copy of the table: Sudamericana 2020",SRC:https://www.rsssf.org/tablesa/arg2019.html
+2018-19,12,talleres-cordoba,25,9,6,10,25,24,33,"printed note: (Córdoba, X); second printed copy of the table: See note below; printed notes under the table: CA Talleres qualified for the 2020 Copa Sudamericana in accordance with the literal regulations:",SRC:https://www.rsssf.org/tablesa/arg2019.html
+2018-19,13,aldosivi,25,9,6,10,21,24,33,"printed note: (Mar del Plata, B)",SRC:https://www.rsssf.org/tablesa/arg2019.html
+2018-19,14,godoy-cruz-antonio-tomba,25,9,5,11,23,30,32,"printed note: (Godoy Cruz, M)",SRC:https://www.rsssf.org/tablesa/arg2019.html
+2018-19,15,newells-old-boys,25,7,8,10,26,23,29,"printed note: (Rosario, S)",SRC:https://www.rsssf.org/tablesa/arg2019.html
+2018-19,16,banfield-athletic-club,25,6,11,8,27,31,29,"printed note: (Banfield, B)",SRC:https://www.rsssf.org/tablesa/arg2019.html
+2018-19,17,estudiantes-la-plata,25,7,8,10,21,25,29,"printed note: (La Plata, B)",SRC:https://www.rsssf.org/tablesa/arg2019.html
+2018-19,18,gimnasia-y-esgrima-la-plata,25,8,5,12,21,32,29,"printed note: (La Plata, B)",SRC:https://www.rsssf.org/tablesa/arg2019.html
+2018-19,19,club-atletico-patronato,25,7,5,13,29,37,26,"printed note: (Paraná, E)",SRC:https://www.rsssf.org/tablesa/arg2019.html
+2018-19,20,rosario-central,25,6,8,11,16,26,26,"printed note: (Rosario, S)",SRC:https://www.rsssf.org/tablesa/arg2019.html
+2018-19,21,club-atletico-san-martin-san-juan,25,6,7,12,24,34,25,"printed note: (San Juan, J); second printed copy of the table: Relegation",SRC:https://www.rsssf.org/tablesa/arg2019.html
+2018-19,22,club-atletico-belgrano,25,4,12,9,16,23,24,"printed note: (Córdoba, X); second printed copy of the table: Relegation",SRC:https://www.rsssf.org/tablesa/arg2019.html
+2018-19,23,san-lorenzo-de-almagro,25,3,14,8,21,30,23,"printed note: (Flores, C); printed notes under the table: Mar 22: CA San Lorenzo de Almagro: SAF decided to deduct 6 points at the end of the championship. | Jun 10: CA San Lorenzo de Almagro: SAF decided to suspend conditionally the sanction of Mar 22.",SRC:https://www.rsssf.org/tablesa/arg2019.html
+2018-19,24,colon-santa-fe,25,4,11,10,21,33,23,"printed note: (Santa Fe, S)",SRC:https://www.rsssf.org/tablesa/arg2019.html
+2018-19,25,club-atletico-san-martin-tucuman,25,4,11,10,25,38,23,"printed note: (San Miguel de Tucumán, T); second printed copy of the table: Relegation",SRC:https://www.rsssf.org/tablesa/arg2019.html
+2018-19,26,argentinos-juniors,25,5,7,13,15,28,22,"printed note: (La Paternal, C); second printed copy of the table: See note below; printed notes under the table: AA Argentinos Juniors qualified for the 2020 Copa Sudamericana in accordance with the spirit of what SAF wanted to regulate:",SRC:https://www.rsssf.org/tablesa/arg2019.html

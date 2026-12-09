@@ -1,0 +1,21 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2005-06,1,boca-juniors,38,25,8,5,73,29,83,printed note: Libertadores 2007 and Sudamericana 2006; printed region: Buenos Aires,SRC:https://www.rsssf.org/tablesa/arg06.html
+2005-06,2,gimnasia-y-esgrima-la-plata,38,20,9,9,59,41,69,printed note: Libertadores 2007 and Sudamericana 2006; printed region: Buenos Aires,SRC:https://www.rsssf.org/tablesa/arg06.html
+2005-06,3,river-plate-buenos-aires,37,16,11,10,67,45,59,"printed note: Libertadores 2007 and Sudamericana 2006; printed region: Buenos Aires; check (kept as printed): played printed 37, Apertura+Clausura results give 38, won printed 16, Apertura+Clausura results give 17, gf printed 67, Apertura+Clausura results give 70, points printed 59, halves give 62",SRC:https://www.rsssf.org/tablesa/arg06.html
+2005-06,4,banfield-athletic-club,38,15,14,9,53,37,59,printed note: Libertadores 2007 and Sudamericana 2006; printed region: Buenos Aires,SRC:https://www.rsssf.org/tablesa/arg06.html
+2005-06,5,velez-sarsfield,38,15,13,10,45,33,58,printed note: Libertadores 2007 and Sudamericana 2006; printed region: Buenos Aires,SRC:https://www.rsssf.org/tablesa/arg06.html
+2005-06,6,club-atletico-lanus,38,15,13,10,47,46,58,printed note: Sudamericana 2006; printed region: Buenos Aires,SRC:https://www.rsssf.org/tablesa/arg06.html
+2005-06,7,san-lorenzo-de-almagro,38,15,11,12,48,53,56,printed note: Sudamericana 2006; printed region: Buenos Aires,SRC:https://www.rsssf.org/tablesa/arg06.html
+2005-06,8,club-atletico-independiente,38,14,13,11,52,40,55,printed region: Buenos Aires,SRC:https://www.rsssf.org/tablesa/arg06.html
+2005-06,9,estudiantes-la-plata,38,14,10,14,48,53,52,printed region: Buenos Aires,SRC:https://www.rsssf.org/tablesa/arg06.html
+2005-06,10,newells-old-boys,38,13,12,13,52,45,51,printed region: Santa Fe,SRC:https://www.rsssf.org/tablesa/arg06.html
+2005-06,11,gimnasia-y-esgrima-de-jujuy,38,13,12,13,49,46,51,printed region: Jujuy,SRC:https://www.rsssf.org/tablesa/arg06.html
+2005-06,12,argentinos-juniors,38,13,11,14,45,48,50,printed region: Buenos Aires,SRC:https://www.rsssf.org/tablesa/arg06.html
+2005-06,13,club-atletico-olimpo,38,12,13,13,41,45,49,printed region: Buenos Aires,SRC:https://www.rsssf.org/tablesa/arg06.html
+2005-06,14,colon-santa-fe,38,12,10,16,46,53,46,printed region: Santa Fe,SRC:https://www.rsssf.org/tablesa/arg06.html
+2005-06,15,rosario-central,38,10,15,13,35,46,45,printed region: Santa Fe,SRC:https://www.rsssf.org/tablesa/arg06.html
+2005-06,16,arsenal-de-sarandi,38,10,14,14,40,44,44,printed region: Buenos Aires,SRC:https://www.rsssf.org/tablesa/arg06.html
+2005-06,17,racing-club-avellaneda,38,12,8,18,42,51,44,printed region: Buenos Aires,SRC:https://www.rsssf.org/tablesa/arg06.html
+2005-06,18,quilmes-cricket-club,37,9,12,16,35,52,39,"printed region: Buenos Aires; check (kept as printed): played printed 37, Apertura+Clausura results give 38, lost printed 16, Apertura+Clausura results give 17, ga printed 52, Apertura+Clausura results give 55",SRC:https://www.rsssf.org/tablesa/arg06.html
+2005-06,19,instituto-atletico-central-cordoba,38,5,13,20,27,64,28,printed region: Córdoba,SRC:https://www.rsssf.org/tablesa/arg06.html
+2005-06,20,tiro-federal-rosario,38,7,6,25,37,70,27,printed region: Santa Fe,SRC:https://www.rsssf.org/tablesa/arg06.html

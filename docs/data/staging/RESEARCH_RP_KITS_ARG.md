@@ -20,3 +20,8 @@ Dead, 404 on the guessed es.wikipedia title (not retried): centro-espanol-villa-
 Central Argentino: the plain title is the Santiago del Estero club (wrong club); the San Martin (Buenos Aires) page gives colour names only.
 Not searched (time): jj-urquiza-1965, luz-y-fuerza-villa-udaondo-1965, macabi-buenos-aires-1965, pilar-1965, pirana-buenos-aires-1965, porteno-ac-1965, san-lorenzo-mar-del-plata-1965, sportivo-palermo-villa-lynch-1965, victoriano-arenas-1965. Not "not found": not looked for.
 Also not tried: en.wikipedia and club official sites for any club.
+
+## Fold (RP-KITS-ARG, 2026-12-08)
+- `incoming/RP-KITS-ARG/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/kits_1965_RP-KITS-ARG.json`: 48 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

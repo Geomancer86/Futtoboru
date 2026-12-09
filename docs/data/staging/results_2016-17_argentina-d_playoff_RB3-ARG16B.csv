@@ -1,0 +1,9 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2017-06-17,argentino-de-rosario-ar-unresolved,juventud-unida-san-miguel-1965,0,1,,SRC:https://www.rsssf.org/tablesa/arg2017.html,"José Martín Olaeta, Rosario, S",reducido,quarterfinals,
+2017-06-19,leandro-n-alem-1965,claypole-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg2017.html,"Leandro N. Alem, General Rodríguez, B",reducido,quarterfinals,
+2017-06-20,atlas-ar-unresolved,central-ballester-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg2017.html,"Ricardo Puga, Las Malvinas, B",reducido,quarterfinals,
+2017-06-20,victoriano-arenas-1965,general-lamadrid-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg2017.html,"Saturnino Moure, Barracas, C",reducido,quarterfinals,
+2017-06-26,atlas-ar-unresolved,victoriano-arenas-1965,2,0,,SRC:https://www.rsssf.org/tablesa/arg2017.html,"Ricardo Puga, Las Malvinas, B",reducido,semifinals,
+2017-06-27,leandro-n-alem-1965,juventud-unida-san-miguel-1965,2,0,,SRC:https://www.rsssf.org/tablesa/arg2017.html,"Leandro N. Alem, General Rodríguez, B",reducido,semifinals,
+2017-07-02,atlas-ar-unresolved,leandro-n-alem-1965,0,3,,SRC:https://www.rsssf.org/tablesa/arg2017.html,"Ricardo Puga, Las Malvinas, B",reducido,final-leg1,
+2017-07-09,leandro-n-alem-1965,atlas-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg2017.html,"Leandro N. Alem, General Rodríguez, B",reducido,final-leg2,

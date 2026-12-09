@@ -15,3 +15,8 @@ Already folded earlier (RP-MON65, Panorama Oct 1965, not repeated): legal pay 33
 - elgrafico.com.ar (dead per brief; only search-result summaries seen).
 - es.wikipedia `Omar_Enrique_Sívori` 404 (dead, not retried; `Omar_Sívori` used).
 - Not fetched: laizquierdadiario, tiempoar, historical-lineups PDFs, racingclub revista PDF (other years / not attempted).
+
+## Fold (RP-ARG65MONEY, 2026-12-08)
+- `incoming/RP-ARG65MONEY/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/money_1965_RP-ARG65MONEY.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

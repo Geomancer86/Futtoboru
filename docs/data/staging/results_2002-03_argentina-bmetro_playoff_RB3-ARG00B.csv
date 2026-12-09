@@ -1,0 +1,19 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2003-06-18,estudiantes-buenos-aires,platense,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-03.html,,promotion-playoff,qf-leg1,
+2003-06-18,deportivo-italiano-buenos-aires,all-boys,2,2,,SRC:https://www.rsssf.org/tablesa/arg3-03.html,,promotion-playoff,qf-leg1,
+2003-06-19,club-deportivo-moron,club-almirante-brown,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-03.html,,promotion-playoff,qf-leg1,
+2003-06-19,deportivo-laferrere-ar-unresolved,central-cordoba-rosario,0,2,,SRC:https://www.rsssf.org/tablesa/arg3-03.html,,promotion-playoff,qf-leg1,
+2003-06-21,all-boys,deportivo-italiano-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-03.html,,promotion-playoff,qf-leg2,printed in capitals (the side that went through): ALL BOYS
+2003-06-21,platense,estudiantes-buenos-aires,0,2,,SRC:https://www.rsssf.org/tablesa/arg3-03.html,,promotion-playoff,qf-leg2,printed in capitals (the side that went through): ESTUDIANTES (BA)
+2003-06-22,central-cordoba-rosario,deportivo-laferrere-ar-unresolved,2,2,,SRC:https://www.rsssf.org/tablesa/arg3-03.html,,promotion-playoff,qf-leg2,printed in capitals (the side that went through): CENTRAL CÓRDOBA (R)
+2003-06-22,club-almirante-brown,club-deportivo-moron,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-03.html,,promotion-playoff,qf-leg2,printed in capitals (the side that went through): DEPORTIVO MORÓN
+2003-06-28,estudiantes-buenos-aires,central-cordoba-rosario,2,1,,SRC:https://www.rsssf.org/tablesa/arg3-03.html,,promotion-playoff,sf-leg1,
+2003-06-29,club-deportivo-moron,all-boys,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-03.html,,promotion-playoff,sf-leg1,
+2003-06-30,central-cordoba-rosario,estudiantes-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-03.html,,promotion-playoff,sf-leg2,printed: [Agg: 2-2 / Central Córdoba (R) qualified on better record]; printed in capitals (the side that went through): CENTRAL CÓRDOBA (R)
+2003-07-01,all-boys,club-deportivo-moron,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-03.html,,promotion-playoff,sf-leg2,printed: [Agg: 1-1 / All Boys qualified on better record]; printed in capitals (the side that went through): ALL BOYS
+2003-07-05,central-cordoba-rosario,all-boys,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-03.html,,promotion-playoff,final-leg1,
+2003-07-08,all-boys,central-cordoba-rosario,1,2,,SRC:https://www.rsssf.org/tablesa/arg3-03.html,,promotion-playoff,final-leg2,printed: [Agg: 2-2 / All Boys qualified on better record]; printed in capitals (the side that went through): ALL BOYS
+2003-07-12,all-boys,club-el-porvenir,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-03.html,,promotion-relegation-playoff,leg1,
+2003-07-19,club-el-porvenir,all-boys,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-03.html,,promotion-relegation-playoff,leg2,printed: [Agg: 2-2 / El Porvenir qualified on better record]; printed in capitals (the side that went through): EL PORVENIR
+2003-07-09,argentino-de-merlo-ar-unresolved,club-atletico-atlanta,1,2,,SRC:https://www.rsssf.org/tablesa/arg3-03.html,,relegation-playoff,leg1,
+2003-07-12,club-atletico-atlanta,argentino-de-merlo-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-03.html,,relegation-playoff,leg2,printed in capitals (the side that went through): ATLANTA

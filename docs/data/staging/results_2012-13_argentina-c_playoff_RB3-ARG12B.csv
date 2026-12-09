@@ -1,0 +1,8 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2013-06-08,deportivo-espanol-buenos-aires,sacachispas-1965,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_C_2012-13_(Argentina),Estadio Nueva España,reducido,semifinals,printed result: 0:1 (0:1)
+2013-06-15,sacachispas-1965,deportivo-espanol-buenos-aires,1,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_C_2012-13_(Argentina),Estadio Beto Larrosa,reducido,semifinals,printed result: 1:3 (0:2)
+2013-06-10,fenix-buenos-aires-1965,deportivo-laferrere-ar-unresolved,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_C_2012-13_(Argentina),Estadio Carlos Barraza,reducido,semifinals,printed result: 0:1 (0:1)
+2013-06-16,deportivo-laferrere-ar-unresolved,fenix-buenos-aires-1965,0,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_C_2012-13_(Argentina),Estadio José Luis Sánchez,reducido,semifinals,printed result: 0:3 (0:2)
+2013-06-23,fenix-buenos-aires-1965,deportivo-espanol-buenos-aires,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_C_2012-13_(Argentina),Estadio Carlos Barraza,reducido,final,printed result: 1:1
+2013-06-29,deportivo-espanol-buenos-aires,fenix-buenos-aires-1965,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_C_2012-13_(Argentina),Estadio Nueva España,reducido,final,printed result: 1:2
+2013-06-12,club-atletico-san-miguel,lujan-1965,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_C_2012-13_(Argentina),Tres de Febrero,relegation-playoff,match,"printed: ""0 - 1 ([[Prórroga|t.s.]])"" (t.s. = extra time); the page title is ""Desempate por el descenso"""

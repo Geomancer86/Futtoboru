@@ -1,0 +1,29 @@
+season,pos,club_id,pts_2015,pts_2016,pts_2016-17,pts_2017-18,pts_total,seasons_played,average,status,source,printed_points,printed_matches,average_computed,goal_average,note
+2017-18,1,boca-juniors,64,20,63,58,205,4,1.990,,SRC:https://www.rsssf.org/tablesa/arg2018.html,64+20+63+58,103,1.9903,,
+2017-18,2,san-lorenzo-de-almagro,61,34,53,50,198,4,1.922,,SRC:https://www.rsssf.org/tablesa/arg2018.html,61+34+53+50,103,1.9223,,
+2017-18,3,racing-club-avellaneda,57,24,55,45,181,4,1.757,,SRC:https://www.rsssf.org/tablesa/arg2018.html,57+24+55+45,103,1.7573,,
+2017-18,4,club-atletico-independiente,54,27,53,46,180,4,1.747,,SRC:https://www.rsssf.org/tablesa/arg2018.html,54+27+53+46,103,1.7476,,
+2017-18,5,estudiantes-la-plata,51,32,56,36,175,4,1.699,,SRC:https://www.rsssf.org/tablesa/arg2018.html,51+32+56+36,103,1.6990,,
+2017-18,6,river-plate-buenos-aires,49,18,56,45,168,4,1.631,,SRC:https://www.rsssf.org/tablesa/arg2018.html,49+18+56+45,103,1.6311,,
+2017-18,7,godoy-cruz-antonio-tomba,32,33,43,56,164,4,1.592,,SRC:https://www.rsssf.org/tablesa/arg2018.html,32+33+43+56,103,1.5922,,
+2017-18,8,talleres-cordoba,,,42,46,88,2,1.543,,SRC:https://www.rsssf.org/tablesa/arg2018.html,42+46,57,1.5439,,"blank column(s) as printed absent: 2015,2016"
+2017-18,9,club-atletico-lanus,42,38,50,29,159,4,1.543,,SRC:https://www.rsssf.org/tablesa/arg2018.html,42+38+50+29,103,1.5437,,
+2017-18,10,argentinos-juniors,,,,41,41,1,1.518,,SRC:https://www.rsssf.org/tablesa/arg2018.html,41,27,1.5185,,"blank column(s) as printed absent: 2015,2016,2016-17"
+2017-18,11,rosario-central,59,20,44,32,155,4,1.504,,SRC:https://www.rsssf.org/tablesa/arg2018.html,59+20+44+32,103,1.5049,,
+2017-18,12,banfield-athletic-club,50,15,54,35,154,4,1.495,,SRC:https://www.rsssf.org/tablesa/arg2018.html,50+15+54+35,103,1.4951,,
+2017-18,13,defensa-y-justicia,32,25,49,44,150,4,1.456,,SRC:https://www.rsssf.org/tablesa/arg2018.html,32+25+49+44,103,1.4563,,
+2017-18,14,colon-santa-fe,34,17,49,41,141,4,1.368,,SRC:https://www.rsssf.org/tablesa/arg2018.html,34+17+49+41,103,1.3689,,
+2017-18,15,club-atletico-tucuman,,30,33,36,99,3,1.356,,SRC:https://www.rsssf.org/tablesa/arg2018.html,30+33+36,73,1.3562,,blank column(s) as printed absent: 2015
+2017-18,16,gimnasia-y-esgrima-la-plata,44,25,43,27,139,4,1.349,,SRC:https://www.rsssf.org/tablesa/arg2018.html,44+25+43+27,103,1.3495,,
+2017-18,17,club-atletico-union-santa-fe,41,22,32,43,138,4,1.339,,SRC:https://www.rsssf.org/tablesa/arg2018.html,41+22+32+43,103,1.3398,,
+2017-18,18,newells-old-boys,40,16,49,29,134,4,1.300,,SRC:https://www.rsssf.org/tablesa/arg2018.html,40+16+49+29,103,1.3010,,
+2017-18,19,club-atletico-belgrano,51,16,26,40,133,4,1.291,,SRC:https://www.rsssf.org/tablesa/arg2018.html,51+16+26+40,103,1.2913,,
+2017-18,20,club-atletico-huracan,30,25,29,48,132,4,1.281,,SRC:https://www.rsssf.org/tablesa/arg2018.html,30+25+29+48,103,1.2816,,
+2017-18,21,velez-sarsfield,29,24,37,38,128,4,1.242,,SRC:https://www.rsssf.org/tablesa/arg2018.html,29+24+37+38,103,1.2427,,
+2017-18,22,club-atletico-san-martin-san-juan,37,23,33,33,126,4,1.223,,SRC:https://www.rsssf.org/tablesa/arg2018.html,37+23+33+33,103,1.2233,,
+2017-18,23,club-atletico-patronato,,20,34,33,87,3,1.191,,SRC:https://www.rsssf.org/tablesa/arg2018.html,20+34+33,73,1.1918,,blank column(s) as printed absent: 2015
+2017-18,24,club-atletico-tigre,46,20,31,24,121,4,1.174,,SRC:https://www.rsssf.org/tablesa/arg2018.html,46+20+31+24,103,1.1748,,
+2017-18,25,club-atletico-temperley,30,16,37,23,106,4,1.029,Relegation,SRC:https://www.rsssf.org/tablesa/arg2018.html,30+16+37+23,103,1.0291,,
+2017-18,26,club-atletico-olimpo,36,13,38,14,101,4,0.980,Relegation,SRC:https://www.rsssf.org/tablesa/arg2018.html,36+13+38+14,103,0.9806,,
+2017-18,27,arsenal-de-sarandi,27,27,27,15,96,4,0.932,Relegation,SRC:https://www.rsssf.org/tablesa/arg2018.html,27+27+27+15,103,0.9320,,
+2017-18,28,chacarita-juniors,,,,18,18,1,0.666,Relegation,SRC:https://www.rsssf.org/tablesa/arg2018.html,18,27,0.6667,,"blank column(s) as printed absent: 2015,2016,2016-17"

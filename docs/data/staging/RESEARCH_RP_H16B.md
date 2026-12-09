@@ -24,3 +24,8 @@ verified 50, differs 2, not re-readable 0.
 
 ## Club ids (develop gamedata)
 Manchester City `ardwick` (core lineage per PM instruction; pack `season-1890-91`), Leyton Orient `clapton-orient` (`season-1905-06`), Manchester United `newton-heath` (`season-1889-90`), Morton `greenock-morton` (core), Independiente `club-atletico-independiente` (`season-1965`). All ids in the file exist in some develop `clubs.json`.
+
+## Fold (RP-H16B, 2026-12-08)
+- `incoming/RP-H16B/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/golden_facts_RP-H16B.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

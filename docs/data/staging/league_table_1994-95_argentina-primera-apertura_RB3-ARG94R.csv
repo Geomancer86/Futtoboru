@@ -1,0 +1,21 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1994-95,1,river-plate-buenos-aires,19,12,7,0,31,14,31,printed note: Champion,SRC:https://www.rsssf.org/tablesa/arg95.html
+1994-95,2,san-lorenzo-de-almagro,19,9,8,2,30,21,26,,SRC:https://www.rsssf.org/tablesa/arg95.html
+1994-95,3,velez-sarsfield,19,9,6,4,28,16,24,,SRC:https://www.rsssf.org/tablesa/arg95.html
+1994-95,4,newells-old-boys,19,7,9,3,22,14,23,,SRC:https://www.rsssf.org/tablesa/arg95.html
+1994-95,5,argentinos-juniors,19,8,6,5,24,19,22,,SRC:https://www.rsssf.org/tablesa/arg95.html
+1994-95,6,club-atletico-belgrano,19,7,7,5,25,18,21,,SRC:https://www.rsssf.org/tablesa/arg95.html
+1994-95,7,club-atletico-lanus,19,7,7,5,20,24,21,,SRC:https://www.rsssf.org/tablesa/arg95.html
+1994-95,8,banfield-athletic-club,19,7,6,6,20,15,20,,SRC:https://www.rsssf.org/tablesa/arg95.html
+1994-95,9,rosario-central,19,7,6,6,22,20,20,,SRC:https://www.rsssf.org/tablesa/arg95.html
+1994-95,10,gimnasia-y-esgrima-la-plata,19,5,10,4,20,19,20,,SRC:https://www.rsssf.org/tablesa/arg95.html
+1994-95,11,club-atletico-independiente,19,7,5,7,29,28,19,,SRC:https://www.rsssf.org/tablesa/arg95.html
+1994-95,12,racing-club-avellaneda,19,6,7,6,15,18,19,,SRC:https://www.rsssf.org/tablesa/arg95.html
+1994-95,13,boca-juniors,19,5,7,7,29,28,17,,SRC:https://www.rsssf.org/tablesa/arg95.html
+1994-95,14,club-atletico-huracan,19,6,4,9,22,25,16,,SRC:https://www.rsssf.org/tablesa/arg95.html
+1994-95,15,platense,19,5,6,8,19,24,16,,SRC:https://www.rsssf.org/tablesa/arg95.html
+1994-95,16,ferro-carril-oeste,19,5,6,8,21,30,16,,SRC:https://www.rsssf.org/tablesa/arg95.html
+1994-95,17,gimnasia-y-esgrima-de-jujuy,19,6,3,10,13,24,15,,SRC:https://www.rsssf.org/tablesa/arg95.html
+1994-95,18,deportivo-espanol-buenos-aires,19,3,6,10,16,26,12,,SRC:https://www.rsssf.org/tablesa/arg95.html
+1994-95,19,deportivo-mandiyu,19,1,9,9,19,31,11,,SRC:https://www.rsssf.org/tablesa/arg95.html
+1994-95,20,talleres-cordoba,19,2,7,10,18,29,9,printed points 9; results give 11 (difference 2),SRC:https://www.rsssf.org/tablesa/arg95.html

@@ -1,0 +1,9 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1977,1,talleres-cordoba,14,9,2,3,27,20,20,Qualified; Nacional 1977 Group C,SRC:https://www.rsssf.org/tablesa/arg77.html
+1977,2,racing-club-avellaneda,14,6,5,3,22,12,17,Nacional 1977 Group C,SRC:https://www.rsssf.org/tablesa/arg77.html
+1977,3,river-plate-buenos-aires,14,7,1,6,32,15,15,Nacional 1977 Group C,SRC:https://www.rsssf.org/tablesa/arg77.html
+1977,4,velez-sarsfield,14,6,3,5,27,24,15,Nacional 1977 Group C,SRC:https://www.rsssf.org/tablesa/arg77.html
+1977,5,platense,14,5,4,5,25,25,14,Nacional 1977 Group C,SRC:https://www.rsssf.org/tablesa/arg77.html
+1977,6,sarmiento-resistencia-ar-unresolved,14,4,4,6,18,29,12,Nacional 1977 Group C,SRC:https://www.rsssf.org/tablesa/arg77.html
+1977,7,colon-santa-fe,14,4,3,7,22,29,11,Nacional 1977 Group C,SRC:https://www.rsssf.org/tablesa/arg77.html
+1977,8,gimnasia-y-esgrima-de-jujuy,14,3,2,9,7,26,8,Nacional 1977 Group C,SRC:https://www.rsssf.org/tablesa/arg77.html

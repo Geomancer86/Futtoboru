@@ -1,0 +1,21 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2005-06,1,deportivo-merlo-ar-unresolved,19,13,3,3,42,16,42,Apertura winners,SRC:https://www.rsssf.org/tablesa/arg4-06.html
+2005-06,2,lujan-1965,19,11,4,4,30,20,37,,SRC:https://www.rsssf.org/tablesa/arg4-06.html
+2005-06,3,club-atletico-colegiales-argentina,19,9,5,5,24,15,32,,SRC:https://www.rsssf.org/tablesa/arg4-06.html
+2005-06,4,argentino-de-merlo-ar-unresolved,19,8,7,4,24,14,31,,SRC:https://www.rsssf.org/tablesa/arg4-06.html
+2005-06,5,club-atletico-san-miguel,19,7,8,4,21,18,29,,SRC:https://www.rsssf.org/tablesa/arg4-06.html
+2005-06,6,barracas-bolivar-ar-unresolved,19,6,9,4,25,20,27,,SRC:https://www.rsssf.org/tablesa/arg4-06.html
+2005-06,7,sacachispas-1965,19,6,9,4,22,20,27,,SRC:https://www.rsssf.org/tablesa/arg4-06.html
+2005-06,8,fenix-buenos-aires-1965,19,7,6,6,18,17,27,,SRC:https://www.rsssf.org/tablesa/arg4-06.html
+2005-06,9,excursionistas-buenos-aires,19,6,8,5,27,20,26,,SRC:https://www.rsssf.org/tablesa/arg4-06.html
+2005-06,10,club-atletico-acassuso,19,6,8,5,18,12,26,,SRC:https://www.rsssf.org/tablesa/arg4-06.html
+2005-06,11,sportivo-dock-sud,19,6,8,5,15,17,26,,SRC:https://www.rsssf.org/tablesa/arg4-06.html
+2005-06,12,jj-urquiza-1965,19,5,8,6,18,19,23,,SRC:https://www.rsssf.org/tablesa/arg4-06.html
+2005-06,13,san-martin-de-burzaco-ar-unresolved,19,5,8,6,22,28,23,,SRC:https://www.rsssf.org/tablesa/arg4-06.html
+2005-06,14,argentino-de-rosario-ar-unresolved,19,4,10,5,19,18,22,,SRC:https://www.rsssf.org/tablesa/arg4-06.html
+2005-06,15,general-lamadrid-1965,19,4,10,5,16,18,22,,SRC:https://www.rsssf.org/tablesa/arg4-06.html
+2005-06,16,canuelas-ar-unresolved,19,5,7,7,20,23,22,,SRC:https://www.rsssf.org/tablesa/arg4-06.html
+2005-06,17,barracas-central,19,5,3,11,18,33,18,,SRC:https://www.rsssf.org/tablesa/arg4-06.html
+2005-06,18,villa-san-carlos-ar-unresolved,19,2,9,8,20,34,15,,SRC:https://www.rsssf.org/tablesa/arg4-06.html
+2005-06,19,villa-dalmine,19,3,6,10,13,31,15,,SRC:https://www.rsssf.org/tablesa/arg4-06.html
+2005-06,20,argentino-de-quilmes,19,1,6,12,11,30,9,,SRC:https://www.rsssf.org/tablesa/arg4-06.html

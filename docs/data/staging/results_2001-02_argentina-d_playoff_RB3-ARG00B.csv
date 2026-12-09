@@ -1,0 +1,5 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2002-07-06,villa-san-carlos-ar-unresolved,club-atletico-defensores-unidos,1,1,,SRC:https://www.rsssf.org/tablesa/arg5-02.html,,promotion-playoff,sf,printed: [Villa San Carlos qualified on better record]; printed in capitals (the side that went through): VILLA SAN CARLOS
+2002-07-06,sacachispas-1965,fenix-buenos-aires-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg5-02.html,,promotion-playoff,sf,printed: [Sacachispas qualified on better record]; printed in capitals (the side that went through): SACACHISPAS
+2002-07-13,sacachispas-1965,villa-san-carlos-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/arg5-02.html,,promotion-playoff,final-leg1,
+2002-07-28,villa-san-carlos-ar-unresolved,sacachispas-1965,0,0,,SRC:https://www.rsssf.org/tablesa/arg5-02.html,,promotion-playoff,final-leg2,printed in capitals (the side that went through): VILLA SAN CARLOS

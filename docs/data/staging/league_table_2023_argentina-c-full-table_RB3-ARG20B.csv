@@ -1,0 +1,20 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2023,1,club-atletico-ferrocarril-midland,42,22,9,11,65,43,75,"headquarters printed: Libertad, B",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,2,liniers-1965,42,19,11,12,46,38,68,"headquarters printed: San Justo, B",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,3,excursionistas-buenos-aires,37,19,10,8,53,32,67,"headquarters printed: Belgrano, C",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,4,jj-urquiza-1965,40,19,7,14,52,34,64,"headquarters printed: Caseros, B",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,5,san-martin-de-burzaco-ar-unresolved,37,19,7,11,55,45,64,"headquarters printed: Burzaco, B",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,6,deportivo-laferrere-ar-unresolved,36,18,7,11,39,26,61,"headquarters printed: Gregorio de Laferrere, B",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,7,sportivo-italiano-ar-unresolved,40,16,12,12,42,37,60,"headquarters printed: Florida, B",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,8,claypole-ar-unresolved,38,15,11,12,39,32,56,"headquarters printed: Claypole, B",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,9,general-lamadrid-1965,38,15,10,13,47,44,55,"headquarters printed: Villa Devoto, C",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,10,atlas-ar-unresolved,38,14,9,15,48,48,51,"headquarters printed: Chacarita, C",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,11,real-pilar-ar-unresolved,38,14,9,15,38,39,51,"headquarters printed: Pilar, B",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,12,lujan-1965,36,13,10,13,31,27,49,"headquarters printed: Luján, B",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,13,deportivo-espanol-buenos-aires,36,13,10,13,40,37,49,"headquarters printed: Parque Avellaneda, C",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,14,berazategui-ar-unresolved,36,12,8,16,38,42,44,"headquarters printed: Berazategui, B",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,15,central-cordoba-rosario,36,9,14,13,28,37,41,"headquarters printed: Rosario, S",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,16,leandro-n-alem-1965,36,9,9,18,24,40,36,"headquarters printed: General Rodríguez, B",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,17,puerto-nuevo-ar-unresolved,36,8,10,18,29,47,34,"headquarters printed: Campana, B",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,18,victoriano-arenas-1965,36,7,10,19,26,53,31,"headquarters printed: Valentín Alsina, B",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,19,yupanqui-ar-unresolved,36,6,7,23,23,62,25,"headquarters printed: Villa Lugano, C",SRC:https://www.rsssf.org/tablesa/arg2023.html

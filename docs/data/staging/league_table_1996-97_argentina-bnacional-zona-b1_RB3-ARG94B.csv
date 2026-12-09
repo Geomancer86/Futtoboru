@@ -1,0 +1,9 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1996-97,1,club-almagro,16,7,6,3,20,13,27,to Championship Group,SRC:https://www.rsssf.org/tablesa/arg2-97.html
+1996-97,2,quilmes-cricket-club,16,6,7,3,15,13,25,to Championship Group,SRC:https://www.rsssf.org/tablesa/arg2-97.html
+1996-97,3,all-boys,16,6,6,4,24,21,24,to Championship Group,SRC:https://www.rsssf.org/tablesa/arg2-97.html
+1996-97,4,central-cordoba-rosario,16,5,8,3,24,19,23,to fourth places playoff,SRC:https://www.rsssf.org/tablesa/arg2-97.html
+1996-97,5,club-atletico-atlanta,16,4,10,2,24,20,22,to Relegation Group,SRC:https://www.rsssf.org/tablesa/arg2-97.html
+1996-97,6,arsenal-de-sarandi,16,3,7,6,12,16,16,to Relegation Group,SRC:https://www.rsssf.org/tablesa/arg2-97.html
+1996-97,7,club-almirante-brown,16,3,5,8,16,25,14,to Relegation Group,SRC:https://www.rsssf.org/tablesa/arg2-97.html
+1996-97,8,club-atletico-temperley,16,2,5,9,13,25,11,to Relegation Group,SRC:https://www.rsssf.org/tablesa/arg2-97.html

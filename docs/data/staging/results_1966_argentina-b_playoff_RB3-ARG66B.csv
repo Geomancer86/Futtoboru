@@ -1,0 +1,19 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+1967-01-03,club-atletico-san-telmo,deportivo-italiano-buenos-aires,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-66.html,Platense,playoff,preliminary-round-leg1,
+1967-01-03,club-atletico-tigre,club-atletico-los-andes,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-66.html,Atlanta,playoff,preliminary-round-leg1,
+1967-01-06,deportivo-italiano-buenos-aires,club-atletico-san-telmo,2,5,,SRC:https://www.rsssf.org/tablesa/arg2-66.html,Atlanta,playoff,preliminary-round-leg2,
+1967-01-06,club-atletico-los-andes,club-atletico-tigre,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-66.html,Platense,playoff,preliminary-round-leg2,
+1967-01-10,all-boys,nueva-chicago,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-66.html,Huracán,playoff,quarterfinals-leg1,
+1967-01-10,club-deportivo-moron,club-atletico-temperley,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-66.html,Atlanta,playoff,quarterfinals-leg1,
+1967-01-10,club-atletico-san-telmo,deportivo-espanol-buenos-aires,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-66.html,Platense,playoff,quarterfinals-leg1,
+1967-01-10,club-atletico-tigre,club-almagro,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-66.html,Racing Club,playoff,quarterfinals-leg1,
+1967-01-13,nueva-chicago,all-boys,4,2,,SRC:https://www.rsssf.org/tablesa/arg2-66.html,Racing Club,playoff,quarterfinals-leg2,
+1967-01-13,club-atletico-temperley,club-deportivo-moron,3,3,,SRC:https://www.rsssf.org/tablesa/arg2-66.html,Platense,playoff,quarterfinals-leg2,page prints [2]3-3[1] (markers not explained on the page)
+1967-01-13,deportivo-espanol-buenos-aires,club-atletico-san-telmo,3,2,,SRC:https://www.rsssf.org/tablesa/arg2-66.html,Huracán,playoff,quarterfinals-leg2,
+1967-01-13,club-almagro,club-atletico-tigre,4,2,,SRC:https://www.rsssf.org/tablesa/arg2-66.html,Atlanta,playoff,quarterfinals-leg2,page prints [2]4-2[2] (markers not explained on the page); Almagro qualified by toss of coin
+1967-01-20,deportivo-espanol-buenos-aires,club-atletico-temperley,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-66.html,Huracán,playoff,semifinals-leg1,
+1967-01-20,club-almagro,nueva-chicago,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-66.html,Platense,playoff,semifinals-leg1,
+1967-01-24,club-atletico-temperley,deportivo-espanol-buenos-aires,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-66.html,Platense,playoff,semifinals-leg2,
+1967-01-24,nueva-chicago,club-almagro,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-66.html,Huracán,playoff,semifinals-leg2,
+1967-01-27,deportivo-espanol-buenos-aires,nueva-chicago,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-66.html,Huracán,playoff,final-leg1,
+1967-01-30,nueva-chicago,deportivo-espanol-buenos-aires,2,3,,SRC:https://www.rsssf.org/tablesa/arg2-66.html,Huracán,playoff,final-leg2,

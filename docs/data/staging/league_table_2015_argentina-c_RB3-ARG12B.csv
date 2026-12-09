@@ -1,0 +1,21 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2015,1,club-atletico-san-telmo,38,19,13,6,44,27,70,"Champion, Promoted, Copa Argentina",SRC:https://www.rsssf.org/tablesa/arg2015a.html
+2015,2,talleres-remedios-de-escalada,38,18,11,9,62,38,65,"Reducido, Copa Argentina",SRC:https://www.rsssf.org/tablesa/arg2015a.html
+2015,3,deportivo-laferrere-ar-unresolved,38,15,18,5,41,26,63,"Reducido, Copa Argentina",SRC:https://www.rsssf.org/tablesa/arg2015a.html
+2015,4,central-cordoba-rosario,38,15,15,8,48,34,60,"Reducido, Copa Argentina",SRC:https://www.rsssf.org/tablesa/arg2015a.html
+2015,5,sportivo-dock-sud,38,16,10,12,45,40,58,Reducido,SRC:https://www.rsssf.org/tablesa/arg2015a.html
+2015,6,lujan-1965,38,16,9,13,46,39,57,,SRC:https://www.rsssf.org/tablesa/arg2015a.html
+2015,7,berazategui-ar-unresolved,38,13,15,10,38,39,54,,SRC:https://www.rsssf.org/tablesa/arg2015a.html
+2015,8,argentino-de-quilmes,38,13,14,11,49,42,53,,SRC:https://www.rsssf.org/tablesa/arg2015a.html
+2015,9,club-atletico-san-miguel,38,14,11,13,54,56,53,,SRC:https://www.rsssf.org/tablesa/arg2015a.html
+2015,10,jj-urquiza-1965,38,14,10,14,40,40,52,,SRC:https://www.rsssf.org/tablesa/arg2015a.html
+2015,11,argentino-de-merlo-ar-unresolved,38,13,11,14,45,43,50,,SRC:https://www.rsssf.org/tablesa/arg2015a.html
+2015,12,san-martin-de-burzaco-ar-unresolved,38,12,12,14,48,45,48,,SRC:https://www.rsssf.org/tablesa/arg2015a.html
+2015,13,excursionistas-buenos-aires,38,13,9,16,35,49,48,,SRC:https://www.rsssf.org/tablesa/arg2015a.html
+2015,14,club-atletico-ferrocarril-midland,38,11,14,13,36,34,47,,SRC:https://www.rsssf.org/tablesa/arg2015a.html
+2015,15,canuelas-ar-unresolved,38,13,8,17,41,49,47,,SRC:https://www.rsssf.org/tablesa/arg2015a.html
+2015,16,club-atletico-defensores-unidos,38,12,9,17,40,44,45,,SRC:https://www.rsssf.org/tablesa/arg2015a.html
+2015,17,sacachispas-1965,38,11,10,17,36,50,43,,SRC:https://www.rsssf.org/tablesa/arg2015a.html
+2015,18,juventud-unida-san-miguel-1965,38,10,10,18,31,46,40,Relegated,SRC:https://www.rsssf.org/tablesa/arg2015a.html
+2015,19,general-lamadrid-1965,38,8,12,18,27,46,36,Relegated,SRC:https://www.rsssf.org/tablesa/arg2015a.html
+2015,20,defensores-de-cambaceres-1965,38,8,10,20,28,48,34,,SRC:https://www.rsssf.org/tablesa/arg2015a.html

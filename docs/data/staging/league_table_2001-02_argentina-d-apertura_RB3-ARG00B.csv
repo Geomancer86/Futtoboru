@@ -1,0 +1,18 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2001-02,1,villa-san-carlos-ar-unresolved,16,15,0,1,40,7,45,[Apertura Champions],SRC:https://www.rsssf.org/tablesa/arg5-02.html
+2001-02,2,sacachispas-1965,16,11,3,2,32,16,36,,SRC:https://www.rsssf.org/tablesa/arg5-02.html
+2001-02,3,club-atletico-defensores-unidos,16,9,6,1,29,17,33,,SRC:https://www.rsssf.org/tablesa/arg5-02.html
+2001-02,4,lugano-ar-unresolved,16,9,5,2,31,16,32,,SRC:https://www.rsssf.org/tablesa/arg5-02.html
+2001-02,5,fenix-buenos-aires-1965,16,7,4,5,31,24,25,,SRC:https://www.rsssf.org/tablesa/arg5-02.html
+2001-02,6,victoriano-arenas-1965,16,7,4,5,21,17,24,re-sum from printed results differs (G W D L GF GA P): 16-7-4-5-21-17-25; printed table differs from the printed results; kept as printed; printed points differ from 3W+D,SRC:https://www.rsssf.org/tablesa/arg5-02.html
+2001-02,7,sportivo-barracas,16,7,3,6,22,23,24,re-sum from printed results differs (G W D L GF GA P): 16-7-3-6-23-23-24; printed table differs from the printed results; kept as printed,SRC:https://www.rsssf.org/tablesa/arg5-02.html
+2001-02,8,puerto-nuevo-ar-unresolved,16,6,5,5,27,18,23,,SRC:https://www.rsssf.org/tablesa/arg5-02.html
+2001-02,9,central-ballester-ar-unresolved,16,6,3,7,24,34,21,,SRC:https://www.rsssf.org/tablesa/arg5-02.html
+2001-02,10,centro-espanol-villa-sarmiento-1965,16,5,5,6,22,25,20,,SRC:https://www.rsssf.org/tablesa/arg5-02.html
+2001-02,11,juventud-unida-san-miguel-1965,16,5,5,6,19,22,20,,SRC:https://www.rsssf.org/tablesa/arg5-02.html
+2001-02,12,leandro-n-alem-1965,16,4,6,6,22,27,18,,SRC:https://www.rsssf.org/tablesa/arg5-02.html
+2001-02,13,ferrocarril-urquiza-ar-unresolved,16,3,4,9,10,18,13,,SRC:https://www.rsssf.org/tablesa/arg5-02.html
+2001-02,14,claypole-ar-unresolved,16,2,5,9,18,27,11,,SRC:https://www.rsssf.org/tablesa/arg5-02.html
+2001-02,15,atlas-ar-unresolved,16,2,5,9,12,28,11,,SRC:https://www.rsssf.org/tablesa/arg5-02.html
+2001-02,16,muniz-ar-unresolved,16,1,6,9,12,24,9,,SRC:https://www.rsssf.org/tablesa/arg5-02.html
+2001-02,17,yupanqui-ar-unresolved,16,2,1,13,12,41,7,re-sum from printed results differs (G W D L GF GA P): 16-2-1-13-12-42-7; printed table differs from the printed results; kept as printed,SRC:https://www.rsssf.org/tablesa/arg5-02.html

@@ -1,0 +1,19 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2006-05-16,nueva-chicago,godoy-cruz-antonio-tomba,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,championship-playoff,leg1,as printed: Higuaín; Torresi
+2006-05-20,godoy-cruz-antonio-tomba,nueva-chicago,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,championship-playoff,leg2,"as printed: Villar, Giménez (2); Carranza"
+2006-05-20,nueva-chicago,club-atletico-belgrano,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,Ferro,second-promotion-playoff,,"as printed: at Ferro | Higuain (pen), Carranza, Simón; Gigli"
+2006-05-27,club-atletico-belgrano,nueva-chicago,3,3,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,second-promotion-playoff,leg2,"as printed: aet | Campodónico (2), Bustos; Wernly, Simón, Pellerano"
+2006-05-16,talleres-cordoba,chacarita-juniors,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,reducido-promotion-playoff-qualifying,first-round-leg1,"as printed: Colman, Toledo"
+2006-05-16,club-atletico-san-martin-san-juan,club-atletico-huracan,3,2,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,reducido-promotion-playoff-qualifying,first-round-leg1,"as printed: Plaza, Tosi, Laciar; Coyette (2)"
+2006-05-20,chacarita-juniors,talleres-cordoba,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,Almagro,reducido-promotion-playoff-qualifying,first-round-leg2,as printed: at Almagro
+2006-05-20,club-atletico-huracan,club-atletico-san-martin-san-juan,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,reducido-promotion-playoff-qualifying,first-round-leg2,"as printed: Larrivey, Coyette, Sánchez Prette"
+2006-05-23,club-atletico-huracan,chacarita-juniors,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,reducido-promotion-playoff-qualifying,final-leg1,"as printed: Coyette, Larrivey (2)"
+2006-05-27,chacarita-juniors,club-atletico-huracan,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,Almagro,reducido-promotion-playoff-qualifying,final-leg2,"as printed: at Almagro | Tonelotto, Parra"
+2006-05-31,club-atletico-huracan,argentinos-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,promotion-relegation-playoff,leg1,as printed: Coyette; Ledesma
+2006-05-31,club-atletico-belgrano,club-atletico-olimpo,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,promotion-relegation-playoff,leg1,"as printed: Frangipane, Gigli; Delorte"
+2006-06-04,argentinos-juniors,club-atletico-huracan,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,promotion-relegation-playoff,leg2,"as printed: Leonel Nuñez, Cristian Ledesma; Héctor Alvarez, Cristian Alfaro"
+2006-06-04,club-atletico-olimpo,club-atletico-belgrano,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,promotion-relegation-playoff,leg2,"as printed: Alejandro Delorte; Paolo Frangipane, Matías Gigli"
+2006-05-31,club-deportivo-moron,defensa-y-justicia,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,promotion-relegation-playoff,leg1,as printed: Akerman; Romero
+2006-06-03,defensa-y-justicia,club-deportivo-moron,3,3,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,promotion-relegation-playoff,leg2,"as printed: Rubén Ferrer, Marcos Ramírez, Ezequiel Miralles; Damián Akerman (2), Ceferino Denis"
+2006-05-31,club-atletico-san-martin-tucuman,club-atletico-san-martin-mendoza,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,promotion-relegation-playoff,leg1,as printed: Cortés
+2006-06-04,club-atletico-san-martin-mendoza,club-atletico-san-martin-tucuman,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,promotion-relegation-playoff,leg2,

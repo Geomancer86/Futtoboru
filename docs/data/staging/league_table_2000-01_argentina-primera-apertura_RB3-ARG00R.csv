@@ -1,0 +1,21 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2000-01,1,boca-juniors,19,12,5,2,35,19,41,printed note: Apertura Champions,SRC:https://www.rsssf.org/tablesa/arg01.html
+2000-01,2,river-plate-buenos-aires,19,10,7,2,41,24,37,,SRC:https://www.rsssf.org/tablesa/arg01.html
+2000-01,3,gimnasia-y-esgrima-la-plata,19,11,4,4,36,29,37,,SRC:https://www.rsssf.org/tablesa/arg01.html
+2000-01,4,talleres-cordoba,19,11,3,5,31,21,36,,SRC:https://www.rsssf.org/tablesa/arg01.html
+2000-01,5,san-lorenzo-de-almagro,19,10,4,5,33,18,34,,SRC:https://www.rsssf.org/tablesa/arg01.html
+2000-01,6,velez-sarsfield,19,7,8,4,26,20,29,,SRC:https://www.rsssf.org/tablesa/arg01.html
+2000-01,7,estudiantes-la-plata,19,7,8,4,22,17,29,,SRC:https://www.rsssf.org/tablesa/arg01.html
+2000-01,8,club-atletico-huracan,19,6,9,4,26,21,27,,SRC:https://www.rsssf.org/tablesa/arg01.html
+2000-01,9,chacarita-juniors,19,8,3,8,19,24,27,,SRC:https://www.rsssf.org/tablesa/arg01.html
+2000-01,10,colon-santa-fe,19,7,5,7,29,23,26,,SRC:https://www.rsssf.org/tablesa/arg01.html
+2000-01,11,club-atletico-union-santa-fe,19,6,8,5,23,21,26,,SRC:https://www.rsssf.org/tablesa/arg01.html
+2000-01,12,rosario-central,19,6,6,7,28,31,24,,SRC:https://www.rsssf.org/tablesa/arg01.html
+2000-01,13,newells-old-boys,19,5,9,5,18,23,24,,SRC:https://www.rsssf.org/tablesa/arg01.html
+2000-01,14,club-atletico-independiente,19,6,5,8,24,23,23,,SRC:https://www.rsssf.org/tablesa/arg01.html
+2000-01,15,club-atletico-lanus,19,5,6,8,24,26,21,,SRC:https://www.rsssf.org/tablesa/arg01.html
+2000-01,16,club-atletico-belgrano,19,3,8,8,22,31,17,,SRC:https://www.rsssf.org/tablesa/arg01.html
+2000-01,17,argentinos-juniors,19,2,8,9,18,28,14,,SRC:https://www.rsssf.org/tablesa/arg01.html
+2000-01,18,club-almagro,19,2,7,10,18,31,13,,SRC:https://www.rsssf.org/tablesa/arg01.html
+2000-01,19,club-atletico-los-andes,19,3,3,13,21,46,12,,SRC:https://www.rsssf.org/tablesa/arg01.html
+2000-01,20,racing-club-avellaneda,19,1,8,10,12,30,11,,SRC:https://www.rsssf.org/tablesa/arg01.html

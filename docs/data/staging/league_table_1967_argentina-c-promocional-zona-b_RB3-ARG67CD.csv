@@ -1,0 +1,5 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1967,1,club-atletico-colegiales-argentina,6,5,1,0,21,3,11,Clasificó a las semifinales,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_C_1967_(Argentina)
+1967,2,jj-urquiza-1965,6,4,0,2,11,9,8,Clasificó a las semifinales; printed table differs from re-sum of printed scores (printed P6 W4 D0 L2 GF11 GA9 Pts8; re-sum P5 W3 D0 L2 GF11 GA9 Pts6) (stage has 1 awarded match(es) with no printed score); kept as printed,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_C_1967_(Argentina)
+1967,3,leandro-n-alem-1965,6,1,1,4,4,11,3,printed table differs from re-sum of printed scores (printed P6 W1 D1 L4 GF4 GA11 Pts3; re-sum P5 W1 D1 L3 GF4 GA11 Pts3) (stage has 1 awarded match(es) with no printed score); kept as printed,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_C_1967_(Argentina)
+1967,4,sportivo-palermo-villa-lynch-1965,6,1,0,5,3,16,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_C_1967_(Argentina)

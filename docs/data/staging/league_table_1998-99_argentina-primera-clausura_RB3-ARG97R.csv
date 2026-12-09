@@ -1,0 +1,21 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1998-99,1,boca-juniors,19,13,5,1,35,11,44,printed note: Clausura Champions,SRC:https://www.rsssf.org/tablesa/arg99.html
+1998-99,2,river-plate-buenos-aires,19,11,4,4,37,19,37,,SRC:https://www.rsssf.org/tablesa/arg99.html
+1998-99,3,san-lorenzo-de-almagro,19,10,6,3,33,19,36,,SRC:https://www.rsssf.org/tablesa/arg99.html
+1998-99,4,rosario-central,19,9,5,5,24,20,32,,SRC:https://www.rsssf.org/tablesa/arg99.html
+1998-99,5,club-atletico-independiente,19,8,5,6,32,26,29,,SRC:https://www.rsssf.org/tablesa/arg99.html
+1998-99,6,club-atletico-union-santa-fe,19,8,5,6,29,27,29,,SRC:https://www.rsssf.org/tablesa/arg99.html
+1998-99,7,newells-old-boys,19,7,6,6,30,22,27,,SRC:https://www.rsssf.org/tablesa/arg99.html
+1998-99,8,gimnasia-y-esgrima-la-plata,19,7,5,7,28,32,26,,SRC:https://www.rsssf.org/tablesa/arg99.html
+1998-99,9,club-atletico-belgrano,19,6,7,6,20,20,25,,SRC:https://www.rsssf.org/tablesa/arg99.html
+1998-99,10,gimnasia-y-esgrima-de-jujuy,19,7,4,8,28,37,25,,SRC:https://www.rsssf.org/tablesa/arg99.html
+1998-99,11,argentinos-juniors,19,6,6,7,20,23,24,,SRC:https://www.rsssf.org/tablesa/arg99.html
+1998-99,12,colon-santa-fe,19,6,8,5,28,22,23,"printed marker [*]: 3 points deducted; points: results re-sum to 26, printed 23 (difference 3)",SRC:https://www.rsssf.org/tablesa/arg99.html
+1998-99,13,velez-sarsfield,19,5,7,7,21,24,22,,SRC:https://www.rsssf.org/tablesa/arg99.html
+1998-99,14,racing-club-avellaneda,19,6,4,9,20,32,22,,SRC:https://www.rsssf.org/tablesa/arg99.html
+1998-99,15,estudiantes-la-plata,19,4,9,6,18,18,21,,SRC:https://www.rsssf.org/tablesa/arg99.html
+1998-99,16,talleres-cordoba,19,4,8,7,23,26,20,,SRC:https://www.rsssf.org/tablesa/arg99.html
+1998-99,17,club-atletico-lanus,19,5,5,9,23,28,20,,SRC:https://www.rsssf.org/tablesa/arg99.html
+1998-99,18,platense,19,4,5,10,16,30,17,,SRC:https://www.rsssf.org/tablesa/arg99.html
+1998-99,19,ferro-carril-oeste,19,2,9,8,8,18,15,,SRC:https://www.rsssf.org/tablesa/arg99.html
+1998-99,20,club-atletico-huracan,19,2,6,11,15,35,12,,SRC:https://www.rsssf.org/tablesa/arg99.html

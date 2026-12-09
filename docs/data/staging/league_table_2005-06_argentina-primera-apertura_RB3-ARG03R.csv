@@ -1,0 +1,21 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2005-06,1,boca-juniors,19,12,4,3,36,17,40,printed region: Buenos Aires,SRC:https://www.rsssf.org/tablesa/arg06.html
+2005-06,2,gimnasia-y-esgrima-la-plata,19,11,4,4,28,19,37,printed region: Buenos Aires,SRC:https://www.rsssf.org/tablesa/arg06.html
+2005-06,3,velez-sarsfield,19,10,3,6,26,16,33,printed region: Buenos Aires,SRC:https://www.rsssf.org/tablesa/arg06.html
+2005-06,4,club-atletico-independiente,19,8,8,3,34,22,32,printed region: Buenos Aires,SRC:https://www.rsssf.org/tablesa/arg06.html
+2005-06,5,banfield-athletic-club,19,5,13,1,25,15,28,printed region: Buenos Aires,SRC:https://www.rsssf.org/tablesa/arg06.html
+2005-06,6,river-plate-buenos-aires,19,8,4,7,31,22,28,printed region: Buenos Aires,SRC:https://www.rsssf.org/tablesa/arg06.html
+2005-06,7,estudiantes-la-plata,19,8,4,7,23,22,28,printed region: Buenos Aires,SRC:https://www.rsssf.org/tablesa/arg06.html
+2005-06,8,argentinos-juniors,19,8,4,7,19,20,28,printed region: Buenos Aires,SRC:https://www.rsssf.org/tablesa/arg06.html
+2005-06,9,san-lorenzo-de-almagro,19,8,4,7,33,39,28,printed region: Buenos Aires,SRC:https://www.rsssf.org/tablesa/arg06.html
+2005-06,10,colon-santa-fe,19,7,5,7,28,27,26,printed region: Santa Fe,SRC:https://www.rsssf.org/tablesa/arg06.html
+2005-06,11,racing-club-avellaneda,19,7,4,8,28,27,25,printed region: Buenos Aires,SRC:https://www.rsssf.org/tablesa/arg06.html
+2005-06,12,club-atletico-olimpo,19,5,8,6,19,23,23,printed region: Buenos Aires,SRC:https://www.rsssf.org/tablesa/arg06.html
+2005-06,13,club-atletico-lanus,19,5,8,6,21,31,23,printed region: Buenos Aires,SRC:https://www.rsssf.org/tablesa/arg06.html
+2005-06,14,arsenal-de-sarandi,19,5,7,7,23,24,22,printed region: Buenos Aires,SRC:https://www.rsssf.org/tablesa/arg06.html
+2005-06,15,rosario-central,19,5,7,7,20,29,22,printed region: Santa Fe,SRC:https://www.rsssf.org/tablesa/arg06.html
+2005-06,16,newells-old-boys,19,5,5,9,25,27,20,printed region: Santa Fe,SRC:https://www.rsssf.org/tablesa/arg06.html
+2005-06,17,quilmes-cricket-club,19,4,7,8,20,27,19,printed region: Buenos Aires,SRC:https://www.rsssf.org/tablesa/arg06.html
+2005-06,18,gimnasia-y-esgrima-de-jujuy,19,3,9,7,23,30,18,printed region: Jujuy,SRC:https://www.rsssf.org/tablesa/arg06.html
+2005-06,19,tiro-federal-rosario,19,4,3,12,22,31,15,printed region: Santa Fe,SRC:https://www.rsssf.org/tablesa/arg06.html
+2005-06,20,instituto-atletico-central-cordoba,19,2,9,8,11,27,15,printed region: Córdoba,SRC:https://www.rsssf.org/tablesa/arg06.html

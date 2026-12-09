@@ -1,0 +1,23 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2006-07,1,club-almirante-brown,42,26,10,6,59,27,85,[-3] Clausura Winners; printed points 85 != 3W+D (88); points printed 85 = re-sum 88 minus 3 points deducted (page NB),SRC:https://www.rsssf.org/tablesa/arg3-07.html
+2006-07,2,club-tristan-suarez,42,21,12,9,75,49,75,Reducido,SRC:https://www.rsssf.org/tablesa/arg3-07.html
+2006-07,3,estudiantes-buenos-aires,42,20,11,11,61,38,71,Apertura Winners,SRC:https://www.rsssf.org/tablesa/arg3-07.html
+2006-07,4,deportivo-merlo-ar-unresolved,42,18,14,10,47,43,68,Reducido,SRC:https://www.rsssf.org/tablesa/arg3-07.html
+2006-07,5,club-deportivo-moron,42,21,10,11,56,39,67,[-6] Reducido; printed points 67 != 3W+D (73); points printed 67 = re-sum 73 minus 6 points deducted (page NB),SRC:https://www.rsssf.org/tablesa/arg3-07.html
+2006-07,6,central-cordoba-rosario,42,18,10,14,66,45,64,Reducido,SRC:https://www.rsssf.org/tablesa/arg3-07.html
+2006-07,7,club-atletico-sarmiento-junin,42,16,12,14,59,57,60,Reducido,SRC:https://www.rsssf.org/tablesa/arg3-07.html
+2006-07,8,all-boys,42,16,11,15,51,55,59,Reducido,SRC:https://www.rsssf.org/tablesa/arg3-07.html
+2006-07,9,social-espanol-ar-unresolved,42,16,10,16,41,39,58,,SRC:https://www.rsssf.org/tablesa/arg3-07.html
+2006-07,10,club-atletico-san-telmo,42,14,14,14,50,53,56,,SRC:https://www.rsssf.org/tablesa/arg3-07.html
+2006-07,11,deportivo-armenio-ar-unresolved,42,13,15,14,40,45,54,,SRC:https://www.rsssf.org/tablesa/arg3-07.html
+2006-07,12,club-atletico-temperley,42,14,12,16,44,50,54,,SRC:https://www.rsssf.org/tablesa/arg3-07.html
+2006-07,13,club-atletico-los-andes,42,14,13,15,59,57,53,[-2]; printed points 53 != 3W+D (55); points printed 53 = re-sum 55 minus 2 points deducted (page NB),SRC:https://www.rsssf.org/tablesa/arg3-07.html
+2006-07,14,brown-de-adrogue-1965,42,12,16,14,57,63,52,,SRC:https://www.rsssf.org/tablesa/arg3-07.html
+2006-07,15,comunicaciones-buenos-aires-1965,42,13,11,18,46,54,50,,SRC:https://www.rsssf.org/tablesa/arg3-07.html
+2006-07,16,club-atletico-defensores-de-belgrano,42,12,14,16,47,61,50,,SRC:https://www.rsssf.org/tablesa/arg3-07.html
+2006-07,17,defensores-de-cambaceres-1965,42,11,15,16,47,56,48,,SRC:https://www.rsssf.org/tablesa/arg3-07.html
+2006-07,18,flandria-1965,42,12,10,20,34,51,46,,SRC:https://www.rsssf.org/tablesa/arg3-07.html
+2006-07,19,talleres-remedios-de-escalada,42,12,11,19,45,56,42,[-5]; printed points 42 != 3W+D (47); points printed 42 = re-sum 47 minus 5 points deducted (page NB),SRC:https://www.rsssf.org/tablesa/arg3-07.html
+2006-07,20,sportivo-italiano-ar-unresolved,42,9,15,18,44,58,42,,SRC:https://www.rsssf.org/tablesa/arg3-07.html
+2006-07,21,club-atletico-atlanta,42,9,13,20,47,61,40,,SRC:https://www.rsssf.org/tablesa/arg3-07.html
+2006-07,22,club-el-porvenir,42,9,13,20,40,58,40,,SRC:https://www.rsssf.org/tablesa/arg3-07.html

@@ -1,0 +1,470 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2001-08-16,instituto-atletico-central-cordoba,gimnasia-y-esgrima-de-jujuy,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,1,
+2001-08-18,club-almagro,almirante-brown-arrecifes-ar-unresolved,5,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,1,"scorers as printed: Figueroa, Acciari, Watson (pen), Meloño (2)"
+2001-08-18,club-el-porvenir,defensa-y-justicia,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,1,
+2001-08-18,club-atletico-tigre,club-atletico-defensores-de-belgrano,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,1,scorers as printed: Czornomaz
+2001-08-18,club-atletico-tucuman,quilmes-cricket-club,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,1,"scorers as printed: Schiavi, López"
+2001-08-18,villa-mitre-ar-unresolved,club-atletico-san-martin-mendoza,2,4,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,1,"scorers as printed: Ramos, Larroque (pen) - Villalba (2), Benítez, Demaría"
+2001-08-18,club-atletico-de-rafaela,godoy-cruz-antonio-tomba,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,1,"scorers as printed: Semino, Marczuk, Godinovic"
+2001-08-19,club-sportivo-independiente-rivadavia,central-cordoba-rosario,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,1,scorers as printed: Natalicchio - Santa Cruz
+2001-08-19,club-atletico-san-martin-san-juan,club-atletico-olimpo,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,1,
+2001-08-19,gimnasia-y-esgrima-concepcion-del-uruguay,juventud-antoniana-salta,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,1,"scorers as printed: H. Orcellet, Ceballos - Oste, Velázquez"
+2001-08-19,huracan-tres-arroyos-ar-unresolved,racing-cordoba-1965,4,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,1,"scorers as printed: Dragojevich, García (2), Izquierdo"
+2001-08-20,club-atletico-los-andes,arsenal-de-sarandi,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,1,"scorers as printed: Ocampos, Graieb"
+2001-08-23,godoy-cruz-antonio-tomba,villa-mitre-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,2,scorers as printed: Álvarez
+2001-08-23,gimnasia-y-esgrima-de-jujuy,club-atletico-san-martin-san-juan,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,2,"scorers as printed: Laciar, Soler"
+2001-08-25,club-atletico-defensores-de-belgrano,club-el-porvenir,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,2,scorers as printed: Galván
+2001-08-25,defensa-y-justicia,club-atletico-tucuman,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,2,"scorers as printed: Benítez, Vallejos - Lobo, Kalujerovich"
+2001-08-25,quilmes-cricket-club,club-atletico-de-rafaela,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,2,"scorers as printed: Filosa (2), López - Del Bono"
+2001-08-25,central-cordoba-rosario,club-almagro,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,2,scorers as printed: Watson (pen)
+2001-08-25,almirante-brown-arrecifes-ar-unresolved,club-atletico-los-andes,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,2,scorers as printed: Villarreal
+2001-08-25,racing-cordoba-1965,gimnasia-y-esgrima-concepcion-del-uruguay,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,2,"scorers as printed: Gaboardi - H. Orcellet, Leguizamón"
+2001-08-26,club-atletico-san-martin-mendoza,huracan-tres-arroyos-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,2,scorers as printed: Villalba
+2001-08-26,juventud-antoniana-salta,instituto-atletico-central-cordoba,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,2,"scorers as printed: Velarde, Alfaro"
+2001-08-26,club-atletico-olimpo,club-sportivo-independiente-rivadavia,3,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,2,scorers as printed: Zelaya (3) - Natalicchio (2)
+2001-08-27,arsenal-de-sarandi,platense,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,2,"scorers as printed: Pavone, Molina - García, Formidábile"
+2001-08-30,gimnasia-y-esgrima-concepcion-del-uruguay,club-atletico-san-martin-mendoza,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,3,scorers as printed: Favre
+2001-09-01,platense,almirante-brown-arrecifes-ar-unresolved,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,3,"scorers as printed: Leva (2) - Marangoni, Pringles"
+2001-09-01,club-atletico-los-andes,central-cordoba-rosario,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,3,"scorers as printed: Silva - Aira, Iuvale"
+2001-09-01,club-almagro,club-atletico-olimpo,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,3,
+2001-09-01,instituto-atletico-central-cordoba,racing-cordoba-1965,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,3,"scorers as printed: Felicia, Rosales - Blanco"
+2001-09-01,club-atletico-de-rafaela,defensa-y-justicia,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,3,"scorers as printed: Marczuk (2), Mendoza - Benítez"
+2001-09-02,club-sportivo-independiente-rivadavia,gimnasia-y-esgrima-de-jujuy,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,3,"scorers as printed: Giménez, Paratore"
+2001-09-02,club-atletico-san-martin-san-juan,juventud-antoniana-salta,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,3,"scorers as printed: Cisneros, Berza - Velarde"
+2001-09-02,huracan-tres-arroyos-ar-unresolved,godoy-cruz-antonio-tomba,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,3,scorers as printed: García (2) - Carnero
+2001-09-02,villa-mitre-ar-unresolved,quilmes-cricket-club,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,3,"scorers as printed: Minor - López, Bennett"
+2001-09-02,club-atletico-tucuman,club-atletico-defensores-de-belgrano,1,3,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,3,"scorers as printed: Silva - Pereyra, Comba, Rivadeneira"
+2001-09-03,club-el-porvenir,club-atletico-tigre,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,3,
+2001-09-06,club-atletico-san-martin-mendoza,instituto-atletico-central-cordoba,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,4,"scorers as printed: Bermegui, Benítez - Moyano"
+2001-09-07,racing-cordoba-1965,club-atletico-san-martin-san-juan,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,4,scorers as printed: Fernández
+2001-09-07,juventud-antoniana-salta,club-sportivo-independiente-rivadavia,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,4,scorers as printed: Alfaro
+2001-09-07,gimnasia-y-esgrima-de-jujuy,club-almagro,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,4,scorers as printed: Coronel
+2001-09-07,club-atletico-olimpo,club-atletico-los-andes,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,4,"scorers as printed: Zelaya - Testa, Silva"
+2001-09-08,club-atletico-tigre,club-atletico-tucuman,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,4,"scorers as printed: P. Islas, Czornomaz (pen) - Cabrol (2, 1 pen)"
+2001-09-08,club-atletico-defensores-de-belgrano,club-atletico-de-rafaela,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,4,"scorers as printed: Comba (3, 1 pen) - Godinovic"
+2001-09-08,defensa-y-justicia,villa-mitre-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,4,"scorers as printed: Género, Herrera"
+2001-09-08,quilmes-cricket-club,huracan-tres-arroyos-ar-unresolved,1,3,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,4,"scorers as printed: Bennett - Abad, García, Nicotra"
+2001-09-08,godoy-cruz-antonio-tomba,gimnasia-y-esgrima-concepcion-del-uruguay,0,3,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,4,"scorers as printed: Colombo, Blanco, Ceballos"
+2001-09-08,central-cordoba-rosario,platense,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,4,"scorers as printed: Zabala, Medina - Verón"
+2001-09-08,almirante-brown-arrecifes-ar-unresolved,arsenal-de-sarandi,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,4,"scorers as printed: Real, Lezcano (pen) - Morales"
+2001-09-11,villa-mitre-ar-unresolved,club-atletico-defensores-de-belgrano,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,5,"scorers as printed: Comba, Rivadeneira"
+2001-09-11,club-almagro,juventud-antoniana-salta,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,5,
+2001-09-11,platense,club-atletico-olimpo,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,5,"scorers as printed: González, Fernández"
+2001-09-11,gimnasia-y-esgrima-concepcion-del-uruguay,quilmes-cricket-club,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,5,"scorers as printed: Sena, Leguizamón"
+2001-09-11,club-atletico-san-martin-san-juan,club-atletico-san-martin-mendoza,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,5,
+2001-09-11,huracan-tres-arroyos-ar-unresolved,defensa-y-justicia,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,5,scorers as printed: Guevara
+2001-09-11,club-sportivo-independiente-rivadavia,racing-cordoba-1965,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,5,scorers as printed: Paratore (2) - Iglesias
+2001-09-11,instituto-atletico-central-cordoba,godoy-cruz-antonio-tomba,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,5,"scorers as printed: Giménez, Felicia - Carnero"
+2001-09-11,club-atletico-tucuman,club-el-porvenir,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,5,"scorers as printed: Ibáñez - Campodónico, Alsina"
+2001-09-12,arsenal-de-sarandi,central-cordoba-rosario,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,5,"scorers as printed: Espínola (2), Pizarro"
+2001-09-12,club-atletico-los-andes,gimnasia-y-esgrima-de-jujuy,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,5,scorers as printed: Casartelli
+2001-09-12,club-atletico-de-rafaela,club-atletico-tigre,3,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,5,"scorers as printed: Gerk (2), Mendoza - P. Islas, Czornomaz"
+2001-09-15,club-el-porvenir,club-atletico-de-rafaela,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,6,
+2001-09-15,club-atletico-tigre,villa-mitre-ar-unresolved,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,6,"scorers as printed: Czornomaz (pen) - Carrizo, Larroque (pen)"
+2001-09-15,club-atletico-defensores-de-belgrano,huracan-tres-arroyos-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,6,"scorers as printed: Comba, Pereyra"
+2001-09-15,defensa-y-justicia,gimnasia-y-esgrima-concepcion-del-uruguay,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,6,scorers as printed: Benítez
+2001-09-15,quilmes-cricket-club,instituto-atletico-central-cordoba,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,6,"scorers as printed: Bennett, Alayes"
+2001-09-15,godoy-cruz-antonio-tomba,club-atletico-san-martin-san-juan,3,4,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,6,"scorers as printed: Torresi, Carnero, Rivero - Iglesias (o.g), Buena (2), Marini"
+2001-09-15,club-atletico-san-martin-mendoza,club-sportivo-independiente-rivadavia,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,6,
+2001-09-15,racing-cordoba-1965,club-almagro,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,6,scorers as printed: Araujo
+2001-09-15,central-cordoba-rosario,almirante-brown-arrecifes-ar-unresolved,1,3,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,6,"scorers as printed: Medina - Pringles, Prado, Emmert (o.g)"
+2001-09-16,juventud-antoniana-salta,club-atletico-los-andes,3,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,6,"scorers as printed: Alfaro, Saldaño, Gil - Denis, Saboredo"
+2001-09-16,gimnasia-y-esgrima-de-jujuy,platense,4,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,6,"scorers as printed: Juárez, Comminges, Coronel, Balvorín - Santo"
+2001-09-16,club-atletico-olimpo,arsenal-de-sarandi,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,6,
+2001-09-20,instituto-atletico-central-cordoba,defensa-y-justicia,3,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,7,"scorers as printed: Sarría (2), Sánchez - Benítez, Bogado"
+2001-09-22,almirante-brown-arrecifes-ar-unresolved,club-atletico-olimpo,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,7,"scorers as printed: Laspada, González"
+2001-09-22,arsenal-de-sarandi,gimnasia-y-esgrima-de-jujuy,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,7,scorers as printed: D. Espínola
+2001-09-22,platense,juventud-antoniana-salta,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,7,scorers as printed: Leva (2)
+2001-09-22,club-atletico-los-andes,racing-cordoba-1965,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,7,scorers as printed: Denis (2)
+2001-09-22,villa-mitre-ar-unresolved,club-el-porvenir,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,7,scorers as printed: Campodónico (2)
+2001-09-22,club-atletico-de-rafaela,club-atletico-tucuman,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,7,scorers as printed: Bonet - Ibáñez
+2001-09-22,club-almagro,club-atletico-san-martin-mendoza,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,7,scorers as printed: Meloño - Villalba
+2001-09-23,club-sportivo-independiente-rivadavia,godoy-cruz-antonio-tomba,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,7,scorers as printed: Natalicchio - Carnero
+2001-09-23,club-atletico-san-martin-san-juan,quilmes-cricket-club,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,7,
+2001-09-23,huracan-tres-arroyos-ar-unresolved,club-atletico-tigre,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,7,"scorers as printed: Abad, García - Frangipane, Czornomaz"
+2001-09-24,gimnasia-y-esgrima-concepcion-del-uruguay,club-atletico-defensores-de-belgrano,3,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,7,"scorers as printed: Vendakis, Ceballos, Leguizamón (pen) - Cochas, González (o.g)"
+2001-09-27,defensa-y-justicia,club-atletico-san-martin-san-juan,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,8,scorers as printed: Casado (2) - Buena
+2001-09-29,club-el-porvenir,huracan-tres-arroyos-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,8,scorers as printed: Campodónico (2) - Izquierdo
+2001-09-29,club-atletico-tigre,gimnasia-y-esgrima-concepcion-del-uruguay,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,8,
+2001-09-29,club-atletico-defensores-de-belgrano,instituto-atletico-central-cordoba,4,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,8,"scorers as printed: Gómez Barroche, Vilariño, Comba (2) - Jiménez"
+2001-09-29,godoy-cruz-antonio-tomba,club-almagro,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,8,scorers as printed: Martínez - Monje
+2001-09-29,quilmes-cricket-club,club-sportivo-independiente-rivadavia,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,8,scorers as printed: Giménez
+2001-09-29,racing-cordoba-1965,platense,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,8,scorers as printed: Rojas
+2001-09-29,club-atletico-olimpo,central-cordoba-rosario,1,3,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,8,"scorers as printed: Zelaya - Aira, Santos, Medina"
+2001-09-30,club-atletico-san-martin-mendoza,club-atletico-los-andes,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,8,"scorers as printed: Bermegui, Benítez"
+2001-09-30,club-atletico-tucuman,villa-mitre-ar-unresolved,3,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,8,"scorers as printed: Cabrol (2), Corbalán - Larroque, Guerra"
+2001-09-30,gimnasia-y-esgrima-de-jujuy,almirante-brown-arrecifes-ar-unresolved,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,8,"scorers as printed: Juárez - Real, Prado"
+2001-10-01,juventud-antoniana-salta,arsenal-de-sarandi,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,8,scorers as printed: Romay
+2001-10-04,club-atletico-san-martin-san-juan,club-atletico-defensores-de-belgrano,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,9,scorers as printed: Molina - Miño
+2001-10-05,club-sportivo-independiente-rivadavia,defensa-y-justicia,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,9,scorers as printed: Giménez - Casado
+2001-10-06,central-cordoba-rosario,gimnasia-y-esgrima-de-jujuy,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,9,scorers as printed: Alarcón
+2001-10-06,almirante-brown-arrecifes-ar-unresolved,juventud-antoniana-salta,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,9,scorers as printed: Marín
+2001-10-06,arsenal-de-sarandi,racing-cordoba-1965,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,9,"scorers as printed: O. Espínola, Pavone - Fernández, Caminos"
+2001-10-06,platense,club-atletico-san-martin-mendoza,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,9,scorers as printed: Santo
+2001-10-06,club-atletico-los-andes,godoy-cruz-antonio-tomba,3,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,9,"scorers as printed: Graieb, Ocampos, Denis - Abaurre, Herrera"
+2001-10-06,club-almagro,quilmes-cricket-club,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,9,"scorers as printed: Aciari, Gianfelice - Aragón"
+2001-10-06,instituto-atletico-central-cordoba,club-atletico-tigre,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,9,"scorers as printed: Jiménez (2, 1 pen), Sarría"
+2001-10-06,gimnasia-y-esgrima-concepcion-del-uruguay,club-el-porvenir,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,9,scorers as printed: Checchia
+2001-10-06,villa-mitre-ar-unresolved,club-atletico-de-rafaela,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,9,"scorers as printed: Minor - Marczuk, Bonnet"
+2001-10-07,huracan-tres-arroyos-ar-unresolved,club-atletico-tucuman,2,3,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,9,"scorers as printed: Galván, Squadrone - Cabrol (2), Corbalán"
+2001-10-09,club-el-porvenir,instituto-atletico-central-cordoba,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,10,
+2001-10-09,club-atletico-defensores-de-belgrano,club-sportivo-independiente-rivadavia,1,3,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,10,"scorers as printed: Cochas - Trimarchi, Guerra, Paratore"
+2001-10-10,club-atletico-de-rafaela,huracan-tres-arroyos-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,10,scorers as printed: Guevara
+2001-10-10,club-atletico-tucuman,gimnasia-y-esgrima-concepcion-del-uruguay,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,10,"scorers as printed: Silva, Cabrol - Leguizamón, Vendakis"
+2001-10-10,club-atletico-tigre,club-atletico-san-martin-san-juan,1,3,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,10,"scorers as printed: Mannara - Dillon, Marini (2)"
+2001-10-10,quilmes-cricket-club,club-atletico-los-andes,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,10,"scorers as printed: Filosa, Bennett, Grelak (o.g)"
+2001-10-10,godoy-cruz-antonio-tomba,platense,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,10,"scorers as printed: Abaurre - Leva, Miranda"
+2001-10-10,racing-cordoba-1965,almirante-brown-arrecifes-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,10,scorers as printed: Bértola - Rodríguez
+2001-10-10,juventud-antoniana-salta,central-cordoba-rosario,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,10,scorers as printed: Saldaño
+2001-10-10,defensa-y-justicia,club-almagro,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,10,"scorers as printed: Casado (2) - Fernández, Acciari"
+2001-10-10,club-atletico-san-martin-mendoza,arsenal-de-sarandi,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,10,scorers as printed: Bermegui - Gareca
+2001-10-10,gimnasia-y-esgrima-de-jujuy,club-atletico-olimpo,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,10,scorers as printed: Balvorín - Fernández
+2001-10-16,club-atletico-olimpo,juventud-antoniana-salta,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,11,scorers as printed: Laspada
+2001-10-16,huracan-tres-arroyos-ar-unresolved,villa-mitre-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,11,
+2001-10-16,almirante-brown-arrecifes-ar-unresolved,club-atletico-san-martin-mendoza,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,11,"printed: [Real, Prado - Villalba, Raggio]"
+2001-10-16,club-almagro,club-atletico-defensores-de-belgrano,1,3,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,11,"scorers as printed: Watson - Comba (2), Cochas"
+2001-10-16,club-sportivo-independiente-rivadavia,club-atletico-tigre,4,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,11,"scorers as printed: Giménez, Trimarchi (2), Paratore - P. Islas"
+2001-10-16,club-atletico-san-martin-san-juan,club-el-porvenir,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,11,
+2001-10-16,instituto-atletico-central-cordoba,club-atletico-tucuman,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,11,"scorers as printed: Guerra, Kalujerovich"
+2001-10-16,arsenal-de-sarandi,godoy-cruz-antonio-tomba,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,11,"scorers as printed: Rodríguez, Ruiz - Abaurre, Canedo (pen)"
+2001-10-16,gimnasia-y-esgrima-concepcion-del-uruguay,club-atletico-de-rafaela,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,11,scorers as printed: H. Orcellet
+2001-10-16,central-cordoba-rosario,racing-cordoba-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,11,scorers as printed: Pavoni - Gaboardi
+2001-10-17,platense,quilmes-cricket-club,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,11,scorers as printed: Insaurralde - Schiavi
+2001-10-17,club-atletico-los-andes,defensa-y-justicia,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,11,scorers as printed: Casado
+2001-10-20,villa-mitre-ar-unresolved,gimnasia-y-esgrima-concepcion-del-uruguay,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,12,scorers as printed: Colombo
+2001-10-20,club-atletico-de-rafaela,instituto-atletico-central-cordoba,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,12,"scorers as printed: Gerk (2) - Risio, Sarría"
+2001-10-20,club-el-porvenir,club-sportivo-independiente-rivadavia,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,12,scorers as printed: Rodríguez
+2001-10-20,club-atletico-defensores-de-belgrano,club-atletico-los-andes,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,12,scorers as printed: Barrone - Denis (2)
+2001-10-20,quilmes-cricket-club,arsenal-de-sarandi,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,12,"scorers as printed: Schiavi (pen), Couceiro - Gareca"
+2001-10-20,godoy-cruz-antonio-tomba,almirante-brown-arrecifes-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,12,
+2001-10-20,racing-cordoba-1965,club-atletico-olimpo,1,3,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,12,"scorers as printed: Fernández - Zelaya, Laspada (pen), González"
+2001-10-20,juventud-antoniana-salta,gimnasia-y-esgrima-de-jujuy,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,12,
+2001-10-21,club-atletico-tucuman,club-atletico-san-martin-san-juan,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,12,scorers as printed: Ortiz
+2001-10-21,club-atletico-san-martin-mendoza,central-cordoba-rosario,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,12,"printed: [Raggio (pen), Villalba]"
+2001-10-22,defensa-y-justicia,platense,1,3,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,12,"scorers as printed: Solari - Leva (2, 1 pen), Sánchez"
+2001-10-23,club-atletico-tigre,club-almagro,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,12,"scorers as printed: P. Islas, Blanco - Demus"
+2001-10-25,club-atletico-olimpo,club-atletico-san-martin-mendoza,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,13,"scorers as printed: Zelaya, Laspada (pen) - Pérez (o.g)"
+2001-10-26,instituto-atletico-central-cordoba,villa-mitre-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,13,"scorers as printed: Jiménez, Bongiovanni"
+2001-10-26,club-sportivo-independiente-rivadavia,club-atletico-tucuman,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,13,"scorers as printed: Calvo - Cabrol, Lobo"
+2001-10-26,club-atletico-san-martin-san-juan,club-atletico-de-rafaela,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,13,scorers as printed: Ortiz
+2001-10-27,gimnasia-y-esgrima-de-jujuy,racing-cordoba-1965,3,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,13,"scorers as printed: Romano, Becerra (o.g), Arnedo - Fernández, Becerra"
+2001-10-27,central-cordoba-rosario,godoy-cruz-antonio-tomba,6,4,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,13,"scorers as printed: Cárdenas, Medina, Aira (2, 2 pen), Raimonda, Castillo - Carnero (2), Cabrera (pen), Dobrik"
+2001-10-27,almirante-brown-arrecifes-ar-unresolved,quilmes-cricket-club,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,13,scorers as printed: Bennett
+2001-10-27,platense,club-atletico-defensores-de-belgrano,0,3,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,13,"scorers as printed: Rivadeneira, Comba (2)"
+2001-10-27,club-atletico-los-andes,club-atletico-tigre,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,13,"scorers as printed: Denis, Silva"
+2001-10-27,club-almagro,club-el-porvenir,3,3,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,13,"scorers as printed: Figueroa, Gianfelice, Dezzoti - Acciari (o.g), Rodríguez, Collard"
+2001-10-27,gimnasia-y-esgrima-concepcion-del-uruguay,huracan-tres-arroyos-ar-unresolved,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,13,"scorers as printed: Colombo (2), Fontana"
+2001-12-11,arsenal-de-sarandi,defensa-y-justicia,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,13,"scorers as printed: Palavecino (2), Duarte (o.g)"
+2001-10-30,huracan-tres-arroyos-ar-unresolved,instituto-atletico-central-cordoba,2,3,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,14,"scorers as printed: Izquierdo (2) - Sarría (2, 1 pen), Bongiovanni"
+2001-10-30,villa-mitre-ar-unresolved,club-atletico-san-martin-san-juan,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,14,scorers as printed: Fuhr
+2001-10-30,club-atletico-tucuman,club-almagro,0,3,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,14,"scorers as printed: Gianfelice, Demus (2)"
+2001-10-30,club-el-porvenir,club-atletico-los-andes,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,14,"scorers as printed: Campodónico, Rodríguez - Domínguez, Denis"
+2001-10-30,club-atletico-tigre,platense,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,14,scorers as printed: Acosta - Bergesio
+2001-10-30,club-atletico-defensores-de-belgrano,arsenal-de-sarandi,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,14,
+2001-10-30,defensa-y-justicia,almirante-brown-arrecifes-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,14,scorers as printed: Benítez
+2001-10-30,quilmes-cricket-club,central-cordoba-rosario,4,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,14,"scorers as printed: Alayes, Bennett (2), Aragón - Medina, Raymonda"
+2001-10-30,godoy-cruz-antonio-tomba,club-atletico-olimpo,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,14,
+2001-10-30,club-atletico-san-martin-mendoza,gimnasia-y-esgrima-de-jujuy,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,14,scorers as printed: Villalba
+2001-10-30,racing-cordoba-1965,juventud-antoniana-salta,0,3,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,14,"scorers as printed: Pérez, Velarde, Villalba"
+2001-10-31,club-atletico-de-rafaela,club-sportivo-independiente-rivadavia,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,14,"scorers as printed: Juárez, Sekagya - Giménez (2)"
+2001-11-03,club-atletico-olimpo,quilmes-cricket-club,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,15,scorers as printed: Delorte - Bennett
+2001-11-03,central-cordoba-rosario,defensa-y-justicia,0,3,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,15,"scorers as printed: Casado, Benítez, Celebroni"
+2001-11-03,almirante-brown-arrecifes-ar-unresolved,club-atletico-defensores-de-belgrano,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,15,scorers as printed: Real - Comba
+2001-11-03,arsenal-de-sarandi,club-atletico-tigre,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,15,"scorers as printed: Caruso, Gareca, Esmerado"
+2001-11-03,instituto-atletico-central-cordoba,gimnasia-y-esgrima-concepcion-del-uruguay,4,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,15,"scorers as printed: Jiménez (3), Sarría - Blanco"
+2001-11-03,club-atletico-los-andes,club-atletico-tucuman,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,15,"scorers as printed: Denis, Grelak (pen) - Lobo, Corbalán"
+2001-11-03,club-almagro,club-atletico-de-rafaela,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,15,"scorers as printed: Gerk, García"
+2001-11-04,juventud-antoniana-salta,club-atletico-san-martin-mendoza,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,15,"printed: [Raggio (pen), Bermegui - Villalba (2)]"
+2001-11-04,gimnasia-y-esgrima-de-jujuy,godoy-cruz-antonio-tomba,5,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,15,"scorers as printed: González, Juárez (3, 1 pen), Saccone"
+2001-11-04,club-sportivo-independiente-rivadavia,villa-mitre-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,15,scorers as printed: Giménez - Berra
+2001-11-04,club-atletico-san-martin-san-juan,huracan-tres-arroyos-ar-unresolved,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,15,"scorers as printed: Antuña (2), Laciar - García (pen)"
+2001-11-05,platense,club-el-porvenir,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,15,scorers as printed: Campodónico
+2001-11-09,club-atletico-defensores-de-belgrano,central-cordoba-rosario,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,16,"scorers as printed: Toffoletti (o.g), Comba - Iuvale, Medina"
+2001-11-09,defensa-y-justicia,club-atletico-olimpo,3,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,16,"scorers as printed: Zuleta (2), Solari - González, Zelaya"
+2001-11-09,club-el-porvenir,arsenal-de-sarandi,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,16,scorers as printed: Rodríguez - González
+2001-11-09,club-atletico-tigre,almirante-brown-arrecifes-ar-unresolved,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,16,scorers as printed: P. Islas - Prado (2)
+2001-11-09,quilmes-cricket-club,gimnasia-y-esgrima-de-jujuy,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,16,"scorers as printed: Bennett, Alayes - Arnedo, Comminges"
+2001-11-09,huracan-tres-arroyos-ar-unresolved,club-sportivo-independiente-rivadavia,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,16,scorers as printed: Abad
+2001-11-09,gimnasia-y-esgrima-concepcion-del-uruguay,club-atletico-san-martin-san-juan,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,16,"scorers as printed: Ceballos (2, 1 pen) - Molina (2)"
+2001-11-09,villa-mitre-ar-unresolved,club-almagro,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,16,"scorers as printed: Carrillo, Larroque (pen) - Demus, Gianfelice"
+2001-11-09,club-atletico-tucuman,platense,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,16,"scorers as printed: Clotet, Orellana - Santo"
+2001-11-09,godoy-cruz-antonio-tomba,juventud-antoniana-salta,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,16,"scorers as printed: R. Abaurre, Carnero, A. Abaurre - Velarde (pen)"
+2001-11-09,club-atletico-san-martin-mendoza,racing-cordoba-1965,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,16,"printed: [Raggio, Bermegui]"
+2001-11-10,club-atletico-de-rafaela,club-atletico-los-andes,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,16,"scorers as printed: Gerk, Juárez, Marczuk - Grelak (pen)"
+2001-11-13,racing-cordoba-1965,godoy-cruz-antonio-tomba,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,17,"scorers as printed: Rezzónico, Maldonado"
+2001-11-13,juventud-antoniana-salta,quilmes-cricket-club,2,4,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,17,"scorers as printed: Velarde, Gil - Marclay, Alayes (2), Bennett"
+2001-11-13,gimnasia-y-esgrima-de-jujuy,defensa-y-justicia,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,17,"scorers as printed: Aguírrez, González, Testa - Benítez"
+2001-11-13,club-atletico-olimpo,club-atletico-defensores-de-belgrano,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,17,"scorers as printed: Díaz, González, Zelaya - Cochas"
+2001-11-13,central-cordoba-rosario,club-atletico-tigre,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,17,"scorers as printed: Pavoni (2), Santa Cruz"
+2001-11-13,almirante-brown-arrecifes-ar-unresolved,club-el-porvenir,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,17,"scorers as printed: Grecco - Galván, Campodónico (pen)"
+2001-11-13,platense,club-atletico-de-rafaela,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,17,"scorers as printed: García - Gerk, Mendoza"
+2001-11-13,club-almagro,huracan-tres-arroyos-ar-unresolved,4,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,17,"scorers as printed: Demus (3), Gianfelice"
+2001-11-13,club-sportivo-independiente-rivadavia,gimnasia-y-esgrima-concepcion-del-uruguay,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,17,
+2001-11-13,club-atletico-san-martin-san-juan,instituto-atletico-central-cordoba,1,4,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,17,"scorers as printed: Molina - Jiménez, Rimoldi, Sánchez, Sarría"
+2001-11-14,arsenal-de-sarandi,club-atletico-tucuman,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,17,
+2001-11-14,club-atletico-los-andes,villa-mitre-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,17,scorers as printed: Larroque (pen)
+2001-11-18,godoy-cruz-antonio-tomba,club-atletico-san-martin-mendoza,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,18,"scorers as printed: A. Abaurre - Demaría, Benítez"
+2001-11-19,club-atletico-tigre,club-atletico-olimpo,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,18,"scorers as printed: Blengio (o.g), Iachetti"
+2001-11-19,club-atletico-defensores-de-belgrano,gimnasia-y-esgrima-de-jujuy,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,18,"scorers as printed: Cochas, Comba"
+2001-11-19,defensa-y-justicia,juventud-antoniana-salta,1,3,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,18,"scorers as printed: Bogado - Gil, Jara (2)"
+2001-11-19,quilmes-cricket-club,racing-cordoba-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,18,scorers as printed: Bennett - Maldonado
+2001-11-19,club-el-porvenir,central-cordoba-rosario,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,18,scorers as printed: Rodríguez
+2001-11-19,gimnasia-y-esgrima-concepcion-del-uruguay,club-almagro,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,18,scorers as printed: Ceballos (2) - Gallardo
+2001-11-19,club-atletico-tucuman,almirante-brown-arrecifes-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,18,scorers as printed: Lobo - Schiapparelli
+2001-11-19,instituto-atletico-central-cordoba,club-sportivo-independiente-rivadavia,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,18,"scorers as printed: Bongiovanni, Figueroa"
+2001-11-19,huracan-tres-arroyos-ar-unresolved,club-atletico-los-andes,3,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,18,"scorers as printed: García, Abad, Izquierdo - Graieb, Denis"
+2001-11-19,villa-mitre-ar-unresolved,platense,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,18,"scorers as printed: Minor, Larroque (pen)"
+2001-11-19,club-atletico-de-rafaela,arsenal-de-sarandi,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,18,"scorers as printed: Ruiz, Morales (pen)"
+2001-11-24,club-atletico-san-martin-mendoza,quilmes-cricket-club,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,19,printed: [Raggio (pen) - Couceiro]
+2001-11-24,racing-cordoba-1965,defensa-y-justicia,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,19,"scorers as printed: Araya, Bértola (pen) - Cejas, Orellano"
+2001-11-24,juventud-antoniana-salta,club-atletico-defensores-de-belgrano,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,19,
+2001-11-24,gimnasia-y-esgrima-de-jujuy,club-atletico-tigre,3,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,19,"scorers as printed: Granolliers, Balvorín, Arnedo - Montiquín, Pereyra"
+2001-11-24,club-atletico-olimpo,club-el-porvenir,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,19,scorers as printed: Laspada
+2001-11-24,central-cordoba-rosario,club-atletico-tucuman,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,19,"scorers as printed: Medina, Pavoni"
+2001-11-24,almirante-brown-arrecifes-ar-unresolved,club-atletico-de-rafaela,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,19,"scorers as printed: Gerk, García"
+2001-11-24,arsenal-de-sarandi,villa-mitre-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,19,"scorers as printed: D. Espínola, Caruso"
+2001-11-24,platense,huracan-tres-arroyos-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,19,scorers as printed: Nicotra
+2001-11-24,club-atletico-los-andes,gimnasia-y-esgrima-concepcion-del-uruguay,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,19,"scorers as printed: Domínguez, Denis (2) - Leguizamón"
+2001-11-24,club-almagro,instituto-atletico-central-cordoba,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,19,scorers as printed: Cáceres Silva - Ríos
+2001-11-24,club-sportivo-independiente-rivadavia,club-atletico-san-martin-san-juan,4,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,19,"scorers as printed: Natalicchio, Wohlfart, Giménez (2, 2 pen) - Soler"
+2001-11-27,club-atletico-san-martin-san-juan,club-almagro,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,20,"scorers as printed: Marini - Acciari (2, 1 pen)"
+2001-11-27,instituto-atletico-central-cordoba,club-atletico-los-andes,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,20,"scorers as printed: Silva, Denis"
+2001-11-27,gimnasia-y-esgrima-concepcion-del-uruguay,platense,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,20,"scorers as printed: Cantero, Casals"
+2001-11-27,huracan-tres-arroyos-ar-unresolved,arsenal-de-sarandi,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,20,scorers as printed: Dragojevich
+2001-11-27,villa-mitre-ar-unresolved,almirante-brown-arrecifes-ar-unresolved,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,20,"scorers as printed: Fuhr - Schiapparelli, Argañarás"
+2001-11-27,club-atletico-de-rafaela,central-cordoba-rosario,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,20,"scorers as printed: Semino, Ruiz Díaz - Gerlo"
+2001-11-27,club-atletico-tucuman,club-atletico-olimpo,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,20,"scorers as printed: Cativa - González, Sánchez Varela"
+2001-11-27,club-el-porvenir,gimnasia-y-esgrima-de-jujuy,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,20,
+2001-11-27,defensa-y-justicia,club-atletico-san-martin-mendoza,1,3,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,20,"scorers as printed: Cejas - Benítez, Otaño, Bermegui"
+2001-11-27,quilmes-cricket-club,godoy-cruz-antonio-tomba,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,20,scorers as printed: Bennett
+2001-11-28,club-atletico-tigre,juventud-antoniana-salta,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,20,"scorers as printed: Blengio - Rosas, Oste"
+2001-11-28,club-atletico-defensores-de-belgrano,racing-cordoba-1965,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,20,"scorers as printed: Comba (2, 1 pen), Cochas - Maldonado"
+2001-12-01,godoy-cruz-antonio-tomba,defensa-y-justicia,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,21,"scorers as printed: Cabrera (2), Carnero - Herrera"
+2001-12-01,club-atletico-san-martin-mendoza,club-atletico-defensores-de-belgrano,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,21,scorers as printed: Villalba - Comba (2)
+2001-12-01,racing-cordoba-1965,club-atletico-tigre,0,5,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,21,"scorers as printed: Hudaied, Dundo, P. Islas (3)"
+2001-12-01,juventud-antoniana-salta,club-el-porvenir,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,21,"scorers as printed: Romay, Gil, Villalba - Delfino"
+2001-12-01,gimnasia-y-esgrima-de-jujuy,club-atletico-tucuman,4,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,21,"scorers as printed: Juárez, Piro, Arnedo - Aráoz, Ibáñez"
+2001-12-01,club-atletico-olimpo,club-atletico-de-rafaela,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,21,scorers as printed: González
+2001-12-01,central-cordoba-rosario,villa-mitre-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,21,scorers as printed: Medina - Minor
+2001-12-01,almirante-brown-arrecifes-ar-unresolved,huracan-tres-arroyos-ar-unresolved,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,21,"scorers as printed: Izquierdo, Abad"
+2001-12-01,arsenal-de-sarandi,gimnasia-y-esgrima-concepcion-del-uruguay,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,21,"scorers as printed: Esmerado, Morales (pen)"
+2001-12-01,platense,instituto-atletico-central-cordoba,3,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,21,"scorers as printed: Santo (2), Suárez - Bongioanni, Jeandet"
+2001-12-01,club-atletico-los-andes,club-atletico-san-martin-san-juan,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,21,scorers as printed: Domínguez - Soler
+2001-12-01,club-almagro,club-sportivo-independiente-rivadavia,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,21,"scorers as printed: Carranza, Gianfelice - Giménez"
+2001-12-04,club-sportivo-independiente-rivadavia,club-atletico-los-andes,4,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,22,"scorers as printed: Giménez (2), Cameroni (2)"
+2001-12-04,club-atletico-san-martin-san-juan,platense,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,22,scorers as printed: Ortiz - Peralta
+2001-12-04,instituto-atletico-central-cordoba,arsenal-de-sarandi,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,22,"scorers as printed: Barrera (2), Sarría"
+2001-12-04,gimnasia-y-esgrima-concepcion-del-uruguay,almirante-brown-arrecifes-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,22,"scorers as printed: Fontana, Leguizamón"
+2001-12-04,huracan-tres-arroyos-ar-unresolved,central-cordoba-rosario,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,22,scorers as printed: Guevara
+2001-12-04,club-atletico-de-rafaela,gimnasia-y-esgrima-de-jujuy,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,22,
+2001-12-04,club-atletico-tucuman,juventud-antoniana-salta,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,22,scorers as printed: Aráoz
+2001-12-04,club-el-porvenir,racing-cordoba-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,22,scorers as printed: Delfino - Rodríguez
+2001-12-04,club-atletico-defensores-de-belgrano,godoy-cruz-antonio-tomba,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,22,scorers as printed: Comba - A. Abaurre
+2001-12-04,defensa-y-justicia,quilmes-cricket-club,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,22,"scorers as printed: Zuleta, Benítez"
+2001-12-04,club-atletico-tigre,club-atletico-san-martin-mendoza,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,22,"printed ""abd"" (no played score in the row); the abandoned score is stored; printed: [Abandoned 1-1 at 34' because of incidents]; scorers as printed: Lovera - Demaría"
+2001-12-05,villa-mitre-ar-unresolved,club-atletico-olimpo,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,22,scorers as printed: Trotta - Díaz
+2001-12-12,club-atletico-tigre,club-atletico-san-martin-mendoza,2,3,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,22,"scorers as printed: Lovera, P. Islas - Demaría, Benítez, Bermegui ; Remaining 56'"
+2001-12-07,almirante-brown-arrecifes-ar-unresolved,instituto-atletico-central-cordoba,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,23,scorers as printed: Minero
+2001-12-08,godoy-cruz-antonio-tomba,club-atletico-tigre,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,23,"scorers as printed: Carnero (2), Canedo - Lovera"
+2001-12-08,racing-cordoba-1965,club-atletico-tucuman,3,3,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,23,"scorers as printed: Gaboardi, Maldonado, Bertola - Silva (2), López"
+2001-12-08,club-atletico-olimpo,huracan-tres-arroyos-ar-unresolved,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,23,"scorers as printed: González, Delorte, Clementz - García"
+2001-12-08,central-cordoba-rosario,gimnasia-y-esgrima-concepcion-del-uruguay,4,4,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,23,"scorers as printed: Raimonda (2), Iuvale, Gerbo - Gallego (o.g), Ceballos (2), Vendakis"
+2001-12-08,arsenal-de-sarandi,club-atletico-san-martin-san-juan,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,23,scorers as printed: Cisneros
+2001-12-08,platense,club-sportivo-independiente-rivadavia,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,23,
+2001-12-08,club-atletico-los-andes,club-almagro,5,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,23,"scorers as printed: Sánchez, Domínguez (2), Denis, Silva"
+2001-12-09,club-atletico-san-martin-mendoza,club-el-porvenir,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,23,
+2001-12-09,juventud-antoniana-salta,club-atletico-de-rafaela,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,23,scorers as printed: Saldaño
+2001-12-09,gimnasia-y-esgrima-de-jujuy,villa-mitre-ar-unresolved,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,23,"scorers as printed: Arnedo, Zwenger (o.), Testa - Fuhr"
+2001-12-10,quilmes-cricket-club,club-atletico-defensores-de-belgrano,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,23,scorers as printed: Bennett
+2001-12-14,club-atletico-san-martin-san-juan,almirante-brown-arrecifes-ar-unresolved,5,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,24,"scorers as printed: Gómez, Menéndez, Antuña, Laciar (2)"
+2001-12-14,club-atletico-de-rafaela,racing-cordoba-1965,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,24,"scorers as printed: García, Gerk, Valiente - Rodríguez"
+2001-12-15,instituto-atletico-central-cordoba,central-cordoba-rosario,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,24,"scorers as printed: Moreyra, Minero - Raymonda, Medina"
+2001-12-15,gimnasia-y-esgrima-concepcion-del-uruguay,club-atletico-olimpo,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,24,"scorers as printed: Blanco, Ceballos"
+2001-12-15,villa-mitre-ar-unresolved,juventud-antoniana-salta,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,24,"scorers as printed: Minor, Álvarez - Saldaño"
+2001-12-15,club-atletico-tucuman,club-atletico-san-martin-mendoza,4,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,24,"scorers as printed: Cabrol (2, 1 pen), Aráoz, Silva - Castano"
+2001-12-15,club-el-porvenir,godoy-cruz-antonio-tomba,3,5,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,24,"scorers as printed: Campodónico (2), Rodríguez - De la Vega, Abaurre, Canedo, Carnero (2)"
+2001-12-15,club-atletico-tigre,quilmes-cricket-club,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,24,"scorers as printed: Frangipane - Bennett, Biasotto"
+2001-12-15,club-atletico-defensores-de-belgrano,defensa-y-justicia,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,24,
+2001-12-16,club-sportivo-independiente-rivadavia,arsenal-de-sarandi,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,24,
+2001-12-16,huracan-tres-arroyos-ar-unresolved,gimnasia-y-esgrima-de-jujuy,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,24,scorers as printed: García
+2001-12-17,club-almagro,platense,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,24,scorers as printed: Gómez (o.g)
+2001-12-27,club-atletico-olimpo,instituto-atletico-central-cordoba,4,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,25,"scorers as printed: Díaz (2), Zelaya, Laspada"
+2001-12-27,quilmes-cricket-club,club-el-porvenir,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,25,scorers as printed: Sparapani
+2001-12-27,club-atletico-san-martin-mendoza,club-atletico-de-rafaela,4,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,25,"printed: [Morán, Raggio, Castano, Castro (o.g) - Marczuk]"
+2002-01-31,almirante-brown-arrecifes-ar-unresolved,club-sportivo-independiente-rivadavia,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,25,"scorers as printed: Gianfelice (2, 1 pen) - Czornomaz, Giménez"
+2002-02-01,godoy-cruz-antonio-tomba,club-atletico-tucuman,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,25,scorers as printed: Canedo (pen)
+2002-02-01,racing-cordoba-1965,villa-mitre-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,25,"scorers as printed: Bértola (2, 1 pen) (bracket not closed in the source)"
+2002-02-01,juventud-antoniana-salta,huracan-tres-arroyos-ar-unresolved,2,3,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,25,"scorers as printed: R. Contreras, C. Contreras - Abad (2), García"
+2002-02-02,defensa-y-justicia,club-atletico-tigre,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,25,"scorers as printed: Arébalo, Casado (pen) - Ortega"
+2002-02-02,central-cordoba-rosario,club-atletico-san-martin-san-juan,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,25,"scorers as printed: Valiente, Raymonda (pen), Giri - Soler (pen)"
+2002-02-02,arsenal-de-sarandi,club-almagro,4,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,25,"scorers as printed: Gareca (2), Palavecino, Villalba - Fernández (2)"
+2002-02-02,platense,club-atletico-los-andes,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,25,"scorers as printed: Leva - Avendaño, Ocampos"
+2002-02-03,gimnasia-y-esgrima-de-jujuy,gimnasia-y-esgrima-concepcion-del-uruguay,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-apertura,25,"scorers as printed: Piro, Saccone (2)"
+2002-02-09,club-atletico-tigre,quilmes-cricket-club,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-a,1,scorers as printed: Frangipane
+2002-02-09,arsenal-de-sarandi,club-atletico-los-andes,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-a,1,
+2002-02-09,central-cordoba-rosario,instituto-atletico-central-cordoba,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-a,1,"scorers as printed: Pavoni, Gerlo - Ríos, Jeandet"
+2002-02-10,almirante-brown-arrecifes-ar-unresolved,juventud-antoniana-salta,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-a,1,"scorers as printed: Martínez, Gianfelice - Saldaño"
+2002-02-15,instituto-atletico-central-cordoba,arsenal-de-sarandi,0,5,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-a,2,"scorers as printed: Dorrego, Palavecino, O. Espínola, Gareca, Molina"
+2002-02-16,central-cordoba-rosario,club-atletico-tigre,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-a,2,scorers as printed: Iuvale - Frangipane
+2002-02-17,juventud-antoniana-salta,quilmes-cricket-club,0,3,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-a,2,"scorers as printed: Trullet, Gómez (o.g), Sparapani"
+2002-02-18,club-atletico-los-andes,almirante-brown-arrecifes-ar-unresolved,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-a,2,scorers as printed: Gianfelice (2)
+2002-02-23,club-atletico-tigre,juventud-antoniana-salta,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-a,3,"scorers as printed: Frangipane (pen), Giunta"
+2002-02-23,quilmes-cricket-club,club-atletico-los-andes,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-a,3,"scorers as printed: Braña, Aragón (2)"
+2002-02-23,almirante-brown-arrecifes-ar-unresolved,instituto-atletico-central-cordoba,0,3,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-a,3,"scorers as printed: Chazarreta (o.g), Jeandet, Bongioanni"
+2002-02-23,arsenal-de-sarandi,central-cordoba-rosario,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-a,3,"scorers as printed: Ruiz, Pignata (o.g), González"
+2002-02-26,central-cordoba-rosario,almirante-brown-arrecifes-ar-unresolved,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-a,4,"scorers as printed: Raymonda (pen), Medina - Santos (o.g), Gianfelice"
+2002-02-26,club-atletico-los-andes,juventud-antoniana-salta,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-a,4,"scorers as printed: Domínguez, Arce (pen), Ríos"
+2002-02-26,arsenal-de-sarandi,club-atletico-tigre,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-a,4,"scorers as printed: Morales (2), Caruso"
+2002-02-27,instituto-atletico-central-cordoba,quilmes-cricket-club,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-a,4,
+2002-03-02,club-atletico-tigre,club-atletico-los-andes,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-a,5,"scorers as printed: P. Islas - Gómez, Domínguez"
+2002-03-02,quilmes-cricket-club,central-cordoba-rosario,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-a,5,"scorers as printed: López (pen) - Iuvale, Raymonda"
+2002-03-03,juventud-antoniana-salta,instituto-atletico-central-cordoba,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-a,5,"scorers as printed: Romay, Contreras, Rodríguez"
+2002-03-03,almirante-brown-arrecifes-ar-unresolved,arsenal-de-sarandi,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-a,5,scorers as printed: Gareca (2)
+2002-03-08,instituto-atletico-central-cordoba,club-atletico-los-andes,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-a,6,"scorers as printed: Maldonado, Jenadet"
+2002-03-09,almirante-brown-arrecifes-ar-unresolved,club-atletico-tigre,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-a,6,"scorers as printed: Gianfelice (2) - Frangipane, Schiaparelli"
+2002-03-09,arsenal-de-sarandi,quilmes-cricket-club,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-a,6,scorers as printed: Bennett
+2002-03-09,central-cordoba-rosario,juventud-antoniana-salta,4,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-a,6,"scorers as printed: Pavoni (3), Raymonda"
+2002-03-12,club-atletico-tigre,instituto-atletico-central-cordoba,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-a,7,"scorers as printed: Orfila - Jeandet, Moratalla"
+2002-03-12,juventud-antoniana-salta,arsenal-de-sarandi,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-a,7,scorers as printed: Palavecino
+2002-03-12,quilmes-cricket-club,almirante-brown-arrecifes-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-a,7,
+2002-03-13,club-atletico-los-andes,central-cordoba-rosario,2,3,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-a,7,"scorers as printed: Arce, Silva - Iuvale, Medina (2)"
+2002-03-16,quilmes-cricket-club,club-atletico-tigre,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-a,8,"scorers as printed: Braña, Aragón - Orfila"
+2002-03-16,club-atletico-los-andes,arsenal-de-sarandi,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-a,8,"scorers as printed: Saboredo (pen), Ríos - D. Espínola"
+2002-03-16,instituto-atletico-central-cordoba,central-cordoba-rosario,3,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-a,8,"scorers as printed: Felicia, Barrera (2) - Pavoni, Moratalla"
+2002-03-17,juventud-antoniana-salta,almirante-brown-arrecifes-ar-unresolved,1,3,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-a,8,"scorers as printed: Contreras - Gianfelice (2), Muñoz"
+2002-03-23,club-atletico-tigre,central-cordoba-rosario,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-a,9,"scorers as printed: Acosta - Raymonda, Pavoni"
+2002-03-23,arsenal-de-sarandi,instituto-atletico-central-cordoba,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-a,9,scorers as printed: Gareca (2)
+2002-03-23,almirante-brown-arrecifes-ar-unresolved,club-atletico-los-andes,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-a,9,"scorers as printed: Gianfelice, Lovera - Arce, Chazarreta (o.g)"
+2002-03-25,quilmes-cricket-club,juventud-antoniana-salta,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-a,9,scorers as printed: Alfaro
+2002-03-30,juventud-antoniana-salta,club-atletico-tigre,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-a,10,scorers as printed: Oste
+2002-03-30,instituto-atletico-central-cordoba,almirante-brown-arrecifes-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-a,10,"scorers as printed: Bongioanni, Jeandet"
+2002-03-30,central-cordoba-rosario,arsenal-de-sarandi,3,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-a,10,"scorers as printed: Mansilla, Gerlo, Pavoni - Gareca, Morales"
+2002-03-31,club-atletico-los-andes,quilmes-cricket-club,3,4,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-a,10,"scorers as printed: Arce, Ríos, Domínguez - M. López (3, 3 pen), Giampietri"
+2002-04-05,juventud-antoniana-salta,club-atletico-los-andes,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-a,11,
+2002-04-06,club-atletico-tigre,arsenal-de-sarandi,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-a,11,scorers as printed: Gareca
+2002-04-06,almirante-brown-arrecifes-ar-unresolved,central-cordoba-rosario,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-a,11,"scorers as printed: Medina, Iuvalé"
+2002-04-06,quilmes-cricket-club,instituto-atletico-central-cordoba,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-a,11,"scorers as printed: Alayes, Braña"
+2002-04-09,club-atletico-los-andes,club-atletico-tigre,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-a,12,"scorers as printed: Ruiz Díaz, Fayart, Ríos"
+2002-04-09,instituto-atletico-central-cordoba,juventud-antoniana-salta,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-a,12,"scorers as printed: Alfaro, Saldaño"
+2002-04-09,central-cordoba-rosario,quilmes-cricket-club,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-a,12,"scorers as printed: Medina (pen), Iuvalé - Alayes"
+2002-04-09,arsenal-de-sarandi,almirante-brown-arrecifes-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-a,12,"scorers as printed: Molina, Gareca"
+2002-04-13,club-atletico-tigre,almirante-brown-arrecifes-ar-unresolved,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-a,13,scorers as printed: Lovera (2)
+2002-04-13,quilmes-cricket-club,arsenal-de-sarandi,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-a,13,"scorers as printed: D. Espínola, Gareca"
+2002-04-13,juventud-antoniana-salta,central-cordoba-rosario,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-a,13,"scorers as printed: Rufino - Valiente, Cárdenas"
+2002-04-15,club-atletico-los-andes,instituto-atletico-central-cordoba,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-a,13,"scorers as printed: Domínguez, Ríos - Jeandet, Felicia"
+2002-04-20,instituto-atletico-central-cordoba,club-atletico-tigre,4,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-a,14,"scorers as printed: Bongioanni (4) - Dundo, Frangipane"
+2002-04-20,central-cordoba-rosario,club-atletico-los-andes,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-a,14,"scorers as printed: Medina, Pignatta, Pavoni - Domínguez"
+2002-04-20,arsenal-de-sarandi,juventud-antoniana-salta,3,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-a,14,"scorers as printed: Gareca (2), Morales - Contreras, Alfaro"
+2002-04-20,almirante-brown-arrecifes-ar-unresolved,quilmes-cricket-club,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-a,14,"scorers as printed: Lovera, Muñoz, Gianfelice"
+2002-02-07,racing-cordoba-1965,defensa-y-justicia,3,3,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-b,1,"scorers as printed: Bértola (2), Rodríguez - Benítez (2), Galleguillo"
+2002-02-10,club-atletico-san-martin-mendoza,platense,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-b,1,scorers as printed: Leva
+2002-02-10,gimnasia-y-esgrima-concepcion-del-uruguay,club-el-porvenir,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-b,1,"scorers as printed: Blanco - Alsina, Galván"
+2002-02-11,club-atletico-de-rafaela,club-atletico-tucuman,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-b,1,"scorers as printed: Del Bono, Castro - Aráoz (2, 2 pen) (bracket not closed in the source)"
+2002-02-15,club-atletico-tucuman,gimnasia-y-esgrima-concepcion-del-uruguay,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-b,2,scorers as printed: Blanco
+2002-02-16,platense,club-atletico-de-rafaela,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-b,2,"scorers as printed: Leva, Yacuzzi, Graieb (pen)"
+2002-02-16,club-el-porvenir,defensa-y-justicia,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-b,2,"scorers as printed: Alsina, Delfino - Solari, Galleguillo (pen)"
+2002-02-17,club-atletico-san-martin-mendoza,racing-cordoba-1965,3,3,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-b,2,"scorers as printed: Pérez (o.g), Soto, Falcone - Bértola, Pérez, Watson"
+2002-02-22,racing-cordoba-1965,club-el-porvenir,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-b,3,"scorers as printed: Pérez - Bocchio, Amadei"
+2002-02-22,gimnasia-y-esgrima-concepcion-del-uruguay,platense,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-b,3,"scorers as printed: Leguizamón (pen), Ceballos - Leva"
+2002-02-22,club-atletico-de-rafaela,club-atletico-san-martin-mendoza,3,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-b,3,"scorers as printed: Marczuk, Mendoza (2) - Morán, Favre (pen)"
+2002-02-23,defensa-y-justicia,club-atletico-tucuman,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-b,3,scorers as printed: Cejas
+2002-02-26,platense,defensa-y-justicia,4,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-b,4,"scorers as printed: García, Graieb, Sánchez, Leva (pen)"
+2002-02-26,club-atletico-de-rafaela,racing-cordoba-1965,2,3,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-b,4,"scorers as printed: Mendoza, Valiente - Benítez, Fernández, Watson"
+2002-02-26,club-atletico-san-martin-mendoza,gimnasia-y-esgrima-concepcion-del-uruguay,3,3,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-b,4,"scorers as printed: Fontana (o.g), Morán, Favre (pen) - Ceballos, Leguizamón, Vendakis"
+2002-02-26,club-atletico-tucuman,club-el-porvenir,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-b,4,scorers as printed: Silva - Bocchio
+2002-03-02,gimnasia-y-esgrima-concepcion-del-uruguay,club-atletico-de-rafaela,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-b,5,"scorers as printed: Acosta, Ceballos (2)"
+2002-03-02,club-el-porvenir,platense,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-b,5,"scorers as printed: Castro - García, Rojas"
+2002-03-03,racing-cordoba-1965,club-atletico-tucuman,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-b,5,"scorers as printed: Benítez (2), Álvarez"
+2002-03-04,defensa-y-justicia,club-atletico-san-martin-mendoza,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-b,5,"scorers as printed: Galleguillo (pen), Martínez, Cejas"
+2002-03-08,gimnasia-y-esgrima-concepcion-del-uruguay,racing-cordoba-1965,3,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-b,6,"scorers as printed: Leguizamón, Ceballos, Colombo - Bértola, Gutiérrez"
+2002-03-08,club-atletico-de-rafaela,defensa-y-justicia,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-b,6,"scorers as printed: Del Bono, Juárez"
+2002-03-09,club-atletico-san-martin-mendoza,club-el-porvenir,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-b,6,scorers as printed: Krikorián (pen)
+2002-03-09,platense,club-atletico-tucuman,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-b,6,scorers as printed: Leva (pen)
+2002-03-12,club-el-porvenir,club-atletico-de-rafaela,1,3,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-b,7,"scorers as printed: Delfino - Barrientos, Del Bono (2)"
+2002-03-12,defensa-y-justicia,gimnasia-y-esgrima-concepcion-del-uruguay,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-b,7,"scorers as printed: Galleguillo (pen), Solari - Ceballos"
+2002-03-13,racing-cordoba-1965,platense,0,4,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-b,7,"scorers as printed: Graieb (2), Santo, Di Carlo"
+2002-03-13,club-atletico-tucuman,club-atletico-san-martin-mendoza,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-b,7,scorers as printed: Paz - Córdoba
+2002-03-16,defensa-y-justicia,racing-cordoba-1965,2,3,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-b,8,"scorers as printed: Benítez, Orellano - Fernández (3)"
+2002-03-16,club-el-porvenir,gimnasia-y-esgrima-concepcion-del-uruguay,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-b,8,"scorers as printed: Leguizamón, Colombo"
+2002-03-16,platense,club-atletico-san-martin-mendoza,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-b,8,scorers as printed: Bocca - Navarro
+2002-03-17,club-atletico-tucuman,club-atletico-de-rafaela,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-b,8,"scorers as printed: Saavedra (pen) - García, Del Bono"
+2002-03-21,club-atletico-de-rafaela,platense,5,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-b,9,"scorers as printed: Juárez (2), García (2), Mendoza][Mar 22"
+2002-03-21,racing-cordoba-1965,club-atletico-san-martin-mendoza,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-b,9,"scorers as printed: Álvarez, Benítez, Bértola - Otaño][Mar 23"
+2002-03-21,gimnasia-y-esgrima-concepcion-del-uruguay,club-atletico-tucuman,4,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-b,9,"scorers as printed: Colombo, Ceballos, Leguizamón (2)"
+2002-03-21,defensa-y-justicia,club-el-porvenir,4,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-b,9,"scorers as printed: Zuleta, Benítez, Solari, Casado (pen) - Correa, Castro"
+2002-03-30,club-el-porvenir,racing-cordoba-1965,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-b,10,"scorers as printed: Alsina - Fernández, Pérez][Mar 31"
+2002-03-30,club-atletico-tucuman,defensa-y-justicia,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-b,10,scorers as printed: Orellano
+2002-03-30,club-atletico-san-martin-mendoza,club-atletico-de-rafaela,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-b,10,"scorers as printed: Del Bono, García"
+2002-04-01,platense,gimnasia-y-esgrima-concepcion-del-uruguay,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-b,10,scorers as printed: Graieb - Ceballos
+2002-04-05,gimnasia-y-esgrima-concepcion-del-uruguay,club-atletico-san-martin-mendoza,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-b,11,scorers as printed: Ceballos - Castano
+2002-04-05,racing-cordoba-1965,club-atletico-de-rafaela,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-b,11,"scorers as printed: Bértola (pen) - Sekagya, García"
+2002-04-06,defensa-y-justicia,platense,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-b,11,
+2002-04-06,club-el-porvenir,club-atletico-tucuman,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-b,11,"scorers as printed: Alsina, Aquino, Cardozo - Saavedra"
+2002-04-09,club-atletico-tucuman,racing-cordoba-1965,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-b,12,scorers as printed: Buena
+2002-04-09,platense,club-el-porvenir,1,3,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-b,12,"scorers as printed: Leva - Cardozo, Checchia, Krikorián (pen)"
+2002-04-09,club-atletico-san-martin-mendoza,defensa-y-justicia,0,3,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-b,12,"scorers as printed: Galleguillo (2, 1 pen), Arébalo"
+2002-04-09,club-atletico-de-rafaela,gimnasia-y-esgrima-concepcion-del-uruguay,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-b,12,"scorers as printed: Del Bono (pen), García - Ceballos, Blanco"
+2002-04-13,racing-cordoba-1965,gimnasia-y-esgrima-concepcion-del-uruguay,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-b,13,"scorers as printed: Álvarez, Fernández"
+2002-04-13,defensa-y-justicia,club-atletico-de-rafaela,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-b,13,"scorers as printed: Zuleta, Benítez, Agotegaray - Del Bono"
+2002-04-13,club-el-porvenir,club-atletico-san-martin-mendoza,4,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-b,13,"scorers as printed: Krikorián (pen), Goverbille, Correa, Castro - Castano"
+2002-04-13,club-atletico-tucuman,platense,1,3,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-b,13,"scorers as printed: Araoz - Graieb, Lobos, Di Carlo (pen)"
+2002-04-20,platense,racing-cordoba-1965,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-b,14,"scorers as printed: Graieb, Velázquez - Fernández, Bertola"
+2002-04-20,club-atletico-de-rafaela,club-el-porvenir,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-b,14,"scorers as printed: Del Bono (pen), Juárez - Delfino, Aquino"
+2002-04-20,gimnasia-y-esgrima-concepcion-del-uruguay,defensa-y-justicia,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-b,14,scorers as printed: Ceballos
+2002-04-22,club-atletico-san-martin-mendoza,club-atletico-tucuman,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-b,14,scorers as printed: Martín - Pavón
+2002-02-09,club-atletico-defensores-de-belgrano,godoy-cruz-antonio-tomba,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-c,1,"scorers as printed: Rodríguez, Aldaz - Caiafa, Abaurre"
+2002-02-09,club-almagro,villa-mitre-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-c,1,scorers as printed: Minor
+2002-02-10,club-atletico-san-martin-san-juan,gimnasia-y-esgrima-de-jujuy,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-c,1,"scorers as printed: Soler, Laciar - Juárez, Casartelli"
+2002-02-10,club-sportivo-independiente-rivadavia,huracan-tres-arroyos-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-c,1,scorers as printed: Calvo (2) - Abad
+2002-02-14,club-sportivo-independiente-rivadavia,club-atletico-defensores-de-belgrano,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-c,2,
+2002-02-16,villa-mitre-ar-unresolved,club-atletico-san-martin-san-juan,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-c,2,scorers as printed: Saavedra (pen)
+2002-02-17,huracan-tres-arroyos-ar-unresolved,club-almagro,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-c,2,"scorers as printed: Sánchez, García"
+2002-02-17,gimnasia-y-esgrima-de-jujuy,godoy-cruz-antonio-tomba,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-c,2,scorers as printed: Juárez - Abaurre
+2002-02-21,club-atletico-san-martin-san-juan,huracan-tres-arroyos-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-c,3,scorers as printed: Soler (2) - Abad
+2002-02-22,godoy-cruz-antonio-tomba,villa-mitre-ar-unresolved,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-c,3,"scorers as printed: Corti, De la Vega, Abaurre - Álvarez"
+2002-02-23,club-atletico-defensores-de-belgrano,gimnasia-y-esgrima-de-jujuy,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-c,3,scorers as printed: Bedrossián - Escobar
+2002-02-23,club-almagro,club-sportivo-independiente-rivadavia,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-c,3,"scorers as printed: Fernández, Carrera (2) - Czornomaz"
+2002-02-26,club-sportivo-independiente-rivadavia,club-atletico-san-martin-san-juan,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-c,4,
+2002-02-26,huracan-tres-arroyos-ar-unresolved,godoy-cruz-antonio-tomba,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-c,4,"scorers as printed: García, Flores - De la Vega (2)"
+2002-02-26,villa-mitre-ar-unresolved,gimnasia-y-esgrima-de-jujuy,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-c,4,scorers as printed: Álvarez
+2002-02-27,club-almagro,club-atletico-defensores-de-belgrano,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-c,4,scorers as printed: Aquino (pen)
+2002-03-02,club-atletico-defensores-de-belgrano,villa-mitre-ar-unresolved,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-c,5,"scorers as printed: Cochas (2), Bedrossián"
+2002-03-03,club-atletico-san-martin-san-juan,club-almagro,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-c,5,"scorers as printed: Menéndez, Soler (2, 1 pen)"
+2002-03-03,gimnasia-y-esgrima-de-jujuy,huracan-tres-arroyos-ar-unresolved,1,3,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-c,5,"scorers as printed: Juárez (pen) - García, Abad, Nicotra"
+2002-03-06,godoy-cruz-antonio-tomba,club-sportivo-independiente-rivadavia,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-c,5,scorers as printed: Caiafa (2) - Czornomaz
+2002-03-08,club-atletico-san-martin-san-juan,club-atletico-defensores-de-belgrano,4,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-c,6,"scorers as printed: Laciar, Menéndez, Berza (pen), González - Vilariño, Bedrossián"
+2002-03-09,club-almagro,godoy-cruz-antonio-tomba,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-c,6,scorers as printed: Abaurre
+2002-03-09,club-sportivo-independiente-rivadavia,gimnasia-y-esgrima-de-jujuy,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-c,6,
+2002-03-09,huracan-tres-arroyos-ar-unresolved,villa-mitre-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-c,6,scorers as printed: García (pen) - Álvarez
+2002-03-12,club-atletico-defensores-de-belgrano,huracan-tres-arroyos-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-c,7,"scorers as printed: Cochas, Ayala"
+2002-03-12,villa-mitre-ar-unresolved,club-sportivo-independiente-rivadavia,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-c,7,"scorers as printed: Coronel, Fuhr - Trimarchi"
+2002-03-12,godoy-cruz-antonio-tomba,club-atletico-san-martin-san-juan,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-c,7,scorers as printed: Lencina
+2002-03-13,gimnasia-y-esgrima-de-jujuy,club-almagro,3,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-c,7,"scorers as printed: Juárez, Saccone, Piro - Demus (2)"
+2002-03-16,godoy-cruz-antonio-tomba,club-atletico-defensores-de-belgrano,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-c,8,"scorers as printed: Iglesias, Abaurre"
+2002-03-16,villa-mitre-ar-unresolved,club-almagro,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-c,8,"scorers as printed: Minor, Berra - Demus, Cáceres Silva"
+2002-03-17,huracan-tres-arroyos-ar-unresolved,club-sportivo-independiente-rivadavia,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-c,8,"scorers as printed: Harezza - Guerra, Araujo"
+2002-03-18,gimnasia-y-esgrima-de-jujuy,club-atletico-san-martin-san-juan,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-c,8,scorers as printed: González
+2002-03-23,club-atletico-defensores-de-belgrano,club-sportivo-independiente-rivadavia,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-c,9,"scorers as printed: Rodríguez, Rivadeneira, Pereyra"
+2002-03-23,club-almagro,huracan-tres-arroyos-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-c,9,"scorers as printed: Figueroa, Abad"
+2002-03-23,godoy-cruz-antonio-tomba,gimnasia-y-esgrima-de-jujuy,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-c,9,scorers as printed: Cabrera (2)
+2002-03-24,club-atletico-san-martin-san-juan,villa-mitre-ar-unresolved,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-c,9,"scorers as printed: Laciar - Hidalgo, Álvarez"
+2002-03-28,huracan-tres-arroyos-ar-unresolved,club-atletico-san-martin-san-juan,3,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-c,10,"scorers as printed: García (3) - Soler, Aballay"
+2002-03-30,gimnasia-y-esgrima-de-jujuy,club-atletico-defensores-de-belgrano,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-c,10,"scorers as printed: Juárez (pen), Casartelli - Bedrossián"
+2002-03-30,villa-mitre-ar-unresolved,godoy-cruz-antonio-tomba,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-c,10,scorers as printed: De la Vega
+2002-03-31,club-sportivo-independiente-rivadavia,club-almagro,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-c,10,scorers as printed: Trimarchi
+2002-04-04,godoy-cruz-antonio-tomba,huracan-tres-arroyos-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-c,11,scorers as printed: Nasta - Flores
+2002-04-04,club-atletico-san-martin-san-juan,club-sportivo-independiente-rivadavia,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-c,11,scorers as printed: Menéndez (2)
+2002-04-04,gimnasia-y-esgrima-de-jujuy,villa-mitre-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-c,11,scorers as printed: Martínez (pen)
+2002-04-06,club-atletico-defensores-de-belgrano,club-almagro,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-c,11,"scorers as printed: Comba (pen), Bedrossián - Carrera"
+2002-04-09,villa-mitre-ar-unresolved,club-atletico-defensores-de-belgrano,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-c,12,"scorers as printed: Martínez (pen), Paz"
+2002-04-09,huracan-tres-arroyos-ar-unresolved,gimnasia-y-esgrima-de-jujuy,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-c,12,"scorers as printed: Hareza, Orellano, Flores - Estrada"
+2002-04-09,club-sportivo-independiente-rivadavia,godoy-cruz-antonio-tomba,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-c,12,scorers as printed: A. Abaurre
+2002-04-10,club-almagro,club-atletico-san-martin-san-juan,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-c,12,"scorers as printed: Fernández (2), López - Soler"
+2002-04-13,godoy-cruz-antonio-tomba,club-almagro,3,5,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-c,13,"scorers as printed: Torresi (pen, Reinoso, Nasta - Demus (2), Cáceres, Meloño, López"
+2002-04-13,gimnasia-y-esgrima-de-jujuy,club-sportivo-independiente-rivadavia,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-c,13,"scorers as printed: González (2), Saccone"
+2002-04-13,villa-mitre-ar-unresolved,huracan-tres-arroyos-ar-unresolved,2,3,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-c,13,"scorers as printed: Hidalgo, Fuhr - García (2), D'Alessandro"
+2002-04-15,club-atletico-defensores-de-belgrano,club-atletico-san-martin-san-juan,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-c,13,"scorers as printed: Bedrossián (2) - Soler, Gómez"
+2002-04-18,huracan-tres-arroyos-ar-unresolved,club-atletico-defensores-de-belgrano,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-c,14,"scorers as printed: García, Izquierdo - Comba"
+2002-04-20,club-sportivo-independiente-rivadavia,villa-mitre-ar-unresolved,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-c,14,"scorers as printed: Paratore, Araujo - Paz (2)"
+2002-04-20,club-almagro,gimnasia-y-esgrima-de-jujuy,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-c,14,scorers as printed: Garnier
+2002-04-20,club-atletico-san-martin-san-juan,godoy-cruz-antonio-tomba,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-02.html,,torneo-clausura-group-c,14,scorers as printed: Berza - Abaurre

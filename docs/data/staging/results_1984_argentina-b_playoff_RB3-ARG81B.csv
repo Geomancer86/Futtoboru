@@ -1,0 +1,15 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+1984-11-23,argentino-rosario-ar-unresolved,gimnasia-y-esgrima-la-plata,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-84.html,Rosario Central,second-promotion-playoff,qf-leg1,
+1984-11-24,club-atletico-defensores-de-belgrano,club-atletico-tigre,4,1,,SRC:https://www.rsssf.org/tablesa/arg2-84.html,Ferro Carril Oeste,second-promotion-playoff,qf-leg1,
+1984-11-24,club-deportivo-moron,racing-club-avellaneda,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-84.html,Vélez Sarsfield,second-promotion-playoff,qf-leg1,
+1984-11-24,club-atletico-lanus,nueva-chicago,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-84.html,,second-promotion-playoff,qf-leg1,
+1984-12-01,gimnasia-y-esgrima-la-plata,argentino-rosario-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-84.html,,second-promotion-playoff,qf-leg2,
+1984-12-01,club-atletico-tigre,club-atletico-defensores-de-belgrano,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-84.html,,second-promotion-playoff,qf-leg2,
+1984-12-01,racing-club-avellaneda,club-deportivo-moron,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-84.html,Vélez Sarsfield,second-promotion-playoff,qf-leg2,
+1984-12-05,nueva-chicago,club-atletico-lanus,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-84.html,,second-promotion-playoff,qf-leg2,continued match after suspension in 57' of the 1984-12-01 match (partial 0-0 not stored)
+1984-12-08,club-atletico-defensores-de-belgrano,gimnasia-y-esgrima-la-plata,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-84.html,River Plate,second-promotion-playoff,sf-leg1,
+1984-12-08,racing-club-avellaneda,club-atletico-lanus,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-84.html,Vélez Sarsfield,second-promotion-playoff,sf-leg1,
+1984-12-15,gimnasia-y-esgrima-la-plata,club-atletico-defensores-de-belgrano,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-84.html,,second-promotion-playoff,sf-leg2,
+1984-12-20,club-atletico-lanus,racing-club-avellaneda,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-84.html,Atlanta,second-promotion-playoff,sf-leg2,Suspended in 87'; continued match after suspension in 45' of the 1984-12-15 match (partial 0-1 not stored)
+1984-12-27,racing-club-avellaneda,gimnasia-y-esgrima-la-plata,1,3,,SRC:https://www.rsssf.org/tablesa/arg2-84.html,,second-promotion-playoff,final-leg1,
+1984-12-30,gimnasia-y-esgrima-la-plata,racing-club-avellaneda,4,2,,SRC:https://www.rsssf.org/tablesa/arg2-84.html,,second-promotion-playoff,final-leg2,

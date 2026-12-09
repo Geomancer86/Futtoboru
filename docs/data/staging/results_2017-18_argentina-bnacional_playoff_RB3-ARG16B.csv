@@ -1,0 +1,12 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2018-05-04,club-almagro,aldosivi,1,3,,SRC:https://www.rsssf.org/tablesa/arg2018.html,"Viaducto Julio Humberto Grondona, Sarandí, B",championship-playoff,match,
+2018-05-06,brown-de-adrogue-1965,club-atletico-de-rafaela,0,0,,SRC:https://www.rsssf.org/tablesa/arg2018.html,"Lorenzo Arandilla, Adrogué, B",reducido,quarterfinals,
+2018-05-06,club-atletico-san-martin-tucuman,villa-dalmine,3,3,,SRC:https://www.rsssf.org/tablesa/arg2018.html,"La Ciudadela, San Miguel de Tucumán, T",reducido,quarterfinals,
+2018-05-06,club-atletico-sarmiento-junin,instituto-atletico-central-cordoba,0,0,,SRC:https://www.rsssf.org/tablesa/arg2018.html,"Eva Perón, Junín, B",reducido,quarterfinals,
+2018-05-08,club-almagro,club-agropecuario-argentino,0,2,,SRC:https://www.rsssf.org/tablesa/arg2018.html,"Tres de Febrero, José Ingenieros, B",reducido,quarterfinals,
+2018-05-13,club-atletico-sarmiento-junin,brown-de-adrogue-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg2018.html,"Eva Perón, Junín, B",reducido,semifinals-leg1,
+2018-05-13,club-agropecuario-argentino,club-atletico-san-martin-tucuman,0,0,,SRC:https://www.rsssf.org/tablesa/arg2018.html,"Ofelia Rosenzuaig, Carlos Casares, B",reducido,semifinals-leg1,
+2018-05-20,brown-de-adrogue-1965,club-atletico-sarmiento-junin,2,4,,SRC:https://www.rsssf.org/tablesa/arg2018.html,"Lorenzo Arandilla, Adrogué, B",reducido,semifinals-leg2,
+2018-05-20,club-atletico-san-martin-tucuman,club-agropecuario-argentino,3,0,,SRC:https://www.rsssf.org/tablesa/arg2018.html,"La Ciudadela, San Miguel de Tucumán, T",reducido,semifinals-leg2,
+2018-05-27,club-atletico-sarmiento-junin,club-atletico-san-martin-tucuman,1,0,,SRC:https://www.rsssf.org/tablesa/arg2018.html,"Eva Perón, Junín, B",reducido,final-leg1,
+2018-06-03,club-atletico-san-martin-tucuman,club-atletico-sarmiento-junin,5,1,,SRC:https://www.rsssf.org/tablesa/arg2018.html,"La Ciudadela, San Miguel de Tucumán, T",reducido,final-leg2,

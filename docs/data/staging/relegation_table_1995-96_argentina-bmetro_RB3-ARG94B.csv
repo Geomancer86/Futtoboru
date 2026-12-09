@@ -1,0 +1,20 @@
+season,pos,club_id,pts_1993-94,pts_1994-95,pts_1995-96,pts_total,matches_played,average,status,source,average_computed
+1995-96,1,deportivo-italiano-buenos-aires,,,49,49,36,1.361,,SRC:https://www.rsssf.org/tablesa/arg3-96.html,1.3611
+1995-96,2,club-atletico-temperley,,,46,46,36,1.278,,SRC:https://www.rsssf.org/tablesa/arg3-96.html,1.2778
+1995-96,3,club-atletico-sarmiento-junin,,41,43,84,70,1.200,,SRC:https://www.rsssf.org/tablesa/arg3-96.html,1.2000
+1995-96,4,talleres-remedios-de-escalada,,,41,41,36,1.139,,SRC:https://www.rsssf.org/tablesa/arg3-96.html,1.1389
+1995-96,5,club-tristan-suarez,,,40,40,36,1.111,,SRC:https://www.rsssf.org/tablesa/arg3-96.html,1.1111
+1995-96,6,defensa-y-justicia,40,41,31,112,104,1.077,,SRC:https://www.rsssf.org/tablesa/arg3-96.html,1.0769
+1995-96,7,club-almagro,27,37,47,111,104,1.067,,SRC:https://www.rsssf.org/tablesa/arg3-96.html,1.0673
+1995-96,8,estudiantes-buenos-aires,29,30,48,107,104,1.029,,SRC:https://www.rsssf.org/tablesa/arg3-96.html,1.0288
+1995-96,9,club-atletico-san-miguel,30,35,42,107,104,1.029,,SRC:https://www.rsssf.org/tablesa/arg3-96.html,1.0288
+1995-96,10,deportivo-laferrere-ar-unresolved,,,36,36,36,1.000,,SRC:https://www.rsssf.org/tablesa/arg3-96.html,1.0000
+1995-96,11,club-atletico-defensores-de-belgrano,35,36,31,102,104,0.981,,SRC:https://www.rsssf.org/tablesa/arg3-96.html,0.9808
+1995-96,12,argentino-de-quilmes,34,37,31,102,104,0.981,,SRC:https://www.rsssf.org/tablesa/arg3-96.html,0.9808
+1995-96,13,club-el-porvenir,36,30,31,97,104,0.937,"printed average 0,937, total/matches = 0.9327",SRC:https://www.rsssf.org/tablesa/arg3-96.html,0.9327
+1995-96,14,argentino-de-rosario-ar-unresolved,29,37,31,97,104,0.937,"printed average 0,937, total/matches = 0.9327",SRC:https://www.rsssf.org/tablesa/arg3-96.html,0.9327
+1995-96,15,sportivo-dock-sud,26,44,27,97,104,0.933,,SRC:https://www.rsssf.org/tablesa/arg3-96.html,0.9327
+1995-96,16,deportivo-armenio-ar-unresolved,39,25,28,92,104,0.885,,SRC:https://www.rsssf.org/tablesa/arg3-96.html,0.8846
+1995-96,17,club-atletico-defensores-unidos,,30,30,60,70,0.857,,SRC:https://www.rsssf.org/tablesa/arg3-96.html,0.8571
+1995-96,18,defensores-de-cambaceres-1965,29,25,28,82,104,0.788,Relegation tournament,SRC:https://www.rsssf.org/tablesa/arg3-96.html,0.7885
+1995-96,19,club-atletico-colegiales-argentina,29,27,18,74,104,0.711,Relegation tournament,SRC:https://www.rsssf.org/tablesa/arg3-96.html,0.7115

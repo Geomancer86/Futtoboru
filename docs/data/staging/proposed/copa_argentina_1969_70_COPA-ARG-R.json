@@ -1,0 +1,922 @@
+{
+  "batch": "COPA-ARG-R",
+  "topic": "Copa Argentina 1969 and 1970: participants and bracket",
+  "method": "Two reads per value (WebFetch; second request asked for exact rows). Status per record. Page text is data.",
+  "sources": [
+    "https://es.wikipedia.org/wiki/Copa_Argentina_1969",
+    "https://es.wikipedia.org/wiki/Copa_Argentina_1970",
+    "https://rsssf.org/tablesa/argcup69.html",
+    "https://rsssf.org/tablesa/argcup70.html"
+  ],
+  "club_id_basis": "season-1965 clubs.json on origin/develop. No invited interior club exists in the 1965 pack. 'All Boys (SR)' is NOT pack all-boys (a Buenos Aires club). Primera Quilmes = quilmes-cricket-club; Quilmes (MdP) not mapped.",
+  "1969": {
+    "teams": 32,
+    "primera_19_pack_ids": {
+      "Argentinos Juniors": "argentinos-juniors",
+      "Atlanta": "club-atletico-atlanta",
+      "Banfield": "banfield-athletic-club",
+      "Boca Juniors": "boca-juniors",
+      "Chacarita Juniors": "chacarita-juniors",
+      "Colón": "colon-santa-fe",
+      "Deportivo Morón": "club-deportivo-moron",
+      "Gimnasia y Esgrima La Plata": "gimnasia-y-esgrima-la-plata",
+      "Huracán": "club-atletico-huracan",
+      "Independiente": "club-atletico-independiente",
+      "Lanús": "club-atletico-lanus",
+      "Los Andes": "club-atletico-los-andes",
+      "Newell's Old Boys": "newells-old-boys",
+      "Platense": "platense",
+      "Quilmes": "quilmes-cricket-club",
+      "Racing Club": "racing-club-avellaneda",
+      "Rosario Central": "rosario-central",
+      "San Lorenzo": "san-lorenzo-de-almagro",
+      "Unión": "club-atletico-union-santa-fe"
+    },
+    "primera_b_pack_ids": {
+      "Almagro": "club-almagro"
+    },
+    "invited_interior_12": [
+      {
+        "name": "All Boys (SR)",
+        "city": "Santa Rosa (RSSSF)",
+        "province_flag": "La Pampa",
+        "pack_club_id": null,
+        "status": "12 names verified (2 es wiki reads identical); city only where printed; league not printed (es wiki prints only the header 'Ligas regionales del interior')"
+      },
+      {
+        "name": "Altos Hornos Zapla",
+        "city": "Palpalá (RSSSF)",
+        "province_flag": "Jujuy",
+        "pack_club_id": null,
+        "status": "12 names verified (2 es wiki reads identical); city only where printed; league not printed (es wiki prints only the header 'Ligas regionales del interior')"
+      },
+      {
+        "name": "Américo Tesorieri (Catamarca)",
+        "city": "Catamarca (es wiki label; flag file La Rioja)",
+        "province_flag": "Catamarca/La Rioja",
+        "pack_club_id": null,
+        "status": "12 names verified (2 es wiki reads identical); city only where printed; league not printed (es wiki prints only the header 'Ligas regionales del interior')"
+      },
+      {
+        "name": "Atlético Tucumán",
+        "city": "not printed",
+        "province_flag": "Tucumán",
+        "pack_club_id": null,
+        "status": "12 names verified (2 es wiki reads identical); city only where printed; league not printed (es wiki prints only the header 'Ligas regionales del interior')"
+      },
+      {
+        "name": "Central Norte (S)",
+        "city": "Salta (RSSSF)",
+        "province_flag": "Salta",
+        "pack_club_id": null,
+        "status": "12 names verified (2 es wiki reads identical); city only where printed; league not printed (es wiki prints only the header 'Ligas regionales del interior')"
+      },
+      {
+        "name": "Godoy Cruz",
+        "city": "Mendoza (RSSSF)",
+        "province_flag": "Mendoza",
+        "pack_club_id": null,
+        "status": "12 names verified (2 es wiki reads identical); city only where printed; league not printed (es wiki prints only the header 'Ligas regionales del interior')"
+      },
+      {
+        "name": "Guaraní Antonio Franco",
+        "city": "Posadas (RSSSF)",
+        "province_flag": "Misiones",
+        "pack_club_id": null,
+        "status": "12 names verified (2 es wiki reads identical); city only where printed; league not printed (es wiki prints only the header 'Ligas regionales del interior')"
+      },
+      {
+        "name": "Lipton",
+        "city": "Corrientes (RSSSF)",
+        "province_flag": "Corrientes",
+        "pack_club_id": null,
+        "status": "12 names verified (2 es wiki reads identical); city only where printed; league not printed (es wiki prints only the header 'Ligas regionales del interior')"
+      },
+      {
+        "name": "Los Andes (SJ)",
+        "city": "San Juan (RSSSF)",
+        "province_flag": "San Juan",
+        "pack_club_id": null,
+        "status": "12 names verified (2 es wiki reads identical); city only where printed; league not printed (es wiki prints only the header 'Ligas regionales del interior')"
+      },
+      {
+        "name": "Sportivo Belgrano (SF)",
+        "city": "San Francisco (abbreviation SF, not expanded by page)",
+        "province_flag": "Córdoba",
+        "pack_club_id": null,
+        "status": "12 names verified (2 es wiki reads identical); city only where printed; league not printed (es wiki prints only the header 'Ligas regionales del interior')"
+      },
+      {
+        "name": "Sporting (PA)",
+        "city": "Punta Alta (RSSSF)",
+        "province_flag": "Buenos Aires",
+        "pack_club_id": null,
+        "status": "12 names verified (2 es wiki reads identical); city only where printed; league not printed (es wiki prints only the header 'Ligas regionales del interior')"
+      },
+      {
+        "name": "Sarmiento (LB / SdE)",
+        "city": "Santiago del Estero",
+        "province_flag": "Santiago del Estero",
+        "pack_club_id": null,
+        "status": "12 names verified (2 es wiki reads identical); city only where printed; league not printed (es wiki prints only the header 'Ligas regionales del interior')"
+      }
+    ],
+    "rsssf_differs": "RSSSF 1969 (summarised read, twice) shows a regional preliminary stage (Dec 1968-Jan 1969) and eight groups A-H (6-20 Feb) with other interior clubs (Patronato, Chaco For Ever, General San Martin, Pacifico, Estudiantes (San Luis), Independiente (Trelew), Talleres Juniors, Sol de Mayo): differs from es wiki's straight 32-team knockout. Not re-readable beyond summaries; both kept.",
+    "bracket": [
+      {
+        "round": "dieciseisavos de final",
+        "team1": "Central Norte (Salta)",
+        "team2": "Atlanta",
+        "dates": "6 y 9 de febrero",
+        "leg1": "1-0",
+        "leg2": "0-3",
+        "aggregate": "1-3",
+        "advances": "Atlanta",
+        "status": "verified (es wiki, 2 reads agree)"
+      },
+      {
+        "round": "dieciseisavos de final",
+        "team1": "Altos Hornos Zapla",
+        "team2": "Almagro",
+        "dates": "6 y 9 de febrero",
+        "leg1": "2-2",
+        "leg2": "1-0",
+        "aggregate": "3-2",
+        "advances": "Altos Hornos Zapla",
+        "status": "verified (es wiki, 2 reads agree)"
+      },
+      {
+        "round": "dieciseisavos de final",
+        "team1": "Américo Tesorieri",
+        "team2": "San Lorenzo",
+        "dates": "6 y 8 de febrero",
+        "leg1": "0-5",
+        "leg2": "0-3",
+        "aggregate": "0-8",
+        "advances": "San Lorenzo",
+        "status": "verified (es wiki, 2 reads agree)"
+      },
+      {
+        "round": "dieciseisavos de final",
+        "team1": "Sportivo Belgrano",
+        "team2": "Argentinos Juniors",
+        "dates": "8 y 9 de febrero",
+        "leg1": "0-1",
+        "leg2": "1-1",
+        "aggregate": "1-2",
+        "advances": "Argentinos Juniors",
+        "status": "verified (es wiki, 2 reads agree)"
+      },
+      {
+        "round": "dieciseisavos de final",
+        "team1": "Lipton",
+        "team2": "Lanús",
+        "dates": "6 y 8 de febrero",
+        "leg1": "1-4",
+        "leg2": "3-5",
+        "aggregate": "4-9",
+        "advances": "Lanús",
+        "status": "verified (es wiki, 2 reads agree)"
+      },
+      {
+        "round": "dieciseisavos de final",
+        "team1": "Guaraní Antonio Franco",
+        "team2": "Gimnasia y Esgrima (LP)",
+        "dates": "6 y 9 de febrero",
+        "leg1": "2-0",
+        "leg2": "4-4",
+        "aggregate": "6-4",
+        "advances": "Guaraní Antonio Franco",
+        "status": "verified (es wiki, 2 reads agree)"
+      },
+      {
+        "round": "dieciseisavos de final",
+        "team1": "Rosario Central",
+        "team2": "Quilmes",
+        "dates": "5 y 7 de febrero",
+        "leg1": "3-2",
+        "leg2": "4-0",
+        "aggregate": "7-2",
+        "advances": "Rosario Central",
+        "status": "verified (es wiki, 2 reads agree)"
+      },
+      {
+        "round": "dieciseisavos de final",
+        "team1": "Newell's Old Boys",
+        "team2": "Banfield",
+        "dates": "6 y 9 de febrero",
+        "leg1": "0-1",
+        "leg2": "3-1",
+        "aggregate": "3-2",
+        "advances": "Newell's Old Boys",
+        "status": "verified (es wiki, 2 reads agree)"
+      },
+      {
+        "round": "dieciseisavos de final",
+        "team1": "Colón",
+        "team2": "Morón",
+        "dates": "5 y 8 de febrero",
+        "leg1": "1-1",
+        "leg2": "3-2",
+        "aggregate": "4-3",
+        "advances": "Colón",
+        "status": "verified (es wiki, 2 reads agree)"
+      },
+      {
+        "round": "dieciseisavos de final",
+        "team1": "Unión",
+        "team2": "Independiente",
+        "dates": "6 y 9 de febrero",
+        "leg1": "2-4",
+        "leg2": "1-1",
+        "aggregate": "3-5",
+        "advances": "Independiente",
+        "status": "verified (es wiki, 2 reads agree)"
+      },
+      {
+        "round": "dieciseisavos de final",
+        "team1": "Sporting (PA)",
+        "team2": "Huracán",
+        "dates": "6 y 8 de febrero",
+        "leg1": "1-2",
+        "leg2": "1-1",
+        "aggregate": "2-3",
+        "advances": "Huracán",
+        "status": "verified (es wiki, 2 reads agree)"
+      },
+      {
+        "round": "dieciseisavos de final",
+        "team1": "All Boys (SR)",
+        "team2": "Platense",
+        "dates": "6 y 10 de febrero",
+        "leg1": "0-1",
+        "leg2": "0-1",
+        "aggregate": "0-2",
+        "advances": "Platense",
+        "status": "verified (es wiki, 2 reads agree)"
+      },
+      {
+        "round": "dieciseisavos de final",
+        "team1": "Atlético Tucumán",
+        "team2": "Boca Juniors",
+        "dates": "6 y 9 de febrero",
+        "leg1": "2-3",
+        "leg2": "0-0",
+        "aggregate": "2-3",
+        "advances": "Boca Juniors",
+        "status": "verified (es wiki, 2 reads agree)"
+      },
+      {
+        "round": "dieciseisavos de final",
+        "team1": "Sarmiento (SdE)",
+        "team2": "Los Andes",
+        "dates": "6 y 10 de febrero",
+        "leg1": "2-0",
+        "leg2": "0-1",
+        "aggregate": "2-1",
+        "advances": "Sarmiento (SdE)",
+        "status": "verified (es wiki, 2 reads agree)",
+        "note": "Same club (Sarmiento, Santiago del Estero) printed '(SdE)' in the dieciseisavos table and '(LB)' in the participant list and octavos; label differs, both kept. es wiki prints Equipo 2 of the dieciseisavos row as 'Los Andes' (read twice)."
+      },
+      {
+        "round": "dieciseisavos de final",
+        "team1": "Godoy Cruz",
+        "team2": "Chacarita Juniors",
+        "dates": "7 y 10 de febrero",
+        "leg1": "1-3",
+        "leg2": "2-3",
+        "aggregate": "3-6",
+        "advances": "Chacarita Juniors",
+        "status": "verified (es wiki, 2 reads agree)"
+      },
+      {
+        "round": "dieciseisavos de final",
+        "team1": "Los Andes (SJ)",
+        "team2": "Racing Club",
+        "dates": "6 y 10 de febrero",
+        "leg1": "1-2",
+        "leg2": "1-1",
+        "aggregate": "2-3",
+        "advances": "Racing Club",
+        "status": "verified (es wiki, 2 reads agree)"
+      },
+      {
+        "round": "octavos de final",
+        "team1": "Lanús",
+        "team2": "Guaraní A. Franco",
+        "dates": "12 y 15 de febrero",
+        "leg1": "4-0",
+        "leg2": "3-4",
+        "aggregate": "7-4",
+        "advances": "Lanús",
+        "status": "verified (es wiki, 2 reads agree)"
+      },
+      {
+        "round": "octavos de final",
+        "team1": "Newell's Old Boys",
+        "team2": "Rosario Central",
+        "dates": "12 y 15 de febrero",
+        "leg1": "0-0",
+        "leg2": "2-3",
+        "aggregate": "2-3",
+        "advances": "Rosario Central",
+        "status": "verified (es wiki, 2 reads agree)"
+      },
+      {
+        "round": "octavos de final",
+        "team1": "Altos Hornos Zapla",
+        "team2": "Atlanta",
+        "dates": "13 y 15 de febrero",
+        "leg1": "0-3",
+        "leg2": "1-2",
+        "aggregate": "1-5",
+        "advances": "Atlanta",
+        "status": "verified (es wiki, 2 reads agree)"
+      },
+      {
+        "round": "octavos de final",
+        "team1": "San Lorenzo",
+        "team2": "Argentinos Juniors",
+        "dates": "12 y 15 de febrero",
+        "leg1": "1-0",
+        "leg2": "3-0",
+        "aggregate": "4-0",
+        "advances": "San Lorenzo",
+        "status": "verified (es wiki, 2 reads agree)"
+      },
+      {
+        "round": "octavos de final",
+        "team1": "Sarmiento (LB)",
+        "team2": "Boca Juniors",
+        "dates": "12 y 14 de febrero",
+        "leg1": "1-3",
+        "leg2": "2-4",
+        "aggregate": "3-7",
+        "advances": "Boca Juniors",
+        "status": "verified (es wiki, 2 reads agree)",
+        "note": "Same club (Sarmiento, Santiago del Estero) printed '(SdE)' in the dieciseisavos table and '(LB)' in the participant list and octavos; label differs, both kept. es wiki prints Equipo 2 of the dieciseisavos row as 'Los Andes' (read twice)."
+      },
+      {
+        "round": "octavos de final",
+        "team1": "Chacarita Juniors",
+        "team2": "Racing",
+        "dates": "12 y 15 de febrero",
+        "leg1": "3-1",
+        "leg2": "2-2",
+        "aggregate": "5-3",
+        "advances": "Chacarita Juniors",
+        "status": "verified (es wiki, 2 reads agree)"
+      },
+      {
+        "round": "octavos de final",
+        "team1": "Huracán",
+        "team2": "Platense",
+        "dates": "13 y 20 de febrero",
+        "leg1": "2-4",
+        "leg2": "3-0",
+        "aggregate": "5-4",
+        "advances": "Huracán",
+        "status": "verified (es wiki, 2 reads agree)"
+      },
+      {
+        "round": "octavos de final",
+        "team1": "Colón",
+        "team2": "Independiente",
+        "dates": "12 y 15 de febrero",
+        "leg1": "1-3",
+        "leg2": "5-1",
+        "aggregate": "6-4",
+        "advances": "Colón",
+        "status": "verified (es wiki, 2 reads agree)"
+      },
+      {
+        "round": "cuartos de final",
+        "team1": "Lanús",
+        "team2": "Rosario Central",
+        "dates": "9 y 13 de julio",
+        "leg1": "0-2",
+        "leg2": "1-3",
+        "aggregate": "1-5",
+        "advances": "Rosario Central",
+        "status": "verified (es wiki, 2 reads agree)"
+      },
+      {
+        "round": "cuartos de final",
+        "team1": "Atlanta",
+        "team2": "San Lorenzo",
+        "dates": "11 y 13 de julio",
+        "leg1": "0-1",
+        "leg2": "2-0",
+        "aggregate": "2-1",
+        "advances": "Atlanta",
+        "status": "verified (es wiki, 2 reads agree)"
+      },
+      {
+        "round": "cuartos de final",
+        "team1": "Boca Juniors",
+        "team2": "Chacarita Juniors",
+        "dates": "9 y 13 de julio",
+        "leg1": "0-1",
+        "leg2": "3-1",
+        "aggregate": "3-2",
+        "advances": "Boca Juniors",
+        "status": "verified (es wiki, 2 reads agree)"
+      },
+      {
+        "round": "cuartos de final",
+        "team1": "Huracán",
+        "team2": "Colón",
+        "dates": "9 y 13 de julio",
+        "leg1": "0-1",
+        "leg2": "3-2",
+        "aggregate": "(2) 3-3 (3) penales",
+        "advances": "Colón",
+        "status": "es wiki read twice agrees (Colon on penalties); RSSSF 1969 summary says Huracan advanced yet also has Colon in the semi: differs, RSSSF read garbled, keep both"
+      },
+      {
+        "round": "semifinales",
+        "team1": "Rosario Central",
+        "team2": "Atlanta",
+        "dates": "17 y 20 de julio",
+        "leg1": "1-2",
+        "leg2": "1-2",
+        "aggregate": "2-4",
+        "advances": "Atlanta",
+        "status": "verified (es wiki, 2 reads agree)"
+      },
+      {
+        "round": "semifinales",
+        "team1": "Boca Juniors",
+        "team2": "Colón",
+        "dates": "16 y 20 de julio",
+        "leg1": "5-0",
+        "leg2": "1-0",
+        "aggregate": "6-0",
+        "advances": "Boca Juniors",
+        "status": "verified (es wiki, 2 reads agree)"
+      },
+      {
+        "round": "final",
+        "team1": "Atlanta",
+        "team2": "Boca Juniors",
+        "dates": "23 y 27 de julio (El Gasómetro)",
+        "leg1": "1-3",
+        "leg2": "1-0",
+        "aggregate": "2-3",
+        "advances": "Boca Juniors",
+        "status": "verified (es wiki, 2 reads agree)"
+      }
+    ]
+  },
+  "1970": {
+    "teams": 32,
+    "primera_18_pack_ids": {
+      "Argentinos Juniors": "argentinos-juniors",
+      "Atlanta": "club-atletico-atlanta",
+      "Banfield": "banfield-athletic-club",
+      "Chacarita Juniors": "chacarita-juniors",
+      "Colón": "colon-santa-fe",
+      "Gimnasia y Esgrima La Plata": "gimnasia-y-esgrima-la-plata",
+      "Huracán": "club-atletico-huracan",
+      "Independiente": "club-atletico-independiente",
+      "Lanús": "club-atletico-lanus",
+      "Los Andes": "club-atletico-los-andes",
+      "Newell's Old Boys": "newells-old-boys",
+      "Platense": "platense",
+      "Quilmes": "quilmes-cricket-club",
+      "Racing Club": "racing-club-avellaneda",
+      "Rosario Central": "rosario-central",
+      "San Lorenzo": "san-lorenzo-de-almagro",
+      "Unión": "club-atletico-union-santa-fe",
+      "Vélez Sarsfield": "velez-sarsfield"
+    },
+    "primera_b_pack_ids": {
+      "Ferro Carril Oeste": "ferro-carril-oeste"
+    },
+    "invited_interior_13": [
+      {
+        "name": "All Boys (SR)",
+        "province_flag": "La Pampa",
+        "pack_club_id": null,
+        "status": "13 names verified (2 es wiki reads identical); city and league not printed"
+      },
+      {
+        "name": "Atenas (ST)",
+        "province_flag": "Santa Fe",
+        "pack_club_id": null,
+        "status": "13 names verified (2 es wiki reads identical); city and league not printed"
+      },
+      {
+        "name": "Argentinos del Norte",
+        "province_flag": "Tucumán",
+        "pack_club_id": null,
+        "status": "13 names verified (2 es wiki reads identical); city and league not printed"
+      },
+      {
+        "name": "Bartolomé Mitre (P)",
+        "province_flag": "Misiones",
+        "pack_club_id": null,
+        "status": "13 names verified (2 es wiki reads identical); city and league not printed"
+      },
+      {
+        "name": "Central Norte",
+        "province_flag": "Salta",
+        "pack_club_id": null,
+        "status": "13 names verified (2 es wiki reads identical); city and league not printed"
+      },
+      {
+        "name": "Central Norte Argentino",
+        "province_flag": "Chaco",
+        "pack_club_id": null,
+        "status": "13 names verified (2 es wiki reads identical); city and league not printed"
+      },
+      {
+        "name": "Colón Juniors",
+        "province_flag": "San Juan",
+        "pack_club_id": null,
+        "status": "13 names verified (2 es wiki reads identical); city and league not printed"
+      },
+      {
+        "name": "Instituto",
+        "province_flag": "Córdoba",
+        "pack_club_id": null,
+        "status": "13 names verified (2 es wiki reads identical); city and league not printed"
+      },
+      {
+        "name": "Juventud Unida (SL)",
+        "province_flag": "San Luis",
+        "pack_club_id": null,
+        "status": "13 names verified (2 es wiki reads identical); city and league not printed"
+      },
+      {
+        "name": "Mitre (SdE)",
+        "province_flag": "Santiago del Estero",
+        "pack_club_id": null,
+        "status": "13 names verified (2 es wiki reads identical); city and league not printed"
+      },
+      {
+        "name": "Atlético Palmira",
+        "province_flag": "Mendoza",
+        "pack_club_id": null,
+        "status": "13 names verified (2 es wiki reads identical); city and league not printed"
+      },
+      {
+        "name": "Quilmes (MdP)",
+        "province_flag": "Buenos Aires (Mar del Plata)",
+        "pack_club_id": null,
+        "status": "13 names verified (2 es wiki reads identical); city and league not printed"
+      },
+      {
+        "name": "Rosario Puerto Belgrano",
+        "province_flag": "Buenos Aires",
+        "pack_club_id": null,
+        "status": "13 names verified (2 es wiki reads identical); city and league not printed"
+      }
+    ],
+    "final_status": "first leg 2-2 at Atlanta, 3 Mar 1971 (RSSSF); return never played; no champion",
+    "bracket_note": "Dieciseisavos: es wiki table, 2 reads identical. Octavos onward: es wiki bracket diagram flattened, NOT re-readable; rounds come from RSSSF raw lines. RSSSF dates the second round March 1971 whereas es wiki's round header says 11-15 March 1970: differs, both kept.",
+    "bracket": [
+      {
+        "round": "dieciseisavos de final",
+        "team1": "All Boys (SR)",
+        "team2": "Gimnasia y Esgrima (LP)",
+        "dates": "4 y 7 de marzo",
+        "leg1": "3-1",
+        "leg2": "1-2",
+        "aggregate": "4-3",
+        "advances": "All Boys (SR)",
+        "status": "verified (es wiki dieciseisavos table, 2 reads identical)"
+      },
+      {
+        "round": "dieciseisavos de final",
+        "team1": "Juventud Unida (SL)",
+        "team2": "Atlanta",
+        "dates": "4 y 7 de marzo",
+        "leg1": "0-0",
+        "leg2": "0-2",
+        "aggregate": "0-2",
+        "advances": "Atlanta",
+        "status": "verified (es wiki dieciseisavos table, 2 reads identical)"
+      },
+      {
+        "round": "dieciseisavos de final",
+        "team1": "Quilmes (MdP)",
+        "team2": "Argentinos Juniors",
+        "dates": "4 y 7 de marzo",
+        "leg1": "0-2",
+        "leg2": "1-2",
+        "aggregate": "1-4",
+        "advances": "Argentinos Juniors",
+        "status": "verified (es wiki dieciseisavos table, 2 reads identical)"
+      },
+      {
+        "round": "dieciseisavos de final",
+        "team1": "Rosario Puerto Belgrano",
+        "team2": "Platense",
+        "dates": "4 y 7 de marzo",
+        "leg1": "3-2",
+        "leg2": "0-2",
+        "aggregate": "3-4",
+        "advances": "Platense",
+        "status": "verified (es wiki dieciseisavos table, 2 reads identical)"
+      },
+      {
+        "round": "dieciseisavos de final",
+        "team1": "Huracán",
+        "team2": "Rosario Central",
+        "dates": "4 y 7 de marzo",
+        "leg1": "2-4",
+        "leg2": "1-1",
+        "aggregate": "3-5",
+        "advances": "Rosario Central",
+        "status": "differs: es wiki (2 reads) lists Huracán first (2-4, 1-1); RSSSF raw read: Rosario Central 4-2 Huracán [Mar 4], Huracán 1-1 Rosario Central [Mar 7]. Same aggregate 3-5 Central; venue order differs. Keep both."
+      },
+      {
+        "round": "dieciseisavos de final",
+        "team1": "Los Andes",
+        "team2": "Newell's Old Boys",
+        "dates": "5 y 8 de marzo",
+        "leg1": "0-0",
+        "leg2": "0-0",
+        "aggregate": "(2) 0-0 (4) penales",
+        "advances": "Newell's Old Boys",
+        "status": "verified (es wiki dieciseisavos table, 2 reads identical); RSSSF agrees on the penalty winner"
+      },
+      {
+        "round": "dieciseisavos de final",
+        "team1": "Colón",
+        "team2": "Atenas (ST)",
+        "dates": "4 y 7 de marzo",
+        "leg1": "3-2",
+        "leg2": "3-0",
+        "aggregate": "6-2",
+        "advances": "Colón",
+        "status": "verified (es wiki dieciseisavos table, 2 reads identical)"
+      },
+      {
+        "round": "dieciseisavos de final",
+        "team1": "San Lorenzo",
+        "team2": "Unión",
+        "dates": "5 y 8 de marzo",
+        "leg1": "2-2",
+        "leg2": "1-0",
+        "aggregate": "3-2",
+        "advances": "San Lorenzo",
+        "status": "verified: es wiki 2-2 / 1-0 (3-2), RSSSF raw-line read Unión 2-2 San Lorenzo [Mar 5], San Lorenzo 1-0 Unión [Mar 8]. (An earlier summarised RSSSF read said 0-1: superseded by the raw-line read.)"
+      },
+      {
+        "round": "dieciseisavos de final",
+        "team1": "Atlético Palmira",
+        "team2": "Independiente",
+        "dates": "4 y 7 de marzo",
+        "leg1": "3-1",
+        "leg2": "2-2",
+        "aggregate": "5-3",
+        "advances": "Atlético Palmira",
+        "status": "verified (es wiki dieciseisavos table, 2 reads identical)"
+      },
+      {
+        "round": "dieciseisavos de final",
+        "team1": "Colón Juniors",
+        "team2": "Lanús",
+        "dates": "4 y 7 de marzo",
+        "leg1": "2-3",
+        "leg2": "2-4",
+        "aggregate": "4-7",
+        "advances": "Lanús",
+        "status": "verified (es wiki dieciseisavos table, 2 reads identical)"
+      },
+      {
+        "round": "dieciseisavos de final",
+        "team1": "Central Norte Argentino",
+        "team2": "Racing Club",
+        "dates": "4 y 7 de marzo",
+        "leg1": "0-1",
+        "leg2": "3-3",
+        "aggregate": "3-4",
+        "advances": "Racing Club",
+        "status": "verified (es wiki dieciseisavos table, 2 reads identical)"
+      },
+      {
+        "round": "dieciseisavos de final",
+        "team1": "Bartolomé Mitre (P)",
+        "team2": "Ferro Carril Oeste",
+        "dates": "4 y 7 de marzo",
+        "leg1": "1-2",
+        "leg2": "1-1",
+        "aggregate": "2-3",
+        "advances": "Ferro Carril Oeste",
+        "status": "verified (es wiki dieciseisavos table, 2 reads identical)"
+      },
+      {
+        "round": "dieciseisavos de final",
+        "team1": "Mitre (SdE)",
+        "team2": "Banfield",
+        "dates": "5 y 7 de marzo",
+        "leg1": "0-0",
+        "leg2": "2-1",
+        "aggregate": "2-1",
+        "advances": "Mitre (SdE)",
+        "status": "verified (es wiki dieciseisavos table, 2 reads identical)"
+      },
+      {
+        "round": "dieciseisavos de final",
+        "team1": "Central Norte",
+        "team2": "Chacarita Juniors",
+        "dates": "4 y 8 de marzo",
+        "leg1": "0-3",
+        "leg2": "1-4",
+        "aggregate": "1-7",
+        "advances": "Chacarita Juniors",
+        "status": "verified (es wiki dieciseisavos table, 2 reads identical)"
+      },
+      {
+        "round": "dieciseisavos de final",
+        "team1": "Instituto",
+        "team2": "Quilmes",
+        "dates": "5 y 8 de marzo",
+        "leg1": "0-0",
+        "leg2": "4-1",
+        "aggregate": "4-1",
+        "advances": "Instituto",
+        "status": "verified (es wiki dieciseisavos table, 2 reads identical)"
+      },
+      {
+        "round": "dieciseisavos de final",
+        "team1": "Argentinos del Norte",
+        "team2": "Vélez Sarsfield",
+        "dates": "4 y 6 de marzo",
+        "leg1": "1-0",
+        "leg2": "1-2",
+        "aggregate": "(3) 2-2 (4) penales",
+        "advances": "Vélez Sarsfield",
+        "status": "verified (es wiki dieciseisavos table, 2 reads identical); RSSSF agrees on the penalty winner"
+      },
+      {
+        "round": "octavos de final (RSSSF '2nd Round')",
+        "team1": "All Boys",
+        "team2": "Atlanta",
+        "dates": "Mar 11 and 14 (RSSSF; es wiki header says 11-15 Mar 1970)",
+        "leg1": "0-1",
+        "leg2": "1-0 (4-2 pen.)",
+        "aggregate": "1-1, All Boys 4-2 pen.",
+        "advances": "All Boys",
+        "status": "RSSSF argcup70 raw-line read (second request); first summarised read agrees; es wiki bracket diagram is flattened and not re-readable"
+      },
+      {
+        "round": "octavos de final",
+        "team1": "Argentinos Juniors",
+        "team2": "Platense",
+        "dates": "Mar 11 and 15",
+        "leg1": "1-1",
+        "leg2": "1-5",
+        "aggregate": "2-6",
+        "advances": "Platense",
+        "status": "RSSSF argcup70 raw-line read (second request); first summarised read agrees; es wiki bracket diagram is flattened and not re-readable"
+      },
+      {
+        "round": "octavos de final",
+        "team1": "Colón",
+        "team2": "San Lorenzo",
+        "dates": "Mar 11 and 14",
+        "leg1": "0-0",
+        "leg2": "1-4 (San Lorenzo home listed first: San Lorenzo 4-1 Colón)",
+        "aggregate": "1-4",
+        "advances": "San Lorenzo",
+        "status": "RSSSF argcup70 raw-line read (second request); first summarised read agrees; es wiki bracket diagram is flattened and not re-readable"
+      },
+      {
+        "round": "octavos de final",
+        "team1": "Instituto",
+        "team2": "Vélez Sarsfield",
+        "dates": "Mar 11 and 14",
+        "leg1": "0-0",
+        "leg2": "0-2",
+        "aggregate": "0-2",
+        "advances": "Vélez Sarsfield",
+        "status": "RSSSF argcup70 raw-line read (second request); first summarised read agrees; es wiki bracket diagram is flattened and not re-readable"
+      },
+      {
+        "round": "octavos de final",
+        "team1": "Palmira",
+        "team2": "Lanús",
+        "dates": "Mar 11 and 14",
+        "leg1": "2-1",
+        "leg2": "1-2 (3-4 pen.)",
+        "aggregate": "3-3, Lanús 4-3 pen.",
+        "advances": "Lanús",
+        "status": "RSSSF argcup70 raw-line read (second request); first summarised read agrees; es wiki bracket diagram is flattened and not re-readable"
+      },
+      {
+        "round": "octavos de final",
+        "team1": "Racing Club",
+        "team2": "Ferro Carril Oeste",
+        "dates": "Mar 11 and 14",
+        "leg1": "2-1",
+        "leg2": "3-1",
+        "aggregate": "5-2",
+        "advances": "Racing Club",
+        "status": "RSSSF argcup70 raw-line read (second request); first summarised read agrees; es wiki bracket diagram is flattened and not re-readable"
+      },
+      {
+        "round": "octavos de final",
+        "team1": "Rosario Central",
+        "team2": "Newell's Old Boys",
+        "dates": "Mar 11 and 14",
+        "leg1": "1-0",
+        "leg2": "0-0",
+        "aggregate": "1-0",
+        "advances": "Rosario Central",
+        "status": "RSSSF argcup70 raw-line read (second request); first summarised read agrees; es wiki bracket diagram is flattened and not re-readable"
+      },
+      {
+        "round": "octavos de final",
+        "team1": "Mitre",
+        "team2": "Chacarita Juniors",
+        "dates": "Mar 13 and 15",
+        "leg1": "Mitre 0-4 Chacarita",
+        "leg2": "Chacarita 0-1 Mitre (in Salta)",
+        "aggregate": "1-4",
+        "advances": "Chacarita Juniors",
+        "status": "RSSSF argcup70 raw-line read (second request); first summarised read agrees; es wiki bracket diagram is flattened and not re-readable"
+      },
+      {
+        "round": "cuartos de final",
+        "team1": "Rosario Central",
+        "team2": "San Lorenzo",
+        "dates": "Sep 9 and 23, 1970",
+        "leg1": "2-1",
+        "leg2": "0-3",
+        "aggregate": "2-4",
+        "advances": "San Lorenzo",
+        "status": "RSSSF argcup70 raw-line read (second request); first summarised read agrees; es wiki bracket diagram is flattened and not re-readable"
+      },
+      {
+        "round": "cuartos de final",
+        "team1": "Chacarita Juniors",
+        "team2": "Vélez Sarsfield",
+        "dates": "Sep 10 and 23",
+        "leg1": "0-1",
+        "leg2": "1-2 (Vélez 2-1 Chacarita)",
+        "aggregate": "1-3",
+        "advances": "Vélez Sarsfield",
+        "status": "RSSSF argcup70 raw-line read (second request); first summarised read agrees; es wiki bracket diagram is flattened and not re-readable"
+      },
+      {
+        "round": "cuartos de final",
+        "team1": "Lanús",
+        "team2": "Racing Club",
+        "dates": "Sep 10 and 23",
+        "leg1": "0-1",
+        "leg2": "0-3 (Racing 3-0 Lanús)",
+        "aggregate": "0-4",
+        "advances": "Racing Club",
+        "status": "RSSSF argcup70 raw-line read (second request); first summarised read agrees; es wiki bracket diagram is flattened and not re-readable"
+      },
+      {
+        "round": "cuartos de final",
+        "team1": "All Boys",
+        "team2": "Platense",
+        "dates": "Sep 16 and 27",
+        "leg1": "2-0",
+        "leg2": "0-0",
+        "aggregate": "2-0",
+        "advances": "All Boys",
+        "status": "RSSSF argcup70 raw-line read (second request); first summarised read agrees; es wiki bracket diagram is flattened and not re-readable"
+      },
+      {
+        "round": "semifinales",
+        "team1": "All Boys",
+        "team2": "San Lorenzo",
+        "dates": "Feb 13 and 18, 1971",
+        "leg1": "1-1",
+        "leg2": "1-3 aet (San Lorenzo 3-1 All Boys, at Atlanta)",
+        "aggregate": "2-4",
+        "advances": "San Lorenzo",
+        "status": "RSSSF argcup70 raw-line read (second request); first summarised read agrees; es wiki bracket diagram is flattened and not re-readable"
+      },
+      {
+        "round": "semifinales",
+        "team1": "Vélez Sarsfield",
+        "team2": "Racing Club",
+        "dates": "Feb 16 and 18, 1971",
+        "leg1": "3-2",
+        "leg2": "3-2 aet (Racing 2-3 Vélez)",
+        "aggregate": "6-4",
+        "advances": "Vélez Sarsfield",
+        "status": "RSSSF argcup70 raw-line read (second request); first summarised read agrees; es wiki bracket diagram is flattened and not re-readable"
+      },
+      {
+        "round": "final",
+        "team1": "San Lorenzo",
+        "team2": "Vélez Sarsfield",
+        "dates": "Mar 3, 1971 (at Atlanta)",
+        "leg1": "2-2",
+        "leg2": "never played",
+        "aggregate": "none",
+        "advances": "none: no champion",
+        "status": "RSSSF argcup70 raw-line read (second request); first summarised read agrees; es wiki bracket diagram is flattened and not re-readable"
+      }
+    ]
+  }
+}

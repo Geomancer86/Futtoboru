@@ -1,0 +1,29 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2023,1,rosario-central,17,7,7,3,20,15,28,"printed note: (Rosario, S)",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,2,platense,17,5,7,5,15,19,22,"printed note: (Florida, B)",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,3,river-plate-buenos-aires,16,8,4,4,26,17,28,"printed note: (Belgrano, C)",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,4,godoy-cruz-antonio-tomba,16,5,9,2,15,10,24,"printed note: (Godoy Cruz, M)",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,5,club-atletico-huracan,15,8,3,4,20,12,27,"printed note: (Parque de los Patricios, C)",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,6,racing-club-avellaneda,15,6,7,2,24,18,25,"printed note: (Avellaneda, B)",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,7,banfield-athletic-club,15,6,6,3,11,6,24,"printed note: (Banfield, B)",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,8,club-atletico-belgrano,15,5,6,4,21,20,21,"printed note: (Córdoba, X)",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,9,club-atletico-independiente,14,6,5,3,15,11,23,"printed note: (Avellaneda, B)",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,10,velez-sarsfield,14,6,4,4,17,14,22,"printed note: (Liniers, C)",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,11,instituto-atletico-central-cordoba,14,4,8,2,11,7,20,"printed note: (Córdoba, X)",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,12,colon-santa-fe,14,6,2,6,19,17,20,"printed note: (Santa Fe, S)",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,13,club-atletico-central-cordoba-santiago-del-estero,14,5,4,5,11,14,19,"printed note: (Santiago del Estero, G)",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,14,newells-old-boys,14,5,3,6,14,10,18,"printed note: (Rosario, S)",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,15,boca-juniors,14,5,3,6,17,16,18,"printed note: (La Boca, C)",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,16,san-lorenzo-de-almagro,14,3,9,2,11,11,18,"printed note: (Flores, C)",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,17,talleres-cordoba,14,4,5,5,15,15,17,"printed note: (Córdoba, X)",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,18,estudiantes-la-plata,14,4,5,5,11,13,17,"printed note: (La Plata, B)",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,19,club-atletico-tucuman,14,4,5,5,9,12,17,"printed note: (San Miguel de Tucumán, T)",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,20,club-atletico-sarmiento-junin,14,3,7,4,8,8,16,"printed note: (Junín, B)",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,21,club-atletico-union-santa-fe,14,3,7,4,10,13,16,"printed note: (Santa Fe, S)",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,22,gimnasia-y-esgrima-la-plata,14,4,3,7,13,21,15,"printed note: (La Plata, B)",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,23,argentinos-juniors,14,3,5,6,19,23,14,"printed note: (La Paternal, C)",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,24,defensa-y-justicia,14,3,5,6,12,16,14,"printed note: (Florencio Varela, B)",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,25,barracas-central,14,3,5,6,10,21,14,"printed note: (Barracas, C)",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,26,arsenal-de-sarandi,14,3,4,7,10,15,13,"printed note: (Sarandí, B)",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,27,club-atletico-tigre,14,3,4,7,8,13,13,"printed note: (Victoria, B)",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,28,club-atletico-lanus,14,2,6,6,9,14,12,"printed note: (Lanús Este, B)",SRC:https://www.rsssf.org/tablesa/arg2023.html

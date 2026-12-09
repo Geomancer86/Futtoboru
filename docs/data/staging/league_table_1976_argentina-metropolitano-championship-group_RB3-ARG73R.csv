@@ -1,0 +1,13 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1976,1,boca-juniors,11,8,3,0,18,8,19,Champion; Metropolitano 1976 Championship Group,SRC:https://www.rsssf.org/tablesa/arg76.html
+1976,2,club-atletico-huracan,11,7,2,2,20,12,16,Metropolitano 1976 Championship Group,SRC:https://www.rsssf.org/tablesa/arg76.html
+1976,3,estudiantes-la-plata,11,5,4,2,16,13,14,Metropolitano 1976 Championship Group,SRC:https://www.rsssf.org/tablesa/arg76.html
+1976,4,club-atletico-union-santa-fe,11,5,3,3,16,13,13,Metropolitano 1976 Championship Group,SRC:https://www.rsssf.org/tablesa/arg76.html
+1976,5,river-plate-buenos-aires,11,3,7,1,13,11,13,Metropolitano 1976 Championship Group,SRC:https://www.rsssf.org/tablesa/arg76.html
+1976,6,newells-old-boys,11,4,4,3,11,12,12,Metropolitano 1976 Championship Group,SRC:https://www.rsssf.org/tablesa/arg76.html
+1976,7,quilmes-cricket-club,11,2,6,3,18,18,10,Metropolitano 1976 Championship Group,SRC:https://www.rsssf.org/tablesa/arg76.html
+1976,8,rosario-central,11,2,5,4,14,16,9,Metropolitano 1976 Championship Group,SRC:https://www.rsssf.org/tablesa/arg76.html
+1976,9,colon-santa-fe,11,2,4,5,15,20,8,Metropolitano 1976 Championship Group,SRC:https://www.rsssf.org/tablesa/arg76.html
+1976,10,club-atletico-independiente,11,3,0,8,17,17,6,Metropolitano 1976 Championship Group,SRC:https://www.rsssf.org/tablesa/arg76.html
+1976,11,gimnasia-y-esgrima-la-plata,11,1,4,6,13,21,6,Metropolitano 1976 Championship Group,SRC:https://www.rsssf.org/tablesa/arg76.html
+1976,12,san-lorenzo-de-almagro,11,1,4,6,7,17,6,Metropolitano 1976 Championship Group,SRC:https://www.rsssf.org/tablesa/arg76.html

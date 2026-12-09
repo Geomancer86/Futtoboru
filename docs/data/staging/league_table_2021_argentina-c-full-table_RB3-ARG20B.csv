@@ -1,0 +1,20 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2021,1,central-cordoba-rosario,12,7,4,1,10,5,25,"headquarters printed: Rosario, S",SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,2,sportivo-dock-sud,12,7,3,2,15,8,24,"headquarters printed: Dock Sud, B",SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,3,atlas-ar-unresolved,12,5,6,1,18,7,21,"headquarters printed: Chacarita, C",SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,4,deportivo-laferrere-ar-unresolved,12,5,6,1,19,12,21,"headquarters printed: Gregorio de Laferrere, B",SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,5,argentino-de-merlo-ar-unresolved,13,6,3,4,21,17,21,"headquarters printed: Merlo, B",SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,6,ituzaingo-1965,13,6,3,4,15,14,21,"headquarters printed: Ituzaingó, B",SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,7,sportivo-italiano-ar-unresolved,12,4,6,2,17,12,18,"headquarters printed: Florida, B",SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,8,real-pilar-ar-unresolved,12,4,6,2,12,7,18,"headquarters printed: Pilar, B",SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,9,excursionistas-buenos-aires,12,5,2,5,20,17,17,"headquarters printed: Belgrano, C",SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,10,club-el-porvenir,12,5,1,6,11,15,16,"headquarters printed: Gerli, B",SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,11,san-martin-de-burzaco-ar-unresolved,12,3,5,4,15,15,14,"headquarters printed: Burzaco, B",SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,12,lujan-1965,13,2,8,3,10,10,14,"headquarters printed: Luján, B",SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,13,berazategui-ar-unresolved,12,3,4,5,15,15,13,"headquarters printed: Berazategui, B",SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,14,general-lamadrid-1965,12,3,4,5,6,12,13,"headquarters printed: Villa Devoto, C",SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,15,club-atletico-ferrocarril-midland,13,3,3,7,15,21,12,"headquarters printed: Libertad, B",SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,16,deportivo-espanol-buenos-aires,13,3,3,7,8,14,12,"headquarters printed: Parque Avellaneda, C",SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,17,leandro-n-alem-1965,13,3,3,7,8,18,12,"headquarters printed: General Rodríguez, B",SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,18,claypole-ar-unresolved,12,1,7,4,8,13,10,"headquarters printed: Claypole, B",SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,19,victoriano-arenas-1965,12,2,3,7,12,23,9,"headquarters printed: Valentín Alsina, B",SRC:https://www.rsssf.org/tablesa/arg2021.html

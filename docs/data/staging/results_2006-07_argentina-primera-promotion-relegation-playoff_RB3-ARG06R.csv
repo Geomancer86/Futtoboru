@@ -1,0 +1,5 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2007-06-20,club-atletico-huracan,godoy-cruz-antonio-tomba,2,0,,SRC:https://www.rsssf.org/tablesa/arg07.html,,promotion-relegation-playoff,first-leg,
+2007-06-21,club-atletico-tigre,nueva-chicago,1,0,,SRC:https://www.rsssf.org/tablesa/arg07.html,,promotion-relegation-playoff,first-leg,
+2007-06-24,godoy-cruz-antonio-tomba,club-atletico-huracan,2,3,,SRC:https://www.rsssf.org/tablesa/arg07.html,,promotion-relegation-playoff,second-leg,"printed outcome line: NB: Godoy Cruz, Nueva Chicago relegated, Huracán (BA), Tigre promoted"
+2007-06-25,nueva-chicago,club-atletico-tigre,1,2,,SRC:https://www.rsssf.org/tablesa/arg07.html,,promotion-relegation-playoff,second-leg,"printed: abandoned at 1-2 in 94', result stood; printed outcome line: NB: Godoy Cruz, Nueva Chicago relegated, Huracán (BA), Tigre promoted"

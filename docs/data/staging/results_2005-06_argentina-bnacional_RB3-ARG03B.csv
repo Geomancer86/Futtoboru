@@ -1,0 +1,381 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2005-08-04,talleres-cordoba,club-atletico-san-martin-mendoza,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,1,as printed: Diego Castagno Suárez (2); Pablo López (2)
+2005-08-06,juventud-antoniana-salta,club-atletico-union-santa-fe,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,1,"as printed: Yamil Garnier, Cristian Alfaro; Marcos Bolzán"
+2005-08-06,godoy-cruz-antonio-tomba,club-atletico-belgrano,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,1,as printed: Gonzalo Prósperi
+2005-08-06,huracan-tres-arroyos-ar-unresolved,club-atletico-san-martin-san-juan,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,1,as printed: Maximiliano Natalichio; Cristian Verón
+2005-08-06,defensa-y-justicia,comision-actividades-infantiles-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,1,as printed: Rubén Ferrer
+2005-08-06,club-el-porvenir,nueva-chicago,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,1,"as printed: Walter Díaz, Miguel Prado; Federico Higuaín"
+2005-08-06,ferro-carril-oeste,club-atletico-tigre,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,1,as printed: Juan Mugabure
+2005-08-08,club-almagro,sportivo-ben-hur-ar-unresolved,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,1,"as printed: Diego Villalba, Diego Romano, Fernando Méndez (pen)"
+2005-08-30,club-atletico-huracan,aldosivi,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,1,"as printed: Daniel Osvaldo, Pablo Monsalvo, Ignacio Anívole"
+2005-09-28,club-atletico-de-rafaela,chacarita-juniors,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,1,
+2005-08-11,club-atletico-huracan,juventud-antoniana-salta,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,2,"as printed: Ignacio Anívole, Daniel Osvaldo, Joaquín Larrivey"
+2005-08-13,nueva-chicago,defensa-y-justicia,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,2,as printed: Damian Fernández
+2005-08-13,comision-actividades-infantiles-ar-unresolved,huracan-tres-arroyos-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,2,
+2005-08-13,club-atletico-tigre,godoy-cruz-antonio-tomba,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,2,as printed: Hernán Boyero; Mariano Torresi
+2005-08-13,sportivo-ben-hur-ar-unresolved,club-atletico-union-santa-fe,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,2,"as printed: Claudio Bustos, Mariano Echagüe; Daniel Bazán Vera, Cristian Saboredo"
+2005-08-14,club-atletico-san-martin-san-juan,ferro-carril-oeste,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,2,as printed: Luis Salmerón (pen)
+2005-08-14,club-atletico-san-martin-mendoza,club-el-porvenir,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,2,"as printed: Leonárdo Abálsamo; Miguel Prado, Leonel Martens (pen)"
+2005-08-15,club-atletico-belgrano,club-almagro,0,3,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,2,"as printed: Pablo Vaccaria, Santiago Rodríguez, Franco Casaña"
+2005-08-15,chacarita-juniors,talleres-cordoba,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,2,as printed: Facundo Gareca; Ezequiel Barrionuevo
+2005-09-13,aldosivi,club-atletico-de-rafaela,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,2,"as printed: Rómulo Severini, Fabricio Simone; Federico García"
+2005-08-18,club-atletico-de-rafaela,club-atletico-huracan,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,3,as printed: Leandro Mánquez
+2005-08-20,godoy-cruz-antonio-tomba,club-atletico-san-martin-san-juan,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,3,as printed: Leonardo Torres (2)
+2005-08-20,ferro-carril-oeste,comision-actividades-infantiles-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,3,as printed: Matías Saad
+2005-08-20,defensa-y-justicia,club-atletico-san-martin-mendoza,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,3,"as printed: Rubén Ferrer, Mario Saccone"
+2005-08-20,club-el-porvenir,chacarita-juniors,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,3,as printed: Juan Manuel Insaurralde
+2005-08-20,talleres-cordoba,aldosivi,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,3,as printed: Jonhy Baldeón
+2005-08-21,juventud-antoniana-salta,sportivo-ben-hur-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,3,as printed: Sergio Albornoz (og)
+2005-08-21,club-atletico-union-santa-fe,club-atletico-belgrano,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,3,as printed: Marcelo Mosset; Sebastián Bartolini
+2005-08-21,club-almagro,club-atletico-tigre,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,3,as printed: Alberto Yaqué; Leonardo Iglesias
+2005-08-22,huracan-tres-arroyos-ar-unresolved,nueva-chicago,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,3,as printed: Nicolás Guevara; Lucas Simón
+2005-08-25,club-atletico-huracan,talleres-cordoba,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,4,"as printed: Leandro Grimi (pen), Joaquín Larrivey; Leonardo Baroni"
+2005-08-26,aldosivi,club-el-porvenir,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,4,as printed: Javier López; Diego Figueroa
+2005-08-27,club-atletico-de-rafaela,juventud-antoniana-salta,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,4,
+2005-08-27,chacarita-juniors,defensa-y-justicia,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,4,
+2005-08-27,nueva-chicago,ferro-carril-oeste,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,4,as printed: Lucas Simón; Luis Salmerón
+2005-08-27,comision-actividades-infantiles-ar-unresolved,godoy-cruz-antonio-tomba,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,4,"as printed: Ricardo Chavarri, Gustavo Caamaño; Mauro Poy"
+2005-08-28,club-atletico-san-martin-mendoza,huracan-tres-arroyos-ar-unresolved,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,4,as printed: Pablo López; Claudio García (2)
+2005-08-28,club-atletico-san-martin-san-juan,club-almagro,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,4,as printed: Fernando Méndez
+2005-08-28,club-atletico-belgrano,sportivo-ben-hur-ar-unresolved,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,4,"as printed: Andrés Romero, Claudio Bustos"
+2005-08-29,club-atletico-tigre,club-atletico-union-santa-fe,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,4,as printed: Hernán Boyero; Daniel Bazán Vera
+2005-09-01,huracan-tres-arroyos-ar-unresolved,chacarita-juniors,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,5,as printed: Mariano Mignini
+2005-09-02,juventud-antoniana-salta,club-atletico-belgrano,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,5,"as printed: Iván Delfino; Mariano Campodónico, Paolo Frangipane (pen)"
+2005-09-03,sportivo-ben-hur-ar-unresolved,club-atletico-tigre,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,5,as printed: Claudio Bustos; Hernán Biasotto (og)
+2005-09-03,godoy-cruz-antonio-tomba,nueva-chicago,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,5,"as printed: Mariano Torresi, Daniel Giménez; Mariano Donda, Federico Higuaín"
+2005-09-04,club-atletico-union-santa-fe,club-atletico-san-martin-san-juan,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,5,as printed: Eduardo Iachetti; Uriel Pérez
+2005-09-04,ferro-carril-oeste,club-atletico-san-martin-mendoza,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,5,as printed: Pablo López
+2005-09-04,defensa-y-justicia,aldosivi,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,5,"as printed: David Vega, Lucas Godoy, David Jara; Fabricio Simone"
+2005-09-04,club-el-porvenir,club-atletico-huracan,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,5,as printed: Walter Coyette
+2005-09-04,talleres-cordoba,club-atletico-de-rafaela,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,5,as printed: Luciano Leguizamon (pen); Marcelo Guaymas
+2005-09-05,club-almagro,comision-actividades-infantiles-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,5,as printed: Alberto Yaqué
+2005-09-08,talleres-cordoba,juventud-antoniana-salta,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,6,as printed: Luciano Leguizamón (pen); Cristian Alfaro
+2005-09-09,club-atletico-de-rafaela,club-el-porvenir,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,6,"as printed: Fernando Clementz, Mariano Chirumbolo"
+2005-09-09,aldosivi,huracan-tres-arroyos-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,6,as printed: Pablo Corti
+2005-09-10,club-atletico-huracan,defensa-y-justicia,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,6,"as printed: Daniel Osvaldo, Cristian Sánchez Prette, Mauro Milano; Lucas Godoy"
+2005-09-10,chacarita-juniors,ferro-carril-oeste,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,6,
+2005-09-10,comision-actividades-infantiles-ar-unresolved,club-atletico-union-santa-fe,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,6,as printed: Marcos Bolzán
+2005-09-11,club-atletico-san-martin-mendoza,godoy-cruz-antonio-tomba,0,3,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,6,"as printed: abandoned at 0-3 in 79', result [Enzo Pérez (2), Silvio Duarte"
+2005-09-11,nueva-chicago,club-almagro,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,6,"as printed: Lucas Simón; Alberto Yaqué, Julio Serrano (pen)"
+2005-09-11,club-atletico-san-martin-san-juan,sportivo-ben-hur-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,6,
+2005-09-12,club-atletico-tigre,club-atletico-belgrano,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,6,as printed: M. Campodónico (og); Walter Bustos
+2005-09-15,godoy-cruz-antonio-tomba,chacarita-juniors,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,7,"as printed: Mariano Torresi, Mauro Poy"
+2005-09-17,club-atletico-belgrano,club-atletico-san-martin-san-juan,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,7,as printed: Andrés Soriano; Cristian Favre
+2005-09-17,sportivo-ben-hur-ar-unresolved,comision-actividades-infantiles-ar-unresolved,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,7,"as printed: Emiliano Romay, Claudio Bustos; Gustavo Caamaño, Matias Saad"
+2005-09-17,club-atletico-union-santa-fe,nueva-chicago,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,7,as printed: Daniel Bazán Vera; Mariano Donda
+2005-09-17,club-almagro,club-atletico-san-martin-mendoza,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,7,as printed: Carlos Yaqué; Silvio Prieto
+2005-09-17,huracan-tres-arroyos-ar-unresolved,club-atletico-huracan,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,7,"as printed: Daniel Osvaldo, Joaquín Larrivey"
+2005-09-17,club-el-porvenir,talleres-cordoba,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,7,"as printed: Diego Castagno Suárez, Daniel Plana"
+2005-09-18,defensa-y-justicia,club-atletico-de-rafaela,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,7,as printed: Federico García
+2005-09-18,juventud-antoniana-salta,club-atletico-tigre,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,7,
+2005-09-19,ferro-carril-oeste,aldosivi,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,7,as printed: Luis Salmerón (2); Diego Leclerq
+2005-09-22,club-atletico-san-martin-mendoza,club-atletico-union-santa-fe,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,8,"as printed: Leonardo Abálsamo; Eduardo Iachetti, Daniel Bazán Vera (pen)"
+2005-09-23,club-atletico-de-rafaela,huracan-tres-arroyos-ar-unresolved,2,5,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,8,"as printed: Marcos Dragojevich (og), Gonzalo Del Bono (pen); Maxi Natalicchio (2), Claudio García (2), Nicolás Guevara"
+2005-09-24,club-el-porvenir,juventud-antoniana-salta,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,8,"as printed: Rubén Forestello, Leonel Martens"
+2005-09-24,talleres-cordoba,defensa-y-justicia,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,8,as printed: Hernán Franco; Rubén Ferrer (pen)
+2005-09-24,chacarita-juniors,club-almagro,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,8,"as printed: Leopoldo De La Vega, Ignacio Piatti (2); Pablo Vaccaría"
+2005-09-25,aldosivi,godoy-cruz-antonio-tomba,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,8,as printed: Silvio Duarte
+2005-09-25,comision-actividades-infantiles-ar-unresolved,club-atletico-belgrano,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,8,as printed: Matias Saad; Diego Novaretti
+2005-09-25,club-atletico-san-martin-san-juan,club-atletico-tigre,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,8,
+2005-09-25,nueva-chicago,sportivo-ben-hur-ar-unresolved,3,2,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,8,"as printed: Fernando Cigno, Federico Higuain (2); Emiliano Romay, Jose María Paz (pen)"
+2005-09-26,club-atletico-huracan,ferro-carril-oeste,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,8,as printed: Luis Catalán
+2005-09-30,club-almagro,aldosivi,0,3,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,9,"as printed: Diego Leclerq (2), José Solaberrieta"
+2005-10-01,sportivo-ben-hur-ar-unresolved,club-atletico-san-martin-mendoza,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,9,as printed: Pablo López
+2005-10-01,godoy-cruz-antonio-tomba,club-atletico-huracan,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,9,as printed: Mauro Poy
+2005-10-01,huracan-tres-arroyos-ar-unresolved,talleres-cordoba,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,9,
+2005-10-01,defensa-y-justicia,club-el-porvenir,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,9,as printed: Rubén Ferrer (pen)
+2005-10-02,juventud-antoniana-salta,club-atletico-san-martin-san-juan,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,9,"as printed: Cristian Alfaro, Víctor Vargas"
+2005-10-02,club-atletico-tigre,comision-actividades-infantiles-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,9,"as printed: Hernán Boyero, Matías Giménez"
+2005-10-02,club-atletico-belgrano,nueva-chicago,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,9,as printed: Mariano Campodónico; Lucas Simón
+2005-10-02,club-atletico-union-santa-fe,chacarita-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,9,as printed: Eduardo Iachetti; Daniel Pereira
+2005-10-03,ferro-carril-oeste,club-atletico-de-rafaela,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,9,as printed: Luis Salmerón; Fernando Clementz
+2005-10-06,aldosivi,club-atletico-union-santa-fe,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,10,as printed: Fabricio Simone; Mariano Sardi (og)
+2005-10-08,defensa-y-justicia,juventud-antoniana-salta,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,10,as printed: Rubén Ferrer (pen); Diego Ledesma
+2005-10-08,club-el-porvenir,huracan-tres-arroyos-ar-unresolved,2,3,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,10,"as printed: Dardo Dorrego (2); Cristian Galván, Claudio García (2)"
+2005-10-08,club-atletico-huracan,club-almagro,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,10,as printed: Daniel Osvaldo
+2005-10-08,nueva-chicago,club-atletico-tigre,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,10,as printed: Cristian Wernly; Alexis Ferrero
+2005-10-08,comision-actividades-infantiles-ar-unresolved,club-atletico-san-martin-san-juan,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,10,as printed: Mauro Villegas
+2005-10-09,chacarita-juniors,sportivo-ben-hur-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,10,"as printed: Víctor Figueroa, Jorge Drovandi"
+2005-10-09,club-atletico-san-martin-mendoza,club-atletico-belgrano,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,10,as printed: Paolo Frangipane (2)
+2005-10-09,club-atletico-de-rafaela,godoy-cruz-antonio-tomba,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,10,as printed: Enzo Pérez
+2005-10-10,talleres-cordoba,ferro-carril-oeste,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,10,as printed: Damián Felicia
+2005-10-13,club-atletico-belgrano,chacarita-juniors,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,11,"as printed: Facundo Gareca, Jorge Drovandi"
+2005-10-14,club-atletico-san-martin-san-juan,nueva-chicago,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,11,
+2005-10-14,club-atletico-union-santa-fe,club-atletico-huracan,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,11,"as printed: Daniel Bazán Vera, Paulo Rosales; Joaquín Larrivey (2)"
+2005-10-15,sportivo-ben-hur-ar-unresolved,aldosivi,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,11,as printed: Claudio Bustos (3)
+2005-10-15,club-almagro,club-atletico-de-rafaela,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,11,"as printed: Alberto Yaque, Marcelo Moya, Julio Serrano"
+2005-10-15,godoy-cruz-antonio-tomba,talleres-cordoba,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,11,"as printed: Daniel Giménez (2), Diego Villar; Lucas Rodriguez"
+2005-10-15,ferro-carril-oeste,club-el-porvenir,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,11,as printed: Juan Mugabure
+2005-10-15,huracan-tres-arroyos-ar-unresolved,defensa-y-justicia,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,11,as printed: Leonardo Luppino; Mario Saccone
+2005-10-16,juventud-antoniana-salta,comision-actividades-infantiles-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,11,
+2005-10-16,club-atletico-tigre,club-atletico-san-martin-mendoza,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,11,
+2005-10-20,nueva-chicago,comision-actividades-infantiles-ar-unresolved,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,12,"as printed: Mariano Donda, Federico Higuain; Mauro Villegas (2)"
+2005-10-20,club-el-porvenir,godoy-cruz-antonio-tomba,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,12,"as printed: Enzo Pérez, Jorge Torres"
+2005-10-21,huracan-tres-arroyos-ar-unresolved,juventud-antoniana-salta,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,12,as printed: Claudio García; Carlos Castilla
+2005-10-21,defensa-y-justicia,ferro-carril-oeste,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,12,as printed: Rubén Ferrer (pen)
+2005-10-21,talleres-cordoba,club-almagro,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,12,as printed: Hernán Franco; Santiago Rodríguez
+2005-10-21,club-atletico-huracan,sportivo-ben-hur-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,12,"as printed: Joaquín Larrivey, Leandro Grimi (pen); Adrián Giampietri"
+2005-10-21,aldosivi,club-atletico-belgrano,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,12,"as printed: Elvio Martínez, Diego Leclerq"
+2005-10-21,chacarita-juniors,club-atletico-tigre,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,12,"as printed: Jorge Drovandi, Facundo Gareca (2)"
+2005-10-21,club-atletico-san-martin-mendoza,club-atletico-san-martin-san-juan,0,3,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,12,"as printed: abandoned at 0-3 in 28', result [Martín Ortiz, Gastón Tossi, Maximiliano Kondratiuk"
+2005-10-22,club-atletico-de-rafaela,club-atletico-union-santa-fe,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,12,"as printed: Gonzalo del Bono, Leandro Evangelisti (og); Daniel Bazán Vera (2)"
+2005-10-27,godoy-cruz-antonio-tomba,defensa-y-justicia,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,13,
+2005-10-28,club-atletico-union-santa-fe,talleres-cordoba,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,13,as printed: Paulo Rosales (2); Daniel Plana
+2005-10-29,comision-actividades-infantiles-ar-unresolved,club-atletico-san-martin-mendoza,4,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,13,"as printed: Mauro Villegas (2), Matias Saad, Ricardo Chavarri; Germán Cáceres (og)"
+2005-10-29,club-atletico-belgrano,club-atletico-huracan,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,13,"[Carlos Andrés Soriano, César Manzanelli; Guillermo Paaz)"
+2005-10-29,sportivo-ben-hur-ar-unresolved,club-atletico-de-rafaela,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,13,"as printed: abandoned at 2-0 in 45', result [Claudio Bustos, Emiliano Romay"
+2005-10-30,juventud-antoniana-salta,nueva-chicago,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,13,as printed: Cristian Alfaro (2)
+2005-10-30,ferro-carril-oeste,huracan-tres-arroyos-ar-unresolved,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,13,"as printed: Matías Díaz, Agustín Goñi, Juan Mugabure"
+2005-10-31,club-atletico-san-martin-san-juan,chacarita-juniors,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,13,as printed: Piersimone
+2005-11-30,club-almagro,club-el-porvenir,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,13,as printed: Pablo Vaccaría (3); Ramiro Leone
+2005-11-30,club-atletico-tigre,aldosivi,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,13,as printed: Roberto Rojas
+2005-11-03,talleres-cordoba,sportivo-ben-hur-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,14,as printed: Claudio Bustos
+2005-11-04,club-atletico-de-rafaela,club-atletico-belgrano,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,14,as printed: Matías Gigli
+2005-11-05,club-atletico-san-martin-mendoza,nueva-chicago,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,14,as printed: Martín Montagna; Sebastián Penco
+2005-11-06,ferro-carril-oeste,juventud-antoniana-salta,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,14,as printed: Luis Salmerón
+2005-11-07,club-atletico-huracan,club-atletico-tigre,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,14,"as printed: Joaquín Larrivey, Walter Coyette; Matías Giménez"
+2005-11-08,huracan-tres-arroyos-ar-unresolved,godoy-cruz-antonio-tomba,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,14,"as printed: Claudio García, Mariano Martínez; Gastón Martina, Nelson Camargo (og)"
+2005-11-08,defensa-y-justicia,club-almagro,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,14,as printed: Rubén Ferrer (pen); Carlos Yaqué
+2005-11-08,club-el-porvenir,club-atletico-union-santa-fe,5,4,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,14,"as printed: Leonel Martens (pen), Diego Figueroa, Mariano Monrroy, Ramiro Leone, Walter Diaz; Daniel Bazán Vera (4)"
+2005-11-08,aldosivi,club-atletico-san-martin-san-juan,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,14,as printed: Mauricio Piersimone
+2005-11-09,chacarita-juniors,comision-actividades-infantiles-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,14,as printed: Facundo Parra
+2005-11-12,nueva-chicago,chacarita-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,15,as printed: Mariano Donda; Facundo Parra
+2005-11-12,club-atletico-tigre,club-atletico-de-rafaela,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,15,"as printed: Lucas Wilchez, Matías Galmarini"
+2005-11-12,club-atletico-belgrano,talleres-cordoba,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,15,as printed: Mariano Campodónico (2)
+2005-11-12,sportivo-ben-hur-ar-unresolved,club-el-porvenir,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,15,
+2005-11-13,juventud-antoniana-salta,club-atletico-san-martin-mendoza,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,15,as printed: Leonardo Abálsamo
+2005-11-13,comision-actividades-infantiles-ar-unresolved,aldosivi,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,15,"as printed: Gabriel Bustos, Mauro Villegas; Fabricio Simone (pen), Diego Leclercq"
+2005-11-13,club-atletico-union-santa-fe,defensa-y-justicia,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,15,as printed: Daniel Bazán Vera (2); Rubén Ferrer
+2005-11-13,club-almagro,huracan-tres-arroyos-ar-unresolved,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,15,"as printed: Julio Serrano, Alberto Yaqué (2); Maximiliano Natalicchio"
+2005-11-13,godoy-cruz-antonio-tomba,ferro-carril-oeste,4,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,15,"as printed: Mariano Torresi (2), Daniel Gímenez (pen), Josimar Mosquera; Mariano Barale"
+2005-11-14,club-atletico-san-martin-san-juan,club-atletico-huracan,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,15,as printed: Gastón Tossi; Pablo Monsalvo
+2005-11-18,godoy-cruz-antonio-tomba,juventud-antoniana-salta,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,16,as printed: Abaurre
+2005-11-18,ferro-carril-oeste,club-almagro,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,16,
+2005-11-18,huracan-tres-arroyos-ar-unresolved,club-atletico-union-santa-fe,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,16,as printed: Galván
+2005-11-18,club-atletico-de-rafaela,club-atletico-san-martin-san-juan,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,16,"as printed: Del Bono, Tomassini, Guaymas; Laciar"
+2005-11-18,talleres-cordoba,club-atletico-tigre,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,16,
+2005-11-18,aldosivi,nueva-chicago,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,16,"as printed: J. Gómez, Levato; Cigno, Gallardo"
+2005-11-19,defensa-y-justicia,sportivo-ben-hur-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,16,"as printed: Fayart, Sabadia"
+2005-11-19,club-atletico-huracan,comision-actividades-infantiles-ar-unresolved,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,16,"as printed: Larrivey, Monsalvo; Rolle, Saad"
+2005-11-19,chacarita-juniors,club-atletico-san-martin-mendoza,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,16,"as printed: Piatti, Parra (2)"
+2005-11-20,club-el-porvenir,club-atletico-belgrano,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,16,as printed: Gigli
+2005-11-22,juventud-antoniana-salta,chacarita-juniors,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,17,as printed: Cristian Alfaro (2)
+2005-11-22,club-atletico-san-martin-mendoza,aldosivi,2,3,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,17,"as printed: Leonardo Abálsamo (2); Pablo Corti (2), Elvio Martínez"
+2005-11-22,comision-actividades-infantiles-ar-unresolved,club-atletico-de-rafaela,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,17,"as printed: Matias Saad, Javier Capelletti; Gonzalo Del Bono (2)"
+2005-11-22,club-atletico-san-martin-san-juan,talleres-cordoba,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,17,as printed: Mario Pacheco; Fernando Pasquinelli
+2005-11-22,sportivo-ben-hur-ar-unresolved,huracan-tres-arroyos-ar-unresolved,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,17,"as printed: Emiliano Romay (2), Martín Gianfelice"
+2005-11-22,club-atletico-union-santa-fe,ferro-carril-oeste,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,17,"as printed: Daniel Bazán Vera; Matias Díaz, Luis Salmeón"
+2005-11-22,club-almagro,godoy-cruz-antonio-tomba,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,17,"as printed: Pablo Vaccaría, Julion Serrano"
+2005-11-23,nueva-chicago,club-atletico-huracan,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,17,"as printed: Federico Higuaín (pen), Mariano Donda"
+2005-11-23,club-atletico-tigre,club-el-porvenir,4,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,17,"as printed: Hernán Boyero, Pablo Nieva, Mariano Izco, Alejandro Noriega; Leonel Martens (pen)"
+2005-11-23,club-atletico-belgrano,defensa-y-justicia,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,17,as printed: Ezequiel Arriola; Ezequiel Miralles
+2005-11-26,godoy-cruz-antonio-tomba,club-atletico-union-santa-fe,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,18,"as printed: Silvio Duarte, Mauro Poy, Daniel Giménez; Daniel Bazán Vera"
+2005-11-26,defensa-y-justicia,club-atletico-tigre,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,18,
+2005-11-26,club-atletico-huracan,club-atletico-san-martin-mendoza,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,18,as printed: Juan Manuel Sara
+2005-11-26,aldosivi,chacarita-juniors,0,4,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,18,"as printed: Leopoldo De la Vega, Ignacio Piatti (2), Jorge Drovandi"
+2005-11-27,club-almagro,juventud-antoniana-salta,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,18,as printed: Mauro Algecira
+2005-11-27,club-el-porvenir,club-atletico-san-martin-san-juan,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,18,as printed: Gonzalo Taborda; Gastón Tossi (pen)
+2005-11-27,ferro-carril-oeste,sportivo-ben-hur-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,18,
+2005-11-27,huracan-tres-arroyos-ar-unresolved,club-atletico-belgrano,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,18,as printed: Iván Dragojevic; Mariano Martínez
+2005-11-27,talleres-cordoba,comision-actividades-infantiles-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,18,"as printed: Luciano Leguizamón, Renzo Rugiero"
+2005-11-28,club-atletico-de-rafaela,nueva-chicago,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,18,"as printed: Iván Juárez, Gabriel Christovao; Fernando Cigno, Emiliano Pérez"
+2005-12-02,club-atletico-san-martin-mendoza,club-atletico-de-rafaela,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,19,as printed: Iván Juárez
+2005-12-02,club-atletico-san-martin-san-juan,defensa-y-justicia,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,19,as printed: Rubén Ceballos; Ezequiel Miralles
+2005-12-03,chacarita-juniors,club-atletico-huracan,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,19,
+2005-12-03,nueva-chicago,talleres-cordoba,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,19,as printed: Emiliano Pérez; Fernando Pasquinelli
+2005-12-03,comision-actividades-infantiles-ar-unresolved,club-el-porvenir,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,19,as printed: Matias Saad; Rubén Forestello
+2005-12-03,sportivo-ben-hur-ar-unresolved,godoy-cruz-antonio-tomba,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,19,as printed: Mauro Poy
+2005-12-03,club-atletico-union-santa-fe,club-almagro,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,19,"as printed: Cristian Rami (2), Esteban Gil (pen); Pablo Vaccaría (pen)"
+2005-12-03,club-atletico-belgrano,ferro-carril-oeste,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,19,"as printed: Federico Fazio (og), Mariano Campodónico (2)"
+2005-12-04,juventud-antoniana-salta,aldosivi,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,19,as printed: Carlos Castilla
+2005-12-04,club-atletico-tigre,huracan-tres-arroyos-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,apertura,19,
+2005-12-08,aldosivi,club-atletico-huracan,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,1,"as printed: Fabricio Simone, Pablo Corti; Leandro Grimi"
+2005-12-09,club-atletico-belgrano,godoy-cruz-antonio-tomba,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,1,as printed: Matías Arce
+2005-12-09,club-atletico-san-martin-mendoza,talleres-cordoba,1,3,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,1,"as printed: Leonardo Abálsamo; Fernando Pasquinelli, Luciano Leguizamón, Ezequiel Lázaro"
+2005-12-09,sportivo-ben-hur-ar-unresolved,club-almagro,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,1,as printed: Lucas Lorenzatti
+2005-12-10,comision-actividades-infantiles-ar-unresolved,defensa-y-justicia,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,1,"as printed: Martín Rolle, Matías Saad; Lucas Godoy"
+2005-12-10,club-atletico-union-santa-fe,juventud-antoniana-salta,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,1,as printed: Joel Villaba
+2005-12-10,nueva-chicago,club-el-porvenir,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,1,as printed: Ramiro Leone
+2005-12-10,chacarita-juniors,club-atletico-de-rafaela,2,3,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,1,"as printed: Facundo Gareca, Alex Rodríguez; Gonzalo Del Bono, Federico García, Iván Juárez"
+2005-12-11,club-atletico-san-martin-san-juan,huracan-tres-arroyos-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,1,
+2005-12-11,club-atletico-tigre,ferro-carril-oeste,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,1,"as printed: Hernán Boyero, Matías Giménez"
+2006-01-26,juventud-antoniana-salta,club-atletico-huracan,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,2,"as printed: Coyette, H. Alvarez"
+2006-01-27,club-atletico-de-rafaela,aldosivi,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,2,as printed: Clementz
+2006-01-27,club-atletico-union-santa-fe,sportivo-ben-hur-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,2,as printed: Battion
+2006-01-27,godoy-cruz-antonio-tomba,club-atletico-tigre,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,2,as printed: Martínez
+2006-01-28,defensa-y-justicia,nueva-chicago,6,2,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,2,"as printed: Ferrer (2), Godoy, Miralles (2), Jara; Higuaín, Zermatten"
+2006-01-28,club-almagro,club-atletico-belgrano,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,2,"as printed: Mendez; Bolatti, Frangipane"
+2006-01-28,club-el-porvenir,club-atletico-san-martin-mendoza,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,2,as printed: Negri
+2006-01-29,ferro-carril-oeste,club-atletico-san-martin-san-juan,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,2,as printed: Piersimone
+2006-01-29,huracan-tres-arroyos-ar-unresolved,comision-actividades-infantiles-ar-unresolved,5,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,2,"as printed: García, González (2), Martínez, Lucero"
+2006-01-30,talleres-cordoba,chacarita-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,2,as printed: Leguizamon; Figueroa
+2006-02-02,club-atletico-tigre,club-almagro,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,3,
+2006-02-03,sportivo-ben-hur-ar-unresolved,juventud-antoniana-salta,2,3,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,3,"as printed: Desvaux (2); Yocco, Castilla, Perillo"
+2006-02-03,club-atletico-san-martin-mendoza,defensa-y-justicia,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,3,"as printed: P. López, Balmaceda"
+2006-02-04,club-atletico-huracan,club-atletico-de-rafaela,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,3,
+2006-02-04,nueva-chicago,huracan-tres-arroyos-ar-unresolved,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,3,"as printed: Astudillo; I. Dragojevich, Martínez"
+2006-02-04,club-atletico-belgrano,club-atletico-union-santa-fe,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,3,"as printed: Gordillo, Ríos, Arias"
+2006-02-04,aldosivi,talleres-cordoba,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,3,
+2006-02-05,comision-actividades-infantiles-ar-unresolved,ferro-carril-oeste,0,3,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,3,"as printed: Díaz, Fazio, Carabajal"
+2006-02-05,club-atletico-san-martin-san-juan,godoy-cruz-antonio-tomba,0,3,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,3,"as printed: abandoned at 0-3 in 79'; result [Torresi (2), Ceballos (og)"
+2006-02-06,chacarita-juniors,club-el-porvenir,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,3,"as printed: abandoned at 3-1 in 79'; result [Parra, Tonelotto, Colmán; Rivas"
+2006-02-09,talleres-cordoba,club-atletico-huracan,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,4,"as printed: Cabrera, Sartori (og); Alvarez"
+2006-02-09,sportivo-ben-hur-ar-unresolved,club-atletico-belgrano,1,3,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,4,"as printed: Paz; Ríos, Campodónico (2)"
+2006-02-10,club-atletico-union-santa-fe,club-atletico-tigre,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,4,as printed: Boyero
+2006-02-10,godoy-cruz-antonio-tomba,comision-actividades-infantiles-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,4,as printed: Villegas
+2006-02-11,defensa-y-justicia,chacarita-juniors,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,4,as printed: Parra (2)
+2006-02-11,ferro-carril-oeste,nueva-chicago,1,5,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,4,"as printed: Salmerón; Astudillo (2), Higuaín, Zermatten, Carranza"
+2006-02-11,club-almagro,club-atletico-san-martin-san-juan,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,4,as printed: Pacheco
+2006-02-12,juventud-antoniana-salta,club-atletico-de-rafaela,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,4,"as printed: Castilla (2), Baigorría; Mánquez"
+2006-02-12,huracan-tres-arroyos-ar-unresolved,club-atletico-san-martin-mendoza,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,4,as printed: García
+2006-02-13,club-el-porvenir,aldosivi,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,4,as printed: Flores
+2006-02-16,chacarita-juniors,huracan-tres-arroyos-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,5,"as printed: Insaurralde, Figueroa"
+2006-02-17,club-atletico-tigre,sportivo-ben-hur-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,5,
+2006-02-18,nueva-chicago,godoy-cruz-antonio-tomba,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,5,as printed: Giménez
+2006-02-18,club-atletico-huracan,club-el-porvenir,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,5,as printed: Coyette
+2006-02-18,club-atletico-belgrano,juventud-antoniana-salta,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,5,"as printed: Yocco, R. Gómez"
+2006-02-18,aldosivi,defensa-y-justicia,3,2,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,5,"as printed: Flores (2), Simone; Romeo, Miralles"
+2006-02-19,club-atletico-san-martin-san-juan,club-atletico-union-santa-fe,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,5,as printed: Ortiz
+2006-02-19,comision-actividades-infantiles-ar-unresolved,club-almagro,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,5,as printed: Cabrera; Algecira
+2006-02-19,club-atletico-san-martin-mendoza,ferro-carril-oeste,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,5,"as printed: Abálsamo, López; Barale"
+2006-02-20,club-atletico-de-rafaela,talleres-cordoba,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,5,"as printed: Reynoso; Bustamante, Cabrera"
+2006-02-23,sportivo-ben-hur-ar-unresolved,club-atletico-san-martin-san-juan,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,6,
+2006-02-23,club-atletico-belgrano,club-atletico-tigre,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,6,"as printed: Gordillo; Torres, Castaño"
+2006-02-24,juventud-antoniana-salta,talleres-cordoba,4,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,6,"as printed: R. Gómez (2), Ledesma, Perillo; Cabrera"
+2006-02-24,club-el-porvenir,club-atletico-de-rafaela,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,6,"as printed: Burdisso, Zervo; Vismara (og), Aveldaño"
+2006-02-24,defensa-y-justicia,club-atletico-huracan,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,6,"as printed: D. Fernández, F. Fernández; Grimi"
+2006-02-24,huracan-tres-arroyos-ar-unresolved,aldosivi,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,6,as printed: Simone
+2006-02-24,club-almagro,nueva-chicago,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,6,as printed: Brown; Wenrly
+2006-02-24,ferro-carril-oeste,chacarita-juniors,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,6,
+2006-02-24,club-atletico-union-santa-fe,comision-actividades-infantiles-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,6,as printed: Rami; Villegas
+2006-02-26,godoy-cruz-antonio-tomba,club-atletico-san-martin-mendoza,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,6,as printed: Barsottini
+2006-02-28,comision-actividades-infantiles-ar-unresolved,sportivo-ben-hur-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,7,as printed: Cáceres; Sánchez
+2006-02-28,nueva-chicago,club-atletico-union-santa-fe,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,7,"as printed: E. Pérez, Wenrly, Carranza; Rami"
+2006-02-28,club-atletico-huracan,huracan-tres-arroyos-ar-unresolved,3,2,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,7,"as printed: García (og), Alvarez, Milano; García, Galván"
+2006-02-28,aldosivi,ferro-carril-oeste,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,7,"as printed: Simone, Leclerq; Monje"
+2006-02-28,club-atletico-de-rafaela,defensa-y-justicia,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,7,as printed: Ferrer
+2006-02-28,club-atletico-tigre,juventud-antoniana-salta,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,7,
+2006-02-28,club-atletico-san-martin-san-juan,club-atletico-belgrano,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,7,as printed: Figueroa
+2006-03-01,club-atletico-san-martin-mendoza,club-almagro,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,7,"as printed: López, Negri, Molina; Algecira"
+2006-03-01,talleres-cordoba,club-el-porvenir,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,7,as printed: Leguizamón
+2006-03-02,chacarita-juniors,godoy-cruz-antonio-tomba,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,7,"as printed: Parra, Zapata, Gareca; Poy"
+2006-03-04,ferro-carril-oeste,club-atletico-huracan,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,8,"as printed: Sartori, Coyette"
+2006-03-04,club-atletico-union-santa-fe,club-atletico-san-martin-mendoza,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,8,
+2006-03-04,sportivo-ben-hur-ar-unresolved,nueva-chicago,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,8,as printed: Paz; Astudillo
+2006-03-04,club-atletico-belgrano,comision-actividades-infantiles-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,8,as printed: Frangipane
+2006-03-04,club-atletico-tigre,club-atletico-san-martin-san-juan,0,3,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,8,"as printed: Tosi (2), Nardi"
+2006-03-05,defensa-y-justicia,talleres-cordoba,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,8,as printed: Ferrer; Lázaro
+2006-03-05,juventud-antoniana-salta,club-el-porvenir,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,8,"as printed: R. Gómez, Martens (og), Vargas"
+2006-03-05,huracan-tres-arroyos-ar-unresolved,club-atletico-de-rafaela,2,3,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,8,"as printed: García, M. Natalicchio; Iglesias, Del Bono, Avendaño"
+2006-03-06,club-almagro,chacarita-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,8,as printed: Yaqué; Pereira
+2006-03-07,godoy-cruz-antonio-tomba,aldosivi,3,2,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,8,"as printed: Pérez, Giménez (2); Martínez, Sardi"
+2006-03-09,nueva-chicago,club-atletico-belgrano,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,9,"as printed: Sánchez, Higuaín; Frangipane"
+2006-03-10,club-atletico-san-martin-mendoza,sportivo-ben-hur-ar-unresolved,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,9,as printed: Ayala (2)
+2006-03-10,club-atletico-de-rafaela,ferro-carril-oeste,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,9,as printed: Avendaño; Fazio
+2006-03-11,comision-actividades-infantiles-ar-unresolved,club-atletico-tigre,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,9,as printed: Asencio; Blengio
+2006-03-11,chacarita-juniors,club-atletico-union-santa-fe,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,Almagro,clausura,9,as printed: at Almagro | Figueroa; Pagano
+2006-03-11,talleres-cordoba,huracan-tres-arroyos-ar-unresolved,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,9,"as printed: Oyola, Cabrera, Leguizamón; Ruíz Díaz"
+2006-03-11,club-el-porvenir,defensa-y-justicia,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,9,as printed: Martens
+2006-03-12,club-atletico-san-martin-san-juan,juventud-antoniana-salta,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,9,"as printed: Tosi, Ríos, Abalos; Duré"
+2006-03-12,aldosivi,club-almagro,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,9,"as printed: Algecira, Vaccaria"
+2006-03-13,club-atletico-huracan,godoy-cruz-antonio-tomba,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,9,"as printed: Coyette, Alfaro; Torresi, Giménez"
+2006-03-16,sportivo-ben-hur-ar-unresolved,chacarita-juniors,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,10,"as printed: Fontana, Bustos; Colman"
+2006-03-17,club-atletico-union-santa-fe,aldosivi,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,10,"as printed: Weiner, Bazán Vera; Cogliandro, Sandoval"
+2006-03-18,ferro-carril-oeste,talleres-cordoba,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,10,as printed: Salmerón; Cabrera
+2006-03-18,godoy-cruz-antonio-tomba,club-atletico-de-rafaela,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,10,as printed: Pérez; Fragata
+2006-03-18,club-atletico-belgrano,club-atletico-san-martin-mendoza,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,10,as printed: Campodónico; Bonvin
+2006-03-18,club-atletico-tigre,nueva-chicago,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,10,
+2006-03-19,juventud-antoniana-salta,defensa-y-justicia,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,10,as printed: Baigorria
+2006-03-19,club-atletico-san-martin-san-juan,comision-actividades-infantiles-ar-unresolved,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,10,"as printed: Saad, Asencio"
+2006-03-19,huracan-tres-arroyos-ar-unresolved,club-el-porvenir,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,10,as printed: Forestello
+2006-03-20,club-almagro,club-atletico-huracan,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,10,as printed: Vaccaria; Alvarez
+2006-03-23,talleres-cordoba,godoy-cruz-antonio-tomba,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,11,"as printed: Leguizamón, Gil; Poy"
+2006-03-24,club-atletico-de-rafaela,club-almagro,4,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,11,"as printed: Depetris (2), Juárez, Fragata; Vaccaria"
+2006-03-24,club-el-porvenir,ferro-carril-oeste,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,11,as printed: Figueroa
+2006-03-25,comision-actividades-infantiles-ar-unresolved,juventud-antoniana-salta,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,11,as printed: Ascensio
+2006-03-25,chacarita-juniors,club-atletico-belgrano,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,11,"as printed: Parra, Gareca; Gigli, Ríos"
+2006-03-25,aldosivi,sportivo-ben-hur-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,11,as printed: Flores
+2006-03-25,club-atletico-huracan,club-atletico-union-santa-fe,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,11,as printed: Alfaro; Rosales
+2006-03-25,defensa-y-justicia,huracan-tres-arroyos-ar-unresolved,5,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,11,"as printed: Ferrer (2), Vera, Jara, Sabadia; Luppino"
+2006-03-26,club-atletico-san-martin-mendoza,club-atletico-tigre,4,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,11,as printed: Bonvin (4); Ferrero
+2006-03-27,nueva-chicago,club-atletico-san-martin-san-juan,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,11,
+2006-03-30,sportivo-ben-hur-ar-unresolved,club-atletico-huracan,3,2,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,12,"as printed: Lorenzatti, Bustos, Romero; Alvarez, Restelli (og)"
+2006-03-31,club-atletico-belgrano,aldosivi,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,12,"as printed: Gigli, Campodónico"
+2006-04-01,ferro-carril-oeste,defensa-y-justicia,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,12,"as printed: Klein, Muhabure; Ferrer"
+2006-04-01,godoy-cruz-antonio-tomba,club-el-porvenir,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,12,"as printed: Villar, Grgona, Vismara"
+2006-04-01,club-atletico-union-santa-fe,club-atletico-de-rafaela,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,12,as printed: Reynoso (og); Juárez (pen)
+2006-04-01,club-atletico-tigre,chacarita-juniors,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,12,"as printed: abandoned at 1-0 in 87', result [Giménez (pen)"
+2006-04-01,comision-actividades-infantiles-ar-unresolved,nueva-chicago,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,12,"as printed: Asencio; Simón, Carranza"
+2006-04-02,juventud-antoniana-salta,huracan-tres-arroyos-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,12,"as printed: Castilla, Duré"
+2006-04-02,club-atletico-san-martin-san-juan,club-atletico-san-martin-mendoza,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,12,as printed: Sosa
+2006-04-03,club-almagro,talleres-cordoba,0,3,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,12,"as printed: Cabrera, Leguizamón, Coria"
+2006-04-06,club-atletico-huracan,club-atletico-belgrano,1,3,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,13,"as printed: Alvarez; Campodónico (2), Gigli"
+2006-04-07,club-atletico-san-martin-mendoza,comision-actividades-infantiles-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,13,"as printed: Barsottini, P. López; Cappelletti"
+2006-04-07,chacarita-juniors,club-atletico-san-martin-san-juan,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,Almagro,clausura,13,"as printed: at Almagro | Parra, Toledo"
+2006-04-07,talleres-cordoba,club-atletico-union-santa-fe,1,3,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,13,"as printed: Leguizamón; Bazán Vera, Rosales, Weiner"
+2006-04-07,club-el-porvenir,club-almagro,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,13,"as printed: Rivas, Forestello; Serrano"
+2006-04-07,defensa-y-justicia,godoy-cruz-antonio-tomba,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,13,"as printed: Ferrer (2), Romeo; Torresi"
+2006-04-07,huracan-tres-arroyos-ar-unresolved,ferro-carril-oeste,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,13,as printed: López
+2006-04-08,club-atletico-de-rafaela,sportivo-ben-hur-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,13,as printed: Juárez
+2006-04-08,nueva-chicago,juventud-antoniana-salta,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,13,"as printed: Sánchez, Higuain"
+2006-04-19,aldosivi,club-atletico-tigre,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,13,as printed: M. Giménez
+2006-04-11,juventud-antoniana-salta,ferro-carril-oeste,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,14,"as printed: Garnier, M. Baigorria (2)"
+2006-04-11,godoy-cruz-antonio-tomba,huracan-tres-arroyos-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,14,
+2006-04-11,club-almagro,defensa-y-justicia,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,14,as printed: Casaña
+2006-04-11,club-atletico-union-santa-fe,club-el-porvenir,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,14,
+2006-04-11,club-atletico-belgrano,club-atletico-de-rafaela,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,14,as printed: Iglesias
+2006-04-11,club-atletico-san-martin-san-juan,aldosivi,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,14,"as printed: Nardi, Abalos, Ceballos; Morquio"
+2006-04-11,comision-actividades-infantiles-ar-unresolved,chacarita-juniors,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,14,
+2006-04-11,nueva-chicago,club-atletico-san-martin-mendoza,4,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,14,"as printed: Higuain (2), Testa, Astudillo; A. Baigorria"
+2006-04-12,club-atletico-tigre,club-atletico-huracan,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,Almagro,clausura,14,"as printed: at Almagro | Giménez, Blengio; Alvarez"
+2006-04-12,sportivo-ben-hur-ar-unresolved,talleres-cordoba,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,14,
+2006-04-15,chacarita-juniors,nueva-chicago,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,Almagro,clausura,15,as printed: at Almagro | Toledo; Wenrly
+2006-04-15,club-atletico-huracan,club-atletico-san-martin-san-juan,4,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,15,"as printed: Larrivey (2), Marini, Aguero (og); Nardi"
+2006-04-15,club-atletico-de-rafaela,club-atletico-tigre,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,15,
+2006-04-15,talleres-cordoba,club-atletico-belgrano,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,15,"as printed: Bustamente; Campodónico, Aimar"
+2006-04-15,defensa-y-justicia,club-atletico-union-santa-fe,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,15,"as printed: Saccone, Ferrer, Vega"
+2006-04-15,ferro-carril-oeste,godoy-cruz-antonio-tomba,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,15,"as printed: Echeverria, Monje; Pérez, Prosperi"
+2006-04-16,aldosivi,comision-actividades-infantiles-ar-unresolved,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,15,"as printed: Simone; Bustos, Chavarri"
+2006-04-16,club-atletico-san-martin-mendoza,juventud-antoniana-salta,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,15,"as printed: Islas (2), P. López"
+2006-04-16,huracan-tres-arroyos-ar-unresolved,club-almagro,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,15,
+2006-04-17,club-el-porvenir,sportivo-ben-hur-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,15,
+2006-04-20,club-atletico-san-martin-mendoza,chacarita-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,16,as printed: Baigorria; Toledo
+2006-04-21,sportivo-ben-hur-ar-unresolved,defensa-y-justicia,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,16,as printed: Bustos; Ramos
+2006-04-22,club-almagro,ferro-carril-oeste,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,16,"as printed: Díaz, Monje"
+2006-04-22,club-atletico-belgrano,club-el-porvenir,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,16,"as printed: Aimar, Frangipane; Rivas"
+2006-04-22,comision-actividades-infantiles-ar-unresolved,club-atletico-huracan,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,16,"as printed: Bustos, Cappelletti, Chavarri"
+2006-04-22,nueva-chicago,aldosivi,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,16,as printed: Simón
+2006-04-23,club-atletico-union-santa-fe,huracan-tres-arroyos-ar-unresolved,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,16,"as printed: Bazán Cera, Flores, Casanova"
+2006-04-23,juventud-antoniana-salta,godoy-cruz-antonio-tomba,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,16,
+2006-04-23,club-atletico-san-martin-san-juan,club-atletico-de-rafaela,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,16,
+2006-04-24,club-atletico-tigre,talleres-cordoba,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,16,"as printed: Real, Leguizamón"
+2006-04-27,ferro-carril-oeste,club-atletico-union-santa-fe,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,17,
+2006-04-28,chacarita-juniors,juventud-antoniana-salta,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,Almagro,clausura,17,"as printed: at Almagro | Insaurralde, Gareca; Garnier"
+2006-04-28,club-atletico-de-rafaela,comision-actividades-infantiles-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,17,"as printed: Clementz, Christovao; Chavarri"
+2006-04-29,aldosivi,club-atletico-san-martin-mendoza,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,17,"as printed: Morquio, Martínez"
+2006-04-29,club-atletico-huracan,nueva-chicago,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,17,as printed: Alfaro; Simón (2)
+2006-04-29,club-el-porvenir,club-atletico-tigre,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,17,as printed: Galmarini
+2006-04-29,defensa-y-justicia,club-atletico-belgrano,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,17,"as printed: Ramírez; Campodónico, Gigli"
+2006-04-29,huracan-tres-arroyos-ar-unresolved,sportivo-ben-hur-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,17,as printed: Romero
+2006-04-29,godoy-cruz-antonio-tomba,club-almagro,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,17,as printed: Poy; Vaccaria
+2006-05-02,talleres-cordoba,club-atletico-san-martin-san-juan,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,Instituto,clausura,17,as printed: at Instituto | Tosi (og); Abalos
+2006-05-04,club-atletico-belgrano,huracan-tres-arroyos-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,18,as printed: Novaretti
+2006-05-06,juventud-antoniana-salta,club-almagro,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,18,as printed: Vaccaría
+2006-05-06,club-atletico-union-santa-fe,godoy-cruz-antonio-tomba,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,18,
+2006-05-06,sportivo-ben-hur-ar-unresolved,ferro-carril-oeste,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,18,as printed: Saucedo (og)
+2006-05-06,club-atletico-tigre,defensa-y-justicia,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,18,as printed: Wilches
+2006-05-06,club-atletico-san-martin-san-juan,club-el-porvenir,6,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,18,"as printed: Laciar (2), Abalos, Tosi (2), Pacheco"
+2006-05-06,comision-actividades-infantiles-ar-unresolved,talleres-cordoba,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,18,"as printed: Bustos; Cabrera, Leguizamón"
+2006-05-06,club-atletico-san-martin-mendoza,club-atletico-huracan,3,2,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,18,"as printed: Bonvín (2), Negri; Milano, Larrivey"
+2006-05-06,chacarita-juniors,aldosivi,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,Almagro,clausura,18,as printed: at Almagro | López
+2006-05-08,nueva-chicago,club-atletico-de-rafaela,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,18,"as printed: Higuain, Sigali; Fragata"
+2006-05-11,club-almagro,club-atletico-union-santa-fe,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,19,as printed: Brown; Gil
+2006-05-13,aldosivi,juventud-antoniana-salta,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,19,as printed: Solabarrieta
+2006-05-13,club-atletico-huracan,chacarita-juniors,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,19,as printed: Milano
+2006-05-13,club-atletico-de-rafaela,club-atletico-san-martin-mendoza,4,2,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,19,"as printed: Iglesias, Tosetto, Fragata, García; Bonvín, Montagna"
+2006-05-13,talleres-cordoba,nueva-chicago,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,19,as printed: Oyola (og)
+2006-05-13,club-el-porvenir,comision-actividades-infantiles-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,19,"as printed: Salomone, Quinteros"
+2006-05-13,defensa-y-justicia,club-atletico-san-martin-san-juan,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,19,as printed: Nievas; Laciar
+2006-05-13,huracan-tres-arroyos-ar-unresolved,club-atletico-tigre,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,19,
+2006-05-13,ferro-carril-oeste,club-atletico-belgrano,1,3,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,19,"as printed: Fazio; Peppino, Gigli (2)"
+2006-05-13,godoy-cruz-antonio-tomba,sportivo-ben-hur-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,,clausura,19,as printed: Garciarena; Romay

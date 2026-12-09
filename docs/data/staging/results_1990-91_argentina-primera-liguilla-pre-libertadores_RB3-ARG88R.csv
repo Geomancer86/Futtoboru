@@ -1,0 +1,15 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+1991-07-13,club-atletico-independiente,san-lorenzo-de-almagro,1,1,,SRC:https://www.rsssf.org/tablesa/arg91.html,,quarterfinal,leg1,
+1991-07-13,river-plate-buenos-aires,deportivo-mandiyu,2,0,,SRC:https://www.rsssf.org/tablesa/arg91.html,,quarterfinal,leg1,
+1991-07-14,velez-sarsfield,racing-club-avellaneda,3,0,,SRC:https://www.rsssf.org/tablesa/arg91.html,,quarterfinal,leg1,
+1991-07-14,boca-juniors,argentinos-juniors,0,1,,SRC:https://www.rsssf.org/tablesa/arg91.html,,quarterfinal,leg1,
+1991-07-20,argentinos-juniors,boca-juniors,0,2,,SRC:https://www.rsssf.org/tablesa/arg91.html,Vélez Sarsfield,quarterfinal,leg2,
+1991-07-21,deportivo-mandiyu,river-plate-buenos-aires,0,2,,SRC:https://www.rsssf.org/tablesa/arg91.html,Huracán Corrientes,quarterfinal,leg2,
+1991-07-21,racing-club-avellaneda,velez-sarsfield,5,1,,SRC:https://www.rsssf.org/tablesa/arg91.html,,quarterfinal,leg2,aet
+1991-07-21,san-lorenzo-de-almagro,club-atletico-independiente,2,1,,SRC:https://www.rsssf.org/tablesa/arg91.html,Vélez Sarsfield,quarterfinal,leg2,
+1991-07-28,boca-juniors,racing-club-avellaneda,1,1,,SRC:https://www.rsssf.org/tablesa/arg91.html,,semifinal,leg1,
+1991-07-28,river-plate-buenos-aires,san-lorenzo-de-almagro,0,0,,SRC:https://www.rsssf.org/tablesa/arg91.html,,semifinal,leg1,
+1991-08-04,racing-club-avellaneda,boca-juniors,0,0,,SRC:https://www.rsssf.org/tablesa/arg91.html,,semifinal,leg2,penalties 2-4 (home-away as printed); tie decided by the shoot-out after a goalless second leg (aggregate level)
+1991-08-04,san-lorenzo-de-almagro,river-plate-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg91.html,Huracán,semifinal,leg2,penalties 4-1 (home-away as printed); tie decided by the shoot-out after a goalless second leg (aggregate level)
+1991-08-08,san-lorenzo-de-almagro,boca-juniors,1,0,,SRC:https://www.rsssf.org/tablesa/arg91.html,Vélez Sarsfield,final,leg1,
+1991-08-11,boca-juniors,san-lorenzo-de-almagro,0,1,,SRC:https://www.rsssf.org/tablesa/arg91.html,,final,leg2,

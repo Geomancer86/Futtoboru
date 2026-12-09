@@ -16,3 +16,8 @@ All other Third/Fourth Division clubs; Scottish Second Division not reached.
 
 ## Yield
 Thin: 1 club in 9 tried has a squad table with births.
+
+## Fold (RP-H09, 2026-12-08)
+- `incoming/RP-H09/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/squads_1965_66_RP-H09.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

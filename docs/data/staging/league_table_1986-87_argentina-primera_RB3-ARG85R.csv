@@ -1,0 +1,21 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1986-87,1,rosario-central,38,17,15,6,64,45,49,Champion (printed; title won in round 38 v Temperley); Libertadores 1987; printed city: Rosario,SRC:https://www.rsssf.org/tablesa/arg87.html
+1986-87,2,newells-old-boys,38,19,10,9,57,38,48,printed city: Rosario,SRC:https://www.rsssf.org/tablesa/arg87.html
+1986-87,3,club-atletico-independiente,38,17,13,8,70,47,47,printed city: Avellaneda,SRC:https://www.rsssf.org/tablesa/arg87.html
+1986-87,4,boca-juniors,38,18,10,10,62,49,46,printed city: Buenos Aires,SRC:https://www.rsssf.org/tablesa/arg87.html
+1986-87,5,racing-club-avellaneda,38,16,12,10,50,41,44,printed city: Avellaneda,SRC:https://www.rsssf.org/tablesa/arg87.html
+1986-87,5,ferro-carril-oeste,38,13,18,7,40,32,44,printed city: Buenos Aires; position number not printed (tied on points with the row above),SRC:https://www.rsssf.org/tablesa/arg87.html
+1986-87,5,san-lorenzo-de-almagro,38,15,14,9,45,38,44,printed city: Buenos Aires; position number not printed (tied on points with the row above),SRC:https://www.rsssf.org/tablesa/arg87.html
+1986-87,8,instituto-atletico-central-cordoba,38,13,15,10,54,46,41,printed city: Córdoba,SRC:https://www.rsssf.org/tablesa/arg87.html
+1986-87,8,velez-sarsfield,38,15,11,12,50,43,41,printed city: Buenos Aires; position number not printed (tied on points with the row above),SRC:https://www.rsssf.org/tablesa/arg87.html
+1986-87,10,river-plate-buenos-aires,38,13,13,12,54,49,39,printed city: Buenos Aires,SRC:https://www.rsssf.org/tablesa/arg87.html
+1986-87,11,talleres-cordoba,38,11,16,11,54,61,38,printed city: Córdoba,SRC:https://www.rsssf.org/tablesa/arg87.html
+1986-87,12,estudiantes-la-plata,38,10,17,11,40,45,37,printed city: La Plata,SRC:https://www.rsssf.org/tablesa/arg87.html
+1986-87,12,gimnasia-y-esgrima-la-plata,38,12,13,13,33,41,37,printed city: La Plata; position number not printed (tied on points with the row above),SRC:https://www.rsssf.org/tablesa/arg87.html
+1986-87,14,deportivo-espanol-buenos-aires,38,12,12,14,29,31,36,printed city: Buenos Aires,SRC:https://www.rsssf.org/tablesa/arg87.html
+1986-87,15,racing-cordoba-1965,38,8,17,13,43,56,33,printed city: Córdoba,SRC:https://www.rsssf.org/tablesa/arg87.html
+1986-87,16,club-atletico-union-santa-fe,38,6,19,13,30,38,31,printed city: Santa Fe,SRC:https://www.rsssf.org/tablesa/arg87.html
+1986-87,17,argentinos-juniors,38,5,18,15,45,47,28,printed city: Buenos Aires,SRC:https://www.rsssf.org/tablesa/arg87.html
+1986-87,18,club-atletico-temperley,38,7,13,18,28,48,27,in the relegation averages (see relegation_table); printed city: Temperley,SRC:https://www.rsssf.org/tablesa/arg87.html
+1986-87,18,platense,38,6,15,17,40,63,27,in the relegation averages (see relegation_table); printed city: Vicente López; position number not printed (tied on points with the row above),SRC:https://www.rsssf.org/tablesa/arg87.html
+1986-87,20,deportivo-italiano-buenos-aires,38,6,11,21,29,59,23,in the relegation averages (see relegation_table); printed city: Florida,SRC:https://www.rsssf.org/tablesa/arg87.html

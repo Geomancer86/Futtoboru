@@ -1,0 +1,9 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+1992-07-10,deportivo-espanol-buenos-aires,racing-club-avellaneda,1,0,,SRC:https://www.rsssf.org/tablesa/arg92.html,Huracán,quarterfinal,single,
+1992-07-12,boca-juniors,san-lorenzo-de-almagro,2,0,,SRC:https://www.rsssf.org/tablesa/arg92.html,Huracán,quarterfinal,single,"after extra time (printed ""(aet)"")"
+1992-07-12,platense,gimnasia-y-esgrima-la-plata,0,1,,SRC:https://www.rsssf.org/tablesa/arg92.html,Independiente,quarterfinal,single,
+1992-07-12,velez-sarsfield,club-atletico-huracan,1,0,,SRC:https://www.rsssf.org/tablesa/arg92.html,Ferro Carril Oeste,quarterfinal,single,
+1992-07-18,boca-juniors,gimnasia-y-esgrima-la-plata,0,1,,SRC:https://www.rsssf.org/tablesa/arg92.html,Vélez Sarsfield,semifinal,single,
+1992-07-19,velez-sarsfield,deportivo-espanol-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg92.html,Ferro Carril Oeste,semifinal,single,penalties 4-2 (home-away as printed); tie decided by the shoot-out after 1-1
+1992-07-26,velez-sarsfield,gimnasia-y-esgrima-la-plata,3,0,,SRC:https://www.rsssf.org/tablesa/arg92.html,River Plate,final,single,Octogonal final
+1992-08-02,newells-old-boys,velez-sarsfield,1,0,,SRC:https://www.rsssf.org/tablesa/arg92.html,Rosario Central,final-champion-octogonal,single,printed: final between the loser of the championship playoff (Newell's Old Boys) and the Octogonal winner (Velez Sarsfield); Newell's Old Boys won it

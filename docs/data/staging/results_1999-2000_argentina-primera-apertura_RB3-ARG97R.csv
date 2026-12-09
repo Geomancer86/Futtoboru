@@ -1,0 +1,191 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+1999-08-06,river-plate-buenos-aires,instituto-atletico-central-cordoba,4,1,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,1,"scorers as printed: Aimar, Saviola, Ángel (2) - Jiménez"
+1999-08-07,newells-old-boys,san-lorenzo-de-almagro,1,2,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,1,"scorers as printed: Fuentes - López, Estévez"
+1999-08-08,velez-sarsfield,colon-santa-fe,0,0,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,1,
+1999-08-08,boca-juniors,club-atletico-independiente,3,0,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,1,"scorers as printed: Palermo (2), Cagna"
+1999-08-08,argentinos-juniors,estudiantes-la-plata,3,0,,SRC:https://www.rsssf.org/tablesa/arg00.html,Ferro Carril Oeste,apertura,1,"scorers as printed: Bennett (2), Osorio"
+1999-08-08,gimnasia-y-esgrima-de-jujuy,rosario-central,1,2,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,1,scorers as printed: Aguírrez - Pizzi (2)
+1999-08-08,club-atletico-lanus,club-atletico-belgrano,0,0,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,1,
+1999-08-09,club-atletico-union-santa-fe,ferro-carril-oeste,3,0,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,1,"scorers as printed: Barreto (2), Fernández"
+1999-08-09,talleres-cordoba,racing-club-avellaneda,1,1,,SRC:https://www.rsssf.org/tablesa/arg00.html,Estadio Córdoba,apertura,1,scorers as printed: Astudillo - Banegas
+1999-09-22,chacarita-juniors,gimnasia-y-esgrima-la-plata,0,0,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,1,
+1999-08-13,san-lorenzo-de-almagro,club-atletico-union-santa-fe,3,1,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,2,"scorers as printed: Córdoba (pen), Romeo, Tuzzio - Silvera"
+1999-08-14,estudiantes-la-plata,velez-sarsfield,4,2,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,2,"scorers as printed: Quatrocchi (2, 1 pen), Agoglia, Yaqué - Quatrocchi (o.g), Morigi"
+1999-08-15,rosario-central,river-plate-buenos-aires,1,2,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,2,"scorers as printed: E. González - Saviola, Aimar"
+1999-08-15,club-atletico-independiente,club-atletico-lanus,1,2,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,2,"scorers as printed: Cambiasso - Vilallonga, Klimowicz"
+1999-08-15,instituto-atletico-central-cordoba,newells-old-boys,1,1,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,2,scorers as printed: Jiménez - Real
+1999-08-15,club-atletico-belgrano,argentinos-juniors,0,0,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,2,
+1999-08-15,ferro-carril-oeste,gimnasia-y-esgrima-la-plata,1,3,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,2,"scorers as printed: Alfaro Moreno - Gómez (o.g), Alonso, Messera"
+1999-08-16,colon-santa-fe,gimnasia-y-esgrima-de-jujuy,2,0,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,2,"scorers as printed: Gorostidi, Enría"
+1999-08-18,boca-juniors,racing-club-avellaneda,1,1,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,2,scorers as printed: Palermo - Peralta
+1999-09-29,chacarita-juniors,talleres-cordoba,1,1,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,2,scorers as printed: Carrario - Pino
+1999-08-20,velez-sarsfield,club-atletico-belgrano,3,0,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,3,"scorers as printed: Bardaro, D. Husaín, Alarcón (o.g)"
+1999-08-21,racing-club-avellaneda,chacarita-juniors,2,2,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,3,"scorers as printed: Delgado (2, 1 pen) - Schiavi, R. Capria"
+1999-08-21,gimnasia-y-esgrima-la-plata,san-lorenzo-de-almagro,1,2,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,3,"scorers as printed: Alonso - Franco, Córdoba"
+1999-08-22,argentinos-juniors,club-atletico-independiente,2,2,,SRC:https://www.rsssf.org/tablesa/arg00.html,Ferro Carril Oeste,apertura,3,"scorers as printed: Osorio (2) - Marioni, Calderón"
+1999-08-22,club-atletico-union-santa-fe,instituto-atletico-central-cordoba,0,2,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,3,"scorers as printed: Castro, Jiménez (pen)"
+1999-08-22,newells-old-boys,rosario-central,1,1,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,3,scorers as printed: Real - E. González
+1999-08-22,gimnasia-y-esgrima-de-jujuy,estudiantes-la-plata,2,1,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,3,"scorers as printed: Bisconti, Balvorín - Zapata"
+1999-08-22,club-atletico-lanus,boca-juniors,1,4,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,3,"scorers as printed: J. Fernández - Palermo (3), Guillermo B. Schelotto"
+1999-08-23,talleres-cordoba,ferro-carril-oeste,2,0,,SRC:https://www.rsssf.org/tablesa/arg00.html,Estadio Córdoba,apertura,3,"scorers as printed: Gigena, Marzo"
+1999-08-24,river-plate-buenos-aires,colon-santa-fe,2,2,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,3,"scorers as printed: Saviola, Astrada - Enría, Gorostidi"
+1999-08-27,ferro-carril-oeste,racing-club-avellaneda,1,1,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,4,scorers as printed: Gorocito - Estévez
+1999-08-28,rosario-central,club-atletico-union-santa-fe,3,0,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,4,"scorers as printed: Pizzi (2), Maceratesi"
+1999-08-28,estudiantes-la-plata,river-plate-buenos-aires,1,4,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,4,"scorers as printed: Romagnoli - Saviola (2), Aimar, Ángel"
+1999-08-29,boca-juniors,chacarita-juniors,2,0,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,4,scorers as printed: Guillermo Barros Schelotto (2)
+1999-08-29,san-lorenzo-de-almagro,talleres-cordoba,1,0,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,4,scorers as printed: Romeo
+1999-08-29,club-atletico-independiente,velez-sarsfield,0,0,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,4,
+1999-08-29,club-atletico-lanus,argentinos-juniors,2,0,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,4,"scorers as printed: Vilallonga (2, 1 pen)"
+1999-08-29,colon-santa-fe,newells-old-boys,2,0,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,4,"scorers as printed: H. Díaz (2, 2 pen)"
+1999-08-29,instituto-atletico-central-cordoba,gimnasia-y-esgrima-la-plata,1,1,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,4,"scorers as printed: Corti, Sava"
+1999-08-30,club-atletico-belgrano,gimnasia-y-esgrima-de-jujuy,1,0,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,4,scorers as printed: Montenegro
+1999-09-03,argentinos-juniors,boca-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg00.html,Ferro Carril Oeste,apertura,5,scorers as printed: Plaza - Palermo
+1999-09-04,gimnasia-y-esgrima-de-jujuy,club-atletico-independiente,1,4,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,5,"scorers as printed: Balvorín - González (o.g), Cambiasso, Saralegui, Graf"
+1999-09-05,river-plate-buenos-aires,club-atletico-belgrano,4,3,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,5,"scorers as printed: Saviola (2), Ángel (2) - Montenegro (2), J.L. Villarreal"
+1999-09-05,velez-sarsfield,club-atletico-lanus,1,0,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,5,scorers as printed: Buján
+1999-09-05,chacarita-juniors,ferro-carril-oeste,4,1,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,5,"scorers as printed: Schiavi (2, 2 pen), Parisi, Carrario - Rodríguez"
+1999-09-05,gimnasia-y-esgrima-la-plata,rosario-central,1,2,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,5,"scorers as printed: Fernández - Cuberas, E. González"
+1999-09-05,talleres-cordoba,instituto-atletico-central-cordoba,2,2,,SRC:https://www.rsssf.org/tablesa/arg00.html,Estadio Córdoba,apertura,5,"scorers as printed: Gigena (pen), Astudillo - Maldonado (2, 1 pen)"
+1999-09-05,club-atletico-union-santa-fe,colon-santa-fe,2,0,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,5,"scorers as printed: Trullet, Silvera"
+1999-09-05,racing-club-avellaneda,san-lorenzo-de-almagro,1,1,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,5,scorers as printed: Chatruc - Franco
+1999-09-06,newells-old-boys,estudiantes-la-plata,4,1,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,5,"scorers as printed: Fuentes, Gamboa, Real, Manso - Farías"
+1999-09-10,san-lorenzo-de-almagro,chacarita-juniors,3,1,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,6,"scorers as printed: Romagnoli, Romeo, González - R. Capria"
+1999-09-11,instituto-atletico-central-cordoba,racing-club-avellaneda,0,1,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,6,scorers as printed: Monserrat
+1999-09-12,boca-juniors,ferro-carril-oeste,2,0,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,6,"scorers as printed: Cagna, Palermo"
+1999-09-12,argentinos-juniors,velez-sarsfield,0,2,,SRC:https://www.rsssf.org/tablesa/arg00.html,Ferro Carril Oeste,apertura,6,"scorers as printed: Chilavert, Camps"
+1999-09-12,club-atletico-lanus,gimnasia-y-esgrima-de-jujuy,2,0,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,6,"scorers as printed: Klimowicz, Vilallonga (pen)"
+1999-09-12,colon-santa-fe,gimnasia-y-esgrima-la-plata,1,1,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,6,scorers as printed: Sand - Alonso
+1999-09-12,club-atletico-belgrano,newells-old-boys,0,0,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,6,
+1999-09-12,estudiantes-la-plata,club-atletico-union-santa-fe,2,0,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,6,"scorers as printed: Farías, Quatrocchi (pen)"
+1999-09-12,club-atletico-independiente,river-plate-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg00.html,Racing Club,apertura,6,scorers as printed: Marioni - Aimar
+1999-09-13,rosario-central,talleres-cordoba,0,1,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,6,scorers as printed: Astudillo
+1999-09-17,river-plate-buenos-aires,club-atletico-lanus,3,1,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,7,"scorers as printed: Sorín, Aimar, Yepes - Klimowicz"
+1999-09-18,newells-old-boys,club-atletico-independiente,0,0,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,7,
+1999-09-19,chacarita-juniors,instituto-atletico-central-cordoba,2,2,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,7,"scorers as printed: Parisi, D. Capria - Rimoldi, Jiménez"
+1999-09-19,ferro-carril-oeste,san-lorenzo-de-almagro,0,0,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,7,
+1999-09-19,club-atletico-union-santa-fe,club-atletico-belgrano,1,3,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,7,"scorers as printed: Cabrol (pen) - Lujambio (2), Solana"
+1999-09-19,gimnasia-y-esgrima-la-plata,estudiantes-la-plata,0,0,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,7,
+1999-09-19,talleres-cordoba,colon-santa-fe,2,0,,SRC:https://www.rsssf.org/tablesa/arg00.html,Estadio Córdoba,apertura,7,"scorers as printed: Suárez, Gigena"
+1999-09-19,racing-club-avellaneda,rosario-central,2,1,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,7,"scorers as printed: Lux, Delgado - Moreno y Fabianesi"
+1999-09-19,velez-sarsfield,boca-juniors,3,1,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,7,"scorers as printed: Bardaro (2), Domínguez - Bermúdez"
+1999-09-20,gimnasia-y-esgrima-de-jujuy,argentinos-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,7,scorers as printed: M. Lobo - Bennett
+1999-09-24,club-atletico-independiente,club-atletico-union-santa-fe,0,0,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,8,
+1999-09-25,colon-santa-fe,racing-club-avellaneda,0,1,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,8,scorers as printed: Delgado
+1999-09-26,boca-juniors,san-lorenzo-de-almagro,0,0,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,8,
+1999-09-26,argentinos-juniors,river-plate-buenos-aires,2,0,,SRC:https://www.rsssf.org/tablesa/arg00.html,Ferro Carril Oeste,apertura,8,"scorers as printed: Zagharián, Osorio"
+1999-09-26,estudiantes-la-plata,talleres-cordoba,4,2,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,8,"scorers as printed: Piersimone, Farías (2), Yaqué - Silva, Astudillo"
+1999-09-26,instituto-atletico-central-cordoba,ferro-carril-oeste,2,1,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,8,"scorers as printed: Castro, Jiménez - Vales"
+1999-09-26,velez-sarsfield,gimnasia-y-esgrima-de-jujuy,3,0,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,8,"scorers as printed: D. Husaín, Bardaro (2)"
+1999-09-26,rosario-central,chacarita-juniors,3,2,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,8,"scorers as printed: Cuberas, Maceratesi, Pizzi - Schiavi, R. Capria"
+1999-09-26,club-atletico-lanus,newells-old-boys,2,1,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,8,scorers as printed: Vilallonga (2) - Fuentes
+1999-09-27,club-atletico-belgrano,gimnasia-y-esgrima-la-plata,2,2,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,8,"scorers as printed: Carnero (2) - Cufré, Alonso"
+1999-10-01,racing-club-avellaneda,estudiantes-la-plata,2,0,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,9,"scorers as printed: Canobbio, Estévez"
+1999-10-02,gimnasia-y-esgrima-de-jujuy,boca-juniors,1,3,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,9,"scorers as printed: Juárez, Guillermo B. Schelotto, Palermo (2)"
+1999-10-03,san-lorenzo-de-almagro,instituto-atletico-central-cordoba,2,0,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,9,"scorers as printed: Franco, Pusineri"
+1999-10-03,river-plate-buenos-aires,velez-sarsfield,0,0,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,9,
+1999-10-03,gimnasia-y-esgrima-la-plata,club-atletico-independiente,2,0,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,9,"scorers as printed: San Esteban (2, 2 pen)"
+1999-10-03,newells-old-boys,argentinos-juniors,0,2,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,9,"scorers as printed: Gamboa (o.g), Osorio"
+1999-10-03,ferro-carril-oeste,rosario-central,0,4,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,9,"scorers as printed: Maceratesi (2), Cappelletti, Pizzi"
+1999-10-03,chacarita-juniors,colon-santa-fe,4,2,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,9,"scorers as printed: D. Capria (2), Carrario, R. Capria - Biaggio, Enría"
+1999-10-03,talleres-cordoba,club-atletico-belgrano,3,1,,SRC:https://www.rsssf.org/tablesa/arg00.html,Estadio Córdoba,apertura,9,"scorers as printed: Pino, Gigena, Astudillo - Montenegro"
+1999-10-04,club-atletico-union-santa-fe,club-atletico-lanus,1,2,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,9,scorers as printed: Vega - Vilallonga (2)
+1999-10-08,velez-sarsfield,newells-old-boys,1,0,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,10,scorers as printed: Bardaro
+1999-10-09,club-atletico-belgrano,racing-club-avellaneda,2,0,,SRC:https://www.rsssf.org/tablesa/arg00.html,Estadio Córdoba,apertura,10,scorers as printed: Lujambio (2)
+1999-10-10,rosario-central,san-lorenzo-de-almagro,3,1,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,10,"scorers as printed: Pizzi (2), Tuzzio (o.g) - Franco"
+1999-10-10,boca-juniors,instituto-atletico-central-cordoba,2,0,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,10,scorers as printed: Palermo (2)
+1999-10-10,gimnasia-y-esgrima-de-jujuy,river-plate-buenos-aires,0,2,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,10,"scorers as printed: Saviola, Ángel"
+1999-10-10,club-atletico-lanus,gimnasia-y-esgrima-la-plata,2,2,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,10,"scorers as printed: Clotet, Vilallonga - Alonso (2)"
+1999-10-10,argentinos-juniors,club-atletico-union-santa-fe,0,1,,SRC:https://www.rsssf.org/tablesa/arg00.html,Ferro Carril Oeste,apertura,10,scorers as printed: Cabrol
+1999-10-10,club-atletico-independiente,talleres-cordoba,2,1,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,10,"scorers as printed: Calderón, Garnero - Astudillo"
+1999-10-10,estudiantes-la-plata,chacarita-juniors,0,1,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,10,scorers as printed: Müller
+1999-10-11,colon-santa-fe,ferro-carril-oeste,4,1,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,10,"scorers as printed: Biaggio (3), Velázquez (o.g) - Chaparro"
+1999-10-15,san-lorenzo-de-almagro,colon-santa-fe,5,1,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,11,"scorers as printed: Estévez (2), Netto, Romeo (2) - Biaggio"
+1999-10-16,club-atletico-union-santa-fe,velez-sarsfield,0,0,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,11,
+1999-10-17,river-plate-buenos-aires,boca-juniors,2,0,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,11,"scorers as printed: Aimar, Ángel"
+1999-10-17,racing-club-avellaneda,club-atletico-independiente,0,0,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,11,
+1999-10-17,ferro-carril-oeste,estudiantes-la-plata,0,0,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,11,
+1999-10-17,chacarita-juniors,club-atletico-belgrano,6,1,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,11,"scorers as printed: Müller (3), R. Capria (2), D. Capria - Carnero (pen)"
+1999-10-17,gimnasia-y-esgrima-la-plata,argentinos-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,11,scorers as printed: Alonso - Osorio
+1999-10-17,talleres-cordoba,club-atletico-lanus,3,0,,SRC:https://www.rsssf.org/tablesa/arg00.html,Estadio Córdoba,apertura,11,"scorers as printed: Pino, Gigena, Maidana"
+1999-10-17,newells-old-boys,gimnasia-y-esgrima-de-jujuy,4,2,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,11,"printed date heading [Oct 17, Mon]: Oct 17 1999 was a Sun, not a Mon; stored under the printed day; scorers as printed: Cejas (pen), Fuentes, Manso, F. Crosa - Coronel, Guiberguis"
+1999-12-08,instituto-atletico-central-cordoba,rosario-central,1,2,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,11,"first part 1999-10-17 (printed as its own line): abandoned at 0-0 after 35 seconds after linesman was hit by object; continued on Dec 8; stored once under the date of the continuation, final score as printed there; scorers as printed: Rimoldi - Pizzi, E. González"
+1999-10-29,club-atletico-independiente,chacarita-juniors,1,0,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,12,scorers as printed: Marioni (pen)
+1999-10-30,rosario-central,boca-juniors,1,3,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,12,"scorers as printed: Maceratesi - Palermo, Gustavo B. Schelotto, Moreno"
+1999-10-31,river-plate-buenos-aires,newells-old-boys,2,0,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,12,"scorers as printed: Coudet, Aimar"
+1999-10-31,estudiantes-la-plata,san-lorenzo-de-almagro,3,2,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,12,"scorers as printed: Brown (pen), Farías, Agoglia - Romeo, M. Romagnoli (o.g)"
+1999-10-31,club-atletico-lanus,racing-club-avellaneda,2,3,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,12,"scorers as printed: Klimowicz, Soto - Canobbio (2), Delgado (pen)"
+1999-10-31,velez-sarsfield,gimnasia-y-esgrima-la-plata,1,1,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,12,scorers as printed: Chilavert (pen) - Gatti
+1999-10-31,argentinos-juniors,talleres-cordoba,2,4,,SRC:https://www.rsssf.org/tablesa/arg00.html,Ferro Carril Oeste,apertura,12,"scorers as printed: Bennett (2) - Marzo (2), Maidana, Oliva"
+1999-10-31,colon-santa-fe,instituto-atletico-central-cordoba,1,1,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,12,scorers as printed: Biaggio - Castro
+1999-10-31,club-atletico-belgrano,ferro-carril-oeste,1,1,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,12,scorers as printed: Sosa - Ascencio
+1999-11-01,gimnasia-y-esgrima-de-jujuy,club-atletico-union-santa-fe,1,3,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,12,"scorers as printed: Romano - Silvera (2), Cabrol"
+1999-11-05,racing-club-avellaneda,argentinos-juniors,3,3,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,13,"scorers as printed: Ubeda (pen), Sixto Peralta, Estévez - Schiavi, Plaza, Bennett"
+1999-11-06,club-atletico-union-santa-fe,river-plate-buenos-aires,1,2,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,13,"scorers as printed: Cabrol - Angel, Saviola"
+1999-11-06,talleres-cordoba,velez-sarsfield,3,2,,SRC:https://www.rsssf.org/tablesa/arg00.html,Estadio Córdoba,apertura,13,"scorers as printed: Gigena (pen), Astudillo, Lillo - Bassedas, Camps"
+1999-11-07,san-lorenzo-de-almagro,club-atletico-belgrano,1,0,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,13,scorers as printed: Romeo
+1999-11-07,boca-juniors,newells-old-boys,2,1,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,13,"scorers as printed: Cagna, Riquelme - Mateo"
+1999-11-07,chacarita-juniors,club-atletico-lanus,2,0,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,13,"scorers as printed: Muller, Rubén Capria"
+1999-11-07,rosario-central,colon-santa-fe,1,0,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,13,scorers as printed: Moreno
+1999-11-07,gimnasia-y-esgrima-la-plata,gimnasia-y-esgrima-de-jujuy,2,0,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,13,"scorers as printed: Dueña, Messera"
+1999-11-07,instituto-atletico-central-cordoba,estudiantes-la-plata,2,2,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,13,"scorers as printed: Jiménez (pen), Mandredi - Piersimone, Farías"
+1999-11-08,ferro-carril-oeste,club-atletico-independiente,0,2,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,13,"scorers as printed: Guerrero, Calderón"
+1999-11-12,velez-sarsfield,racing-club-avellaneda,2,1,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,14,"scorers as printed: Bardaro, Morigi - Estévez"
+1999-11-13,colon-santa-fe,boca-juniors,1,2,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,14,"scorers as printed: Enría - Palermo, Giménez"
+1999-11-14,river-plate-buenos-aires,gimnasia-y-esgrima-la-plata,2,0,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,14,scorers as printed: Saviola (2)
+1999-11-14,argentinos-juniors,chacarita-juniors,0,2,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,14,"scorers as printed: A. Rodríguez, Schiavi (pen)"
+1999-11-14,gimnasia-y-esgrima-de-jujuy,talleres-cordoba,1,4,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,14,"scorers as printed: Garnier - Pino (2), Oliva, Astudillo"
+1999-11-14,newells-old-boys,club-atletico-union-santa-fe,1,1,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,14,scorers as printed: Vojvoda - Cabrol
+1999-11-14,estudiantes-la-plata,rosario-central,1,2,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,14,"scorers as printed: Farías - Cuberas, Maceratesi"
+1999-11-14,club-atletico-belgrano,instituto-atletico-central-cordoba,4,1,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,14,"scorers as printed: Lujambio (3), Medina - Jiménez (pen)"
+1999-11-14,club-atletico-independiente,san-lorenzo-de-almagro,0,3,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,14,"scorers as printed: Córdoba (pen), Bevacqua, Filomeno"
+1999-11-15,club-atletico-lanus,ferro-carril-oeste,0,2,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,14,"scorers as printed: Chaparro, Comba"
+1999-11-20,instituto-atletico-central-cordoba,club-atletico-independiente,2,1,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,15,"scorers as printed: Jiménez, Buján - Sánchez (pen)"
+1999-11-21,boca-juniors,club-atletico-union-santa-fe,2,0,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,15,"scorers as printed: Samuel, Guillermo Barros Schelotto (pen)"
+1999-11-21,talleres-cordoba,river-plate-buenos-aires,1,4,,SRC:https://www.rsssf.org/tablesa/arg00.html,Estadio Córdoba,apertura,15,"scorers as printed: Gigena - Aimar, Saviola, Pereyra (2)"
+1999-11-21,racing-club-avellaneda,gimnasia-y-esgrima-de-jujuy,1,0,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,15,scorers as printed: Monserrat
+1999-11-21,gimnasia-y-esgrima-la-plata,newells-old-boys,3,1,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,15,"scorers as printed: Alonso (2), San Esteban - Real"
+1999-11-21,rosario-central,club-atletico-belgrano,2,0,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,15,scorers as printed: Pizzi (2)
+1999-11-21,colon-santa-fe,estudiantes-la-plata,1,0,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,15,scorers as printed: Enría
+1999-11-21,ferro-carril-oeste,argentinos-juniors,0,0,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,15,
+1999-11-22,san-lorenzo-de-almagro,club-atletico-lanus,0,1,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,15,scorers as printed: Klimowicz
+2000-02-24,chacarita-juniors,velez-sarsfield,2,2,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,15,"first part 1999-11-19 (printed as its own line): abandoned at 1-1 in 22' due to incidents; continued on Feb 24; first part scorers as printed: Ábalos - Chilavert; stored once under the date of the continuation, final score as printed there; printed: remaining 68 mins; scorers as printed: Ábalos, Parisi - Chilavert, Camps"
+1999-11-26,estudiantes-la-plata,boca-juniors,2,2,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,16,"scorers as printed: Farías, Bermúdez (o.g.) - Barijho, Bermúdez"
+1999-11-27,club-atletico-independiente,rosario-central,0,1,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,16,scorers as printed: E. González
+1999-11-28,river-plate-buenos-aires,racing-club-avellaneda,1,0,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,16,scorers as printed: Escudero
+1999-11-28,argentinos-juniors,san-lorenzo-de-almagro,0,0,,SRC:https://www.rsssf.org/tablesa/arg00.html,Ferro Carril Oeste,apertura,16,
+1999-11-28,velez-sarsfield,ferro-carril-oeste,6,1,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,16,"scorers as printed: Chilavert (3, 3 pen), Óbolo (2), Ramírez - Sartori"
+1999-11-28,gimnasia-y-esgrima-de-jujuy,chacarita-juniors,4,3,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,16,"scorers as printed: Lobo, Garnier, Juárez (pen), Herrera - Rodríguez (2), R. Capria"
+1999-11-28,newells-old-boys,talleres-cordoba,3,1,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,16,"scorers as printed: Real, Cejas (pen), París - Oliva"
+1999-11-28,club-atletico-union-santa-fe,gimnasia-y-esgrima-la-plata,3,3,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,16,"scorers as printed: Vega, Domizi, Noriega - Gatti (2), Sava"
+1999-11-28,club-atletico-lanus,instituto-atletico-central-cordoba,3,1,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,16,"scorers as printed: Soto (2), Kliomowicz - Jiménez"
+1999-11-29,club-atletico-belgrano,colon-santa-fe,2,0,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,16,"scorers as printed: Sosa, Montenegro"
+1999-12-03,san-lorenzo-de-almagro,velez-sarsfield,2,0,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,17,"scorers as printed: Ervitti, Filomeno"
+1999-12-04,rosario-central,club-atletico-lanus,2,1,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,17,"scorers as printed: Maceratesi, Pizzi - Vilallonga"
+1999-12-04,colon-santa-fe,club-atletico-independiente,1,2,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,17,"scorers as printed: Morant - Graf, Galván"
+1999-12-04,ferro-carril-oeste,gimnasia-y-esgrima-de-jujuy,2,2,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,17,"scorers as printed: Sartori, Rodriguez - M. Lobo (2)"
+1999-12-05,chacarita-juniors,river-plate-buenos-aires,4,4,,SRC:https://www.rsssf.org/tablesa/arg00.html,Vélez Sarsfield,apertura,17,"scorers as printed: Rosada, Schiavi (pen), Trotta (o.g), Müller - Aimar, Ángel, Placente, Zapata"
+1999-12-05,boca-juniors,gimnasia-y-esgrima-la-plata,1,0,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,17,scorers as printed: Barijho
+1999-12-05,racing-club-avellaneda,newells-old-boys,1,1,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,17,scorers as printed: Fuentes (o.g) - Real
+1999-12-05,talleres-cordoba,club-atletico-union-santa-fe,2,3,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,17,"scorers as printed: Marzo, Pronetto - Zapata, Cabrol (pen), Domizi"
+1999-12-05,instituto-atletico-central-cordoba,argentinos-juniors,0,0,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,17,
+1999-12-06,estudiantes-la-plata,club-atletico-belgrano,5,2,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,17,"scorers as printed: Agoglia (2), Brown (pen), Piersimone, Farías - Sosa, Jarast"
+1999-12-10,club-atletico-independiente,estudiantes-la-plata,0,0,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,18,
+1999-12-11,club-atletico-union-santa-fe,racing-club-avellaneda,3,3,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,18,"scorers as printed: Paz, Domizi, Barreto - Peralta, Zanetti, Bastía"
+1999-12-12,river-plate-buenos-aires,ferro-carril-oeste,4,1,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,18,"scorers as printed: Saviola (2, 1 pen), Ángel (2) - Ascencio"
+1999-12-12,club-atletico-belgrano,boca-juniors,1,5,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,18,"scorers as printed: Lujambio - Barijho (2), Arruabarrena, Guillermo B. Schelotto (pen), Riquelme"
+1999-12-12,argentinos-juniors,rosario-central,1,2,,SRC:https://www.rsssf.org/tablesa/arg00.html,Ferro Carril Oeste,apertura,18,scorers as printed: Osorio - Pierucci (2)
+1999-12-12,gimnasia-y-esgrima-de-jujuy,san-lorenzo-de-almagro,0,0,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,18,
+1999-12-12,velez-sarsfield,instituto-atletico-central-cordoba,0,1,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,18,scorers as printed: Jiménez
+1999-12-12,gimnasia-y-esgrima-la-plata,talleres-cordoba,4,5,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,18,"scorers as printed: Messera (2), Sava, Alonso (pen) - Roth, Aguilar, Silva, Díaz, Astudillo (pen)"
+1999-12-12,club-atletico-lanus,colon-santa-fe,0,1,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,18,scorers as printed: Biaggio
+1999-12-13,newells-old-boys,chacarita-juniors,4,1,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,18,"scorers as printed: Quintana (2), Cejas (pen), Vojvoda - Müller"
+1999-12-17,racing-club-avellaneda,gimnasia-y-esgrima-la-plata,3,1,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,19,"scorers as printed: Delgado (2), Liendo - Cufré (pen)"
+1999-12-17,ferro-carril-oeste,newells-old-boys,2,4,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,19,"scorers as printed: Gamboa (o.g), Rodríguez - Gamboa, Real (2), Cobelli"
+1999-12-18,club-atletico-belgrano,club-atletico-independiente,2,3,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,19,"printed as an abandoned match (the printed line has ""abd"" in place of a score), score taken from the printed comment and kept because the page prints it as allowed to stand; printed: abandoned at 2-3 in 81' due to incidents; printed: score allowed to stand; scorers as printed: Montenegro (2, 1 pen) - Graf, Pena, Forlán"
+1999-12-18,chacarita-juniors,club-atletico-union-santa-fe,1,1,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,19,scorers as printed: R.Capria - Domizi
+1999-12-19,san-lorenzo-de-almagro,river-plate-buenos-aires,2,2,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,19,"scorers as printed: Romeo (2, 1 pen) - Pereyra, Saviola (pen)"
+1999-12-19,boca-juniors,talleres-cordoba,0,0,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,19,
+1999-12-19,rosario-central,velez-sarsfield,1,0,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,19,scorers as printed: Cuberas
+1999-12-19,estudiantes-la-plata,club-atletico-lanus,3,2,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,19,"scorers as printed: Quatrocchi, Farías, Romagnoli - M. Fernández, Klimowicz"
+1999-12-19,colon-santa-fe,argentinos-juniors,1,2,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,19,"scorers as printed: Toresani - Osorio, Cervera"
+1999-12-20,instituto-atletico-central-cordoba,gimnasia-y-esgrima-de-jujuy,3,1,,SRC:https://www.rsssf.org/tablesa/arg00.html,,apertura,19,scorers as printed: Corti (3) - Juárez

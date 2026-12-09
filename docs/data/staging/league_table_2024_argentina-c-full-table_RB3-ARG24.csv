@@ -1,0 +1,26 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2024,1,real-pilar-ar-unresolved,50,25,20,5,76,34,95,"headquarters printed: Pilar, B",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,2,general-lamadrid-1965,50,27,12,11,81,43,93,"headquarters printed: Villa Devoto, C",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,3,berazategui-ar-unresolved,48,27,11,10,76,47,92,"headquarters printed: Berazategui, B",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,4,deportivo-espanol-buenos-aires,48,22,19,7,61,34,85,"headquarters printed: Parque Avellaneda, C",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,5,central-cordoba-rosario,48,21,15,12,59,45,78,"headquarters printed: Rosario, S",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,6,jj-urquiza-1965,48,22,10,16,58,41,76,"headquarters printed: Caseros, B",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,7,ituzaingo-1965,48,18,19,11,50,33,73,"headquarters printed: Ituzaingó, B",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,8,claypole-ar-unresolved,48,20,12,16,63,48,72,"headquarters printed: Claypole, B",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,9,leandro-n-alem-1965,48,17,19,12,56,45,70,"headquarters printed: General Rodríguez, B",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,10,lujan-1965,48,20,10,18,54,55,70,"headquarters printed: Luján, B",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,11,argentino-de-rosario-ar-unresolved,48,17,15,16,66,51,66,"headquarters printed: Rosario, S",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,12,muniz-ar-unresolved,48,19,8,21,61,71,65,"headquarters printed: Muñiz, B",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,13,centro-espanol-ar-unresolved,48,19,7,22,56,53,64,"headquarters printed: Villa Sarmiento, B",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,14,atlas-ar-unresolved,48,17,12,19,59,64,63,"headquarters printed: Chacarita, C",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,15,central-ballester-ar-unresolved,48,15,16,17,42,55,61,"headquarters printed: Boulogne, B",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,16,club-el-porvenir,48,14,16,18,40,45,58,"headquarters printed: Gerli, B",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,17,victoriano-arenas-1965,48,13,19,16,41,48,58,"headquarters printed: Valentín Alsina, B",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,18,puerto-nuevo-ar-unresolved,48,12,19,17,47,58,55,"headquarters printed: Campana, B",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,19,defensores-de-cambaceres-1965,48,11,22,15,32,43,55,"headquarters printed: Ensenada, B",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,20,sportivo-barracas,48,14,13,21,43,64,55,"headquarters printed: Barracas, C",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,21,yupanqui-ar-unresolved,48,14,12,22,42,63,54,"headquarters printed: Villa Lugano, C",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,22,juventud-unida-san-miguel-1965,48,11,13,24,36,62,46,"headquarters printed: San Miguel, B",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,23,mercedes-buenos-aires-ar-unresolved,48,10,16,22,31,57,46,"headquarters printed: Mercedes, B",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,24,lugano-ar-unresolved,48,9,14,25,39,75,41,"headquarters printed: Villa Lugano, C",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,25,deportivo-paraguayo-1965,48,7,13,28,31,66,34,"headquarters printed: Barracas, C",SRC:https://www.rsssf.org/tablesa/arg2024.html

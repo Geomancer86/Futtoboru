@@ -1,0 +1,96 @@
+[
+  {
+    "kind": "person",
+    "id": "jose-ferrero-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1937-07-08",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Jos%C3%A9_Mar%C3%ADa_Ferrero",
+      "https://query.wikidata.org/sparql",
+      "https://www.wikidata.org/wiki/Q3810506"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"José Ferrero\" in the AFA 1966 line-ups of newells-old-boys; Wikidata Q3810506 (exact name, club list holds the club) gives birth 1937-07-08.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "jorge-ubaldo-traverso-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1947-10-18",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.wikidata.org/wiki/Q3810097"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Jorge Ubaldo Traverso\" in the AFA 1966 line-ups of chacarita-juniors; Wikidata Q3810097 (exact name, club list holds the club) gives birth 1947-10-18.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "eduardo-curia-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1941-04-01",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.wikidata.org/wiki/Q43899671"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Eduardo Curia\" in the AFA 1966 line-ups of velez-sarsfield; Wikidata Q43899671 (exact name, club list holds the club) gives birth 1941-04-01.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "orlando-garro-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1938-06-20",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.wikidata.org/wiki/Q16585179"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Orlando Garro\" in the AFA 1966 line-ups of platense; Wikidata Q16585179 (exact name, club list holds the club) gives birth 1938-06-20.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "luis-giribet-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1946-12-08",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Luis_Giribet",
+      "https://query.wikidata.org/sparql",
+      "https://www.wikidata.org/wiki/Q20015260"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Luis Giribet\" in the AFA 1966 line-ups of rosario-central; Wikidata Q20015260 (exact name, club list holds the club) gives birth 1946-12-08.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "eduardo-grispo-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1939-09-22",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.wikidata.org/wiki/Q3719805"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Eduardo Grispo\" in the AFA 1966 line-ups of river-plate-buenos-aires; Wikidata Q3719805 (exact name, club list holds the club) gives birth 1939-09-22.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "miguel-loayza-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1940-06-21",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Miguel_Loayza",
+      "https://query.wikidata.org/sparql",
+      "https://www.wikidata.org/wiki/Q2352102"
+    ],
+    "notes": "RB3-ARG66SQ: printed \"Miguel Loayza\" in the AFA 1966 line-ups of river-plate-buenos-aires; Wikidata Q2352102 (exact name, club list holds the club) gives birth 1940-06-21.",
+    "applied": false
+  }
+]

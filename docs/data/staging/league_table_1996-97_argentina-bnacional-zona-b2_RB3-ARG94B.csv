@@ -1,0 +1,9 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1996-97,1,club-atletico-los-andes,16,7,7,2,28,15,28,to Championship Group,SRC:https://www.rsssf.org/tablesa/arg2-97.html
+1996-97,2,argentinos-juniors,16,7,7,2,27,20,28,to Championship Group,SRC:https://www.rsssf.org/tablesa/arg2-97.html
+1996-97,3,club-deportivo-moron,16,8,3,5,25,19,27,to Championship Group,SRC:https://www.rsssf.org/tablesa/arg2-97.html
+1996-97,4,nueva-chicago,16,7,5,4,25,16,26,to fourth places playoff,SRC:https://www.rsssf.org/tablesa/arg2-97.html
+1996-97,5,chacarita-juniors,16,5,8,3,27,21,23,to Relegation Group,SRC:https://www.rsssf.org/tablesa/arg2-97.html
+1996-97,6,deportivo-italiano-buenos-aires,16,2,9,5,14,22,15,to Relegation Group,SRC:https://www.rsssf.org/tablesa/arg2-97.html
+1996-97,7,club-atletico-sarmiento-junin,16,2,6,8,15,29,12,to Relegation Group,SRC:https://www.rsssf.org/tablesa/arg2-97.html
+1996-97,8,estudiantes-buenos-aires,16,1,7,8,7,22,10,to Relegation Group,SRC:https://www.rsssf.org/tablesa/arg2-97.html

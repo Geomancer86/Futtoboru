@@ -1,0 +1,21 @@
+season,pos,club_id,pts_2013-14,pts_2014,pts_2015,pts_2016,pts_total,matches_played,average,status,source,average_computed,printed_matches,goal_average,note
+2016,1,sportivo-italiano-ar-unresolved,67,,,39,106,57,1.859,,SRC:https://www.rsssf.org/tablesa/arg2016.html,1.8596,0+0+0+0,,printed MP total 57 != sum of the column MP 0
+2016,2,deportivo-laferrere-ar-unresolved,58,28,63,33,182,113,1.610,,SRC:https://www.rsssf.org/tablesa/arg2016.html,1.6106,0+0+0+0,,printed MP total 113 != sum of the column MP 0
+2016,3,excursionistas-buenos-aires,53,30,48,41,172,113,1.522,,SRC:https://www.rsssf.org/tablesa/arg2016.html,1.5221,0+0+0+0,,printed MP total 113 != sum of the column MP 0
+2016,4,san-martin-de-burzaco-ar-unresolved,,,48,35,83,57,1.456,,SRC:https://www.rsssf.org/tablesa/arg2016.html,1.4561,0+0+0+0,,printed MP total 57 != sum of the column MP 0
+2016,5,argentino-de-quilmes,57,21,53,28,159,113,1.407,,SRC:https://www.rsssf.org/tablesa/arg2016.html,1.4071,0+0+0+0,,printed MP total 113 != sum of the column MP 0
+2016,6,sportivo-dock-sud,46,35,58,19,158,113,1.398,,SRC:https://www.rsssf.org/tablesa/arg2016.html,1.3982,0+0+0+0,,printed MP total 113 != sum of the column MP 0
+2016,7,deportivo-merlo-ar-unresolved,,,,25,25,19,1.315,,SRC:https://www.rsssf.org/tablesa/arg2016.html,1.3158,0+0+0+0,,printed MP total 19 != sum of the column MP 0
+2016,8,lujan-1965,48,16,57,25,146,113,1.292,,SRC:https://www.rsssf.org/tablesa/arg2016.html,1.2920,0+0+0+0,,printed MP total 113 != sum of the column MP 0
+2016,9,argentino-de-merlo-ar-unresolved,55,26,50,13,144,113,1.274,,SRC:https://www.rsssf.org/tablesa/arg2016.html,1.2743,0+0+0+0,,printed MP total 113 != sum of the column MP 0
+2016,10,sportivo-barracas,,,,24,24,19,1.263,,SRC:https://www.rsssf.org/tablesa/arg2016.html,1.2632,0+0+0+0,,printed MP total 19 != sum of the column MP 0
+2016,11,club-atletico-defensores-unidos,53,24,45,19,141,113,1.247,,SRC:https://www.rsssf.org/tablesa/arg2016.html,1.2478,0+0+0+0,0.911,printed MP total 113 != sum of the column MP 0
+2016,12,jj-urquiza-1965,32,20,52,37,141,113,1.247,,SRC:https://www.rsssf.org/tablesa/arg2016.html,1.2478,0+0+0+0,0.884,printed MP total 113 != sum of the column MP 0
+2016,13,sacachispas-1965,47,18,43,33,141,113,1.247,,SRC:https://www.rsssf.org/tablesa/arg2016.html,1.2478,0+0+0+0,0.819,printed MP total 113 != sum of the column MP 0
+2016,14,club-atletico-san-miguel,,,53,18,71,57,1.245,,SRC:https://www.rsssf.org/tablesa/arg2016.html,1.2456,0+0+0+0,,printed MP total 57 != sum of the column MP 0
+2016,15,defensores-de-cambaceres-1965,60,24,34,22,140,113,1.238,,SRC:https://www.rsssf.org/tablesa/arg2016.html,1.2389,0+0+0+0,,printed MP total 113 != sum of the column MP 0
+2016,16,berazategui-ar-unresolved,35,11,54,36,136,113,1.203,,SRC:https://www.rsssf.org/tablesa/arg2016.html,1.2035,0+0+0+0,,printed MP total 113 != sum of the column MP 0
+2016,17,club-atletico-ferrocarril-midland,57,11,47,17,132,113,1.168,,SRC:https://www.rsssf.org/tablesa/arg2016.html,1.1681,0+0+0+0,,printed MP total 113 != sum of the column MP 0
+2016,18,canuelas-ar-unresolved,,,47,19,66,57,1.157,,SRC:https://www.rsssf.org/tablesa/arg2016.html,1.1579,0+0+0+0,,printed MP total 57 != sum of the column MP 0
+2016,19,central-cordoba-rosario,39,14,60,16,129,113,1.141,,SRC:https://www.rsssf.org/tablesa/arg2016.html,1.1416,0+0+0+0,,printed MP total 113 != sum of the column MP 0
+2016,20,liniers-1965,,,,16,16,19,0.842,(Relegated),SRC:https://www.rsssf.org/tablesa/arg2016.html,0.8421,0+0+0+0,,printed MP total 19 != sum of the column MP 0

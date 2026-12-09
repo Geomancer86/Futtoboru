@@ -1,0 +1,18 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+1998-07-01,talleres-cordoba,club-atletico-belgrano,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-98.html,Estadio Córdoba,championship-playoff,leg1,"printed: Goal: 84' Zelaya.; Expulsions: 74' Garcete; 74' Galoppo.; Referee: D.Giménez. (line-ups printed, not staged)"
+1998-07-05,club-atletico-belgrano,talleres-cordoba,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-98.html,Estadio Córdoba,championship-playoff,leg2,"penalties 3-4 (home-away, as printed in brackets); printed: Goals: 55' Albornoz; 77' Carnero; 90' L.Sosa.; Expulsions: 60' Testa; 75' Medina Bello.; Penalty Kicks: Bel: Carnero, Sosa, Artime, Alarcón (held), Manrique (held), Binetti (miss).; Referee: H.Elizondo. (line-ups printed, not staged)"
+1998-07-01,club-almagro,quilmes-cricket-club,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-98.html,,second-promotion-playoff,r1-leg1,
+1998-07-01,aldosivi,all-boys,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-98.html,,second-promotion-playoff,r1-leg1,
+1998-07-01,chacarita-juniors,banfield-athletic-club,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-98.html,,second-promotion-playoff,r1-leg1,
+1998-07-05,quilmes-cricket-club,club-almagro,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-98.html,,second-promotion-playoff,r1-leg2,
+1998-07-05,all-boys,aldosivi,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-98.html,,second-promotion-playoff,r1-leg2,
+1998-07-05,banfield-athletic-club,chacarita-juniors,3,2,,SRC:https://www.rsssf.org/tablesa/arg2-98.html,,second-promotion-playoff,r1-leg2,
+1998-07-08,aldosivi,quilmes-cricket-club,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-98.html,,second-promotion-playoff,sf-leg1,
+1998-07-08,banfield-athletic-club,club-atletico-belgrano,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-98.html,,second-promotion-playoff,sf-leg1,
+1998-07-12,quilmes-cricket-club,aldosivi,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-98.html,,second-promotion-playoff,sf-leg2,
+1998-07-12,club-atletico-belgrano,banfield-athletic-club,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-98.html,,second-promotion-playoff,sf-leg2,
+1998-07-15,aldosivi,club-atletico-belgrano,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-98.html,,second-promotion-playoff,final-leg1,
+1998-07-19,club-atletico-belgrano,aldosivi,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-98.html,,second-promotion-playoff,final-leg2,
+1998-07-26,douglas-haig-ar-unresolved,villa-mitre-ar-unresolved,4,2,,SRC:https://www.rsssf.org/tablesa/arg2-98.html,Tandil,relegation-playoff,sf,
+1998-07-26,chaco-for-ever,huracan-san-rafael,5,2,,SRC:https://www.rsssf.org/tablesa/arg2-98.html,Instituto (Cba.),relegation-playoff,sf,
+1998-08-01,douglas-haig-ar-unresolved,chaco-for-ever,4,3,,SRC:https://www.rsssf.org/tablesa/arg2-98.html,Unión (Sta.Fe),relegation-playoff,final,

@@ -1,0 +1,5 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1984,1,ferro-carril-oeste,6,3,3,0,12,6,9,"Qualified; Nacional 1984 Group E; printed note: Second place was defined by goal difference: Instituto 5, Platense 0.",SRC:https://www.rsssf.org/tablesa/arg84.html
+1984,2,instituto-atletico-central-cordoba,6,2,3,1,11,6,7,"Qualified; Nacional 1984 Group E; printed note: Second place was defined by goal difference: Instituto 5, Platense 0.",SRC:https://www.rsssf.org/tablesa/arg84.html
+1984,3,platense,6,2,3,1,7,7,7,"Nacional 1984 Group E; printed note: Second place was defined by goal difference: Instituto 5, Platense 0.",SRC:https://www.rsssf.org/tablesa/arg84.html
+1984,4,altos-hornos-zapla-jujuy-ar-unresolved,6,0,1,5,2,13,1,"Nacional 1984 Group E; printed note: Second place was defined by goal difference: Instituto 5, Platense 0.",SRC:https://www.rsssf.org/tablesa/arg84.html

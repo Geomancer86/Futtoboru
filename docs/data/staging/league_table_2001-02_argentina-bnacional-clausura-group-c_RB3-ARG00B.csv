@@ -1,0 +1,9 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2001-02,1,godoy-cruz-antonio-tomba,14,7,5,2,22,15,26,Second Promotion Playoff,SRC:https://www.rsssf.org/tablesa/arg2-02.html
+2001-02,2,club-atletico-san-martin-san-juan,14,6,4,4,22,17,22,,SRC:https://www.rsssf.org/tablesa/arg2-02.html
+2001-02,3,huracan-tres-arroyos-ar-unresolved,14,6,4,4,24,20,22,,SRC:https://www.rsssf.org/tablesa/arg2-02.html
+2001-02,4,villa-mitre-ar-unresolved,14,6,3,5,17,18,21,,SRC:https://www.rsssf.org/tablesa/arg2-02.html
+2001-02,5,club-atletico-defensores-de-belgrano,14,5,4,5,20,18,19,,SRC:https://www.rsssf.org/tablesa/arg2-02.html
+2001-02,6,gimnasia-y-esgrima-de-jujuy,14,5,4,5,16,17,19,,SRC:https://www.rsssf.org/tablesa/arg2-02.html
+2001-02,7,club-sportivo-independiente-rivadavia,14,3,4,7,10,20,13,,SRC:https://www.rsssf.org/tablesa/arg2-02.html
+2001-02,8,club-almagro,14,3,2,9,17,23,11,,SRC:https://www.rsssf.org/tablesa/arg2-02.html

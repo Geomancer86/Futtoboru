@@ -1,0 +1,11 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2018-05-20,argentino-de-merlo-ar-unresolved,central-ballester-ar-unresolved,3,2,,SRC:https://www.rsssf.org/tablesa/arg2018.html,"Argentino de Merlo, Merlo, B",reducido,quarterfinals,
+2018-05-20,atlas-ar-unresolved,centro-espanol-ar-unresolved,3,1,,SRC:https://www.rsssf.org/tablesa/arg2018.html,"Ricardo Puga, Las Malvinas, B",reducido,quarterfinals,
+2018-05-20,general-lamadrid-1965,juventud-unida-san-miguel-1965,2,0,,SRC:https://www.rsssf.org/tablesa/arg2018.html,"Enrique Sexto, Villa Devoto, C",reducido,quarterfinals,
+2018-05-20,liniers-1965,argentino-de-rosario-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg2018.html,"Juan Antonio Arias, San Justo, B",reducido,quarterfinals,
+2018-05-26,atlas-ar-unresolved,argentino-de-merlo-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg2018.html,"Ricardo Puga, Las Malvinas, B",reducido,semifinals-leg1,
+2018-05-26,liniers-1965,general-lamadrid-1965,0,0,,SRC:https://www.rsssf.org/tablesa/arg2018.html,"Juan Antonio Arias, San Justo, B",reducido,semifinals-leg1,
+2018-05-30,argentino-de-merlo-ar-unresolved,atlas-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg2018.html,"Argentino de Merlo, Merlo, B",reducido,semifinals-leg2,pso
+2018-05-30,general-lamadrid-1965,liniers-1965,2,1,,SRC:https://www.rsssf.org/tablesa/arg2018.html,"Enrique Sexto, Villa Devoto, C",reducido,semifinals-leg2,
+2018-06-02,atlas-ar-unresolved,general-lamadrid-1965,0,0,,SRC:https://www.rsssf.org/tablesa/arg2018.html,"Ricardo Puga, Las Malvinas, B",reducido,final-leg1,
+2018-06-09,general-lamadrid-1965,atlas-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg2018.html,"Enrique Sexto, Villa Devoto, C",reducido,final-leg2,pso

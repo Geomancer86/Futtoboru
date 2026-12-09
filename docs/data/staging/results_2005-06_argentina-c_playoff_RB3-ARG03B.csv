@@ -1,0 +1,17 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2006-04-08,argentino-de-merlo-ar-unresolved,lujan-1965,3,2,,SRC:https://www.rsssf.org/tablesa/arg4-06.html,,reducido-promotion-playoff-qualifying,first-phase-leg1,
+2006-04-08,fenix-buenos-aires-1965,barracas-bolivar-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg4-06.html,,reducido-promotion-playoff-qualifying,first-phase-leg1,
+2006-04-08,sacachispas-1965,excursionistas-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg4-06.html,,reducido-promotion-playoff-qualifying,first-phase-leg1,
+2006-04-15,lujan-1965,argentino-de-merlo-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg4-06.html,,reducido-promotion-playoff-qualifying,first-phase-leg2,as printed: Luján on regular season
+2006-04-15,barracas-bolivar-ar-unresolved,fenix-buenos-aires-1965,0,0,,SRC:https://www.rsssf.org/tablesa/arg4-06.html,,reducido-promotion-playoff-qualifying,first-phase-leg2,as printed: Barracas Bolívar on regular season
+2006-04-15,excursionistas-buenos-aires,sacachispas-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg4-06.html,,reducido-promotion-playoff-qualifying,first-phase-leg2,"[abandoned at 1-1 in 89', score stood;"
+2006-04-22,excursionistas-buenos-aires,lujan-1965,2,1,,SRC:https://www.rsssf.org/tablesa/arg4-06.html,,reducido-promotion-playoff-qualifying,semifinals-leg1,
+2006-04-22,argentino-de-rosario-ar-unresolved,barracas-bolivar-ar-unresolved,6,1,,SRC:https://www.rsssf.org/tablesa/arg4-06.html,,reducido-promotion-playoff-qualifying,semifinals-leg1,
+2006-04-28,lujan-1965,excursionistas-buenos-aires,2,2,,SRC:https://www.rsssf.org/tablesa/arg4-06.html,,reducido-promotion-playoff-qualifying,semifinals-leg2,
+2006-04-29,barracas-bolivar-ar-unresolved,argentino-de-rosario-ar-unresolved,0,3,,SRC:https://www.rsssf.org/tablesa/arg4-06.html,,reducido-promotion-playoff-qualifying,semifinals-leg2,
+2006-05-06,excursionistas-buenos-aires,argentino-de-rosario-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg4-06.html,,reducido-promotion-playoff-qualifying,final-leg1,
+2006-05-13,argentino-de-rosario-ar-unresolved,excursionistas-buenos-aires,0,4,,SRC:https://www.rsssf.org/tablesa/arg4-06.html,Rosario Central,reducido-promotion-playoff-qualifying,final-leg2,
+2006-05-27,excursionistas-buenos-aires,defensores-de-cambaceres-1965,1,0,,SRC:https://www.rsssf.org/tablesa/arg4-06.html,,promotion-relegation-playoff,leg1,
+2006-06-03,defensores-de-cambaceres-1965,excursionistas-buenos-aires,3,1,,SRC:https://www.rsssf.org/tablesa/arg4-06.html,,promotion-relegation-playoff,leg2,
+2006-06-01,leandro-n-alem-1965,villa-san-carlos-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg4-06.html,Argentino (Merlo),promotion-relegation-playoff,leg1,
+2006-06-04,villa-san-carlos-ar-unresolved,leandro-n-alem-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg4-06.html,,promotion-relegation-playoff,leg2,

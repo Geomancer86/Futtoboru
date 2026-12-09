@@ -1,0 +1,23 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1993-94,1,gimnasia-y-esgrima-de-jujuy,42,21,16,5,66,36,58,Promoted to First Division,SRC:https://www.rsssf.org/tablesa/arg2-94.html
+1993-94,2,quilmes-cricket-club,42,20,15,7,71,41,55,to Second Promotion playoff,SRC:https://www.rsssf.org/tablesa/arg2-94.html
+1993-94,3,club-atletico-san-martin-tucuman,42,14,19,9,51,39,47,to Second Promotion playoff; re-sum from printed results differs (G W D L GF GA P): 42-14-18-10-51-40-46; printed table differs from the printed results; no award or deduction printed; kept as printed,SRC:https://www.rsssf.org/tablesa/arg2-94.html
+1993-94,4,colon-santa-fe,42,17,13,12,59,49,47,to Second Promotion playoff,SRC:https://www.rsssf.org/tablesa/arg2-94.html
+1993-94,5,talleres-cordoba,42,15,17,10,42,34,47,to Second Promotion playoff,SRC:https://www.rsssf.org/tablesa/arg2-94.html
+1993-94,6,nueva-chicago,42,16,14,12,70,52,46,to Second Promotion playoff,SRC:https://www.rsssf.org/tablesa/arg2-94.html
+1993-94,7,instituto-atletico-central-cordoba,42,16,14,12,59,50,46,to Second Promotion playoff,SRC:https://www.rsssf.org/tablesa/arg2-94.html
+1993-94,8,club-atletico-tucuman,42,18,9,15,64,52,45,to Second Promotion playoff,SRC:https://www.rsssf.org/tablesa/arg2-94.html
+1993-94,9,all-boys,42,18,9,15,55,59,45,,SRC:https://www.rsssf.org/tablesa/arg2-94.html
+1993-94,10,club-deportivo-moron,42,15,15,12,61,72,45,,SRC:https://www.rsssf.org/tablesa/arg2-94.html
+1993-94,11,arsenal-de-sarandi,42,13,17,12,42,39,43,,SRC:https://www.rsssf.org/tablesa/arg2-94.html
+1993-94,12,club-atletico-union-santa-fe,42,15,13,14,55,54,43,,SRC:https://www.rsssf.org/tablesa/arg2-94.html
+1993-94,13,club-atletico-de-rafaela,42,13,16,13,52,50,42,,SRC:https://www.rsssf.org/tablesa/arg2-94.html
+1993-94,14,douglas-haig-ar-unresolved,42,12,17,13,50,52,41,,SRC:https://www.rsssf.org/tablesa/arg2-94.html
+1993-94,15,deportivo-laferrere-ar-unresolved,42,11,17,14,45,54,39,,SRC:https://www.rsssf.org/tablesa/arg2-94.html
+1993-94,16,club-almirante-brown,42,12,14,16,51,63,38,,SRC:https://www.rsssf.org/tablesa/arg2-94.html
+1993-94,17,deportivo-italiano-buenos-aires,42,11,14,17,41,43,36,,SRC:https://www.rsssf.org/tablesa/arg2-94.html
+1993-94,18,club-atletico-sarmiento-junin,42,9,18,15,43,55,36,Relegated; worst average; re-sum from printed results differs (G W D L GF GA P): 42-9-19-14-43-54-37; printed table differs from the printed results; no award or deduction printed; kept as printed,SRC:https://www.rsssf.org/tablesa/arg2-94.html
+1993-94,19,central-cordoba-rosario,42,9,16,17,44,63,34,,SRC:https://www.rsssf.org/tablesa/arg2-94.html
+1993-94,20,talleres-remedios-de-escalada,42,9,14,19,35,58,32,,SRC:https://www.rsssf.org/tablesa/arg2-94.html
+1993-94,21,ituzaingo-1965,42,9,12,21,36,52,30,Relegated; worst average,SRC:https://www.rsssf.org/tablesa/arg2-94.html
+1993-94,22,chaco-for-ever,42,6,17,19,28,53,29,Relegated; worst average,SRC:https://www.rsssf.org/tablesa/arg2-94.html

@@ -1,0 +1,23 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2003-04,1,club-atletico-atlanta,21,11,9,1,34,12,42,[Apertura Winners],SRC:https://www.rsssf.org/tablesa/arg3-04.html
+2003-04,2,club-deportivo-moron,21,10,9,2,41,20,39,,SRC:https://www.rsssf.org/tablesa/arg3-04.html
+2003-04,3,club-tristan-suarez,21,10,8,3,30,16,38,,SRC:https://www.rsssf.org/tablesa/arg3-04.html
+2003-04,4,flandria-1965,21,11,3,7,23,17,36,,SRC:https://www.rsssf.org/tablesa/arg3-04.html
+2003-04,5,club-almirante-brown,21,10,5,6,25,22,35,,SRC:https://www.rsssf.org/tablesa/arg3-04.html
+2003-04,6,all-boys,21,9,7,5,25,19,34,,SRC:https://www.rsssf.org/tablesa/arg3-04.html
+2003-04,7,club-atletico-sarmiento-junin,21,9,6,6,25,25,33,,SRC:https://www.rsssf.org/tablesa/arg3-04.html
+2003-04,8,estudiantes-buenos-aires,21,7,10,4,27,23,31,,SRC:https://www.rsssf.org/tablesa/arg3-04.html
+2003-04,9,club-atletico-colegiales-argentina,21,8,5,8,26,24,29,,SRC:https://www.rsssf.org/tablesa/arg3-04.html
+2003-04,10,club-atletico-temperley,21,7,6,8,25,22,27,,SRC:https://www.rsssf.org/tablesa/arg3-04.html
+2003-04,11,sportivo-italiano-ar-unresolved,21,6,9,6,20,19,27,,SRC:https://www.rsssf.org/tablesa/arg3-04.html
+2003-04,12,club-atletico-tigre,21,7,6,8,20,23,27,re-sum from printed results differs (P W D L GF GA Pts): 21-7-6-8-20-26-27; printed table differs from the printed results; kept as printed,SRC:https://www.rsssf.org/tablesa/arg3-04.html
+2003-04,13,central-cordoba-rosario,21,8,3,10,25,30,27,,SRC:https://www.rsssf.org/tablesa/arg3-04.html
+2003-04,14,club-atletico-san-telmo,21,6,8,7,26,26,26,,SRC:https://www.rsssf.org/tablesa/arg3-04.html
+2003-04,15,platense,21,6,8,7,27,28,26,,SRC:https://www.rsssf.org/tablesa/arg3-04.html
+2003-04,16,deportivo-laferrere-ar-unresolved,21,7,5,9,29,33,26,re-sum from printed results differs (P W D L GF GA Pts): 21-7-5-9-30-33-26; printed table differs from the printed results; kept as printed,SRC:https://www.rsssf.org/tablesa/arg3-04.html
+2003-04,17,deportivo-armenio-ar-unresolved,21,6,7,8,23,27,25,,SRC:https://www.rsssf.org/tablesa/arg3-04.html
+2003-04,18,defensores-de-cambaceres-1965,21,6,6,9,26,32,24,,SRC:https://www.rsssf.org/tablesa/arg3-04.html
+2003-04,19,deportivo-espanol-buenos-aires,21,5,5,10,24,32,20,"printed W+D+L = 20 but played = 21 (printed fault, kept as printed); re-sum from printed results differs (P W D L GF GA Pts): 21-5-5-11-24-31-20; printed table differs from the printed results; kept as printed",SRC:https://www.rsssf.org/tablesa/arg3-04.html
+2003-04,20,argentino-de-quilmes,21,5,4,12,15,32,19,,SRC:https://www.rsssf.org/tablesa/arg3-04.html
+2003-04,21,talleres-remedios-de-escalada,21,4,4,13,17,38,16,re-sum from printed results differs (P W D L GF GA Pts): 21-4-4-13-16-38-16; printed table differs from the printed results; kept as printed,SRC:https://www.rsssf.org/tablesa/arg3-04.html
+2003-04,22,brown-de-adrogue-1965,21,2,9,10,20,31,15,,SRC:https://www.rsssf.org/tablesa/arg3-04.html

@@ -1,0 +1,307 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+1998-08-22,defensores-de-cambaceres-1965,juventud-unida-san-miguel-1965,2,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,1,
+1998-08-22,lujan-1965,comunicaciones-buenos-aires-1965,0,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,1,
+1998-08-22,villa-dalmine,liniers-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,1,
+1998-08-22,canuelas-ar-unresolved,deportivo-riestra,1,3,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,1,
+1998-08-22,barracas-central,club-atletico-colegiales-argentina,2,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,1,
+1998-08-22,deportivo-paraguayo-1965,club-atletico-defensores-unidos,1,3,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,1,
+1998-08-22,jj-urquiza-1965,san-martin-de-burzaco-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,1,
+1998-09-15,excursionistas-buenos-aires,ituzaingo-1965,2,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,1,
+1998-09-16,lugano-ar-unresolved,deportivo-merlo-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,1,
+1998-08-29,jj-urquiza-1965,defensores-de-cambaceres-1965,1,3,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,2,
+1998-08-29,san-martin-de-burzaco-ar-unresolved,excursionistas-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,2,
+1998-08-29,club-atletico-defensores-unidos,barracas-central,1,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,2,
+1998-08-29,deportivo-merlo-ar-unresolved,canuelas-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,2,
+1998-08-29,deportivo-riestra,villa-dalmine,0,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,2,
+1998-08-29,liniers-1965,lujan-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,2,
+1998-08-29,comunicaciones-buenos-aires-1965,juventud-unida-san-miguel-1965,2,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,2,
+1998-09-23,ituzaingo-1965,deportivo-paraguayo-1965,1,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,2,
+1998-09-23,club-atletico-colegiales-argentina,lugano-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,2,
+1998-09-05,defensores-de-cambaceres-1965,comunicaciones-buenos-aires-1965,1,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,3,
+1998-09-05,juventud-unida-san-miguel-1965,liniers-1965,1,2,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,3,
+1998-09-05,lujan-1965,deportivo-riestra,0,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,3,
+1998-09-05,villa-dalmine,deportivo-merlo-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,3,
+1998-09-05,canuelas-ar-unresolved,club-atletico-colegiales-argentina,3,2,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,3,
+1998-09-05,lugano-ar-unresolved,club-atletico-defensores-unidos,1,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,3,
+1998-09-05,barracas-central,ituzaingo-1965,0,3,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,3,
+1998-09-05,deportivo-paraguayo-1965,san-martin-de-burzaco-ar-unresolved,2,2,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,3,
+1998-09-05,excursionistas-buenos-aires,jj-urquiza-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,3,
+1998-09-12,excursionistas-buenos-aires,defensores-de-cambaceres-1965,3,3,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,4,
+1998-09-12,jj-urquiza-1965,deportivo-paraguayo-1965,0,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,4,
+1998-09-12,san-martin-de-burzaco-ar-unresolved,barracas-central,3,2,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,4,
+1998-09-12,ituzaingo-1965,lugano-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,4,
+1998-09-12,club-atletico-defensores-unidos,canuelas-ar-unresolved,0,3,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,4,
+1998-09-12,club-atletico-colegiales-argentina,villa-dalmine,1,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,4,
+1998-09-12,deportivo-merlo-ar-unresolved,lujan-1965,1,3,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,4,
+1998-09-12,deportivo-riestra,juventud-unida-san-miguel-1965,0,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,4,
+1998-09-12,liniers-1965,comunicaciones-buenos-aires-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,4,
+1998-09-19,defensores-de-cambaceres-1965,liniers-1965,3,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,5,
+1998-09-19,comunicaciones-buenos-aires-1965,deportivo-riestra,3,2,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,5,
+1998-09-19,juventud-unida-san-miguel-1965,deportivo-merlo-ar-unresolved,2,2,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,5,
+1998-09-19,lujan-1965,club-atletico-colegiales-argentina,3,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,5,
+1998-09-19,villa-dalmine,club-atletico-defensores-unidos,1,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,5,
+1998-09-19,canuelas-ar-unresolved,ituzaingo-1965,0,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,5,
+1998-09-19,lugano-ar-unresolved,san-martin-de-burzaco-ar-unresolved,2,3,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,5,
+1998-09-19,barracas-central,jj-urquiza-1965,4,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,5,
+1998-09-19,deportivo-paraguayo-1965,excursionistas-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,5,
+1998-09-26,deportivo-paraguayo-1965,defensores-de-cambaceres-1965,3,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,6,"round date window printed [Sep 26-29]; first day staged, match day not printed"
+1998-09-26,excursionistas-buenos-aires,barracas-central,5,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,6,"round date window printed [Sep 26-29]; first day staged, match day not printed"
+1998-09-26,jj-urquiza-1965,lugano-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,6,"round date window printed [Sep 26-29]; first day staged, match day not printed"
+1998-09-26,san-martin-de-burzaco-ar-unresolved,canuelas-ar-unresolved,0,2,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,6,"round date window printed [Sep 26-29]; first day staged, match day not printed"
+1998-09-26,ituzaingo-1965,villa-dalmine,2,3,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,6,"round date window printed [Sep 26-29]; first day staged, match day not printed"
+1998-09-26,club-atletico-defensores-unidos,lujan-1965,1,2,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,6,"round date window printed [Sep 26-29]; first day staged, match day not printed"
+1998-09-26,club-atletico-colegiales-argentina,juventud-unida-san-miguel-1965,1,2,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,6,"round date window printed [Sep 26-29]; first day staged, match day not printed"
+1998-09-26,deportivo-merlo-ar-unresolved,comunicaciones-buenos-aires-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,6,"round date window printed [Sep 26-29]; first day staged, match day not printed"
+1998-09-26,deportivo-riestra,liniers-1965,3,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,6,"round date window printed [Sep 26-29]; first day staged, match day not printed"
+1998-10-03,defensores-de-cambaceres-1965,deportivo-riestra,3,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,7,
+1998-10-03,liniers-1965,deportivo-merlo-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,7,
+1998-10-03,comunicaciones-buenos-aires-1965,club-atletico-colegiales-argentina,2,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,7,
+1998-10-03,juventud-unida-san-miguel-1965,club-atletico-defensores-unidos,0,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,7,
+1998-10-07,lujan-1965,ituzaingo-1965,2,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,7,
+1998-10-03,villa-dalmine,san-martin-de-burzaco-ar-unresolved,0,2,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,7,"printed ""abd"" (no played score in the row); the abandoned score is stored; printed: [Abandoned 0-2 at 87' because of incidents. Score allowed to stand]"
+1998-10-03,canuelas-ar-unresolved,jj-urquiza-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,7,
+1998-10-03,lugano-ar-unresolved,excursionistas-buenos-aires,0,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,7,
+1998-10-03,barracas-central,deportivo-paraguayo-1965,1,3,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,7,
+1998-10-10,barracas-central,defensores-de-cambaceres-1965,1,4,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,8,
+1998-10-10,deportivo-paraguayo-1965,lugano-ar-unresolved,3,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,8,
+1998-10-10,excursionistas-buenos-aires,canuelas-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,8,
+1998-10-10,jj-urquiza-1965,villa-dalmine,0,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,8,
+1998-10-10,san-martin-de-burzaco-ar-unresolved,lujan-1965,2,2,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,8,
+1998-10-10,ituzaingo-1965,juventud-unida-san-miguel-1965,0,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,8,
+1998-10-10,club-atletico-defensores-unidos,comunicaciones-buenos-aires-1965,2,3,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,8,
+1998-10-10,club-atletico-colegiales-argentina,liniers-1965,1,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,8,
+1998-10-10,deportivo-merlo-ar-unresolved,deportivo-riestra,2,3,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,8,
+1998-10-13,defensores-de-cambaceres-1965,deportivo-merlo-ar-unresolved,2,4,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,9,"round date window printed [Oct 13-14]; first day staged, match day not printed"
+1998-10-13,deportivo-riestra,club-atletico-colegiales-argentina,1,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,9,"round date window printed [Oct 13-14]; first day staged, match day not printed"
+1998-10-13,liniers-1965,club-atletico-defensores-unidos,0,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,9,"round date window printed [Oct 13-14]; first day staged, match day not printed"
+1998-10-13,comunicaciones-buenos-aires-1965,ituzaingo-1965,1,2,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,9,"round date window printed [Oct 13-14]; first day staged, match day not printed"
+1998-10-13,juventud-unida-san-miguel-1965,san-martin-de-burzaco-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,9,"round date window printed [Oct 13-14]; first day staged, match day not printed"
+1998-10-13,lujan-1965,jj-urquiza-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,9,"round date window printed [Oct 13-14]; first day staged, match day not printed"
+1998-10-13,villa-dalmine,excursionistas-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,9,"round date window printed [Oct 13-14]; first day staged, match day not printed"
+1998-10-13,canuelas-ar-unresolved,deportivo-paraguayo-1965,3,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,9,"round date window printed [Oct 13-14]; first day staged, match day not printed"
+1998-10-13,lugano-ar-unresolved,barracas-central,1,2,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,9,"round date window printed [Oct 13-14]; first day staged, match day not printed"
+1998-10-17,lugano-ar-unresolved,defensores-de-cambaceres-1965,0,3,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,10,"round date window printed [Oct 17-20]; first day staged, match day not printed"
+1998-10-17,barracas-central,canuelas-ar-unresolved,4,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,10,"round date window printed [Oct 17-20]; first day staged, match day not printed"
+1998-10-17,deportivo-paraguayo-1965,villa-dalmine,2,2,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,10,"round date window printed [Oct 17-20]; first day staged, match day not printed"
+1998-10-17,excursionistas-buenos-aires,lujan-1965,2,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,10,"round date window printed [Oct 17-20]; first day staged, match day not printed"
+1998-10-17,jj-urquiza-1965,juventud-unida-san-miguel-1965,3,3,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,10,"round date window printed [Oct 17-20]; first day staged, match day not printed"
+1998-10-17,san-martin-de-burzaco-ar-unresolved,comunicaciones-buenos-aires-1965,3,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,10,"round date window printed [Oct 17-20]; first day staged, match day not printed"
+1998-10-17,ituzaingo-1965,liniers-1965,2,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,10,"round date window printed [Oct 17-20]; first day staged, match day not printed"
+1998-10-17,club-atletico-defensores-unidos,deportivo-riestra,1,2,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,10,"round date window printed [Oct 17-20]; first day staged, match day not printed"
+1998-10-17,club-atletico-colegiales-argentina,deportivo-merlo-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,10,"round date window printed [Oct 17-20]; first day staged, match day not printed"
+1998-10-24,defensores-de-cambaceres-1965,club-atletico-colegiales-argentina,3,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,11,
+1998-10-24,deportivo-merlo-ar-unresolved,club-atletico-defensores-unidos,4,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,11,
+1998-10-24,deportivo-riestra,ituzaingo-1965,0,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,11,
+1998-10-24,liniers-1965,san-martin-de-burzaco-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,11,
+1998-10-24,comunicaciones-buenos-aires-1965,jj-urquiza-1965,0,2,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,11,
+1998-10-24,juventud-unida-san-miguel-1965,excursionistas-buenos-aires,0,2,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,11,
+1998-10-24,lujan-1965,deportivo-paraguayo-1965,4,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,11,
+1998-10-24,canuelas-ar-unresolved,lugano-ar-unresolved,4,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,11,
+1998-10-28,villa-dalmine,barracas-central,1,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,11,
+1998-10-31,canuelas-ar-unresolved,defensores-de-cambaceres-1965,0,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,12,
+1998-10-31,lugano-ar-unresolved,villa-dalmine,2,2,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,12,
+1998-10-31,barracas-central,lujan-1965,2,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,12,
+1998-10-31,deportivo-paraguayo-1965,juventud-unida-san-miguel-1965,4,2,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,12,
+1998-10-31,excursionistas-buenos-aires,comunicaciones-buenos-aires-1965,2,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,12,
+1998-10-31,jj-urquiza-1965,liniers-1965,2,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,12,
+1998-10-31,san-martin-de-burzaco-ar-unresolved,deportivo-riestra,4,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,12,
+1998-10-31,ituzaingo-1965,deportivo-merlo-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,12,
+1998-10-31,club-atletico-defensores-unidos,club-atletico-colegiales-argentina,2,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,12,
+1998-11-21,defensores-de-cambaceres-1965,club-atletico-defensores-unidos,2,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,13,"round date window printed [Nov 21-25]; first day staged, match day not printed"
+1998-11-21,club-atletico-colegiales-argentina,ituzaingo-1965,2,3,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,13,"round date window printed [Nov 21-25]; first day staged, match day not printed"
+1998-11-21,deportivo-merlo-ar-unresolved,san-martin-de-burzaco-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,13,"round date window printed [Nov 21-25]; first day staged, match day not printed"
+1998-11-21,deportivo-riestra,jj-urquiza-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,13,"round date window printed [Nov 21-25]; first day staged, match day not printed"
+1998-11-21,liniers-1965,excursionistas-buenos-aires,1,2,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,13,"round date window printed [Nov 21-25]; first day staged, match day not printed"
+1998-11-21,comunicaciones-buenos-aires-1965,deportivo-paraguayo-1965,2,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,13,"round date window printed [Nov 21-25]; first day staged, match day not printed"
+1998-11-21,juventud-unida-san-miguel-1965,barracas-central,1,2,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,13,"round date window printed [Nov 21-25]; first day staged, match day not printed"
+1998-11-21,lujan-1965,lugano-ar-unresolved,3,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,13,"round date window printed [Nov 21-25]; first day staged, match day not printed"
+1998-11-21,villa-dalmine,canuelas-ar-unresolved,3,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,13,"round date window printed [Nov 21-25]; first day staged, match day not printed"
+1998-11-28,villa-dalmine,defensores-de-cambaceres-1965,4,2,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,14,"round date window printed [Nov 28-29]; first day staged, match day not printed"
+1998-11-28,canuelas-ar-unresolved,lujan-1965,1,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,14,"round date window printed [Nov 28-29]; first day staged, match day not printed"
+1998-11-28,barracas-central,comunicaciones-buenos-aires-1965,1,2,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,14,"round date window printed [Nov 28-29]; first day staged, match day not printed"
+1998-11-28,deportivo-paraguayo-1965,liniers-1965,2,2,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,14,"round date window printed [Nov 28-29]; first day staged, match day not printed"
+1998-11-28,excursionistas-buenos-aires,deportivo-riestra,2,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,14,"round date window printed [Nov 28-29]; first day staged, match day not printed"
+1998-11-28,jj-urquiza-1965,deportivo-merlo-ar-unresolved,4,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,14,"round date window printed [Nov 28-29]; first day staged, match day not printed"
+1998-11-28,san-martin-de-burzaco-ar-unresolved,club-atletico-colegiales-argentina,2,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,14,"round date window printed [Nov 28-29]; first day staged, match day not printed"
+1998-11-28,ituzaingo-1965,club-atletico-defensores-unidos,2,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,14,"round date window printed [Nov 28-29]; first day staged, match day not printed"
+1999-03-10,lugano-ar-unresolved,juventud-unida-san-miguel-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,14,
+1998-12-05,defensores-de-cambaceres-1965,ituzaingo-1965,3,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,15,
+1998-12-05,club-atletico-defensores-unidos,san-martin-de-burzaco-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,15,
+1998-12-05,club-atletico-colegiales-argentina,jj-urquiza-1965,3,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,15,
+1998-12-05,deportivo-riestra,deportivo-paraguayo-1965,0,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,15,
+1998-12-05,liniers-1965,barracas-central,2,2,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,15,
+1998-12-05,comunicaciones-buenos-aires-1965,lugano-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,15,
+1998-12-05,juventud-unida-san-miguel-1965,canuelas-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,15,
+1998-12-05,lujan-1965,villa-dalmine,2,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,15,
+1999-03-09,deportivo-merlo-ar-unresolved,excursionistas-buenos-aires,2,2,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,15,
+1999-03-06,lujan-1965,defensores-de-cambaceres-1965,2,4,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,16,"round date window printed [Mar 6-7]; first day staged, match day not printed"
+1999-03-06,villa-dalmine,juventud-unida-san-miguel-1965,3,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,16,"round date window printed [Mar 6-7]; first day staged, match day not printed"
+1999-03-06,canuelas-ar-unresolved,comunicaciones-buenos-aires-1965,1,2,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,16,"round date window printed [Mar 6-7]; first day staged, match day not printed"
+1999-03-06,lugano-ar-unresolved,liniers-1965,0,3,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,16,"round date window printed [Mar 6-7]; first day staged, match day not printed"
+1999-03-06,barracas-central,deportivo-riestra,2,3,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,16,"round date window printed [Mar 6-7]; first day staged, match day not printed"
+1999-03-06,deportivo-paraguayo-1965,deportivo-merlo-ar-unresolved,0,4,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,16,"round date window printed [Mar 6-7]; first day staged, match day not printed"
+1999-03-06,excursionistas-buenos-aires,club-atletico-colegiales-argentina,2,2,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,16,"round date window printed [Mar 6-7]; first day staged, match day not printed"
+1999-03-06,jj-urquiza-1965,club-atletico-defensores-unidos,2,5,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,16,"round date window printed [Mar 6-7]; first day staged, match day not printed"
+1999-03-06,san-martin-de-burzaco-ar-unresolved,ituzaingo-1965,2,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,16,"round date window printed [Mar 6-7]; first day staged, match day not printed"
+1999-03-13,defensores-de-cambaceres-1965,san-martin-de-burzaco-ar-unresolved,3,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,17,"round date window printed [Mar 13-14]; first day staged, match day not printed"
+1999-03-13,ituzaingo-1965,jj-urquiza-1965,1,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,17,"round date window printed [Mar 13-14]; first day staged, match day not printed"
+1999-03-13,club-atletico-defensores-unidos,excursionistas-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,17,"round date window printed [Mar 13-14]; first day staged, match day not printed"
+1999-03-13,club-atletico-colegiales-argentina,deportivo-paraguayo-1965,4,2,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,17,"round date window printed [Mar 13-14]; first day staged, match day not printed"
+1999-03-13,deportivo-merlo-ar-unresolved,barracas-central,2,2,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,17,"round date window printed [Mar 13-14]; first day staged, match day not printed"
+1999-03-13,deportivo-riestra,lugano-ar-unresolved,3,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,17,"round date window printed [Mar 13-14]; first day staged, match day not printed"
+1999-03-13,liniers-1965,canuelas-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,17,"round date window printed [Mar 13-14]; first day staged, match day not printed"
+1999-03-13,comunicaciones-buenos-aires-1965,villa-dalmine,1,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,17,"round date window printed [Mar 13-14]; first day staged, match day not printed"
+1999-03-13,juventud-unida-san-miguel-1965,lujan-1965,0,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,apertura,17,"round date window printed [Mar 13-14]; first day staged, match day not printed"
+1999-03-20,juventud-unida-san-miguel-1965,defensores-de-cambaceres-1965,0,4,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,1,
+1999-03-20,comunicaciones-buenos-aires-1965,lujan-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,1,
+1999-03-20,liniers-1965,villa-dalmine,1,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,1,
+1999-03-20,deportivo-riestra,canuelas-ar-unresolved,2,2,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,1,
+1999-03-20,deportivo-merlo-ar-unresolved,lugano-ar-unresolved,3,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,1,
+1999-03-20,club-atletico-colegiales-argentina,barracas-central,0,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,1,
+1999-03-20,club-atletico-defensores-unidos,deportivo-paraguayo-1965,1,3,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,1,
+1999-03-20,ituzaingo-1965,excursionistas-buenos-aires,2,2,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,1,
+1999-03-20,san-martin-de-burzaco-ar-unresolved,jj-urquiza-1965,0,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,1,
+1999-03-27,defensores-de-cambaceres-1965,jj-urquiza-1965,3,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,2,"round date window printed [Mar 27-28]; first day staged, match day not printed"
+1999-03-27,excursionistas-buenos-aires,san-martin-de-burzaco-ar-unresolved,2,2,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,2,"round date window printed [Mar 27-28]; first day staged, match day not printed"
+1999-03-27,deportivo-paraguayo-1965,ituzaingo-1965,2,2,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,2,"round date window printed [Mar 27-28]; first day staged, match day not printed"
+1999-03-27,barracas-central,club-atletico-defensores-unidos,2,4,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,2,"printed ""abd"" (no played score in the row); the abandoned score is stored; printed: [Abandoned 2-4 at 88' because of incidents. Score allowed to stand]; round date window printed [Mar 27-28]; first day staged, match day not printed"
+1999-03-27,lugano-ar-unresolved,club-atletico-colegiales-argentina,1,2,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,2,"round date window printed [Mar 27-28]; first day staged, match day not printed"
+1999-03-27,canuelas-ar-unresolved,deportivo-merlo-ar-unresolved,4,3,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,2,"round date window printed [Mar 27-28]; first day staged, match day not printed"
+1999-03-27,villa-dalmine,deportivo-riestra,4,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,2,"round date window printed [Mar 27-28]; first day staged, match day not printed"
+1999-03-27,lujan-1965,liniers-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,2,"round date window printed [Mar 27-28]; first day staged, match day not printed"
+1999-03-27,juventud-unida-san-miguel-1965,comunicaciones-buenos-aires-1965,1,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,2,"printed ""awd"" (no played score in the row); the abandoned score is stored; printed: [Abandoned 0-1 at 3' because of incidents. Awarded 1-0]; round date window printed [Mar 27-28]; first day staged, match day not printed; the printed table counts the awarded result 1-0 (stored here); the abandoned score was 0-1"
+1999-03-30,comunicaciones-buenos-aires-1965,defensores-de-cambaceres-1965,1,2,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,3,
+1999-03-30,liniers-1965,juventud-unida-san-miguel-1965,3,3,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,3,
+1999-03-30,deportivo-riestra,lujan-1965,0,3,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,3,
+1999-03-30,deportivo-merlo-ar-unresolved,villa-dalmine,1,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,3,
+1999-03-30,club-atletico-colegiales-argentina,canuelas-ar-unresolved,3,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,3,
+1999-03-30,club-atletico-defensores-unidos,lugano-ar-unresolved,2,3,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,3,
+1999-03-30,ituzaingo-1965,barracas-central,2,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,3,
+1999-03-30,san-martin-de-burzaco-ar-unresolved,deportivo-paraguayo-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,3,
+1999-03-30,jj-urquiza-1965,excursionistas-buenos-aires,2,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,3,
+1999-04-03,defensores-de-cambaceres-1965,excursionistas-buenos-aires,2,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,4,
+1999-04-03,deportivo-paraguayo-1965,jj-urquiza-1965,3,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,4,
+1999-04-03,lugano-ar-unresolved,ituzaingo-1965,0,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,4,
+1999-04-03,canuelas-ar-unresolved,club-atletico-defensores-unidos,2,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,4,
+1999-04-03,villa-dalmine,club-atletico-colegiales-argentina,0,2,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,4,
+1999-04-03,lujan-1965,deportivo-merlo-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,4,
+1999-04-03,juventud-unida-san-miguel-1965,deportivo-riestra,0,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,4,
+1999-04-03,comunicaciones-buenos-aires-1965,liniers-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,4,
+1999-04-03,barracas-central,san-martin-de-burzaco-ar-unresolved,0,3,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,4,
+1999-04-10,liniers-1965,defensores-de-cambaceres-1965,2,3,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,5,
+1999-04-10,deportivo-merlo-ar-unresolved,juventud-unida-san-miguel-1965,2,2,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,5,
+1999-04-10,club-atletico-colegiales-argentina,lujan-1965,2,2,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,5,
+1999-04-10,club-atletico-defensores-unidos,villa-dalmine,0,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,5,
+1999-04-10,ituzaingo-1965,canuelas-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,5,
+1999-04-10,san-martin-de-burzaco-ar-unresolved,lugano-ar-unresolved,4,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,5,
+1999-04-10,jj-urquiza-1965,barracas-central,1,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,5,
+1999-05-04,deportivo-riestra,comunicaciones-buenos-aires-1965,0,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,5,
+1999-05-04,excursionistas-buenos-aires,deportivo-paraguayo-1965,1,2,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,5,
+1999-04-14,defensores-de-cambaceres-1965,deportivo-paraguayo-1965,3,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,6,
+1999-04-14,canuelas-ar-unresolved,san-martin-de-burzaco-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,6,
+1999-04-14,villa-dalmine,ituzaingo-1965,3,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,6,
+1999-04-14,lujan-1965,club-atletico-defensores-unidos,1,2,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,6,
+1999-04-14,juventud-unida-san-miguel-1965,club-atletico-colegiales-argentina,1,2,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,6,
+1999-04-14,liniers-1965,deportivo-riestra,1,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,6,
+1999-05-18,comunicaciones-buenos-aires-1965,deportivo-merlo-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,6,
+1999-05-18,barracas-central,excursionistas-buenos-aires,2,2,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,6,
+1999-05-19,lugano-ar-unresolved,jj-urquiza-1965,2,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,6,
+1999-04-17,deportivo-merlo-ar-unresolved,liniers-1965,1,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,7,
+1999-04-17,club-atletico-colegiales-argentina,comunicaciones-buenos-aires-1965,3,2,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,7,
+1999-04-17,club-atletico-defensores-unidos,juventud-unida-san-miguel-1965,4,2,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,7,
+1999-04-17,ituzaingo-1965,lujan-1965,1,2,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,7,
+1999-04-17,san-martin-de-burzaco-ar-unresolved,villa-dalmine,0,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,7,
+1999-04-17,jj-urquiza-1965,canuelas-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,7,
+1999-04-17,deportivo-paraguayo-1965,barracas-central,4,2,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,7,
+1999-05-18,deportivo-riestra,defensores-de-cambaceres-1965,1,3,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,7,
+1999-06-03,excursionistas-buenos-aires,lugano-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,7,
+1999-04-24,defensores-de-cambaceres-1965,barracas-central,3,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,8,
+1999-04-24,lugano-ar-unresolved,deportivo-paraguayo-1965,1,2,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,8,
+1999-04-24,canuelas-ar-unresolved,excursionistas-buenos-aires,0,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,8,
+1999-04-24,villa-dalmine,jj-urquiza-1965,2,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,8,
+1999-04-24,lujan-1965,san-martin-de-burzaco-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,8,
+1999-04-24,juventud-unida-san-miguel-1965,ituzaingo-1965,0,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,8,
+1999-04-24,liniers-1965,club-atletico-colegiales-argentina,2,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,8,
+1999-06-05,comunicaciones-buenos-aires-1965,club-atletico-defensores-unidos,5,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,8,
+1999-06-05,deportivo-riestra,deportivo-merlo-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,8,
+1999-04-27,deportivo-merlo-ar-unresolved,defensores-de-cambaceres-1965,0,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,9,
+1999-04-27,club-atletico-colegiales-argentina,deportivo-riestra,2,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,9,
+1999-04-27,club-atletico-defensores-unidos,liniers-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,9,
+1999-04-27,ituzaingo-1965,comunicaciones-buenos-aires-1965,0,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,9,
+1999-04-27,san-martin-de-burzaco-ar-unresolved,juventud-unida-san-miguel-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,9,
+1999-04-27,jj-urquiza-1965,lujan-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,9,
+1999-04-27,deportivo-paraguayo-1965,canuelas-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,9,
+1999-06-05,excursionistas-buenos-aires,villa-dalmine,3,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,9,
+1999-06-05,barracas-central,lugano-ar-unresolved,6,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,9,
+1999-05-02,defensores-de-cambaceres-1965,lugano-ar-unresolved,4,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,10,
+1999-05-02,canuelas-ar-unresolved,barracas-central,0,6,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,10,
+1999-05-02,villa-dalmine,deportivo-paraguayo-1965,2,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,10,
+1999-05-02,lujan-1965,excursionistas-buenos-aires,2,2,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,10,
+1999-05-02,juventud-unida-san-miguel-1965,jj-urquiza-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,10,
+1999-05-02,comunicaciones-buenos-aires-1965,san-martin-de-burzaco-ar-unresolved,3,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,10,
+1999-05-02,liniers-1965,ituzaingo-1965,0,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,10,
+1999-05-02,deportivo-riestra,club-atletico-defensores-unidos,0,3,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,10,
+1999-05-02,deportivo-merlo-ar-unresolved,club-atletico-colegiales-argentina,2,2,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,10,
+1999-05-08,club-atletico-colegiales-argentina,defensores-de-cambaceres-1965,1,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,11,
+1999-05-08,club-atletico-defensores-unidos,deportivo-merlo-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,11,
+1999-05-08,ituzaingo-1965,deportivo-riestra,0,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,11,
+1999-05-08,san-martin-de-burzaco-ar-unresolved,liniers-1965,2,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,11,
+1999-05-08,jj-urquiza-1965,comunicaciones-buenos-aires-1965,0,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,11,
+1999-05-08,excursionistas-buenos-aires,juventud-unida-san-miguel-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,11,
+1999-05-08,deportivo-paraguayo-1965,lujan-1965,0,2,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,11,
+1999-05-08,barracas-central,villa-dalmine,1,4,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,11,
+1999-05-08,lugano-ar-unresolved,canuelas-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,11,
+1999-05-11,defensores-de-cambaceres-1965,canuelas-ar-unresolved,3,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,12,"round date window printed [May 11-12]; first day staged, match day not printed"
+1999-05-11,villa-dalmine,lugano-ar-unresolved,5,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,12,"round date window printed [May 11-12]; first day staged, match day not printed"
+1999-05-11,lujan-1965,barracas-central,1,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,12,"round date window printed [May 11-12]; first day staged, match day not printed"
+1999-05-11,juventud-unida-san-miguel-1965,deportivo-paraguayo-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,12,"round date window printed [May 11-12]; first day staged, match day not printed"
+1999-05-11,comunicaciones-buenos-aires-1965,excursionistas-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,12,"round date window printed [May 11-12]; first day staged, match day not printed"
+1999-05-11,liniers-1965,jj-urquiza-1965,1,2,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,12,"round date window printed [May 11-12]; first day staged, match day not printed"
+1999-05-11,deportivo-riestra,san-martin-de-burzaco-ar-unresolved,3,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,12,"round date window printed [May 11-12]; first day staged, match day not printed"
+1999-05-11,deportivo-merlo-ar-unresolved,ituzaingo-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,12,"round date window printed [May 11-12]; first day staged, match day not printed"
+1999-05-11,club-atletico-colegiales-argentina,club-atletico-defensores-unidos,0,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,12,"round date window printed [May 11-12]; first day staged, match day not printed"
+1999-05-15,club-atletico-defensores-unidos,defensores-de-cambaceres-1965,2,5,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,13,
+1999-05-15,ituzaingo-1965,club-atletico-colegiales-argentina,0,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,13,
+1999-05-15,san-martin-de-burzaco-ar-unresolved,deportivo-merlo-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,13,
+1999-05-15,jj-urquiza-1965,deportivo-riestra,1,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,13,
+1999-05-15,excursionistas-buenos-aires,liniers-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,13,
+1999-05-15,deportivo-paraguayo-1965,comunicaciones-buenos-aires-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,13,
+1999-05-15,barracas-central,juventud-unida-san-miguel-1965,0,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,13,
+1999-05-15,lugano-ar-unresolved,lujan-1965,3,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,13,
+1999-05-15,canuelas-ar-unresolved,villa-dalmine,2,3,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,13,
+1999-05-22,defensores-de-cambaceres-1965,villa-dalmine,3,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,14,
+1999-05-22,lujan-1965,canuelas-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,14,
+1999-05-22,juventud-unida-san-miguel-1965,lugano-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,14,
+1999-05-22,comunicaciones-buenos-aires-1965,barracas-central,1,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,14,
+1999-05-22,liniers-1965,deportivo-paraguayo-1965,4,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,14,
+1999-05-22,deportivo-riestra,excursionistas-buenos-aires,2,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,14,
+1999-05-22,deportivo-merlo-ar-unresolved,jj-urquiza-1965,0,2,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,14,
+1999-05-22,club-atletico-colegiales-argentina,san-martin-de-burzaco-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,14,
+1999-05-22,club-atletico-defensores-unidos,ituzaingo-1965,1,2,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,14,
+1999-05-26,ituzaingo-1965,defensores-de-cambaceres-1965,1,2,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,15,
+1999-05-26,san-martin-de-burzaco-ar-unresolved,club-atletico-defensores-unidos,2,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,15,
+1999-05-26,jj-urquiza-1965,club-atletico-colegiales-argentina,1,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,15,
+1999-05-26,excursionistas-buenos-aires,deportivo-merlo-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,15,
+1999-05-26,deportivo-paraguayo-1965,deportivo-riestra,1,2,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,15,
+1999-05-26,barracas-central,liniers-1965,2,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,15,
+1999-05-26,lugano-ar-unresolved,comunicaciones-buenos-aires-1965,0,7,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,15,
+1999-05-26,canuelas-ar-unresolved,juventud-unida-san-miguel-1965,0,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,15,
+1999-05-26,villa-dalmine,lujan-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,15,
+1999-05-29,defensores-de-cambaceres-1965,lujan-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,16,
+1999-05-29,juventud-unida-san-miguel-1965,villa-dalmine,2,3,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,16,
+1999-05-29,comunicaciones-buenos-aires-1965,canuelas-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,16,
+1999-05-29,liniers-1965,lugano-ar-unresolved,3,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,16,
+1999-05-29,deportivo-riestra,barracas-central,0,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,16,
+1999-05-29,deportivo-merlo-ar-unresolved,deportivo-paraguayo-1965,0,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,16,
+1999-05-29,club-atletico-colegiales-argentina,excursionistas-buenos-aires,1,2,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,16,
+1999-05-29,club-atletico-defensores-unidos,jj-urquiza-1965,2,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,16,
+1999-05-29,ituzaingo-1965,san-martin-de-burzaco-ar-unresolved,1,3,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,16,
+1999-06-05,san-martin-de-burzaco-ar-unresolved,defensores-de-cambaceres-1965,2,3,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,17,
+1999-06-05,jj-urquiza-1965,ituzaingo-1965,1,2,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,17,
+1999-06-05,canuelas-ar-unresolved,liniers-1965,2,2,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,17,
+1999-06-12,excursionistas-buenos-aires,club-atletico-defensores-unidos,3,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,17,
+1999-06-12,deportivo-paraguayo-1965,club-atletico-colegiales-argentina,2,2,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,17,
+1999-06-12,barracas-central,deportivo-merlo-ar-unresolved,4,2,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,17,
+1999-06-12,lugano-ar-unresolved,deportivo-riestra,3,2,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,17,
+1999-06-12,villa-dalmine,comunicaciones-buenos-aires-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,17,
+1999-06-12,lujan-1965,juventud-unida-san-miguel-1965,2,2,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,clausura,17,

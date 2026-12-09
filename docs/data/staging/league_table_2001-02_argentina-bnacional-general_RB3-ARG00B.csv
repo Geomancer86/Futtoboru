@@ -1,0 +1,25 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2001-02,1,arsenal-de-sarandi,38,18,10,10,57,30,64,[-],SRC:https://www.rsssf.org/tablesa/arg2-02.html
+2001-02,2,gimnasia-y-esgrima-concepcion-del-uruguay,38,18,10,10,60,45,64,[-],SRC:https://www.rsssf.org/tablesa/arg2-02.html
+2001-02,3,huracan-tres-arroyos-ar-unresolved,38,19,6,13,57,52,63,[-],SRC:https://www.rsssf.org/tablesa/arg2-02.html
+2001-02,4,quilmes-cricket-club,38,19,8,11,53,39,62,[-] [*]; 3 points deducted ([*]) applied to the re-sum,SRC:https://www.rsssf.org/tablesa/arg2-02.html
+2001-02,5,club-atletico-de-rafaela,38,17,8,13,61,53,59,[-],SRC:https://www.rsssf.org/tablesa/arg2-02.html
+2001-02,6,club-el-porvenir,38,15,14,9,49,43,59,[-],SRC:https://www.rsssf.org/tablesa/arg2-02.html
+2001-02,7,instituto-atletico-central-cordoba,38,17,8,13,58,57,59,[-],SRC:https://www.rsssf.org/tablesa/arg2-02.html
+2001-02,8,gimnasia-y-esgrima-de-jujuy,38,16,10,12,51,40,58,,SRC:https://www.rsssf.org/tablesa/arg2-02.html
+2001-02,9,club-atletico-san-martin-san-juan,38,15,12,11,54,45,57,,SRC:https://www.rsssf.org/tablesa/arg2-02.html
+2001-02,10,central-cordoba-rosario,38,16,9,13,66,61,57,,SRC:https://www.rsssf.org/tablesa/arg2-02.html
+2001-02,11,defensa-y-justicia,38,16,9,13,56,55,57,,SRC:https://www.rsssf.org/tablesa/arg2-02.html
+2001-02,12,club-atletico-defensores-de-belgrano,38,15,11,12,57,43,56,,SRC:https://www.rsssf.org/tablesa/arg2-02.html
+2001-02,13,juventud-antoniana-salta,38,15,6,17,44,50,51,,SRC:https://www.rsssf.org/tablesa/arg2-02.html
+2001-02,14,club-atletico-san-martin-mendoza,38,12,14,12,51,54,50,,SRC:https://www.rsssf.org/tablesa/arg2-02.html
+2001-02,15,club-atletico-los-andes,38,14,7,17,56,58,49,,SRC:https://www.rsssf.org/tablesa/arg2-02.html
+2001-02,16,platense,38,13,10,15,48,51,49,,SRC:https://www.rsssf.org/tablesa/arg2-02.html
+2001-02,17,godoy-cruz-antonio-tomba,38,12,11,15,51,62,47,[-]; re-sum from printed results differs (G W D L GF GA P): 38-12-11-15-55-62-47; printed table differs from the printed results; kept as printed,SRC:https://www.rsssf.org/tablesa/arg2-02.html
+2001-02,18,club-sportivo-independiente-rivadavia,38,10,14,14,41,44,44,re-sum from printed results differs (G W D L GF GA P): 38-10-14-14-42-44-44; printed table differs from the printed results; kept as printed,SRC:https://www.rsssf.org/tablesa/arg2-02.html
+2001-02,19,villa-mitre-ar-unresolved,38,12,8,18,39,54,44,,SRC:https://www.rsssf.org/tablesa/arg2-02.html
+2001-02,20,almirante-brown-arrecifes-ar-unresolved,38,11,11,16,40,57,44,,SRC:https://www.rsssf.org/tablesa/arg2-02.html
+2001-02,21,club-almagro,38,11,10,17,52,56,43,,SRC:https://www.rsssf.org/tablesa/arg2-02.html
+2001-02,22,racing-cordoba-1965,38,11,10,17,54,71,43,,SRC:https://www.rsssf.org/tablesa/arg2-02.html
+2001-02,23,club-atletico-tucuman,38,7,12,19,43,65,33,,SRC:https://www.rsssf.org/tablesa/arg2-02.html
+2001-02,24,club-atletico-tigre,38,5,7,26,39,72,22,re-sum from printed results differs (G W D L GF GA P): 38-5-7-26-39-73-22; printed table differs from the printed results; kept as printed,SRC:https://www.rsssf.org/tablesa/arg2-02.html

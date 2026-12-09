@@ -1,0 +1,17 @@
+season,pos,club_id,pts_ap1986,pts_1986-87,pts_1987-88,pts_1988-89,pts_total,matches_played,average,status,source,average_computed
+1988-89,1,central-cordoba-rosario,,,,36,36,30,1.200,,SRC:https://www.rsssf.org/tablesa/arg3-89.html,1.2000
+1988-89,2,villa-dalmine,14,43,27,46,130,112,1.161,,SRC:https://www.rsssf.org/tablesa/arg3-89.html,1.1607
+1988-89,3,club-deportivo-moron,19,41,36,30,126,112,1.125,,SRC:https://www.rsssf.org/tablesa/arg3-89.html,1.1250
+1988-89,4,club-almagro,,41,38,26,105,94,1.117,,SRC:https://www.rsssf.org/tablesa/arg3-89.html,1.1170
+1988-89,5,estudiantes-buenos-aires,18,44,28,34,124,112,1.107,,SRC:https://www.rsssf.org/tablesa/arg3-89.html,1.1071
+1988-89,6,club-atletico-san-miguel,16,40,35,28,119,112,1.062,,SRC:https://www.rsssf.org/tablesa/arg3-89.html,1.0625
+1988-89,7,nueva-chicago,16,40,36,26,118,112,1.053,,SRC:https://www.rsssf.org/tablesa/arg3-89.html,1.0536
+1988-89,8,arsenal-de-sarandi,,44,31,22,97,94,1.032,,SRC:https://www.rsssf.org/tablesa/arg3-89.html,1.0319
+1988-89,9,club-atletico-atlanta,19,30,29,34,112,112,1.000,,SRC:https://www.rsssf.org/tablesa/arg3-89.html,1.0000
+1988-89,10,deportivo-laferrere-ar-unresolved,,,24,34,58,60,0.967,,SRC:https://www.rsssf.org/tablesa/arg3-89.html,0.9667
+1988-89,11,deportivo-merlo-ar-unresolved,,32,27,29,88,94,0.936,,SRC:https://www.rsssf.org/tablesa/arg3-89.html,0.9362
+1988-89,12,all-boys,15,31,28,23,97,112,0.866,,SRC:https://www.rsssf.org/tablesa/arg3-89.html,0.8661
+1988-89,13,club-el-porvenir,17,31,31,17,96,112,0.857,,SRC:https://www.rsssf.org/tablesa/arg3-89.html,0.8571
+1988-89,14,club-atletico-defensores-de-belgrano,14,30,21,30,95,112,0.848,,SRC:https://www.rsssf.org/tablesa/arg3-89.html,0.8482
+1988-89,15,argentino-de-rosario-ar-unresolved,8,22,26,38,94,112,0.839,Relegated,SRC:https://www.rsssf.org/tablesa/arg3-89.html,0.8393
+1988-89,16,club-atletico-defensores-unidos,,,,25,25,30,0.833,Relegated,SRC:https://www.rsssf.org/tablesa/arg3-89.html,0.8333

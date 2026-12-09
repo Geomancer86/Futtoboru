@@ -1,0 +1,23 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1982,1,gimnasia-y-esgrima-la-plata,42,17,15,10,72,56,49,Group A; to Second Promotion playoff,SRC:https://www.rsssf.org/tablesa/arg2-82.html
+1982,2,chacarita-juniors,42,18,12,12,65,49,48,Group A; to Second Promotion playoff,SRC:https://www.rsssf.org/tablesa/arg2-82.html
+1982,3,club-almirante-brown,42,16,13,13,55,47,45,Group A; to Second Promotion playoff,SRC:https://www.rsssf.org/tablesa/arg2-82.html
+1982,4,deportivo-espanol-buenos-aires,42,16,12,14,57,45,44,Group A; to Second Promotion playoff,SRC:https://www.rsssf.org/tablesa/arg2-82.html
+1982,5,deportivo-armenio-ar-unresolved,42,15,13,14,52,53,43,"Group A; re-sum differs: ga printed 53 results 52 (unlocated, the page prints no reason)",SRC:https://www.rsssf.org/tablesa/arg2-82.html
+1982,6,club-atletico-los-andes,42,14,14,14,58,58,42,Group A,SRC:https://www.rsssf.org/tablesa/arg2-82.html
+1982,7,arsenal-de-sarandi,42,12,18,12,53,53,42,Group A,SRC:https://www.rsssf.org/tablesa/arg2-82.html
+1982,8,colon-santa-fe,42,14,12,16,62,60,40,Group A,SRC:https://www.rsssf.org/tablesa/arg2-82.html
+1982,9,club-atletico-tigre,42,11,15,16,35,50,37,Group A,SRC:https://www.rsssf.org/tablesa/arg2-82.html
+1982,10,talleres-remedios-de-escalada,42,12,12,18,57,78,36,Group A; Relegation playoff,SRC:https://www.rsssf.org/tablesa/arg2-82.html
+1982,11,argentino-de-quilmes,42,7,15,20,31,58,29,Group A; Relegated,SRC:https://www.rsssf.org/tablesa/arg2-82.html
+1982,1,san-lorenzo-de-almagro,42,23,11,8,56,27,57,"Group B; Promoted to First Division; re-sum differs: drawn printed 11 results 12, lost printed 8 results 7, gf printed 56 results 57, points printed 57 results 58 (explained by the printed award: Moron 1-1 San Lorenzo suspended in 88, later Moron won points 1-0; the printed table is after the award, the result row is the match as played)",SRC:https://www.rsssf.org/tablesa/arg2-82.html
+1982,2,club-atletico-atlanta,42,19,9,14,67,49,47,Group B; to Second Promotion playoff,SRC:https://www.rsssf.org/tablesa/arg2-82.html
+1982,3,banfield-athletic-club,42,14,17,11,50,45,45,Group B; to Second Promotion playoff,SRC:https://www.rsssf.org/tablesa/arg2-82.html
+1982,4,club-atletico-temperley,42,15,14,13,59,49,44,"Group B; to Second Promotion playoff; re-sum differs: ga printed 49 results 48 (unlocated, the page prints no reason)",SRC:https://www.rsssf.org/tablesa/arg2-82.html
+1982,5,deportivo-italiano-buenos-aires,42,16,12,14,51,43,44,"Group B; to Second Promotion playoff; re-sum differs: ga printed 43 results 53 (unlocated, the page prints no reason)",SRC:https://www.rsssf.org/tablesa/arg2-82.html
+1982,6,club-atletico-defensores-de-belgrano,42,13,18,11,55,61,44,Group B,SRC:https://www.rsssf.org/tablesa/arg2-82.html
+1982,7,club-atletico-lanus,42,12,17,13,43,43,41,"Group B; re-sum differs: gf printed 43 results 42 (unlocated, the page prints no reason)",SRC:https://www.rsssf.org/tablesa/arg2-82.html
+1982,8,estudiantes-buenos-aires,42,10,17,15,42,46,37,Group B,SRC:https://www.rsssf.org/tablesa/arg2-82.html
+1982,9,club-el-porvenir,42,11,15,16,46,55,37,Group B,SRC:https://www.rsssf.org/tablesa/arg2-82.html
+1982,10,club-deportivo-moron,42,11,15,16,43,62,37,"Group B; re-sum differs: won printed 11 results 10, drawn printed 15 results 16, ga printed 62 results 63, points printed 37 results 36 (explained by the printed award: Moron 1-1 San Lorenzo suspended in 88, later Moron won points 1-0; the printed table is after the award, the result row is the match as played)",SRC:https://www.rsssf.org/tablesa/arg2-82.html
+1982,11,all-boys,42,10,16,16,44,56,36,"Group B; Relegation playoff; re-sum differs: ga printed 56 results 57 (unlocated, the page prints no reason)",SRC:https://www.rsssf.org/tablesa/arg2-82.html

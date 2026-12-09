@@ -1,0 +1,19 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2007-05-09,leandro-n-alem-1965,berazategui-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg5-07.html,,championship-final,leg1,
+2007-05-22,berazategui-ar-unresolved,leandro-n-alem-1965,0,1,,SRC:https://www.rsssf.org/tablesa/arg5-07.html,,championship-final,leg2,
+2007-05-06,club-atletico-defensores-unidos,liniers-1965,1,0,,SRC:https://www.rsssf.org/tablesa/arg5-07.html,Fenix,reducido-promotion-playoff-qualifying,first-phase-leg1,
+2007-05-06,club-atletico-ferrocarril-midland,juventud-unida-san-miguel-1965,1,2,,SRC:https://www.rsssf.org/tablesa/arg5-07.html,Estudiantes-BA,reducido-promotion-playoff-qualifying,first-phase-leg1,
+2007-05-06,argentino-de-quilmes,victoriano-arenas-1965,2,1,,SRC:https://www.rsssf.org/tablesa/arg5-07.html,,reducido-promotion-playoff-qualifying,first-phase-leg1,
+2007-05-11,juventud-unida-san-miguel-1965,club-atletico-ferrocarril-midland,0,1,,SRC:https://www.rsssf.org/tablesa/arg5-07.html,Estudiantes-BA,reducido-promotion-playoff-qualifying,first-phase-leg2,as printed: 5-4 pen
+2007-05-13,liniers-1965,club-atletico-defensores-unidos,2,0,,SRC:https://www.rsssf.org/tablesa/arg5-07.html,,reducido-promotion-playoff-qualifying,first-phase-leg2,
+2007-05-13,victoriano-arenas-1965,argentino-de-quilmes,2,1,,SRC:https://www.rsssf.org/tablesa/arg5-07.html,,reducido-promotion-playoff-qualifying,first-phase-leg2,as printed: 3-5 pen
+2007-05-16,argentino-de-quilmes,atlas-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg5-07.html,,reducido-promotion-playoff-qualifying,semifinals-leg1,
+2007-05-16,juventud-unida-san-miguel-1965,liniers-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg5-07.html,,reducido-promotion-playoff-qualifying,semifinals-leg1,
+2007-05-19,atlas-ar-unresolved,argentino-de-quilmes,0,0,,SRC:https://www.rsssf.org/tablesa/arg5-07.html,Fenix,reducido-promotion-playoff-qualifying,semifinals-leg2,
+2007-05-19,liniers-1965,juventud-unida-san-miguel-1965,3,0,,SRC:https://www.rsssf.org/tablesa/arg5-07.html,,reducido-promotion-playoff-qualifying,semifinals-leg2,
+2007-05-26,argentino-de-quilmes,liniers-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg5-07.html,,reducido-promotion-playoff-qualifying,final-leg1,
+2007-06-01,liniers-1965,argentino-de-quilmes,3,0,,SRC:https://www.rsssf.org/tablesa/arg5-07.html,,reducido-promotion-playoff-qualifying,final-leg2,
+2007-06-10,liniers-1965,berazategui-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg5-07.html,,promotion-qualifying-final-final-reducido,leg1,
+2007-06-15,berazategui-ar-unresolved,liniers-1965,6,1,,SRC:https://www.rsssf.org/tablesa/arg5-07.html,,promotion-qualifying-final-final-reducido,leg2,
+2007-06-20,berazategui-ar-unresolved,club-atletico-san-miguel,3,3,,SRC:https://www.rsssf.org/tablesa/arg5-07.html,,promotion-relegation-playoff-4th-5th-level,leg1,
+2007-06-23,club-atletico-san-miguel,berazategui-ar-unresolved,3,3,,SRC:https://www.rsssf.org/tablesa/arg5-07.html,,promotion-relegation-playoff-4th-5th-level,leg2,

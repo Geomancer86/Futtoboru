@@ -1,0 +1,8 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2014-11-20,sportivo-barracas,canuelas-ar-unresolved,0,2,,SRC:https://www.rsssf.org/tablesa/arg2015.html,Chacarita Juniors,promotion-playoff,match,
+2014-11-23,leandro-n-alem-1965,atlas-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg2015.html,Municipal de Pilar Carlos Barraza,reducido,semi-finals-first-leg,
+2014-11-24,club-atletico-san-miguel,sportivo-barracas,1,0,,SRC:https://www.rsssf.org/tablesa/arg2015.html,"Malvinas Argentinas, Los Polvorines",reducido,semi-finals-first-leg,
+2014-11-29,atlas-ar-unresolved,leandro-n-alem-1965,0,2,,SRC:https://www.rsssf.org/tablesa/arg2015.html,Ricardo Puga,reducido,semi-finals-second-leg,
+2014-11-29,sportivo-barracas,club-atletico-san-miguel,1,0,,SRC:https://www.rsssf.org/tablesa/arg2015.html,República de Italia,reducido,semi-finals-second-leg,
+2014-12-06,leandro-n-alem-1965,club-atletico-san-miguel,2,0,,SRC:https://www.rsssf.org/tablesa/arg2015.html,Municipal de Pilar Carlos Barraza,reducido,finals-first-leg,
+2014-12-13,club-atletico-san-miguel,leandro-n-alem-1965,2,0,,SRC:https://www.rsssf.org/tablesa/arg2015.html,"Malvinas Argentinas, Los Polvorines",reducido,finals-second-leg,

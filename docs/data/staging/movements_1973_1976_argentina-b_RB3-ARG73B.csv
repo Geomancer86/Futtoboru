@@ -1,0 +1,23 @@
+season,movement,club_id,club_printed,from_level,to_level,note,source
+1973,promoted_from_primera_b_to_first_level,banfield-athletic-club,Banfield,B,A,Primera B champion; also printed on arg2-73.html,SRC:https://www.rsssf.org/tablesa/argall.html ; https://www.rsssf.org/tablesa/arg2-73.html
+1973,promoted_to_primera_b,central-cordoba-rosario,Central Córdoba (ROS),C,B,"argall second-level list, row 1973 (played B from 1974)",SRC:https://www.rsssf.org/tablesa/argall.html
+1973,promoted_to_primera_b,sportivo-dock-sud,Sportivo Dock Sud,C,B,"argall second-level list, row 1973 (played B from 1974)",SRC:https://www.rsssf.org/tablesa/argall.html
+1973,relegated_from_primera_b,,(none),B,C,argall: none,SRC:https://www.rsssf.org/tablesa/argall.html
+1974,promoted_from_primera_b_to_first_level,club-atletico-temperley,Temperley,B,A,Championship Group winner; arg2-74.html,SRC:https://www.rsssf.org/tablesa/argall.html ; https://www.rsssf.org/tablesa/arg2-74.html
+1974,promoted_from_primera_b_to_first_level,club-atletico-union-santa-fe,Unión (SFN),B,A,second place via playoff 1-0 v Estudiantes (Bs.As.) 14 Dec 1974; arg2-74.html,SRC:https://www.rsssf.org/tablesa/argall.html ; https://www.rsssf.org/tablesa/arg2-74.html
+1974,promoted_to_primera_b,club-atletico-sarmiento-junin,Sarmiento (Jun),C,B,"argall second-level list, row 1974 (played B from 1975)",SRC:https://www.rsssf.org/tablesa/argall.html
+1974,promoted_to_primera_b,deportivo-italiano-buenos-aires,Deportivo Italiano,C,B,"argall second-level list, row 1974 (played B from 1975)",SRC:https://www.rsssf.org/tablesa/argall.html
+1974,relegated_from_primera_b,,(none),B,C,argall: none,SRC:https://www.rsssf.org/tablesa/argall.html
+1975,promoted_from_primera_b_to_first_level,quilmes-cricket-club,Quilmes,B,A,Primera B champion; arg2-75.html,SRC:https://www.rsssf.org/tablesa/argall.html ; https://www.rsssf.org/tablesa/arg2-75.html
+1975,promoted_from_primera_b_to_first_level,club-atletico-san-telmo,San Telmo,B,A,winner of the Tournament for the second promotion place; arg2-75.html,SRC:https://www.rsssf.org/tablesa/argall.html ; https://www.rsssf.org/tablesa/arg2-75.html
+1975,promoted_to_primera_b,villa-dalmine,Villa Dálmine,C,B,"argall second-level list, row 1975 (played B from 1976)",SRC:https://www.rsssf.org/tablesa/argall.html
+1975,promoted_to_primera_b,club-el-porvenir,El Porvenir,C,B,"argall second-level list, row 1975 (played B from 1976)",SRC:https://www.rsssf.org/tablesa/argall.html
+1975,relegated_from_primera_b,,(none),B,C,argall: none,SRC:https://www.rsssf.org/tablesa/argall.html
+1976,promoted_from_primera_b_to_first_level,platense,Platense,B,A,first championship winner; arg2-76.html,SRC:https://www.rsssf.org/tablesa/argall.html ; https://www.rsssf.org/tablesa/arg2-76.html
+1976,promoted_from_primera_b_to_first_level,club-atletico-lanus,Lanús,B,A,second championship winner; arg2-76.html,SRC:https://www.rsssf.org/tablesa/argall.html ; https://www.rsssf.org/tablesa/arg2-76.html
+1976,promoted_to_primera_b,argentino-de-quilmes,Argentino de Quilmes,C,B,argall row 1976; arg76.html promotion playoff 3-1 v Excursionistas (aet),SRC:https://www.rsssf.org/tablesa/argall.html
+1976,promoted_to_primera_b,deportivo-armenio-ar-unresolved,Deportivo Armenio,C,B,argall row 1976; Primera C champion on arg76.html,SRC:https://www.rsssf.org/tablesa/argall.html
+1976,relegated_from_primera_b,club-atletico-sarmiento-junin,Sarmiento (Jun),B,C,"Relegation Group, arg2-76.html [Relegated]",SRC:https://www.rsssf.org/tablesa/argall.html ; https://www.rsssf.org/tablesa/arg2-76.html
+1976,relegated_from_primera_b,sportivo-dock-sud,Sportivo Dock Sud,B,C,"Relegation Group, arg2-76.html [Relegated]",SRC:https://www.rsssf.org/tablesa/argall.html ; https://www.rsssf.org/tablesa/arg2-76.html
+1976,relegated_to_primera_b_from_first_level,club-atletico-san-telmo,San Telmo,A,B,"argall first-level list, row 1976 (relegated; first-level 1973-75 rows print none)",SRC:https://www.rsssf.org/tablesa/argall.html
+1973-75,relegated_to_primera_b_from_first_level,,(none),A,B,"argall first-level list: relegated ""(none)"" in 1973, 1974, 1975 (first level was extended 17->18->20->22 teams)",SRC:https://www.rsssf.org/tablesa/argall.html

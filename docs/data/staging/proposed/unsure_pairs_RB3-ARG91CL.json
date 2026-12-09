@@ -1,0 +1,149 @@
+{
+  "batch": "RB3-ARG91CL",
+  "pairs": [
+    {
+      "a": "almirante-brown-arrecifes",
+      "b": "almirante-brown",
+      "question": "Is the 85CL bare `almirante-brown` (Almirante Brown, Zonal Sureste, 1986-88) the Arrecifes club?",
+      "evidence": "Not decided. es Wikipedia \"Club Atlético Almirante Brown (Arrecifes)\" is a new record here (founded 14 Oct 1917; B Nacional 1997/98-2002/03). `almirante-brown` is a placeholder whose town is unknown; B Metro Almirante Brown is `club-almirante-brown` (Isidro Casanova). For the PM: RB3-ARG97B used `almirante-brown-ar-unresolved` for the Arrecifes club (RB3-ARG00B note), but 85CL resolved that id to `almirante-brown`: its 1996-97 and later uses probably belong to `almirante-brown-arrecifes`."
+    },
+    {
+      "a": "barracas-bolivar-ar-unresolved",
+      "b": "sportivo-barracas",
+      "question": "Is Barracas Bolívar (Primera C/D 2003-09) the staged Sportivo Barracas?",
+      "evidence": "Folded, probable: RSSSF D 2003-04 says Sportivo Barracas was renamed Barracas Bolívar, and es Wikipedia \"Club Sportivo Barracas\" says the club moved football to Bolívar in 2003 and played as \"Barracas Bolívar\" (promoted to Primera C 2003/04, left Bolívar in Nov 2010). The staged `sportivo-barracas` belongs to another era; the PM keeps one id with a name history. `barracas-central` is a different club."
+    },
+    {
+      "a": "centro-espanol-ar-unresolved",
+      "b": "centro-espanol-villa-sarmiento-1965",
+      "question": "Is the Primera D 2006-09 Centro Español the staged Villa Sarmiento club of 1965?",
+      "evidence": "Folded, probable: the es Wikipedia article (Centro Social y Recreativo Español, Villa Sarmiento, Morón; founded 24 Jun 1934) lists Primera D seasons 1959-1988/89 and again 2006/07 and 2008/09-2015, with disaffiliations in 2005/06 and 2007/08 that match the gaps in the 06B seasons."
+    },
+    {
+      "a": "atlas-ar-unresolved",
+      "b": "atlas-buenos-aires-1965",
+      "question": "Is the Primera D/C Atlas the staged `atlas-buenos-aires-1965`?",
+      "evidence": "Folded, probable: es Wikipedia \"Club Atlético Atlas\" (founded 17 Aug 1951 as Deportes Atlas, Colegiales, ground in Las Malvinas, General Rodríguez) lists Primera D 1965-1968 and 1970-1992/93, 1994/95-95/96, 1997/98, 1999/00, 2001/02-2003/04, 2005/06-2020, then Primera C from 2021. The absences match the RSSSF relegation/promotion rows of this id (1992-93 relegated, 1993-94 promoted, 1995-96 relegated)."
+    },
+    {
+      "a": "germinal-ar-unresolved",
+      "b": "germinal-rawson",
+      "question": "Is the bare \"Germinal\" of the 1994-97 third-level list the Rawson club, and is Germinal (Trelew) a second club?",
+      "evidence": "Folded to `germinal-rawson`, probable: es Wikipedia Torneo Argentino A 1996-97 lists \"Germinal de Rawson\" among the relegated, the season RSSSF has it relegated. 85CL already folded `germinal-trelew-ar-unresolved` into `germinal-rawson`; es Wikipedia \"Club Atlético Germinal\" says \"Germinal de Rawson\" (founded 3 Sep 1922) and no page read names a Trelew Germinal. Trelew clubs in the es lists are Independiente, Huracán and Racing."
+    },
+    {
+      "a": "huracan-oyo-ar-unresolved",
+      "b": "huracan-tres-arroyos",
+      "question": "Which Huracán is \"Huracán (OYO)\"?",
+      "evidence": "Folded to `huracan-tres-arroyos`, probable, by the two promotion years only: es Torneo Argentino A 1998-99 (Huracán (TA) enters from the Argentino B) and 2000-01 (champion, promoted to the Primera B Nacional). The code OYO is not decoded by any page read; the staged `huracan-comodoro-rivadavia`, `huracan-san-rafael`, `huracan-corrientes` do not fit both years."
+    },
+    {
+      "a": "barraca-ar-unresolved",
+      "b": "barraca-paso-de-los-libres",
+      "question": "Is the bare \"Barraca\" of 1997-98 / 2000-01 the Paso de los Libres club (also Sportivo Barracas)?",
+      "evidence": "Folded, probable: es Torneo Argentino B 1997-98 prints \"Barraca (PdlL)\" as champion/promoted (and \"Deportivo Barraca\" in the participants) in the same season RSSSF lists Barraca as promoted. It is not Sportivo Barracas (Colón), which the same page lists separately as \"Sportivo Barracas\"."
+    },
+    {
+      "a": "general-belgrano-ar-unresolved",
+      "b": "general-belgrano-tapiales",
+      "question": "General Belgrano of the 1994-2001 third-level list: La Pampa or Tapiales?",
+      "evidence": "Folded to `general-belgrano-la-pampa`, probable: es Torneo Argentino B 2000-01 prints \"General Belgrano (Santa Rosa)\" and 2001-02 \"Club General Belgrano\" (Santa Rosa, La Pampa). The Tapiales club is Lugano (see lugano)."
+    },
+    {
+      "a": "lugano-ar-unresolved",
+      "b": "general-belgrano-tapiales",
+      "question": "Is the Primera D \"Lugano\" of 1991-2009 the 85CL record General Belgrano (Tapiales)?",
+      "evidence": "Folded, probable, on the 85CL reading (same ground José María Moraños, Tapiales; es Wikipedia \"Club Atlético Lugano\", founded 18 Nov 1915). The article does not print \"General Belgrano\"; RB3-ARG85CL kept the same pair unsure."
+    },
+    {
+      "a": "puerto-nuevo-ar-unresolved",
+      "b": "puerto-nuevo-campana",
+      "question": "Is the Buenos Aires Primera D/C \"Puerto Nuevo\" the Campana club?",
+      "evidence": "Folded, probable: es Wikipedia \"Club Atlético Puerto Nuevo\" (Campana, founded 12 Oct 1939, Primera C after winning the Primera D 2021 reducido); RB3-ARG91B noted that es Wikipedia links the Puerto Nuevo of the tables to Campana. 85CL folded Puerto Italiano into the same record (the 81CD rename footnote), so `puerto-nuevo-ar-unresolved` and `puerto-italiano-ar-unresolved` of the 1984-88 data end up on one id."
+    },
+    {
+      "a": "social-espanol-ar-unresolved",
+      "b": "deportivo-espanol-buenos-aires",
+      "question": "Is the B Metro \"Social Español\" (2002-09) Deportivo Español under a new legal entity?",
+      "evidence": "Folded, unverified: es Wikipedia \"Club Deportivo Español de Buenos Aires\" says that after the club's 2003 closure the members created the \"Club Social, Deportivo y Cultural Español de la República Argentina\", which took over the insignia and the football place; the 00B/03B argall note says Social Español replaced Deportivo Español in 2002-03. The article never prints the short name \"Social Español\"."
+    },
+    {
+      "a": "sportivo-italiano-ar-unresolved",
+      "b": "deportivo-italiano-buenos-aires",
+      "question": "Is Sportivo Italiano the renamed Deportivo Italiano?",
+      "evidence": "Folded, probable: es Wikipedia \"Club Sportivo Italiano\" says the club, officially Deportivo Italiano from 1978, took the name Club Sportivo Italiano in 2003 and played the Nacional B after winning the B Metro 1995/96; RB3-ARG00B read the same."
+    },
+    {
+      "a": "andino-ar-unresolved",
+      "b": "andino-la-rioja",
+      "question": "Is the bare \"Andino\" of 1991-2002 the La Rioja club, and what is the 1993-94 Primera C to B Metro row?",
+      "evidence": "Folded to `andino-la-rioja`, unverified (es Torneo Argentino B 2000-01/2001-02 print Andino / Andino Sport Club, La Rioja). RB3-ARG91B's movements row for 1993-94 reads C to B Metropolitana, which would be a metropolitan Andino, not the La Rioja club: the PM may split that one row."
+    },
+    {
+      "a": "atletico-alianza-ar-unresolved",
+      "b": "atletico-de-la-juventud-alianza-san-juan",
+      "question": "Is \"Atlético Alianza\" the Juventud Alianza of San Juan?",
+      "evidence": "Folded, unverified: es Argentino A 2002-03 lists \"Juventud Alianza\" among the relegated (RSSSF relegation 2002-03) and the 1991-92 Interior page prints \"Club Atlético de la Juventud Alianza\"; the name differs and `alianza-*` namesakes exist (Cutral Có, Villa Mercedes, Campo Largo)."
+    },
+    {
+      "a": "huracan-crd-ar-unresolved",
+      "b": "huracan-comodoro-rivadavia",
+      "question": "\"Huracán (CRD)\" is Comodoro Rivadavia?",
+      "evidence": "Folded, probable: es Argentino B 2005-06 prints \"Huracán (CR)\" among the relegated, the season RSSSF has it relegated."
+    },
+    {
+      "a": "san-martin-sma-ar-unresolved",
+      "b": "club-atletico-san-martin-mendoza",
+      "question": "\"San Martín (SMa)\" is San Martín de Mendoza?",
+      "evidence": "Folded, probable on years only: es Argentino A 1996-97 names \"San Martín (M)\" champion and promoted (RSSSF 1996-97 promoted to the Primera B Nacional). The code SMa is not decoded; `san-martin-san-juan` (SJ) and San Martín (Monte Comán) (MC) are other clubs of the same lists."
+    },
+    {
+      "a": "independiente-uaq-ar-unresolved",
+      "b": "independiente-villa-obrera",
+      "question": "Is \"Independiente (UAQ)\" Independiente (Villa Obrera, San Juan)?",
+      "evidence": "Left as a stub: promoted 2001-02 and relegated 2002-03 matches es Argentino A 2002-03 (Independiente (VO) among the relegated) but UAQ is not decoded by any page read."
+    },
+    {
+      "a": "huracan-afa-ar-unresolved",
+      "b": "huracan-tres-arroyos",
+      "question": "\"Huracán (AFA)\": which Huracán?",
+      "evidence": "Left as a stub: not decoded; candidates are the 5+ interior Huracán clubs already staged."
+    },
+    {
+      "a": "liniers-bahia-blanca-ar-unresolved",
+      "b": "liniers-1965",
+      "question": "Is the Bahía Blanca Liniers the staged `liniers-1965`?",
+      "evidence": "New record here (Club Atlético Liniers, Bahía Blanca, founded 8 Oct 1908); the staged `liniers-1965` is a bare \"Liniers\" of the 1965 packs and may be the Buenos Aires Liniers, not decided."
+    },
+    {
+      "a": "lujan-de-cuyo-ar-unresolved",
+      "b": "lujan-sport-club-mendoza",
+      "question": "Is Luján de Cuyo the merger of Luján Sport Club with others?",
+      "evidence": "es Torneo Argentino A 2000-01 footnote: Luján de Cuyo is the fusion of Academia Chacras de Coria, Mayor Drummond and Luján Sport Club; the article gives its own founding (4 Jul 2000, dissolved 2010). The RSSSF row 1999-00 promoted predates the merger, so it may be a predecessor: new record, not folded."
+    },
+    {
+      "a": "juventud-unida-universitario-ar-unresolved",
+      "b": "juventud-unida-san-luis",
+      "question": "Is `juventud-unida-universitario-san-luis` (67F) the same club as `juventud-unida-san-luis`?",
+      "evidence": "Folded to the Universitario record; RB3-ARG00B had suggested `juventud-unida-san-luis`. es Argentino B 2001-02 prints \"Club Atlético Juventud Unida Universitario\" as \"Juventud Unida (SL)\"; whether the two staged San Luis ids are one club is for the PM."
+    },
+    {
+      "a": "club-mercedes-mercedes-ar-unresolved",
+      "b": "mercedes-del-progreso-mercedes",
+      "question": "Which Mercedes?",
+      "evidence": "New record: es Torneo del Interior 1991-92 and 1992-93 print \"Club Mercedes\" (Mercedes, Buenos Aires; es article, founded 12 May 1875). 85CL kept the Mercedes clubs as an open pair; `mercedes-del-progreso-mercedes` and `apinta-mercedes` are other Mercedes clubs."
+    },
+    {
+      "a": "deportivo-patagones-ar-unresolved",
+      "b": "el-ciclon-carmen-de-patagones",
+      "question": "Which Carmen de Patagones club is \"Deportivo Patagones\"?",
+      "evidence": "New record on the es article \"Club Social y Deportivo Patagones\" (Carmen de Patagones, founded 27 Dec 1989; the 1991-92 and 1993-94 Interior pages print the same name). The match is by name only. `el-ciclon-carmen-de-patagones` and `jorge-newbery-carmen-de-patagones` are other staged clubs of the town."
+    },
+    {
+      "a": "general-san-martin-ar-unresolved",
+      "b": "general-san-martin-avellaneda-1965",
+      "question": "Which General San Martín (1994-97)?",
+      "evidence": "Left as a stub: es Argentino B 1995-96 has General San Martín (Villa Mercedes) and 1996-97 General San Martín (Esquel); the es article \"Club Atlético General San Martín\" is the Gran Buenos Aires club. Not decided."
+    }
+  ]
+}

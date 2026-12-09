@@ -1,0 +1,21 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1991-92,1,river-plate-buenos-aires,19,14,3,2,33,11,31,printed note: Champion,SRC:https://www.rsssf.org/tablesa/arg92.html
+1991-92,2,boca-juniors,19,7,10,2,22,15,24,printed note: to Octogonal Tournament,SRC:https://www.rsssf.org/tablesa/arg92.html
+1991-92,3,san-lorenzo-de-almagro,19,4,14,1,20,14,22,printed note: to Octogonal Tournament,SRC:https://www.rsssf.org/tablesa/arg92.html
+1991-92,4,velez-sarsfield,19,8,5,6,27,18,21,printed note: to Octogonal Tournament,SRC:https://www.rsssf.org/tablesa/arg92.html
+1991-92,5,gimnasia-y-esgrima-la-plata,19,7,7,5,16,17,21,printed note: to Octogonal Tournament,SRC:https://www.rsssf.org/tablesa/arg92.html
+1991-92,6,deportivo-mandiyu,19,7,6,6,22,20,20,,SRC:https://www.rsssf.org/tablesa/arg92.html
+1991-92,7,platense,19,5,10,4,16,14,20,,SRC:https://www.rsssf.org/tablesa/arg92.html
+1991-92,8,talleres-cordoba,19,7,6,6,19,21,20,,SRC:https://www.rsssf.org/tablesa/arg92.html
+1991-92,9,argentinos-juniors,19,4,11,4,18,18,19,,SRC:https://www.rsssf.org/tablesa/arg92.html
+1991-92,10,ferro-carril-oeste,19,6,7,6,16,16,19,,SRC:https://www.rsssf.org/tablesa/arg92.html
+1991-92,11,club-atletico-independiente,19,6,7,6,20,21,19,,SRC:https://www.rsssf.org/tablesa/arg92.html
+1991-92,12,club-atletico-huracan,19,5,9,5,18,21,19,,SRC:https://www.rsssf.org/tablesa/arg92.html
+1991-92,13,racing-club-avellaneda,19,4,10,5,14,14,18,,SRC:https://www.rsssf.org/tablesa/arg92.html
+1991-92,14,deportivo-espanol-buenos-aires,19,6,6,7,23,25,18,,SRC:https://www.rsssf.org/tablesa/arg92.html
+1991-92,15,club-atletico-belgrano,19,3,11,5,15,17,17,,SRC:https://www.rsssf.org/tablesa/arg92.html
+1991-92,16,rosario-central,19,4,9,6,17,21,17,,SRC:https://www.rsssf.org/tablesa/arg92.html
+1991-92,17,estudiantes-la-plata,19,4,8,7,14,21,16,,SRC:https://www.rsssf.org/tablesa/arg92.html
+1991-92,18,newells-old-boys,19,3,9,7,14,16,15,,SRC:https://www.rsssf.org/tablesa/arg92.html
+1991-92,19,club-atletico-union-santa-fe,19,3,8,8,13,21,14,,SRC:https://www.rsssf.org/tablesa/arg92.html
+1991-92,20,quilmes-cricket-club,19,1,8,10,9,25,10,,SRC:https://www.rsssf.org/tablesa/arg92.html
