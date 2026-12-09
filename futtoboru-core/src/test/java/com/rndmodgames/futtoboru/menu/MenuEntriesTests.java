@@ -23,7 +23,7 @@ class MenuEntriesTests {
 
     @Test
     void managerMenu() {
-        assertEquals(List.of(GameScreenId.HOME, GameScreenId.INBOX, GameScreenId.MAIN_SQUAD,
+        assertEquals(List.of(GameScreenId.HOME, GameScreenId.INBOX, GameScreenId.MAIN_SQUAD, GameScreenId.TACTICS,
                 GameScreenId.SCHEDULE, GameScreenId.MATCH_HISTORY, GameScreenId.COMPETITIONS,
                 GameScreenId.HISTORY, GameScreenId.LAWS, GameScreenId.CLUB_INFO, GameScreenId.FINANCES,
                 GameScreenId.COMMITTEE, GameScreenId.TRAINING, GameScreenId.STAFF, GameScreenId.CANDIDATES,
