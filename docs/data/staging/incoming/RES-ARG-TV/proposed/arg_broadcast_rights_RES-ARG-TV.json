@@ -1,0 +1,126 @@
+{
+  "batch": "RES-ARG-TV",
+  "note": "es.wikipedia only. Dead (404, not retried): Televisión_Satelital_Codificada, Fútbol_de_Primera_(programa_de_televisión), Fútbol_de_Primera_(Argentina), Derechos_de_televisación_del_fútbol_en_Argentina, en Fútbol_para_Todos. Gaps: 1960s radio, first regular league TV (date/channel), 1985 deal terms, 1991 amounts, post-2017 amounts. No wrongdoing attributed.",
+  "rows": [
+    {
+      "period": "1978",
+      "field": "world_cup_tv_colour",
+      "value": "1978 World Cup: colour production plant built; transmitted in colour to the world, seen in black and white in Argentina",
+      "quote": "La transmisión se realizó en color a todo el mundo; sin embargo, en la propia Argentina se vio en blanco y negro",
+      "source": "es.wikipedia.org/wiki/Copa_Mundial_de_Fútbol_de_1978 (Costos section)",
+      "verified": "single read"
+    },
+    {
+      "period": "1978",
+      "field": "world_cup_tv_facility",
+      "value": "Centro de Producción Buenos Aires, on air as 'Argentina 78 Televisora' / 'A78 TV'; Canal 7 later called ATC (Argentina Televisora Color)",
+      "quote": "pasó a denominarse ATC (Argentina Televisora Color)",
+      "source": "es.wikipedia.org/wiki/Copa_Mundial_de_Fútbol_de_1978",
+      "verified": "single read"
+    },
+    {
+      "period": "1985..2009",
+      "field": "highlights_programme",
+      "value": "Weekly summary 'Fútbol de primera' (Torneos y Competencias), delayed highlights; other stations could not retransmit match images until the summary ended",
+      "quote": "Ninguna emisora podía retransmitir las imágenes de los partidos hasta que finalizara la emisión del resumen semanal",
+      "source": "es.wikipedia.org/wiki/Torneos_y_Competencias",
+      "verified": "single read; channel not printed there; no 1985 contract mentioned on that page"
+    },
+    {
+      "period": "1991",
+      "field": "rights_holder",
+      "value": "Televisión Satelital Codificada (TSC), owned in equal parts by Grupo Clarín and Torneos y Competencias, held TV rights to Primera División; most matches on cable signal TyC Sports",
+      "quote": "Desde 1991, la empresa Televisión Satelital Codificada (TSC)",
+      "source": "es.wikipedia.org/wiki/Fútbol_para_Todos; es.wikipedia.org/wiki/Torneos_y_Competencias",
+      "verified": "differs on ownership wording (Fútbol para Todos page, two reads: Clarín and TyC in equal parts; TyC page: TSC a TyC subsidiary), both kept"
+    },
+    {
+      "period": "1991",
+      "field": "sale_process",
+      "value": "AFA held no tender in 1991 nor later years to compare offers",
+      "quote": "la AFA ni en 1991 ni en los años posteriores, realizó licitación alguna para comparar ofertas",
+      "source": "es.wikipedia.org/wiki/Torneos_y_Competencias",
+      "verified": "single read"
+    },
+    {
+      "period": "1991..2009",
+      "field": "pay_per_view",
+      "value": "Coded TV, pay-per-event; pay-per-event matches live on TyC Max",
+      "quote": "se transmitían en directo por la señal de TyC Max",
+      "source": "es.wikipedia.org/wiki/Torneos_y_Competencias",
+      "verified": "single read"
+    },
+    {
+      "period": "1996..2014",
+      "field": "contract_term",
+      "value": "1996 renewal set expiry 2014",
+      "quote": "La fecha de caducidad del vínculo, acordada por las partes, fue 2014",
+      "source": "es.wikipedia.org/wiki/Torneos_y_Competencias",
+      "verified": "single read"
+    },
+    {
+      "period": "2008-09",
+      "field": "amount",
+      "value": "AFA received $230 million in the previous season (pesos as printed)",
+      "quote": "230 millones",
+      "source": "es.wikipedia.org/wiki/Torneos_y_Competencias",
+      "verified": "single read (figure only, wording paraphrased by fetch tool)"
+    },
+    {
+      "period": "2009-08",
+      "field": "amount_ask",
+      "value": "AFA asked 720 million Argentine pesos per season",
+      "quote": "recibiera 720 millones de pesos argentinos por temporada",
+      "source": "es.wikipedia.org/wiki/Torneos_y_Competencias",
+      "verified": "single read; differs from the state offer, both kept"
+    },
+    {
+      "period": "2009-08-08",
+      "field": "amount_offer",
+      "value": "Argentine government offer of 600 million pesos for free-to-air rights",
+      "quote": "el gobierno argentino hizo una oferta de 600 millones de pesos a cambio de los derechos de transmisión",
+      "source": "es.wikipedia.org/wiki/Fútbol_para_Todos",
+      "verified": "verified (two reads)"
+    },
+    {
+      "period": "2009-08-11..2009-08-21",
+      "field": "rights_change",
+      "value": "AFA rescinded its contract with TSC on 11 Aug 2009; 20 Aug 2009 state-funded broadcasts announced; first broadcast 21 Aug 2009; by convenio with the AFA, contract with Jefatura de Gabinete",
+      "quote": "financiada con fondos del Estado Nacional",
+      "source": "es.wikipedia.org/wiki/Fútbol_para_Todos",
+      "verified": "verified (two reads); no per-year amount or duration printed for the 2009 deal"
+    },
+    {
+      "period": "2009..2017",
+      "field": "channel",
+      "value": "Canal 7 / TV Pública, open TV, live Primera División plus Nacional B, Federal A, Copa Argentina, Supercopa; World Cup qualifiers from 2011; repeats via Gol TV from Feb 2011",
+      "quote": "la transmisión en vivo de los torneos de Primera División",
+      "source": "es.wikipedia.org/wiki/Fútbol_para_Todos",
+      "verified": "single read of this detail"
+    },
+    {
+      "period": "2009..2012",
+      "field": "state_spend",
+      "value": "More than 4000 million pesos spent 2009-2012 (as reported by Clarín and La Nación)",
+      "quote": "había gastado más de 4000 millones de pesos en el programa, en el periodo 2009/2012",
+      "source": "es.wikipedia.org/wiki/Fútbol_para_Todos",
+      "verified": "verified (two reads)"
+    },
+    {
+      "period": "2017",
+      "field": "end",
+      "value": "Last broadcast 27 Jun 2017; state stopped subsidy; contract agreed 24 Feb 2017 was to end in 2019; 8 years of state-paid broadcasts",
+      "quote": "decidió no continuar con el subsidio estatal a las transmisiones televisivas de fútbol",
+      "source": "es.wikipedia.org/wiki/Fútbol_para_Todos",
+      "verified": "verified (two reads)"
+    },
+    {
+      "period": "2017..",
+      "field": "rights_holders",
+      "value": "Superliga from 2017 with Fox Network Group Latin America and Turner; Torneos produces for TNT Sports, ESPN and TV Pública; 2022 ESPN cedes two matches per round to Televisión Pública; no amounts printed",
+      "quote": "Fox Network Group Latin America",
+      "source": "es.wikipedia.org/wiki/Fútbol_para_Todos",
+      "verified": "single read of this detail; Superliga page prints no rights data"
+    }
+  ]
+}
