@@ -103,6 +103,27 @@ public final class FamilyLife {
         return f.getSiblings();
     }
 
+    /**
+     * SUCC-15 (D83): an AI man's family, drawn lazily the first time it is wanted (his club's succession), by the same
+     * data and code as the owner's save-14 backfill: brothers and sisters, then a marriage at his country's age and
+     * children by its spacing up to {@code today}. Named forks of the game's seed keyed by his id, so the draw is the
+     * same whenever it is asked; a family already drawn is kept. No letters: nobody reads an AI family.
+     *
+     * @return his family
+     */
+    public static Family ensureAi(SaveGame game, Person man, String country, LocalDate today) {
+        if (game == null || man == null || today == null || man.getBirthDate() == null) {
+            return man != null ? man.getFamily() : null;
+        }
+        if (man.getFamily() != null && man.getFamily().isSiblingsDrawn()) {
+            return man.getFamily();
+        }
+        RandomSource root = root(game);
+        drawSiblings(man, country, today, root);
+        backfillMarriage(man, country, today, root.fork("family:backfill:" + key(man)));
+        return man.getFamily();
+    }
+
     // -------------------------------------------------------------------------------------------- the day
 
     /**
@@ -279,10 +300,16 @@ public final class FamilyLife {
         LocalDate born = man.getBirthDate().toLocalDate();
         int age = Period.between(born, today).getYears();
         int year = today.getYear();
-        if (age < FamilyRules.marryAgeMin(country, year) || age > FamilyRules.marryOfferAgeLast(country, year)) {
+        if (age < marryAgeOf(man, country, year) || age > FamilyRules.marryOfferAgeLast(country, year)) {
             return false;
         }
         return !MonthDay.from(today).isBefore(MonthDay.from(born)); // after his birthday this year
+    }
+
+    /** @return the age his first marriage letter is due: the sourced mean with a seeded spread, else the placeholder minimum */
+    public static int marryAgeOf(Person man, String country, int year) {
+        int a = FamilyRules.firstMarriageAge(country, year, true, key(man));
+        return a >= 0 ? a : FamilyRules.marryAgeMin(country, year);
     }
 
     /** Writes the marriage letter (the proposed bride is drawn now) and marks the family pending. */
@@ -505,14 +532,20 @@ public final class FamilyLife {
         }
         LocalDate born = man.getBirthDate().toLocalDate();
         int age = Period.between(born, today).getYears();
-        int minAge = FamilyRules.marryAgeMin(country, born.getYear() + age);
+        int sourced = FamilyRules.firstMarriageAge(country, born.getYear() + age, true, key(man));
+        int minAge = sourced >= 0 ? sourced : FamilyRules.marryAgeMin(country, born.getYear() + age);
         if (age < minAge) {
             return;
         }
-        int wedYear = born.plusYears(minAge).getYear();
-        int lo = FamilyRules.marryAgeMin(country, wedYear);
-        int hi = Math.max(lo, FamilyRules.marryAgeMax(country, wedYear));
-        int at = Math.min(age, lo + rng.nextInt(hi - lo + 1));
+        int at;
+        if (sourced >= 0) {
+            at = sourced;
+        } else {
+            int wedYear = born.plusYears(minAge).getYear();
+            int lo = FamilyRules.marryAgeMin(country, wedYear);
+            int hi = Math.max(lo, FamilyRules.marryAgeMax(country, wedYear));
+            at = Math.min(age, lo + rng.nextInt(hi - lo + 1));
+        }
         LocalDate wed = born.plusYears(at).plusDays(rng.nextInt(365));
         if (wed.isAfter(today)) {
             wed = today;

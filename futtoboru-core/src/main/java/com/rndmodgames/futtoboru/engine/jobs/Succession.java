@@ -514,8 +514,8 @@ public final class Succession {
 
     /**
      * SUCC-10 (D83, D31): an AI club whose top-post man has gone (retired, died or handed over) names a successor from
-     * the same sources and by the same kind weights as the player's committee ({@link SuccessionKinds#candidates}; the
-     * heir kind waits for SUCC-15's AI families), through the same {@link Inheritance#apply}. The club's post is not
+     * the same sources and by the same kind weights as the player's committee ({@link SuccessionKinds#candidates}; SUCC-15: the
+     * heir kind comes from the old man's lazily drawn family), through the same {@link Inheritance#apply}. The club's post is not
      * left vacant; the paper prints "X follows Y at Z" (a {@link SecretaryMove} with a predecessor).
      *
      * @return the successor, or null when the man had no club or no candidate came
@@ -527,8 +527,12 @@ public final class Succession {
         }
         RandomSource rng = root.fork("succession-ai-successor:" + old.getId() + ":" + today.getYear() + "-"
                 + today.getMonthValue());
+        String country = CountryContext.of(club);
+        // SUCC-15: the old man's family is drawn now (lazily, by the data), so a son can be named
+        com.rndmodgames.futtoboru.engine.career.FamilyLife.ensureAi(game, old, country, today.toLocalDate());
         List<SuccessionChoices.Choice> cards = SuccessionKinds.candidates(game, club, old, today, rng.fork("kinds"));
-        SuccessionChoices.Choice pick = cards.isEmpty() ? null : cards.get(0); // the first card is the weighted draw
+        SuccessionChoices.Choice pick = SuccessionKinds.aiPick(cards, country, CommitteeManager.seasonOf(game, today),
+                rng.fork("ai-pick")); // Q-9: the data's kind weights, heirs among them
         Person man = pick == null ? null : pick.man();
         if (man == null) {
             return null;
@@ -555,6 +559,7 @@ public final class Succession {
                 || m.getDate().isBefore(today.minusDays(SecretaryMoves.KEEP_DAYS)));
         SecretaryMove line = new SecretaryMove(today, man.getId(), club.getId(), club.getId());
         line.setSucceeded(old.getId());
+        line.setHeirOf(SuccessionKinds.heirRelationKey(pick));
         game.getSecretaryMoves().add(line);
         Log.info(Log.ENGINE_JOBS, "Succession", fullName(man) + " (" + kind + ") follows " + fullName(old) + " at "
                 + club.getName());

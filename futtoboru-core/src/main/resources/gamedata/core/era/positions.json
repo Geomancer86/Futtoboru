@@ -64,8 +64,12 @@
       "set": "modern",
       "from": "1965-07-01",
       "confidence": "placeholder",
-      "sources": [],
-      "note": "the back four and the modern places for every country without a row of its own, from the day the league.modernWordsFrom baseline already used (START_1965.md section 5); placeholder until RP-40"
+      "sources": [
+        "https://en.wikipedia.org/wiki/Formation_(association_football)",
+        "https://channel4.com/news/fa-football-association-4-4-2-jonathan-wilson-pyramid",
+        "https://en.wikipedia.org/wiki/Alf_Ramsey"
+      ],
+      "note": "the back four and the modern places for every country without a row of its own, from the day the league.modernWordsFrom baseline already used (START_1965.md section 5); placeholder until RP-40. POS-R: England: WM common by the late 1930s; Ramsey 1966 4-4-2 (Wilson) vs 4-3-3 (Wikipedia); Scotland: Celtic 4-2-4 in 1966-67; Brazil 4-2-4 at the 1958 World Cup; none dates a change to 1965"
     },
     {
       "id": "modern-argentina",
@@ -73,8 +77,11 @@
       "country": "argentina",
       "from": "1959-01-01",
       "confidence": "placeholder",
-      "sources": [],
-      "note": "Argentine clubs took up the 4-2-4 and its words (zaguero central, marcador de punta) after the 1958 World Cup in Sweden; the day is a placeholder until sourced"
+      "sources": [
+        "https://en.wikipedia.org/wiki/Formation_(association_football)",
+        "https://museumofjerseys.com/2023/07/13/history-of-numbers-argentina/"
+      ],
+      "note": "Printed: 4-3-3 commonplace in Argentina in the 1960s-70s (Wikipedia); 1958 national side with a half-back dropping into a three-man defence (low); no club date found."
     },
     {
       "id": "modern-italy",
@@ -82,8 +89,12 @@
       "country": "italy",
       "from": "1960-07-01",
       "confidence": "placeholder",
-      "sources": [],
-      "note": "catenaccio: the libero behind the stopper in the Italian game of the 1960s; the day is a placeholder until sourced"
+      "sources": [
+        "https://en.wikipedia.org/wiki/Catenaccio",
+        "https://en.wikipedia.org/wiki/Helenio_Herrera",
+        "https://en.wikipedia.org/wiki/Sweeper_(association_football)"
+      ],
+      "note": "catenaccio: the libero behind the stopper in the Italian game of the 1960s; the day is a placeholder until sourced. POS-R: catenaccio roots with Mario Villini of Triestina in the 1941 season; Ottavio Barbieri introduced the sweeper at Genoa in 1946; Foni's Inter used catenaccio in the early 1950s; Nereo Rocco's Padova pioneered a modified catenaccio in the late 1950s (the same page also says 1947: both kept); Herrera's Inter 1960-68 (5-3-2); the libero popularised in the 1960s (low)"
     }
   ]
 }
