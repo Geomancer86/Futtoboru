@@ -734,7 +734,7 @@ public class GameData {
                 "int!", "costPence", "int!", "replies", "num!", "replyMinDays", "int!", "replyMaxDays", "int!",
                 "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
         // NP-04: a regional paper (its voice and its look); no region = the fallback paper; ARG-PLAY-5: a country = that country's own press
-        spec("press_paper", "id", "str!", "name", "str!", "tagline", "str!", "regions", "refs:pool-region!", "tone",
+        spec("press_paper", "id", "str!", "name", "str!", "tagline", "str!", "regions", "refs?:pool-region!", "tone",
                 "enum:paper_tone!", "palette", "enum:paper_palette!", "rule", "enum:paper_rule!", "mastheadScale",
                 "enum:paper_masthead_scale!", "mastheadAlign", "enum:paper_align!", "columns", "int!", "headings",
                 "enum:paper_headings!", "favours", "refs:club!", "needles", "refs:club!", "rumourAppetite", "int!",
@@ -2199,7 +2199,8 @@ public class GameData {
             if (f.equals("tactics/options.json") || f.equals("tactics/presets.json")
                     || f.equals("tactics/identities.json") || f.equals("tactics/roles.json")
                     || f.equals("tactics/leanings.json") || f.equals("tactics/modern_identities.json")
-                    || f.equals("tactics/eras.json")) { // TAC66-20: TacticTimeline reads the resource
+                    || f.equals("tactics/eras.json") // TAC66-20: TacticTimeline reads the resource
+                    || f.equals("ui/board_skins.json")) { // TB-11: TacticBoardSkins reads the resource
                 continue; // TAC-01 catalogue (TacticCatalogue), TAC-09 presets (TacticPresets), TAC-11 identities (ClubIdentities), TAC66-09 roles (RoleCatalogue); validate.py
             }
             if (f.equals("ui/board_skins.json")) {
