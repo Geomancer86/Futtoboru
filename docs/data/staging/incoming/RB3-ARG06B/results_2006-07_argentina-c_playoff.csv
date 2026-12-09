@@ -1,0 +1,13 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2007-05-21,jj-urquiza-1965,general-lamadrid-1965,0,0,,SRC:https://www.rsssf.org/tablesa/arg4-07.html,,reducido-promotion-playoff-qualifying,first-phase,as printed: 3-4 pen
+2007-05-21,barracas-central,sacachispas-1965,1,0,,SRC:https://www.rsssf.org/tablesa/arg4-07.html,,reducido-promotion-playoff-qualifying,first-phase,
+2007-05-21,deportivo-laferrere-ar-unresolved,barracas-bolivar-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/arg4-07.html,Fénix,reducido-promotion-playoff-qualifying,first-phase,
+2007-05-21,club-atletico-colegiales-argentina,argentino-de-rosario-ar-unresolved,0,2,,SRC:https://www.rsssf.org/tablesa/arg4-07.html,,reducido-promotion-playoff-qualifying,first-phase,
+2007-05-26,argentino-de-rosario-ar-unresolved,barracas-bolivar-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg4-07.html,,reducido-promotion-playoff-qualifying,semifinals,
+2007-05-27,barracas-central,general-lamadrid-1965,3,1,,SRC:https://www.rsssf.org/tablesa/arg4-07.html,Huracán,reducido-promotion-playoff-qualifying,semifinals,
+2007-06-02,argentino-de-rosario-ar-unresolved,barracas-central,2,3,,SRC:https://www.rsssf.org/tablesa/arg4-07.html,,reducido-promotion-playoff-qualifying,final,
+2007-06-09,barracas-central,argentino-de-rosario-ar-unresolved,2,6,,SRC:https://www.rsssf.org/tablesa/arg4-07.html,,reducido-promotion-playoff-qualifying,final-leg2,
+2007-06-16,argentino-de-rosario-ar-unresolved,defensores-de-cambaceres-1965,2,1,,SRC:https://www.rsssf.org/tablesa/arg4-07.html,,promotion-relegation-playoff-3rd-4th-level,leg1,
+2007-06-23,defensores-de-cambaceres-1965,argentino-de-rosario-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg4-07.html,,promotion-relegation-playoff-3rd-4th-level,leg2,
+2007-06-20,berazategui-ar-unresolved,club-atletico-san-miguel,3,3,,SRC:https://www.rsssf.org/tablesa/arg4-07.html,,promotion-relegation-playoff-4th-5th-level,leg1,
+2007-06-23,club-atletico-san-miguel,berazategui-ar-unresolved,3,3,,SRC:https://www.rsssf.org/tablesa/arg4-07.html,,promotion-relegation-playoff-4th-5th-level,leg2,

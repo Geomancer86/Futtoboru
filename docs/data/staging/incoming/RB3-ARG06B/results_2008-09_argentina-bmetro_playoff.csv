@@ -1,0 +1,16 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2009-06-02,nueva-chicago,club-atletico-defensores-de-belgrano,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-09.html,,reducido-promotion-playoff-qualifying,quarterfinals,
+2009-06-02,club-atletico-sarmiento-junin,club-atletico-temperley,2,1,,SRC:https://www.rsssf.org/tablesa/arg3-09.html,,reducido-promotion-playoff-qualifying,quarterfinals,
+2009-06-03,club-deportivo-moron,estudiantes-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-09.html,,reducido-promotion-playoff-qualifying,quarterfinals,
+2009-06-03,deportivo-merlo-ar-unresolved,club-atletico-colegiales-argentina,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-09.html,,reducido-promotion-playoff-qualifying,quarterfinals,
+2009-06-07,club-atletico-defensores-de-belgrano,club-atletico-sarmiento-junin,2,1,,SRC:https://www.rsssf.org/tablesa/arg3-09.html,,reducido-promotion-playoff-qualifying,semifinals-leg1,
+2009-06-07,deportivo-merlo-ar-unresolved,club-deportivo-moron,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-09.html,El Porvenir,reducido-promotion-playoff-qualifying,semifinals-leg1,as printed: closed doors
+2009-06-11,club-atletico-sarmiento-junin,club-atletico-defensores-de-belgrano,3,3,,SRC:https://www.rsssf.org/tablesa/arg3-09.html,,reducido-promotion-playoff-qualifying,semifinals-leg2,
+2009-06-11,club-deportivo-moron,deportivo-merlo-ar-unresolved,1,2,,SRC:https://www.rsssf.org/tablesa/arg3-09.html,,reducido-promotion-playoff-qualifying,semifinals-leg2,
+2009-06-16,club-atletico-defensores-de-belgrano,deportivo-merlo-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-09.html,,reducido-promotion-playoff-qualifying,final-leg1,
+2009-06-20,deportivo-merlo-ar-unresolved,club-atletico-defensores-de-belgrano,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-09.html,El Porvenir,reducido-promotion-playoff-qualifying,final-leg2,
+2009-06-25,deportivo-merlo-ar-unresolved,club-atletico-los-andes,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-09.html,Almagro,promotion-relegation-playoff-2nd-3rd-level-metropolitano,leg1,
+2009-06-30,club-atletico-los-andes,deportivo-merlo-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-09.html,,promotion-relegation-playoff-2nd-3rd-level-metropolitano,leg2,
+2009-06-09,flandria-1965,club-atletico-san-telmo,3,0,,SRC:https://www.rsssf.org/tablesa/arg3-09.html,All Boys,playoff,,as printed: closed doors
+2009-06-24,berazategui-ar-unresolved,club-atletico-san-telmo,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-09.html,Quilmes,promotion-relegation-playoff-3rd-4th-level-metropolitano,leg1,
+2009-06-30,club-atletico-san-telmo,berazategui-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-09.html,Atlanta,promotion-relegation-playoff-3rd-4th-level-metropolitano,leg2,

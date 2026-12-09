@@ -1,0 +1,21 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2006-07,1,club-atletico-olimpo,19,12,4,3,36,17,40,(Buenos Aires),SRC:https://www.rsssf.org/tablesa/arg2-07.html
+2006-07,2,platense,19,11,5,3,31,14,38,(Buenos Aires),SRC:https://www.rsssf.org/tablesa/arg2-07.html
+2006-07,3,club-atletico-tigre,19,10,5,4,23,17,35,(Buenos Aires),SRC:https://www.rsssf.org/tablesa/arg2-07.html
+2006-07,4,club-atletico-san-martin-san-juan,19,9,7,3,25,18,34,(San Juan),SRC:https://www.rsssf.org/tablesa/arg2-07.html
+2006-07,5,chacarita-juniors,19,8,9,2,22,14,33,(Buenos Aires),SRC:https://www.rsssf.org/tablesa/arg2-07.html
+2006-07,6,club-atletico-huracan,19,9,6,4,29,26,33,(Buenos Aires),SRC:https://www.rsssf.org/tablesa/arg2-07.html
+2006-07,7,club-atletico-de-rafaela,19,9,5,5,24,14,32,(Santa Fe),SRC:https://www.rsssf.org/tablesa/arg2-07.html
+2006-07,8,club-atletico-union-santa-fe,19,8,4,7,28,17,28,(Santa Fe),SRC:https://www.rsssf.org/tablesa/arg2-07.html
+2006-07,9,club-atletico-san-martin-tucuman,19,6,7,6,21,20,25,(Tucumán),SRC:https://www.rsssf.org/tablesa/arg2-07.html
+2006-07,10,aldosivi,19,6,6,7,25,32,24,(Buenos Aires),SRC:https://www.rsssf.org/tablesa/arg2-07.html
+2006-07,11,comision-actividades-infantiles-ar-unresolved,19,6,5,8,26,27,23,(Chubut),SRC:https://www.rsssf.org/tablesa/arg2-07.html
+2006-07,12,ferro-carril-oeste,19,6,5,8,19,23,23,(Buenos Aires),SRC:https://www.rsssf.org/tablesa/arg2-07.html
+2006-07,13,instituto-atletico-central-cordoba,19,5,5,9,22,29,20,(Córdoba),SRC:https://www.rsssf.org/tablesa/arg2-07.html
+2006-07,14,talleres-cordoba,19,4,7,8,19,23,19,(Córdoba),SRC:https://www.rsssf.org/tablesa/arg2-07.html
+2006-07,15,tiro-federal-rosario,19,4,7,8,23,28,19,(Santa Fe),SRC:https://www.rsssf.org/tablesa/arg2-07.html
+2006-07,16,defensa-y-justicia,19,4,7,8,11,19,19,(Buenos Aires),SRC:https://www.rsssf.org/tablesa/arg2-07.html
+2006-07,17,club-almagro,19,4,7,8,18,31,19,(Buenos Aires),SRC:https://www.rsssf.org/tablesa/arg2-07.html
+2006-07,18,villa-mitre-ar-unresolved,19,3,8,8,22,27,17,(Buenos Aires),SRC:https://www.rsssf.org/tablesa/arg2-07.html
+2006-07,19,huracan-tres-arroyos-ar-unresolved,19,3,7,9,17,33,16,(Buenos Aires),SRC:https://www.rsssf.org/tablesa/arg2-07.html
+2006-07,20,sportivo-ben-hur-ar-unresolved,19,3,4,12,22,34,13,(Santa Fe),SRC:https://www.rsssf.org/tablesa/arg2-07.html

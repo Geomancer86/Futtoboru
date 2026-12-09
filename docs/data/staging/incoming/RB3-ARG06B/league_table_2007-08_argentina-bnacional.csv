@@ -1,0 +1,21 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2007-08,1,club-atletico-san-martin-tucuman,38,18,12,8,47,28,66,Promoted (Tucumán),SRC:https://www.rsssf.org/tablesa/arg2-08.html
+2007-08,2,godoy-cruz-antonio-tomba,38,19,8,11,54,41,65,Promoted (Mendoza),SRC:https://www.rsssf.org/tablesa/arg2-08.html
+2007-08,3,club-atletico-union-santa-fe,38,15,11,12,52,43,56,Promotion Playoff (Santa Fe),SRC:https://www.rsssf.org/tablesa/arg2-08.html
+2007-08,4,club-atletico-belgrano,38,15,11,12,45,41,56,Promotion Playoff (Córdoba),SRC:https://www.rsssf.org/tablesa/arg2-08.html
+2007-08,5,chacarita-juniors,38,15,11,12,46,45,56,(Buenos Aires),SRC:https://www.rsssf.org/tablesa/arg2-08.html
+2007-08,6,quilmes-cricket-club,38,14,13,11,43,36,55,(Buenos Aires),SRC:https://www.rsssf.org/tablesa/arg2-08.html
+2007-08,7,tiro-federal-rosario,38,14,12,12,44,36,54,(Santa Fe),SRC:https://www.rsssf.org/tablesa/arg2-08.html
+2007-08,8,club-atletico-de-rafaela,38,14,11,13,49,44,53,(Santa Fe),SRC:https://www.rsssf.org/tablesa/arg2-08.html
+2007-08,9,comision-actividades-infantiles-ar-unresolved,38,14,9,15,48,52,51,(Chubut),SRC:https://www.rsssf.org/tablesa/arg2-08.html
+2007-08,10,ferro-carril-oeste,38,13,12,13,40,44,51,(Buenos Aires),SRC:https://www.rsssf.org/tablesa/arg2-08.html
+2007-08,11,aldosivi,38,13,9,16,54,47,48,(Buenos Aires),SRC:https://www.rsssf.org/tablesa/arg2-08.html
+2007-08,12,club-sportivo-independiente-rivadavia,38,13,8,17,50,51,47,(Mendoza),SRC:https://www.rsssf.org/tablesa/arg2-08.html
+2007-08,13,talleres-cordoba,38,13,7,18,48,64,46,(Córdoba),SRC:https://www.rsssf.org/tablesa/arg2-08.html
+2007-08,14,club-almagro,38,12,10,16,40,49,43,[-3] (Buenos Aires); printed points 43 != 3W+D (46); points printed 43 = re-sum 46 minus 3 points deducted (page NB),SRC:https://www.rsssf.org/tablesa/arg2-08.html
+2007-08,15,instituto-atletico-central-cordoba,38,9,16,13,32,46,43,(Córdoba),SRC:https://www.rsssf.org/tablesa/arg2-08.html
+2007-08,16,defensa-y-justicia,38,11,10,17,32,49,43,(Buenos Aires),SRC:https://www.rsssf.org/tablesa/arg2-08.html
+2007-08,17,platense,38,9,15,14,45,55,42,(Buenos Aires),SRC:https://www.rsssf.org/tablesa/arg2-08.html
+2007-08,18,club-almirante-brown,38,15,14,9,42,26,41,[-18] (Buenos Aires); printed points 41 != 3W+D (59); points printed 41 = re-sum 59 minus 18 points deducted (page NB),SRC:https://www.rsssf.org/tablesa/arg2-08.html
+2007-08,19,sportivo-ben-hur-ar-unresolved,38,9,11,18,29,46,38,(Santa Fe),SRC:https://www.rsssf.org/tablesa/arg2-08.html
+2007-08,20,nueva-chicago,38,12,16,10,47,44,34,[-18] (Buenos Aires); printed points 34 != 3W+D (52); points printed 34 = re-sum 52 minus 18 points deducted (page NB),SRC:https://www.rsssf.org/tablesa/arg2-08.html

@@ -1,0 +1,22 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2008-09,1,sportivo-italiano-ar-unresolved,40,19,19,4,48,30,74,Promoted; W+D+L (42) != played (40) as printed; printed points 74 != 3W+D (76); re-sum from printed results differs (P W D L GF GA Pts): 40 19 17 4 48 30 74; printed table differs from the printed results; kept as printed,SRC:https://www.rsssf.org/tablesa/arg3-09.html
+2008-09,2,nueva-chicago,40,18,13,9,57,38,67,Reducido,SRC:https://www.rsssf.org/tablesa/arg3-09.html
+2008-09,3,club-atletico-sarmiento-junin,40,18,10,12,59,51,64,Reducido,SRC:https://www.rsssf.org/tablesa/arg3-09.html
+2008-09,4,club-deportivo-moron,40,18,9,13,47,36,63,Reducido,SRC:https://www.rsssf.org/tablesa/arg3-09.html
+2008-09,5,deportivo-merlo-ar-unresolved,40,16,15,9,39,30,63,Reducido,SRC:https://www.rsssf.org/tablesa/arg3-09.html
+2008-09,6,club-atletico-colegiales-argentina,40,15,17,8,50,38,62,Reducido,SRC:https://www.rsssf.org/tablesa/arg3-09.html
+2008-09,7,estudiantes-buenos-aires,40,17,9,14,48,37,60,Reducido,SRC:https://www.rsssf.org/tablesa/arg3-09.html
+2008-09,8,club-atletico-temperley,40,14,17,9,43,38,59,Reducido,SRC:https://www.rsssf.org/tablesa/arg3-09.html
+2008-09,9,club-atletico-defensores-de-belgrano,40,15,14,11,47,45,59,Reducido,SRC:https://www.rsssf.org/tablesa/arg3-09.html
+2008-09,10,club-atletico-atlanta,40,14,15,11,42,40,57,,SRC:https://www.rsssf.org/tablesa/arg3-09.html
+2008-09,11,club-almirante-brown,40,13,16,11,45,38,55,,SRC:https://www.rsssf.org/tablesa/arg3-09.html
+2008-09,12,club-atletico-acassuso,40,11,20,9,37,34,53,,SRC:https://www.rsssf.org/tablesa/arg3-09.html
+2008-09,13,talleres-remedios-de-escalada,40,13,10,17,41,44,49,,SRC:https://www.rsssf.org/tablesa/arg3-09.html
+2008-09,14,brown-de-adrogue-1965,40,11,14,15,43,42,47,,SRC:https://www.rsssf.org/tablesa/arg3-09.html
+2008-09,15,social-espanol-ar-unresolved,40,11,14,15,38,44,47,,SRC:https://www.rsssf.org/tablesa/arg3-09.html
+2008-09,16,comunicaciones-buenos-aires-1965,40,11,14,15,44,56,47,,SRC:https://www.rsssf.org/tablesa/arg3-09.html
+2008-09,17,club-atletico-san-telmo,40,9,17,14,31,44,44,,SRC:https://www.rsssf.org/tablesa/arg3-09.html
+2008-09,18,club-tristan-suarez,40,10,13,17,43,51,43,,SRC:https://www.rsssf.org/tablesa/arg3-09.html
+2008-09,19,flandria-1965,40,10,10,20,32,51,40,,SRC:https://www.rsssf.org/tablesa/arg3-09.html
+2008-09,20,deportivo-armenio-ar-unresolved,40,10,8,22,44,59,38,,SRC:https://www.rsssf.org/tablesa/arg3-09.html
+2008-09,21,central-cordoba-rosario,40,6,10,24,27,59,28,,SRC:https://www.rsssf.org/tablesa/arg3-09.html

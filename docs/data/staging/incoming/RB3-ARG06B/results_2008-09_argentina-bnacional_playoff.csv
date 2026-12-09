@@ -1,0 +1,9 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2009-07-08,club-atletico-belgrano,rosario-central,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-09.html,,promotion-relegation-playoffs-1st-2nd-level,leg1,as printed: Jesús Méndez 48
+2009-07-09,club-atletico-de-rafaela,gimnasia-y-esgrima-la-plata,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-09.html,,promotion-relegation-playoffs-1st-2nd-level,leg1,"as printed: Aldo Visconti 15, 63, 68"
+2009-07-12,rosario-central,club-atletico-belgrano,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-09.html,,promotion-relegation-playoffs-1st-2nd-level,leg2,as printed: Emilio Zelaya 38; Juan C. Maldonado 37
+2009-07-12,gimnasia-y-esgrima-la-plata,club-atletico-de-rafaela,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-09.html,,promotion-relegation-playoffs-1st-2nd-level,leg2,"as printed: Diego Alonso 72, Franco Niell 89, 90+1"
+2009-06-25,deportivo-merlo-ar-unresolved,club-atletico-los-andes,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-09.html,Almagro,promotion-relegation-playoff-2nd-3rd-level-metropolitano,leg1,
+2009-06-30,club-atletico-los-andes,deportivo-merlo-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-09.html,,promotion-relegation-playoff-2nd-3rd-level-metropolitano,leg2,
+2009-06-25,club-atletico-patronato,comision-actividades-infantiles-ar-unresolved,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-09.html,,promotion-relegation-playoff-2nd-3rd-level-interior,leg1,
+2009-06-30,comision-actividades-infantiles-ar-unresolved,club-atletico-patronato,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-09.html,,promotion-relegation-playoff-2nd-3rd-level-interior,leg2,
