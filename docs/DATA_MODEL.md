@@ -598,6 +598,10 @@ on the League divisions; `football-league-second` moved into core (number kept v
   name; a pack format's exempt count wins) and `closed` (only the named clubs enter: a continental cup); edge `stage`
   `L16`/`QF`/`SF`/`F`, `fill` (a table edge walks down to the cap), `round` (the round its clubs enter), `fallback` and
   `qualificationDay` of its own. Edges in order, one entry per club; a taken club passes its place on by the fallback.
+  ARG67-03 (schema only, ARG67-04 plays it): an `authorities.json` body may carry `kind` (international, national, league,
+  county, regional, federation) and a dated `nameHistory` [{from, until?, name}] (oldest first, inside `founded`..`dissolved`);
+  a `regional` body has its own pyramid (one pyramid per body, the body's country, levels dated inside its life); a
+  `LEAGUE_PLACE` edge may carry `season` (`current` | `previous`: which season of the league feeds the entry).
 
 - ER66-04: a `continental/<id>.json` competition may carry `names` (`from` season key, `name`, optional `organiser` body,
   `confidence`, `sources`): the same id under a dated name and organiser (`fairs-cup` is the "UEFA Cup" run by `uefa`

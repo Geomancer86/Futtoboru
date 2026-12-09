@@ -80,6 +80,8 @@ final class CompetitionsV2Checks {
                 // CONT-06: the Mitropa Cup's national slots
                 "REGIONAL"));
         enums.put("qualification_constraint", set("oneClubPerCity", "notAlreadyIn"));
+        enums.put("authority_kind", set("international", "national", "league", "county", "regional", "federation"));
+        enums.put("qualification_season", set("current", "previous")); // ARG67-03
         enums.put("qualification_fallback", set("NEXT_PLACE", "RUNNER_UP", "NONE"));
         enums.put("structure_who", set("holder")); // C2-11
         enums.put("formed_by", set("data", "vote", "replaces")); // C2-09
@@ -401,6 +403,9 @@ final class CompetitionsV2Checks {
         }
         if (nonEmpty(v, "perSection") && (!"LEAGUE_PLACE".equals(src) || nonEmpty(v, "fill"))) {
             report.error(where + ".perSection", "`perSection` is a `LEAGUE_PLACE` edge's, without `fill`");
+        }
+        if (nonEmpty(v, "season") && !"LEAGUE_PLACE".equals(src)) { // ARG67-03
+            report.error(where + ".season", "`season` is a `LEAGUE_PLACE` edge's");
         }
     }
 }
