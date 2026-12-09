@@ -773,6 +773,7 @@ SPECS = {
                     "phrasesWin": ("strs", True), "phrasesDraw": ("strs", True), "phrasesLoss": ("strs", True),
                     "phrasesNeedleWin": ("strs", True), "phrasesNeedleLoss": ("strs", True),
                     "founded": ("int", False), "closed": ("int", False), "country": ("ref:country", False),
+                    "from": ("int", False), "until": ("int", False),
                     "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
     "agent": {"id": ("str", True), "name": ("str", True), "place": ("str", True), "region": ("ref:pool-region", True),
               "feePence": ("int", True), "names": ("int", True), "inflate": ("int", True),

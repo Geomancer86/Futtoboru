@@ -96,7 +96,9 @@ class ArgentinePressAndOfficialsTests {
     void anArgentineCareerReadsTheStandardAndTheHerald() {
         Press.Paper own = press.forPlace(ARGENTINA, null);
         assertEquals("The Standard", own.name());
-        assertEquals(List.of("the-standard-buenos-aires", "buenos-aires-herald"), ids(press.forCountry(ARGENTINA)));
+        List<String> all = ids(press.forCountry(ARGENTINA));
+        assertEquals("the-standard-buenos-aires", all.get(0));
+        assertTrue(all.containsAll(List.of("buenos-aires-herald", "el-grafico", "clarin", "la-nacion", "cronica")), "" + all);
         assertEquals("The Buenos Aires Herald", press.byId("buenos-aires-herald").name());
         assertEquals(ARGENTINA, own.country());
         assertEquals(ids(press.forCountry(ARGENTINA)), ids(WeeklyPaper.pressOf(club(1, ARGENTINA), press)));
