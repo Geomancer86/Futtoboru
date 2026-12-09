@@ -1,0 +1,23 @@
+{
+  "batch": "RES-ARG-CUP",
+  "topic": "Argentine national cup competitions 1965-1972",
+  "years": {
+    "1965": {"held": false, "note": "none printed (no national cup in es Copa_Argentina, es Copa_Argentina_1969, goal.com cup list)"},
+    "1966": {"held": false, "note": "none printed"},
+    "1967": {"held": false, "note": "none printed"},
+    "1968": {"held": false, "note": "none printed"},
+    "1969": {"held": true, "name": "Copa Argentina", "start": "1969-02-05", "end": "1969-07-27", "teams": 32, "format": "knockout, two legs", "winner": "Boca Juniors", "runner_up": "Atlanta", "final_venue_dates": "El Gasometro, 23 and 27 July 1969", "aggregate": "3-2 (es Copa_Argentina)", "participants": "Primera Division clubs except Estudiantes (LP), Velez Sarsfield, River Plate (Libertadores); Almagro (Primera B 1968 champion); twelve invited interior clubs", "source_note": "goal.com prints the leg scores as 3-1 and 0-1, es wiki 1969 as 1-3 and 1-0 for Atlanta; aggregate 3-2 Boca agrees"},
+    "1970": {"held": true, "name": "Copa Argentina", "start": "1970-03-04", "end": null, "teams": 32, "format": "two legs every round", "winner": null, "status": "unfinished", "final": "San Lorenzo 2-2 Velez Sarsfield first leg (bracket date 3 Mar 1971); second leg never played", "participants": "Primera Division clubs, Ferro Carril Oeste (Primera B), thirteen invited provincial clubs; Estudiantes, Boca, River excluded (Libertadores)"},
+    "1971": {"held": false, "note": "no new edition printed; 1970 final left unfinished (return leg was scheduled for March 1971 per es Copa_Argentina)"},
+    "1972": {"held": false, "note": "none printed"}
+  },
+  "sources": ["https://es.wikipedia.org/wiki/Copa_Argentina", "https://es.wikipedia.org/wiki/Copa_Argentina_1969", "https://es.wikipedia.org/wiki/Copa_Argentina_1970", "https://www.goal.com/es-ar/noticias/todos-los-campeones-de-copas-nacionales-de-la-historia-del/1tva5l3pk4kpn1vkc40ebconvc"],
+  "quotes": [
+    "Fue disputada por 32 equipos, por eliminacion directa, en enfrentamientos de ida y vuelta (es Copa_Argentina, 1969)",
+    "La modalidad de disputa fue por eliminacion directa, en partido y revancha (es Copa_Argentina_1969)",
+    "La Copa Argentina 1970 no concluyo ... el partido de vuelta nunca se disputo (es Copa_Argentina)",
+    "La revancha nunca se jugo al no acordarse fecha y tras varias postergaciones, por lo que el torneo quedo inconcluso (es Copa_Argentina_1970)",
+    "Copa de la Republica: disputada solamente en tres oportunidades, durante la decada de 1940 (es Copa_Argentina)",
+    "goal.com: Copa Argentina 1969 Boca; 1970 no champion; Copa Adrian Escobar last 1949; Copa Suecia 1958; Copa de Competencia Britanica last 1946; Copa Ibarguren last 1958"
+  ]
+}
