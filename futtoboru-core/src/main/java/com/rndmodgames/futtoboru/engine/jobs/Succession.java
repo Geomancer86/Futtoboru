@@ -645,6 +645,7 @@ public final class Succession {
         old.setCurrentClubId(null);
         old.setRetiredSeason(CommitteeManager.seasonOf(game, today));
         offer.setEnded(true);
+        com.rndmodgames.futtoboru.engine.career.Hall.record(game); // SUCC-16: the per-profile Hall of the game
         Log.info(Log.ENGINE_JOBS, "Succession", fullName(old) + " (" + offer.getReason() + ") ends the career, the player's choice");
         return true;
     }
