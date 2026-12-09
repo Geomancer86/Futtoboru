@@ -56,3 +56,7 @@ Unsure pairs for the PM: `deportivo-espanol-buenos-aires` (staged for 1965-66) i
 1. es Wikipedia season articles for B Nacional/B/C/D 2013-14 to 2015 for attendances, line-ups, scorers and referees (the RSSSF pages print none).
 2. RSSSF `arg3-int2013`, Torneo Argentino A/B and Federal A/B/C 2012-15: the interior promotions into B Nacional (Villa San Carlos is Metro, but Sportivo Belgrano, Brown, Talleres moves need the level list).
 3. Resolve the unsure Español/Social Español pair and the four new ids with club pages.
+
+## Fold (RB3-ARG12B, 2026-12-09)
+- `incoming/RB3-ARG12B/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.

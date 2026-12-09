@@ -32,3 +32,7 @@ No league results exist, so the ARG03B tables cannot be re-summed from results. 
 ## Next
 1. Fold the Atlanta / Almirante Brown / Midland / Victoriano Arenas deductions into ARG03B table notes.
 2. Match-level results for these levels would need AFA or newspaper archives, not reachable with the sources used.
+
+## Fold (RB3-ARG04W, 2026-12-09)
+- `incoming/RB3-ARG04W/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.

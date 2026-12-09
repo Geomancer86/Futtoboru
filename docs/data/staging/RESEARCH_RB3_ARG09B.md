@@ -55,3 +55,7 @@ Choices the PM should check: `boca-unidos-corrientes-ar-unresolved` used (52 use
 1. Primera C and D 2011-12 (and later) from another source than RSSSF (es Wikipedia season articles), including their promotion and relegation ties.
 2. Torneo Argentino A 2009-12 (interior clubs promoted into B Nacional: Desamparados, Crucero del Norte, Guillermo Brown) and its relegation ties.
 3. Resolve `uai-urquiza-ar-unresolved`, `santamarina-ar-unresolved` and `boca-unidos-corrientes-*` with club pages.
+
+## Fold (RB3-ARG09B, 2026-12-09)
+- `incoming/RB3-ARG09B/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.

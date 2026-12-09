@@ -56,3 +56,7 @@ Shapes are those of RB3-ARG12R. Results: `date,home_id,away_id,home_goals,away_g
 ## Next ideas
 - 2020 to 2023 (Copa de la Liga Profesional, the 2021 two-zone seasons) from `arg2021.html` onward, same shapes.
 - Libertadores/Sudamericana lists for these seasons from RSSSF's Copa pages and scorers from a second source (es Wikipedia).
+
+## Fold (RB3-ARG16R, 2026-12-09)
+- `incoming/RB3-ARG16R/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.

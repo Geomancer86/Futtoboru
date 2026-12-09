@@ -65,3 +65,7 @@ RSSSF, plain HTTP 200 (no bot check, nothing circumvented). Raw HTML decoded as 
 - 2016, 2016-17 and 2017-18 Primera from `arg2016.html`, `arg2017.html`, `arg2018.html`, same shapes.
 - Libertadores/Sudamericana qualification lists for 2012-13 to 2014 from RSSSF's Copa pages, and scorers from a second source (es Wikipedia).
 - Add the Crucero del Norte club (`amd-personal-de-crucero-del-norte`, Posadas) with its ground (Comandante Andrés Guacurarí) to the staging pack.
+
+## Fold (RB3-ARG12R, 2026-12-09)
+- `incoming/RB3-ARG12R/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.

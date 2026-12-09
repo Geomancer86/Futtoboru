@@ -49,3 +49,7 @@ Venue: printed `[at X]` / `[in San Luis]` kept in `venue` as printed and in the 
 ## Next ideas
 - Qualification lists for these seasons from RSSSF's Copa Libertadores / Copa Sudamericana pages (and the 2009-10 to 2011-12 Argentine representatives), plus scorers from a second source (es Wikipedia) for 2009-12.
 - 2012-13 (Inicial and Final, as printed; `arg2013.html`), then 2013-14 onwards.
+
+## Fold (RB3-ARG09R, 2026-12-09)
+- `incoming/RB3-ARG09R/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.

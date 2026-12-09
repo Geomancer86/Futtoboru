@@ -52,3 +52,7 @@ Other unsure pairs: `villa-mitre-ar-unresolved`, `sportivo-ben-hur-ar-unresolved
 1. es Wikipedia season articles for B Metropolitana, C and D 2006-07 to 2008-09 (attendance, round dates, line-ups) to confirm the venue-less fixtures.
 2. Torneo Argentino A and B 2006-09 (interior clubs promoted into B Nacional: Boca Unidos, Patronato, Guillermo Brown ...) and the argall-style level list for those clubs.
 3. Resolve `centro-espanol-ar-unresolved`, `sportivo-ben-hur-ar-unresolved` and the Huracán (TA) / Villa Mitre ids with club pages.
+
+## Fold (RB3-ARG06B, 2026-12-09)
+- `incoming/RB3-ARG06B/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.

@@ -24,3 +24,10 @@ Lugano/General Belgrano; Puerto Italiano/Puerto Nuevo; Almirante Brown (Tucumán
 - 94 stubs: no es Wikipedia article found (search plus title guesses, not exhaustive). Next: provincial league pages (Liga Santiagueña, Liga Salteña, Liga Chaqueña, Liga Sanjuanina, Liga Mendocina, Liga Misionera, Liga Tandilense, Liga Pehuajense) and club history sites; the Primera B/C metropolitan clubs (Ferrocarril Urquiza, Villa Ballester area) may have articles under other titles.
 - Grounds, places and colours are not staged (only founding dates printed in leads, in the notes).
 - Stub `province` is the province of the printed town; ambiguous towns (Mercedes, Colón, San José, Dolores, Pilar, Laguna Blanca) have `province: null`.
+
+## Fold (RB3-ARG85CL, 2026-12-09)
+- `incoming/RB3-ARG85CL/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 141 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/club_resolutions_RB3-ARG85CL.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/unsure_pairs_RB3-ARG85CL.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

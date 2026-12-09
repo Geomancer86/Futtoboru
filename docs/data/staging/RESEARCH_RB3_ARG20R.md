@@ -64,3 +64,7 @@ Shapes are those of RB3-ARG16R: results `date,home_id,away_id,home_goals,away_go
 - 2024 and 2025 (`arg2024.html` onward, Copa LPF + Liga + Trofeo), same shapes.
 - Libertadores/Sudamericana lists for these seasons from RSSSF's Copa pages and scorers/referees from a second source (es Wikipedia).
 - The relegations/promotions of Primera Nacional 2020-23 from the same pages.
+
+## Fold (RB3-ARG20R, 2026-12-09)
+- `incoming/RB3-ARG20R/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.
