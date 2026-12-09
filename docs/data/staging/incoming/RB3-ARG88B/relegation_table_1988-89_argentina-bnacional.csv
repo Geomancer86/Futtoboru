@@ -1,0 +1,23 @@
+season,pos,club_id,pts_1986-87,pts_1987-88,pts_1988-89,pts_total,matches_played,average,status,source,average_computed
+1988-89,1,club-atletico-union-santa-fe,,,52,52,42,1.238,,SRC:https://www.rsssf.org/tablesa/arg2-89.html,1.2381
+1988-89,2,club-atletico-belgrano,54,49,50,153,126,1.214,,SRC:https://www.rsssf.org/tablesa/arg2-89.html,1.2143
+1988-89,3,club-atletico-huracan,54,48,51,153,126,1.214,,SRC:https://www.rsssf.org/tablesa/arg2-89.html,1.2143
+1988-89,4,chaco-for-ever,48,51,54,153,126,1.214,,SRC:https://www.rsssf.org/tablesa/arg2-89.html,1.2143
+1988-89,5,colon-santa-fe,54,48,50,152,126,1.206,,SRC:https://www.rsssf.org/tablesa/arg2-89.html,1.2063
+1988-89,6,banfield-athletic-club,54,,44,98,84,1.167,,SRC:https://www.rsssf.org/tablesa/arg2-89.html,1.1667
+1988-89,7,talleres-remedios-de-escalada,,,48,48,42,1.143,,SRC:https://www.rsssf.org/tablesa/arg2-89.html,1.1429
+1988-89,8,quilmes-cricket-club,48,54,37,139,126,1.103,,SRC:https://www.rsssf.org/tablesa/arg2-89.html,1.1032
+1988-89,9,club-atletico-tucuman,,45,45,90,84,1.098,printed average 1.098 differs from points/matches = 1.0714 (kept as printed),SRC:https://www.rsssf.org/tablesa/arg2-89.html,1.0714
+1988-89,10,club-almirante-brown,45,40,51,136,126,1.079,,SRC:https://www.rsssf.org/tablesa/arg2-89.html,1.0794
+1988-89,11,club-atletico-lanus,47,35,53,135,126,1.071,,SRC:https://www.rsssf.org/tablesa/arg2-89.html,1.0714
+1988-89,12,club-deportivo-maipu,49,40,43,132,126,1.048,,SRC:https://www.rsssf.org/tablesa/arg2-89.html,1.0476
+1988-89,13,deportivo-italiano-buenos-aires,,41,46,87,84,1.036,,SRC:https://www.rsssf.org/tablesa/arg2-89.html,1.0357
+1988-89,14,defensa-y-justicia,43,38,49,130,126,1.032,,SRC:https://www.rsssf.org/tablesa/arg2-89.html,1.0317
+1988-89,15,club-atletico-central-cordoba-santiago-del-estero,37,42,43,122,126,0.968,,SRC:https://www.rsssf.org/tablesa/arg2-89.html,0.9683
+1988-89,16,club-atletico-tigre,38,49,30,117,126,0.929,,SRC:https://www.rsssf.org/tablesa/arg2-89.html,0.9286
+1988-89,17,douglas-haig-ar-unresolved,41,43,32,116,126,0.921,,SRC:https://www.rsssf.org/tablesa/arg2-89.html,0.9206
+1988-89,18,cipolletti,35,52,28,115,126,0.913,,SRC:https://www.rsssf.org/tablesa/arg2-89.html,0.9127
+1988-89,19,club-atletico-los-andes,40,33,33,106,126,0.841,,SRC:https://www.rsssf.org/tablesa/arg2-89.html,0.8413
+1988-89,20,chacarita-juniors,34,43,23,100,126,0.794,Relegated,SRC:https://www.rsssf.org/tablesa/arg2-89.html,0.7937
+1988-89,21,club-atletico-temperley,,38,26,64,84,0.761,Relegated,SRC:https://www.rsssf.org/tablesa/arg2-89.html,0.7619
+1988-89,22,estacion-quequen,,,31,31,42,0.738,Relegated,SRC:https://www.rsssf.org/tablesa/arg2-89.html,0.7381
