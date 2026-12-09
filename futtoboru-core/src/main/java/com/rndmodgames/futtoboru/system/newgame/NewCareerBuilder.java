@@ -531,10 +531,6 @@ public final class NewCareerBuilder {
             return null;
         }
         int year = startDay(choices.season()).getYear();
-        List<Qualification.Rule> rules = Qualification.rulesAt(year);
-        if (rules.isEmpty()) {
-            return null;
-        }
         Competition own = null;
         for (Competition c : competitionsOf(Collections.singletonList(club.getCountry()))) {
             if (Competition.COMPETITION_LEAGUE.equals(c.getCompetitionType()) && participants(c).contains(club.getId())) {
@@ -544,14 +540,48 @@ public final class NewCareerBuilder {
                 own = own == null ? c : own;
             }
         }
+        Road road = roadOf(club.getDataId(), own, year);
+        return road == null ? null
+                : LanguageModLoader.format("newcareer_route_line",
+                        own != null ? own.getName() : LanguageModLoader.format("newcareer_route_regional"),
+                        nameOf(road.target()), road.way());
+    }
+
+    /** ARG67-09: true when the league belongs to a regional body's pyramid (kind regional in the data) */
+    private static boolean isRegional(Competition league) {
+        String pyramid = com.rndmodgames.futtoboru.engine.season.Pyramids.ofDivision(league.getDataId());
+        return pyramid != null && com.rndmodgames.futtoboru.engine.season.Pyramids.isRegional(pyramid);
+    }
+
+    /** ARG67-09: a road to a national competition in words: the target's data id and the way ("winning the ...") */
+    private record Road(String target, String way) {
+    }
+
+    /**
+     * ARG67-08b/09: the road a club (its data id; "" for a whole league) takes from its league {@code own} (null: none)
+     * to a target, read from the qualification rows of {@code year}; null when no row names one.
+     */
+    private Road roadOf(String clubDataId, Competition own, int year) {
+        List<Qualification.Rule> rules = Qualification.rulesAt(year);
+        if (rules.isEmpty()) {
+            return null;
+        }
         // an interior club's regional league is names-only in the data (no member list): the rows name its road
-        java.util.Set<String> entered = RouteGoal.enteredBy(rules, club.getDataId());
-        RouteGoal.Goal g = RouteGoal.pick(rules, club.getDataId(), own != null ? own.getDataId() : null, entered, null);
-        String way = null;
-        String target = null;
+        java.util.Set<String> entered = new java.util.HashSet<>(RouteGoal.enteredBy(rules, clubDataId));
+        if (own != null && isRegional(own)) {
+            // a regional league's winners play the qualifier the rows name by invitation (the Torneo Regional)
+            for (Qualification.Rule r : rules) {
+                for (Qualification.Edge e : r.edges()) {
+                    if (Qualification.INVITATION.equals(e.source()) && e.stage() != null && r.closed()) {
+                        entered.add(r.to());
+                    }
+                }
+            }
+        }
+        RouteGoal.Goal g = RouteGoal.pick(rules, clubDataId, own != null ? own.getDataId() : null, entered, null);
         if (g != null) {
-            target = g.target();
             String via = nameOf(g.via());
+            String way;
             switch (g.source()) {
             case Qualification.STAGE:
                 way = LanguageModLoader.format(Qualification.GROUP_WINNERS.equals(g.stage()) ? "newcareer_route_group"
@@ -564,20 +594,109 @@ public final class NewCareerBuilder {
                 way = LanguageModLoader.format(g.place() <= 1 ? "newcareer_route_win"
                         : g.perSection() ? "newcareer_route_zone" : "newcareer_route_top", via, g.place());
             }
-        } else {
-            for (Qualification.Rule r : rules) {
-                for (Qualification.Edge e : r.edges()) {
-                    if (Qualification.FIXED.equals(e.source()) && e.clubs() != null
-                            && e.clubs().contains(club.getDataId()) && r.closed()) {
-                        target = r.to();
-                        way = LanguageModLoader.format("newcareer_route_fixed");
-                    }
+            return new Road(g.target(), way);
+        }
+        for (Qualification.Rule r : rules) {
+            for (Qualification.Edge e : r.edges()) {
+                if (Qualification.FIXED.equals(e.source()) && e.clubs() != null && e.clubs().contains(clubDataId)
+                        && r.closed()) {
+                    return new Road(r.to(), LanguageModLoader.format("newcareer_route_fixed"));
                 }
             }
         }
-        return target == null ? null
-                : LanguageModLoader.format("newcareer_route_line",
-                        own != null ? own.getName() : LanguageModLoader.format("newcareer_route_regional"), nameOf(target), way);
+        return null;
+    }
+
+    /**
+     * ARG67-09: how the clubs of a league reach the national competitions, for the league detail row: "{league}: its
+     * clubs reach the {target} by {way}." Null when no row of the year names a road for the whole league.
+     */
+    public String leagueRoad(Competition league, int year) {
+        if (league == null || league.getDataId() == null) {
+            return null;
+        }
+        Road road = roadOf("", league, year);
+        return road == null ? null
+                : LanguageModLoader.format("arg67_league_road", league.getName(), nameOf(road.target()), road.way());
+    }
+
+    /**
+     * ARG67-09 (D85): the road lines of the regional leagues the start season names (a names-only league has no loaded
+     * level of its own), for the league detail of the World step: each line says how its clubs reach the national
+     * competitions. Empty when the season names no regional league or no row names a road.
+     */
+    public List<String> regionalRoads(NewCareerChoices choices) {
+        GameData data = database().getGameData();
+        Season season = choices.season();
+        DataRecord r = data == null || season == null || season.getDataId() == null ? null
+                : data.get(GameData.SEASON, season.getDataId());
+        List<String> out = new ArrayList<>();
+        if (r == null) {
+            return out;
+        }
+        int year = startDay(season).getYear();
+        for (DataRecord edition : r.children()) {
+            Competition c = edition.ref("competition") != null
+                    ? database().getCompetitionByDataId(edition.ref("competition")) : null;
+            if (c != null && Competition.COMPETITION_LEAGUE.equals(c.getCompetitionType()) && isRegional(c)
+                    && ForeignLeagues.split(c.getDataId(), year) == null) {
+                String road = leagueRoad(c, year);
+                if (road != null) {
+                    out.add(road);
+                }
+            }
+        }
+        return out;
+    }
+
+    /**
+     * ARG67-09: a group of the start step's club list: the league the clubs play on the start day ({@code leagueId}
+     * null: none known), its name, level, clubs and the route line of the whole league (null: none).
+     */
+    public record StartGroup(String leagueId, String name, int level, List<Club> clubs, String route) {
+    }
+
+    /**
+     * ARG67-09 (D85): the clubs of the start step grouped by the league they play on the start day, top level first,
+     * then the clubs of no known league; empty (the step keeps its flat list) unless a regional league's club is among
+     * them. The route line is the whole league's road, in the form of {@link #routeLine}.
+     */
+    public List<StartGroup> startGroups(NewCareerChoices choices, List<Club> clubs) {
+        GameData data = database().getGameData();
+        Map<String, List<Club>> byLeague = new java.util.LinkedHashMap<>();
+        List<Club> none = new ArrayList<>();
+        boolean regional = false;
+        for (Club club : clubs) {
+            String league = leagueAtStart(data, choices, club);
+            if (league == null) {
+                none.add(club);
+            } else {
+                byLeague.computeIfAbsent(league, k -> new ArrayList<>()).add(club);
+                String pyramid = com.rndmodgames.futtoboru.engine.season.Pyramids.ofDivision(league);
+                regional |= pyramid != null && com.rndmodgames.futtoboru.engine.season.Pyramids.isRegional(pyramid);
+            }
+        }
+        if (!regional || choices.season() == null) {
+            return List.of();
+        }
+        int year = startDay(choices.season()).getYear();
+        List<StartGroup> out = new ArrayList<>();
+        for (Map.Entry<String, List<Club>> e : byLeague.entrySet()) {
+            Competition c = database().getCompetitionByDataId(e.getKey());
+            String route = null;
+            if (c != null && ForeignLeagues.split(c.getDataId(), year) == null) {
+                Road road = roadOf("", c, year);
+                route = road == null ? null : LanguageModLoader.format("newcareer_route_line", c.getName(),
+                        nameOf(road.target()), road.way());
+            }
+            out.add(new StartGroup(e.getKey(), c != null ? c.getName() : e.getKey(), c != null ? levelOf(data, c) : 1,
+                    e.getValue(), route));
+        }
+        out.sort(java.util.Comparator.comparingInt(StartGroup::level)); // stable: data order inside a level
+        if (!none.isEmpty()) {
+            out.add(new StartGroup(null, LanguageModLoader.format("arg67_start_other"), Integer.MAX_VALUE, none, null));
+        }
+        return out;
     }
 
     private String nameOf(String competitionDataId) {
