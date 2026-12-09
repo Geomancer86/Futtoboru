@@ -135,7 +135,7 @@ public class JobBoardScreenTable extends VisTable {
             League league = CommitteeManager.leagueOf(currentGame, club);
             String division = league != null && league.getName() != null ? league.getName()
                     : LanguageModLoader.getValue("jobs_no_division");
-            int level = league != null ? com.rndmodgames.futtoboru.engine.season.Leagues.levelOf(currentGame, league) : Integer.MAX_VALUE;
+            int level = league != null ? com.rndmodgames.futtoboru.engine.season.Leagues.effectiveLevelOf(currentGame, league) : Integer.MAX_VALUE;
             long pence = pence(job.getSalary());
             boolean canApply = owner == null || jobManager.getApplicationFor(owner, job) == null;
             all.add(new Row<>(job, club.getName(), division, level, pence, canApply));

@@ -24,7 +24,7 @@ public final class Pyramids {
     record Pyramid(String id, Map<String, Integer> levels, List<String> tops, List<String> feeders,
             List<PyramidSeason.Link> links, Map<String, PyramidSeason.Formation> formations,
             List<PyramidSeason.Lapse> lapses, boolean movesByTable, String country, String body,
-            String nationalCup, boolean regional) {
+            String nationalCup, boolean regional, Integer belowLevel) {
     }
 
     private static GameData cachedFor;
@@ -99,7 +99,8 @@ public final class Pyramids {
                     List.copyOf(links), formations, List.copyOf(lapses), r.raw("movesByTable") != null
                             && r.raw("movesByTable").asBoolean(), r.str("country", null), r.str("body", null),
                     r.str("nationalCup", null), r.str("body", null) != null
-                            && regionalBodies.contains(r.str("body", null))));
+                            && regionalBodies.contains(r.str("body", null)),
+                    r.raw("belowLevel") != null ? Integer.valueOf(r.raw("belowLevel").asInt()) : null));
         }
         return out;
     }
@@ -281,6 +282,35 @@ public final class Pyramids {
     public static boolean movesByTable(String pyramidId) {
         Pyramid p = pyramidId != null ? all().get(pyramidId) : null;
         return p != null && p.movesByTable();
+    }
+
+    /** ARG67-04b: true when the pyramid is a regional body's (it ranks below its country's national pyramid) */
+    public static boolean isRegional(String pyramidId) {
+        Pyramid p = pyramidId != null ? all().get(pyramidId) : null;
+        return p != null && p.regional();
+    }
+
+    /**
+     * ARG67-04b: the national level a regional pyramid ranks below: its {@code belowLevel} field, else the depth (the
+     * deepest level) of its country's national pyramid, else 0; 0 for a pyramid that is not regional
+     */
+    public static int levelsAbove(String pyramidId) {
+        Map<String, Pyramid> all = all();
+        Pyramid p = pyramidId != null ? all.get(pyramidId) : null;
+        if (p == null || !p.regional()) {
+            return 0;
+        }
+        if (p.belowLevel() != null) {
+            return p.belowLevel();
+        }
+        Pyramid national = all.get(ofCountry(all, p.country()));
+        int depth = 0;
+        if (national != null) {
+            for (int level : national.levels().values()) {
+                depth = Math.max(depth, level);
+            }
+        }
+        return depth;
     }
 
     /** LD-13: the ids of the loaded pyramids, in data order */

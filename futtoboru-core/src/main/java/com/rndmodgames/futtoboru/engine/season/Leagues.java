@@ -268,6 +268,16 @@ public final class Leagues {
     }
 
     /**
+     * ARG67-04b: the level to compare clubs of different pyramids by: the plain {@link #levelOf} for a national league,
+     * and for a regional league its level plus the national levels it ranks below ({@link Pyramids#levelsAbove}), so a
+     * regional champion sits below the national bottom division. Per-pyramid uses (fixtures, moves) keep levelOf.
+     */
+    public static int effectiveLevelOf(SaveGame game, League league) {
+        int level = levelOf(game, league);
+        return league == null ? level : level + Pyramids.levelsAbove(pyramidOf(game, league));
+    }
+
+    /**
      * C2-05a (F4): may a club playing in {@code from} (null: in no league) apply to {@code to}? Only from a lower
      * level of the same pyramid, or from a league its pyramid names as a feeder (the Alliance), or from none; never
      * across pyramids (an Argentine club does not outrank an English one). Two leagues outside every pyramid (a test

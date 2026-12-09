@@ -261,7 +261,7 @@ public final class AskingPrice {
 
     private static double levelScale(SaveGame game, Club seller, Model m) {
         League league = game != null ? Leagues.of(game, seller) : null;
-        return league == null ? m.noLeagueScale() : m.levelScale(Leagues.levelOf(game, league));
+        return league == null ? m.noLeagueScale() : m.levelScale(Leagues.effectiveLevelOf(game, league));
     }
 
     /** whole pounds to two figures (£45,000, £3,400, £85), never below {@link #MIN_POUNDS} */
