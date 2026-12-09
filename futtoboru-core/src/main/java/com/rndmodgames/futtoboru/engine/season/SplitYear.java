@@ -31,6 +31,7 @@ import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.Log;
+import com.rndmodgames.futtoboru.engine.era.FormatProposal;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.data.DataRecord;
 import com.rndmodgames.futtoboru.system.data.GameData;
@@ -89,6 +90,22 @@ public final class SplitYear {
         return s != null ? s.firstZones(year) : -1;
     }
 
+    /**
+     * ASM-17b: the zones of {@code league}'s split in {@code year} as a passed format row says (its sections, when it
+     * has more than one), else the data's; -1 with no split.
+     */
+    static int zones(SaveGame game, String league, int year) {
+        int data = zones(league, year);
+        FormatProposal.Proposal row = data < 0 ? null : FormatProposal.row(game, league, year);
+        return row != null && row.sections() > 1 ? row.sections() : data;
+    }
+
+    /** ASM-17b: places that go on from a zone: a passed row's {@code qualify} when it has one, else the data's */
+    private static int zoneQualify(SaveGame game, ForeignLeagues.Split split, String league, int year) {
+        FormatProposal.Proposal row = FormatProposal.row(game, league, year);
+        return row != null && row.qualify() > 0 ? row.qualify() : zoneQualify(split, year);
+    }
+
     /** ARG67-13: how many of each zone go on to the knock-out in {@code year} (the zones stage's {@code qualify}) */
     private static int zoneQualify(ForeignLeagues.Split split, int year) {
         ForeignLeagues.Split.Stage z = split.first(year, ForeignLeagues.Split.ZONES);
@@ -128,7 +145,7 @@ public final class SplitYear {
         }
         List<Long> seeded = seededOrder(primera);
         List<List<Long>> zones = new ArrayList<>();
-        int zoneCount = zones(primera.getDataId(), year);
+        int zoneCount = zones(game, primera.getDataId(), year);
         for (int z = 0; z < zoneCount; z++) {
             zones.add(new ArrayList<>());
         }
@@ -146,7 +163,7 @@ public final class SplitYear {
             ForeignLeagues.Split.Stage table = split.first(year, ForeignLeagues.Split.ROUND_ROBIN);
             // ARG67-14: a single table plays the block's legs (1970: one, 1971-72: two); zones play home and away
             CupSection section = new CupSection(z + 1, zones.get(z), zoneCount == 1 && table != null ? table.legs() : 2,
-                    zoneQualify(split, year));
+                    zoneQualify(game, split, primera.getDataId(), year));
             section.setRows(table(game, section.getClubIds(), List.of()));
             sections.add(section);
             List<List<long[]>> days = CupGroups.matchdays(section);
@@ -284,7 +301,7 @@ public final class SplitYear {
         }
         for (CompetitionEdition edition : new ArrayList<>(primera.getEditions())) {
             if (edition == null || edition.getStartDate() == null || edition.getSections().size() != zones(
-                    primera.getDataId(), edition.getStartDate().getYear())) {
+                    game, primera.getDataId(), edition.getStartDate().getYear())) {
                 continue;
             }
             try {
@@ -327,7 +344,7 @@ public final class SplitYear {
         ForeignLeagues.Split split = ForeignLeagues.split(primera.getDataId(), year);
         boolean hasSemis = split.first(year, ForeignLeagues.Split.SEMI_FINALS) != null;
         boolean hasFinal = split.first(year, ForeignLeagues.Split.FINAL) != null;
-        int qualify = zoneQualify(split, year);
+        int qualify = zoneQualify(game, split, primera.getDataId(), year);
         if (hasSemis && semis.isEmpty()) {
             List<Long> a = top(metro.getSections().get(0), qualify);
             List<Long> b = top(metro.getSections().get(1), qualify);
@@ -1387,7 +1404,7 @@ public final class SplitYear {
         }
         for (CompetitionEdition e : primera.getEditions()) {
             if (e != null && e.getStartDate() != null && e.getStartDate().getYear() == year
-                    && e.getSections().size() == zones(league, year)) {
+                    && e.getSections().size() == zones(game, league, year)) {
                 return e;
             }
         }

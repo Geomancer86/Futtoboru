@@ -139,7 +139,44 @@ public final class PyramidRollCall {
                 tables.put(Leagues.levelOf(save, l), table(e));
             }
         }
-        return PyramidRollover.next(links, startYear - 1, tables, rules(save, league, pyramid, startYear));
+        return PyramidRollover.next(withFormats(save, pyramid, links, startYear), startYear - 1, tables,
+                rules(save, league, pyramid, startYear));
+    }
+
+    /**
+     * ASM-17b: a passed format row of the upper level's league ({@code up}/{@code down} places) sets the counts of the
+     * link below it for the season starting in {@code startYear}; a link no row covers stays as the data has it.
+     */
+    static List<PyramidSeason.Link> withFormats(SaveGame save, String pyramid, List<PyramidSeason.Link> links,
+            int startYear) {
+        List<PyramidSeason.Link> out = new ArrayList<>();
+        for (PyramidSeason.Link l : links) {
+            com.rndmodgames.futtoboru.engine.era.FormatProposal.Proposal row = null;
+            for (League lg : levels(save, pyramid)) {
+                if (l.upper() != null && l.upper() == Leagues.levelOf(save, lg)) {
+                    row = com.rndmodgames.futtoboru.engine.era.FormatProposal.row(save, Leagues.dataIdOf(save, lg),
+                            startYear);
+                }
+            }
+            out.add(row == null ? l : withRow(l, row));
+        }
+        return out;
+    }
+
+    /** ASM-17b: the link with a passed row's {@code up}/{@code down} places in place of its {@code auto} counts */
+    static PyramidSeason.Link withRow(PyramidSeason.Link l,
+            com.rndmodgames.futtoboru.engine.era.FormatProposal.Proposal row) {
+        List<PyramidSeason.Mechanism> up = l.up() == null ? new ArrayList<>() : new ArrayList<>(l.up());
+        List<PyramidSeason.Mechanism> down = l.down() == null ? new ArrayList<>() : new ArrayList<>(l.down());
+        up.removeIf(m -> "auto".equals(m.kind()));
+        down.removeIf(m -> "auto".equals(m.kind()));
+        if (row.up() > 0) {
+            up.add(new PyramidSeason.Mechanism("auto", row.up(), null, null));
+        }
+        if (row.down() > 0) {
+            down.add(new PyramidSeason.Mechanism("auto", row.down(), null, null));
+        }
+        return new PyramidSeason.Link(l.from(), l.until(), l.upper(), l.lower(), up, down, l.exit());
     }
 
     /**
