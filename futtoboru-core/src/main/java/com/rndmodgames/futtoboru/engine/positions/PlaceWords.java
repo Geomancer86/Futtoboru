@@ -143,6 +143,21 @@ public final class PlaceWords {
         return out;
     }
 
+    /** @return the short form (DM, CM, ST) of each slot's place, the era's own; the full name when it has no short form */
+    public static List<String> slotAbbreviations(List<Position> slots, String country, LocalDate day) {
+        List<String> out = new ArrayList<>(slots.size());
+        for (Place p : slots(slots, country, day)) {
+            if (p == null) {
+                out.add("");
+                continue;
+            }
+            String abbr = LanguageModLoader.getValue(p.abbreviationKey());
+            out.add(abbr == null || abbr.isBlank() || abbr.equals(p.abbreviationKey())
+                    ? LanguageModLoader.getValue(p.labelKey(day)) : abbr);
+        }
+        return out;
+    }
+
     /** The {@code k}-th slot of {@code position} in a shape: sided places right then left, then the others in order. */
     private static Place slotPlace(List<Place> set, Position position, int k) {
         List<Place> sided = new ArrayList<>();

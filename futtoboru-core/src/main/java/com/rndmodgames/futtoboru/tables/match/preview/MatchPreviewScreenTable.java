@@ -1070,12 +1070,16 @@ public class MatchPreviewScreenTable extends VisTable {
         Long otherId = mine != null && mine.getId().equals(match.getHomeClubId()) ? match.getAwayClubId()
                 : match.getHomeClubId();
         Club other = otherId != null ? game.getSession().database().getClubById(otherId) : null;
-        List<String> oppSlots = com.rndmodgames.futtoboru.engine.positions.PlaceWords.slotNames(
-                card.eleven().stream().map(OppositionData.Man::slot).collect(java.util.stream.Collectors.toList()),
+        List<com.rndmodgames.futtoboru.data.Position> oppPositions = card.eleven().stream().map(OppositionData.Man::slot)
+                .collect(java.util.stream.Collectors.toList());
+        List<String> oppSlots = com.rndmodgames.futtoboru.engine.positions.PlaceWords.slotNames(oppPositions,
+                com.rndmodgames.futtoboru.engine.country.CountryContext.of(other), dayOf(match));
+        List<String> oppShort = com.rndmodgames.futtoboru.engine.positions.PlaceWords.slotAbbreviations(oppPositions,
                 com.rndmodgames.futtoboru.engine.country.CountryContext.of(other), dayOf(match));
         int oppSlot = 0;
         for (OppositionData.Man man : card.eleven()) {
-            VisLabel pos = new WrapLabel(oppSlots.get(oppSlot++)); // TAC65-13
+            VisLabel pos = new WrapLabel(oppShort.get(oppSlot)); // TAC65-13, REV65-01b: short form, full word on hover
+            UiTooltips.tipText(pos, oppSlots.get(oppSlot++));
             pos.setColor(UiTheme.color("text.secondary"));
             left.add(pos).left().width(UiTheme.size("preview.col.pos"));
             // LINK-04: their man's name opens his player page (plain text for an empty place or without a live menu)
@@ -1495,6 +1499,9 @@ public class MatchPreviewScreenTable extends VisTable {
         List<String> slotNames = com.rndmodgames.futtoboru.engine.positions.PlaceWords.slotNames(
                 eleven.stream().map(MatchPreviewData.Line::slot).collect(java.util.stream.Collectors.toList()),
                 com.rndmodgames.futtoboru.engine.country.CountryContext.of(club), date);
+        List<String> slotShort = com.rndmodgames.futtoboru.engine.positions.PlaceWords.slotAbbreviations(
+                eleven.stream().map(MatchPreviewData.Line::slot).collect(java.util.stream.Collectors.toList()),
+                com.rndmodgames.futtoboru.engine.country.CountryContext.of(club), date);
         for (MatchPreviewData.Line line : eleven) {
             int slot = place++;
             boolean marked = nights[0] != null && slot == nights[0].getSlot()
@@ -1529,7 +1536,8 @@ public class MatchPreviewScreenTable extends VisTable {
             }
             man.setName(own ? PREVIEW_MAN_OWN : PREVIEW_MAN_OPP);
             column.add(man).left().width(UiTheme.size("preview.col.name"));
-            VisLabel pos = new WrapLabel(slotNames.get(slot)); // TAC65-13, POS-c: the day's place
+            VisLabel pos = new WrapLabel(slotShort.get(slot)); // TAC65-13, POS-c: the day's place, REV65-01b short
+            UiTooltips.tipText(pos, slotNames.get(slot));
             pos.setColor(UiTheme.color("text.secondary"));
             column.add(pos).left().width(UiTheme.size("preview.col.pos"));
             column.add(manStars(save, club, line, judges)).left().width(UiTheme.size("preview.col.rating"));
