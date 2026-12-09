@@ -260,9 +260,6 @@ public class FuttoboruGameEngine {
         return reply != null ? new AutoAdvanceStop(AutoAdvanceStop.Kind.REPLY_NEEDED, reply) : important;
     }
 
-    /** POL-26b: the matches whose unpicked team sheet already stopped a run (once per match; not saved). */
-    private final java.util.Set<Long> sheetStopped = new java.util.HashSet<>();
-
     /**
      * POL-26b: the day before the player's match, when his team sheet for it was neither picked nor confirmed (no
      * orders given for it on the standing sheet), the run stops once for that match, unless the top post picks the
@@ -278,7 +275,7 @@ public class FuttoboruGameEngine {
         }
         LocalDate tomorrow = save.getGameDate().toLocalDate().plusDays(1);
         for (Match m : club.getScheduledMatches()) {
-            if (m.getId() == null || m.getMatchDateTime() == null || sheetStopped.contains(m.getId())
+            if (m.getId() == null || m.getMatchDateTime() == null || save.getSheetStoppedMatches().contains(m.getId())
                     || Boolean.TRUE.equals(m.getIsPlayed()) || m.getHomeClubId() == null || m.getAwayClubId() == null
                     || !tomorrow.equals(m.getMatchDateTime().toLocalDate())
                     || !(club.getId().equals(m.getHomeClubId()) || club.getId().equals(m.getAwayClubId()))) {
@@ -291,7 +288,7 @@ public class FuttoboruGameEngine {
             if (sheet != null && m.getId().equals(sheet.getOrdersMatchId())) {
                 return null; // picked and confirmed
             }
-            sheetStopped.add(m.getId());
+            save.getSheetStoppedMatches().add(m.getId());
             return AutoAdvanceStop.sheetUnpicked(tomorrow);
         }
         return null;

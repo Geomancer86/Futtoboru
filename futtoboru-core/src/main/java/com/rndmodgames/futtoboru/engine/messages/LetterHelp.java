@@ -12,7 +12,8 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * type) in a career, the letter carries a short line in period voice: what it is, and "If you do nothing: ..." (what
  * the game does with it left alone). After that the kind shows no help. The lines are one data file
  * ({@code help/letter_help.json}, spec {@code letter_help}: {@code letter} = the message type, {@code text} = a bundle
- * key); the kinds already shown are saved with the career ({@link SaveGame#getSeenLetterKinds()}).
+ * key; a row may instead give {@code kindPrefix} and an optional {@code kindSuffix}, for a family of kinds built at
+ * runtime); the kinds already shown are saved with the career ({@link SaveGame#getSeenLetterKinds()}).
  */
 public final class LetterHelp {
 
@@ -27,7 +28,14 @@ public final class LetterHelp {
         List<DataRecord> rows = data.records("letter_help", null);
         for (DataRecord r : rows) {
             if (messageType.equals(r.str("letter"))) {
-                return r.str("text");
+                return r.str("text"); // an exact kind wins over a prefix row
+            }
+        }
+        for (DataRecord r : rows) {
+            String prefix = r.str("kindPrefix");
+            if (prefix != null && messageType.startsWith(prefix)
+                    && (r.str("kindSuffix") == null || messageType.endsWith(r.str("kindSuffix")))) {
+                return r.str("text"); // QOL-B3a: a runtime-built family (PRESEASON_*, COUNCIL_INVITE)
             }
         }
         return null;
