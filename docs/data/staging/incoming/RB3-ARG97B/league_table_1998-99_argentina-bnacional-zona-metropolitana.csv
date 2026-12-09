@@ -1,0 +1,18 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1998-99,1,chacarita-juniors,32,19,6,7,50,28,63,First Promotion Playoff; round 13 Chacarita Juniors 0-0 Deportivo Moron was abandoned and awarded 0-1 to both teams; the adjustment (draw to defeat) is applied to the re-sum,SRC:https://www.rsssf.org/tablesa/arg2-99.html
+1998-99,2,arsenal-de-sarandi,32,16,9,7,52,36,57,First Promotion Playoff,SRC:https://www.rsssf.org/tablesa/arg2-99.html
+1998-99,3,all-boys,32,14,9,9,46,40,51,Second Promotion Playoff; re-sum from printed results differs (G W D L GF GA P): 32-14-9-9-46-39-51; printed table differs from the printed results; kept as printed,SRC:https://www.rsssf.org/tablesa/arg2-99.html
+1998-99,4,quilmes-cricket-club,32,12,11,9,51,46,47,Second Promotion Playoff,SRC:https://www.rsssf.org/tablesa/arg2-99.html
+1998-99,5,club-el-porvenir,32,12,9,11,50,49,45,Second Promotion Playoff,SRC:https://www.rsssf.org/tablesa/arg2-99.html
+1998-99,6,nueva-chicago,32,11,11,10,45,39,44,Second Promotion Playoff,SRC:https://www.rsssf.org/tablesa/arg2-99.html
+1998-99,7,defensa-y-justicia,32,10,14,8,44,39,44,Second Promotion Playoff,SRC:https://www.rsssf.org/tablesa/arg2-99.html
+1998-99,8,club-atletico-tigre,32,10,13,9,45,41,43,Second Promotion Playoff,SRC:https://www.rsssf.org/tablesa/arg2-99.html
+1998-99,9,club-atletico-san-miguel,32,11,10,11,30,27,43,Second Promotion Playoff,SRC:https://www.rsssf.org/tablesa/arg2-99.html
+1998-99,10,central-cordoba-rosario,32,10,13,9,43,41,43,Second Promotion Playoff; re-sum from printed results differs (G W D L GF GA P): 32-10-13-9-44-42-43; printed table differs from the printed results; kept as printed,SRC:https://www.rsssf.org/tablesa/arg2-99.html
+1998-99,11,deportivo-espanol-buenos-aires,32,11,10,11,47,46,43,Second Promotion Playoff; re-sum from printed results differs (G W D L GF GA P): 32-11-10-11-46-46-43; printed table differs from the printed results; kept as printed,SRC:https://www.rsssf.org/tablesa/arg2-99.html
+1998-99,12,banfield-athletic-club,32,11,10,11,39,43,43,Second Promotion Playoff,SRC:https://www.rsssf.org/tablesa/arg2-99.html
+1998-99,13,club-almagro,32,8,12,12,35,50,36,Second Promotion Playoff; re-sum from printed results differs (G W D L GF GA P): 32-8-12-12-36-50-36; printed table differs from the printed results; kept as printed,SRC:https://www.rsssf.org/tablesa/arg2-99.html
+1998-99,14,club-atletico-atlanta,32,7,14,11,34,43,35,,SRC:https://www.rsssf.org/tablesa/arg2-99.html
+1998-99,15,club-deportivo-moron,32,7,12,13,32,38,28,Second Promotion Playoff (footnote *); re-sum from printed results differs (G W D L GF GA P): 32-7-12-13-33-39-28; printed table differs from the printed results; kept as printed (round 13 abandoned match awarded 0-1 to both teams (draw to defeat) and 5 points deducted for the incidents ([*]) applied to the re-sum),SRC:https://www.rsssf.org/tablesa/arg2-99.html
+1998-99,16,club-atletico-los-andes,32,4,16,12,29,42,28,re-sum from printed results differs (G W D L GF GA P): 32-4-16-12-29-43-28; printed table differs from the printed results; kept as printed,SRC:https://www.rsssf.org/tablesa/arg2-99.html
+1998-99,17,estudiantes-buenos-aires,32,4,9,19,31,57,21,,SRC:https://www.rsssf.org/tablesa/arg2-99.html
