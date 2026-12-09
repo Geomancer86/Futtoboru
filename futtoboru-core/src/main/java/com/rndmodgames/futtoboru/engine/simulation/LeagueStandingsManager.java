@@ -7,6 +7,7 @@ import java.util.List;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.CompetitionRules;
 import com.rndmodgames.futtoboru.data.League;
+import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.CompetitionRules.TieBreaker;
 import com.rndmodgames.futtoboru.engine.era.TableRules;
 
@@ -19,6 +20,18 @@ import com.rndmodgames.futtoboru.engine.era.TableRules;
  * @author Geomancer86
  */
 public class LeagueStandingsManager {
+
+    /** the id this league's matches carry ({@code Match.competitionId}); null: inferred from the games played */
+    private final Long competitionId;
+
+    public LeagueStandingsManager() {
+        this(null);
+    }
+
+    /** REV65-16: head-to-head reads only the games carrying {@code competitionId} (the league being sorted) */
+    public LeagueStandingsManager(Long competitionId) {
+        this.competitionId = competitionId;
+    }
     
     /**
      * Recalculate and sort league standings based on competition rules
@@ -36,14 +49,197 @@ public class LeagueStandingsManager {
         
         // Remove null clubs
         clubs.removeIf(club -> club == null);
-        
+
+        if (needsGroups(rules)) {
+            return sortInGroups(league, clubs, rules, null);
+        }
+
         // Create comparator based on rules
         Comparator<Club> comparator = createStandingsComparator(clubs, rules);
-        
+
         // Sort clubs
         clubs.sort(comparator);
-        
+
         return clubs;
+    }
+
+    /**
+     * REV65-16: the step that parted each club from the clubs level with it, only where a table was split by
+     * {@link TieBreaker#HEAD_TO_HEAD}, {@link TieBreaker#HEAD_TO_HEAD_GOALS} or {@link TieBreaker#LOTS}
+     * (club id to step); empty for a league whose rules list none of them.
+     */
+    public java.util.Map<Long, TieBreaker> decidingSteps(League league) {
+        java.util.Map<Long, TieBreaker> out = new java.util.HashMap<>();
+        if (league == null || league.getLeagueClubs() == null || !needsGroups(league.getRulesOrDefault())) {
+            return out;
+        }
+        List<Club> clubs = new ArrayList<>(league.getLeagueClubs());
+        clubs.removeIf(c -> c == null);
+        sortInGroups(league, clubs, league.getRulesOrDefault(), out);
+        return out;
+    }
+
+    private static boolean needsGroups(CompetitionRules rules) {
+        for (TieBreaker b : rules.getTieBreakingOrder()) {
+            if (isLotOrHead(b)) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    private static boolean isLotOrHead(TieBreaker b) {
+        return b == TieBreaker.HEAD_TO_HEAD || b == TieBreaker.HEAD_TO_HEAD_GOALS || b == TieBreaker.LOTS;
+    }
+
+    /** the order of {@code rules} applied step by step: each step splits the clubs still level into smaller groups */
+    private List<Club> sortInGroups(League league, List<Club> clubs, CompetitionRules rules,
+            java.util.Map<Long, TieBreaker> why) {
+        List<Match> games = leagueResults(clubs, league, competitionId);
+        List<Club> out = new ArrayList<>();
+        split(league, clubs, rules.getTieBreakingOrder(), 0, games, rules, out, why);
+        return out;
+    }
+
+    private void split(League league, List<Club> group, List<TieBreaker> steps, int i, List<Match> games,
+            CompetitionRules rules, List<Club> out, java.util.Map<Long, TieBreaker> why) {
+        if (group.size() < 2 || i >= steps.size()) {
+            out.addAll(group);
+            return;
+        }
+        TieBreaker step = steps.get(i);
+        Comparator<Club> cmp;
+        if (step == TieBreaker.HEAD_TO_HEAD || step == TieBreaker.HEAD_TO_HEAD_GOALS) {
+            java.util.Map<Long, double[]> k = headToHead(group, games, rules, step == TieBreaker.HEAD_TO_HEAD);
+            cmp = (x, y) -> compareKeys(k.get(x.getId()), k.get(y.getId()));
+        } else if (step == TieBreaker.LOTS) {
+            cmp = Comparator.comparingLong((Club c) -> lot(league, c));
+        } else {
+            cmp = getTieBreakerComparator(step, group);
+        }
+        List<Club> sorted = new ArrayList<>(group);
+        sorted.sort(cmp);
+        int from = 0;
+        for (int j = 1; j <= sorted.size(); j++) {
+            if (j == sorted.size() || cmp.compare(sorted.get(from), sorted.get(j)) != 0) {
+                List<Club> level = sorted.subList(from, j);
+                if (why != null && isLotOrHead(step) && level.size() < sorted.size()) {
+                    for (Club c : level) {
+                        if (c.getId() != null) {
+                            why.put(c.getId(), step);
+                        }
+                    }
+                }
+                split(league, new ArrayList<>(level), steps, i + 1, games, rules, out, why);
+                from = j;
+            }
+        }
+    }
+
+    private static int compareKeys(double[] a, double[] b) {
+        for (int i = 0; i < a.length; i++) {
+            int c = Double.compare(b[i], a[i]); // higher first
+            if (c != 0) {
+                return c;
+            }
+        }
+        return 0;
+    }
+
+    /** points, then goal difference, in the games among {@code group} only ({@code withPoints} false: goals only) */
+    private static java.util.Map<Long, double[]> headToHead(List<Club> group, List<Match> games,
+            CompetitionRules rules, boolean withPoints) {
+        java.util.Map<Long, double[]> k = new java.util.HashMap<>();
+        for (Club c : group) {
+            k.put(c.getId(), new double[] { 0, 0 }); // points, goal difference
+        }
+        for (Match m : games) {
+            double[] h = k.get(m.getHomeClubId());
+            double[] a = k.get(m.getAwayClubId());
+            if (h == null || a == null) {
+                continue;
+            }
+            int hg = m.getHomeGoals();
+            int ag = m.getAwayGoals();
+            h[1] += hg - ag;
+            a[1] += ag - hg;
+            if (withPoints) {
+                h[0] += hg > ag ? rules.getPointsForWin() : hg == ag ? rules.getPointsForDraw() : rules.getPointsForLoss();
+                a[0] += ag > hg ? rules.getPointsForWin() : hg == ag ? rules.getPointsForDraw() : rules.getPointsForLoss();
+            }
+        }
+        return k;
+    }
+
+    /** the played league matches of this season among the {@code clubs}, each once */
+    private static List<Match> leagueResults(List<Club> clubs, League league, Long competitionId) {
+        java.util.Set<Long> ids = new java.util.HashSet<>();
+        for (Club c : clubs) {
+            if (c.getId() != null) {
+                ids.add(c.getId());
+            }
+        }
+        com.rndmodgames.futtoboru.data.CompetitionEdition e =
+                com.rndmodgames.futtoboru.engine.season.LeagueSections.playing(league, null);
+        java.time.LocalDateTime from = e != null ? e.getStartDate() : null;
+        List<Match> out = new ArrayList<>();
+        java.util.Set<Match> seen = java.util.Collections.newSetFromMap(new java.util.IdentityHashMap<>());
+        for (Club c : clubs) {
+            for (Match m : nn(c.getPlayedMatches())) {
+                if (m != null && m.getMatchType() != null && m.getMatchType() == Match.LEAGUE_MATCH
+                        && Boolean.TRUE.equals(m.getIsPlayed()) && m.getHomeGoals() != null && m.getAwayGoals() != null
+                        && ids.contains(m.getHomeClubId()) && ids.contains(m.getAwayClubId())
+                        && (from == null || m.getMatchDateTime() == null || !m.getMatchDateTime().isBefore(from))
+                        && seen.add(m)) {
+                    out.add(m);
+                }
+            }
+        }
+        return ofOneCompetition(out, competitionId, league);
+    }
+
+    /**
+     * Only the games of the league being sorted: those carrying its competition id (or none, a legacy save); with no
+     * id given, the id most of the games carry (the competition these clubs play in, not a cup or a sister league).
+     */
+    private static List<Match> ofOneCompetition(List<Match> games, Long id, League league) {
+        Long want = id;
+        if (want == null) {
+            java.util.Map<Long, Integer> count = new java.util.TreeMap<>();
+            for (Match m : games) {
+                if (m.getCompetitionId() != null) {
+                    count.merge(m.getCompetitionId(), 1, Integer::sum);
+                }
+            }
+            int best = 0;
+            for (java.util.Map.Entry<Long, Integer> e : count.entrySet()) {
+                if (e.getValue() > best) {
+                    best = e.getValue();
+                    want = e.getKey();
+                }
+            }
+        }
+        List<Match> out = new ArrayList<>();
+        for (Match m : games) {
+            if (m.getCompetitionId() == null || m.getCompetitionId().equals(want)) {
+                out.add(m);
+            }
+        }
+        return out;
+    }
+
+    /**
+     * REV65-16: a club's lot for this season, drawn from a seeded {@link com.rndmodgames.futtoboru.engine.random.RandomSource}
+     * stream named by the league, the season's start and the club: the same on every reload (nothing to store),
+     * new each season.
+     */
+    private static long lot(League league, Club club) {
+        com.rndmodgames.futtoboru.data.CompetitionEdition e =
+                com.rndmodgames.futtoboru.engine.season.LeagueSections.playing(league, null);
+        String season = e != null && e.getStartDate() != null ? e.getStartDate().toLocalDate().toString() : "";
+        String name = (league.getDataId() != null ? league.getDataId() : String.valueOf(league.getId())) + ":" + season
+                + ":" + (club.getId() != null ? club.getId() : club.getName());
+        return com.rndmodgames.futtoboru.engine.random.RandomSource.seeded(0x1075L).fork("lot:" + name).nextLong();
     }
     
     /**
@@ -103,14 +299,9 @@ public class LeagueStandingsManager {
                 return Comparator.comparing((Club c) -> c.getMatchesWon() != null ? c.getMatchesWon() : 0).reversed();
 
             case LOTS:
-                // C2-06 placeholder: lots drawn in a fixed order (club id), so a table never depends on a draw
-                return Comparator.comparing((Club c) -> c.getId() != null ? c.getId() : Long.MAX_VALUE);
-
             case HEAD_TO_HEAD_GOALS:
             case HEAD_TO_HEAD:
-                // Complex: would need to compare head-to-head records between tied teams
-                // For v1.0, fall back to alphabetical as head-to-head requires match history lookup
-                // TODO: Implement proper head-to-head comparison in v1.1
+                // REV65-16: these three read the games or the draw of their tied group (sortInGroups); alone, by name
                 return Comparator.comparing((Club c) -> c.getName() != null ? c.getName() : "");
                 
             case ALPHABETICAL:
