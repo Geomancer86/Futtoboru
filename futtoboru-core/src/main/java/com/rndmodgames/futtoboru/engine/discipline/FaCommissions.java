@@ -94,7 +94,8 @@ public final class FaCommissions {
         Club club = game.getClubById(c.getClubId());
         Player p = playerOf(game, c);
         if (messages != null && p != null && TeamSheets.isManaged(club, game)) {
-            messages.deliverMessage(complaintLetter(game, c, p, match.getMatchDateTime()));
+            messages.deliverMessage(complaintLetter(game, c, p, match.getMatchDateTime(),
+                    DisciplineBodies.forCountry(CountryContext.of(club))));
         }
         return c;
     }
@@ -221,8 +222,14 @@ public final class FaCommissions {
         return club != null && club.getName() != null ? club.getName() : "?";
     }
 
-    private static Message complaintLetter(SaveGame game, FaCase c, Player p, LocalDateTime when) {
+    static Message complaintLetter(SaveGame game, FaCase c, Player p, LocalDateTime when, DisciplineBodies body) {
         String name = TeamSheets.nameOf(p);
+        if (body.appliesIn(c.getHearingDate().getYear())) { // ARGD-11: no FA wording in a country with its own body
+            return base(MSG_COMPLAINT, LanguageModLoader.format("argd_complaint_title", name, body.name()),
+                    LanguageModLoader.format("argd_complaint_body", name, offence(c), clubName(game, c.getOtherClubId()),
+                            GameFormat.mediumDate(c.getOffenceDate().toLocalDate()),
+                            GameFormat.mediumDate(c.getHearingDate().toLocalDate()), body.name()), when);
+        }
         return base(MSG_COMPLAINT, LanguageModLoader.format("fa_complaint_title", name),
                 LanguageModLoader.format("fa_complaint_body", name, offence(c), clubName(game, c.getOtherClubId()),
                         GameFormat.mediumDate(c.getOffenceDate().toLocalDate()),

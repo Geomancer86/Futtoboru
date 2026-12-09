@@ -95,6 +95,8 @@ KINDS = ["continent", "country", "profession", "occupation", "competition", "clu
          "spirits-rule",
          # DIS-01 discipline rules
          "discipline-rule",
+         # ARGD-11 a country's disciplinary body
+         "discipline-body",
          # CAL-01e club running-cost figures
          "finance-rule",
          # RET-02b retained-list advice weights
@@ -813,6 +815,12 @@ SPECS = {
                      "sources": ("strs", True), "notes": ("str", False)},
     "discipline_rule": {"id": ("str", True), "value": ("num", True), "confidence": ("enum:data_confidence", True),
                         "sources": ("strs", True), "notes": ("str", False)},
+    # ARGD-11 (D87): a country's disciplinary body and its printed sanction formulae
+    "discipline_body": {"id": ("str", True), "country": ("ref:country", True), "name": ("str", True),
+                        "from": ("int", True), "until": ("int", True),
+                        "confidence": ("enum:data_confidence", True), "sources": ("strs", True),
+                        "formulae": ("list:discipline_formula", True), "notes": ("str", False)},
+    "discipline_formula": {"kind": ("str", True), "text": ("str", True), "source": ("str", False)},
     # CAL-01e: club running-cost figures (ExpenseCalculator via FinanceRules)
     # ECO-08 (D73, ECONOMY_1965 §4.1): a money figure's year and money (absent = 1888 pounds); ratios carry neither
     "finance_rule": {"id": ("str", True), "value": ("num", True), "baseYear": ("int", False),
@@ -1445,6 +1453,7 @@ PACK_FILES = {
     "inbox/delegation.json": ("delegation_rule", None),
     "help/letter_help.json": ("letter_help", None),
     "discipline/rules.json": ("discipline_rule", "discipline-rule"),
+    "discipline/bodies.json": ("discipline_body", "discipline-body"),
     "finances/rules.json": ("finance_rule", "finance-rule"),
     "finances/bank_rate.json": ("bank_rate", None),
     "finances/league_distributions.json": ("league_distribution", None),

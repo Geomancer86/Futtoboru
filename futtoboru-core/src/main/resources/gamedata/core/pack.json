@@ -34,6 +34,7 @@
     "contracts/advice.json",
     "morale/rules.json",
     "discipline/rules.json",
+    "discipline/bodies.json",
     "countries.json",
     "currencies.json",
     "exchange_rates.json",

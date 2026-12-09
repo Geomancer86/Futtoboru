@@ -21,6 +21,7 @@ class ArgentineTribunalLetterTests extends BaseTest {
         FaCase c = new FaCase();
         c.setKind(FaCommissions.VIOLENT);
         c.setMatches(15);
+        c.setOffenceDate(LocalDateTime.of(year, 5, 1, 0, 0));
         c.setHearingDate(LocalDateTime.of(year, 6, 10, 0, 0));
         c.setBanUntil(LocalDateTime.of(year, 9, 20, 0, 0));
         return c;
@@ -36,6 +37,22 @@ class ArgentineTribunalLetterTests extends BaseTest {
         assertTrue(m.getPlainTextMessage().contains("el tribunal de disciplina le aplico 15 fechas de suspension a"),
                 m.getPlainTextMessage());
         assertFalse(m.getPlainTextMessage().contains("commission"));
+    }
+
+    @Test
+    void argentineComplaintGoesToTheTribunalNotTheFa() {
+        DisciplineBodies body = DisciplineBodies.forCountry("argentina");
+        FaCase c = caseOf(1969);
+        c.setOffenceDate(LocalDateTime.of(1969, 5, 1, 0, 0));
+        Message m = FaCommissions.complaintLetter(new com.rndmodgames.futtoboru.system.SaveGame(), c, new Player(),
+                LocalDateTime.of(1969, 5, 1, 0, 0), body);
+        assertTrue(m.getTitle().contains("Tribunal de Penas de la AFA"), m.getTitle());
+        assertTrue(m.getPlainTextMessage().contains("Tribunal de Penas de la AFA"), m.getPlainTextMessage());
+        assertFalse(m.getPlainTextMessage().contains("Football Association"));
+        assertFalse(m.getPlainTextMessage().contains("commission"));
+        Message eng = FaCommissions.complaintLetter(new com.rndmodgames.futtoboru.system.SaveGame(), caseOf(1889),
+                new Player(), LocalDateTime.of(1889, 1, 1, 0, 0), DisciplineBodies.forCountry("england"));
+        assertTrue(eng.getPlainTextMessage().contains("Football Association"));
     }
 
     @Test
