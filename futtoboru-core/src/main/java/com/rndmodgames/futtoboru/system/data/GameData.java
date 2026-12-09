@@ -852,8 +852,10 @@ public class GameData {
         // CAREER-07: a secretary's background (starting differences)
         spec("career_background", "id", "str!", "name", "str!", "fame", "int!", "physical", "int!", "technical", "int!",
                 "mental", "int!", "keeper", "int!", "committee", "int!", "press", "int!", "players", "int!",
-                "network", "strs!", "weight", "int!", "confidence", "enum:data_confidence!", "sources", "strs!",
-                "notes", "str");
+                "network", "strs!", "weight", "int!",
+                // REV65-05: era gate (rung secretary|manager, dated, optional country, default of its rung), as validate.py
+                "rung", "str", "from", "date", "until", "date", "country", "refs:country", "default", "bool",
+                "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
         // CHARITY-01: a local charity cup (its clubs, the month its rounds start) and one tuning number for the cups
         spec("charity_cup", "id", "str!", "name", "str!", "region", "str!", "charity", "str!", "founded", "int",
                 "clubs", "refs:club!", "startMonth", "int!", "from", "int!", "to", "int", "confidence",
@@ -912,6 +914,8 @@ public class GameData {
         // NAT-02 (2.5): the national job of a body from a day
         spec("national_posts", "id", "str!", "body", "str!", "from", "date!", "until", "date",
                 "posts", "list:national_post!", "budget", "obj:national_budget", "dualRole", "enum:dual_role!",
+                // ASM-11: the office kinds (president, executive) of the appointing body he may not hold with the post
+                "conflicts", "strs",
                 "friendlyRule", "enum:friendly_rule!", "confidence", "enum:data_confidence!", "sources", "strs!",
                 "notes", "str");
         spec("national_post", "id", "enum:national_post_role!", "count", "int!", "appointedBy",

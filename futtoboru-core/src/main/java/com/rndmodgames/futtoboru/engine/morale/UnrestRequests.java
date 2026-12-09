@@ -480,6 +480,15 @@ public final class UnrestRequests {
 
     // ------------------------------------------------------------------------------------------------ letter
 
+    private static final String SAID_PREFIX = "He ";
+    private static final String REQUEST_KEY = "gp02_text";
+    private static final String REQUEST_KEY_SAID = "gp02_text_said";
+
+    /** ENGREV-06: a reason that already begins "He says" is not led in by "He says:" again */
+    public static String requestTextKey(String reason) {
+        return reason.startsWith(SAID_PREFIX) ? REQUEST_KEY_SAID : REQUEST_KEY;
+    }
+
     private static Message letter(UnrestRequest r, Player p, LocalDateTime today) {
         String name = TeamSheets.nameOf(p);
         Message m = new Message();
@@ -489,7 +498,7 @@ public final class UnrestRequests {
         String reason = reasonText(r.getReason());
         if (UnrestRequest.TRANSFER.equals(r.getKind())) {
             m.setTitle(LanguageModLoader.format("gp02_title", name));
-            m.setPlainTextMessage(LanguageModLoader.format("gp02_text", name, reason));
+            m.setPlainTextMessage(LanguageModLoader.format(requestTextKey(reason), name, reason));
         } else if (UnrestRequest.HOME.equals(r.getKind())) {
             m.setTitle(LanguageModLoader.format("unrest_title_home", name));
             m.setPlainTextMessage(LanguageModLoader.format("unrest_text_home", name, reason));

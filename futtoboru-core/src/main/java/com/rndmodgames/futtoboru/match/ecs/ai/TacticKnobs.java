@@ -83,7 +83,11 @@ public final class TacticKnobs {
         // spot for the ball side and space (freedom), the wide man who cuts inside shoots more (wShot) and carries the
         // ball in toward goal (cutInside)
         CHASER("chaser"), OUTLET_WEIGHT("outletWeight"), TARGET_WEIGHT("targetWeight"), FREEDOM("freedom"),
-        W_SHOT("wShot"), CUT_INSIDE("cutInside");
+        W_SHOT("wShot"), CUT_INSIDE("cutInside"),
+        // REV65-11 (appended likewise): per slot only, the disc moved off its spot on the tactics board: the offset of
+        // the slot's anchor toward the goal attacked (a share of half the length) and to the left attacking (a share of
+        // half the width), read by OffBallRole#anchor on every shape
+        SLOT_DEPTH("slotDepth"), SLOT_LATERAL("slotLateral");
 
         public final String id;
 

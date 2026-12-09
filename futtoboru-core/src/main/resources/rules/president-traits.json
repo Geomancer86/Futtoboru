@@ -1,0 +1,20 @@
+{
+  "_comment": "ASM-20 (D89, D30): the traits of an AI president. Each office-holder is dealt `each` traits from this list by a seeded draw (body + holder); a trait answers some of the vision questions of rules/vision-quiz.json the way it would (a or b), the rest are drawn as before. `proposal` shifts what an AI president tables by his stated vision axis: `need` is added to the line the blocs' mean need for places must clear before he tables growth, `growth` multiplies the share he grows the league by. Every number is a placeholder for review. Words: president_trait_<id>.",
+  "confidence": "placeholder",
+  "each": 2,
+  "traits": [
+    { "id": "populist",       "answers": { "places": "a", "nation": "b", "derbies": "a" } },
+    { "id": "businessman",    "answers": { "gates": "b", "wages": "b", "places": "b" } },
+    { "id": "reformer",       "answers": { "wages": "a", "gates": "a", "derbies": "b" } },
+    { "id": "traditionalist", "answers": { "nation": "a", "derbies": "b" } },
+    { "id": "provincial",     "answers": { "places": "a", "nation": "b", "wages": "a" } },
+    { "id": "technocrat",     "answers": { "nation": "a", "places": "b", "gates": "a" } }
+  ],
+  "proposal": {
+    "lower":       { "need": -0.20, "growth": 1.5 },
+    "fans":        { "need": -0.10, "growth": 1.25 },
+    "fair":        { "need":  0.00, "growth": 1.0 },
+    "earning":     { "need":  0.15, "growth": 0.75 },
+    "competitive": { "need":  0.30, "growth": 0.5 }
+  }
+}

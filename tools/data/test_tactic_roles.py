@@ -50,3 +50,12 @@ def test_bad_row_is_rejected(pack):
     for needle in ("not a place", "duplicate role", "`duty`", "not in the language bundles", "`fromSeason`",
                    "not an era event", "`instant`"):
         assert needle in errors, (needle, errors)
+
+
+def test_disc_offset_bounds_are_checked(pack):
+    """REV65-11: the tactics board's disc offset bounds are numbers in (0, 0.5]."""
+    def change(d):
+        d["discOffset"] = {"depth": 0, "lateral": "wide", "speed": 1}
+    errors = " ".join(str(e) for e in edit(pack, change))
+    for needle in ("`discOffset.depth`", "`discOffset.lateral`", "unknown field `speed`"):
+        assert needle in errors, (needle, errors)

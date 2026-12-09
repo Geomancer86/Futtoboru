@@ -1107,7 +1107,7 @@ public final class CommitteeManager {
         if (c.getCupTiesExpected() > 0) {
             lines.add(LanguageModLoader.getValue("committee_exp_cup"));
         }
-        if (isAllianceLeague(game, league)) { // ALL-01e: an Alliance committee wants the League
+        if (isAllianceLeague(game, league) && com.rndmodgames.futtoboru.engine.season.Leagues.pyramidOf(game, league) == null) { // ALL-01e: an Alliance committee wants the League; ENGREV-01: a division of the League's own pyramid does not
             lines.add(LanguageModLoader.getValue("committee_exp_apply_league"));
         }
         lines.addAll(RouteGoals.lines(game, c)); // ARG67-10

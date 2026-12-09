@@ -699,10 +699,20 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
      * not the one played (the roles sit on that shape's slots): the knobs as they were.
      */
     static TacticKnobs withRoles(TacticKnobs knobs, com.rndmodgames.futtoboru.data.Tactic tactic, TacticEffect effect) {
-        if (tactic == null || effect.roles().isEmpty() || playedShape(tactic.getShape(), effect) != tactic.getShape()) {
+        if (tactic == null || (effect.roles().isEmpty() && !tactic.hasOffsets())
+                || playedShape(tactic.getShape(), effect) != tactic.getShape()) {
             return knobs;
         }
         Map<Integer, Map<String, Double>> slots = new TreeMap<>();
+        for (int s = 1; s < TacticKnobs.SLOTS && tactic.hasOffsets(); s++) {
+            // REV65-11: the discs moved off their spots on the board (the keeper keeps his goal)
+            if (tactic.hasOffset(s)) {
+                Map<String, Double> k = new TreeMap<>();
+                k.put(TacticKnobs.Knob.SLOT_DEPTH.id, tactic.offsetDepth(s));
+                k.put(TacticKnobs.Knob.SLOT_LATERAL.id, tactic.offsetLateral(s));
+                slots.put(s, k);
+            }
+        }
         for (TacticEffect.SlotRole r : effect.roles()) {
             Map<String, Double> k = new TreeMap<>();
             for (Map.Entry<String, Double> e : r.knobs().entrySet()) {
@@ -714,6 +724,10 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
             }
             if (r.duty() != null) {
                 k.put(TacticKnobs.Knob.ROLE_DUTY.id, (double) Shape.Duty.valueOf(r.duty()).code());
+            }
+            Map<String, Double> offset = slots.get(r.slot());
+            if (offset != null) {
+                k.putAll(offset);
             }
             slots.put(r.slot(), k);
         }

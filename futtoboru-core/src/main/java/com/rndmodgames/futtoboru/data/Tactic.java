@@ -47,6 +47,12 @@ public class Tactic implements Serializable {
      * save has none: every slot plays the shape's own duty). Roles sit on the tactic's slots, not on the man.
      */
     private TreeMap<String, String> roles = new TreeMap<>();
+    /**
+     * REV65-11: slot index of the shape ("3") -> the disc's offset from its spot, "depth,lateral" in hundredths of half
+     * the length and half the width ("4,-10"); sparse, optional (an old save has none: every man stands on his spot).
+     * Like the roles, the offset sits on the tactic's slot, not on the man.
+     */
+    private TreeMap<String, String> offsets = new TreeMap<>();
     /** When it was made (game date); optional. */
     private LocalDateTime created;
 
@@ -78,6 +84,7 @@ public class Tactic implements Serializable {
         c.settings = new TreeMap<>(settingsMap());
         c.notes = new TreeMap<>(notesMap());
         c.roles = new TreeMap<>(rolesMap());
+        c.offsets = new TreeMap<>(offsetsMap());
         return c;
     }
 
@@ -168,9 +175,71 @@ public class Tactic implements Serializable {
         return Collections.unmodifiableMap(rolesMap());
     }
 
-    /** True when nothing but the shape is chosen (every setting plays its default, no notes, no roles). */
+    /** REV65-11: the offset of slot {@code slot}'s disc toward the goal attacked, a share of half the length (0: none). */
+    public double offsetDepth(int slot) {
+        return offsetPart(slot, 0);
+    }
+
+    /** REV65-11: the offset of slot {@code slot}'s disc to the left (attacking), a share of half the width (0: none). */
+    public double offsetLateral(int slot) {
+        return offsetPart(slot, 1);
+    }
+
+    /** REV65-11: true when slot {@code slot}'s disc stands off its spot. */
+    public boolean hasOffset(int slot) {
+        return offsetsMap().containsKey(Integer.toString(slot));
+    }
+
+    /** REV65-11: true when some disc stands off its spot. */
+    public boolean hasOffsets() {
+        return !offsetsMap().isEmpty();
+    }
+
+    /**
+     * REV65-11: moves slot {@code slot}'s disc off its spot, kept in hundredths (the caller clamps it to the bounds);
+     * both 0 puts him back on his spot (nothing stored).
+     */
+    public void setOffset(int slot, double depth, double lateral) {
+        if (slot < 0 || slot >= TeamShape.SLOTS) {
+            return;
+        }
+        long d = Math.round(depth * 100);
+        long l = Math.round(lateral * 100);
+        if (d == 0 && l == 0) {
+            offsetsMap().remove(Integer.toString(slot));
+        } else {
+            offsetsMap().put(Integer.toString(slot), d + "," + l);
+        }
+    }
+
+    /** REV65-11: the offsets set (slot index as text -> "depth,lateral" in hundredths), read-only. */
+    public Map<String, String> getOffsets() {
+        return Collections.unmodifiableMap(offsetsMap());
+    }
+
+    private double offsetPart(int slot, int part) {
+        String v = offsetsMap().get(Integer.toString(slot));
+        if (v == null) {
+            return 0;
+        }
+        String[] parts = v.split(",");
+        try {
+            return parts.length == 2 ? Integer.parseInt(parts[part].trim()) / 100.0 : 0;
+        } catch (NumberFormatException e) {
+            return 0; // a damaged save: he stands on his spot
+        }
+    }
+
+    /** True when nothing but the shape is chosen (every setting plays its default, no notes, no roles, no offsets). */
     public boolean isPlain() {
-        return settingsMap().isEmpty() && notesMap().isEmpty() && rolesMap().isEmpty();
+        return settingsMap().isEmpty() && notesMap().isEmpty() && rolesMap().isEmpty() && offsetsMap().isEmpty();
+    }
+
+    private TreeMap<String, String> offsetsMap() {
+        if (offsets == null) {
+            offsets = new TreeMap<>();
+        }
+        return offsets;
     }
 
     private TreeMap<String, String> rolesMap() {
@@ -224,6 +293,10 @@ public class Tactic implements Serializable {
                 rolesMap().remove(key);
             }
         }
+        // REV65-11: a disc moved off its spot goes back to it when the shape changes (the spots differ)
+        if (old != getShape()) {
+            offsetsMap().clear();
+        }
     }
 
     public LocalDateTime getCreated() {
@@ -245,14 +318,15 @@ public class Tactic implements Serializable {
         }
         return Objects.equals(id, t.id) && Objects.equals(name, t.name) && getShape() == t.getShape()
                 && settingsMap().equals(t.settingsMap()) && notesMap().equals(t.notesMap())
-                && rolesMap().equals(t.rolesMap())
+                && rolesMap().equals(t.rolesMap()) && offsetsMap().equals(t.offsetsMap())
                 && Objects.equals(created, t.created);
     }
 
     @Override
     public int hashCode() {
         int h = Objects.hash(id, name, getShape(), settingsMap(), notesMap(), created);
-        return rolesMap().isEmpty() ? h : 31 * h + rolesMap().hashCode(); // TAC66-09: no roles hashes as before
+        h = rolesMap().isEmpty() ? h : 31 * h + rolesMap().hashCode(); // TAC66-09: no roles hashes as before
+        return offsetsMap().isEmpty() ? h : 31 * h + offsetsMap().hashCode(); // REV65-11: likewise
     }
 
     @Override

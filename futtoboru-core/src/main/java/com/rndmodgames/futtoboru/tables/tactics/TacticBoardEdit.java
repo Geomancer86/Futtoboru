@@ -39,7 +39,8 @@ public final class TacticBoardEdit implements TacticBoardPanel.Controller {
 
     private static final int UNDO_DEPTH = 10;
 
-    private record Snapshot(TeamShape shape, List<Long> eleven, Long captain, List<Long> bench) {
+    /** REV65-11: {@code offsets} the tactic's discs off their spots ([slot] = {depth, lateral}) before the move */
+    private record Snapshot(TeamShape shape, List<Long> eleven, Long captain, List<Long> bench, double[][] offsets) {
     }
 
     private final Club club;
@@ -222,8 +223,95 @@ public final class TacticBoardEdit implements TacticBoardPanel.Controller {
             committee = LanguageModLoader.format("tb_inspect_committee",
                     picked == null ? LanguageModLoader.getValue("tac_board_no_man") : TeamSheets.nameOf(picked));
         }
+        // REV65-11: where his disc stands against its spot, and what that gives and costs, in words
+        String offset = null;
+        boolean moved = t.hasOffset(slot);
+        if (slot > 0) {
+            RoleCatalogue bounds = RoleCatalogue.loadDefault();
+            offset = moved ? TacticBoardInspector.offsetLine(TacticBoardModel.engineShape(t.getShape()).slot(slot)
+                    .lateral(), t.offsetDepth(slot), t.offsetLateral(slot), bounds.offsetDepthBound(),
+                    bounds.offsetLateralBound()) : closed() == null ? LanguageModLoader.getValue("tb_offset_home") : null;
+        }
         return new TacticBoardPanel.Inspect(slot, placeWord, roleLine, duties, manLine, orders, ordersNote, best,
-                committee);
+                committee, offset, moved && offset != null);
+    }
+
+    // ------------------------------------------------------------------------- REV65-11: the disc off its spot
+
+    @Override
+    public boolean movesDiscs() {
+        return true;
+    }
+
+    @Override
+    public String nudge(int slot, double depth, double lateral) {
+        String closed = closed();
+        if (closed != null) {
+            return closed;
+        }
+        if (slot <= 0 || slot >= TeamShape.SLOTS) {
+            return LanguageModLoader.getValue("tb_offset_keeper");
+        }
+        Tactic t = tactic.get();
+        RoleCatalogue bounds = RoleCatalogue.loadDefault();
+        double d = TacticBoardInspector.clampOffset(t.offsetDepth(slot) + depth, bounds.offsetDepthBound());
+        double l = TacticBoardInspector.clampOffset(t.offsetLateral(slot) + lateral, bounds.offsetLateralBound());
+        // and on the pitch as the match plays it (a forward on the front line goes no further up)
+        com.rndmodgames.futtoboru.match.ecs.body.Shape.Slot spot = TacticBoardModel.engineShape(t.getShape()).slot(slot);
+        d = TacticBoardInspector.clampOffset(d, Math.max(0, Math.min(Math.abs(d),
+                d > 0 ? 1 - spot.depth() : spot.depth() - 0.02)));
+        l = TacticBoardInspector.clampOffset(l, Math.max(0, Math.min(Math.abs(l), l > 0
+                ? com.rndmodgames.futtoboru.match.ecs.body.Shape.OFFSET_LATERAL_MAX - spot.lateral()
+                : spot.lateral() + com.rndmodgames.futtoboru.match.ecs.body.Shape.OFFSET_LATERAL_MAX)));
+        if (d == t.offsetDepth(slot) && l == t.offsetLateral(slot)) {
+            return LanguageModLoader.getValue(depth == 0 && lateral == 0 ? "tb_offset_still" : "tb_offset_edge");
+        }
+        remember();
+        writeOffset(t, slot, d, l);
+        String line = TacticBoardInspector.offsetLine(TacticBoardModel.engineShape(t.getShape()).slot(slot).lateral(),
+                d, l, bounds.offsetDepthBound(), bounds.offsetLateralBound());
+        lastDone = line == null ? LanguageModLoader.format("tb_offset_back", place(slot))
+                : LanguageModLoader.format("tb_offset_done", place(slot), line);
+        return null;
+    }
+
+    @Override
+    public String resetOffset(int slot) {
+        String closed = closed();
+        if (closed != null) {
+            return closed;
+        }
+        Tactic t = tactic.get();
+        if (!t.hasOffset(slot)) {
+            return LanguageModLoader.getValue("tb_offset_still");
+        }
+        remember();
+        writeOffset(t, slot, 0, 0);
+        lastDone = LanguageModLoader.format("tb_offset_back", place(slot));
+        return null;
+    }
+
+    /**
+     * Writes a disc's offset on the tactic the board draws. On the team sheet screens that is the sheet's own tactic
+     * (a sheet with none takes it first, so the offset is kept) and the library tactic in force follows it, so the
+     * next sync from the library ({@code TacticLibrary.followSheet}) keeps the disc where the player left it. On the
+     * tactics screen it is the copy being edited, saved with the rest.
+     */
+    private void writeOffset(Tactic t, int slot, double depth, double lateral) {
+        t.setOffset(slot, depth, lateral);
+        TeamSheet s = sheet.get();
+        boolean sheetOwn = s != null && s.hasTactic() && s.getTactic() == t;
+        if (s != null && !s.hasTactic() && tactic.get() != t && s.getShape() == t.getShape()) {
+            s.applyTactic(t); // the board drew the sheet's plain tactic (a fresh one): the sheet carries it from now
+            sheetOwn = true;
+        }
+        if (sheetOwn && club != null) {
+            Tactic inForce = com.rndmodgames.futtoboru.engine.tactics.TacticLibrary.active(club);
+            if (inForce != null && inForce != t && inForce.getShape() == t.getShape()
+                    && java.util.Objects.equals(inForce.getId(), t.getId())) {
+                inForce.setOffset(slot, depth, lateral);
+            }
+        }
     }
 
     private static TacticBoardPanel.Order order(String id, String labelKey, boolean on, String greyedWhy) {
@@ -380,11 +468,19 @@ public final class TacticBoardEdit implements TacticBoardPanel.Controller {
 
     private void remember() {
         TeamSheet s = sheet.get();
+        if (s == null) {
+            return;
+        }
         List<Long> eleven = new ArrayList<>();
         for (int i = 0; i < TeamShape.SLOTS; i++) {
             eleven.add(s.getPlayerId(i));
         }
-        undo.push(new Snapshot(s.getShape(), eleven, s.getCaptainId(), s.getBench()));
+        Tactic t = tactic.get();
+        double[][] offsets = new double[TeamShape.SLOTS][];
+        for (int i = 0; i < TeamShape.SLOTS; i++) {
+            offsets[i] = new double[] {t.offsetDepth(i), t.offsetLateral(i)};
+        }
+        undo.push(new Snapshot(s.getShape(), eleven, s.getCaptainId(), s.getBench(), offsets));
         while (undo.size() > UNDO_DEPTH) {
             undo.removeLast();
         }
@@ -413,6 +509,14 @@ public final class TacticBoardEdit implements TacticBoardPanel.Controller {
         }
         s.setCaptainId(shot.captain());
         s.setBench(shot.bench());
+        Tactic t = tactic.get();
+        if (t.getShape() == shot.shape()) { // REV65-11: the discs back where they stood
+            for (int i = 0; i < TeamShape.SLOTS; i++) {
+                if (t.offsetDepth(i) != shot.offsets()[i][0] || t.offsetLateral(i) != shot.offsets()[i][1]) {
+                    writeOffset(t, i, shot.offsets()[i][0], shot.offsets()[i][1]);
+                }
+            }
+        }
         return LanguageModLoader.getValue("tac_board_undone");
     }
 }

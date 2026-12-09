@@ -17,7 +17,7 @@
       "club": "estudiantes-la-plata",
       "from": "1967-01-01",
       "until": "1970-12-31",
-      "settings": {"backs": "offsideTrap", "setPieces": "freeKickSpecialist", "defence": "combined"},
+      "settings": {"backs": "offsideTrap", "setPieces": "freeKickSpecialist", "defence": "combined", "leadPlay": "spoil"},
       "markDanger": true,
       "tags": ["offside trap", "set pieces", "antifutbol", "study the opponent"],
       "roles": ["ball-winner"],

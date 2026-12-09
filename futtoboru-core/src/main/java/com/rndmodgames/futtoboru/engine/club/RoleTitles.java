@@ -114,6 +114,11 @@ public final class RoleTitles {
                 RandomSource.seeded(seed));
     }
 
+    /** @return the highest rung a club of the country may hold on the day (REV65-05: the New Career background list), or null */
+    public static String ladderRungAt(String country, LocalDate day) {
+        return ladder().rungAt(country, day);
+    }
+
     /** @return the ladder of the loaded packs (parsed once per loaded data; MGR-10: the New Game card) */
     static synchronized Ladder ladder() {
         DatabaseLoader loader = DatabaseLoader.getInstance();

@@ -165,4 +165,13 @@ class RecordsScreenLayoutTest extends BaseTest {
         assertEquals(1, text.split(mine.getName(), -1).length > 1 ? 1 : 0, "the club that dismissed him is named: " + text);
         assertFalse(text.contains("career_") || text.contains("{"), text);
     }
+
+    /** ENGREV-14: no "Seasons served 0" line before a season is served; the line shows once one has been */
+    @Test
+    void seasonsServedLineHidesAtZero() {
+        String label = com.rndmodgames.localization.LanguageModLoader.getValue("career_seasons");
+        assertFalse(textOf(ClubRecordsPanel.career(world.game)).contains(label));
+        Career.seasonServed(world.game, mine);
+        assertTrue(textOf(ClubRecordsPanel.career(world.game)).contains(label));
+    }
 }

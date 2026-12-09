@@ -2,6 +2,11 @@
   "version": 1,
   "confidence": "placeholder",
   "notes": "TAC66-09 (D84 Q-2): dated roles per place kind (TACTICS_MODERN.md section 2). A role is set on a slot of a tactic's shape, not on a man; a slot with no role plays its shape's own duty. `places` are place ids of era/positions.json (a slot admits a role when one of those places reads the slot's stored position). `duty` is a match.ecs.body.Shape.Duty name (absent: the shape's own); `knobs` are per-man deltas (TAC66-10: the ECS anchors read `duty` and `width` per slot; TAC66-11: the ECS engine plays `chaser`, `outletWeight`, `targetWeight`, `freedom`, `wShot`, `cutInside` and the slot's `crossEarly`); `instant` (attack, defence) is the instant result's multiplier for one man in the role (absent: 1; TAC66-10). Gates: fromSeason/untilSeason/countryFrom and eraFrom/eraUntil (an event of era/events.json) as the steps of options.json. All dates and numbers are placeholders (D30).",
+  "discOffset": {
+    "depth": 0.10,
+    "lateral": 0.20,
+    "notes": "REV65-11: how far the player may drag a disc off its slot's spot on the tactics board, as shares of half the pitch length (toward either goal) and half its width; the ECS anchor of the slot moves by the offset. Placeholder (D30)."
+  },
   "roles": [
     {
       "id": "stay-back",

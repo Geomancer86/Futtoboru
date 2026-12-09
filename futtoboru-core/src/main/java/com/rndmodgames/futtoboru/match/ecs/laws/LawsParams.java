@@ -178,6 +178,13 @@ public final class LawsParams {
     public double wasteCautionChance = 0.08;
     /** TAC66-08 (placeholder D30): the most cautions for time-wasting one side takes in a match (no more draws). */
     public int maxWasteCautions = 2;
+
+    /**
+     * TAC66-28 (placeholder D30): the stall (restartDelayS, seconds) at which {@link #wasteCautionChance} applies; a
+     * longer stall (spoiling) draws the referee's caution in proportion, a shorter one less. The "waste time" step
+     * (8 s) is the reference, so it plays as before.
+     */
+    public double wasteCautionRefSeconds = 8.0;
     /** TAC66-08 (placeholder D30): a cautioned side keeps this share of its time-wasting delay for each caution. */
     public double cautionedDelayShare = 0.5;
 

@@ -436,6 +436,194 @@ final class AiContext {
         return s != TeamTacticsComponent.NO_SLOT && s > 0 && an.duty(s) != null && an.duty(s).sweeps();
     }
 
+    /** TAC66-25: the season's overlap strength (brains.json {@code overlap} rows), read once. */
+    private double overlapStrength = Double.NaN;
+    /** TAC66-25: per side, the tick the overlap below was worked out for, and its overlapper, cover and carrier. */
+    private final long[] overlapTick = {-1, -1};
+    private final int[] overlapRunner = {-1, -1};
+    private final int[] overlapCover = {-1, -1};
+    private final int[] overlapCarrier = {-1, -1};
+
+    /** TAC66-25: how fully a side plays the overlapping full back this season (0: before the first row, no pattern). */
+    double overlapStrength() {
+        if (Double.isNaN(overlapStrength)) {
+            overlapStrength = p.brains.overlap().strength(world.params().rules.seasonStartYear());
+        }
+        return overlapStrength;
+    }
+
+    /** TAC66-25: side t's overlapping full back this tick (AI order), -1 when none is on. No draws. */
+    int overlapRunner(int t) {
+        overlap(t);
+        return overlapRunner[t];
+    }
+
+    /** TAC66-25: the holding man who drops into side t's overlapper's space this tick, -1 when none. */
+    int overlapCover(int t) {
+        overlap(t);
+        return overlapCover[t];
+    }
+
+    /** TAC66-25: the man on the ball the overlapper runs past this tick, -1 when none. */
+    int overlapCarrier(int t) {
+        overlap(t);
+        return overlapCarrier[t];
+    }
+
+    /**
+     * TAC66-25: works out side t's overlap once a tick. On when the season has a strength, the side plays a shape
+     * with anchors, the ball is in play at the feet ({@link #MAN_ON_BALL_M}) of one of its halves or forwards in the
+     * other half at least {@code wideM} from the middle, and a full back with the OVERLAP duty plays on that flank
+     * (the nearest such). The cover is the holding centre half nearest the full back's spot, who slides across (a half
+     * in midfield would leave a 4-2-4 with one), else the linking or screening half on that flank (not the carrier).
+     * A side without the duty never has one, so it plays bit for bit as before.
+     */
+    private void overlap(int t) {
+        long now = world.tickCount();
+        if (overlapTick[t] == now) {
+            return;
+        }
+        overlapTick[t] = now;
+        overlapRunner[t] = -1;
+        overlapCover[t] = -1;
+        overlapCarrier[t] = -1;
+        TeamTacticsComponent tc = tactics[t];
+        com.rndmodgames.futtoboru.match.ecs.body.Shape.Anchors an = tc.anchors();
+        if (an == null || overlapStrength() <= 0 || poss == null || poss.held || poss.lastTouchTeam != t
+                || !play.inPlay()) {
+            return;
+        }
+        int carrier = byIndex(poss.lastTouchIndex);
+        if (carrier < 0 || side[carrier] != t || !onField(carrier) || athlete[carrier].isKeeper()
+                || AiGeometry.dist(body[carrier].x, body[carrier].y, ball.x, ball.y) >= MAN_ON_BALL_M) {
+            return;
+        }
+        int s = tc.attackSign;
+        double cx = s * body[carrier].x;
+        double cy = s * body[carrier].y;
+        int cs = tc.slotOf[body[carrier].slot];
+        com.rndmodgames.futtoboru.match.ecs.ai.brain.OverlapKnobs k = p.brains.overlap();
+        if (cx <= 0 || Math.abs(cy) < k.wideM() || cs == TeamTacticsComponent.NO_SLOT
+                || lineOf(t, cs) == com.rndmodgames.futtoboru.data.Position.Line.BACK
+                || lineOf(t, cs) == com.rndmodgames.futtoboru.data.Position.Line.GOAL) {
+            return;
+        }
+        int runner = -1;
+        double best = Double.MAX_VALUE;
+        for (int q = 0; q < cached; q++) {
+            if (q == carrier || side[q] != t || !onField(q)) {
+                continue;
+            }
+            int sq = tc.slotOf[body[q].slot];
+            if (sq == TeamTacticsComponent.NO_SLOT || sq == 0 || an.duty(sq) == null || !an.duty(sq).overlaps()
+                    || tc.slot(sq).lateral() * cy <= 0) {
+                continue;
+            }
+            double d = AiGeometry.dist(body[q].x, body[q].y, body[carrier].x, body[carrier].y);
+            if (d < best) {
+                best = d;
+                runner = q;
+            }
+        }
+        if (runner < 0) {
+            return;
+        }
+        com.rndmodgames.futtoboru.match.ecs.body.Shape.Slot rs = tc.slot(tc.slotOf[body[runner].slot]);
+        int cover = -1;
+        double bestCover = Double.MAX_VALUE;
+        for (int q = 0; q < cached; q++) {
+            if (q == carrier || q == runner || side[q] != t || !onField(q)) {
+                continue;
+            }
+            int sq = tc.slotOf[body[q].slot];
+            com.rndmodgames.futtoboru.match.ecs.body.Shape.Duty d = sq == TeamTacticsComponent.NO_SLOT || sq == 0
+                    ? null : an.duty(sq);
+            if (d == null) {
+                continue;
+            }
+            com.rndmodgames.futtoboru.match.ecs.body.Shape.Slot sl = tc.slot(sq);
+            double score;
+            if (d == com.rndmodgames.futtoboru.match.ecs.body.Shape.Duty.LINK
+                    || d == com.rndmodgames.futtoboru.match.ecs.body.Shape.Duty.SCREEN) {
+                if (sl.lateral() * rs.lateral() < 0) {
+                    continue; // a half on the other flank stays
+                }
+                score = COVER_HALF_PENALTY;
+            } else if (d == com.rndmodgames.futtoboru.match.ecs.body.Shape.Duty.HOLD) {
+                score = 0;
+            } else {
+                continue;
+            }
+            score += AiGeometry.dist(sl.depth() * hl, sl.lateral() * hw, rs.depth() * hl, rs.lateral() * hw);
+            if (score < bestCover) {
+                bestCover = score;
+                cover = q;
+            }
+        }
+        overlapRunner[t] = runner;
+        overlapCover[t] = cover;
+        overlapCarrier[t] = carrier;
+    }
+
+    /** TAC66-25 (placeholder D30): a half covers the overlapper only when no holding centre half can. */
+    static final double COVER_HALF_PENALTY = 100;
+
+    /** TAC66-24: the season's man-marking strength (brains.json {@code manMarking} rows), read once. */
+    private double markStrength = Double.NaN;
+
+    /** TAC66-24: how wholly a MARK slot plays man for man this season (0: the TAC65-06 stopper). */
+    double markStrength() {
+        if (Double.isNaN(markStrength)) {
+            markStrength = p.brains.sweeper().markStrength(world.params().rules.seasonStartYear());
+        }
+        return markStrength;
+    }
+
+    /** TAC66-24: true when player j plays a MARK slot ({@code Shape.Duty#marksTight}: stopper, the bolt's markers). */
+    boolean markSlot(int j) {
+        TeamTacticsComponent tc = tactics[side[j]];
+        com.rndmodgames.futtoboru.match.ecs.body.Shape.Anchors an = tc.anchors();
+        if (an == null) {
+            return false;
+        }
+        int s = tc.slotOf[body[j].slot];
+        return s != TeamTacticsComponent.NO_SLOT && s > 0 && an.duty(s) != null && an.duty(s).marksTight();
+    }
+
+    /**
+     * TAC66-24: the strength with which player j marks his man this tick: the season's {@link #markStrength()} when he
+     * plays a MARK slot and has a duty man on the field, else 0 (he plays his zone as before). No draws.
+     */
+    double manMarking(int j) {
+        double s = markStrength();
+        if (s <= 0 || j >= duty.length || duty[j] < 0 || !onField(duty[j]) || !markSlot(j)) {
+            return 0;
+        }
+        return s;
+    }
+
+    /**
+     * TAC66-24: true when the man player j marks has the ball at his feet (he touched it last and it is within
+     * {@link #MAN_ON_BALL_M} of him): the marker closes him down. No draws.
+     */
+    boolean manOnBall(int j) {
+        int m = j < duty.length ? duty[j] : -1;
+        return m >= 0 && poss.lastTouchIndex == index[m]
+                && AiGeometry.dist(body[m].x, body[m].y, ball.x, ball.y) < MAN_ON_BALL_M;
+    }
+
+    /** TAC66-24 (placeholder D30): the ball is at a man's feet within this many metres of him. */
+    static final double MAN_ON_BALL_M = 3.0;
+
+    /** TAC66-24: true when the ball is within {@link #MAN_NEAR_BALL_M} of the man player j marks (he may help). */
+    boolean manNearBall(int j) {
+        int m = j < duty.length ? duty[j] : -1;
+        return m >= 0 && AiGeometry.dist(body[m].x, body[m].y, ball.x, ball.y) < MAN_NEAR_BALL_M;
+    }
+
+    /** TAC66-24 (placeholder D30): a man-marker is a second man to the ball only this near his own man. */
+    static final double MAN_NEAR_BALL_M = 12.0;
+
     /**
      * TAC66-23: the libero's head start, in seconds of time-to-ball, in his side's ranking: {@code sweeperClaimS}
      * (brains.json) while the ball is the other side's or loose from it, not in a keeper's hands, in his half and
