@@ -139,11 +139,16 @@ public final class CallUps {
 
     /** NAT-12: the sourced fixtures plus the AI friendlies and tours of the coming weeks (none without window rows). */
     static List<Fixture> withAi(SaveGame game, LocalDate day, List<Fixture> sourced) {
-        List<Fixture> ai = AiWindows.upcoming(game, day, AiWindows.LOOKAHEAD_DAYS, sourced);
-        if (ai.isEmpty()) {
-            return sourced;
+        List<Fixture> base = sourced;
+        if (game != null && !game.getArrangedFriendlies().isEmpty()) { // NAT-18: the player's arranged matches
+            base = new ArrayList<>(sourced);
+            base.addAll(game.getArrangedFriendlies());
         }
-        List<Fixture> all = new ArrayList<>(sourced);
+        List<Fixture> ai = AiWindows.upcoming(game, day, AiWindows.LOOKAHEAD_DAYS, base);
+        if (ai.isEmpty()) {
+            return base;
+        }
+        List<Fixture> all = new ArrayList<>(base);
         all.addAll(ai);
         return all;
     }

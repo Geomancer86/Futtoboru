@@ -344,6 +344,8 @@ public class SaveGame implements Serializable {
     private List<com.rndmodgames.futtoboru.engine.internationals.NationalManagers.News> nationalManagerNews;
     /** NAT-14a (D88): the national post the player holds, with or without a club (saveVersion 16; null: none). */
     private com.rndmodgames.futtoboru.engine.internationals.NationalPost nationalPost;
+    /** NAT-18 (D88): the friendlies and tour matches the player's national manager arranged (optional; absent in older saves). */
+    private List<com.rndmodgames.futtoboru.engine.internationals.CallUps.Fixture> arrangedFriendlies;
     /** NAT-14b (D88): the national posts open for applications (optional; absent in older saves). */
     private List<com.rndmodgames.futtoboru.engine.internationals.NationalOffers.Vacancy> nationalVacancies;
     /** QOL-12: the secretary's pencil notes, by player id as text (optional; absent in older saves). */
@@ -1106,6 +1108,14 @@ public class SaveGame implements Serializable {
             nationalVacancies = new ArrayList<>();
         }
         return nationalVacancies;
+    }
+
+    /** @return the friendlies the player arranged, oldest first (never null, live list; NAT-18) */
+    public List<com.rndmodgames.futtoboru.engine.internationals.CallUps.Fixture> getArrangedFriendlies() {
+        if (arrangedFriendlies == null) {
+            arrangedFriendlies = new ArrayList<>();
+        }
+        return arrangedFriendlies;
     }
 
     /** @return the national post the player holds, or null (NAT-14a) */

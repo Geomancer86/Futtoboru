@@ -45,7 +45,7 @@ class NationalDeskLayoutTest extends SaveScreenHarness {
             openScreen(size[0], size[1]);
             open(GameScreenId.NATIONAL_DESK);
             for (String piece : new String[] { NationalDeskScreenTable.POST_NAME, NationalDeskScreenTable.STANDING_NAME,
-                    NationalDeskScreenTable.FIXTURES_NAME, NationalDeskScreenTable.SQUAD_NAME,
+                    NationalDeskScreenTable.FIXTURES_NAME, NationalDeskScreenTable.ARRANGE_NAME, NationalDeskScreenTable.SQUAD_NAME,
                     NationalDeskScreenTable.RESULTS_NAME }) {
                 assertNotNull(find(piece), piece + at);
             }
