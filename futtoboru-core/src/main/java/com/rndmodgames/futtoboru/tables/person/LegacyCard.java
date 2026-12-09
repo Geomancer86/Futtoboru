@@ -37,16 +37,16 @@ public final class LegacyCard {
             case Honours.PROMOTION -> "legacy_honour_promotion";
             default -> "legacy_honour_testimonial";
         };
-        return LanguageModLoader.format(key, Season.label(h.year()), club);
+        return LanguageModLoader.format(key, Season.shown(h.year()), club);
     }
 
     /** "Harry Jones, 9 seasons at Preston North End (1888-89 to now)" */
     static String tenureLine(Honours.Tenure t, boolean showClub) {
         String name = t.man() == null ? "" : ((t.man().getName() == null ? "" : t.man().getName()) + " "
                 + (t.man().getLastname() == null ? "" : t.man().getLastname())).trim();
-        String years = t.running() ? LanguageModLoader.format("sp_spell_since", Season.label(t.from()))
-                : LanguageModLoader.format("sp_spell_years", Season.label(t.from()),
-                        Season.label(t.from() + t.seasons() - 1));
+        String years = t.running() ? LanguageModLoader.format("sp_spell_since", Season.shown(t.from()))
+                : LanguageModLoader.format("sp_spell_years", Season.shown(t.from()),
+                        Season.shown(t.from() + t.seasons() - 1));
         return LanguageModLoader.format(showClub ? "legacy_tenure_club" : "legacy_tenure", name.isEmpty()
                 ? PersonDisplay.unknown() : name, t.seasons(), t.club(), years);
     }

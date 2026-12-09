@@ -118,7 +118,7 @@ public final class ManagerDetailsData {
         }
         String key = e.change() > 0 ? "fame_why_line_up" : e.change() < 0 ? "fame_why_line_down" : "fame_why_line_same";
         return com.rndmodgames.localization.LanguageModLoader.format(key,
-                com.rndmodgames.futtoboru.data.Season.label(e.year()), reasons.toString());
+                com.rndmodgames.futtoboru.data.Season.shown(e.year()), reasons.toString());
     }
 
     /** @return the committee's confidence as exact stars: the secretary hears it from them in so many words */

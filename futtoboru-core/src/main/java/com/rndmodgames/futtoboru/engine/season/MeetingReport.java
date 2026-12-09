@@ -59,7 +59,7 @@ public final class MeetingReport {
                 : null;
         int year = edition.getStartDate().getYear();
         Club excused = v.getCupHolderExcusedId() != null ? game.getClubById(v.getCupHolderExcusedId()) : null;
-        return new Meeting(league, Season.label(year), year,
+        return new Meeting(league, Season.shown(year), year,
                 v.getMeeting() != null ? v.getMeeting().toLocalDate() : null, one, two,
                 excused != null ? excused.getName() : null);
     }

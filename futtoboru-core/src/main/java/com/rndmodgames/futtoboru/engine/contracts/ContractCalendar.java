@@ -57,6 +57,12 @@ public final class ContractCalendar {
     private ContractCalendar() {
     }
 
+    /** ARGREV-05: the data id of the career's calendar-year country, or null when the career's season is split-year */
+    public static String careerCalendarYearCountry() {
+        CalendarYear career = calendarYear;
+        return career == null ? null : career.country();
+    }
+
     /** ARG-PLAY-1: engagements on England's year (1 May to 30 April); the default */
     public static void useEngland() {
         calendarYear = null;
