@@ -181,7 +181,7 @@ public class ModernInstructionsPanel extends VisTable {
                 Step picked = box.getSelected().step();
                 TacticEra.Check era = TacticEra.checkStep(s, picked.id(), picked, season, country, anachronism);
                 if (!era.allowed()) {
-                    onRefused.accept(era.reasonText());
+                    onRefused.accept(era.reasonText(true)); // TB-06 (D31): the modern sheet names steps in 1965 words
                 } else {
                     onChoose.accept(picked);
                 }

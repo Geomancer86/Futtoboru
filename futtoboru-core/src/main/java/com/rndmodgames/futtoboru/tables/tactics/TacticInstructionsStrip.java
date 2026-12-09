@@ -73,11 +73,11 @@ public class TacticInstructionsStrip extends VisTable {
                     b.setChecked(step == current);
                     if (!era.allowed()) {
                         b.setDisabled(true);
-                        UiTooltips.tipText(b, era.reasonText());
+                        UiTooltips.tipText(b, era.reasonText(modern));
                         if (why.length() > 0) {
                             why.append(' ');
                         }
-                        why.append(TacticWords.text(step.labelKey(), modern)).append(": ").append(era.reasonText());
+                        why.append(TacticWords.text(step.labelKey(), modern)).append(": ").append(era.reasonText(modern));
                     } else {
                         UiTooltips.tipText(b, LanguageModLoader.format("tip_tac_step",
                                 TacticWords.text(step.doesKey(), modern), TacticWords.text(step.counterKey(), modern)));
