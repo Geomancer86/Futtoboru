@@ -60,6 +60,49 @@ public final class TacticBoardInspector {
         return String.valueOf(com.rndmodgames.futtoboru.engine.tactics.TacticWords.modernFrom());
     }
 
+    // ------------------------------------------------------------------------- REV65-11: the disc off its spot
+
+    /** {@code v} kept within {@code -bound..bound}, in the hundredths the tactic stores */
+    public static double clampOffset(double v, double bound) {
+        double c = Math.max(-bound, Math.min(bound, v));
+        return Math.round(c * 100) / 100.0;
+    }
+
+    /** the words for how far an offset goes: a yard or two, a few yards, well (a share of its bound, no numbers) */
+    static String amount(double offset, double bound) {
+        double share = bound <= 0 ? 0 : Math.abs(offset) / bound;
+        return LanguageModLoader.getValue(share < 0.34 ? "tb_offset_amount_small"
+                : share < 0.67 ? "tb_offset_amount_mid" : "tb_offset_amount_big");
+    }
+
+    /**
+     * The inspector's why line for a disc moved off its spot ("Pushed a few yards wider: more room for the overlap,
+     * less cover inside."), or null when he stands on it. {@code baseLateral} is the spot's own lateral: a move away
+     * from the middle is wider, toward it inside.
+     */
+    public static String offsetLine(double baseLateral, double depth, double lateral, double depthBound,
+            double lateralBound) {
+        List<String> moves = new ArrayList<>();
+        List<String> whys = new ArrayList<>();
+        if (lateral != 0) {
+            boolean wider = Math.abs(baseLateral + lateral) >= Math.abs(baseLateral);
+            moves.add(LanguageModLoader.format(wider ? "tb_offset_wider" : "tb_offset_inside",
+                    amount(lateral, lateralBound)));
+            whys.add(LanguageModLoader.getValue(wider ? "tb_offset_why_wider" : "tb_offset_why_inside"));
+        }
+        if (depth != 0) {
+            boolean up = depth > 0;
+            moves.add(LanguageModLoader.format(up ? "tb_offset_up" : "tb_offset_deeper", amount(depth, depthBound)));
+            whys.add(LanguageModLoader.getValue(up ? "tb_offset_why_up" : "tb_offset_why_deeper"));
+        }
+        if (moves.isEmpty()) {
+            return null;
+        }
+        String move = moves.size() == 1 ? moves.get(0) : LanguageModLoader.format("tb_offset_and", moves.get(0), moves.get(1));
+        String why = whys.size() == 1 ? whys.get(0) : LanguageModLoader.format("tb_offset_whys", whys.get(0), whys.get(1));
+        return LanguageModLoader.format("tb_offset_line", move, why);
+    }
+
     static LocalDate dayOf(com.rndmodgames.futtoboru.system.SaveGame save) {
         return save != null && save.getGameDate() != null ? save.getGameDate().toLocalDate() : null;
     }
