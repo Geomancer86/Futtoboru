@@ -74,10 +74,14 @@ public final class WorldCupView {
         if (r == null || today == null) {
             return false;
         }
-        LocalDate last = r.matches().get(r.matches().size() - 1).fixture().date();
+        LocalDate last = r.closes();
         return !today.isBefore(r.opens().minusDays(OFFERED_DAYS)) && !today.isAfter(last.plusDays(OFFERED_DAYS));
     }
 
+    /**
+     * The view of a tournament on {@code today}. NAT-08: a saved edition holds only the matches played so far; a
+     * fixture not played yet is a line with its day and venue, its sides once the round before it is over.
+     */
     public static WorldCupView of(Tournament.Result r, LocalDate today) {
         WorldCupView v = new WorldCupView();
         if (r == null) {
@@ -85,8 +89,9 @@ public final class WorldCupView {
         }
         v.opens = r.opens();
         Map<String, Boolean> stageDone = new LinkedHashMap<>();
-        for (Tournament.Played p : r.matches()) {
-            stageDone.merge(p.fixture().stage(), p.fixture().date().isBefore(today), (a, b) -> a && b);
+        for (Tournament.Fixture f : r.schedule()) {
+            Tournament.Played p = r.played(f.id());
+            stageDone.merge(f.stage(), p != null && f.date().isBefore(today), (a, b) -> a && b);
         }
         for (Map.Entry<String, List<Tournament.Row>> g : r.tables().entrySet()) {
             List<Line> lines = new ArrayList<>();
@@ -96,11 +101,16 @@ public final class WorldCupView {
                 order.add(row.country());
                 acc.put(row.country(), new int[6]);
             }
-            for (Tournament.Played p : r.stage("group")) {
-                if (!g.getKey().equals(p.fixture().group())) {
+            for (Tournament.Fixture f : r.schedule()) {
+                if (!"group".equals(f.stage()) || !g.getKey().equals(f.group())) {
                     continue;
                 }
-                boolean done = p.fixture().date().isBefore(today);
+                Tournament.Played p = r.played(f.id());
+                if (p == null) {
+                    lines.add(unplayed(f, f.home(), f.away()));
+                    continue;
+                }
+                boolean done = f.date().isBefore(today);
                 lines.add(line(p, done, true));
                 if (done) {
                     tally(acc, p.home(), p.homeGoals(), p.awayGoals());
@@ -123,8 +133,16 @@ public final class WorldCupView {
                     : "semi-final".equals(stage) ? "quarter-final" : "group";
             boolean known = Boolean.TRUE.equals(stageDone.get(before));
             List<Line> lines = new ArrayList<>();
-            for (Tournament.Played p : r.stage(stage)) {
-                boolean done = p.fixture().date().isBefore(today);
+            for (Tournament.Fixture f : r.schedule()) {
+                if (!stage.equals(f.stage())) {
+                    continue;
+                }
+                Tournament.Played p = r.played(f.id());
+                if (p == null) {
+                    lines.add(known ? unplayed(f, r.side(f, true), r.side(f, false)) : unplayed(f, null, null));
+                    continue;
+                }
+                boolean done = f.date().isBefore(today);
                 lines.add(line(p, done, known || done));
             }
             if (!lines.isEmpty()) {
@@ -138,6 +156,10 @@ public final class WorldCupView {
             }
         }
         return v;
+    }
+
+    private static Line unplayed(Tournament.Fixture f, String home, String away) {
+        return new Line(f.id(), f.stage(), f.date(), f.venue(), home, away, false, 0, 0, false, false, false, null);
     }
 
     private static Line line(Tournament.Played p, boolean played, boolean sides) {

@@ -246,7 +246,7 @@ public class CompetitionsScreenTable extends VisTable {
 
         // H-14c: the World Cup, when the tournament is in the game's data
         com.rndmodgames.futtoboru.engine.internationals.Tournament.Result cup =
-            com.rndmodgames.futtoboru.engine.internationals.Tournament.featured(currentGame.getSeed() == null ? 0L : currentGame.getSeed(),
+            com.rndmodgames.futtoboru.engine.internationals.Tournament.featured(currentGame,
                 currentGame.getGameDate() == null ? null : currentGame.getGameDate().toLocalDate());
         if (com.rndmodgames.futtoboru.engine.internationals.WorldCupView.offered(cup,
                 currentGame.getGameDate() == null ? null : currentGame.getGameDate().toLocalDate())) {

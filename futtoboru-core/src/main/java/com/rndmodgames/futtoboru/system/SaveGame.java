@@ -340,6 +340,8 @@ public class SaveGame implements Serializable {
     /** NAT-13 (D88): each side's manager, and the appointments and dismissals the paper reports (optional). */
     private List<com.rndmodgames.futtoboru.engine.internationals.NationalManagers.Post> nationalManagers;
     private List<com.rndmodgames.futtoboru.engine.internationals.NationalManagers.News> nationalManagerNews;
+    /** NAT-08 (D88): the international tournament editions the career plays, one per competition (saveVersion 15). */
+    private List<com.rndmodgames.futtoboru.engine.internationals.TournamentState> tournaments;
     /** QOL-12: the secretary's pencil notes, by player id as text (optional; absent in older saves). */
     private java.util.Map<String, String> playerNotes = new java.util.TreeMap<>();
     /** CRAM-WORLD: the world options the career began with (WorldOptions keys; optional, saveVersion 3). */
@@ -1084,6 +1086,14 @@ public class SaveGame implements Serializable {
             nationalManagerNews = new ArrayList<>();
         }
         return nationalManagerNews;
+    }
+
+    /** @return the tournament editions the career plays or played (never null, live list) */
+    public List<com.rndmodgames.futtoboru.engine.internationals.TournamentState> getTournaments() {
+        if (tournaments == null) {
+            tournaments = new ArrayList<>();
+        }
+        return tournaments;
     }
 
     /** @return every note, player id (as text) to text; never null, read-only */
