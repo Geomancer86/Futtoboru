@@ -1150,6 +1150,20 @@ public final class NewCareerBuilder {
                     : start.deskDay(startingSeason.getStartDate()), choices.progress());
         }
 
+        // Step 12b3 (NAT-24, D88): a national post the start date's row offers (never a sourced man's), held beside
+        // the chosen club or with none
+        if (choices.nationalPost() != null) {
+            if (com.rndmodgames.futtoboru.engine.internationals.NationalStart.available(
+                    com.rndmodgames.futtoboru.engine.internationals.NationalOffers.loaded(), choices.nationalPost(),
+                    startDay(startingSeason))) {
+                com.rndmodgames.futtoboru.engine.internationals.NationalJob.appoint(currentGame,
+                        choices.nationalPost(), currentGame.getGameDate().toLocalDate(), false,
+                        app.getGameEngine() != null ? app.getGameEngine().getMessageManager() : null);
+            } else {
+                Log.error(Log.UI_MENU, TAG, "National post " + choices.nationalPost() + " is not open at the start");
+            }
+        }
+
         // Step 12c (DESK-PRESET, D57 Q-G2): the desk preset's standing policies for the starting club
         Club deskClub = currentGame.getCurrentClub();
         com.rndmodgames.futtoboru.engine.inbox.DeskPreset desk = choices.deskPresetFor(startRung);
