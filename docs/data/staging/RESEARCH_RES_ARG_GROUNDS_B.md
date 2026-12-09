@@ -33,3 +33,8 @@ Sportivo Belgrano (San Francisco), Racing/Instituto capacities, Sportivo Guzmán
 
 ## Per club (see JSON)
 Belgrano C. 1929 Alberdi, lights 1945. Talleres 1931 Jardín Espinosa, lights 1961. Instituto 1951 Alta Córdoba, lights 1957. Racing C. 1948. General Paz Juniors 1948. Atlético Tucumán 1922. San Martín T. 1932, 20,000 end 1968. Guzmán 1962, 7,155 in 1970. Ind. Rivadavia 1925, Iúdica stand 1965. Gimnasia M. 1934, lights 1943. Godoy Cruz 1959, lights 1969. Andes Talleres 1962. San Martín M. 1956. Central Córdoba 1946. Chaco For Ever 1960. San Lorenzo/Kimberley MdP shared San Martín 1952. Huracán IW Bruno Lentini. Desamparados 1968. San Martín SJ 1951. Gimnasia Jujuy La Tablada. Guaraní AF 1961/1963. Don Orione 1950 old ground. Juventud Antoniana 1931. Huracán CR 1930 Pietrobelli. Bartolomé Mitre 1968. Independiente Trelew 1954.
+
+## Fold (RES-ARG-GROUNDS-B, 2026-12-09)
+- `incoming/RES-ARG-GROUNDS-B/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/grounds_arg_interior_1965_72_RES-ARG-GROUNDS-B.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

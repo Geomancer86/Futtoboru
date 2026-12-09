@@ -1006,3 +1006,29 @@ Any new or restarted session resumes from this file (see "Resume"). Only the PM 
 | RES-ARG-CLASICOS | sourced Argentine rivalries | merged (research, part) | 15 pairs, one page (en Football rivalries in Argentina) read twice = single source. Primera A 8 (Boca-River, Independiente-Racing, Newells-Central, Huracan-San Lorenzo, Estudiantes-Gimnasia, Ferro-Velez, Atlanta-Chacarita, Banfield-Lanus), B 3 (All Boys-Nueva Chicago, Platense-Tigre, Union-Colon), interior 3 (Belgrano-Talleres, San Martin T-Atletico Tucuman, Gimnasia Mendoza-Ind. Rivadavia), Temperley-Los Andes. Data step ARG-RIVALS-DATA (14 pairs; Atletico pair held for ARG67-07) |
 | TAC-R2b-ARG | Argentine sides tactics 1965-75 | merged (research, part) | 19 rows (one snippet-only Boca row removed on fold). Racing 1966-67 press, paired overlapping defenders, Rulli/Mori/Cardenas roles; Estudiantes opponent study, set plays, Bilardo destroyer (pressing/man-marking not printed); San Lorenzo 1968 attacking, Telch/Rendo, Rosl. No formations printed; River/Boca/Independiente nothing |
 | COPA-ARG-R | Copa Argentina 1969/70 invitees + bracket; quota in AFA PDFs | merged (research, part) | Invitees two-read: 1969 12 (All Boys SR, Altos Hornos Zapla, Americo Tesorieri, Atletico Tucuman, Central Norte, Godoy Cruz, Guarani Antonio Franco, Lipton, Los Andes SJ, Sportivo Belgrano SF, Sporting PA, Sarmiento SdE), 1970 13 (All Boys SR, Atenas, Argentinos del Norte, Bartolome Mitre, Central Norte, Central Norte Argentino, Colon Juniors, Instituto, Juventud Unida SL, Mitre SdE, Palmira, Quilmes MdP, Rosario Puerto Belgrano). 1969 bracket 31 ties two-read (RSSSF different format kept); 1970 R32 two-read, later rounds RSSSF raw lines; final never finished. Quota: not printed in AFA Cronicas 1961/1965/1966/1972 (only 1961 p.2 foreigners fashion, Boca 8/22, River 7). WS PM: soft placeholder; per-match limit follow-up after grounds. Promotion: ARG67-19 |
+| RES-ARG-GROUNDS-A | AFA grounds 1965-72 (Primera A 17/18, B 6) | merged (research, part) | No 1965-72 whole-ground capacity printed anywhere. Crowd floor Racing 99,148 v Nacional 15 Aug 1967 (two reads); Estudiantes 55,000 1969 conflicts with 28,000 max (unused). Floodlights: Boca 1953, Velez 1969, Estudiantes 1937, Atlanta Jan 1963, Colon 1949, Union 1931, Nueva Chicago 1956, Racing towers 1966. Boca at Ferro 1938-40; Huracan Duco 1967; Velez Amalfitani 1968; Newells stands 1971-73; Ferro main stand 1967-71; Platense left 1971. Data: GROUNDS-ARG-DATA1; rest in A2 |
+| RES-ARG-GROUNDS-B | interior grounds 1965-72 (29 clubs) | merged (research, part) | San Martin T: 12,000 after 1956; 20,000 (es) vs 22,000 (club page) end 1968 (WS PM: lower one as labelled anchor); lights 1968; crowd >=10,497 8 Sep 1968 v Velez. Guzman 7,155 1970 (technical estimate). Huracan IW ~11,000 15 Sep 1968. Floodlights Gimnasia Mendoza 1943, Godoy Cruz 1969, Belgrano 1945, Instituto 1957, Talleres 1961; Desamparados none to 2007. Shared: MdP clubs at Estadio General San Martin (1952); Gimnasia Jujuy La Tablada 1970; Huracan CR YPF/Municipal 1971; Ind. Trelew earth pitch. Same-article second reads = one source. Data: GROUNDS-ARG-DATA1 |
+
+## B3 coordination (WS PM / magazine PM review, 9 Dec)
+
+**Already sourced by WS — do NOT redo (use as second reads only):**
+- 1967-72 Metropolitano/Nacional formats per year (RP-ARG67 + RP-ARG67B cross-read; 1967 places 1-6 per group settled; 1968-72 Nacional places RSSSF-only).
+- 1967 Nacional: all 120 matches + table (RP-ARG67, arithmetic-verified).
+- 1968-72 final tables (table level only; RP-ARG67).
+- AFA rosters: Primera A 1965-72, B 1965-71, C 1965-69 + 1971, D 1965 (RP-ARG67).
+- Nacional interior entrants 1967-72 incl. plazas fijas, Regional qualifiers, 1972 repechaje (RP-ARG65REG + RP-ARG65REG2: verified).
+- Torneo Regional formats 1967/68/69/71/72 + participants (RP-ARG65REG); regional champions 1965-72 (REG2).
+- Copa Argentina 1969 (31 ties) and 1970 (abandoned) + invitees (RES-ARG-CUP, COPA-ARG-R); no cup 1965-68, 1971-72.
+- Grounds: AFA (RES-ARG-GROUNDS-A, A2 running) and interior (RES-ARG-GROUNDS-B).
+- Rivalries (RES-ARG-CLASICOS), tactics (TAC-R2, TAC-R2b-ARG), money (RP-ARG65MONEY), quota (not printed in AFA Cronicas 1961/65/66/72).
+
+**RB3-ARG67R narrows to:** 1967-68 Metropolitano full match results + 1968 Nacional match results (WS rows = second reads).
+
+**Squad batches (RB3-ARG66SQ / ARG67SQ):** reuse an id ONLY when a printed link ties the same man (club page link, or a Wikidata QID with club + years); never by name + year; unlinked men get new ids; births only where printed (R-257 namesake risk).
+
+**Priority (producer 9 Dec), ahead of RB3-ARG65CD / RB3-ARG66B:**
+- RB3-ARG-CAP: period capacities 1965-72 from match crowds (RSSSF match reports, period press; elgrafico.com.ar is 403 for WS — B3 may try once) as dated lower bounds. Split with WS GROUNDS-A2: WS A2 = Argentinos + Primera B grounds + Libertadores/Nacional match articles + AFA Cronicas PDFs; B3 = RSSSF Metropolitano/Nacional match reports and press for crowd figures.
+- RB3-NAT-ARG2: Argentina internationals 1965-72 fixtures/results/coaches. Split with WS RES-NAT-ARG: WS = coaches/selectors by date, squad selection/release, AFA staff/budget, period competition names; B3 = match-by-match fixtures and results.
+- Liga Cordobesa / Tucumana / Mendocina 1965-72 club lists and tables (no WS lane found any; ARG67-07 found none).
+
+**Every B3 batch:** sources and confidence per row; results are reference only (D17).

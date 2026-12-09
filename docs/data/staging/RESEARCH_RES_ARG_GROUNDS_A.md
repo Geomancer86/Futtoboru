@@ -38,3 +38,8 @@ Not searched for any club: floodlight dates where the page printed none, period 
 
 ## Dated match crowds 1965-72 (PM addition; field `crowds_1965_72`, `capacity_anchors` empty)
 Only es Copa Libertadores 1967 and 1969 pages were read (4 requests); no capacity anchor was found. Racing 99,148 (15 Aug 1967, v Nacional, verified x2). Estudiantes 55,000 (21 May 1969 v Nacional, verified x2; conflicts with en's 28,000 ceiling, neither used as capacity); 50,000 (7 May 1969) not re-readable, unused. RSSSF, AFA Crónicas PDFs, other years and the other grounds were not searched (time).
+
+## Fold (RES-ARG-GROUNDS-A, 2026-12-09)
+- `incoming/RES-ARG-GROUNDS-A/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/grounds_arg_afa_1965_72_RES-ARG-GROUNDS-A.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
