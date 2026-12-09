@@ -1,6 +1,6 @@
 {
  "batch": "RP-ARG67",
- "status": "unverified; built only from lists that print the club; position = table position within that competition (Primera B first stage etc). Absence of a competition does NOT mean the club played nowhere: Córdoba/Tucumán/Mendoza/Santa Fe regional leagues are not read yet (other lane RP-ARG65REG).",
+ "status": "unverified; built only from lists that print the club. Position = table position inside that competition; Primera B 1972/Primera C 1970-72 not read. Absence does NOT mean the club played nowhere: Córdoba/Tucumán/Mendoza/Santa Fe regional leagues are with lane RP-ARG65REG.",
  "clubs": {
   "Talleres (Córdoba)": [
    {
@@ -41,6 +41,32 @@
    {
     "year": 1970,
     "competition": "Regional league zone Córdoba (printed: Belgrano 0-2 Talleres 2 Aug; Talleres 1-0 Belgrano 9 Aug, suspended 73rd min; Talleres qualified, Belgrano not listed)",
+    "position": null,
+    "printed_as": "Belgrano (Córdoba)"
+   },
+   {
+    "year": 1971,
+    "competition": "Nacional group A",
+    "position": 3,
+    "points": 21,
+    "printed_as": "Belgrano (Córdoba)"
+   },
+   {
+    "year": 1971,
+    "competition": "Regional league performance (Nacional)",
+    "position": null,
+    "printed_as": "Belgrano (Córdoba)"
+   },
+   {
+    "year": 1972,
+    "competition": "Nacional group B",
+    "position": 6,
+    "points": 13,
+    "printed_as": "Belgrano (Córdoba)"
+   },
+   {
+    "year": 1972,
+    "competition": "Regional league performance (Nacional)",
     "position": null,
     "printed_as": "Belgrano (Córdoba)"
    }
@@ -116,6 +142,34 @@
     "position": 7,
     "points": 15,
     "printed_as": "Newell's Old Boys"
+   },
+   {
+    "year": 1971,
+    "competition": "Metropolitano",
+    "position": 4,
+    "points": 44,
+    "printed_as": "Newell's Old Boys"
+   },
+   {
+    "year": 1971,
+    "competition": "Nacional group A",
+    "position": 2,
+    "points": 23,
+    "printed_as": "Newell's Old Boys"
+   },
+   {
+    "year": 1972,
+    "competition": "Metropolitano",
+    "position": 7,
+    "points": 38,
+    "printed_as": "Newell's Old Boys"
+   },
+   {
+    "year": 1972,
+    "competition": "Nacional group B",
+    "position": 13,
+    "points": 5,
+    "printed_as": "Newell's Old Boys"
    }
   ],
   "Rosario Central": [
@@ -181,6 +235,34 @@
     "position": 1,
     "points": 29,
     "printed_as": "Rosario Central"
+   },
+   {
+    "year": 1971,
+    "competition": "Metropolitano",
+    "position": 10,
+    "points": 34,
+    "printed_as": "Rosario Central"
+   },
+   {
+    "year": 1971,
+    "competition": "Nacional group B",
+    "position": 1,
+    "points": 21,
+    "printed_as": "Rosario Central"
+   },
+   {
+    "year": 1972,
+    "competition": "Metropolitano",
+    "position": 6,
+    "points": 38,
+    "printed_as": "Rosario Central"
+   },
+   {
+    "year": 1972,
+    "competition": "Nacional group A",
+    "position": 6,
+    "points": 14,
+    "printed_as": "Rosario Central"
    }
   ],
   "Colón (Santa Fe)": [
@@ -238,6 +320,34 @@
     "competition": "Metropolitano",
     "position": 20,
     "points": 11,
+    "printed_as": "Colón"
+   },
+   {
+    "year": 1971,
+    "competition": "Metropolitano",
+    "position": 14,
+    "points": 31,
+    "printed_as": "Colón (Santa Fe)"
+   },
+   {
+    "year": 1971,
+    "competition": "Nacional group B",
+    "position": 10,
+    "points": 12,
+    "printed_as": "Colón (Santa Fe)"
+   },
+   {
+    "year": 1972,
+    "competition": "Metropolitano",
+    "position": 10,
+    "points": 36,
+    "printed_as": "Colón"
+   },
+   {
+    "year": 1972,
+    "competition": "Nacional group B",
+    "position": 2,
+    "points": 18,
     "printed_as": "Colón"
    }
   ],
@@ -339,11 +449,37 @@
     "position": 9,
     "points": 14,
     "printed_as": "San Martín (Tucumán)"
+   },
+   {
+    "year": 1971,
+    "competition": "Nacional group B",
+    "position": 11,
+    "points": 12,
+    "printed_as": "San Martín (Tucumán)"
+   },
+   {
+    "year": 1971,
+    "competition": "Regional league performance (Nacional)",
+    "position": null,
+    "printed_as": "San Martín (Tucumán)"
+   },
+   {
+    "year": 1972,
+    "competition": "Nacional group A",
+    "position": 11,
+    "points": 6,
+    "printed_as": "San Martín (Tucumán)"
+   },
+   {
+    "year": 1972,
+    "competition": "Regional league performance (Nacional)",
+    "position": null,
+    "printed_as": "San Martín (Tucumán)"
    }
   ],
   "Atlético Tucumán": [
    {
-    "note": "not printed in any list read so far (RSSSF first-level, second-level, third-level 1965-70, Torneo Regional 1967-70)"
+    "note": "not printed in any list read (RSSSF first/second/third level 1965-72 as far as read, Torneo Regional 1967-72)"
    }
   ],
   "Independiente Rivadavia (Mendoza)": [
@@ -367,6 +503,32 @@
     "competition": "Nacional group A",
     "position": 5,
     "points": 23,
+    "printed_as": "Gimnasia y Esgrima (Mendoza)"
+   },
+   {
+    "year": 1971,
+    "competition": "Nacional group B",
+    "position": 4,
+    "points": 19,
+    "printed_as": "Gimnasia y Esgrima (Mendoza)"
+   },
+   {
+    "year": 1971,
+    "competition": "Regional league performance (Nacional)",
+    "position": null,
+    "printed_as": "Gimnasia y Esgrima (Mendoza)"
+   },
+   {
+    "year": 1972,
+    "competition": "Nacional group B",
+    "position": 11,
+    "points": 10,
+    "printed_as": "Gimnasia y Esgrima (Mendoza)"
+   },
+   {
+    "year": 1972,
+    "competition": "Torneo Regional (Nacional)",
+    "position": null,
     "printed_as": "Gimnasia y Esgrima (Mendoza)"
    }
   ],
@@ -393,7 +555,7 @@
   ],
   "Estudiantes (Río Cuarto)": [
    {
-    "note": "not printed in any list read so far (RSSSF first-level, second-level, third-level 1965-70, Torneo Regional 1967-70)"
+    "note": "not printed in any list read (RSSSF first/second/third level 1965-72 as far as read, Torneo Regional 1967-72)"
    }
   ],
   "San Martín (Mendoza)": [
@@ -422,6 +584,32 @@
     "competition": "Torneo Regional (Nacional qualifier)",
     "position": null,
     "printed_as": "San Martín (Mendoza)"
+   },
+   {
+    "year": 1971,
+    "competition": "Nacional group A",
+    "position": 9,
+    "points": 12,
+    "printed_as": "San Martín (Mendoza)"
+   },
+   {
+    "year": 1971,
+    "competition": "Torneo Regional group winner (Nacional)",
+    "position": null,
+    "printed_as": "San Martín (Mendoza)"
+   },
+   {
+    "year": 1972,
+    "competition": "Nacional group A",
+    "position": 4,
+    "points": 17,
+    "printed_as": "San Martín (Mendoza)"
+   },
+   {
+    "year": 1972,
+    "competition": "Regional league performance (Nacional)",
+    "position": null,
+    "printed_as": "San Martín (Mendoza)"
    }
   ],
   "Central Córdoba (Santiago del Estero)": [
@@ -443,6 +631,19 @@
     "competition": "Promocional",
     "position": 6,
     "points": 9,
+    "printed_as": "Central Córdoba (Santiago del Estero)"
+   },
+   {
+    "year": 1971,
+    "competition": "Nacional group B",
+    "position": 13,
+    "points": 9,
+    "printed_as": "Central Córdoba (Santiago del Estero)"
+   },
+   {
+    "year": 1971,
+    "competition": "Torneo Regional group winner (Nacional)",
+    "position": null,
     "printed_as": "Central Córdoba (Santiago del Estero)"
    }
   ],
@@ -475,6 +676,19 @@
     "competition": "Torneo Regional (Nacional qualifier)",
     "position": null,
     "printed_as": "Sportivo Desamparados (San Juan)"
+   },
+   {
+    "year": 1972,
+    "competition": "Nacional group B",
+    "position": 9,
+    "points": 12,
+    "printed_as": "Sportivo Desamparados (San Juan)"
+   },
+   {
+    "year": 1972,
+    "competition": "Torneo Regional (Nacional)",
+    "position": null,
+    "printed_as": "Sportivo Desamparados (San Juan)"
    }
   ],
   "Gimnasia y Esgrima (Jujuy)": [
@@ -492,6 +706,19 @@
     "competition": "Nacional group B",
     "position": 8,
     "points": 15,
+    "printed_as": "Kimberley (Mar del Plata)"
+   },
+   {
+    "year": 1971,
+    "competition": "Nacional group A",
+    "position": 8,
+    "points": 13,
+    "printed_as": "Kimberley (Mar del Plata)"
+   },
+   {
+    "year": 1971,
+    "competition": "Regional league performance (Nacional)",
+    "position": null,
     "printed_as": "Kimberley (Mar del Plata)"
    }
   ],
@@ -528,6 +755,19 @@
     "competition": "Torneo Regional (Nacional qualifier)",
     "position": null,
     "printed_as": "San Lorenzo (Mar del Plata)"
+   },
+   {
+    "year": 1972,
+    "competition": "Nacional group A",
+    "position": 8,
+    "points": 12,
+    "printed_as": "San Lorenzo (Mar del Plata)"
+   },
+   {
+    "year": 1972,
+    "competition": "Regional league performance (Nacional)",
+    "position": null,
+    "printed_as": "San Lorenzo (Mar del Plata)"
    }
   ],
   "Huracán (Bahía Blanca)": [
@@ -537,6 +777,19 @@
     "position": 16,
     "points": 6,
     "printed_as": "Huracán (IWh, as printed; Regional 1968 prints Huracán (Bahía Blanca))"
+   },
+   {
+    "year": 1971,
+    "competition": "Nacional group B",
+    "position": 14,
+    "points": 6,
+    "printed_as": "Huracán (Bahía Blanca)"
+   },
+   {
+    "year": 1971,
+    "competition": "Torneo Regional group winner (Nacional)",
+    "position": null,
+    "printed_as": "Huracán (Bahía Blanca)"
    }
   ],
   "Racing (Córdoba)": [

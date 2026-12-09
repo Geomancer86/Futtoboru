@@ -1,4 +1,4 @@
-# RP-ARG67: Argentina 1965-72 formats, 1967 Nacional, rosters, club tracks (partial, pushed mid-way)
+# RP-ARG67: Argentina 1965-72 formats, 1967 Nacional, tables, rosters, club tracks
 
 Method: WebFetch extractions (small model summarises the page; verbatim quoting is refused), so every table was read from the
 extraction; checks are arithmetic, not a second human read. No Wikidata, no curl, no dead URL retried.
@@ -26,10 +26,19 @@ Dead/unused: none refused so far. Not found: any page printing Atlético Tucumá
    (Gimnasia Jujuy, San Martín San Juan).
 4. Primera A sizes: 1965 18; 1966 20; 1967-69 22 (Metropolitano A+B); 1970 21.
 
-## Not done yet (next push)
-1971, 1972 formats and tables (RSSSF arg71, arg72), Metropolitano group matches, 1968-70 Nacional match lists (tables only here),
-Primera C 1970 (arg3hist has no 1970), interior regional leagues (other lane), es Wikipedia cross-check of the qualification texts.
+## 1971-72 (added)
+arg71, arg72 (first level) and argint71, argint72 (Regional qualifiers) fetched. 1971: 28-club Nacional (17 Metropolitano + 11 interior:
+7 Regional group winners + 4 by regional league performance). 1972: 26 clubs (18 Metropolitano + 8 interior: 4 league performance,
+4 Torneo Regional; Gimnasia y Esgrima (Mendoza) via a 4th-place final stage because it earned over 65% of the points in the 1971 Nacional).
+RSSSF prints no rule text for Metropolitano places into the Nacional in 1971-72: "all Metropolitano clubs" is derived from the group lists.
+1970 interior qualifiers were chosen "due to regional leagues performance" (4) and "Regional tournament" (2) per argint70.
+
+## Not done (open)
+Match lists of Metropolitano and of Nacional 1968-72 (tables only), Primera B 1972, Primera C 1970-72 (1971 order only), es Wikipedia
+cross-check of rule text, the interior regional leagues (lane RP-ARG65REG). Club tracks do not yet list the Regional entries of
+Gimnasia y Esgrima (Jujuy) 1967-69/Racing (Córdoba)/Instituto beyond 1967 and 1968-70 non-qualifying rounds (only qualifiers are tracked).
+Atlético Tucumán, Estudiantes (Río Cuarto), Instituto (after 1967) are printed nowhere in the pages read.
 
 ## Files
-proposed/arg_1967_formats_RP-ARG67.json, results_1967_nacional_RP-ARG67.json, arg_rosters_1965_70_RP-ARG67.json,
-arg_club_tracks_1965_70_RP-ARG67.json
+proposed/arg_1967_formats_RP-ARG67.json (1967-72), results_1967_nacional_RP-ARG67.json, results_tables_1968_72_RP-ARG67.json,
+arg_rosters_1965_72_RP-ARG67.json, arg_club_tracks_1965_72_RP-ARG67.json

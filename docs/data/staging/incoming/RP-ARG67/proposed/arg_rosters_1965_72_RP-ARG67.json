@@ -466,6 +466,125 @@
     "https://www.rsssf.org/tablesa/arg70.html",
     "https://rsssf.org/tablesa/arg2-70.html"
    ]
+  },
+  "1971": {
+   "Primera A (Metropolitano)": [
+    "Independiente",
+    "Vélez Sarsfield",
+    "Chacarita Juniors",
+    "Newell's Old Boys",
+    "San Lorenzo",
+    "River Plate",
+    "Ferro Carril Oeste",
+    "Boca Juniors",
+    "Huracán",
+    "Rosario Central",
+    "Racing Club",
+    "Gimnasia y Esgrima La Plata",
+    "Estudiantes LP",
+    "Colón (Santa Fe)",
+    "Atlanta",
+    "Argentinos Juniors",
+    "Banfield",
+    "Los Andes",
+    "Platense"
+   ],
+   "Nacional interior (11)": [
+    "Guaraní Antonio Franco (Misiones)",
+    "Don Orione (Chaco)",
+    "San Martín (Mendoza)",
+    "Central Córdoba (Santiago del Estero)",
+    "Juventud Antoniana (Salta)",
+    "Huracán (Comodoro Rivadavia)",
+    "Huracán (Bahía Blanca)",
+    "Belgrano (Córdoba)",
+    "Gimnasia y Esgrima (Mendoza)",
+    "Kimberley (Mar del Plata)",
+    "San Martín (Tucumán)"
+   ],
+   "Primera B": [
+    "Lanús",
+    "Arsenal",
+    "San Telmo",
+    "All Boys",
+    "Excursionistas",
+    "Talleres (Remedios de Escalada)",
+    "Almirante Brown",
+    "Deportivo Morón",
+    "Temperley",
+    "Quilmes",
+    "Deportivo Español",
+    "Comunicaciones",
+    "Estudiantes (Buenos Aires)",
+    "Nueva Chicago (14 pts deducted)",
+    "Defensores de Belgrano"
+   ],
+   "Primera C": [
+    "Almagro",
+    "Tigre",
+    "Argentino (Rosario)",
+    "Central Córdoba (Rosario)",
+    "Villa Dálmine",
+    "Sportivo Dock Sud",
+    "Deportivo Italiano",
+    "Flandria",
+    "Sarmiento (Junín)",
+    "Argentino (Quilmes)",
+    "Brown (Adrogué)",
+    "El Porvenir",
+    "Fénix",
+    "J.J. Urquiza",
+    "Luz y Fuerza",
+    "Colegiales",
+    "Deportivo Riestra",
+    "Defensores Unidos",
+    "F.C. Midland",
+    "L.N. Alem",
+    "Liniers",
+    "Defensores de Almagro"
+   ],
+   "src": [
+    "https://www.rsssf.org/tablesa/arg71.html",
+    "https://rsssf.org/tablesa/argint71.html"
+   ]
+  },
+  "1972": {
+   "Primera A (Metropolitano)": [
+    "San Lorenzo de Almagro",
+    "Racing Club",
+    "Huracán",
+    "River Plate",
+    "Vélez Sarsfield",
+    "Rosario Central",
+    "Newell's Old Boys",
+    "Chacarita Juniors",
+    "Boca Juniors",
+    "Colón",
+    "Independiente",
+    "Argentinos Juniors",
+    "Estudiantes LP",
+    "Atlanta",
+    "Gimnasia y Esgrima La Plata",
+    "Ferro Carril Oeste",
+    "Lanús",
+    "Banfield"
+   ],
+   "Nacional interior (8)": [
+    "Belgrano (Córdoba)",
+    "San Lorenzo (Mar del Plata)",
+    "San Martín (Mendoza)",
+    "San Martín (Tucumán)",
+    "Bartolomé Mitre (Posadas)",
+    "Gimnasia y Esgrima (Mendoza)",
+    "Independiente (Trelew)",
+    "Sportivo Desamparados (San Juan)"
+   ],
+   "Primera B": "not read yet",
+   "Primera C": "not read yet",
+   "src": [
+    "https://www.rsssf.org/tablesa/arg72.html",
+    "https://rsssf.org/tablesa/argint72.html"
+   ]
   }
  }
 }
