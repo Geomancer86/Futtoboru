@@ -2,7 +2,7 @@
 
 **Part (b): 22 Primera A 1967 clubs: 20 found with named presidents covering 1967-72, River found for 1967-68 and 1968-71 only (entries 22 and 25 unnamed on the page), Newell's/Rosario Central/Boca carry flagged points. Interior Nacional 1967: 1 of 4 found (Central Córdoba SdE); Chaco For Ever, San Lorenzo MdP, San Martín (Mendoza) not found. Belgrano (1968+) also found; San Martín (Tucumán) es page 404, Talleres es page is a disambiguation; other 1968-72 interior and part (a) not reached.**
 
-Rows: `proposed/presidents_1967_72_RP-PR67.json` (74 rows, `seasons_covered` per row; a season counts only if printed from <= season <= to). All single-source (one page read with an exact-row request; the page text is the quote). person is null everywhere. Terms are as printed; nothing inferred or linked by name + year.
+Rows: `proposed/presidents_1967_72_RP-PR67.json` (77 rows, `seasons_covered` per row; a season counts only if printed from <= season <= to). All single-source (one page read with an exact-row request; the page text is the quote). person is null everywhere. Terms are as printed; nothing inferred or linked by name + year.
 
 ## Per club
 | Club | Result | Source | Notes |

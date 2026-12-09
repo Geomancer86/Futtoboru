@@ -1358,6 +1358,137 @@
         "1972"
       ],
       "note": "Prose only (as in PR01C)."
+    },
+    {
+      "club": "central-cordoba-santiago-del-estero",
+      "season": "1967-1972",
+      "role": "presidente",
+      "person": null,
+      "name": "Luis Castellini",
+      "from": "1961",
+      "to": "1962",
+      "source": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Central_C%C3%B3rdoba_(Santiago_del_Estero)"
+      ],
+      "confidence": "single-source",
+      "quote": "\"1961-1962: Luis Castellini\"",
+      "seasons_covered": [],
+      "note": "Neighbour row before; covers no 1967-72 season."
+    },
+    {
+      "club": "central-cordoba-santiago-del-estero",
+      "season": "1967-1972",
+      "role": "presidente",
+      "person": null,
+      "name": "Ángel Guillermo Alegre",
+      "from": "1963",
+      "to": "1971",
+      "source": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Central_C%C3%B3rdoba_(Santiago_del_Estero)"
+      ],
+      "confidence": "single-source",
+      "quote": "\"1963-1971: Ángel Guillermo Alegre\"",
+      "seasons_covered": [
+        "1967",
+        "1968",
+        "1969",
+        "1970",
+        "1971"
+      ],
+      "note": "Also printed 1974-1976."
+    },
+    {
+      "club": "central-cordoba-santiago-del-estero",
+      "season": "1967-1972",
+      "role": "presidente",
+      "person": null,
+      "name": "José Alfano (hijo)",
+      "from": "1972",
+      "to": "1973",
+      "source": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Central_C%C3%B3rdoba_(Santiago_del_Estero)"
+      ],
+      "confidence": "single-source",
+      "quote": "\"1972-1973: José Alfano (hijo)\"",
+      "seasons_covered": [
+        "1972"
+      ],
+      "note": "Name and term only."
+    },
+    {
+      "club": "belgrano-cordoba",
+      "season": "1967-1972",
+      "role": "presidente",
+      "person": null,
+      "name": "Alfredo Escuti",
+      "from": "1965",
+      "to": "1967",
+      "source": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Belgrano"
+      ],
+      "confidence": "single-source",
+      "quote": "\"Alfredo Escuti (1965-1967)\"",
+      "seasons_covered": [
+        "1967"
+      ],
+      "note": "Interior Nacional entrant 1968+. Previous row printed \"Salvador Martínez (1924-1965)\" as is."
+    },
+    {
+      "club": "belgrano-cordoba",
+      "season": "1967-1972",
+      "role": "presidente",
+      "person": null,
+      "name": "Francisco García",
+      "from": "1968",
+      "to": "1969",
+      "source": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Belgrano"
+      ],
+      "confidence": "single-source",
+      "quote": "\"Francisco García (1968-1969)\"",
+      "seasons_covered": [
+        "1968",
+        "1969"
+      ],
+      "note": ""
+    },
+    {
+      "club": "belgrano-cordoba",
+      "season": "1967-1972",
+      "role": "presidente",
+      "person": null,
+      "name": "Alfredo Escuti",
+      "from": "1970",
+      "to": "1971",
+      "source": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Belgrano"
+      ],
+      "confidence": "single-source",
+      "quote": "\"Alfredo Escuti (1970-1971)\"",
+      "seasons_covered": [
+        "1970",
+        "1971"
+      ],
+      "note": "Second term."
+    },
+    {
+      "club": "belgrano-cordoba",
+      "season": "1967-1972",
+      "role": "presidente",
+      "person": null,
+      "name": "Rodolfo Correa",
+      "from": "1971",
+      "to": "1973",
+      "source": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Belgrano"
+      ],
+      "confidence": "single-source",
+      "quote": "\"Rodolfo Correa (1971-1973)\"",
+      "seasons_covered": [
+        "1971",
+        "1972"
+      ],
+      "note": "Overlaps Escuti 1970-1971 in 1971 as printed."
     }
   ]
 }
