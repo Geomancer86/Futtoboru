@@ -1405,6 +1405,14 @@ public final class NewCareerBuilder {
         com.rndmodgames.futtoboru.engine.finances.PackBooks.apply(currentGame, packDb.getPackBooks(),
                 packDb::getPersonByDataId);
 
+        // FIX-ARGREV-01 (ARGREV-12, D31): the player's club starts with the staff an AI club has (trainer, coaching posts)
+        try {
+            com.rndmodgames.futtoboru.engine.recruitment.StaffRoles.seedPlayerClub(currentGame,
+                    currentGame.getGameDate(), Futtoboru.randomOf(app));
+        } catch (RuntimeException e) {
+            Log.error(Log.UI_MENU, TAG, "ERROR seeding the club's staff:", e);
+        }
+
         // MGR65-DESK (D78): a manager's first week opens with the chairman's letter on the wage budget and the squad
         try {
             if (app.getGameEngine() != null && app.getGameEngine().getMessageManager() != null) {

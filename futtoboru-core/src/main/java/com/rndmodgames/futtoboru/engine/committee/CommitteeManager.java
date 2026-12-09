@@ -339,20 +339,19 @@ public final class CommitteeManager {
     /** MGR-12: the same seat drawn from {@code rng} (a new comision directiva's own stream). */
     static void seatFrom(SaveGame game, Club club, ClubCommittee c, RandomSource rng) {
         Country country = club.getCountry();
-        if (country == null || DatabaseLoader.getInstance().getFirstNames(country).size() < 2
-                || DatabaseLoader.getInstance().getLastNames(country).size() < 2) {
-            country = DatabaseLoader.getInstance().getCountryByDataId(CountryContext.economyDefault());
-        }
         int thisYear = game != null && game.getGameDate() != null ? game.getGameDate().getYear()
                 : 1888; // a bare club with no game (a forecast): the first season's year
+        // FIX-ARGREV-01: the country's own name pool and dated trades; England keeps its flat names and trade list
+        java.util.List<String> trades = CommitteeTrades.tradesOf(country != null ? country.getDataId() : null, thisYear);
         int men = 4 + rng.nextInt(3); // president, treasurer, 2-4 committee men
         for (int i = 0; i < men; i++) {
             CommitteeMember m = new CommitteeMember();
-            String[] name = NameGenerator.generateName(country, rng);
+            String[] name = NameGenerator.generateForCountry(country, thisYear - 50, rng);
             m.setName(name[0]);
             m.setLastname(name[1]);
             m.setRole(i == 0 ? CommitteeMember.PRESIDENT : i == 1 ? CommitteeMember.TREASURER : CommitteeMember.MEMBER);
-            m.setOccupation(OCCUPATIONS[rng.nextInt(OCCUPATIONS.length)]);
+            m.setOccupation(trades.isEmpty() ? OCCUPATIONS[rng.nextInt(OCCUPATIONS.length)]
+                    : trades.get(rng.nextInt(trades.size())));
             m.setBirthYear(thisYear - 32 - rng.nextInt(34));
             m.setPatience(round2(rng.nextDouble()));
             m.setGenerosity(round2(rng.nextDouble()));

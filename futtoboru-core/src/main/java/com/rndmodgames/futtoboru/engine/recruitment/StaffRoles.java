@@ -221,6 +221,41 @@ public final class StaffRoles {
         }
     }
 
+    /**
+     * FIX-ARGREV-01 (ARGREV-12, D31): the player's club starts with the staff an AI club has by its first weeks, by the
+     * same generator ({@link #generate}): the trainer, and every coaching post its country offers on the start day
+     * ({@link StaffPosts#offeredPosts}: the coach, physio, chief scout, assistant and youth coach from their dated
+     * rows). Idempotent; a filled post is left alone. Every country alike, no country named.
+     *
+     * @return how many men were appointed
+     */
+    public static int seedPlayerClub(SaveGame game, LocalDateTime today, RandomSource root) {
+        Club club = game != null ? game.getCurrentClub() : null;
+        if (club == null || club.getId() == null || today == null || root == null) {
+            return 0;
+        }
+        String key = (club.getDataId() != null ? club.getDataId() : "id" + club.getId()) + ":" + today.toLocalDate();
+        List<String> posts = new ArrayList<>();
+        posts.add(Profession.TRAINER);
+        posts.addAll(com.rndmodgames.futtoboru.engine.jobs.StaffPosts.offeredPosts(game, club));
+        int made = 0;
+        for (String id : posts) {
+            Profession post = DatabaseLoader.getInstance().getProfessionByDataId(id);
+            if (post == null || post.getId() == null || holder(game, club, post) != null) {
+                continue;
+            }
+            Person man = generate(game, club, post, today, root, "staff:" + id + ":" + key);
+            man.setCurrentClubId(club.getId());
+            club.setStaffId(post.getId(), man.getId());
+            if (!Profession.TRAINER.equals(id)) { // a coaching man is paid his post's agreed wage, as one engaged is
+                game.getTrainerWages().put(com.rndmodgames.futtoboru.engine.jobs.TrainerHiring.wageKey(club, id),
+                        com.rndmodgames.futtoboru.engine.jobs.TrainerHiring.askFor(man, id));
+            }
+            made++;
+        }
+        return made;
+    }
+
     private static Person holder(SaveGame game, Club club, Profession post) {
         if (game == null || club == null || post == null || post.getId() == null) {
             return null;
@@ -255,14 +290,14 @@ public final class StaffRoles {
             String stream) {
         RandomSource rng = root.fork(stream);
         Country country = club.getCountry();
-        if (country == null || DatabaseLoader.getInstance().getFirstNames(country).size() < 2
-                || DatabaseLoader.getInstance().getLastNames(country).size() < 2) {
-            // DC-06r (D80): a country with too few names of its own takes the data's default country's
+        // DC-06r (D80): a country with no names of its own takes the data's default country's
+        // FIX-ARGREV-01: a country with a name pool of its own (Argentina) draws from it, never an English name
+        String[] name = NameGenerator.generateForCountry(country, today.getYear() - 40, rng);
+        if (country == null) {
             country = DatabaseLoader.getInstance().getCountryByDataId(
                     com.rndmodgames.futtoboru.engine.country.CountryContext.economyDefault());
         }
         Person person = new Person();
-        String[] name = NameGenerator.generateName(country, rng);
         person.setName(name[0]);
         person.setLastname(name[1]);
         person.setCountry(club.getCountry() != null ? club.getCountry() : country);

@@ -376,10 +376,10 @@ public final class GroundLeases {
         lease.setPatronOwed(lend);
         lease.setPatronTie(tie);
         String patron = SURNAMES[(hash(club) / 7) % SURNAMES.length];
-        lease.setPatronName("Mr " + patron);
+        lease.setPatronName(LanguageModLoader.getValue("form_of_address_title") + " " + patron); // FIX-ARGREV-01: Mr or Sr.
         if (TIE_SEAT.equals(tie)) {
             CommitteeMember m = new CommitteeMember();
-            m.setName("Mr");
+            m.setName(LanguageModLoader.getValue("form_of_address_title"));
             m.setLastname(patron);
             m.setRole(CommitteeMember.MEMBER);
             m.setOccupation("merchant");

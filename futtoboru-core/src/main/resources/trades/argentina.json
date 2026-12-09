@@ -1,0 +1,9 @@
+{
+  "_comment": "FIX-ARGREV-01: placeholder trades of the men who sit on an Argentine club's comision directiva (D30), for review; labels are the bundle keys committee_occupation_<id>.",
+  "confidence": "placeholder",
+  "source": "placeholder, not yet sourced (D30)",
+  "periods": [
+    { "from": 1889, "to": 1925, "trades": ["comerciante", "abogado", "medico", "importador", "estanciero", "corredor", "ingeniero", "farmaceutico"] },
+    { "from": 1926, "to": 1999, "trades": ["comerciante", "abogado", "medico", "contador", "empleado_bancario", "industrial", "escribano", "ingeniero", "despachante", "empleado_publico"] }
+  ]
+}
