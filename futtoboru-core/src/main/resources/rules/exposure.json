@@ -1,0 +1,15 @@
+{
+  "_comment": "ASM-22 (D89, D30): the exposure ledger (docs/design/AUTHORITY_POLITICS.md 8). offerChance: the monthly chance a president's selfish advisor brings him a temptation (politics/temptations.json). aiAccept: the chance an AI president (a generated holder only) takes it, by his selfish advisor's law. gainStep: mandate points per point of the kind's gain. checkPerPoint / checkCap: the monthly chance, per point of exposure on a channel, that it comes out early (capped). lateBase / latePerPoint / lateCap: the chance an accepted favour returns when its delay runs out, from the channel's exposure then. lossPerPoint: mandate points lost per point of exposure that comes out. replyDays: the days the offer stays open (unanswered = declined). declineMood: what a refusal does to the advisor's mood. Every number is a placeholder for review. Words: asm22_*.",
+  "confidence": "placeholder",
+  "offerChance": 0.35,
+  "aiAccept": { "lawful": 0.15, "neutral": 0.35, "chaotic": 0.6 },
+  "gainStep": 2,
+  "checkPerPoint": 0.015,
+  "checkCap": 0.5,
+  "lateBase": 0.5,
+  "latePerPoint": 0.1,
+  "lateCap": 0.95,
+  "lossPerPoint": 3,
+  "replyDays": 14,
+  "declineMood": -1
+}

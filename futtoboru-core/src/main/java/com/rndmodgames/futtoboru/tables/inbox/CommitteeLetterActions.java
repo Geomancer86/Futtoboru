@@ -11,6 +11,7 @@ import com.rndmodgames.futtoboru.data.Message;
 import com.rndmodgames.futtoboru.engine.era.Committee;
 import com.rndmodgames.futtoboru.engine.era.Council;
 import com.rndmodgames.futtoboru.engine.era.ExecSeat;
+import com.rndmodgames.futtoboru.engine.era.Exposure;
 import com.rndmodgames.futtoboru.engine.era.Meetings;
 import com.rndmodgames.futtoboru.engine.era.OfficeConflict;
 import com.rndmodgames.futtoboru.engine.internationals.NationalJob;
@@ -44,6 +45,8 @@ public final class CommitteeLetterActions {
     /** ASM-12: the vision questionnaire's answer buttons: this + question id + "-a" / "-b" */
     public static final String VISION_NAME = "pres-vision-";
     public static final String VISION_TEXT_NAME = "pres-vision-text";
+    /** ASM-22: the temptation letter's buttons: this + accept / decline */
+    public static final String TEMPT_NAME = "asm22-tempt-";
     /** ASM-11: the office-conflict letter's buttons: this + take / keep */
     public static final String CONFLICT_NAME = "occ_";
 
@@ -69,6 +72,9 @@ public final class CommitteeLetterActions {
             Committee.Asked asked = seat.ofLetter(game, letter);
             return asked == null ? null : question(seat, game, letter, asked, refresh);
         }
+        if (Exposure.owns(letter)) {
+            return temptation(game, letter, refresh);
+        }
         if (Presidency.owns(letter)) {
             return pres(game, letter, refresh);
         }
@@ -76,6 +82,31 @@ public final class CommitteeLetterActions {
             return conflict(game, letter, refresh);
         }
         return exec(game, letter, refresh);
+    }
+
+    /** ASM-22: a selfish advisor's temptation: Accept / Decline, then what was done in words. */
+    private static VisTable temptation(SaveGame game, Message letter, Runnable refresh) {
+        Exposure.Offer o = Exposure.offer(game, letter);
+        if (o == null) {
+            return null;
+        }
+        VisTable t = new VisTable(true);
+        t.setName(TABLE_NAME);
+        if (!Exposure.OPEN.equals(o.status())) {
+            done(t, LanguageModLoader.getValue(Exposure.DONE_KEY + o.status()));
+            return t;
+        }
+        java.time.LocalDate day = game.getGameDate() == null ? o.day() : game.getGameDate().toLocalDate();
+        String country = Exposure.countryOf(Meetings.data(), o.bodyId(), o.day());
+        for (boolean yes : new boolean[] { true, false }) {
+            button(t, TEMPT_NAME + (yes ? "accept" : "decline"), yes ? "asm22_accept" : "asm22_decline", null, () -> {
+                boolean ok = yes ? Exposure.accept(game, o.key(), country, day) : Exposure.decline(game, o.key(), day);
+                if (ok) {
+                    letter.setIsRead(true);
+                }
+            }, refresh);
+        }
+        return t;
     }
 
     /** ASM-10: the presidency's letters: Stand / Decline for the chair, the meeting's agenda, the casting vote on a tie. */

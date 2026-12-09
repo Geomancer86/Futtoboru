@@ -165,6 +165,13 @@ public final class Mandate {
         return best;
     }
 
+    /** ASM-22: moves a president's mandate by {@code delta} points outside any decision (kept in 0..100); the new points */
+    static int nudge(SaveGame game, String bodyId, String who, int delta) {
+        int now = Math.max(0, Math.min(100, points(game, bodyId, who) + delta));
+        PoliticsState.of(game).mandates().put(pointsKey(bodyId, who), String.valueOf(now));
+        return now;
+    }
+
     /** a new term: the mandate and its record start again */
     static void endTerm(SaveGame game, String bodyId) {
         PoliticsState.of(game).mandates().keySet().removeIf(k -> k.startsWith(bodyId + "/"));

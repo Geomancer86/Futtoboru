@@ -69,6 +69,9 @@ public final class SaveMigrations {
         // ASM-10 (D89): v16 -> v17 adds the optional game.politics (presidency, agenda, executive motions); an older
         // save holds none and plays on: the state is made when the player first stands for a presidency
         STEPS.put(16, UnaryOperator.identity());
+        // ASM-22 (D89): v17 -> v18 adds the optional exposure ledger to game.politics (temptations, exposure,
+        // exposureDue, exposed, advisorMoods); an older save holds none, so its president starts with a clean ledger
+        STEPS.put(17, UnaryOperator.identity());
     }
 
     private SaveMigrations() {
