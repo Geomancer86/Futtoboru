@@ -47,6 +47,11 @@ final class AiModern {
     private AiModern() {
     }
 
+    /** TAC66-21: the manager trait of the day: the identity's (its manager of those years), else the club's own. */
+    static String traitOf(Club club, AiLeanings.Identity identity) {
+        return identity != null && identity.trait() != null ? identity.trait() : BoardTraits.managerOf(club);
+    }
+
     /** The club's sourced identity on {@code when}, or null (also null off the modern sheet). */
     static AiLeanings.Identity identity(Club club, LocalDateTime when, int season, String country) {
         if (club == null || when == null || !TacticEra.modernSheet(season, country)) {
@@ -79,7 +84,7 @@ final class AiModern {
                 }
             }
         }
-        AiLeanings.TraitLean lean = AiLeanings.loadDefault().trait(BoardTraits.managerOf(club));
+        AiLeanings.TraitLean lean = AiLeanings.loadDefault().trait(traitOf(club, identity));
         if (lean != null) {
             for (AiLeanings.Lean l : lean.settings()) {
                 TacticCatalogue.Setting setting = catalogue.setting(l.setting());
@@ -101,13 +106,26 @@ final class AiModern {
      * whose skills fit best, if they reach the minimum, takes the role; one man per role. A role the era has not
      * opened, or no slot of its places, is skipped.
      */
-    static void roles(Tactic played, TeamSheet sheet, Map<Long, Player> squad, int season, String country) {
+    static void roles(Tactic played, TeamSheet sheet, Map<Long, Player> squad, int season, String country,
+            AiLeanings.Identity identity) {
         if (!TacticEra.modernSheet(season, country)) {
             return;
         }
         RoleCatalogue roles = RoleCatalogue.loadDefault();
         TeamShape shape = played.getShape();
-        for (AiLeanings.RoleRule rule : AiLeanings.loadDefault().roleRules()) {
+        List<AiLeanings.RoleRule> rules = new ArrayList<>();
+        // TAC66-21: the roles a sourced side is known for come first, whoever fits best (no skill minimum)
+        for (String id : identity == null ? List.<String>of() : identity.roles()) {
+            AiLeanings.RoleRule own = AiLeanings.loadDefault().roleRules().stream().filter(r -> r.role().equals(id))
+                    .findFirst().orElse(null);
+            rules.add(new AiLeanings.RoleRule(id, own != null ? own.skills() : List.of("footballIq", "passing"), 0));
+        }
+        rules.addAll(AiLeanings.loadDefault().roleRules());
+        java.util.Set<String> given = new java.util.HashSet<>();
+        for (AiLeanings.RoleRule rule : rules) {
+            if (!given.add(rule.role())) {
+                continue; // one rule per role: the identity's came first
+            }
             RoleCatalogue.Role role = roles.role(rule.role());
             if (role == null || !role.allowedIn(season, country)) {
                 continue;
@@ -168,7 +186,7 @@ final class AiModern {
             return false;
         }
         boolean want = identity != null && identity.markDanger();
-        AiLeanings.TraitLean lean = AiLeanings.loadDefault().trait(BoardTraits.managerOf(club));
+        AiLeanings.TraitLean lean = AiLeanings.loadDefault().trait(traitOf(club, identity));
         if (!want && lean != null && lean.markDanger() > 0) {
             want = draw(club, season, "mark") < lean.markDanger();
         }
@@ -212,12 +230,13 @@ final class AiModern {
      * and country have not opened, is left out. Modern sheet only; a sheet with a book of its own is left alone.
      * @return true when a book was written
      */
-    static boolean book(Club club, Tactic played, TeamSheet sheet, int season, String country) {
+    static boolean book(Club club, Tactic played, TeamSheet sheet, int season, String country,
+            AiLeanings.Identity identity) {
         if (sheet == null || played == null || !TacticEra.modernSheet(season, country) || sheet.hasCaptainsBook()
                 && !sheet.getCaptainsBook().isEmpty()) {
             return false;
         }
-        AiLeanings.BookLean lean = AiLeanings.loadDefault().book(BoardTraits.managerOf(club));
+        AiLeanings.BookLean lean = AiLeanings.loadDefault().book(traitOf(club, identity));
         if (lean == null) {
             return false;
         }

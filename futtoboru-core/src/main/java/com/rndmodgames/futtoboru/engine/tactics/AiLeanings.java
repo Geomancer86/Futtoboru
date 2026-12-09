@@ -56,11 +56,18 @@ public final class AiLeanings {
         }
     }
 
-    /** One dated, sourced row of a famous side (from and until inclusive; shape null: none printed). */
+    /**
+     * One dated, sourced row of a famous side (from and until inclusive; shape null: none printed). TAC66-21: optional
+     * {@code tags} (style words), {@code roles} (role ids the side is known for) and the {@code trait} of the manager
+     * of those years (a manager trait of leanings.json; null: the club's own manager decides).
+     */
     public record Row(String club, LocalDate from, LocalDate until, TeamShape shape, Map<String, String> settings,
-            boolean markDanger, String sourceTag, String sourceRef) {
+            boolean markDanger, String sourceTag, String sourceRef, List<String> tags, List<String> roles,
+            String trait) {
         public Row {
             settings = Collections.unmodifiableMap(new TreeMap<>(settings));
+            tags = List.copyOf(tags);
+            roles = List.copyOf(roles);
         }
 
         public boolean inForce(LocalDate day) {
@@ -69,9 +76,12 @@ public final class AiLeanings {
     }
 
     /** The identity in force for a club on a day: its rows merged in file order. */
-    public record Identity(TeamShape shape, Map<String, String> settings, boolean markDanger) {
+    public record Identity(TeamShape shape, Map<String, String> settings, boolean markDanger, List<String> tags,
+            List<String> roles, String trait) {
         public Identity {
             settings = Collections.unmodifiableMap(new TreeMap<>(settings));
+            tags = List.copyOf(tags);
+            roles = List.copyOf(roles);
         }
     }
 
@@ -159,11 +169,20 @@ public final class AiLeanings {
                         .add(new Row(c.getString("club"), LocalDate.parse(c.getString("from")),
                                 LocalDate.parse(c.getString("until")), shape != null ? TeamShape.valueOf(shape) : null,
                                 settings, c.getBoolean("markDanger", false), src.getString("tag"),
-                                src.getString("ref")));
+                                src.getString("ref"), words(c.get("tags")), words(c.get("roles")),
+                                c.getString("trait", null)));
             }
         }
         return new AiLeanings(Collections.unmodifiableMap(traits), Collections.unmodifiableMap(books), defaultBook,
                 List.copyOf(roles), margin, rows);
+    }
+
+    private static List<String> words(JsonValue list) {
+        List<String> out = new ArrayList<>();
+        for (JsonValue w = list == null ? null : list.child; w != null; w = w.next) {
+            out.add(w.asString());
+        }
+        return out;
     }
 
     private static BookLean book(JsonValue b) {
@@ -211,6 +230,9 @@ public final class AiLeanings {
         TeamShape shape = null;
         boolean mark = false;
         Map<String, String> settings = new TreeMap<>();
+        List<String> tags = new ArrayList<>();
+        List<String> roleIds = new ArrayList<>();
+        String trait = null;
         boolean any = false;
         for (Row r : list == null ? List.<Row>of() : list) {
             if (r.inForce(day)) {
@@ -220,9 +242,14 @@ public final class AiLeanings {
                 }
                 settings.putAll(r.settings());
                 mark |= r.markDanger();
+                r.tags().stream().filter(t -> !tags.contains(t)).forEach(tags::add);
+                r.roles().stream().filter(t -> !roleIds.contains(t)).forEach(roleIds::add);
+                if (trait == null) {
+                    trait = r.trait();
+                }
             }
         }
-        return any ? new Identity(shape, settings, mark) : null;
+        return any ? new Identity(shape, settings, mark, tags, roleIds, trait) : null;
     }
 
     /** @return every row of the club, file order */
