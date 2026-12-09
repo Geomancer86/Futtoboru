@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| TAC66-23 (ECS libero/sweeper), FIX-ARGREV-07 (1967 split-year leagues), ASM-09 (executive seat), REV65-12 (1965 sweep: watch, New Career, full-XI tactics), REV65-14+15 (fixtures why, watch overlay) | WS (gaffer session, PM since 10 Dec) | `ws/TAC66-23`, `ws/FIX-ARGREV-07`, `ws/ASM-09`, `ws/REV65-12`, `ws/REV65-14` | 2026-12-10 |
+| FIX-RED-LAYOUT (Finances/FitPaneCheck/Preview1965/ScreenSweep red), FIX-UXWALKER (262 findings), FIX-WATCH-CAPTURE (replay test), FIX-ARGREV-01 (Argentine names, trades, player staff), TAC66-24 (ECS man-marking) | WS (gaffer session, PM since 10 Dec) | `ws/FIX-RED-LAYOUT`, `ws/FIX-UXWALKER`, `ws/FIX-WATCH-CAPTURE`, `ws/FIX-ARGREV-01`, `ws/TAC66-24` | 2026-12-10 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | TS-02a/b (B3 next v2; 5.4b): a - August First XI v Reserves trial match, up to 4 trialists, AI too (Opus); b - 1889+ gate (~£19, placeholder) + paper line per trialist | BOOK3PRO | `b3/TS-02a` | 2026-12-07 |
 
@@ -119,13 +119,10 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 ## WS bug queue: Argentine career review (ARG-REV, 2026-12-10; D31 bugs first; cards in futtoboru-private/review-arg)
 | Card | What | Size |
 |---|---|---|
-| ARGREV-06/07/08 | 1967 split-year leagues: Metropolitano 0 clubs, "Unnamed League", founding letters for existing leagues, no Nacional route line for interior clubs | M (claimed: FIX-ARGREV-07) |
-| ARGREV-09 | Liga Cordobesa table 2 points after a defeat; AI friendlies pick far provinces | S |
-| ARGREV-05 | calendar-year seasons labelled "1965-66" (Season.label) | M |
-| ARGREV-01 | generated committee/staff/referees with English names and trades in Argentina | M |
+| ARGREV-01 | generated committee/staff/referees with English names and trades in Argentina | M (claimed: FIX-ARGREV-01, with 12) |
 | ARGREV-12 | player club starts with 6 empty staff posts while AI clubs have trainers | M |
 | ARGREV-02/03/04 | English rules timeline, "1893 amateur" body text, History opens on England 1925-26 | M |
-| ARGREV-10/11/19/20 | 300+ trainer-change letters, duplicate papers + "August trials" in January, inbox count, advert cost | S |
+| ARGREV-11 | duplicate papers + "August trials" in January (10/19/20 merged) | S |
 | ARGREV-13/14/15/16/17 | wage limits contradict, £/gold line on Finances, Club Info blanks, "Boys worth watching" header, English address forms | S |
 
 ## Ready to take (2026-12-05 evening, WS PM; either machine, claim above first; D69: no freeze)
