@@ -1,0 +1,12 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2005-06,1,club-atletico-temperley,22,11,6,5,26,18,39,,SRC:https://www.rsssf.org/tablesa/arg3-06.html
+2005-06,2,club-atletico-defensores-de-belgrano,22,9,8,5,30,25,35,,SRC:https://www.rsssf.org/tablesa/arg3-06.html
+2005-06,3,club-deportivo-moron,22,9,7,6,26,19,34,,SRC:https://www.rsssf.org/tablesa/arg3-06.html
+2005-06,4,talleres-remedios-de-escalada,22,10,4,8,29,29,34,"the difference is the San Telmo v Talleres (RE) match, not played and awarded 0-1 against both clubs (a 0-1 defeat for each in the printed table); re-sum from printed results differs (P W D L GF GA Pts): 21-10-4-7-29-28-34; printed table differs from the printed results; kept as printed; printed results list holds 21 of the 22 matches",SRC:https://www.rsssf.org/tablesa/arg3-06.html
+2005-06,5,club-tristan-suarez,22,8,8,6,22,21,32,,SRC:https://www.rsssf.org/tablesa/arg3-06.html
+2005-06,6,all-boys,22,9,5,8,29,33,32,,SRC:https://www.rsssf.org/tablesa/arg3-06.html
+2005-06,7,central-cordoba-rosario,22,8,5,9,32,34,29,,SRC:https://www.rsssf.org/tablesa/arg3-06.html
+2005-06,8,flandria-1965,22,6,9,7,17,18,27,,SRC:https://www.rsssf.org/tablesa/arg3-06.html
+2005-06,9,deportivo-laferrere-ar-unresolved,22,5,9,8,21,23,24,,SRC:https://www.rsssf.org/tablesa/arg3-06.html
+2005-06,10,sportivo-italiano-ar-unresolved,22,3,9,10,17,26,18,,SRC:https://www.rsssf.org/tablesa/arg3-06.html
+2005-06,11,comunicaciones-buenos-aires-1965,22,3,8,11,24,32,17,,SRC:https://www.rsssf.org/tablesa/arg3-06.html

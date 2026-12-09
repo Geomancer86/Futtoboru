@@ -1,0 +1,376 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2005-08-06,talleres-remedios-de-escalada,central-cordoba-rosario,0,3,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,1,"as printed: Guillermo Farré, Wilson Paredes, Maxi Raschetti Sánchez"
+2005-08-06,comunicaciones-buenos-aires-1965,club-tristan-suarez,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,1,
+2005-08-06,sportivo-italiano-ar-unresolved,all-boys,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,1,as printed: Pablo Solchaga (pen)
+2005-08-09,club-atletico-temperley,deportivo-laferrere-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,1,as printed: LLucas Hure
+2005-08-30,club-atletico-defensores-de-belgrano,flandria-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,1,as printed: Claudio Guerra; Martín Gorozo
+2005-08-06,club-almirante-brown,club-atletico-los-andes,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,1,"as printed: Pablo Caro, Gabriel Garcete"
+2005-08-06,club-atletico-sarmiento-junin,club-atletico-san-telmo,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,1,as printed: Alejandro Arévalo; Darío Ceballe
+2005-08-06,brown-de-adrogue-1965,deportivo-armenio-ar-unresolved,1,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,1,"as printed: Pablo Lezcano; Ezequiel Kilmot, Fernando Ruiz (pen)"
+2005-08-07,club-atletico-atlanta,social-espanol-ar-unresolved,1,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,1,"as printed: Sergio Meza Sánchez; Cristian Lobos, Juan Pablo Rial"
+2005-08-31,defensores-de-cambaceres-1965,platense,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,1,"as printed: Maximiliano Benítez, Javier Rossi"
+2005-08-06,club-deportivo-moron,estudiantes-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-interzone,1,as printed: Pedro Esquivel (2); Lucas Martella
+2005-08-13,flandria-1965,sportivo-italiano-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,2,as printed: Pablo Verdum
+2005-08-13,all-boys,comunicaciones-buenos-aires-1965,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,2,
+2005-08-13,deportivo-laferrere-ar-unresolved,talleres-remedios-de-escalada,4,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,2,"as printed: Adán Molina, Gustavo Romero, Adán Molina (pen), Guillermo Bogado"
+2005-08-13,central-cordoba-rosario,club-deportivo-moron,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,2,as printed: Matías Raposo
+2005-08-15,club-tristan-suarez,club-atletico-temperley,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,2,
+2005-08-13,deportivo-armenio-ar-unresolved,club-atletico-atlanta,2,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,2,"as printed: Marcelo Vieytes, Fernando Ruiz (pen); Darío Lema"
+2005-08-13,club-atletico-los-andes,brown-de-adrogue-1965,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,2,
+2005-08-14,social-espanol-ar-unresolved,defensores-de-cambaceres-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,2,as printed: Juan Pablo Rial; Javier Rossi
+2005-08-14,estudiantes-buenos-aires,club-atletico-sarmiento-junin,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,2,as printed: Pedro Bocca; Juan Ríos
+2005-08-16,club-atletico-san-telmo,club-almirante-brown,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,2,
+2005-08-13,club-atletico-defensores-de-belgrano,platense,0,3,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-interzone,2,"as printed: Fernando Giarrizo, Federico Martorell, Daniel Vega"
+2005-08-19,club-atletico-temperley,all-boys,4,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,3,"as printed: Rodrigo Salomón, Gabriel Hauche (2), Diego Martínez"
+2005-08-20,club-deportivo-moron,deportivo-laferrere-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,3,
+2005-08-20,comunicaciones-buenos-aires-1965,flandria-1965,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,3,as printed: Matías Recio
+2005-08-20,sportivo-italiano-ar-unresolved,club-atletico-defensores-de-belgrano,2,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,3,"as printed: Pablo Verdúm (2); Edilio Cardoso, Lucas Bonifati"
+2005-08-21,talleres-remedios-de-escalada,club-tristan-suarez,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,3,"as printed: Eduardo Dos Santos, Martín Rolón"
+2005-08-20,club-almirante-brown,estudiantes-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,3,as printed: Gabriel Garcete; Juan Manuel Quevedo
+2005-08-20,brown-de-adrogue-1965,club-atletico-san-telmo,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,3,as printed: Pablo Lezcano; Sergio Filomena
+2005-08-20,club-atletico-atlanta,club-atletico-los-andes,3,3,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,3,"as printed: Angel Lema (2), Abel Soriano; Jonathan Tridente (pen), Ricardo Wisnieski, Matías Coto"
+2005-08-20,defensores-de-cambaceres-1965,deportivo-armenio-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,3,"as printed: Ricardo Vendakis, Javier Rossi; Marcelo Vieytes"
+2005-08-20,platense,social-espanol-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,3,
+2005-08-20,central-cordoba-rosario,club-atletico-sarmiento-junin,2,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-interzone,3,"as printed: Wilson Paredes, Pablo Vazquez; Mauricio Ferradas"
+2005-08-26,club-atletico-defensores-de-belgrano,comunicaciones-buenos-aires-1965,4,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,4,"as printed: Edilio Cardoso (2), Eugenio Peralta Cabrera, Andrés Medina; Carlos Zaragoza, Angel Vildozo"
+2005-08-26,club-tristan-suarez,club-deportivo-moron,0,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,4,"as printed: Pedro Esquivel, Daniel Chaves"
+2005-08-27,flandria-1965,club-atletico-temperley,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,4,as printed: Maximiliano Bogni
+2005-08-27,all-boys,talleres-remedios-de-escalada,3,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,4,"as printed: Pablo Solchaga (pen), Diego Rodríguez, José Luis Pelanda; Raúl Pérez (2)"
+2005-08-27,deportivo-laferrere-ar-unresolved,central-cordoba-rosario,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,4,as printed: Gustavo Romero; Mauro Conocchiari
+2005-08-27,deportivo-armenio-ar-unresolved,platense,0,3,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,4,"as printed: Daniel Vega (2), Walter Gigena"
+2005-08-27,club-atletico-los-andes,defensores-de-cambaceres-1965,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,4,as printed: Maximiliano Benítez
+2005-08-27,club-atletico-san-telmo,club-atletico-atlanta,1,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,4,"as printed: Sebastián Ferreyra; Darío Lema (pen), Vicente Monje"
+2005-08-27,club-atletico-sarmiento-junin,club-almirante-brown,3,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,4,"as printed: Juan Manuel García (2), Angel Galarza; Andrés Montenegro"
+2005-08-28,estudiantes-buenos-aires,brown-de-adrogue-1965,3,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,4,"as printed: Jorge Torales (2), Ariel Jesús; Bruno Pietravallo"
+2005-08-27,sportivo-italiano-ar-unresolved,social-espanol-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-interzone,4,as printed: Carlos Serial; César Acosta (og)
+2005-09-03,central-cordoba-rosario,club-tristan-suarez,2,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,5,as printed: Guillermo Farré (2); Ismael Villalba
+2005-09-03,club-deportivo-moron,all-boys,2,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,5,as printed: Enrique Seccafien (2); Pablo Solchaga
+2005-09-03,club-atletico-temperley,club-atletico-defensores-de-belgrano,2,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,5,as printed: Gabriel Hauche (2); E. Peralta Cabrera (pen)
+2005-09-03,comunicaciones-buenos-aires-1965,sportivo-italiano-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,5,
+2005-09-04,talleres-remedios-de-escalada,flandria-1965,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,5,as printed: Martín Gorozo
+2005-09-03,club-atletico-atlanta,estudiantes-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,5,as printed: Abel Soriano
+2005-09-04,brown-de-adrogue-1965,club-atletico-sarmiento-junin,2,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,5,"as printed: Pablo Lescano, Santiago Garcia Sola; Eduardo Grandoli"
+2005-09-04,defensores-de-cambaceres-1965,club-atletico-san-telmo,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,5,
+2005-09-04,platense,club-atletico-los-andes,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,5,as printed: Walter Gigena
+2005-09-05,social-espanol-ar-unresolved,deportivo-armenio-ar-unresolved,0,3,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,5,"as printed: Diego De La Vega, Juan Pablo Peralta, Agustín Pérez"
+2005-09-04,deportivo-laferrere-ar-unresolved,club-almirante-brown,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-interzone,5,as printed: Alejandro Riveros (pen)
+2005-09-10,sportivo-italiano-ar-unresolved,club-atletico-temperley,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,6,
+2005-09-10,club-atletico-defensores-de-belgrano,talleres-remedios-de-escalada,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,6,
+2005-09-10,flandria-1965,club-deportivo-moron,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,6,as printed: Juan Insaurralde; Nicolás Martínez
+2005-09-10,all-boys,central-cordoba-rosario,2,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,6,as printed: Sebastián Allende (2); Pablo Vázquez
+2005-09-10,club-tristan-suarez,deportivo-laferrere-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,6,as printed: Ignacio Bernuéz
+2005-09-09,club-atletico-los-andes,social-espanol-ar-unresolved,3,3,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,6,"as printed: Jorge Stingo, Jorge Balanda, Fernando Pagés; Nahuel Reyik, Juan Pablo Rial, Miguel Montes de Oca"
+2005-09-10,estudiantes-buenos-aires,defensores-de-cambaceres-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,6,as printed: Ariel Jesús; Maximiliano Bénitez (pen)
+2005-09-10,club-atletico-sarmiento-junin,club-atletico-atlanta,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,6,as printed: Vicente Monje
+2005-09-10,club-almirante-brown,brown-de-adrogue-1965,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,6,
+2005-09-13,club-atletico-san-telmo,platense,2,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,6,"as printed: Darío Ceballé (pen), Franco Romero; Daniel Vega (pen)"
+2005-09-10,comunicaciones-buenos-aires-1965,deportivo-armenio-ar-unresolved,1,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-interzone,6,"as printed: Angel Vildozo; Diego De La Vega, Agustín Pérez"
+2005-09-16,club-deportivo-moron,club-atletico-defensores-de-belgrano,1,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,7,
+2005-09-17,central-cordoba-rosario,flandria-1965,2,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,7,
+2005-09-17,talleres-remedios-de-escalada,sportivo-italiano-ar-unresolved,,,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,7,printed: abd (no score printed); [abandoned at 0-0 in 21']
+2005-09-17,club-atletico-temperley,comunicaciones-buenos-aires-1965,2,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,7,
+2005-09-18,deportivo-laferrere-ar-unresolved,all-boys,0,3,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,7,
+2005-11-09,talleres-remedios-de-escalada,sportivo-italiano-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,7,as printed: remaining 69'
+2005-09-17,club-atletico-atlanta,club-almirante-brown,1,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,7,
+2005-09-17,defensores-de-cambaceres-1965,club-atletico-sarmiento-junin,2,3,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,7,
+2005-09-17,social-espanol-ar-unresolved,club-atletico-san-telmo,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,7,
+2005-09-17,deportivo-armenio-ar-unresolved,club-atletico-los-andes,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,7,
+2005-09-20,platense,estudiantes-buenos-aires,3,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,7,
+2005-09-17,club-tristan-suarez,brown-de-adrogue-1965,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-interzone,7,
+2005-09-24,comunicaciones-buenos-aires-1965,talleres-remedios-de-escalada,1,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,8,
+2005-09-24,sportivo-italiano-ar-unresolved,club-deportivo-moron,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,8,
+2005-09-24,club-atletico-defensores-de-belgrano,central-cordoba-rosario,3,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,8,
+2005-09-27,flandria-1965,deportivo-laferrere-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,8,
+2005-09-27,all-boys,club-tristan-suarez,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,8,
+2005-09-24,club-atletico-san-telmo,deportivo-armenio-ar-unresolved,1,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,8,
+2005-09-24,club-atletico-sarmiento-junin,platense,1,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,8,
+2005-09-25,estudiantes-buenos-aires,social-espanol-ar-unresolved,2,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,8,
+2005-09-25,club-almirante-brown,defensores-de-cambaceres-1965,3,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,8,
+2005-09-25,brown-de-adrogue-1965,club-atletico-atlanta,0,3,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,8,
+2005-09-24,club-atletico-temperley,club-atletico-los-andes,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-interzone,8,
+2005-10-01,club-tristan-suarez,flandria-1965,2,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,9,
+2005-10-01,central-cordoba-rosario,sportivo-italiano-ar-unresolved,1,4,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,9,
+2005-10-02,deportivo-laferrere-ar-unresolved,club-atletico-defensores-de-belgrano,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,9,
+2005-10-02,talleres-remedios-de-escalada,club-atletico-temperley,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,9,
+2005-10-03,club-deportivo-moron,comunicaciones-buenos-aires-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,9,
+2005-10-01,club-atletico-los-andes,club-atletico-san-telmo,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,9,
+2005-10-01,defensores-de-cambaceres-1965,brown-de-adrogue-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,9,
+2005-10-01,platense,club-almirante-brown,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,9,
+2005-10-01,social-espanol-ar-unresolved,club-atletico-sarmiento-junin,2,3,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,9,
+2005-10-01,deportivo-armenio-ar-unresolved,estudiantes-buenos-aires,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,9,
+2005-10-01,all-boys,club-atletico-atlanta,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-interzone,9,
+2005-10-08,comunicaciones-buenos-aires-1965,central-cordoba-rosario,1,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,10,
+2005-10-08,sportivo-italiano-ar-unresolved,deportivo-laferrere-ar-unresolved,2,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,10,
+2005-10-08,club-atletico-defensores-de-belgrano,club-tristan-suarez,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,10,
+2005-10-08,flandria-1965,all-boys,1,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,10,
+2005-10-09,club-atletico-temperley,club-deportivo-moron,1,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,10,
+2005-10-08,estudiantes-buenos-aires,club-atletico-los-andes,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,10,
+2005-10-08,club-atletico-sarmiento-junin,deportivo-armenio-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,10,
+2005-10-09,club-almirante-brown,social-espanol-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,10,
+2005-10-10,brown-de-adrogue-1965,platense,2,3,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,10,
+2005-10-10,club-atletico-atlanta,defensores-de-cambaceres-1965,2,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,10,
+2005-10-08,talleres-remedios-de-escalada,club-atletico-san-telmo,2,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-interzone,10,
+2005-10-15,all-boys,club-atletico-defensores-de-belgrano,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,11,
+2005-10-15,club-tristan-suarez,sportivo-italiano-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,11,
+2005-10-15,deportivo-laferrere-ar-unresolved,comunicaciones-buenos-aires-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,11,
+2005-10-15,central-cordoba-rosario,club-atletico-temperley,3,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,11,
+2005-10-18,club-deportivo-moron,talleres-remedios-de-escalada,2,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,11,
+2005-10-15,social-espanol-ar-unresolved,brown-de-adrogue-1965,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,11,
+2005-10-15,deportivo-armenio-ar-unresolved,club-almirante-brown,2,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,11,
+2005-10-15,club-atletico-los-andes,club-atletico-sarmiento-junin,3,3,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,11,
+2005-10-15,club-atletico-san-telmo,estudiantes-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,11,
+2005-10-17,platense,club-atletico-atlanta,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,11,
+2005-10-15,flandria-1965,defensores-de-cambaceres-1965,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-interzone,11,
+2005-10-20,flandria-1965,club-atletico-defensores-de-belgrano,1,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,12,
+2005-10-21,deportivo-laferrere-ar-unresolved,club-atletico-temperley,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,12,
+2005-10-21,club-tristan-suarez,comunicaciones-buenos-aires-1965,3,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,12,
+2005-10-24,central-cordoba-rosario,talleres-remedios-de-escalada,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,12,
+2005-10-24,all-boys,sportivo-italiano-ar-unresolved,3,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,12,
+2005-10-19,club-atletico-los-andes,club-almirante-brown,0,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,12,
+2005-10-20,club-atletico-san-telmo,club-atletico-sarmiento-junin,1,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,12,
+2005-10-20,platense,defensores-de-cambaceres-1965,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,12,
+2005-10-21,deportivo-armenio-ar-unresolved,brown-de-adrogue-1965,3,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,12,
+2005-10-25,social-espanol-ar-unresolved,club-atletico-atlanta,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,12,
+2006-02-07,estudiantes-buenos-aires,club-deportivo-moron,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-interzone,12,"date printed as [Feb 7] although rounds 11 and 13 were played in early and mid November: probable printed fault, kept as printed"
+2005-11-10,comunicaciones-buenos-aires-1965,all-boys,2,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,13,
+2005-11-11,club-deportivo-moron,central-cordoba-rosario,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,13,
+2005-11-12,club-atletico-temperley,club-tristan-suarez,1,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,13,
+2005-11-12,talleres-remedios-de-escalada,deportivo-laferrere-ar-unresolved,2,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,13,
+2005-11-13,sportivo-italiano-ar-unresolved,flandria-1965,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,13,
+2005-11-12,club-atletico-atlanta,deportivo-armenio-ar-unresolved,3,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,13,
+2005-11-12,club-atletico-sarmiento-junin,estudiantes-buenos-aires,1,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,13,
+2005-11-13,brown-de-adrogue-1965,club-atletico-los-andes,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,13,
+2005-11-13,club-almirante-brown,club-atletico-san-telmo,6,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,13,
+2005-11-15,defensores-de-cambaceres-1965,social-espanol-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,13,
+2005-11-11,platense,club-atletico-defensores-de-belgrano,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-interzone,13,
+2005-11-19,deportivo-laferrere-ar-unresolved,club-deportivo-moron,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,14,
+2005-11-19,club-tristan-suarez,talleres-remedios-de-escalada,1,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,14,
+2005-11-19,all-boys,club-atletico-temperley,2,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,14,
+2005-11-19,club-atletico-defensores-de-belgrano,sportivo-italiano-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,14,as printed: inferred; reported 2-0
+2005-11-21,flandria-1965,comunicaciones-buenos-aires-1965,3,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,14,
+2005-11-19,club-atletico-san-telmo,brown-de-adrogue-1965,2,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,14,
+2005-11-19,deportivo-armenio-ar-unresolved,defensores-de-cambaceres-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,14,
+2005-11-19,social-espanol-ar-unresolved,platense,1,4,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,14,
+2005-11-22,club-atletico-los-andes,club-atletico-atlanta,3,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,14,
+2006-02-21,estudiantes-buenos-aires,club-almirante-brown,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,14,
+2005-11-19,central-cordoba-rosario,club-atletico-sarmiento-junin,1,3,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-interzone,14,as printed: inferred; reported 3-1
+2005-11-25,club-atletico-temperley,flandria-1965,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,15,
+2005-11-25,talleres-remedios-de-escalada,all-boys,4,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,15,
+2005-11-25,club-deportivo-moron,club-tristan-suarez,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,15,
+2005-11-25,central-cordoba-rosario,deportivo-laferrere-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,15,
+2005-11-26,comunicaciones-buenos-aires-1965,club-atletico-defensores-de-belgrano,2,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,15,
+2005-11-26,platense,deportivo-armenio-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,15,
+2005-11-26,defensores-de-cambaceres-1965,club-atletico-los-andes,0,3,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,15,
+2005-11-26,brown-de-adrogue-1965,estudiantes-buenos-aires,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,15,
+2005-11-26,club-almirante-brown,club-atletico-sarmiento-junin,1,5,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,15,
+2006-01-31,club-atletico-atlanta,club-atletico-san-telmo,1,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,15,
+2005-11-26,social-espanol-ar-unresolved,sportivo-italiano-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-interzone,15,
+2005-11-29,club-tristan-suarez,central-cordoba-rosario,3,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,16,
+2005-11-29,all-boys,club-deportivo-moron,0,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,16,
+2005-11-29,flandria-1965,talleres-remedios-de-escalada,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,16,
+2005-11-29,club-atletico-defensores-de-belgrano,club-atletico-temperley,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,16,
+2005-11-29,sportivo-italiano-ar-unresolved,comunicaciones-buenos-aires-1965,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,16,
+2005-11-29,club-atletico-sarmiento-junin,brown-de-adrogue-1965,3,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,16,
+2005-11-29,club-atletico-san-telmo,defensores-de-cambaceres-1965,2,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,16,
+2005-11-29,club-atletico-los-andes,platense,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,16,
+2005-11-29,estudiantes-buenos-aires,club-atletico-atlanta,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,16,
+2005-11-30,deportivo-armenio-ar-unresolved,social-espanol-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,16,
+2005-12-01,club-almirante-brown,deportivo-laferrere-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-interzone,16,
+2005-12-03,club-atletico-temperley,sportivo-italiano-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,17,
+2005-12-03,central-cordoba-rosario,all-boys,4,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,17,
+2005-12-04,deportivo-laferrere-ar-unresolved,club-tristan-suarez,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,17,
+2005-12-05,talleres-remedios-de-escalada,club-atletico-defensores-de-belgrano,2,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,17,
+2005-12-05,club-deportivo-moron,flandria-1965,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,17,
+2005-12-03,defensores-de-cambaceres-1965,estudiantes-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,17,
+2005-12-03,club-atletico-atlanta,club-atletico-sarmiento-junin,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,17,
+2005-12-05,brown-de-adrogue-1965,club-almirante-brown,4,3,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,17,
+2005-12-05,platense,club-atletico-san-telmo,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,17,
+2005-12-06,social-espanol-ar-unresolved,club-atletico-los-andes,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,17,
+2005-12-04,deportivo-armenio-ar-unresolved,comunicaciones-buenos-aires-1965,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-interzone,17,
+2005-12-09,comunicaciones-buenos-aires-1965,club-atletico-temperley,3,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,18,
+2005-12-10,all-boys,deportivo-laferrere-ar-unresolved,4,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,18,
+2005-12-10,flandria-1965,central-cordoba-rosario,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,18,
+2005-12-10,club-atletico-defensores-de-belgrano,club-deportivo-moron,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,18,
+2006-03-21,sportivo-italiano-ar-unresolved,talleres-remedios-de-escalada,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,18,
+2005-12-10,club-almirante-brown,club-atletico-atlanta,1,3,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,18,
+2005-12-10,club-atletico-sarmiento-junin,defensores-de-cambaceres-1965,3,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,18,
+2005-12-10,club-atletico-san-telmo,social-espanol-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,18,
+2005-12-10,club-atletico-los-andes,deportivo-armenio-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,18,
+2005-12-11,estudiantes-buenos-aires,platense,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,18,
+2005-12-10,brown-de-adrogue-1965,club-tristan-suarez,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-interzone,18,
+2006-01-27,club-deportivo-moron,sportivo-italiano-ar-unresolved,2,3,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,19,
+2006-01-28,central-cordoba-rosario,club-atletico-defensores-de-belgrano,2,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,19,
+2006-01-28,deportivo-laferrere-ar-unresolved,flandria-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,19,
+2006-01-30,club-tristan-suarez,all-boys,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,19,
+2006-01-30,talleres-remedios-de-escalada,comunicaciones-buenos-aires-1965,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,19,
+2006-01-28,deportivo-armenio-ar-unresolved,club-atletico-san-telmo,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,19,as printed: inferred; reported 2-0
+2006-01-28,social-espanol-ar-unresolved,estudiantes-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,19,
+2006-01-28,platense,club-atletico-sarmiento-junin,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,19,
+2006-01-28,club-atletico-atlanta,brown-de-adrogue-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,19,
+2006-01-29,defensores-de-cambaceres-1965,club-almirante-brown,2,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,19,
+2006-01-28,club-atletico-los-andes,club-atletico-temperley,0,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-interzone,19,
+2006-02-04,flandria-1965,club-tristan-suarez,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,20,
+2006-02-04,sportivo-italiano-ar-unresolved,central-cordoba-rosario,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,20,
+2006-02-04,comunicaciones-buenos-aires-1965,club-deportivo-moron,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,20,
+2006-02-04,club-atletico-temperley,talleres-remedios-de-escalada,2,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,20,
+2006-02-07,club-atletico-defensores-de-belgrano,deportivo-laferrere-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,20,
+2006-02-03,club-almirante-brown,platense,1,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,20,
+2006-02-04,brown-de-adrogue-1965,defensores-de-cambaceres-1965,1,4,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,20,
+2006-02-04,club-atletico-sarmiento-junin,social-espanol-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,20,
+2006-02-04,estudiantes-buenos-aires,deportivo-armenio-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,20,
+2006-02-06,club-atletico-san-telmo,club-atletico-los-andes,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,20,
+2006-02-04,all-boys,club-atletico-atlanta,2,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-interzone,20,
+2006-02-11,central-cordoba-rosario,comunicaciones-buenos-aires-1965,2,3,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,21,
+2006-02-11,deportivo-laferrere-ar-unresolved,sportivo-italiano-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,21,
+2006-02-11,club-deportivo-moron,club-atletico-temperley,0,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,21,
+2006-02-11,club-tristan-suarez,club-atletico-defensores-de-belgrano,3,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,21,
+2006-02-11,all-boys,flandria-1965,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,21,
+2006-02-09,social-espanol-ar-unresolved,club-almirante-brown,0,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,21,
+2006-02-11,club-atletico-los-andes,estudiantes-buenos-aires,3,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,21,
+2006-02-11,deportivo-armenio-ar-unresolved,club-atletico-sarmiento-junin,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,21,
+2006-02-11,platense,brown-de-adrogue-1965,5,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,21,
+2006-02-11,defensores-de-cambaceres-1965,club-atletico-atlanta,3,3,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,21,
+2006-02-11,club-atletico-san-telmo,talleres-remedios-de-escalada,,,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-interzone,21,"not played; awarded 0-1 against both clubs (printed: awd; each side is credited a 0-1 defeat in the printed tables, no score is stored); [not played, awarded 0-1 against both]"
+2006-02-18,club-atletico-defensores-de-belgrano,all-boys,3,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,22,
+2006-02-18,sportivo-italiano-ar-unresolved,club-tristan-suarez,1,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,22,
+2006-02-18,comunicaciones-buenos-aires-1965,deportivo-laferrere-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,22,
+2006-02-19,talleres-remedios-de-escalada,club-deportivo-moron,1,4,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,22,
+2006-02-21,club-atletico-temperley,central-cordoba-rosario,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-a,22,
+2006-02-18,brown-de-adrogue-1965,social-espanol-ar-unresolved,0,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,22,
+2006-02-18,club-almirante-brown,deportivo-armenio-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,22,
+2006-02-18,club-atletico-sarmiento-junin,club-atletico-los-andes,6,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,22,
+2006-02-18,estudiantes-buenos-aires,club-atletico-san-telmo,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,22,
+2006-02-19,club-atletico-atlanta,platense,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-zone-b,22,
+2006-02-18,defensores-de-cambaceres-1965,flandria-1965,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,first-phase-interzone,22,
+2006-02-24,club-deportivo-moron,brown-de-adrogue-1965,3,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,1,
+2006-02-25,all-boys,club-atletico-los-andes,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,1,
+2006-02-25,club-atletico-defensores-de-belgrano,club-almirante-brown,3,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,1,
+2006-02-25,comunicaciones-buenos-aires-1965,social-espanol-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,1,
+2006-02-25,central-cordoba-rosario,club-atletico-san-telmo,4,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,1,
+2006-02-26,talleres-remedios-de-escalada,club-atletico-atlanta,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,1,
+2006-02-26,deportivo-laferrere-ar-unresolved,estudiantes-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,1,
+2006-02-26,club-tristan-suarez,defensores-de-cambaceres-1965,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,1,
+2006-02-26,flandria-1965,club-atletico-sarmiento-junin,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,1,
+2006-02-27,club-atletico-temperley,deportivo-armenio-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,1,
+2006-03-04,sportivo-italiano-ar-unresolved,platense,2,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,1,
+2006-03-03,club-atletico-los-andes,talleres-remedios-de-escalada,5,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,2,
+2006-03-10,social-espanol-ar-unresolved,club-atletico-temperley,1,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,Argentinos,second-phase,2,as printed: at Argentinos
+2006-03-11,deportivo-armenio-ar-unresolved,all-boys,2,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,2,
+2006-03-11,club-almirante-brown,sportivo-italiano-ar-unresolved,3,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,2,
+2006-03-11,brown-de-adrogue-1965,deportivo-laferrere-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,2,
+2006-03-11,defensores-de-cambaceres-1965,club-deportivo-moron,1,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,2,
+2006-03-11,platense,comunicaciones-buenos-aires-1965,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,2,
+2006-03-11,club-atletico-atlanta,central-cordoba-rosario,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,Excursionistas,second-phase,2,as printed: at Excursionistas
+2006-03-12,estudiantes-buenos-aires,club-atletico-defensores-de-belgrano,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,2,
+2006-03-12,club-atletico-san-telmo,flandria-1965,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,Laferrere,second-phase,2,as printed: at Laferrere
+2006-03-14,club-atletico-sarmiento-junin,club-tristan-suarez,2,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,2,
+2006-03-17,central-cordoba-rosario,club-atletico-los-andes,2,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,3,
+2006-03-17,club-atletico-defensores-de-belgrano,brown-de-adrogue-1965,3,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,3,
+2006-03-18,sportivo-italiano-ar-unresolved,estudiantes-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,3,
+2006-03-18,deportivo-laferrere-ar-unresolved,defensores-de-cambaceres-1965,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,3,
+2006-03-18,flandria-1965,club-atletico-atlanta,1,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,3,
+2006-03-18,all-boys,social-espanol-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,3,
+2006-03-18,club-atletico-temperley,platense,3,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,3,
+2006-03-19,club-tristan-suarez,club-atletico-san-telmo,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,3,
+2006-03-19,comunicaciones-buenos-aires-1965,club-almirante-brown,3,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,Def. de Belgrano,second-phase,3,as printed: at Def. de Belgrano
+2006-03-21,club-deportivo-moron,club-atletico-sarmiento-junin,2,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,3,
+2006-04-05,talleres-remedios-de-escalada,deportivo-armenio-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,Tristán Suarez,second-phase,3,as printed: at Tristán Suarez
+2006-03-24,club-tristan-suarez,brown-de-adrogue-1965,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,4,
+2006-03-25,club-deportivo-moron,estudiantes-buenos-aires,2,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,4,
+2006-03-25,central-cordoba-rosario,club-atletico-sarmiento-junin,1,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,4,
+2006-03-25,comunicaciones-buenos-aires-1965,deportivo-armenio-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,4,
+2006-03-25,club-atletico-temperley,club-atletico-los-andes,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,4,
+2006-03-25,all-boys,club-atletico-atlanta,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,Ferro,second-phase,4,as printed: at Ferro
+2006-03-25,flandria-1965,defensores-de-cambaceres-1965,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,4,
+2006-03-25,club-atletico-defensores-de-belgrano,platense,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,4,
+2006-03-25,talleres-remedios-de-escalada,club-atletico-san-telmo,2,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,Dep. Armenio,second-phase,4,as printed: at Dep. Armenio
+2006-03-27,sportivo-italiano-ar-unresolved,social-espanol-ar-unresolved,0,3,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,4,
+2006-04-05,deportivo-laferrere-ar-unresolved,club-almirante-brown,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,Almagro,second-phase,4,as printed: at Almagro
+2006-03-31,defensores-de-cambaceres-1965,club-atletico-defensores-de-belgrano,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,5,
+2006-04-01,club-atletico-atlanta,club-tristan-suarez,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,Excursionistas,second-phase,5,as printed: at Excursionistas
+2006-04-01,club-atletico-los-andes,flandria-1965,1,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,5,
+2006-04-01,deportivo-armenio-ar-unresolved,central-cordoba-rosario,1,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,5,
+2006-04-01,social-espanol-ar-unresolved,talleres-remedios-de-escalada,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,Comunicaciones,second-phase,5,as printed: at Comunicaciones
+2006-04-01,club-almirante-brown,club-atletico-temperley,1,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,5,
+2006-04-01,estudiantes-buenos-aires,comunicaciones-buenos-aires-1965,2,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,5,
+2006-04-01,brown-de-adrogue-1965,sportivo-italiano-ar-unresolved,1,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,5,
+2006-04-01,club-atletico-sarmiento-junin,deportivo-laferrere-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,5,
+2006-04-02,platense,all-boys,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,5,"as printed: abandoned at 2-0 in 88', result stood"
+2006-04-04,club-atletico-san-telmo,club-deportivo-moron,0,3,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,El Porvenir,second-phase,5,as printed: at El Porvenir
+2006-04-08,club-tristan-suarez,club-atletico-los-andes,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,6,
+2006-04-08,flandria-1965,deportivo-armenio-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,6,
+2006-04-08,central-cordoba-rosario,social-espanol-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,6,
+2006-04-08,club-atletico-temperley,estudiantes-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,6,
+2006-04-08,comunicaciones-buenos-aires-1965,brown-de-adrogue-1965,0,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,6,
+2006-04-08,sportivo-italiano-ar-unresolved,defensores-de-cambaceres-1965,2,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,6,
+2006-04-08,deportivo-laferrere-ar-unresolved,club-atletico-san-telmo,1,3,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,6,
+2006-04-09,club-deportivo-moron,club-atletico-atlanta,1,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,6,
+2006-04-10,talleres-remedios-de-escalada,platense,3,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,El Porvenir,second-phase,6,as printed: at El Porvenir
+2006-04-10,club-atletico-defensores-de-belgrano,club-atletico-sarmiento-junin,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,6,
+2006-04-11,all-boys,club-almirante-brown,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,6,
+2006-04-14,club-atletico-los-andes,club-deportivo-moron,2,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,7,
+2006-04-14,brown-de-adrogue-1965,club-atletico-temperley,1,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,El Porvenir,second-phase,7,as printed: at El Porvenir
+2006-04-15,deportivo-armenio-ar-unresolved,club-tristan-suarez,2,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,7,
+2006-04-15,social-espanol-ar-unresolved,flandria-1965,1,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,Comunicaciones,second-phase,7,as printed: at Comunicaciones
+2006-04-15,platense,central-cordoba-rosario,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,7,
+2006-04-15,defensores-de-cambaceres-1965,comunicaciones-buenos-aires-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,7,
+2006-04-15,club-atletico-sarmiento-junin,sportivo-italiano-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,7,
+2006-04-16,club-atletico-atlanta,deportivo-laferrere-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,Ferrocarril Oeste,second-phase,7,as printed: at Ferrocarril Oeste
+2006-04-16,club-almirante-brown,talleres-remedios-de-escalada,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,7,
+2006-04-16,estudiantes-buenos-aires,all-boys,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,7,
+2006-04-18,club-atletico-san-telmo,club-atletico-defensores-de-belgrano,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,El Porvenir,second-phase,7,as printed: at El Porvenir
+2006-04-21,social-espanol-ar-unresolved,sportivo-italiano-ar-unresolved,2,5,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,Argentinos Juniors,second-phase,8,as printed: at Argentinos Juniors
+2006-04-21,brown-de-adrogue-1965,club-tristan-suarez,1,3,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,8,
+2006-04-22,deportivo-armenio-ar-unresolved,comunicaciones-buenos-aires-1965,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,8,
+2006-04-22,club-atletico-los-andes,club-atletico-temperley,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,8,
+2006-04-22,club-atletico-atlanta,all-boys,0,3,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,Ferro Carril Oeste,second-phase,8,as printed: at Ferro Carril Oeste
+2006-04-22,defensores-de-cambaceres-1965,flandria-1965,1,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,8,
+2006-04-23,platense,club-atletico-defensores-de-belgrano,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,8,
+2006-04-23,club-almirante-brown,deportivo-laferrere-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,8,
+2006-04-23,club-atletico-san-telmo,talleres-remedios-de-escalada,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,"Dep. Armenio, closed doors",second-phase,8,"as printed: at Dep. Armenio, closed doors"
+2006-04-24,estudiantes-buenos-aires,club-deportivo-moron,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,8,
+2006-04-25,club-atletico-sarmiento-junin,central-cordoba-rosario,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,8,
+2006-04-28,talleres-remedios-de-escalada,estudiantes-buenos-aires,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,9,
+2006-04-29,club-atletico-defensores-de-belgrano,club-atletico-atlanta,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,9,
+2006-04-29,deportivo-laferrere-ar-unresolved,club-atletico-los-andes,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,9,as printed: abandoned at 0-1 in 60'; result stood
+2006-04-29,club-deportivo-moron,deportivo-armenio-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,9,
+2006-04-29,club-tristan-suarez,social-espanol-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,9,
+2006-04-29,flandria-1965,platense,1,3,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,9,
+2006-04-29,central-cordoba-rosario,club-almirante-brown,5,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,Real Arroyo Seco,second-phase,9,as printed: at Real Arroyo Seco
+2006-04-29,all-boys,brown-de-adrogue-1965,2,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,9,
+2006-04-29,sportivo-italiano-ar-unresolved,club-atletico-san-telmo,5,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,9,
+2006-04-30,comunicaciones-buenos-aires-1965,club-atletico-sarmiento-junin,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,Def. de Belgrano,second-phase,9,as printed: at Def. de Belgrano
+2006-05-02,club-atletico-temperley,defensores-de-cambaceres-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,9,
+2006-05-05,social-espanol-ar-unresolved,club-deportivo-moron,4,3,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,Argentinos Jrs.,second-phase,10,as printed: at Argentinos Jrs.
+2006-05-06,club-atletico-sarmiento-junin,club-atletico-temperley,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,10,
+2006-05-06,club-atletico-atlanta,sportivo-italiano-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,Ferro,second-phase,10,as printed: at Ferro
+2006-05-06,deportivo-armenio-ar-unresolved,deportivo-laferrere-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,10,
+2006-05-06,club-almirante-brown,flandria-1965,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,10,
+2006-05-06,brown-de-adrogue-1965,talleres-remedios-de-escalada,0,3,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,10,
+2006-05-06,defensores-de-cambaceres-1965,all-boys,1,3,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,10,
+2006-05-07,platense,club-tristan-suarez,4,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,10,
+2006-05-07,estudiantes-buenos-aires,central-cordoba-rosario,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,10,
+2006-05-08,club-atletico-san-telmo,comunicaciones-buenos-aires-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,El Porvenir,second-phase,10,as printed: at El Porvenir
+2006-05-09,club-atletico-los-andes,club-atletico-defensores-de-belgrano,2,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,10,
+2006-05-12,club-tristan-suarez,club-almirante-brown,1,4,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,11,
+2006-05-12,talleres-remedios-de-escalada,defensores-de-cambaceres-1965,2,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,11,
+2006-05-12,flandria-1965,estudiantes-buenos-aires,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,11,
+2006-05-13,sportivo-italiano-ar-unresolved,club-atletico-los-andes,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,11,
+2006-05-13,club-atletico-defensores-de-belgrano,deportivo-armenio-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,11,
+2006-05-13,club-deportivo-moron,platense,2,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,11,
+2006-05-13,central-cordoba-rosario,brown-de-adrogue-1965,3,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,11,
+2006-05-13,all-boys,club-atletico-sarmiento-junin,2,5,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,11,
+2006-05-13,club-atletico-temperley,club-atletico-san-telmo,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,11,
+2006-05-14,comunicaciones-buenos-aires-1965,club-atletico-atlanta,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,Def. de Belgrano,second-phase,11,as printed: at Def. de Belgrano
+2006-05-14,deportivo-laferrere-ar-unresolved,social-espanol-ar-unresolved,0,3,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,Almagro,second-phase,11,as printed: at Almagro
+2006-05-16,club-almirante-brown,club-deportivo-moron,2,3,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,12,
+2006-05-17,club-atletico-atlanta,club-atletico-temperley,3,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,Ferro,second-phase,12,as printed: at Ferro
+2006-05-17,club-atletico-los-andes,comunicaciones-buenos-aires-1965,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,12,
+2006-05-17,deportivo-armenio-ar-unresolved,sportivo-italiano-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,12,
+2006-05-17,social-espanol-ar-unresolved,club-atletico-defensores-de-belgrano,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,Argentinos Jrs.,second-phase,12,as printed: at Argentinos Jrs.
+2006-05-17,platense,deportivo-laferrere-ar-unresolved,2,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,12,
+2006-05-17,estudiantes-buenos-aires,club-tristan-suarez,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,12,
+2006-05-17,brown-de-adrogue-1965,flandria-1965,2,2,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,12,
+2006-05-17,defensores-de-cambaceres-1965,central-cordoba-rosario,0,3,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,12,
+2006-05-17,club-atletico-sarmiento-junin,talleres-remedios-de-escalada,2,1,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,,second-phase,12,
+2006-05-17,club-atletico-san-telmo,all-boys,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-06.html,El Porvenir,second-phase,12,as printed: at El Porvenir

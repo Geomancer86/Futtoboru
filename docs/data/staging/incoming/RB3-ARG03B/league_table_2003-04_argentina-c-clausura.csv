@@ -1,0 +1,20 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2003-04,1,argentino-de-rosario-ar-unresolved,18,12,4,2,37,23,40,[Clausura Winners],SRC:https://www.rsssf.org/tablesa/arg4-04.html
+2003-04,2,argentino-de-merlo-ar-unresolved,18,10,4,4,31,14,34,re-sum from printed results differs (P W D L GF GA Pts): 18-10-4-4-31-16-34; printed table differs from the printed results; kept as printed,SRC:https://www.rsssf.org/tablesa/arg4-04.html
+2003-04,3,barracas-central,18,10,3,5,30,19,33,re-sum from printed results differs (P W D L GF GA Pts): 18-9-4-5-28-19-31; printed table differs from the printed results; kept as printed,SRC:https://www.rsssf.org/tablesa/arg4-04.html
+2003-04,4,comunicaciones-buenos-aires-1965,18,9,3,6,31,20,30,,SRC:https://www.rsssf.org/tablesa/arg4-04.html
+2003-04,5,villa-dalmine,18,8,5,5,35,21,29,,SRC:https://www.rsssf.org/tablesa/arg4-04.html
+2003-04,6,sacachispas-1965,18,11,4,3,35,17,27,"printed points 27 differ from 3W+D = 37 (page footnote deduction or fault, kept as printed); re-sum from printed results differs (P W D L GF GA Pts): 18-11-5-2-35-14-38; printed table differs from the printed results; kept as printed",SRC:https://www.rsssf.org/tablesa/arg4-04.html
+2003-04,7,lujan-1965,18,7,6,5,24,23,27,,SRC:https://www.rsssf.org/tablesa/arg4-04.html
+2003-04,8,villa-san-carlos-ar-unresolved,18,7,5,6,22,28,26,re-sum from printed results differs (P W D L GF GA Pts): 18-7-5-6-24-28-26; printed table differs from the printed results; kept as printed,SRC:https://www.rsssf.org/tablesa/arg4-04.html
+2003-04,9,club-atletico-san-miguel,18,6,5,7,16,16,23,,SRC:https://www.rsssf.org/tablesa/arg4-04.html
+2003-04,10,sportivo-dock-sud,18,6,5,7,23,24,23,,SRC:https://www.rsssf.org/tablesa/arg4-04.html
+2003-04,11,general-lamadrid-1965,18,6,5,7,23,29,23,,SRC:https://www.rsssf.org/tablesa/arg4-04.html
+2003-04,12,canuelas-ar-unresolved,18,5,7,6,18,19,22,,SRC:https://www.rsssf.org/tablesa/arg4-04.html
+2003-04,13,san-martin-de-burzaco-ar-unresolved,18,6,4,8,28,30,22,re-sum from printed results differs (P W D L GF GA Pts): 18-6-5-7-28-28-23; printed table differs from the printed results; kept as printed,SRC:https://www.rsssf.org/tablesa/arg4-04.html
+2003-04,14,deportivo-merlo-ar-unresolved,18,4,7,7,20,29,19,,SRC:https://www.rsssf.org/tablesa/arg4-04.html
+2003-04,15,club-atletico-acassuso,18,4,7,7,14,23,19,,SRC:https://www.rsssf.org/tablesa/arg4-04.html
+2003-04,16,jj-urquiza-1965,18,3,8,7,19,26,17,,SRC:https://www.rsssf.org/tablesa/arg4-04.html
+2003-04,17,excursionistas-buenos-aires,18,4,5,9,18,28,17,,SRC:https://www.rsssf.org/tablesa/arg4-04.html
+2003-04,18,ituzaingo-1965,18,2,7,9,15,31,13,re-sum from printed results differs (P W D L GF GA Pts): 18-1-8-9-12-31-11; printed table differs from the printed results; kept as printed,SRC:https://www.rsssf.org/tablesa/arg4-04.html
+2003-04,19,liniers-1965,18,2,4,12,18,37,10,,SRC:https://www.rsssf.org/tablesa/arg4-04.html

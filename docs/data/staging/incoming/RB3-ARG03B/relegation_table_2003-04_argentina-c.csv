@@ -1,0 +1,20 @@
+season,pos,club_id,pts_2001-02,pts_2002-03,pts_2003-04,pts_total,matches_played,average,status,source,average_computed,note
+2003-04,1,argentino-de-rosario-ar-unresolved,,,74,74,36,2.055,,SRC:https://www.rsssf.org/tablesa/arg4-04.html,2.0556,
+2003-04,2,sacachispas-1965,,,67,67,36,1.861,,SRC:https://www.rsssf.org/tablesa/arg4-04.html,1.8611,
+2003-04,3,argentino-de-merlo-ar-unresolved,68,53,53,174,104,1.673,,SRC:https://www.rsssf.org/tablesa/arg4-04.html,1.6731,
+2003-04,4,villa-dalmine,50,62,61,170,104,1.634,[*],SRC:https://www.rsssf.org/tablesa/arg4-04.html,1.6346,printed total 170 != column sum 173
+2003-04,5,barracas-central,45,49,76,170,104,1.634,,SRC:https://www.rsssf.org/tablesa/arg4-04.html,1.6346,
+2003-04,6,comunicaciones-buenos-aires-1965,62,48,60,170,104,1.634,,SRC:https://www.rsssf.org/tablesa/arg4-04.html,1.6346,
+2003-04,7,sportivo-dock-sud,58,49,52,159,104,1.528,[*],SRC:https://www.rsssf.org/tablesa/arg4-04.html,1.5288,
+2003-04,8,club-atletico-acassuso,57,49,38,147,104,1.413,,SRC:https://www.rsssf.org/tablesa/arg4-04.html,1.4135,printed total 147 != column sum 144
+2003-04,9,lujan-1965,47,44,50,141,104,1.355,,SRC:https://www.rsssf.org/tablesa/arg4-04.html,1.3558,
+2003-04,10,club-atletico-san-miguel,,,47,47,36,1.305,,SRC:https://www.rsssf.org/tablesa/arg4-04.html,1.3056,
+2003-04,11,excursionistas-buenos-aires,52,43,40,135,104,1.298,,SRC:https://www.rsssf.org/tablesa/arg4-04.html,1.2981,
+2003-04,12,general-lamadrid-1965,31,47,53,133,104,1.278,,SRC:https://www.rsssf.org/tablesa/arg4-04.html,1.2788,printed total 133 != column sum 131
+2003-04,13,villa-san-carlos-ar-unresolved,,50,42,83,70,1.185,[+],SRC:https://www.rsssf.org/tablesa/arg4-04.html,1.1857,printed total 83 != column sum 92
+2003-04,14,canuelas-ar-unresolved,35,39,43,117,104,1.125,,SRC:https://www.rsssf.org/tablesa/arg4-04.html,1.1250,
+2003-04,15,san-martin-de-burzaco-ar-unresolved,32,37,46,115,104,1.105,,SRC:https://www.rsssf.org/tablesa/arg4-04.html,1.1058,
+2003-04,16,jj-urquiza-1965,30,36,49,115,104,1.105,,SRC:https://www.rsssf.org/tablesa/arg4-04.html,1.1058,
+2003-04,17,deportivo-merlo-ar-unresolved,,40,32,72,70,1.028,,SRC:https://www.rsssf.org/tablesa/arg4-04.html,1.0286,
+2003-04,18,ituzaingo-1965,,45,26,71,70,1.014,Relegation Playoff,SRC:https://www.rsssf.org/tablesa/arg4-04.html,1.0143,
+2003-04,19,liniers-1965,38,32,23,93,104,0.894,Relegated,SRC:https://www.rsssf.org/tablesa/arg4-04.html,0.8942,

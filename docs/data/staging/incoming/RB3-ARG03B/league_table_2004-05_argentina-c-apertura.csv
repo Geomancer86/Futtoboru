@@ -1,0 +1,21 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2004-05,1,club-atletico-colegiales-argentina,19,10,6,3,24,9,36,[Apertura Winners],SRC:https://www.rsssf.org/tablesa/arg4-05.html
+2004-05,2,deportivo-merlo-ar-unresolved,19,10,5,4,30,17,35,,SRC:https://www.rsssf.org/tablesa/arg4-05.html
+2004-05,3,excursionistas-buenos-aires,19,10,5,4,20,11,35,,SRC:https://www.rsssf.org/tablesa/arg4-05.html
+2004-05,4,argentino-de-quilmes,19,9,4,6,26,20,31,,SRC:https://www.rsssf.org/tablesa/arg4-05.html
+2004-05,5,general-lamadrid-1965,19,7,9,3,26,23,30,,SRC:https://www.rsssf.org/tablesa/arg4-05.html
+2004-05,6,san-martin-de-burzaco-ar-unresolved,19,9,2,8,26,25,29,,SRC:https://www.rsssf.org/tablesa/arg4-05.html
+2004-05,7,argentino-de-merlo-ar-unresolved,19,8,5,6,24,23,29,,SRC:https://www.rsssf.org/tablesa/arg4-05.html
+2004-05,8,club-atletico-acassuso,19,8,5,6,22,23,29,,SRC:https://www.rsssf.org/tablesa/arg4-05.html
+2004-05,9,villa-dalmine,19,7,6,6,14,14,27,,SRC:https://www.rsssf.org/tablesa/arg4-05.html
+2004-05,10,club-atletico-san-miguel,19,6,8,5,21,13,26,,SRC:https://www.rsssf.org/tablesa/arg4-05.html
+2004-05,11,jj-urquiza-1965,19,6,7,6,27,25,25,,SRC:https://www.rsssf.org/tablesa/arg4-05.html
+2004-05,12,barracas-bolivar-ar-unresolved,19,6,7,6,18,20,25,,SRC:https://www.rsssf.org/tablesa/arg4-05.html
+2004-05,13,canuelas-ar-unresolved,19,6,6,7,23,19,24,,SRC:https://www.rsssf.org/tablesa/arg4-05.html
+2004-05,14,sacachispas-1965,19,6,5,8,17,20,23,,SRC:https://www.rsssf.org/tablesa/arg4-05.html
+2004-05,15,villa-san-carlos-ar-unresolved,19,5,7,7,20,27,22,,SRC:https://www.rsssf.org/tablesa/arg4-05.html
+2004-05,16,ituzaingo-1965,19,4,8,7,11,19,20,,SRC:https://www.rsssf.org/tablesa/arg4-05.html
+2004-05,17,barracas-central,19,4,7,8,13,27,19,,SRC:https://www.rsssf.org/tablesa/arg4-05.html
+2004-05,18,lujan-1965,19,4,6,9,19,21,18,,SRC:https://www.rsssf.org/tablesa/arg4-05.html
+2004-05,19,comunicaciones-buenos-aires-1965,19,2,7,10,18,30,13,,SRC:https://www.rsssf.org/tablesa/arg4-05.html
+2004-05,20,sportivo-dock-sud,19,2,7,10,15,28,13,,SRC:https://www.rsssf.org/tablesa/arg4-05.html
