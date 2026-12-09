@@ -92,9 +92,14 @@ public final class SaveCodec {
      * 12: the game holds its regen profile pool ({@code game.regenProfiles}); an older save gets it built from the
      * record (source A) on load ({@link com.rndmodgames.futtoboru.engine.regen.RegenProfiles#ensure}), RG-4;
      * 13: every league, club and domestic competition carries its country ({@code country}, {@code countryId}); an
-     * older save's objects without one get England's ({@link SaveMigrations#addCountries}), DC-02).
+     * older save's objects without one get England's ({@link SaveMigrations#addCountries}), DC-02;
+     * 14: persons have an optional {@code family} (spouse, children, siblings, the marriage letters' state); an older
+     * save's owner gets a seeded family backfilled on load ({@link #FAMILY_BACKFILL_BEFORE}), SUCC-05).
      */
-    public static final int SAVE_VERSION = 13;
+    public static final int SAVE_VERSION = 14;
+
+    /** SUCC-05: a save older than this version gets its owner's family drawn on load (siblings; marriage, children) */
+    public static final int FAMILY_BACKFILL_BEFORE = 14;
 
     /** CAREER-02: a save older than this version gets the player's secretary's fame rebuilt from his career record. */
     public static final int FAME_BACKFILL_BEFORE = 7;
@@ -617,6 +622,11 @@ public final class SaveCodec {
                 if (parsed.fileVersion < REGEN_POOL_BEFORE) {
                     com.rndmodgames.futtoboru.engine.regen.RegenProfiles.ensure(loaded,
                             DatabaseLoader.getInstance().getGameData());
+                }
+                // SUCC-05 (D83): a save from before families (v13 or older) gets its owner's family, seeded; a current
+                // save has its own (or none drawn yet), so the load stays idempotent
+                if (parsed.fileVersion < FAMILY_BACKFILL_BEFORE) {
+                    com.rndmodgames.futtoboru.engine.career.FamilyLife.backfill(loaded);
                 }
             }
             return result;

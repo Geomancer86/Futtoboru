@@ -57,6 +57,7 @@ the job market. The fix is card **CAREER-01** (start it at once; it also gives A
 | **Ageing and health of the secretary** | 1 | small: retire, or hand over | men served into their 60s; illness ended careers | **Partly**: his age is shown and drives a retirement letter at 65+ (CAREER-09, later); no vices or illness for him (VICES_AND_HEALTH stays the players') |
 | **Legacy** | 3 | none directly; it is the record the player reads | clubs remembered their founders and long servants | **Later** (CAREER-10): honours list, "longest serving", a testimonial letter; playing on as a successor waits for 1.x |
 
+(D83, 8 Dec: the player's own man now shows an XP bar, levels per skill and a short level-up line; see SUCCESSION_V2.md §11. Words + stars stay for everyone else.)
 Out entirely: XP bars, skill trees, perks to buy, "level up" pop-ups, fame from anything but results, money, conduct and
 office. Any of those would be a labelled anachronism (VISION Never list) and none is proposed.
 

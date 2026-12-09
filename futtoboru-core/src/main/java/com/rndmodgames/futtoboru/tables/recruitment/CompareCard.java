@@ -97,8 +97,7 @@ final class CompareCard {
     }
 
     private static String position(Player p) {
-        Position pos = p.getPosition();
-        return LanguageModLoader.getValue(pos != null ? pos.labelKey() : "position_unknown");
+        return com.rndmodgames.futtoboru.engine.positions.PlaceWords.name(p); // POS-c
     }
 
     /** the trainer's word on a man: level, how sure, period words (our own man is exactly known) */

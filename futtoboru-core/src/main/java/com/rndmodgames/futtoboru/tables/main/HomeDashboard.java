@@ -349,6 +349,11 @@ public final class HomeDashboard {
         return new LeagueSlice(league.getName(), rows, table.size());
     }
 
+    /** FIX-HOME-TABLE: the league the Home widget shows (the club's own), so its button can open that table. */
+    public static League ownLeague(SaveGame game, Club club) {
+        return game == null || club == null ? null : resolveLeague(game, club);
+    }
+
     /** The club's league from its own field, else the main authority's leagues; null when it is in none. */
     private static League resolveLeague(SaveGame game, Club club) {
         League league = club.getCurrentLeague();

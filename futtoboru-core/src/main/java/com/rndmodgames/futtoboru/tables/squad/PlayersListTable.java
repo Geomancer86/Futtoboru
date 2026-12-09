@@ -186,7 +186,7 @@ public class PlayersListTable extends VisTable {
             this.add(new WrapLabel(PersonDisplay.ageText(player.getPerson(), today))).width(UiTheme.size("table.squad.age"));
             this.add(new WrapLabel(r.country() != null ? r.country() : LanguageModLoader.getValue("not_available")))
                     .width(UiTheme.size("table.squad.country"));
-            this.add(positionCell(player)).left();
+            this.add(positionCell(player, today)).left();
             this.add(new WrapLabel(wageText(player))).left();
             this.add(new WrapLabel(contractText(player))).left();
             this.add(TeamSheetEditor.condition(player)).left();
@@ -271,13 +271,15 @@ public class PlayersListTable extends VisTable {
         return (first + " " + last).trim();
     }
 
-    /** QOL-04: his position abbreviated, the full name in the tooltip. */
-    private static VisLabel positionCell(Player p) {
-        if (p.getPosition() == null) {
+    /** QOL-04: his place abbreviated, the full name in the tooltip; POS-a: the day's place for his club's country. */
+    private VisLabel positionCell(Player p, LocalDateTime today) {
+        com.rndmodgames.futtoboru.engine.positions.Place place = com.rndmodgames.futtoboru.engine.positions.Places.of(p,
+                clubOf(p), today != null ? today.toLocalDate() : null);
+        if (place == null) {
             return new WrapLabel("");
         }
-        VisLabel label = new WrapLabel(LanguageModLoader.getValue(TeamSheetEditor.abbreviationKey(p.getPosition())));
-        UiTooltips.tipText(label, LanguageModLoader.getValue(p.getPosition().labelKey()));
+        VisLabel label = new WrapLabel(LanguageModLoader.getValue(place.abbreviationKey()));
+        UiTooltips.tipText(label, LanguageModLoader.getValue(place.labelKey(today != null ? today.toLocalDate() : null)));
         return label;
     }
 

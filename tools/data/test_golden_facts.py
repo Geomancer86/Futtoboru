@@ -63,9 +63,34 @@ class Data:
         return cap
 
 
+def _club_ids(c: dict):
+    for v in c.values():
+        yield from (v if isinstance(v, list) else [v])
+
+
+def check_reference(d: Data, f: dict):
+    """H16-DATA: outcomes after the start date. Shape, club ids and edition participation only, never a result (D17)."""
+    if f.get("verified") != "verified":
+        return f"not verified ({f.get('verified')}): needs another read"
+    if not f.get("quote") or not f.get("ref_kind") or not f.get("value"):
+        return "reference fact lacks quote, ref_kind or value"
+    ids = [i for i in _club_ids(f.get("clubs", {})) if isinstance(i, str)]
+    missing = [i for i in ids if i not in d.clubs]
+    if missing:
+        return f"club ids not in the pack: {missing}"
+    ed = d.editions.get(f.get("competition"))
+    if ed and f["ref_kind"] in ("edition_champion", "edition_runner_up", "relegated", "promoted", "top_scorer"):
+        out = [i for i in ids if i not in ed["participants"]]
+        if out:
+            return f"{out} not in {f['competition']}"
+    return None
+
+
 def check(d: Data, f: dict):
     """None when the fact holds, else the reason it does not."""
     k = f["kind"]
+    if k == "reference":
+        return check_reference(d, f)
     sq = d.squads.get(f.get("club"))
     if k == "club_in_edition":
         ed = d.editions.get(f["edition"])

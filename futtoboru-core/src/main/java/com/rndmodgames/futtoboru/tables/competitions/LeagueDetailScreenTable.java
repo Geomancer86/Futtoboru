@@ -133,8 +133,12 @@ public class LeagueDetailScreenTable extends VisTable {
         // ALL-01f: with more than one league, a link to each of the others (the table, results and fixtures switch)
         List<League> all = com.rndmodgames.futtoboru.engine.season.Leagues.all(currentGame);
         if (all.size() > 1) {
-            VisTable others = new VisTable(true);
-            others.add(CompetitionUi.dim(LanguageModLoader.getValue("league_switch"))).left();
+            // POL-23: five or six links (a 1965 world) flow onto more lines instead of widening the whole page
+            com.kotcrab.vis.ui.layout.HorizontalFlowGroup others =
+                new com.kotcrab.vis.ui.layout.HorizontalFlowGroup(UiTheme.space("sm"));
+            VisLabel switchLabel = CompetitionUi.dim(LanguageModLoader.getValue("league_switch"));
+            switchLabel.setWrap(false); // a flow child takes its text's width
+            others.addActor(switchLabel);
             for (League other : all) {
                 if (other == selectedLeague || other.getName() == null || other.isLapsed()) { // LG-1892e
                     continue;
@@ -144,9 +148,9 @@ public class LeagueDetailScreenTable extends VisTable {
                     selectedLeague = other;
                     updateDynamicComponents();
                 });
-                others.add(link).left();
+                others.addActor(link);
             }
-            contentTable.add(others).padLeft(pad).padTop(UiTheme.space("xs")).row();
+            contentTable.add(others).padLeft(pad).padTop(UiTheme.space("xs")).growX().row();
         }
 
         // GP-08a: Table / Statistics views of the division

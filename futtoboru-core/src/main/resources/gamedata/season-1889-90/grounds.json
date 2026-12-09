@@ -255,7 +255,16 @@
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
       }
-    ]
+    ],
+    "recordGate": {
+      "date": "1939-02-11",
+      "attendance": 61315,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Molineux_Stadium"
+      ],
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Wolves v Liverpool, First Division. Quote: \"the record attendance for a match at the ground is 61,315.\"."
+    }
   },
   {
     "id": "newcastle-road",

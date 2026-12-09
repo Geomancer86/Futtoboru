@@ -625,6 +625,20 @@ def test_data_darkparams_baseline_checks():
     assert validate.era_value_problem("rules.darkMaxVoids", 1.5)
 
 
+def test_eng_fogstop_baseline_checks():
+    bp = validate.era_baseline_problems
+    ok = {"rules.fogThickenChance": 0.15, "rules.fogThickenMax": 0.8, "rules.fogGoalDistanceM": 55,
+          "rules.fogFullVisibilityM": 25, "rules.fogMaxHazard": 0.1}
+    assert bp(ok) == []
+    assert any("fogThickenChance" in p for p in bp({**ok, "rules.fogThickenChance": 1.5}))
+    assert any("fogMaxHazard" in p for p in bp({**ok, "rules.fogMaxHazard": -0.1}))
+    assert any("fogThickenMax" in p for p in bp({**ok, "rules.fogThickenMax": -1}))
+    assert any("fogFullVisibilityM" in p for p in bp({**ok, "rules.fogFullVisibilityM": 60}))
+    assert validate.era_value_problem("rules.fogMonthFirst", 13)
+    assert validate.era_value_problem("rules.fogMonthLast", 0.5)
+    assert validate.era_value_problem("rules.fogThickenMinutes", 0)
+
+
 def test_er65_02_bad_baseline_value_and_bad_set_effect_are_errors(pack):
     edit(era(pack, "baseline.json"), lambda d: (d["parameters"]["rules"].update({"substituteReason": "TACTICAL",
                                                                                  "maxSubstitutes": 2}),
@@ -1157,6 +1171,17 @@ def test_street_lamps_unsourced_non_placeholder_is_an_error(pack):
 def test_street_lamps_unlisted_file_is_an_error(pack):
     edit(pack / "core" / "pack.json", lambda d: d["files"].remove("era/street_lamps.json"))
     assert errors(pack)
+
+
+# POS-a places by date and country (era/positions.json)
+def test_positions_bad_rows_and_places_are_errors(pack):
+    def bad(d):
+        d["rows"][0].update({"set": "wm", "country": "atlantis", "from": "1925"})
+        d["sets"][0]["places"][0].update({"line": "back", "from": ["forward"], "side": "middle"})
+    edit(pack / "core" / "era" / "positions.json", bad)
+    e = errors(pack)
+    assert "unknown set `wm`" in e and "unknown country `atlantis`" in e and "yyyy-mm-dd" in e
+    assert "goal" in e and "stored positions" in e and "right or left" in e
 
 
 # CAL-DATA engine scoring level by date and country (era/scoring.json)

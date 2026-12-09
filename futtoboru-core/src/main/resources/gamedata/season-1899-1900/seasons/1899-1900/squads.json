@@ -1670,10 +1670,10 @@
     },
     "ratings": {
       "jack-cox-1865": {
-        "R": 0.07,
+        "R": 0.4776,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jack-cox-1865:1899-1900, https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:jack-cox-1865:1899-1900, https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 25,
           "leagueGoals": 4,
@@ -1681,10 +1681,10 @@
         }
       },
       "billy-dunlop-1865-2": {
-        "R": 0.87,
+        "R": 0.5952,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:billy-dunlop-1865-2:1899-1900, https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:billy-dunlop-1865-2:1899-1900, https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 34,
           "leagueGoals": 0,
@@ -1692,10 +1692,10 @@
         }
       },
       "abe-foxall-1865": {
-        "R": 0.4571,
+        "R": 0.4204,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:abe-foxall-1865:1899-1900, https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:abe-foxall-1865:1899-1900, https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 0,
@@ -1703,10 +1703,10 @@
         }
       },
       "archie-goldie-1865": {
-        "R": 0.47,
+        "R": 0.578,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:archie-goldie-1865:1899-1900, https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:archie-goldie-1865:1899-1900, https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 21,
           "leagueGoals": 0,
@@ -1714,10 +1714,10 @@
         }
       },
       "bill-goldie-1865": {
-        "R": 0.87,
+        "R": 0.568,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:bill-goldie-1865:1899-1900, https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:bill-goldie-1865:1899-1900, https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 25,
           "leagueGoals": 1,
@@ -1725,10 +1725,10 @@
         }
       },
       "rabbi-howell-1865": {
-        "R": 0.5512,
+        "R": 0.6029,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:rabbi-howell-1865:1899-1900, https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:rabbi-howell-1865:1899-1900, https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 26,
           "leagueGoals": 0,
@@ -1736,10 +1736,10 @@
         }
       },
       "thomas-hunter-1865": {
-        "R": 0.4571,
+        "R": 0.4204,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:thomas-hunter-1865:1899-1900, https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:thomas-hunter-1865:1899-1900, https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 0,
@@ -1747,10 +1747,10 @@
         }
       },
       "john-hunter-1865-2": {
-        "R": 0.5859,
+        "R": 0.5642,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:john-hunter-1865-2:1899-1900, https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:john-hunter-1865-2:1899-1900, https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 20,
           "leagueGoals": 6,
@@ -1758,10 +1758,10 @@
         }
       },
       "peter-kyle-1865-2": {
-        "R": 0.4013,
+        "R": 0.3211,
         "confidence": 0.4,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:peter-kyle-1865-2:1899-1900, https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:peter-kyle-1865-2:1899-1900, https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 4,
           "leagueGoals": 0,
@@ -1769,10 +1769,10 @@
         }
       },
       "hugh-morgan-1865": {
-        "R": 0.9495,
+        "R": 0.7183,
         "confidence": 0.9,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:hugh-morgan-1865:1899-1900, https://en.wikipedia.org/wiki/Hugh_Morgan_(footballer,_born_1869) (Scotland 1898-1899: 2 apps), https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:hugh-morgan-1865:1899-1900, https://en.wikipedia.org/wiki/Hugh_Morgan_(footballer,_born_1869) (Scotland 1898-1899: 2 apps), https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 23,
           "leagueGoals": 3,
@@ -1781,10 +1781,10 @@
         }
       },
       "bill-perkins-1876": {
-        "R": 0.4816,
+        "R": 0.6029,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:bill-perkins-1876:1899-1900, https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:bill-perkins-1876:1899-1900, https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 23,
           "leagueGoals": 0,
@@ -1792,10 +1792,10 @@
         }
       },
       "alex-raisbeck-1865": {
-        "R": 0.4408,
+        "R": 0.6826,
         "confidence": 0.9,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:alex-raisbeck-1865:1899-1900, https://en.wikipedia.org/wiki/Alex_Raisbeck (Scotland year table from 1900; total 8), https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:alex-raisbeck-1865:1899-1900, https://en.wikipedia.org/wiki/Alex_Raisbeck (Scotland year table from 1900; total 8), https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 32,
           "leagueGoals": 4,
@@ -1804,10 +1804,10 @@
         }
       },
       "sam-raybould-1865": {
-        "R": 0.7251,
+        "R": 0.3276,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:sam-raybould-1865:1899-1900, https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:sam-raybould-1865:1899-1900, https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 11,
           "leagueGoals": 7,
@@ -1815,10 +1815,10 @@
         }
       },
       "charlie-satterthwaite-1865-2": {
-        "R": 0.47,
+        "R": 0.4808,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:charlie-satterthwaite-1865-2:1899-1900, https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:charlie-satterthwaite-1865-2:1899-1900, https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 18,
           "leagueGoals": 5,
@@ -1826,10 +1826,10 @@
         }
       },
       "general-stevenson-1865": {
-        "R": 0.07,
+        "R": 0.3629,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:general-stevenson-1865:1899-1900, https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:general-stevenson-1865:1899-1900, https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 13,
           "leagueGoals": 0,
@@ -1837,10 +1837,10 @@
         }
       },
       "harry-storer-1865": {
-        "R": 0.47,
+        "R": 0.2926,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:harry-storer-1865:1899-1900, https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:harry-storer-1865:1899-1900, https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 11,
           "leagueGoals": 0,
@@ -1848,28 +1848,28 @@
         }
       },
       "johnny-walker-1865": {
-        "R": 0.935,
+        "R": 0.9534,
         "confidence": 0.9,
         "roles": [
           "prolific-scorer"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:johnny-walker-1865:1899-1900, https://en.wikipedia.org/wiki/John_Walker_(footballer,_born_1873) (honours list; Scotland 1895-1904 5 caps, no split), https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:johnny-walker-1865:1899-1900, https://en.wikipedia.org/wiki/John_Walker_(footballer,_born_1873) (honours list; Scotland 1895-1904 5 caps, no split), https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 27,
           "leagueGoals": 10,
           "cupApps": 4,
           "honours": [
-            "{'kind': 'champion', 'year': 1895, 'competition': 'Scottish Football League', 'club': 'heart-of-midlothian'}",
-            "{'kind': 'champion', 'year': 1897, 'competition': 'Scottish Football League', 'club': 'heart-of-midlothian'}",
-            "{'kind': 'cup-winner', 'year': 1896, 'competition': 'Scottish Cup', 'club': 'heart-of-midlothian'}"
+            "champion",
+            "champion",
+            "cup-winner"
           ]
         }
       },
       "charlie-wilson-1865": {
-        "R": 0.07,
+        "R": 0.568,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:charlie-wilson-1865:1899-1900, https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:charlie-wilson-1865:1899-1900, https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 22,
           "leagueGoals": 0,
@@ -1877,10 +1877,10 @@
         }
       },
       "david-wilson-1865-4": {
-        "R": 0.4505,
+        "R": 0.3904,
         "confidence": 0.16,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:david-wilson-1865-4:1899-1900, https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:david-wilson-1865-4:1899-1900, https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 2,
           "leagueGoals": 0,
@@ -2490,10 +2490,10 @@
     },
     "ratings": {
       "sid-cavendish-1876": {
-        "R": 0.5509,
+        "R": 0.3544,
         "confidence": 0.24,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:sid-cavendish-1876:1899-1900, https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:sid-cavendish-1876:1899-1900, https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 3,
           "leagueGoals": 1,
@@ -2501,38 +2501,38 @@
         }
       },
       "arthur-chadwick-1865-2": {
-        "R": 0.7212,
+        "R": 0.6651,
         "confidence": 0.9,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:arthur-chadwick-1865-2:1899-1900, https://en.wikipedia.org/wiki/1900_FA_Cup_final (Southampton line-up, Bury 4-0 Southampton, 21 Apr 1900), https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:arthur-chadwick-1865-2:1899-1900, https://en.wikipedia.org/wiki/1900_FA_Cup_final (Southampton line-up, Bury 4-0 Southampton, 21 Apr 1900), https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 24,
           "leagueGoals": 1,
           "cupApps": 6,
           "honours": [
-            "{'kind': 'cup-finalist', 'year': 1900, 'competition': 'FA Cup', 'club': 'southampton'}"
+            "cup-finalist"
           ]
         }
       },
       "peter-durber-1865": {
-        "R": 0.643,
+        "R": 0.6651,
         "confidence": 0.9,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:peter-durber-1865:1899-1900, https://en.wikipedia.org/wiki/1900_FA_Cup_final (Southampton line-up, Bury 4-0 Southampton, 21 Apr 1900), https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:peter-durber-1865:1899-1900, https://en.wikipedia.org/wiki/1900_FA_Cup_final (Southampton line-up, Bury 4-0 Southampton, 21 Apr 1900), https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 27,
           "leagueGoals": 0,
           "cupApps": 6,
           "honours": [
-            "{'kind': 'cup-finalist', 'year': 1900, 'competition': 'FA Cup', 'club': 'southampton'}"
+            "cup-finalist"
           ]
         }
       },
       "frank-englefield-1865": {
-        "R": 0.5258,
+        "R": 0.4022,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:frank-englefield-1865:1899-1900, https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:frank-englefield-1865:1899-1900, https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 0,
@@ -2540,26 +2540,26 @@
         }
       },
       "jack-farrell-1865-2": {
-        "R": 0.8386,
+        "R": 0.6651,
         "confidence": 0.9,
         "roles": [
           "prolific-scorer"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jack-farrell-1865-2:1899-1900, https://en.wikipedia.org/wiki/1900_FA_Cup_final (Southampton line-up, Bury 4-0 Southampton, 21 Apr 1900), https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:jack-farrell-1865-2:1899-1900, https://en.wikipedia.org/wiki/1900_FA_Cup_final (Southampton line-up, Bury 4-0 Southampton, 21 Apr 1900), https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 21,
           "leagueGoals": 12,
           "cupApps": 4,
           "honours": [
-            "{'kind': 'cup-finalist', 'year': 1900, 'competition': 'FA Cup', 'club': 'southampton'}"
+            "cup-finalist"
           ]
         }
       },
       "ernest-gill-1865": {
-        "R": 0.5258,
+        "R": 0.4022,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:ernest-gill-1865:1899-1900, https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:ernest-gill-1865:1899-1900, https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 0,
@@ -2567,10 +2567,10 @@
         }
       },
       "donald-greenlees-1865": {
-        "R": 0.4521,
+        "R": 0.3297,
         "confidence": 0.64,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:donald-greenlees-1865:1899-1900, https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:donald-greenlees-1865:1899-1900, https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 8,
           "leagueGoals": 0,
@@ -2578,10 +2578,10 @@
         }
       },
       "harry-haynes-1865": {
-        "R": 0.4783,
+        "R": 0.3386,
         "confidence": 0.32,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:harry-haynes-1865:1899-1900, https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:harry-haynes-1865:1899-1900, https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 4,
           "leagueGoals": 0,
@@ -2589,10 +2589,10 @@
         }
       },
       "john-joyce-1877": {
-        "R": 0.4412,
+        "R": 0.3238,
         "confidence": 0.56,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:john-joyce-1877:1899-1900, https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:john-joyce-1877:1899-1900, https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 7,
           "leagueGoals": 0,
@@ -2600,10 +2600,10 @@
         }
       },
       "watty-keay-1865": {
-        "R": 0.5258,
+        "R": 0.4022,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:watty-keay-1865:1899-1900, https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:watty-keay-1865:1899-1900, https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 0,
@@ -2611,58 +2611,58 @@
         }
       },
       "samuel-meston-1865": {
-        "R": 0.8778,
+        "R": 0.6651,
         "confidence": 0.9,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:samuel-meston-1865:1899-1900, https://en.wikipedia.org/wiki/1900_FA_Cup_final (Southampton line-up, Bury 4-0 Southampton, 21 Apr 1900), https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:samuel-meston-1865:1899-1900, https://en.wikipedia.org/wiki/1900_FA_Cup_final (Southampton line-up, Bury 4-0 Southampton, 21 Apr 1900), https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 27,
           "leagueGoals": 3,
           "cupApps": 6,
           "honours": [
-            "{'kind': 'cup-finalist', 'year': 1900, 'competition': 'FA Cup', 'club': 'southampton'}"
+            "cup-finalist"
           ]
         }
       },
       "robert-petrie-1865": {
-        "R": 0.6821,
+        "R": 0.6651,
         "confidence": 0.9,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:robert-petrie-1865:1899-1900, https://en.wikipedia.org/wiki/1900_FA_Cup_final (Southampton line-up, Bury 4-0 Southampton, 21 Apr 1900), https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:robert-petrie-1865:1899-1900, https://en.wikipedia.org/wiki/1900_FA_Cup_final (Southampton line-up, Bury 4-0 Southampton, 21 Apr 1900), https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 21,
           "leagueGoals": 1,
           "cupApps": 6,
           "honours": [
-            "{'kind': 'cup-finalist', 'year': 1900, 'competition': 'FA Cup', 'club': 'southampton'}"
+            "cup-finalist"
           ]
         }
       },
       "archie-turner-1877": {
-        "R": 0.7995,
+        "R": 0.6651,
         "confidence": 0.9,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:archie-turner-1877:1899-1900, https://en.wikipedia.org/wiki/Archie_Turner_(footballer) (infobox England 1900-01: 2 apps; honours), https://en.wikipedia.org/wiki/1900_FA_Cup_final (Southampton line-up, link Archie_Turner_(footballer)), https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:archie-turner-1877:1899-1900, https://en.wikipedia.org/wiki/Archie_Turner_(footballer) (infobox England 1900-01: 2 apps; honours), https://en.wikipedia.org/wiki/1900_FA_Cup_final (Southampton line-up, link Archie_Turner_(footballer)), https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 20,
           "leagueGoals": 7,
           "cupApps": 6,
           "honours": [
-            "{'kind': 'cup-finalist', 'year': 1900, 'competition': 'FA Cup', 'club': 'southampton'}"
+            "cup-finalist"
           ]
         }
       },
       "jimmy-yates-1865-2": {
-        "R": 0.9169,
+        "R": 0.6651,
         "confidence": 0.9,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jimmy-yates-1865-2:1899-1900, https://en.wikipedia.org/wiki/1900_FA_Cup_final (Southampton line-up, Bury 4-0 Southampton, 21 Apr 1900), https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:jimmy-yates-1865-2:1899-1900, https://en.wikipedia.org/wiki/1900_FA_Cup_final (Southampton line-up, Bury 4-0 Southampton, 21 Apr 1900), https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 25,
           "leagueGoals": 8,
           "cupApps": 6,
           "honours": [
-            "{'kind': 'cup-finalist', 'year': 1900, 'competition': 'FA Cup', 'club': 'southampton'}"
+            "cup-finalist"
           ]
         }
       }

@@ -686,7 +686,9 @@ def apply_evidence(squads: list, season: str, staging: Path) -> dict:
                 if ev.get("captain") is True:
                     counted["captain"] = True
                 if isinstance(ev.get("honours"), list) and ev["honours"]:
-                    counted["honours"] = [str(h) for h in ev["honours"]]
+                    # H-02a (D31): the honour's kind ("cup-winner"), never the repr of its dict, which PlayerFame cannot read
+                    counted["honours"] = [str(h.get("kind")) if isinstance(h, dict) else str(h) for h in ev["honours"]
+                                          if not isinstance(h, dict) or h.get("kind")]
                 if counted:
                     entry["evidence"] = counted
                 ratings[pid] = entry
@@ -705,8 +707,10 @@ def apply_honours(squads: list, season: str, staging: Path) -> dict:
     source links are appended to the entry's source. Never adds a man to a squad."""
     import ratings_from_evidence as rfe
     prop = staging / "proposed"
-    rows = [r for f in sorted(prop.glob("evidence_honours_*.json")) for r in rfe._rows(rfe._load(f, []))
-            if isinstance(r, dict) and r.get("season") == season and r.get("person")]
+    # H-02a: one row per man, the files merged (rfe.fame_rows: first caps in file order, one medal once), so a man in two
+    # files (RP-41 and H-02a) keeps every honour instead of the last file's list
+    rows = [{"person": pid, "capsTo": f.get("caps"), "honours": f.get("honours") or [], "source": f.get("source") or []}
+            for (pid, s), f in sorted(rfe.fame_rows(prop).items()) if s == season]
     rated = {(r["person"], r.get("club")): r for r in rfe._rows(rfe._load(prop / rfe.OUT_NAME, []))
              if isinstance(r, dict) and r.get("season") == season and r.get("R") is not None}
     facts = {(r.get("person"), r.get("club")): r for r in rfe.merged_evidence(prop) if r.get("season") == season}

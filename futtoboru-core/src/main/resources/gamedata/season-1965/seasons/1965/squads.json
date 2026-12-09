@@ -106,40 +106,54 @@
         "source": "placeholder"
       }
     },
-    "ratings": {},
+    "ratings": {
+      "roberto-ferreiro-1935": {
+        "R": 0.9167,
+        "confidence": 0.5,
+        "roles": [],
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/Roberto_Ferreiro; RG-2 caps/honours: https://en.wikipedia.org/wiki/Roberto_Ferreiro",
+        "evidence": {
+          "honours": [
+            "champion",
+            "champion",
+            "cup-winner",
+            "cup-winner"
+          ]
+        }
+      },
+      "raul-savoy-1940": {
+        "R": 0.8167,
+        "confidence": 0.5,
+        "roles": [],
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/Ra%C3%BAl_Savoy; RG-2 caps/honours: https://en.wikipedia.org/wiki/Ra%C3%BAl_Savoy",
+        "evidence": {
+          "honours": [
+            "cup-winner",
+            "cup-winner"
+          ]
+        }
+      },
+      "mario-rodriguez-1937": {
+        "R": 0.8865,
+        "confidence": 0.5,
+        "roles": [],
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/Mario_Rodr%C3%ADguez_(Argentine_footballer); RG-2 caps/honours: https://en.wikipedia.org/wiki/Mario_Rodr%C3%ADguez_(Argentine_footballer)",
+        "evidence": {
+          "caps": 10,
+          "honours": [
+            "cup-winner",
+            "cup-winner"
+          ]
+        }
+      }
+    },
     "ground": "club-atletico-independiente-ground",
     "currency": "ars-mn",
     "balance": 11635000,
     "wageBill": 33935000,
     "socios": 58200,
     "manager": "manuel-giudice-1917",
-    "president": "herminio-sande-1922",
-    "fame": {
-      "roberto-ferreiro-1935": {
-        "honours": [
-          "champion",
-          "champion",
-          "cup-winner",
-          "cup-winner"
-        ],
-        "source": "RG-2 caps/honours: https://en.wikipedia.org/wiki/Roberto_Ferreiro"
-      },
-      "mario-rodriguez-1937": {
-        "caps": 10,
-        "honours": [
-          "cup-winner",
-          "cup-winner"
-        ],
-        "source": "RG-2 caps/honours: https://en.wikipedia.org/wiki/Mario_Rodr%C3%ADguez_(Argentine_footballer)"
-      },
-      "raul-savoy-1940": {
-        "honours": [
-          "cup-winner",
-          "cup-winner"
-        ],
-        "source": "RG-2 caps/honours: https://en.wikipedia.org/wiki/Ra%C3%BAl_Savoy"
-      }
-    }
+    "president": "herminio-sande-1922"
   },
   {
     "club": "argentinos-juniors",
@@ -149,14 +163,14 @@
       "roberto-jesus-puppo-1937",
       "jorge-antonio-coch-recalde-1947",
       "jose-malleo-1944",
-      "jose-diez-u",
+      "jose-diez-1942",
       "ricardo-ulrich-u",
       "abel-vieitez-u",
       "galdino-luraschi-u",
-      "marcelo-etchegaray-u",
+      "marcelo-etchegaray-1935",
       "raul-perez-u",
       "modesto-benitez-u",
-      "alberto-mariotti-u",
+      "alberto-mariotti-1935-2",
       "hugo-dambrosio-u",
       "raul-stanich-u",
       "juan-valentino-u",
@@ -187,7 +201,7 @@
         "position": "full-back",
         "source": "https://es.wikipedia.org/wiki/Oscar_Anselmo_Ramos"
       },
-      "jose-diez-u": {
+      "jose-diez-1942": {
         "position": "half-back",
         "source": "placeholder"
       },
@@ -203,7 +217,7 @@
         "position": "inside-left",
         "source": "placeholder"
       },
-      "marcelo-etchegaray-u": {
+      "marcelo-etchegaray-1935": {
         "position": "half-back",
         "source": "placeholder"
       },
@@ -215,7 +229,7 @@
         "position": "goalkeeper",
         "source": "placeholder"
       },
-      "alberto-mariotti-u": {
+      "alberto-mariotti-1935-2": {
         "position": "full-back",
         "source": "placeholder"
       },
@@ -263,22 +277,22 @@
       "oscar-calics-1939",
       "mario-chaldu-1942",
       "roberto-zarate-1932",
-      "ediberto-righi-u",
+      "ediberto-righi-1936",
       "nelson-juan-lopez-1941",
-      "adolfo-vazquez-u",
+      "adolfo-vazquez-1936",
       "norberto-santiago-raffo-1939",
       "oscar-villano-u",
       "luis-maidana-u",
       "ezequiel-llanos-u",
       "anacleto-peano-u",
       "francisco-bayo-u",
-      "julio-san-lorenzo-u",
+      "julio-san-lorenzo-1934",
       "francisco-monardez-u",
       "osvaldo-meites-u",
       "pedro-soma-u",
       "rodolfo-blazquez-u",
       "dardo-migoni-u",
-      "jorge-masalis-u",
+      "jorge-masalis-1945",
       "oscar-alvarez-u"
     ],
     "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder). ARG65-SQ-DATA: men of the AFA 1965 line-ups confirmed on their own article replace generated fillers (RP-ARG65S2-S5). ARG65-LINEUP-DATA: the men of the AFA 1965 1a División line-ups replace generated fillers, most starts first (RP-ARG65S). ARG65-04: balance 12179000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
@@ -303,11 +317,11 @@
         "position": "forward",
         "source": "https://es.wikipedia.org/wiki/Roberto_Z%C3%A1rate"
       },
-      "ediberto-righi-u": {
+      "ediberto-righi-1936": {
         "position": "goalkeeper",
         "source": "placeholder"
       },
-      "adolfo-vazquez-u": {
+      "adolfo-vazquez-1936": {
         "position": "half-back",
         "source": "placeholder"
       },
@@ -331,7 +345,7 @@
         "position": "inside-left",
         "source": "placeholder"
       },
-      "julio-san-lorenzo-u": {
+      "julio-san-lorenzo-1934": {
         "position": "half-back",
         "source": "placeholder"
       },
@@ -355,7 +369,7 @@
         "position": "right-wing",
         "source": "placeholder"
       },
-      "jorge-masalis-u": {
+      "jorge-masalis-1945": {
         "position": "inside-right",
         "source": "placeholder"
       },
@@ -364,7 +378,23 @@
         "source": "placeholder"
       }
     },
-    "ratings": {},
+    "ratings": {
+      "roberto-zarate-1932": {
+        "R": 0.9174,
+        "confidence": 0.5,
+        "roles": [],
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/Roberto_Z%C3%A1rate; RG-2 caps/honours: https://en.wikipedia.org/wiki/Roberto_Z%C3%A1rate",
+        "evidence": {
+          "honours": [
+            "champion",
+            "champion",
+            "champion",
+            "champion",
+            "champion"
+          ]
+        }
+      }
+    },
     "ground": "banfield-athletic-club-ground",
     "currency": "ars-mn",
     "balance": 12179000,
@@ -373,22 +403,12 @@
     "manager": "benicio-jose-acosta-u",
     "president": "juan-carlos-fontela-1900",
     "fame": {
-      "oscar-calics-1939": {
-        "caps": 0,
-        "source": "RG-2 caps/honours: https://en.wikipedia.org/wiki/Oscar_Calics"
-      },
       "mario-chaldu-1942": {
         "source": "RG-2 caps/honours: https://en.wikipedia.org/wiki/Mario_Chald%C3%BA"
       },
-      "roberto-zarate-1932": {
-        "honours": [
-          "champion",
-          "champion",
-          "champion",
-          "champion",
-          "champion"
-        ],
-        "source": "RG-2 caps/honours: https://en.wikipedia.org/wiki/Roberto_Z%C3%A1rate"
+      "oscar-calics-1939": {
+        "caps": 0,
+        "source": "RG-2 caps/honours: https://en.wikipedia.org/wiki/Oscar_Calics"
       }
     }
   },
@@ -499,7 +519,105 @@
         "source": "https://en.wikipedia.org/wiki/C%C3%A9sar_Luis_Menotti"
       }
     },
-    "ratings": {},
+    "ratings": {
+      "antonio-rattin-1937": {
+        "R": 0.928,
+        "confidence": 0.5,
+        "roles": [],
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/Antonio_Ratt%C3%ADn; RG-2 caps/honours: https://en.wikipedia.org/wiki/Antonio_Ratt%C3%ADn",
+        "evidence": {
+          "honours": [
+            "champion",
+            "champion",
+            "champion",
+            "cup-finalist",
+            "international-trophy"
+          ]
+        }
+      },
+      "antonio-roma-1932": {
+        "R": 0.928,
+        "confidence": 0.5,
+        "roles": [],
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/Antonio_Roma; RG-2 caps/honours: https://en.wikipedia.org/wiki/Antonio_Roma",
+        "evidence": {
+          "honours": [
+            "champion",
+            "champion",
+            "champion",
+            "cup-finalist",
+            "international-trophy"
+          ]
+        }
+      },
+      "silvio-marzolini-1940": {
+        "R": 0.928,
+        "confidence": 0.5,
+        "roles": [],
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/Silvio_Marzolini; RG-2 caps/honours: https://en.wikipedia.org/wiki/Silvio_Marzolini",
+        "evidence": {
+          "honours": [
+            "champion",
+            "champion",
+            "champion",
+            "cup-finalist",
+            "international-trophy"
+          ]
+        }
+      },
+      "carmelo-simeone-1934": {
+        "R": 0.928,
+        "confidence": 0.5,
+        "roles": [],
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/Carmelo_Simeone; RG-2 caps/honours: https://en.wikipedia.org/wiki/Carmelo_Simeone",
+        "evidence": {
+          "honours": [
+            "champion",
+            "champion",
+            "champion",
+            "cup-finalist",
+            "international-trophy",
+            "international-trophy"
+          ]
+        }
+      },
+      "alfredo-rojas-1937": {
+        "R": 0.8416,
+        "confidence": 0.5,
+        "roles": [],
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/Alfredo_Rojas_(Argentine_footballer); RG-2 caps/honours: https://en.wikipedia.org/wiki/Alfredo_Rojas_(Argentine_footballer)",
+        "evidence": {
+          "honours": [
+            "champion",
+            "international-trophy"
+          ]
+        }
+      },
+      "federico-jorge-sacchi-1936": {
+        "R": 0.9114,
+        "confidence": 0.5,
+        "roles": [],
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/Federico_Sacchi; RG-2 caps/honours: https://en.wikipedia.org/wiki/Federico_Sacchi",
+        "evidence": {
+          "caps": 15,
+          "honours": [
+            "champion",
+            "champion"
+          ]
+        }
+      },
+      "cesar-luis-menotti-1938": {
+        "R": 0.7408,
+        "confidence": 0.5,
+        "roles": [],
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/C%C3%A9sar_Luis_Menotti; RG-2 caps/honours: https://en.wikipedia.org/wiki/C%C3%A9sar_Luis_Menotti",
+        "evidence": {
+          "honours": [
+            "champion"
+          ]
+        }
+      }
+    },
     "ground": "boca-juniors-ground",
     "currency": "ars-mn",
     "balance": 11646000,
@@ -508,70 +626,8 @@
     "manager": "aristobulo-deambrossi-1917",
     "president": "alberto-j-armando-1899",
     "fame": {
-      "antonio-rattin-1937": {
-        "honours": [
-          "champion",
-          "champion",
-          "champion",
-          "cup-finalist",
-          "international-trophy"
-        ],
-        "source": "RG-2 caps/honours: https://en.wikipedia.org/wiki/Antonio_Ratt%C3%ADn"
-      },
-      "antonio-roma-1932": {
-        "honours": [
-          "champion",
-          "champion",
-          "champion",
-          "cup-finalist",
-          "international-trophy"
-        ],
-        "source": "RG-2 caps/honours: https://en.wikipedia.org/wiki/Antonio_Roma"
-      },
-      "silvio-marzolini-1940": {
-        "honours": [
-          "champion",
-          "champion",
-          "champion",
-          "cup-finalist",
-          "international-trophy"
-        ],
-        "source": "RG-2 caps/honours: https://en.wikipedia.org/wiki/Silvio_Marzolini"
-      },
-      "carmelo-simeone-1934": {
-        "honours": [
-          "champion",
-          "champion",
-          "champion",
-          "cup-finalist",
-          "international-trophy",
-          "international-trophy"
-        ],
-        "source": "RG-2 caps/honours: https://en.wikipedia.org/wiki/Carmelo_Simeone"
-      },
-      "alfredo-rojas-1937": {
-        "honours": [
-          "champion",
-          "international-trophy"
-        ],
-        "source": "RG-2 caps/honours: https://en.wikipedia.org/wiki/Alfredo_Rojas_(Argentine_footballer)"
-      },
       "alberto-gonzalez-1941": {
         "source": "RG-2 caps/honours: https://en.wikipedia.org/wiki/Alberto_Mario_Gonz%C3%A1lez"
-      },
-      "federico-jorge-sacchi-1936": {
-        "caps": 15,
-        "honours": [
-          "champion",
-          "champion"
-        ],
-        "source": "RG-2 caps/honours: https://en.wikipedia.org/wiki/Federico_Sacchi"
-      },
-      "cesar-luis-menotti-1938": {
-        "honours": [
-          "champion"
-        ],
-        "source": "RG-2 caps/honours: https://en.wikipedia.org/wiki/C%C3%A9sar_Luis_Menotti"
       }
     }
   },
@@ -584,15 +640,15 @@
       "nestor-rambert-1942",
       "jesus-roldan-u",
       "david-carmelo-inigo-1934",
-      "antonio-laginestra-u",
+      "antonio-laginestra-1943",
       "nestor-sanguinetti-u",
       "carlos-ferro-u",
-      "roberto-blanco-u",
+      "roberto-blanco-1938",
       "angel-nardiello-u",
       "hernando-seijo-u",
       "alfredo-gil-u",
       "osvaldo-biaggio-u",
-      "andres-bertolotti-u",
+      "andres-bertolotti-1943",
       "conrado-rabbito-u",
       "alberto-yubatti-u",
       "jorge-ubaldo-traverso-u",
@@ -625,7 +681,7 @@
         "position": "inside-right",
         "source": "placeholder"
       },
-      "antonio-laginestra-u": {
+      "antonio-laginestra-1943": {
         "position": "centre-forward",
         "source": "placeholder"
       },
@@ -637,7 +693,7 @@
         "position": "inside-left",
         "source": "placeholder"
       },
-      "roberto-blanco-u": {
+      "roberto-blanco-1938": {
         "position": "half-back",
         "source": "placeholder"
       },
@@ -657,7 +713,7 @@
         "position": "half-back",
         "source": "placeholder"
       },
-      "andres-bertolotti-u": {
+      "andres-bertolotti-1943": {
         "position": "right-wing",
         "source": "placeholder"
       },
@@ -698,10 +754,10 @@
       "francisco-isaac-andrade-casaboza-1936",
       "carlos-timoteo-griguol-1934",
       "roberto-marcelo-salomone-martinez-1944",
-      "jose-luna-u",
+      "jose-luna-1940",
       "juan-carlos-puntorero-1942",
-      "jorge-fernandez-u",
-      "hugo-zarich-u",
+      "jorge-hugo-fernandez-1942",
+      "hugo-zarich-1940",
       "santiago-rico-u",
       "jorge-dominguez-u",
       "roberto-vassallo-u",
@@ -713,7 +769,7 @@
       "sigifredo-collazo-u",
       "ruben-zarate-u",
       "rodolfo-nunez-u",
-      "antonio-cabrera-u"
+      "antonio-cabrera-1943"
     ],
     "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder). ARG65-SQ-DATA: men of the AFA 1965 line-ups confirmed on their own article replace generated fillers (RP-ARG65S2-S5). ARG65-LINEUP-DATA: the men of the AFA 1965 1a División line-ups replace generated fillers, most starts first (RP-ARG65S). ARG65-04: balance 6367000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
@@ -737,15 +793,11 @@
         "position": "forward",
         "source": "https://es.wikipedia.org/wiki/Roberto_Salomone"
       },
-      "jose-luna-u": {
+      "jose-luna-1940": {
         "position": "inside-right",
         "source": "placeholder"
       },
-      "jorge-fernandez-u": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "hugo-zarich-u": {
+      "hugo-zarich-1940": {
         "position": "full-back",
         "source": "placeholder"
       },
@@ -789,8 +841,12 @@
         "position": "full-back",
         "source": "placeholder"
       },
-      "antonio-cabrera-u": {
+      "antonio-cabrera-1943": {
         "position": "inside-left",
+        "source": "placeholder"
+      },
+      "jorge-hugo-fernandez-1942": {
+        "position": "centre-forward",
         "source": "placeholder"
       },
       "oscar-alejo-claria-1933": {
@@ -827,7 +883,7 @@
       "roberto-brookes-u",
       "juan-arganaraz-u",
       "alberto-cabaleiro-u",
-      "hugo-tedesco-u",
+      "hugo-tedesco-1947",
       "hector-moina-u",
       "justo-ramon-zayas-u"
     ],
@@ -901,7 +957,7 @@
         "position": "inside-right",
         "source": "placeholder"
       },
-      "hugo-tedesco-u": {
+      "hugo-tedesco-1947": {
         "position": "half-back",
         "source": "placeholder"
       },
@@ -914,20 +970,24 @@
         "source": "placeholder"
       }
     },
-    "ratings": {},
+    "ratings": {
+      "hector-facundo-1937": {
+        "R": 0.7746,
+        "confidence": 0.5,
+        "roles": [],
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/H%C3%A9ctor_Facundo; RG-2 caps/honours: https://en.wikipedia.org/wiki/H%C3%A9ctor_Facundo",
+        "evidence": {
+          "caps": 7
+        }
+      }
+    },
     "ground": "club-atletico-huracan-ground",
     "currency": "ars-mn",
     "balance": 11141000,
     "wageBill": 32494000,
     "socios": 55700,
     "manager": "ernesto-bernardo-cucchiaroni-u",
-    "president": "carmelo-jose-marotta-1914",
-    "fame": {
-      "hector-facundo-1937": {
-        "caps": 7,
-        "source": "RG-2 caps/honours: https://en.wikipedia.org/wiki/H%C3%A9ctor_Facundo"
-      }
-    }
+    "president": "carmelo-jose-marotta-1914"
   },
   {
     "club": "club-atletico-lanus",
@@ -1036,7 +1096,17 @@
         "source": "https://en.wikipedia.org/wiki/Rolando_Irusta"
       }
     },
-    "ratings": {},
+    "ratings": {
+      "martin-pando-1934": {
+        "R": 0.8126,
+        "confidence": 0.5,
+        "roles": [],
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/Mart%C3%ADn_Pando; RG-2 caps/honours: https://en.wikipedia.org/wiki/Mart%C3%ADn_Pando",
+        "evidence": {
+          "caps": 11
+        }
+      }
+    },
     "ground": "club-atletico-lanus-ground",
     "currency": "ars-mn",
     "balance": 5421000,
@@ -1048,10 +1118,6 @@
       "rolando-irusta-1938": {
         "caps": 0,
         "source": "RG-2 caps/honours: https://en.wikipedia.org/wiki/Rolando_Irusta"
-      },
-      "martin-pando-1934": {
-        "caps": 11,
-        "source": "RG-2 caps/honours: https://en.wikipedia.org/wiki/Mart%C3%ADn_Pando"
       }
     }
   },
@@ -1164,7 +1230,7 @@
     },
     "ratings": {
       "osvaldo-zapata-1937": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
@@ -1312,7 +1378,7 @@
       "luis-ciacia-u",
       "lucas-carro-u",
       "osvaldo-gonzalez-u",
-      "mario-pardo-u",
+      "mario-pardo-1943",
       "alfredo-sosa-u",
       "roberto-di-placido-u",
       "carlos-figueroa-u"
@@ -1383,7 +1449,7 @@
         "position": "inside-right",
         "source": "placeholder"
       },
-      "mario-pardo-u": {
+      "mario-pardo-1943": {
         "position": "half-back",
         "source": "placeholder"
       },
@@ -1413,7 +1479,7 @@
     "club": "newells-old-boys",
     "players": [
       "raul-belen-1931",
-      "roberto-aguirre-u",
+      "roberto-aguirre-1942",
       "alfredo-gironacci-u",
       "juan-fernando-sarrachini-donati-1946",
       "hernan-ramirez-u",
@@ -1429,7 +1495,7 @@
       "miguel-vargas-u",
       "raul-soligo-u",
       "ricardo-vizzo-u",
-      "angel-cabrera-u",
+      "angel-cabrera-1939",
       "roberto-carranza-u",
       "segundo-molina-u"
     ],
@@ -1443,7 +1509,7 @@
         "position": "forward",
         "source": "https://es.wikipedia.org/wiki/Ra%C3%BAl_Bel%C3%A9n"
       },
-      "roberto-aguirre-u": {
+      "roberto-aguirre-1942": {
         "position": "goalkeeper",
         "source": "placeholder"
       },
@@ -1503,7 +1569,7 @@
         "position": "inside-right",
         "source": "placeholder"
       },
-      "angel-cabrera-u": {
+      "angel-cabrera-1939": {
         "position": "half-back",
         "source": "placeholder"
       },
@@ -1516,25 +1582,29 @@
         "source": "placeholder"
       }
     },
-    "ratings": {},
+    "ratings": {
+      "raul-belen-1931": {
+        "R": 0.9191,
+        "confidence": 0.5,
+        "roles": [],
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/Ra%C3%BAl_Bel%C3%A9n; RG-2 caps/honours: https://en.wikipedia.org/wiki/Ra%C3%BAl_Bel%C3%A9n",
+        "evidence": {
+          "honours": [
+            "champion",
+            "champion",
+            "international-trophy",
+            "international-trophy"
+          ]
+        }
+      }
+    },
     "ground": "newells-old-boys-ground",
     "currency": "ars-mn",
     "balance": 12529000,
     "wageBill": 36543000,
     "socios": 62600,
     "manager": "geronimo-diaz-1905",
-    "president": "walter-castro-1912",
-    "fame": {
-      "raul-belen-1931": {
-        "honours": [
-          "champion",
-          "champion",
-          "international-trophy",
-          "international-trophy"
-        ],
-        "source": "RG-2 caps/honours: https://en.wikipedia.org/wiki/Ra%C3%BAl_Bel%C3%A9n"
-      }
-    }
+    "president": "walter-castro-1912"
   },
   {
     "club": "platense",
@@ -1545,7 +1615,7 @@
       "enzo-enrique-gennoni-1943",
       "jorge-hector-miranda-1946",
       "juan-carlos-murua-1935-2",
-      "juan-schneider-u",
+      "juan-schneider-1939",
       "olindo-guzman-u",
       "silvio-ruiz-u",
       "hector-scardulla-u",
@@ -1586,7 +1656,7 @@
         "position": "full-back",
         "source": "https://es.wikipedia.org/wiki/N%C3%A9stor_Togneri"
       },
-      "juan-schneider-u": {
+      "juan-schneider-1939": {
         "position": "centre-forward",
         "source": "placeholder"
       },
@@ -1669,11 +1739,11 @@
       "angel-hugo-bargas-1946",
       "ruben-osvaldo-diaz-figueras-1946",
       "luis-carrizo-u",
-      "juan-j-rodriguez-u",
+      "juan-jose-rodriguez-1937",
       "carlos-castillo-u",
       "miguel-angel-vidal-1934",
-      "benicio-ferreira-u",
-      "jose-vazquez-u",
+      "benicio-ferreira-1941",
+      "jose-vazquez-1940",
       "lazaro-bouzas-u"
     ],
     "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder). ARG65-SQ-DATA: men of the AFA 1965 line-ups confirmed on their own article replace generated fillers (RP-ARG65S2-S5). ARG65-LINEUP-DATA: the men of the AFA 1965 1a División line-ups replace generated fillers, most starts first (RP-ARG65S). ARG65-04: balance 12417000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
@@ -1734,19 +1804,15 @@
         "position": "half-back",
         "source": "placeholder"
       },
-      "juan-j-rodriguez-u": {
-        "position": "left-wing",
-        "source": "placeholder"
-      },
       "carlos-castillo-u": {
         "position": "goalkeeper",
         "source": "placeholder"
       },
-      "benicio-ferreira-u": {
+      "benicio-ferreira-1941": {
         "position": "half-back",
         "source": "placeholder"
       },
-      "jose-vazquez-u": {
+      "jose-vazquez-1940": {
         "position": "right-wing",
         "source": "placeholder"
       },
@@ -1754,12 +1820,38 @@
         "position": "inside-right",
         "source": "placeholder"
       },
+      "juan-jose-rodriguez-1937": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
       "ruben-sosa-1936": {
         "position": "forward",
         "source": "https://en.wikipedia.org/wiki/Rub%C3%A9n_H%C3%A9ctor_Sosa"
       }
     },
-    "ratings": {},
+    "ratings": {
+      "ruben-sosa-1936": {
+        "R": 0.898,
+        "confidence": 0.5,
+        "roles": [],
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/Rub%C3%A9n_H%C3%A9ctor_Sosa; RG-2 caps/honours: https://en.wikipedia.org/wiki/Rub%C3%A9n_H%C3%A9ctor_Sosa",
+        "evidence": {
+          "caps": 18,
+          "honours": [
+            "international-trophy"
+          ]
+        }
+      },
+      "oscar-raimundo-martin-1934": {
+        "R": 0.8183,
+        "confidence": 0.5,
+        "roles": [],
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/%C3%93scar_Raimundo_Mart%C3%ADn; RG-2 caps/honours: https://en.wikipedia.org/wiki/%C3%93scar_Raimundo_Mart%C3%ADn",
+        "evidence": {
+          "caps": 8
+        }
+      }
+    },
     "ground": "racing-club-avellaneda-ground",
     "currency": "ars-mn",
     "balance": 12417000,
@@ -1768,23 +1860,12 @@
     "manager": "jose-garcia-perez-1921",
     "president": "santiago-saccol-1899",
     "fame": {
-      "roberto-perfumo-1942": {
-        "source": "RG-2 caps/honours: https://en.wikipedia.org/wiki/Roberto_Perfumo"
-      },
       "jose-pastoriza-1942": {
         "caps": 0,
         "source": "RG-2 caps/honours: https://en.wikipedia.org/wiki/Jos%C3%A9_Pastoriza"
       },
-      "ruben-sosa-1936": {
-        "caps": 18,
-        "honours": [
-          "international-trophy"
-        ],
-        "source": "RG-2 caps/honours: https://en.wikipedia.org/wiki/Rub%C3%A9n_H%C3%A9ctor_Sosa"
-      },
-      "oscar-raimundo-martin-1934": {
-        "caps": 8,
-        "source": "RG-2 caps/honours: https://en.wikipedia.org/wiki/%C3%93scar_Raimundo_Mart%C3%ADn"
+      "roberto-perfumo-1942": {
+        "source": "RG-2 caps/honours: https://en.wikipedia.org/wiki/Roberto_Perfumo"
       }
     }
   },
@@ -1804,7 +1885,7 @@
       "amadeo-carrizo-1926",
       "eduardo-grispo-u",
       "roberto-matosas-postiglione-1940",
-      "mario-bonczuk-u",
+      "mario-bonczuk-1939",
       "luis-alberto-cubilla-almeida-1940",
       "luis-artime-1938",
       "mario-alfredo-soler-1937",
@@ -1890,31 +1971,126 @@
         "position": "goalkeeper",
         "source": "placeholder"
       },
-      "mario-bonczuk-u": {
+      "mario-bonczuk-1939": {
         "position": "half-back",
         "source": "placeholder"
       }
     },
     "ratings": {
       "mario-alfredo-soler-1937": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "armando-jose-bruno-1940": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "orlando-colombo-1937": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "hilario-gutierrez-1944": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "ermindo-onega-1940": {
+        "R": 0.9272,
+        "confidence": 0.5,
+        "roles": [],
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/Ermindo_Onega; RG-2 caps/honours: https://en.wikipedia.org/wiki/Ermindo_Onega",
+        "evidence": {
+          "honours": [
+            "champion",
+            "international-trophy",
+            "international-trophy"
+          ]
+        }
+      },
+      "jose-varacka-1932": {
+        "R": 0.9272,
+        "confidence": 0.5,
+        "roles": [],
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/Jos%C3%A9_Varacka; RG-2 caps/honours: https://en.wikipedia.org/wiki/Jos%C3%A9_Varacka",
+        "evidence": {
+          "honours": [
+            "international-trophy",
+            "international-trophy",
+            "international-trophy"
+          ]
+        }
+      },
+      "jose-ramos-delgado-1935": {
+        "R": 0.9175,
+        "confidence": 0.5,
+        "roles": [],
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/Jos%C3%A9_Ramos_Delgado; RG-2 caps/honours: https://en.wikipedia.org/wiki/Jos%C3%A9_Ramos_Delgado",
+        "evidence": {
+          "caps": 25,
+          "honours": [
+            "international-trophy"
+          ]
+        }
+      },
+      "vladislao-cap-1934": {
+        "R": 0.903,
+        "confidence": 0.5,
+        "roles": [],
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/Vladislao_Cap; RG-2 caps/honours: https://en.wikipedia.org/wiki/Vladislao_Cap",
+        "evidence": {
+          "caps": 11,
+          "honours": [
+            "champion",
+            "international-trophy"
+          ]
+        }
+      },
+      "juan-carlos-lallana-1938": {
+        "R": 0.8366,
+        "confidence": 0.5,
+        "roles": [],
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/Juan_Carlos_Lallana; RG-2 caps/honours: https://en.wikipedia.org/wiki/Juan_Carlos_Lallana",
+        "evidence": {
+          "caps": 5,
+          "honours": [
+            "champion"
+          ]
+        }
+      },
+      "amadeo-carrizo-1926": {
+        "R": 0.9272,
+        "confidence": 0.5,
+        "roles": [],
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/Amadeo_Carrizo; RG-2 caps/honours: https://en.wikipedia.org/wiki/Amadeo_Carrizo",
+        "evidence": {
+          "caps": 20,
+          "honours": [
+            "champion",
+            "champion",
+            "champion",
+            "champion",
+            "champion",
+            "champion",
+            "champion",
+            "international-trophy"
+          ]
+        }
+      },
+      "luis-artime-1938": {
+        "R": 0.8835,
+        "confidence": 0.5,
+        "roles": [],
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/Luis_Artime; RG-2 caps/honours: https://en.wikipedia.org/wiki/Luis_Artime",
+        "evidence": {
+          "honours": [
+            "international-trophy",
+            "top-scorer",
+            "top-scorer"
+          ]
+        }
       }
     },
     "ground": "river-plate-buenos-aires-ground",
@@ -1925,13 +2101,12 @@
     "manager": "renato-cesarini-1916",
     "president": "atilio-sosa-1906",
     "fame": {
-      "ermindo-onega-1940": {
-        "honours": [
-          "champion",
-          "international-trophy",
-          "international-trophy"
-        ],
-        "source": "RG-2 caps/honours: https://en.wikipedia.org/wiki/Ermindo_Onega"
+      "alberto-sainz-1937": {
+        "source": "RG-2 caps/honours: https://en.wikipedia.org/wiki/Alberto_Sainz"
+      },
+      "hugo-gatti-1944": {
+        "caps": 0,
+        "source": "RG-2 caps/honours: https://en.wikipedia.org/wiki/Hugo_Gatti"
       },
       "jorge-solari-1941": {
         "caps": 0,
@@ -1941,59 +2116,8 @@
         "caps": 0,
         "source": "RG-2 caps/honours: https://en.wikipedia.org/wiki/Juan_Carlos_Sarnari"
       },
-      "hugo-gatti-1944": {
-        "caps": 0,
-        "source": "RG-2 caps/honours: https://en.wikipedia.org/wiki/Hugo_Gatti"
-      },
       "oscar-mas-1946": {
         "source": "RG-2 caps/honours: https://en.wikipedia.org/wiki/Oscar_M%C3%A1s"
-      },
-      "jose-varacka-1932": {
-        "honours": [
-          "international-trophy",
-          "international-trophy",
-          "international-trophy"
-        ],
-        "source": "RG-2 caps/honours: https://en.wikipedia.org/wiki/Jos%C3%A9_Varacka"
-      },
-      "alberto-sainz-1937": {
-        "source": "RG-2 caps/honours: https://en.wikipedia.org/wiki/Alberto_Sainz"
-      },
-      "jose-ramos-delgado-1935": {
-        "caps": 25,
-        "honours": [
-          "international-trophy"
-        ],
-        "source": "RG-2 caps/honours: https://en.wikipedia.org/wiki/Jos%C3%A9_Ramos_Delgado"
-      },
-      "vladislao-cap-1934": {
-        "caps": 11,
-        "honours": [
-          "champion",
-          "international-trophy"
-        ],
-        "source": "RG-2 caps/honours: https://en.wikipedia.org/wiki/Vladislao_Cap"
-      },
-      "juan-carlos-lallana-1938": {
-        "caps": 5,
-        "honours": [
-          "champion"
-        ],
-        "source": "RG-2 caps/honours: https://en.wikipedia.org/wiki/Juan_Carlos_Lallana"
-      },
-      "amadeo-carrizo-1926": {
-        "caps": 20,
-        "honours": [
-          "champion",
-          "champion",
-          "champion",
-          "champion",
-          "champion",
-          "champion",
-          "champion",
-          "international-trophy"
-        ],
-        "source": "RG-2 caps/honours: https://en.wikipedia.org/wiki/Amadeo_Carrizo"
       }
     }
   },
@@ -2001,7 +2125,7 @@
     "club": "rosario-central",
     "players": [
       "edgardo-norberto-andrada-1939",
-      "julio-cortes-u",
+      "julio-cortes-1941",
       "norberto-claudio-bautista-1940",
       "otto-norberto-sesana-1943",
       "aldo-pedro-poy-1945",
@@ -2087,7 +2211,7 @@
         "position": "full-back",
         "source": "https://es.wikipedia.org/wiki/Norberto_Claudio_Bautista"
       },
-      "julio-cortes-u": {
+      "julio-cortes-1941": {
         "position": "goalkeeper",
         "source": "placeholder"
       },
@@ -2225,26 +2349,35 @@
         "source": "placeholder"
       }
     },
-    "ratings": {},
+    "ratings": {
+      "raul-paez-1937": {
+        "R": 0.7316,
+        "confidence": 0.5,
+        "roles": [],
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/Ra%C3%BAl_P%C3%A1ez; RG-2 caps/honours: https://en.wikipedia.org/wiki/Ra%C3%BAl_P%C3%A1ez",
+        "evidence": {
+          "caps": 3
+        }
+      },
+      "roberto-telch-1943": {
+        "R": 0.7145,
+        "confidence": 0.5,
+        "roles": [],
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/Roberto_Telch; RG-2 caps/honours: https://en.wikipedia.org/wiki/Roberto_Telch",
+        "evidence": {
+          "honours": [
+            "international-trophy"
+          ]
+        }
+      }
+    },
     "ground": "san-lorenzo-de-almagro-ground",
     "currency": "ars-mn",
     "balance": 12333000,
     "wageBill": 35973000,
     "socios": 61700,
     "manager": "nicolas-palma-u",
-    "president": "ricardo-soriva-1922",
-    "fame": {
-      "raul-paez-1937": {
-        "caps": 3,
-        "source": "RG-2 caps/honours: https://en.wikipedia.org/wiki/Ra%C3%BAl_P%C3%A1ez"
-      },
-      "roberto-telch-1943": {
-        "honours": [
-          "international-trophy"
-        ],
-        "source": "RG-2 caps/honours: https://en.wikipedia.org/wiki/Roberto_Telch"
-      }
-    }
+    "president": "ricardo-soriva-1922"
   },
   {
     "club": "velez-sarsfield",
@@ -2261,14 +2394,14 @@
       "jose-marin-u",
       "ricardo-cielinski-u",
       "luis-recupero-u",
-      "julio-dalmao-u",
+      "julio-dalmao-1940-2",
       "armando-mareque-u",
       "alfredo-gonzalez-u",
       "horacio-avalos-u",
       "luis-atela-u",
       "eduardo-curia-u",
       "osvaldo-fernandez-u",
-      "domingo-lejona-u"
+      "domingo-lejona-1938"
     ],
     "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder). ARG65-SQ-DATA: men of the AFA 1965 line-ups confirmed on their own article replace generated fillers (RP-ARG65S2-S5). ARG65-LINEUP-DATA: the men of the AFA 1965 1a División line-ups replace generated fillers, most starts first (RP-ARG65S). ARG65-04: balance 12950000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
@@ -2320,7 +2453,7 @@
         "position": "left-wing",
         "source": "placeholder"
       },
-      "julio-dalmao-u": {
+      "julio-dalmao-1940-2": {
         "position": "goalkeeper",
         "source": "placeholder"
       },
@@ -2348,37 +2481,41 @@
         "position": "centre-forward",
         "source": "placeholder"
       },
-      "domingo-lejona-u": {
+      "domingo-lejona-1938": {
         "position": "full-back",
         "source": "placeholder"
       }
     },
-    "ratings": {},
+    "ratings": {
+      "rogelio-dominguez-1931": {
+        "R": 0.9264,
+        "confidence": 0.5,
+        "roles": [],
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/Rogelio_Dom%C3%ADnguez; RG-2 caps/honours: https://en.wikipedia.org/wiki/Rogelio_Dom%C3%ADnguez",
+        "evidence": {
+          "caps": 58,
+          "honours": [
+            "champion",
+            "champion",
+            "champion",
+            "champion",
+            "cup-winner",
+            "cup-winner",
+            "cup-winner",
+            "international-trophy",
+            "international-trophy",
+            "international-trophy"
+          ]
+        }
+      }
+    },
     "ground": "velez-sarsfield-ground",
     "currency": "ars-mn",
     "balance": 12950000,
     "wageBill": 37772000,
     "socios": 64800,
     "manager": "jorge-ismael-ruiz-1911",
-    "president": "jose-amalfitani-1909",
-    "fame": {
-      "rogelio-dominguez-1931": {
-        "caps": 58,
-        "honours": [
-          "champion",
-          "champion",
-          "champion",
-          "champion",
-          "cup-winner",
-          "cup-winner",
-          "cup-winner",
-          "international-trophy",
-          "international-trophy",
-          "international-trophy"
-        ],
-        "source": "RG-2 caps/honours: https://en.wikipedia.org/wiki/Rogelio_Dom%C3%ADnguez"
-      }
-    }
+    "president": "jose-amalfitani-1909"
   },
   {
     "club": "all-boys",
@@ -2504,17 +2641,17 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "luis-leone-1943": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "amadeo-costa-1942": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "juan-carlos-kovacevich-1943": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -2524,22 +2661,22 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "fermin-caceres-1942": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "pascual-acosta-1944": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "lazaro-molina-1941": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "victor-hugo-ponce-1939": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -2559,7 +2696,7 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "eduardo-sosa-1937": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -2569,12 +2706,12 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "elias-orellana-1941": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "dante-ernesto-lucero-1941": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -2781,7 +2918,7 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "jose-luis-crespo-1938": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -3150,12 +3287,12 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "antonio-rafael-garcia-1945": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "tomas-campos-1942": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -3175,7 +3312,7 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "ricardo-daniel-zubiria-1939": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -3190,7 +3327,7 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "salvador-ibarra-1938": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -3569,77 +3706,77 @@
     },
     "ratings": {
       "jorge-omar-barbieri-1938": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "walter-hernan-romero-1942": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "pedro-pablo-crespo-1942": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "jorge-castro-1939": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "alberto-ruben-pereyra-1944": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "ramon-eduardo-escobar-1938": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "nestor-fabian-juarez-1944": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "ovidio-mena-1938": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "miguel-angel-sanchez-1944": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "bruno-ferrari-1941": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "francisco-silva-1945": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "dante-ernesto-santillan-1944": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "ismael-martinez-1937": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "angel-antonio-perez-1943": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "fabian-cano-1941": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
@@ -4195,42 +4332,42 @@
     },
     "ratings": {
       "ramon-eduardo-escobar-1939": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "miguel-angel-ferreyra-1940": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "aldo-iturralde-1942": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "norberto-oyarzun-1939": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "antonio-rafael-ibarra-1945": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "isidro-arias-1942": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "rodolfo-sandoval-1937": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "angel-medina-1941": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -4240,7 +4377,7 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "ruben-bianchi-1944": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -4255,17 +4392,17 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "eduardo-miguel-de-luca-1945": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "orlando-cattaneo-1938": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "luis-alberto-barrios-1944": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -4275,7 +4412,7 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "ricardo-daniel-torres-1941": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -4285,12 +4422,12 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "honorio-barrios-1941": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "gregorio-rios-1938": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
@@ -5280,12 +5417,12 @@
     },
     "ratings": {
       "gregorio-weber-1938": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "jose-luis-fernandez-1941": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -5295,12 +5432,12 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "amadeo-valdez-1942": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "jacinto-villalba-1940": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -5310,32 +5447,32 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "alfredo-fontana-1937": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "pascual-paz-1944": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "anibal-juarez-1941": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "valentin-navarro-1940": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "osvaldo-crespo-1943": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "raul-gallardo-1939": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -5350,7 +5487,7 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "francisco-ortiz-1943": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -5360,22 +5497,22 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "mario-prieto-1941": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "marcelo-vega-1941": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "bartolome-olivera-1942": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "enrique-petrovic-1937": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
@@ -5714,102 +5851,102 @@
     },
     "ratings": {
       "domingo-ramon-rios-1945": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "luis-alberto-moretti-1944": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "teodoro-moretti-1939": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "salvador-paez-1937": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "hector-hugo-molina-1944": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "alberto-ruben-iglesias-1943": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "salvador-alvarez-1941": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "bartolome-toledo-1938": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "sergio-novak-1943": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "fermin-diaz-1941": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "victor-hugo-marino-1939": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "eduardo-santana-1940": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "angel-antonio-conti-1937": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "julio-cano-1941": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "roberto-oscar-barrionuevo-1943": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "bernardo-cabrera-1942": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "ricardo-calvo-1937": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "leopoldo-kovacevich-1942": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "jacinto-romero-1942": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "gerardo-videla-1941": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
@@ -7662,12 +7799,12 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "victor-gutierrez-1939": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "norberto-luis-garcia-1944": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -7677,7 +7814,7 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "salvador-ferrer-1937": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -7692,12 +7829,12 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "walter-avila-1940": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "gabriel-bazan-1940": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -7722,7 +7859,7 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "primo-sosa-1939": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -13521,12 +13658,12 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "osvaldo-ariel-russo-1937": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "pedro-costa-1941": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -13536,7 +13673,7 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "vicente-fabbri-1943": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -13556,7 +13693,7 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "gabriel-cattaneo-1938": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -13566,12 +13703,12 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "humberto-vega-1937": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "bernardo-ferrer-1944": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -13581,12 +13718,12 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "gerardo-santana-1940": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "alfredo-santillan-1938": {
-        "tier": 5,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },

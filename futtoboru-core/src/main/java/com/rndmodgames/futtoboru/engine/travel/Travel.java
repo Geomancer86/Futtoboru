@@ -27,6 +27,14 @@ import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
  */
 public final class Travel {
 
+    /** FIX-PINS41: the tag of a journey's fare ({@code TRAVEL}, or {@code TRAVEL:<match id>} when booked for a match). */
+    public static final String TAG = "TRAVEL";
+
+    /** The fare's tag for {@code match} (null or without an id: the bare {@link #TAG}). */
+    public static String tagOf(Match match) {
+        return match == null || match.getId() == null ? TAG : TAG + ":" + match.getId();
+    }
+
     private Travel() {
     }
 
@@ -302,7 +310,7 @@ public final class Travel {
         // DISMISS-CHECK: a friendly's visitors are paid a guarantee that covers the fares (the cost is shown, not booked):
         // booking it for every AI friendly drove 25 of 35 clubs into debt and a dozen secretaries out in a season
         if (match.getMatchType() == null || match.getMatchType() != Match.FRIENDLY_MATCH) {
-            book(away, o.costPence(), now);
+            book(away, o.costPence(), now, match);
         }
         match.setAwayTravel(o.plan().encode());
         match.setAwayTravelPence(o.costPence());
@@ -312,8 +320,18 @@ public final class Travel {
 
     /** Books the cost once: off the balance, into the season's and month's expenditure and the expense history. */
     static void book(Club club, int pence, LocalDateTime now) {
+        book(club, pence, now, null);
+    }
+
+    /**
+     * As {@link #book(Club, int, LocalDateTime)}, the record tagged with its match ({@link #tagOf}). FIX-PINS41 (D31):
+     * a match stopped for bad light and voided clears its journey ({@code DarkStops.clearPlay}) though the fare was
+     * paid that day: the tag keeps the payment tied to its match, so the books never hold an unexplained one-off.
+     */
+    static void book(Club club, int pence, LocalDateTime now, Match match) {
         BigDecimal cost = com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(club, Shortlists.pounds(pence)); // ECO-06: in the club's own money
         ClubExpenses e = new ClubExpenses(club.getId(), now, now, Shortlists.ONE_OFF);
+        e.setTag(tagOf(match));
         e.setOtherExpenses(cost);
         e.calculateTotal();
         club.addExpense(e);

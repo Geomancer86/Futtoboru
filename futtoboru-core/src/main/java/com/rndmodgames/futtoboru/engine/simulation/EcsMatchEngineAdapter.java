@@ -555,7 +555,7 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
     /** As {@link #input(MatchFixture, Eleven, Eleven, MatchToss)} on a ground with these bare cells (PITCH-01b). */
     static EcsMatchInput input(MatchFixture fixture, Eleven home, Eleven away, MatchToss toss, boolean[] bare) {
         return input(fixture, home, away, bare).withWind(windOf(fixture.weather()), tossOf(toss))
-                .withAbandon(fixture.abandonAtMinute());
+                .withAbandon(fixture.abandonAtMinute()).withAbandonWhy(fixture.abandonWhy()); // ENG-FOGSTOP
     }
 
     /** MATCH-04's toss for this fixture and match stream (the instant result's draw). */

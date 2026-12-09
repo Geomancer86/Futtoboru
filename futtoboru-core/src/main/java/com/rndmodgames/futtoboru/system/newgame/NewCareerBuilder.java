@@ -942,6 +942,9 @@ public final class NewCareerBuilder {
         SaveGame currentGame = new SaveGame();
         app.setCurrentGame(currentGame);
         currentGame.setOwner(choices.manager());
+        // FIX-OWNER-AGE: a profile made for an earlier start season gets an age that fits this one
+        com.rndmodgames.futtoboru.system.OwnerAge.fitForStart(choices.manager(),
+                startingSeason != null ? startingSeason.getStartDate() : null);
 
         DatabaseLoader database = database();
 
@@ -1115,6 +1118,8 @@ public final class NewCareerBuilder {
         // GP-09a: every club's chairman and AI manager get their trait (named draws)
         com.rndmodgames.futtoboru.engine.club.BoardTraits.ensureAll(currentGame, database().getGameData(),
                 Futtoboru.randomOf(app));
+        // SUCC-05 (D83): the owner's brothers and sisters (named forks of the game's seed: no other stream moves)
+        com.rndmodgames.futtoboru.engine.career.FamilyLife.atNewGame(currentGame);
         // START65-09 (D31): a pack naming its squads' presidents gives every committee its chairman by name
         com.rndmodgames.futtoboru.engine.club.PackPosts.chairmen(currentGame);
         // FU-FLOODLIT: a ground whose data says its lights were on by the start day has them built (AI and player)

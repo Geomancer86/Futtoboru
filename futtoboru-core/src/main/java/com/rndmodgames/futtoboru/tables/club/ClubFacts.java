@@ -129,6 +129,12 @@ final class ClubFacts {
      * the game {@code data} (null: no marks)
      */
     static VisTable stadiumCard(Club club, Club observer, com.rndmodgames.futtoboru.system.data.GameData data) {
+        return stadiumCard(club, observer, data, null);
+    }
+
+    /** the ground card as known on {@code today} (null: no date): a record gate dated later is not shown (H03-DATA) */
+    static VisTable stadiumCard(Club club, Club observer, com.rndmodgames.futtoboru.system.data.GameData data,
+            java.time.LocalDate today) {
         Stadium s = club.getStadium();
         if (s == null) {
             return null;
@@ -181,7 +187,7 @@ final class ClubFacts {
         com.rndmodgames.futtoboru.system.data.DataRecord record = data == null || s.getDataId() == null ? null
                 : data.get(com.rndmodgames.futtoboru.system.data.GameData.GROUND, s.getDataId());
         com.rndmodgames.futtoboru.engine.grounds.GroundHistory.RecordGate crowd =
-                com.rndmodgames.futtoboru.engine.grounds.GroundHistory.of(record).recordGate();
+                com.rndmodgames.futtoboru.engine.grounds.GroundHistory.of(record).recordGateBy(today);
         if (crowd != null) {
             boolean estimated = com.rndmodgames.futtoboru.ui.RecordMarks.recordGateEstimated(data, s,
                     com.rndmodgames.futtoboru.ui.RecordMarks.enabled());

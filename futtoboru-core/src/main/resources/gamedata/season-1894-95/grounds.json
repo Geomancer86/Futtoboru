@@ -39,7 +39,16 @@
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
       }
-    ]
+    ],
+    "recordGate": {
+      "date": "1928-02-18",
+      "attendance": 47298,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Filbert_Street"
+      ],
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Leicester City v Tottenham Hotspur, FA Cup 5th round. Quote: \"record attendance of 47,298 for the Fifth Round FA Cup tie\"."
+    }
   },
   {
     "id": "millwall-athletic-ground",

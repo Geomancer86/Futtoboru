@@ -58,7 +58,46 @@ public class SecretaryCraft implements Serializable {
     /** CAREER-05: style key ({@code engine.team.Familiarity} layer key) to his familiarity 0..100; optional in saves */
     private Map<String, Double> styles;
 
+    /** SUCC-02: skill id to the points lost at a succession still to be won back faster; optional in saves */
+    private Map<String, Double> relearn;
+    /** SUCC-02: the growth multiplier while a skill's relearn pool lasts (null: no pool) */
+    private Double relearnRate;
+
     public SecretaryCraft() {
+    }
+
+    /** SUCC-02: @return the relearn pool per skill (a live map; empty when he inherited none) */
+    public Map<String, Double> getRelearn() {
+        if (relearn == null) {
+            relearn = new TreeMap<>();
+        }
+        return relearn;
+    }
+
+    public double getRelearnRate() {
+        return relearnRate != null ? relearnRate : 1.0;
+    }
+
+    public void setRelearnRate(Double relearnRate) {
+        this.relearnRate = relearnRate;
+    }
+
+    /** SUCC-02: @return the growth multiplier of a skill now: the relearn rate while its pool lasts, else 1 */
+    public double relearnFactor(String skill) {
+        return relearn != null && relearn.getOrDefault(skill, 0.0) > 0 ? getRelearnRate() : 1.0;
+    }
+
+    /** SUCC-02: one point grown in a skill spends one point of its relearn pool */
+    public void spendRelearn(String skill) {
+        if (relearn == null) {
+            return;
+        }
+        double left = relearn.getOrDefault(skill, 0.0) - 1;
+        if (left > 0) {
+            relearn.put(skill, left);
+        } else {
+            relearn.remove(skill);
+        }
     }
 
     /** DIFF-04: @return his game-aid pick entries (a copy-free live list; empty when he has none) */

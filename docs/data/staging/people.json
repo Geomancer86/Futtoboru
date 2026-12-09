@@ -7188,16 +7188,17 @@
     "notes": "R-230: 1994 FIFA World Cup squad of Colombia (club Bayern Munich as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
   },
   {
-    "id": "adolfo-vazquez-1865",
+    "id": "adolfo-vazquez-1936",
     "firstName": "Adolfo",
     "lastName": "Vázquez",
-    "born": "1865",
+    "born": "1936-08-06",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+      "https://national-football-teams.com/player/76611/Adolfo_Vazquez.html"
     ],
-    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (banfield-athletic-club, printed 'Adolfo Vázquez', 31 starts and 0 substitute appearances as printed; PDF pages 3, 4, 6, 7, 9, 11; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed."
+    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (banfield-athletic-club, printed 'Adolfo Vázquez', 31 starts and 0 substitute appearances as printed; PDF pages 3, 4, 6, 7, 9, 11; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed. ARG65S7-DATA: aggregator club-season page (national-football-teams.com); also in the AFA 1965 line-ups at the club; birth 1936-08-06 (full date as printed on the page, https://national-football-teams.com/player/76611/Adolfo_Vazquez.html) replaces the placeholder '1865'."
   },
   {
     "id": "adolfo-zumelzu-1902",
@@ -18828,18 +18829,6 @@
     "notes": "R-317: Alberto Manzoni appears in 2024 UEFA Super Cup as printed; no Wikidata row with this exact label and a club statement at the side the page places him at came back (R-317 query, p:P54/ps:P54), so the birth is a placeholder (1865, Burnley precedent); nationality not printed in the page used (country of the side he is placed at)."
   },
   {
-    "id": "alberto-mariotti-1865",
-    "firstName": "Alberto",
-    "lastName": "Mariotti",
-    "born": "1865",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
-    ],
-    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (argentinos-juniors, printed 'Alberto Mariotti', 14 starts and 0 substitute appearances as printed; PDF pages 3, 4, 6, 7, 9, 11; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed."
-  },
-  {
     "id": "alberto-mariotti-1935",
     "firstName": "Alberto",
     "lastName": "Mariotti",
@@ -18850,6 +18839,19 @@
       "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
     ],
     "notes": "R-173: 1962 World Cup squad of Argentina (shirt 14), club as printed San Lorenzo; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "alberto-mariotti-1935-2",
+    "firstName": "Alberto",
+    "lastName": "Mariotti",
+    "born": "1935-08-23",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+      "https://national-football-teams.com/player/48011/Alberto_Mariotti.html"
+    ],
+    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (argentinos-juniors, printed 'Alberto Mariotti', 14 starts and 0 substitute appearances as printed; PDF pages 3, 4, 6, 7, 9, 11; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed. ARG65S7-DATA: aggregator club-season page (national-football-teams.com); also in the AFA 1965 line-ups at the club; birth 1935-08-23 (full date as printed on the page, https://national-football-teams.com/player/48011/Alberto_Mariotti.html) replaces the placeholder '1865'."
   },
   {
     "id": "alberto-martinez-1865",
@@ -45047,16 +45049,17 @@
     "notes": "R-164: 1955 South American Championship squad of peru (club printed 'Atlético Chalaco'). Birth as printed on the squads page (en.wikipedia)."
   },
   {
-    "id": "andres-bertolotti-1865",
+    "id": "andres-bertolotti-1943",
     "firstName": "Andrés",
     "lastName": "Bertolotti",
-    "born": "1865",
+    "born": "1943-09-01",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+      "https://national-football-teams.com/player/45473/Andres_Bertolotti.html"
     ],
-    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (chacarita-juniors, printed 'Andrés Bertolotti', 10 starts and 0 substitute appearances as printed; PDF pages 9, 11, 13, 14, 17, 18; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed."
+    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (chacarita-juniors, printed 'Andrés Bertolotti', 10 starts and 0 substitute appearances as printed; PDF pages 9, 11, 13, 14, 17, 18; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed. ARG65S7-DATA: aggregator club-season page (national-football-teams.com); also in the AFA 1965 line-ups at the club; birth 1943-09-01 (full date as printed on the page, https://national-football-teams.com/player/45473/Andres_Bertolotti.html) replaces the placeholder '1865'."
   },
   {
     "id": "andres-bosch-1865",
@@ -50892,16 +50895,17 @@
     "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Nacional). Country = uruguay (the club's country, or the nationality the page prints). Printed in Intercontinental Cup 1971, first leg; Intercontinental Cup 1971, second leg."
   },
   {
-    "id": "angel-cabrera-1865",
+    "id": "angel-cabrera-1939",
     "firstName": "Angel",
     "lastName": "Cabrera",
-    "born": "1865",
+    "born": "1939-10-09",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+      "https://national-football-teams.com/player/63775/Angel_Cabrera.html"
     ],
-    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (newells-old-boys, printed 'Angel Cabrera', 3 starts and 0 substitute appearances as printed; PDF pages 4, 6, 17; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed."
+    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (newells-old-boys, printed 'Angel Cabrera', 3 starts and 0 substitute appearances as printed; PDF pages 4, 6, 17; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed. ARG65S7-DATA: aggregator club-season page (national-football-teams.com); also in the AFA 1965 line-ups at the club; birth 1939-10-09 (full date as printed on the page, https://national-football-teams.com/player/63775/Angel_Cabrera.html) replaces the placeholder '1865'."
   },
   {
     "id": "angel-careaga-1913",
@@ -55717,18 +55721,6 @@
     "notes": "R-138: 1949 South American Championship squad of paraguay (club printed 'Libertad'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
   },
   {
-    "id": "antonio-cabrera-1865-2",
-    "firstName": "Antonio",
-    "lastName": "Cabrera",
-    "born": "1865",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
-    ],
-    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (club-atletico-atlanta, printed 'Antonio Cabrera', 2 starts and 0 substitute appearances as printed; PDF pages 4, 43; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed."
-  },
-  {
     "id": "antonio-cabrera-1928",
     "firstName": "Antonio",
     "lastName": "Cabrera",
@@ -55739,6 +55731,19 @@
       "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup_squads"
     ],
     "notes": "R-142: Paraguay 1950 World Cup squad (club printed 'Libertad'); birth as printed on the squads page (en.wikipedia). The page prints 1 January: possibly a year-only value."
+  },
+  {
+    "id": "antonio-cabrera-1943",
+    "firstName": "Antonio",
+    "lastName": "Cabrera",
+    "born": "1943-10-17",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+      "https://national-football-teams.com/player/45447/Antonio_Cabrera.html"
+    ],
+    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (club-atletico-atlanta, printed 'Antonio Cabrera', 2 starts and 0 substitute appearances as printed; PDF pages 4, 43; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed. ARG65S7-DATA: aggregator club-season page (national-football-teams.com); also in the AFA 1965 line-ups at the club; birth 1943-10-17 (full date as printed on the page, https://national-football-teams.com/player/45447/Antonio_Cabrera.html) replaces the placeholder '1865'."
   },
   {
     "id": "antonio-cabrini-1957",
@@ -56511,16 +56516,17 @@
     "notes": "R-179: 1966 World Cup squad of Italy (shirt 10), club as printed 'Napoli'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
   },
   {
-    "id": "antonio-laginestra-1865",
+    "id": "antonio-laginestra-1943",
     "firstName": "Antonio",
     "lastName": "Laginestra",
-    "born": "1865",
+    "born": "1943-08-25",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+      "https://national-football-teams.com/player/45481/Antonio_Laginestra.html"
     ],
-    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (chacarita-juniors, printed 'Antonio Laginestra', 27 starts and 0 substitute appearances as printed; PDF pages 3, 4, 6, 7, 9, 11; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed."
+    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (chacarita-juniors, printed 'Antonio Laginestra', 27 starts and 0 substitute appearances as printed; PDF pages 3, 4, 6, 7, 9, 11; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed. ARG65S7-DATA: aggregator club-season page (national-football-teams.com); also in the AFA 1965 line-ups at the club; birth 1943-08-25 (full date as printed on the page, https://national-football-teams.com/player/45481/Antonio_Laginestra.html) replaces the placeholder '1865'."
   },
   {
     "id": "antonio-lamas-1944",
@@ -77871,16 +77877,17 @@
     "notes": "R-211: birth 1959-06-12 from Wikidata Q817291 (exact English label, footballer, a club of the match in his Wikidata club list: Juventus FC). Country is the nation of his club or national side (nationality not read). Seen at: Juventus 1984-85."
   },
   {
-    "id": "benicio-ferreira-1865",
+    "id": "benicio-ferreira-1941",
     "firstName": "Benicio",
     "lastName": "Ferreira",
-    "born": "1865",
+    "born": "1941-08-23",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+      "https://national-football-teams.com/player/50922/Benicio_Ferreira.html"
     ],
-    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (racing-club-avellaneda, printed 'Benicio Ferreira', 12 starts and 0 substitute appearances as printed; PDF pages 6, 7, 12, 13, 17, 22; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed."
+    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (racing-club-avellaneda, printed 'Benicio Ferreira', 12 starts and 0 substitute appearances as printed; PDF pages 6, 7, 12, 13, 17, 22; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed. ARG65S7-DATA: aggregator club-season page (national-football-teams.com); also in the AFA 1965 line-ups at the club; birth 1941-08-23 (full date as printed on the page, https://national-football-teams.com/player/50922/Benicio_Ferreira.html) replaces the placeholder '1865'."
   },
   {
     "id": "benicio-jose-acosta-u",
@@ -85164,19 +85171,6 @@
       "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
     ],
     "notes": "R-150: Great Britain 1948 Olympic football squad (main), club printed 'Reading'; birth as printed on the squads page. Great Britain is staged under the country of his club; nationality not read."
-  },
-  {
-    "id": "bill-andrews-1905",
-    "firstName": "Bill",
-    "lastName": "Andrews",
-    "born": "1905",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of small-heath 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
   },
   {
     "id": "bill-appleyard-1865",
@@ -125742,19 +125736,6 @@
     "notes": "R-576: full name as printed on a fetched page placing him at cardiff-city in 1922-23; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
-    "id": "charlie-broadhouse-1899",
-    "firstName": "Charlie",
-    "lastName": "Broadhouse",
-    "born": "1899",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of aston-villa 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "charlie-broadhurst-ardwick-1865",
     "firstName": "Charlie",
     "lastName": "Broadhurst",
@@ -135595,6 +135576,18 @@
       "http://footballandthefirstworldwar.org/bristol-city-squad-191415/"
     ],
     "notes": "R-554: placed at bristol-city in 1914-15 by a fetched page (http://footballandthefirstworldwar.org/bristol-city-squad-191415/). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "clifford-coombs-1905",
+    "firstName": "Clifford",
+    "lastName": "Coombs",
+    "born": "1905",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season"
+    ],
+    "notes": "Chairman of small-heath at the 1965-66 start as printed by https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season ('Clifford Coombs', term not printed); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1905: placeholder (D30)."
   },
   {
     "id": "clifford-halliwell-sheffield-united-1865",
@@ -169688,16 +169681,17 @@
     "notes": "Generated filler for porteno-ac-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 21.5 (START65-02)."
   },
   {
-    "id": "domingo-lejona-1865",
+    "id": "domingo-lejona-1938",
     "firstName": "Domingo",
     "lastName": "Lejona",
-    "born": "1865",
+    "born": "1938-02-02",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+      "https://national-football-teams.com/player/48040/Domingo_Lejona.html"
     ],
-    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (velez-sarsfield, printed 'Domingo Lejona', 3 starts and 0 substitute appearances as printed; PDF pages 44, 45, 46; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed."
+    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (velez-sarsfield, printed 'Domingo Lejona', 3 starts and 0 substitute appearances as printed; PDF pages 44, 45, 46; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed. ARG65S7-DATA: aggregator club-season page (national-football-teams.com); also in the AFA 1965 line-ups at the club; birth 1938-02-02 (full date as printed on the page, https://national-football-teams.com/player/48040/Domingo_Lejona.html) replaces the placeholder '1865'."
   },
   {
     "id": "domingo-longo-1937",
@@ -179346,16 +179340,17 @@
     "notes": "R-209: 1982 FIFA World Cup squad of Yugoslavia (shirt 8, MF, club Nice; birth date as printed on the squads page). Country = the national team."
   },
   {
-    "id": "ediberto-righi-1865",
+    "id": "ediberto-righi-1936",
     "firstName": "Ediberto",
     "lastName": "Righi",
-    "born": "1865",
+    "born": "1936-07-04",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+      "https://national-football-teams.com/player/20669/Ediberto_Righi.html"
     ],
-    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (banfield-athletic-club, printed 'Ediberto Righi', 33 starts and 0 substitute appearances as printed; PDF pages 3, 4, 6, 7, 9, 11; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed."
+    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (banfield-athletic-club, printed 'Ediberto Righi', 33 starts and 0 substitute appearances as printed; PDF pages 3, 4, 6, 7, 9, 11; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed. ARG65S7-DATA: aggregator club-season page (national-football-teams.com); also in the AFA 1965 line-ups at the club; birth 1936-07-04 (full date as printed on the page, https://national-football-teams.com/player/20669/Ediberto_Righi.html) replaces the placeholder '1865'."
   },
   {
     "id": "edier-ocampo-2003",
@@ -303444,16 +303439,17 @@
     "notes": "R-206: placeholder birth 1865 (no usable Wikidata match for the exact name with the club; the XI pages print no births). Country = the club's country (nationality not read on the pages). Printed in Copa Libertadores 1979 final, first leg, Copa Libertadores 1979 final, second leg, Intercontinental Cup 1979, second leg."
   },
   {
-    "id": "hugo-tedesco-1865",
+    "id": "hugo-tedesco-1947",
     "firstName": "Hugo",
     "lastName": "Tedesco",
-    "born": "1865",
+    "born": "1947-02-20",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+      "https://national-football-teams.com/player/45491/Hugo_Tedesco.html"
     ],
-    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (club-atletico-huracan, printed 'Hugo Tedesco', 7 starts and 0 substitute appearances as printed; PDF pages 34, 35, 36, 37, 38, 45; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed."
+    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (club-atletico-huracan, printed 'Hugo Tedesco', 7 starts and 0 substitute appearances as printed; PDF pages 34, 35, 36, 37, 38, 45; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed. ARG65S7-DATA: aggregator club-season page (national-football-teams.com); also in the AFA 1965 line-ups at the club; birth 1947-02-20 (full date as printed on the page, https://national-football-teams.com/player/45491/Hugo_Tedesco.html) replaces the placeholder '1865'."
   },
   {
     "id": "hugo-toledo-1945",
@@ -303587,16 +303583,17 @@
     "notes": "Birth not found (1865 placeholder, Burnley precedent). AFA president 1909-14."
   },
   {
-    "id": "hugo-zarich-1865",
+    "id": "hugo-zarich-1940",
     "firstName": "Hugo",
     "lastName": "Zarich",
-    "born": "1865",
+    "born": "1940-03-17",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+      "https://national-football-teams.com/player/48062/Hugo_Zarich.html"
     ],
-    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (club-atletico-atlanta, printed 'Hugo Zarich', 26 starts and 0 substitute appearances as printed; PDF pages 3, 4, 6, 7, 11, 13; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed."
+    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (club-atletico-atlanta, printed 'Hugo Zarich', 26 starts and 0 substitute appearances as printed; PDF pages 3, 4, 6, 7, 11, 13; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed. ARG65S7-DATA: aggregator club-season page (national-football-teams.com); also in the AFA 1965 line-ups at the club; birth 1940-03-17 (full date as printed on the page, https://national-football-teams.com/player/48062/Hugo_Zarich.html) replaces the placeholder '1865'."
   },
   {
     "id": "huguinho-botafogo-football-club-1865",
@@ -401964,18 +401961,6 @@
     "notes": "R-293: London 2012 Olympic men's football squad (Mexico gold, Brazil silver); shirt number, position and 2012 club as printed (shirt 14, MF; club Guadalajara (MEX); birth date as printed on that page, read through the fetch tool). Country = the national team."
   },
   {
-    "id": "jorge-fernandez-1865",
-    "firstName": "Jorge",
-    "lastName": "Fernández",
-    "born": "1865",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
-    ],
-    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (club-atletico-atlanta, printed 'Jorge Fernández', 27 starts and 0 substitute appearances as printed; PDF pages 11, 13, 14, 17, 18, 19; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed."
-  },
-  {
     "id": "jorge-fucile-1984",
     "firstName": "Jorge",
     "lastName": "Fucile",
@@ -402287,9 +402272,11 @@
     "country": "argentina",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+      "https://national-football-teams.com/player/45478/Jorge_Hugo_Fernandez.html",
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
     ],
-    "notes": "R-177: 1963 South American Championship squad of argentina (club printed 'Atlanta'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+    "notes": "R-177: 1963 South American Championship squad of argentina (club printed 'Atlanta'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for. DEDUPE-XSEASON: merged the same man jorge-fernandez-1942 (placed at club-atletico-atlanta in 1965): same name (names differ in print: 'Jorge' / 'Jorge Hugo', same surname), same full birth date 1942-02-24. Birth source: https://national-football-teams.com/player/45478/Jorge_Hugo_Fernandez.html (the squad man's own sourced birth); the Wikidata birth and the other sources of this record are legacy provenance only. ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (club-atletico-atlanta, printed 'Jorge Fernández', 27 starts and 0 substitute appearances as printed; PDF pages 11, 13, 14, 17, 18, 19; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed. ARG65S7-DATA: aggregator club-season page (national-football-teams.com); also in the AFA 1965 line-ups at the club; birth 1942-02-24 (full date as printed on the page, https://national-football-teams.com/player/45478/Jorge_Hugo_Fernandez.html) replaces the placeholder '1865'."
   },
   {
     "id": "jorge-ismael-ruiz-1911",
@@ -402495,16 +402482,17 @@
     "notes": "R-241: in the XI or bench printed for intercontinental-cup-2001-bayern-munich-v-boca-juniors (2001-11-27) (Boca Juniors). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
   },
   {
-    "id": "jorge-masalis-1865",
+    "id": "jorge-masalis-1945",
     "firstName": "Jorge",
     "lastName": "Masalis",
-    "born": "1865",
+    "born": "1945-03-10",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+      "https://national-football-teams.com/player/45485/Jorge_Masalis.html"
     ],
-    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (banfield-athletic-club, printed 'Jorge Masalis', 1 starts and 0 substitute appearances as printed; PDF pages 19; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed."
+    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (banfield-athletic-club, printed 'Jorge Masalis', 1 starts and 0 substitute appearances as printed; PDF pages 19; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed. ARG65S7-DATA: aggregator club-season page (national-football-teams.com); also in the AFA 1965 line-ups at the club; birth 1945-03-10 (full date as printed on the page, https://national-football-teams.com/player/45485/Jorge_Masalis.html) replaces the placeholder '1865'."
   },
   {
     "id": "jorge-medina-1939",
@@ -405229,16 +405217,17 @@
     "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (ferro-carril-oeste, printed 'José Díaz', 1 starts and 0 substitute appearances as printed; PDF pages 9; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed. PR01C-S6-DATA: identity confirmed on his own page https://laferropedia.com/persona/jose-diaz/ (full name 'José Díaz', club span quoted 'Campañas table: 1965 | Primera División | 1 | 0 (also 1964); last match 9 mayo 1965 Ferro 0-Independiente 0'); the page prints no full birth date: birth stays the placeholder."
   },
   {
-    "id": "jose-diez-1865",
+    "id": "jose-diez-1942",
     "firstName": "José",
     "lastName": "Diez",
-    "born": "1865",
+    "born": "1942-04-21",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+      "https://national-football-teams.com/player/45499/Jose_Diez.html"
     ],
-    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (argentinos-juniors, printed 'José Diez', 33 starts and 0 substitute appearances as printed; PDF pages 3, 4, 6, 7, 9, 11; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed."
+    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (argentinos-juniors, printed 'José Diez', 33 starts and 0 substitute appearances as printed; PDF pages 3, 4, 6, 7, 9, 11; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed. ARG65S7-DATA: aggregator club-season page (national-football-teams.com); also in the AFA 1965 line-ups at the club; birth 1942-04-21 (full date as printed on the page, https://national-football-teams.com/player/45499/Jose_Diez.html) replaces the placeholder '1865'."
   },
   {
     "id": "jose-domingo-legarreta-1865",
@@ -406749,16 +406738,17 @@
     "notes": "R-108: named in the es.wikipedia XI / league page for Real Unión 1922 (as printed). No birth read (no unique Wikidata footballer match with his club): 1865 placeholder."
   },
   {
-    "id": "jose-luna-1865",
+    "id": "jose-luna-1940",
     "firstName": "José",
     "lastName": "Luna",
-    "born": "1865",
+    "born": "1940-10-31",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+      "https://national-football-teams.com/player/45502/Jose_Luis_Luna.html"
     ],
-    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (club-atletico-atlanta, printed 'José Luna', 28 starts and 0 substitute appearances as printed; PDF pages 3, 4, 6, 7, 11, 13; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed."
+    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (club-atletico-atlanta, printed 'José Luna', 28 starts and 0 substitute appearances as printed; PDF pages 3, 4, 6, 7, 11, 13; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed. ARG65S7-DATA: aggregator club-season page (national-football-teams.com); also in the AFA 1965 line-ups at the club; birth 1940-10-31 (full date as printed on the page, https://national-football-teams.com/player/45502/Jose_Luis_Luna.html) replaces the placeholder '1865'."
   },
   {
     "id": "jose-luna-1945",
@@ -409272,16 +409262,17 @@
     "notes": "R-138: 1946 South American Championship squad of uruguay (club printed 'Peñarol'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
   },
   {
-    "id": "jose-vazquez-1865",
+    "id": "jose-vazquez-1940",
     "firstName": "José",
     "lastName": "Vázquez",
-    "born": "1865",
+    "born": "1940-12-07",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+      "https://national-football-teams.com/player/45513/Jose_Vazquez.html"
     ],
-    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (racing-club-avellaneda, printed 'José Vázquez', 7 starts and 0 substitute appearances as printed; PDF pages 3, 4, 24, 25, 26, 28; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed."
+    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (racing-club-avellaneda, printed 'José Vázquez', 7 starts and 0 substitute appearances as printed; PDF pages 3, 4, 24, 25, 26, 28; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed. ARG65S7-DATA: aggregator club-season page (national-football-teams.com); also in the AFA 1965 line-ups at the club; birth 1940-12-07 (full date as printed on the page, https://national-football-teams.com/player/45513/Jose_Vazquez.html) replaces the placeholder '1865'."
   },
   {
     "id": "jose-vazquez-1942",
@@ -418233,18 +418224,6 @@
     "generated": true
   },
   {
-    "id": "juan-j-rodriguez-1865",
-    "firstName": "Juan J.",
-    "lastName": "Rodríguez",
-    "born": "1865",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
-    ],
-    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (racing-club-avellaneda, printed 'Juan J. Rodríguez', 21 starts and 0 substitute appearances as printed; PDF pages 19, 20, 22, 24, 25, 27; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed."
-  },
-  {
     "id": "juan-jesus-1991",
     "firstName": "Juan",
     "lastName": "Jesus",
@@ -418504,10 +418483,12 @@
     "country": "argentina",
     "confidence": "unverified",
     "sources": [
+      "https://national-football-teams.com/player/48075/Juan_Jose_Rodriguez.html",
       "https://en.wikipedia.org/wiki/1959_South_American_Championship_(Argentina)_squads",
-      "https://en.wikipedia.org/wiki/1959_South_American_Championship_(Ecuador)_squads"
+      "https://en.wikipedia.org/wiki/1959_South_American_Championship_(Ecuador)_squads",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
     ],
-    "notes": "R-170: 1959 South American Championship (Argentina) squad of argentina (club printed 'Boca Juniors'). Birth as printed on the squads page (en.wikipedia)."
+    "notes": "R-170: 1959 South American Championship (Argentina) squad of argentina (club printed 'Boca Juniors'). Birth as printed on the squads page (en.wikipedia). DEDUPE-XSEASON: merged the same man juan-j-rodriguez-1937 (placed at racing-club-avellaneda in 1965): same name (names differ in print: 'Juan J.' / 'Juan José', same surname), same full birth date 1937-01-11. Birth source: https://national-football-teams.com/player/48075/Juan_Jose_Rodriguez.html (the squad man's own sourced birth); the Wikidata birth and the other sources of this record are legacy provenance only. ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (racing-club-avellaneda, printed 'Juan J. Rodríguez', 21 starts and 0 substitute appearances as printed; PDF pages 19, 20, 22, 24, 25, 27; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed. ARG65S7-DATA: aggregator club-season page (national-football-teams.com); also in the AFA 1965 line-ups at the club; birth 1937-01-11 (full date as printed on the page, https://national-football-teams.com/player/48075/Juan_Jose_Rodriguez.html) replaces the placeholder '1865'."
   },
   {
     "id": "juan-jose-rodriguez-1967",
@@ -420106,16 +420087,17 @@
     "notes": "Born year unknown (1865 placeholder, Burnley precedent). Captain of the Uruguay Athletic debut side; Albion man; first president of Montevideo Wanderers (1902). Nationality not sourced."
   },
   {
-    "id": "juan-schneider-1865",
+    "id": "juan-schneider-1939",
     "firstName": "Juan",
     "lastName": "Schneider",
-    "born": "1865",
+    "born": "1939-06-21",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+      "https://national-football-teams.com/player/48061/Juan_Carlos_Schneider.html"
     ],
-    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (platense, printed 'Juan Schneider', 32 starts and 0 substitute appearances as printed; PDF pages 3, 5, 6, 7, 9, 12; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed."
+    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (platense, printed 'Juan Schneider', 32 starts and 0 substitute appearances as printed; PDF pages 3, 5, 6, 7, 9, 12; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed. ARG65S7-DATA: aggregator club-season page (national-football-teams.com); also in the AFA 1965 line-ups at the club; birth 1939-06-21 (full date as printed on the page, https://national-football-teams.com/player/48061/Juan_Carlos_Schneider.html) replaces the placeholder '1865'."
   },
   {
     "id": "juan-sebastian-veron-1975",
@@ -422280,16 +422262,17 @@
     "knownAs": "Julinho"
   },
   {
-    "id": "julio-cortes-1865",
+    "id": "julio-cortes-1941",
     "firstName": "Julio",
     "lastName": "Cortés",
-    "born": "1865",
+    "born": "1941-03-29",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+      "https://national-football-teams.com/player/33689/Julio_Cesar_Cortes.html"
     ],
-    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (rosario-central, printed 'Julio Cortés', 20 starts and 0 substitute appearances as printed; PDF pages 3, 5, 6, 7, 9, 12; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed."
+    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (rosario-central, printed 'Julio Cortés', 20 starts and 0 substitute appearances as printed; PDF pages 3, 5, 6, 7, 9, 12; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed. ARG65S7-DATA: aggregator club-season page (national-football-teams.com); also in the AFA 1965 line-ups at the club; birth 1941-03-29 (full date as printed on the page, https://national-football-teams.com/player/33689/Julio_Cesar_Cortes.html) replaces the placeholder '1865'."
   },
   {
     "id": "julio-costa-estoril-1865",
@@ -422352,18 +422335,6 @@
     "notes": "R-261: 2006 FIFA World Cup squad of Argentina (shirt 20, FW; club Inter Milan (ITA) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). Country = the national team."
   },
   {
-    "id": "julio-dalmao-1865",
-    "firstName": "Julio",
-    "lastName": "Dalmao",
-    "born": "1865",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
-    ],
-    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (velez-sarsfield, printed 'Julio Dalmao', 18 starts and 0 substitute appearances as printed; PDF pages 26, 27, 28, 30, 31, 32; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed."
-  },
-  {
     "id": "julio-dalmao-1940",
     "firstName": "Julio",
     "lastName": "Dalmao",
@@ -422374,6 +422345,19 @@
       "https://en.wikipedia.org/wiki/1959_South_American_Championship_(Ecuador)_squads"
     ],
     "notes": "R-170: 1959 South American Championship (Ecuador, extra edition) squad of uruguay (club printed 'Cerro'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "julio-dalmao-1940-2",
+    "firstName": "Julio",
+    "lastName": "Dalmao",
+    "born": "1940-05-05",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+      "https://national-football-teams.com/player/67122/Julio_Dalmao.html"
+    ],
+    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (velez-sarsfield, printed 'Julio Dalmao', 18 starts and 0 substitute appearances as printed; PDF pages 26, 27, 28, 30, 31, 32; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed. ARG65S7-DATA: aggregator club-season page (national-football-teams.com); also in the AFA 1965 line-ups at the club; birth 1940-05-05 (full date as printed on the page, https://national-football-teams.com/player/67122/Julio_Dalmao.html) replaces the placeholder '1865'."
   },
   {
     "id": "julio-dely-valdes-1967",
@@ -422897,16 +422881,17 @@
     "notes": "R-214: birth 1962-09-11 from Wikidata Q155290 (exact English label \"Julio Salinas\", footballer, club list holds a club the page places him at: athletic-club). Country is the nation of his club (nationality not read). Seen at: athletic-club 1984-85. R-215: 1986 FIFA World Cup squad of Spain (shirt 19, club Athletic Bilbao, Spain; birth date as printed on the squads page). Country = the national team."
   },
   {
-    "id": "julio-san-lorenzo-1865",
+    "id": "julio-san-lorenzo-1934",
     "firstName": "Julio",
     "lastName": "San Lorenzo",
-    "born": "1865",
+    "born": "1934-12-20",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+      "https://national-football-teams.com/player/48001/Julio_San_Lorenzo.html"
     ],
-    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (banfield-athletic-club, printed 'Julio San Lorenzo', 8 starts and 0 substitute appearances as printed; PDF pages 3, 4, 6, 7, 9, 11; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed."
+    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (banfield-athletic-club, printed 'Julio San Lorenzo', 8 starts and 0 substitute appearances as printed; PDF pages 3, 4, 6, 7, 9, 11; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed. ARG65S7-DATA: aggregator club-season page (national-football-teams.com); also in the AFA 1965 line-ups at the club; birth 1934-12-20 (full date as printed on the page, https://national-football-teams.com/player/48001/Julio_San_Lorenzo.html) replaces the placeholder '1865'."
   },
   {
     "id": "julio-santa-cruz-1865",
@@ -469294,16 +469279,17 @@
     "notes": "R-288: in the Paraguay XI or bench of the 2011 Copa América final (Uruguay 3-0 Paraguay, 24 July 2011). Birth 1987-09-21 from Wikidata Q456893 (SPARQL, exact English label 'Marcelo Estigarribia', footballer, full club statements p:P54/ps:P54 include Paraguay men's national football team, Juventus FC, Cerro Porteño, Newell's Old Boys); Wikipedia article title assumed from the name. Country = the national team of the final."
   },
   {
-    "id": "marcelo-etchegaray-1865",
+    "id": "marcelo-etchegaray-1935",
     "firstName": "Marcelo",
     "lastName": "Etchegaray",
-    "born": "1865",
+    "born": "1935-02-11",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+      "https://national-football-teams.com/player/48037/Marcelo_Etchegaray.html"
     ],
-    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (argentinos-juniors, printed 'Marcelo Etchegaray', 24 starts and 0 substitute appearances as printed; PDF pages 3, 4, 6, 7, 9, 11; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed."
+    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (argentinos-juniors, printed 'Marcelo Etchegaray', 24 starts and 0 substitute appearances as printed; PDF pages 3, 4, 6, 7, 9, 11; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed. ARG65S7-DATA: aggregator club-season page (national-football-teams.com); also in the AFA 1965 line-ups at the club; birth 1935-02-11 (full date as printed on the page, https://national-football-teams.com/player/48037/Marcelo_Etchegaray.html) replaces the placeholder '1865'."
   },
   {
     "id": "marcelo-fernandez-1943",
@@ -472563,16 +472549,17 @@
     "notes": "R-271: 2010 FIFA World Cup squad of Argentina (shirt 5, MF; club Fiorentina (ITA) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). Country = the national team."
   },
   {
-    "id": "mario-bonczuk-1865",
+    "id": "mario-bonczuk-1939",
     "firstName": "Mario",
     "lastName": "Bonczuk",
-    "born": "1865",
+    "born": "1939-10-22",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+      "https://national-football-teams.com/player/45516/Mario_Bonczuk.html"
     ],
-    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (river-plate-buenos-aires, printed 'Mario Bonczuk', 6 starts and 0 substitute appearances as printed; PDF pages 3, 4, 6, 32, 33, 34; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed."
+    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (river-plate-buenos-aires, printed 'Mario Bonczuk', 6 starts and 0 substitute appearances as printed; PDF pages 3, 4, 6, 32, 33, 34; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed. ARG65S7-DATA: aggregator club-season page (national-football-teams.com); also in the AFA 1965 line-ups at the club; birth 1939-10-22 (full date as printed on the page, https://national-football-teams.com/player/45516/Mario_Bonczuk.html) replaces the placeholder '1865'."
   },
   {
     "id": "mario-boye-1922",
@@ -473734,16 +473721,17 @@
     "notes": "R-138: San Lorenzo top scorer of the 1950 Primera (24 goals). The one Wikidata hit (b. 1925-08-04) lists Gimnasia y Esgrima (LP) only, not San Lorenzo, so it is not used: 1865 placeholder."
   },
   {
-    "id": "mario-pardo-1865",
+    "id": "mario-pardo-1943",
     "firstName": "Mario",
     "lastName": "Pardo",
-    "born": "1865",
+    "born": "1943-06-01",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+      "https://national-football-teams.com/player/45465/Mario_Pardo.html"
     ],
-    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (gimnasia-y-esgrima-la-plata, printed 'Mario Pardo', 10 starts and 0 substitute appearances as printed; PDF pages 7, 9, 11, 13, 15, 17; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed."
+    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (gimnasia-y-esgrima-la-plata, printed 'Mario Pardo', 10 starts and 0 substitute appearances as printed; PDF pages 7, 9, 11, 13, 15, 17; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed. ARG65S7-DATA: aggregator club-season page (national-football-teams.com); also in the AFA 1965 line-ups at the club; birth 1943-06-01 (full date as printed on the page, https://national-football-teams.com/player/45465/Mario_Pardo.html) replaces the placeholder '1865'."
   },
   {
     "id": "mario-parodi-1865",
@@ -517274,6 +517262,18 @@
       "https://www.wikidata.org/wiki/Q10337411"
     ],
     "notes": "R-106: birth 1897-12-15 from Wikidata (https://www.wikidata.org/wiki/Q10337411, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1923%E2%80%9324_Huddersfield_Town_A.F.C._season, https://en.wikipedia.org/wiki/1924%E2%80%9325_Huddersfield_Town_A.F.C._season, https://en.wikipedia.org/wiki/1925%E2%80%9326_Huddersfield_Town_A.F.C._season. Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "norman-smith-1899",
+    "firstName": "Norman",
+    "lastName": "Smith",
+    "born": "1899",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season"
+    ],
+    "notes": "Chairman of aston-villa at the 1965-66 start as printed by https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season ('Norman Smith', term not printed); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1899: placeholder (D30)."
   },
   {
     "id": "norman-smith-charlton-athletic-1865",
@@ -577865,16 +577865,17 @@
     "notes": "R-239: 1998 FIFA World Cup squad of Paraguay, shirt 10 (club Zaragoza as printed; birth date as printed on the squads page, read through the fetch tool via the page wikitext or text, summarised by a small model). Country = the national team. R-239: 1998 FIFA World Cup squad of Paraguay, shirt 10 (club Zaragoza as printed; birth date as printed on the squads page, read through the fetch tool via the page wikitext or text, summarised by a small model). Country = the national team. R-261: 2006 FIFA World Cup squad of Paraguay (shirt 10, MF; club Deportivo La Coruña (ESP) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page)."
   },
   {
-    "id": "roberto-aguirre-1865",
+    "id": "roberto-aguirre-1942",
     "firstName": "Roberto",
     "lastName": "Aguirre",
-    "born": "1865",
+    "born": "1942-02-10",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+      "https://national-football-teams.com/player/45443/Roberto_Aguirre.html"
     ],
-    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (newells-old-boys, printed 'Roberto Aguirre', 32 starts and 0 substitute appearances as printed; PDF pages 3, 4, 6, 9, 11, 13; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed."
+    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (newells-old-boys, printed 'Roberto Aguirre', 32 starts and 0 substitute appearances as printed; PDF pages 3, 4, 6, 9, 11, 13; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed. ARG65S7-DATA: aggregator club-season page (national-football-teams.com); also in the AFA 1965 line-ups at the club; birth 1942-02-10 (full date as printed on the page, https://national-football-teams.com/player/45443/Roberto_Aguirre.html) replaces the placeholder '1865'."
   },
   {
     "id": "roberto-alvarado-1998",
@@ -577997,16 +577998,17 @@
     "notes": "R-191: birth 1950-12-27 from Wikidata Q67990 (exact English label, footballer, a club of the match in his Wikidata club list: Juventus). Country is the nation of his club or national side (nationality not read). Seen at: Juventus 1970-71. R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Juventus). Country = italy (the club's country, or the nationality the page prints). Printed in Intercontinental Cup 1973. R-194: named in the XI/substitutes of juventus 1972-73 (the XI of the 1973 European Cup final (manager Cestmir Vycpalek, captain Sandro Salvadore) plus the two substitutes (Cuccureddu on 57', Haller on 49')). Birth 1950-12-27 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding Juventus FC (the club a page read places him at). Country = the club's (or national team's) country: nationality is not printed on the match pages."
   },
   {
-    "id": "roberto-blanco-1865",
+    "id": "roberto-blanco-1938",
     "firstName": "Roberto",
     "lastName": "Blanco",
-    "born": "1865",
+    "born": "1938-11-26",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+      "https://national-football-teams.com/player/48018/Roberto_Blanco.html"
     ],
-    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (chacarita-juniors, printed 'Roberto Blanco', 23 starts and 0 substitute appearances as printed; PDF pages 3, 4, 6, 7, 9, 11; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed."
+    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (chacarita-juniors, printed 'Roberto Blanco', 23 starts and 0 substitute appearances as printed; PDF pages 3, 4, 6, 7, 9, 11; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed. ARG65S7-DATA: aggregator club-season page (national-football-teams.com); also in the AFA 1965 line-ups at the club; birth 1938-11-26 (full date as printed on the page, https://national-football-teams.com/player/48018/Roberto_Blanco.html) replaces the placeholder '1865'."
   },
   {
     "id": "roberto-bonano-1865",
@@ -578042,9 +578044,10 @@
     "country": "argentina",
     "confidence": "placeholder",
     "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+      "https://national-football-teams.com/player/48004/Roberto_Brookes.html"
     ],
-    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (club-atletico-huracan, printed 'Roberto Brookes', 11 starts and 0 substitute appearances as printed; PDF pages 5, 13, 14, 17, 18, 20; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed."
+    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (club-atletico-huracan, printed 'Roberto Brookes', 11 starts and 0 substitute appearances as printed; PDF pages 5, 13, 14, 17, 18, 20; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed. ARG65S7-DATA: aggregator club-season page (national-football-teams.com); also in the AFA 1965 line-ups at the club; the page prints only the birth year, so the birth 1865 is unchanged (https://national-football-teams.com/player/48004/Roberto_Brookes.html)."
   },
   {
     "id": "roberto-brookes-1938",
@@ -584247,9 +584250,10 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads",
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+      "https://national-football-teams.com/player/45510/Rolando_Irusta.html"
     ],
-    "notes": "R-179: 1966 World Cup squad of Argentina (shirt 2), club as printed 'Lanús'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for. ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (club-atletico-lanus, printed 'Rolando Irusta', 30 starts and 0 substitute appearances as printed; PDF pages 3, 4, 6, 8, 11, 13; RP-ARG65S)."
+    "notes": "R-179: 1966 World Cup squad of Argentina (shirt 2), club as printed 'Lanús'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for. ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (club-atletico-lanus, printed 'Rolando Irusta', 30 starts and 0 substitute appearances as printed; PDF pages 3, 4, 6, 8, 11, 13; RP-ARG65S). ARG65S7-DATA: aggregator club-season page (national-football-teams.com); also in the AFA 1965 line-ups at the club; the record already holds the page's sourced birth date, so the birth 1938-03-27 is unchanged (https://national-football-teams.com/player/45510/Rolando_Irusta.html)."
   },
   {
     "id": "rolando-jorge-gramari-1943",

@@ -86,8 +86,10 @@ public final class MatchViewer {
         interpolation.setCelebration(frame.celebration());
         for (var e : world.engine().getEntitiesFor(
                 com.badlogic.ashley.core.Family.all(com.rndmodgames.futtoboru.match.ecs.laws.PlayStateComponent.class).get())) {
-            frame.setAbandoned(e.getComponent(com.rndmodgames.futtoboru.match.ecs.laws.PlayStateComponent.class)
-                    .abandonAtTick > 0); // VIEW-DARKSTOP
+            com.rndmodgames.futtoboru.match.ecs.laws.PlayStateComponent play =
+                    e.getComponent(com.rndmodgames.futtoboru.match.ecs.laws.PlayStateComponent.class);
+            frame.setAbandoned(play.abandonAtTick > 0); // VIEW-DARKSTOP
+            frame.setAbandonWhy(play.abandonAtTick > 0 ? play.abandonWhy : null); // ENG-FOGSTOP: which caption
         }
         SoundCuePass sounds = world.engine().getSystem(SoundCuePass.class);
         this.sounds = sounds;

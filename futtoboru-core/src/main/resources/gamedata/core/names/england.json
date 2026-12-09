@@ -2275,7 +2275,7 @@
       {
         "decade": 1890,
         "origin": "packs",
-        "people": 1079,
+        "people": 1080,
         "firstNames": {
           "Billy": 63,
           "Jack": 59,
@@ -2308,10 +2308,10 @@
           "Peter": 10,
           "Bobby": 9,
           "Dick": 9,
+          "Norman": 9,
           "Reg": 9,
           "Andy": 8,
           "Len": 8,
-          "Norman": 8,
           "Sid": 8,
           "Alfred": 7,
           "Ernest": 7,
@@ -2460,7 +2460,7 @@
           "Yaffer": 1
         },
         "lastNames": {
-          "Smith": 12,
+          "Smith": 13,
           "Watson": 11,
           "Thompson": 9,
           "Brown": 6,
@@ -3229,7 +3229,7 @@
       {
         "decade": 1900,
         "origin": "packs",
-        "people": 721,
+        "people": 722,
         "firstNames": {
           "George": 47,
           "Harry": 34,
@@ -3333,6 +3333,7 @@
           "Chris": 1,
           "Christopher": 1,
           "Cliff": 1,
+          "Clifford": 1,
           "Dan": 1,
           "Denis": 1,
           "Elvet": 1,
@@ -3573,6 +3574,7 @@
           "Connelly": 1,
           "Cook": 1,
           "Cookson": 1,
+          "Coombs": 1,
           "Cope": 1,
           "Corkindale": 1,
           "Cornwell": 1,
@@ -9099,6 +9101,7 @@
       "Cliff Parker",
       "Cliff Price",
       "Cliff Walmsley",
+      "Clifford Coombs",
       "Clifford Heap",
       "Clifford Portwood",
       "Clifford Winter",
@@ -16779,6 +16782,251 @@
       "Zavon Hines",
       "Édouard Mendy",
       "Ørjan Nyland"
+    ],
+    "female": [
+      {
+        "decade": 1850,
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Mary": 12,
+          "Elizabeth": 11,
+          "Sarah": 10,
+          "Ann": 9,
+          "Emma": 8,
+          "Jane": 7,
+          "Eliza": 6,
+          "Hannah": 5,
+          "Ellen": 4,
+          "Margaret": 3,
+          "Alice": 2,
+          "Emily": 1
+        }
+      },
+      {
+        "decade": 1860,
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Mary": 12,
+          "Elizabeth": 11,
+          "Sarah": 10,
+          "Emma": 9,
+          "Ann": 8,
+          "Jane": 7,
+          "Eliza": 6,
+          "Alice": 5,
+          "Emily": 4,
+          "Hannah": 3,
+          "Annie": 2,
+          "Ellen": 1
+        }
+      },
+      {
+        "decade": 1870,
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Mary": 12,
+          "Elizabeth": 11,
+          "Sarah": 10,
+          "Emma": 9,
+          "Annie": 8,
+          "Alice": 7,
+          "Florence": 6,
+          "Emily": 5,
+          "Jane": 4,
+          "Ellen": 3,
+          "Eliza": 2,
+          "Ada": 1
+        }
+      },
+      {
+        "decade": 1880,
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Mary": 12,
+          "Annie": 11,
+          "Elizabeth": 10,
+          "Florence": 9,
+          "Alice": 8,
+          "Sarah": 7,
+          "Emily": 6,
+          "Edith": 5,
+          "Emma": 4,
+          "Ada": 3,
+          "Ellen": 2,
+          "Ethel": 1
+        }
+      },
+      {
+        "decade": 1890,
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Mary": 12,
+          "Florence": 11,
+          "Annie": 10,
+          "Alice": 9,
+          "Edith": 8,
+          "Elizabeth": 7,
+          "Elsie": 6,
+          "Emily": 5,
+          "Ethel": 4,
+          "Lilian": 3,
+          "Sarah": 2,
+          "Gladys": 1
+        }
+      },
+      {
+        "decade": 1900,
+        "source": "ONS, Top 100 baby names in England and Wales 1904 to 2024 (historicalnames2024.xlsx, Table_1 girls)",
+        "confidence": "verified",
+        "notes": "ONS single-year sample: 1904",
+        "firstNames": {
+          "Mary": 12,
+          "Florence": 11,
+          "Doris": 10,
+          "Edith": 9,
+          "Dorothy": 8,
+          "Annie": 7,
+          "Margaret": 6,
+          "Alice": 5,
+          "Elsie": 4,
+          "Elizabeth": 3,
+          "Gladys": 2,
+          "Ethel": 1
+        }
+      },
+      {
+        "decade": 1910,
+        "source": "ONS, Top 100 baby names in England and Wales 1904 to 2024 (historicalnames2024.xlsx, Table_1 girls)",
+        "confidence": "verified",
+        "notes": "ONS single-year sample: 1914",
+        "firstNames": {
+          "Mary": 12,
+          "Margaret": 11,
+          "Doris": 10,
+          "Dorothy": 9,
+          "Elsie": 8,
+          "Florence": 7,
+          "Edith": 6,
+          "Winifred": 5,
+          "Kathleen": 4,
+          "Gladys": 3,
+          "Annie": 2,
+          "Irene": 1
+        }
+      },
+      {
+        "decade": 1920,
+        "source": "ONS, Top 100 baby names in England and Wales 1904 to 2024 (historicalnames2024.xlsx, Table_1 girls)",
+        "confidence": "verified",
+        "notes": "ONS single-year sample: 1924",
+        "firstNames": {
+          "Margaret": 12,
+          "Joan": 11,
+          "Dorothy": 10,
+          "Doris": 9,
+          "Kathleen": 8,
+          "Mary": 7,
+          "Irene": 6,
+          "Winifred": 5,
+          "Betty": 4,
+          "Violet": 3,
+          "Joyce": 2,
+          "Edna": 1
+        }
+      },
+      {
+        "decade": 1930,
+        "source": "ONS, Top 100 baby names in England and Wales 1904 to 2024 (historicalnames2024.xlsx, Table_1 girls)",
+        "confidence": "verified",
+        "notes": "ONS single-year sample: 1934",
+        "firstNames": {
+          "Margaret": 12,
+          "Joan": 11,
+          "Jean": 10,
+          "Patricia": 9,
+          "Joyce": 8,
+          "Barbara": 7,
+          "Doreen": 6,
+          "Mary": 5,
+          "Brenda": 4,
+          "Sheila": 3,
+          "Betty": 2,
+          "Eileen": 1
+        }
+      },
+      {
+        "decade": 1940,
+        "source": "ONS, Top 100 baby names in England and Wales 1904 to 2024 (historicalnames2024.xlsx, Table_1 girls)",
+        "confidence": "verified",
+        "notes": "ONS single-year sample: 1944",
+        "firstNames": {
+          "Margaret": 12,
+          "Patricia": 11,
+          "Christine": 10,
+          "Jean": 9,
+          "Maureen": 8,
+          "Sheila": 7,
+          "Barbara": 6,
+          "Joan": 5,
+          "Mary": 4,
+          "Brenda": 3,
+          "Pamela": 2,
+          "Ann": 1
+        }
+      },
+      {
+        "decade": 1950,
+        "source": "ONS, Top 100 baby names in England and Wales 1904 to 2024 (historicalnames2024.xlsx, Table_1 girls)",
+        "confidence": "verified",
+        "notes": "ONS single-year sample: 1954",
+        "firstNames": {
+          "Susan": 12,
+          "Linda": 11,
+          "Christine": 10,
+          "Margaret": 9,
+          "Janet": 8,
+          "Patricia": 7,
+          "Carol": 6,
+          "Jennifer": 5,
+          "Barbara": 4,
+          "Mary": 3,
+          "Ann": 2,
+          "Maureen": 1
+        }
+      },
+      {
+        "decade": 1960,
+        "source": "ONS, Top 100 baby names in England and Wales 1904 to 2024 (historicalnames2024.xlsx, Table_1 girls)",
+        "confidence": "verified",
+        "notes": "ONS single-year sample: 1964",
+        "firstNames": {
+          "Susan": 20,
+          "Julie": 19,
+          "Karen": 18,
+          "Jacqueline": 17,
+          "Deborah": 16,
+          "Tracey": 15,
+          "Jane": 14,
+          "Helen": 13,
+          "Diane": 12,
+          "Sharon": 11,
+          "Alison": 10,
+          "Tracy": 9,
+          "Angela": 8,
+          "Sarah": 7,
+          "Caroline": 6,
+          "Amanda": 5,
+          "Sandra": 4,
+          "Linda": 3,
+          "Catherine": 2,
+          "Elizabeth": 1
+        }
+      }
     ]
   }
 ]

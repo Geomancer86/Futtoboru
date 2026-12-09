@@ -42,7 +42,7 @@
   },
   {
     "id": "owlerton-hillsborough",
-    "name": "Owlerton Stadium (Hillsborough)",
+    "name": "Hillsborough",
     "opened": 1899,
     "ownedByClub": true,
     "description": "The Wednesday's ground from 1899, bought from James Willis Dixon of Hillsborough House; known as Owlerton Stadium until renamed Hillsborough in 1914.",
@@ -51,7 +51,7 @@
       "https://en.wikipedia.org/wiki/Sheffield_Wednesday_F.C.",
       "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup"
     ],
-    "notes": "R-80: opened 2 September 1899, Wednesday 5-1 Chesterfield (Lord Mayor William Clegg kicked off; Herbert Munday scored first). Bought for 5,000 pounds plus costs (no rent). A 2,000 stand moved from Olive Grove plus a new 3,000 stand for 1900; West covered terrace about 3,000; new South Stand 1913-15 (5,600 seats, in use 1 October 1913); Spion Kop 1914. 1899-1900 average gate 6,800. Pre-1914 record 43,000 at an FA Cup second-round replay on 4 February 1914 (a retaining wall collapsed, 70 injured; opponent not named on the page). No total capacity given. Coordinates 53.4114, -1.5006 (current). R-179: venue of 4 matches of the 1966 World Cup: West Germany 5-0 Switzerland (12 July, 36,127); Spain 2-1 Switzerland (15 July, 32,028); Argentina 2-0 Switzerland (19 July, 32,127); West Germany 4-0 Uruguay (23 July, 40,007). Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup and its group and knockout pages. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "notes": "R-80: opened 2 September 1899, Wednesday 5-1 Chesterfield (Lord Mayor William Clegg kicked off; Herbert Munday scored first). Bought for 5,000 pounds plus costs (no rent). A 2,000 stand moved from Olive Grove plus a new 3,000 stand for 1900; West covered terrace about 3,000; new South Stand 1913-15 (5,600 seats, in use 1 October 1913); Spion Kop 1914. 1899-1900 average gate 6,800. Pre-1914 record 43,000 at an FA Cup second-round replay on 4 February 1914 (a retaining wall collapsed, 70 injured; opponent not named on the page). No total capacity given. Coordinates 53.4114, -1.5006 (current). R-179: venue of 4 matches of the 1966 World Cup: West Germany 5-0 Switzerland (12 July, 36,127); Spain 2-1 Switzerland (15 July, 32,028); Argentina 2-0 Switzerland (19 July, 32,127); West Germany 4-0 Uruguay (23 July, 40,007). Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup and its group and knockout pages. | H03-DATA: name 'Owlerton Stadium (Hillsborough)' -> 'Hillsborough' (the 1965 name, RP-H03/RP-H03B). Former name Owlerton Stadium until 1914 ('The ground was known as the Owlerton Stadium until 1914, when it was renamed Hillsborough', read twice); the schema has no former-name field. START-89: capacity generated (placeholder, D67); no source gave one.",
     "capacity": 10000,
     "capacityHistory": [
       {
@@ -63,7 +63,16 @@
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
       }
-    ]
+    ],
+    "recordGate": {
+      "date": "1934-02-17",
+      "attendance": 72841,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hillsborough_Stadium"
+      ],
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Sheffield Wednesday v Manchester City, FA Cup 5th round. Quote: \"The highest ever attendance was 72,841 on 17 February 1934 for an FA Cup 5th-round game against Manchester City.\"."
+    }
   },
   {
     "id": "saltergate",
@@ -125,6 +134,15 @@
     "notes": "R-80: opened 3 September 1900, Albion 1-1 Derby County before 20,104 (Steve Bloomer scored the first goal, Chippy Simmons equalised). Lease signed 14 May 1900 with an option to buy within 14 years; freehold bought June 1913 (rent not stated). Capacity about 35,500 at opening. Record crowd before 1914 given as 48,057 v Aston Villa on 4 October 1913 (the page's record list dates the Derby and Villa matches to 1901, conflicting with its text: uncertain). Coordinates 52.5092, -1.9639.",
     "capacityHistory": [
       {
+        "from": 1964,
+        "capacity": 50000,
+        "confidence": "medium",
+        "sources": [
+          "https://en.wikipedia.org/wiki/The_Hawthorns"
+        ],
+        "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): \"In 1964 the Rainbow Stand replaced the Handsworth Side terrace, \"reducing capacity to around 50,000.\"\""
+      },
+      {
         "from": 1965,
         "capacity": 50000,
         "confidence": "estimate",
@@ -132,6 +150,15 @@
           "https://en.wikipedia.org/wiki/The_Hawthorns"
         ]
       }
-    ]
+    ],
+    "recordGate": {
+      "date": "1937-03-06",
+      "attendance": 64815,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Hawthorns"
+      ],
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): West Bromwich Albion v Arsenal, FA Cup. Quote: \"All-time Record Attendance: 64,815 v Arsenal, 6 March 1937.\"."
+    }
   }
 ]

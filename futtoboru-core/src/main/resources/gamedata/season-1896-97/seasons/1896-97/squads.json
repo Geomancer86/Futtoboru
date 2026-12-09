@@ -1733,24 +1733,24 @@
     },
     "ratings": {
       "bob-menham-1865": {
-        "R": 0.5087,
+        "R": 0.6704,
         "confidence": 0.9,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:bob-menham-1865:1896-97, https://en.wikipedia.org/wiki/1897_FA_Cup_final (Everton line-up), https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:bob-menham-1865:1896-97, https://en.wikipedia.org/wiki/1897_FA_Cup_final (Everton line-up), https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 18,
           "leagueGoals": 0,
           "cupApps": 5,
           "honours": [
-            "{'kind': 'cup-finalist', 'year': 1897, 'competition': 'FA Cup', 'club': 'everton'}"
+            "cup-finalist"
           ]
         }
       },
       "john-patrick-1865": {
-        "R": 0.4894,
+        "R": 0.5931,
         "confidence": 0.09,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:john-patrick-1865:1896-97, https://en.wikipedia.org/wiki/John_Patrick_(footballer,_born_1870) (Scotland 1897: 2 apps), https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:john-patrick-1865:1896-97, https://en.wikipedia.org/wiki/John_Patrick_(footballer,_born_1870) (Scotland 1897: 2 apps), https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 0,
@@ -1759,25 +1759,25 @@
         }
       },
       "david-storrier-1865": {
-        "R": 0.3488,
+        "R": 0.6832,
         "confidence": 1.0,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:david-storrier-1865:1896-97, https://en.wikipedia.org/wiki/David_Storrier (Scotland 1899: 3), https://en.wikipedia.org/wiki/1897_FA_Cup_final (Everton line-up, link to David_Storrier; the fetch inferred which block is Everton from scorers and the manager), https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:david-storrier-1865:1896-97, https://en.wikipedia.org/wiki/David_Storrier (Scotland 1899: 3), https://en.wikipedia.org/wiki/1897_FA_Cup_final (Everton line-up, link to David_Storrier; the fetch inferred which block is Everton from scorers and the manager), https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 25,
           "leagueGoals": 0,
           "cupApps": 3,
           "caps": 0,
           "honours": [
-            "{'kind': 'cup-finalist', 'year': 1897, 'competition': 'FA Cup', 'club': 'everton'}"
+            "cup-finalist"
           ]
         }
       },
       "smart-arridge-1872": {
-        "R": 0.6919,
+        "R": 0.6109,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:smart-arridge-1872:1896-97, https://en.wikipedia.org/wiki/Smart_Arridge (infobox: Wales 1893-1896, 8 apps), https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:smart-arridge-1872:1896-97, https://en.wikipedia.org/wiki/Smart_Arridge (infobox: Wales 1893-1896, 8 apps), https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 23,
           "leagueGoals": 0,
@@ -1785,10 +1785,10 @@
         }
       },
       "george-molyneux-1865-2": {
-        "R": 0.322,
+        "R": 0.2605,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:george-molyneux-1865-2:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:george-molyneux-1865-2:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 0,
@@ -1796,10 +1796,10 @@
         }
       },
       "hugh-goldie-1865-3": {
-        "R": 0.4002,
+        "R": 0.4021,
         "confidence": 0.24,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:hugh-goldie-1865-3:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:hugh-goldie-1865-3:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 3,
           "leagueGoals": 0,
@@ -1807,10 +1807,10 @@
         }
       },
       "john-cameron-1865-5": {
-        "R": 0.7105,
+        "R": 0.5377,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:john-cameron-1865-5:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:john-cameron-1865-5:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 15,
           "leagueGoals": 5,
@@ -1818,24 +1818,24 @@
         }
       },
       "abe-hartley-1865": {
-        "R": 0.7599,
+        "R": 0.6414,
         "confidence": 0.9,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:abe-hartley-1865:1896-97, https://en.wikipedia.org/wiki/1897_FA_Cup_final (Everton line-up), https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:abe-hartley-1865:1896-97, https://en.wikipedia.org/wiki/1897_FA_Cup_final (Everton line-up), https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 14,
           "leagueGoals": 6,
           "cupApps": 5,
           "honours": [
-            "{'kind': 'cup-finalist', 'year': 1897, 'competition': 'FA Cup', 'club': 'everton'}"
+            "cup-finalist"
           ]
         }
       },
       "william-campbell-1865-3": {
-        "R": 0.386,
+        "R": 0.2408,
         "confidence": 0.24,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:william-campbell-1865-3:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:william-campbell-1865-3:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 3,
           "leagueGoals": 1,
@@ -1843,10 +1843,10 @@
         }
       },
       "alf-schofield-1865": {
-        "R": 0.4495,
+        "R": 0.4578,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:alf-schofield-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:alf-schofield-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 0,
@@ -2019,10 +2019,10 @@
     },
     "ratings": {
       "charlie-bannister-1865": {
-        "R": 0.5785,
+        "R": 0.4941,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:charlie-bannister-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:charlie-bannister-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 18,
           "leagueGoals": 2,
@@ -2030,10 +2030,10 @@
         }
       },
       "walter-bowman-1865": {
-        "R": 0.469,
+        "R": 0.3868,
         "confidence": 0.16,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:walter-bowman-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:walter-bowman-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 2,
           "leagueGoals": 0,
@@ -2041,10 +2041,10 @@
         }
       },
       "charlie-ditchfield-1865-2": {
-        "R": 0.4204,
+        "R": 0.299,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:charlie-ditchfield-1865-2:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:charlie-ditchfield-1865-2:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 10,
           "leagueGoals": 1,
@@ -2052,10 +2052,10 @@
         }
       },
       "pat-finnerhan-1872": {
-        "R": 0.3117,
+        "R": 0.5383,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:pat-finnerhan-1872:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:pat-finnerhan-1872:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 25,
           "leagueGoals": 3,
@@ -2063,10 +2063,10 @@
         }
       },
       "frank-hesham-1865": {
-        "R": 0.374,
+        "R": 0.2418,
         "confidence": 0.16,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:frank-hesham-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:frank-hesham-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 2,
           "leagueGoals": 0,
@@ -2074,10 +2074,10 @@
         }
       },
       "bob-hill-1865": {
-        "R": 0.8117,
+        "R": 0.4377,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:bob-hill-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:bob-hill-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 12,
           "leagueGoals": 5,
@@ -2085,10 +2085,10 @@
         }
       },
       "billy-holmes-1865": {
-        "R": 0.4129,
+        "R": 0.3608,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:billy-holmes-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:billy-holmes-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 12,
           "leagueGoals": 1,
@@ -2096,25 +2096,25 @@
         }
       },
       "billy-meredith-1874": {
-        "R": 1.0,
+        "R": 0.8866,
         "confidence": 1.0,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:billy-meredith-1874:1896-97, https://en.wikipedia.org/wiki/Billy_Meredith (Wales year table 1895 2, 1896 2, 1897 3; total 48; honours list), https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:billy-meredith-1874:1896-97, https://en.wikipedia.org/wiki/Billy_Meredith (Wales year table 1895 2, 1896 2, 1897 3; total 48; honours list), https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 27,
           "leagueGoals": 10,
           "cupApps": 1,
           "caps": 7,
           "honours": [
-            "{'kind': 'cup-winner', 'year': 1894, 'competition': 'Welsh Cup', 'club': 'chirk'}"
+            "cup-winner"
           ]
         }
       },
       "bobby-moffatt-1865": {
-        "R": 0.2986,
+        "R": 0.3242,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:bobby-moffatt-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:bobby-moffatt-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 11,
           "leagueGoals": 0,
@@ -2122,10 +2122,10 @@
         }
       },
       "dick-ray-1876": {
-        "R": 0.87,
+        "R": 0.568,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:dick-ray-1876:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:dick-ray-1876:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 30,
           "leagueGoals": 1,
@@ -2133,10 +2133,10 @@
         }
       },
       "charlie-williams-1873": {
-        "R": 0.07,
+        "R": 0.568,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:charlie-williams-1873:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:charlie-williams-1873:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 30,
           "leagueGoals": 0,
@@ -2144,10 +2144,10 @@
         }
       },
       "fred-williams-1865": {
-        "R": 0.6436,
+        "R": 0.3234,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:fred-williams-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:fred-williams-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 11,
           "leagueGoals": 5,
@@ -2320,10 +2320,10 @@
     },
     "ratings": {
       "albert-boardman-1865": {
-        "R": 0.3891,
+        "R": 0.3472,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:albert-boardman-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:albert-boardman-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 0,
@@ -2331,10 +2331,10 @@
         }
       },
       "zeke-johnston-1865": {
-        "R": 0.4005,
+        "R": 0.5037,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:zeke-johnston-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:zeke-johnston-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 16,
           "leagueGoals": 0,
@@ -2342,10 +2342,10 @@
         }
       },
       "fred-latham-1865": {
-        "R": 0.3456,
+        "R": 0.2879,
         "confidence": 0.4,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:fred-latham-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:fred-latham-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 5,
           "leagueGoals": 0,
@@ -2353,10 +2353,10 @@
         }
       },
       "fred-sheldon-1865": {
-        "R": 0.3456,
+        "R": 0.2879,
         "confidence": 0.4,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:fred-sheldon-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:fred-sheldon-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 5,
           "leagueGoals": 0,
@@ -2364,10 +2364,10 @@
         }
       },
       "peter-durber-1865": {
-        "R": 0.4749,
+        "R": 0.5289,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:peter-durber-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:peter-durber-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 17,
           "leagueGoals": 0,
@@ -2375,10 +2375,10 @@
         }
       },
       "lucien-boullemier-1865-2": {
-        "R": 0.234,
+        "R": 0.2468,
         "confidence": 0.56,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:lucien-boullemier-1865-2:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:lucien-boullemier-1865-2:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 7,
           "leagueGoals": 0,
@@ -2386,10 +2386,10 @@
         }
       },
       "davy-brodie-1863": {
-        "R": 0.4563,
+        "R": 0.5163,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:davy-brodie-1863:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:davy-brodie-1863:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 17,
           "leagueGoals": 0,
@@ -2397,10 +2397,10 @@
         }
       },
       "bill-fearns-1865": {
-        "R": 0.342,
+        "R": 0.2951,
         "confidence": 0.32,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:bill-fearns-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:bill-fearns-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 4,
           "leagueGoals": 0,
@@ -2408,10 +2408,10 @@
         }
       },
       "jimmy-grewer-1865": {
-        "R": 0.5121,
+        "R": 0.5869,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jimmy-grewer-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:jimmy-grewer-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 22,
           "leagueGoals": 0,
@@ -2419,10 +2419,10 @@
         }
       },
       "ted-mcdonald-1865": {
-        "R": 0.294,
+        "R": 0.2453,
         "confidence": 0.16,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:ted-mcdonald-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:ted-mcdonald-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 2,
           "leagueGoals": 0,
@@ -2430,10 +2430,10 @@
         }
       },
       "jim-peacock-1865": {
-        "R": 0.3891,
+        "R": 0.3472,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jim-peacock-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:jim-peacock-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 0,
@@ -2441,10 +2441,10 @@
         }
       },
       "arthur-rowley-1865": {
-        "R": 0.5493,
+        "R": 0.5869,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:arthur-rowley-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:arthur-rowley-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 25,
           "leagueGoals": 0,
@@ -2452,10 +2452,10 @@
         }
       },
       "alf-wood-1865-2": {
-        "R": 0.6051,
+        "R": 0.3776,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:alf-wood-1865-2:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:alf-wood-1865-2:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 12,
           "leagueGoals": 4,
@@ -2463,10 +2463,10 @@
         }
       },
       "billy-baird-1865": {
-        "R": 0.3478,
+        "R": 0.3074,
         "confidence": 0.24,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:billy-baird-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:billy-baird-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 3,
           "leagueGoals": 0,
@@ -2474,10 +2474,10 @@
         }
       },
       "arthur-bentley-1865": {
-        "R": 0.3456,
+        "R": 0.2879,
         "confidence": 0.4,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:arthur-bentley-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:arthur-bentley-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 5,
           "leagueGoals": 0,
@@ -2485,10 +2485,10 @@
         }
       },
       "bill-dickson-1865": {
-        "R": 0.342,
+        "R": 0.2951,
         "confidence": 0.32,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:bill-dickson-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:bill-dickson-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 4,
           "leagueGoals": 0,
@@ -2496,10 +2496,10 @@
         }
       },
       "billy-eardley-1865": {
-        "R": 0.4377,
+        "R": 0.3271,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:billy-eardley-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:billy-eardley-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 10,
           "leagueGoals": 1,
@@ -2507,10 +2507,10 @@
         }
       },
       "billy-heames-1865": {
-        "R": 0.296,
+        "R": 0.2305,
         "confidence": 0.24,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:billy-heames-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:billy-heames-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 3,
           "leagueGoals": 0,
@@ -2518,10 +2518,10 @@
         }
       },
       "jimmy-hill-1865-2": {
-        "R": 0.5772,
+        "R": 0.3398,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jimmy-hill-1865-2:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:jimmy-hill-1865-2:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 10,
           "leagueGoals": 6,
@@ -2529,10 +2529,10 @@
         }
       },
       "jim-hingerty-1865": {
-        "R": 0.6237,
+        "R": 0.3524,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jim-hingerty-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:jim-hingerty-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 10,
           "leagueGoals": 4,
@@ -2540,10 +2540,10 @@
         }
       },
       "freddie-johnson-1865": {
-        "R": 0.37,
+        "R": 0.3989,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:freddie-johnson-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:freddie-johnson-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 14,
           "leagueGoals": 3,
@@ -2551,10 +2551,10 @@
         }
       },
       "alan-maxwell-1865": {
-        "R": 0.7726,
+        "R": 0.5869,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:alan-maxwell-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:alan-maxwell-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 23,
           "leagueGoals": 3,
@@ -2562,13 +2562,13 @@
         }
       },
       "william-maxwell-1865-2": {
-        "R": 0.71,
+        "R": 0.748,
         "confidence": 0.9,
         "roles": [
           "prolific-scorer",
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:william-maxwell-1865-2:1896-97, https://en.wikipedia.org/wiki/William_Maxwell_(footballer) (Scotland 1898: 1 app, \"his only full cap\"), https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:william-maxwell-1865-2:1896-97, https://en.wikipedia.org/wiki/William_Maxwell_(footballer) (Scotland 1898: 1 app, \"his only full cap\"), https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 29,
           "leagueGoals": 13,
@@ -2577,10 +2577,10 @@
         }
       },
       "samuel-woods-1865-2": {
-        "R": 0.3891,
+        "R": 0.3472,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:samuel-woods-1865-2:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:samuel-woods-1865-2:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 0,
@@ -2828,10 +2828,10 @@
     },
     "ratings": {
       "bob-birket-1865": {
-        "R": 0.5577,
+        "R": 0.3631,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:bob-birket-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Blackpool_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:bob-birket-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Blackpool_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 1,
@@ -2839,12 +2839,12 @@
         }
       },
       "tommy-bowman-1865-2": {
-        "R": 0.7557,
+        "R": 0.568,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:tommy-bowman-1865-2:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Blackpool_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:tommy-bowman-1865-2:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Blackpool_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 30,
           "leagueGoals": 2,
@@ -2852,10 +2852,10 @@
         }
       },
       "george-colville-1865-2": {
-        "R": 0.3867,
+        "R": 0.2679,
         "confidence": 0.64,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:george-colville-1865-2:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Blackpool_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:george-colville-1865-2:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Blackpool_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 5,
           "leagueGoals": 0,
@@ -2863,12 +2863,12 @@
         }
       },
       "bob-norris-1865": {
-        "R": 0.6414,
+        "R": 0.568,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:bob-norris-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Blackpool_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:bob-norris-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Blackpool_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 30,
           "leagueGoals": 1,
@@ -2876,10 +2876,10 @@
         }
       },
       "harry-stirzaker-1865": {
-        "R": 0.8226,
+        "R": 0.5904,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:harry-stirzaker-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Blackpool_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:harry-stirzaker-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Blackpool_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 27,
           "leagueGoals": 3,
@@ -2887,10 +2887,10 @@
         }
       },
       "tom-bradshaw-1865": {
-        "R": 0.7853,
+        "R": 0.5538,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:tom-bradshaw-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Blackpool_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:tom-bradshaw-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Blackpool_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 18,
           "leagueGoals": 5,
@@ -2898,10 +2898,10 @@
         }
       },
       "john-clarkin-1865-3": {
-        "R": 0.8505,
+        "R": 0.5904,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:john-clarkin-1865-3:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Blackpool_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:john-clarkin-1865-3:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Blackpool_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 28,
           "leagueGoals": 6,
@@ -2909,10 +2909,10 @@
         }
       },
       "sam-donnelly-1865": {
-        "R": 0.6923,
+        "R": 0.4685,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:sam-donnelly-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Blackpool_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:sam-donnelly-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Blackpool_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 14,
           "leagueGoals": 5,
@@ -3150,10 +3150,10 @@
     },
     "ratings": {
       "george-clawley-1865": {
-        "R": 0.87,
+        "R": 0.568,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:george-clawley-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Southampton_St._Mary%27s_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:george-clawley-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Southampton_St._Mary%27s_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 20,
           "leagueGoals": 0,
@@ -3161,13 +3161,13 @@
         }
       },
       "jack-farrell-1865-2": {
-        "R": 0.9378,
+        "R": 0.6402,
         "confidence": 0.8,
         "roles": [
           "captain-leader",
           "prolific-scorer"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jack-farrell-1865-2:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Southampton_St._Mary%27s_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:jack-farrell-1865-2:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Southampton_St._Mary%27s_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 20,
           "leagueGoals": 13,
@@ -3176,10 +3176,10 @@
         }
       },
       "harry-haynes-1865": {
-        "R": 0.5271,
+        "R": 0.568,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:harry-haynes-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Southampton_St._Mary%27s_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:harry-haynes-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Southampton_St._Mary%27s_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 16,
           "leagueGoals": 2,
@@ -3187,10 +3187,10 @@
         }
       },
       "john-hodgkinson-1871": {
-        "R": 0.789,
+        "R": 0.6082,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:john-hodgkinson-1871:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Southampton_St._Mary%27s_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:john-hodgkinson-1871:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Southampton_St._Mary%27s_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 13,
           "leagueGoals": 1,
@@ -3198,12 +3198,12 @@
         }
       },
       "watty-keay-1865": {
-        "R": 0.57,
+        "R": 0.568,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:watty-keay-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Southampton_St._Mary%27s_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:watty-keay-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Southampton_St._Mary%27s_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 16,
           "leagueGoals": 5,
@@ -3211,12 +3211,12 @@
         }
       },
       "alf-littlehales-1867": {
-        "R": 0.87,
+        "R": 0.568,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:alf-littlehales-1867:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Southampton_St._Mary%27s_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:alf-littlehales-1867:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Southampton_St._Mary%27s_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 17,
           "leagueGoals": 5,
@@ -3224,10 +3224,10 @@
         }
       },
       "donald-mckay-1875": {
-        "R": 0.4862,
+        "R": 0.4072,
         "confidence": 0.64,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:donald-mckay-1875:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Southampton_St._Mary%27s_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:donald-mckay-1875:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Southampton_St._Mary%27s_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 8,
           "leagueGoals": 0,
@@ -3235,10 +3235,10 @@
         }
       },
       "samuel-meston-1865": {
-        "R": 0.9006,
+        "R": 0.6082,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:samuel-meston-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Southampton_St._Mary%27s_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:samuel-meston-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Southampton_St._Mary%27s_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 19,
           "leagueGoals": 4,
@@ -3246,10 +3246,10 @@
         }
       },
       "willie-naughton-1870": {
-        "R": 0.8727,
+        "R": 0.6082,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:willie-naughton-1870:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Southampton_St._Mary%27s_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:willie-naughton-1870:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Southampton_St._Mary%27s_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 16,
           "leagueGoals": 6,
@@ -3257,10 +3257,10 @@
         }
       },
       "william-ponting-1872": {
-        "R": 0.5344,
+        "R": 0.38,
         "confidence": 0.4,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:william-ponting-1872:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Southampton_St._Mary%27s_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:william-ponting-1872:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Southampton_St._Mary%27s_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 5,
           "leagueGoals": 0,
@@ -3268,12 +3268,12 @@
         }
       },
       "joe-turner-1865-2": {
-        "R": 0.9192,
+        "R": 0.6082,
         "confidence": 0.8,
         "roles": [
           "prolific-scorer"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:joe-turner-1865-2:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Southampton_St._Mary%27s_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:joe-turner-1865-2:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Southampton_St._Mary%27s_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 19,
           "leagueGoals": 12,

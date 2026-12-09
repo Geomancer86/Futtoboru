@@ -823,6 +823,34 @@ public class InboxScreenTable extends VisTable {
         }
     }
 
+    /** GP-16: the letter that took its kind's one-time help line, and the line's bundle key (kept while it is open) */
+    private Long helpLetter;
+    private String helpKey;
+
+    /** GP-16: the bundle key of the help line this letter carries, or null (not the first of its kind, or no help) */
+    private String helpKeyFor(Message message) {
+        if (message.getId() != null && message.getId().equals(helpLetter)) {
+            return helpKey; // redrawn after an answer: the line stays on the letter that took it
+        }
+        com.rndmodgames.futtoboru.system.data.GameData data = ((Futtoboru) game).getSession().database() != null
+                ? ((Futtoboru) game).getSession().database().getGameData() : null;
+        String key = com.rndmodgames.futtoboru.engine.messages.LetterHelp.take(data, currentGame, message);
+        if (key != null) {
+            helpLetter = message.getId();
+            helpKey = key;
+        }
+        return key;
+    }
+
+    /** GP-16: "A word from the desk: ..." on the letter's paper tone, small type */
+    VisLabel helpLine(String key) {
+        VisLabel line = label(LanguageModLoader.getValue("letter_help_label") + ": " + LanguageModLoader.getValue(key),
+                "text.secondary", true);
+        line.setName("letter-help");
+        line.setWrap(true);
+        return line;
+    }
+
     private VisLabel answeredLine(String answer) {
         VisLabel line = label(LanguageModLoader.format("inbox_answered", answer), "text.secondary", true);
         line.setName("answered-line");
@@ -861,7 +889,7 @@ public class InboxScreenTable extends VisTable {
             messageDetailTable.add(NewspaperView.of(message, currentGame)).growX().pad(UiTheme.space("xs")).row(); // F-09
         } else {
             String dateText = message.getMessageTime() != null ? message.getMessageTime().format(dateFormatter) : "";
-            messageDetailTable.add(MessageView.of(message, InboxData.kindOf(message), dateText)).growX()
+            messageDetailTable.add(MessageView.of(message, InboxData.kindOf(message), dateText, MessageView.via(menuManager), currentGame)).growX()
                     .pad(UiTheme.space("xs")).row(); // F-19: letter, telegram or circular
         }
 
@@ -870,6 +898,12 @@ public class InboxScreenTable extends VisTable {
                 .ReplyMarks.awaiting(currentGame, message, currentGame.getGameDate().toLocalDate())) {
             messageDetailTable.add(label(InboxData.replyByLine(message), "state.warning", true)).left()
                     .pad(UiTheme.space("xs")).row();
+        }
+
+        // GP-16: the first letter of a kind this career carries its one-time help line (it stays while that letter is open)
+        String helpKey = helpKeyFor(message);
+        if (helpKey != null) {
+            messageDetailTable.add(helpLine(helpKey)).growX().pad(UiTheme.space("xs")).row();
         }
 
         // POL-26: the reply buttons of the letter sit in one box, so an answered letter can show its answer in their place
@@ -998,6 +1032,22 @@ public class InboxScreenTable extends VisTable {
         VisTable handover = HandoverLetterActions.of(currentGame, message, () -> displayMessageDetail(message));
         if (handover != null) {
             replyBox.add(handover).left().growX().pad(UiTheme.space("xs")).row();
+        }
+
+        // SUCC-05: a marriage proposed (Marry her / Not yet / Not for me)
+        VisTable family = FamilyLetterActions.of(currentGame, message, () -> displayMessageDetail(message));
+        if (family != null) {
+            replyBox.add(family).left().growX().pad(UiTheme.space("xs")).row();
+        }
+
+        // SUCC-11: the doctor's letter (Hand over early)
+        VisTable doctor = DoctorLetterActions.of(currentGame, message, () -> displayMessageDetail(message), () -> {
+            if (menuManager != null && menuManager.getTopMenu() != null) {
+                menuManager.getTopMenu().openSuccessionChoice();
+            }
+        });
+        if (doctor != null) {
+            replyBox.add(doctor).left().growX().pad(UiTheme.space("xs")).row();
         }
 
         // ER66-08: the creditors' letter when the player's club faces the winding-up (Pay the price / Let it go)

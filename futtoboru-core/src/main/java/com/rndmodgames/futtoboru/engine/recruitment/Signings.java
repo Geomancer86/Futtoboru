@@ -701,7 +701,7 @@ public final class Signings {
         PlayerProfessionAssigner.assignProfession(p, club, c.getContractType(),
                 root.fork("recruit:profession:" + club.getId() + ":" + p.getId()));
         if (p.getPosition() == null) {
-            PositionAssigner.fillMissing(club.getPlayers());
+            PositionAssigner.fillMissing(club.getPlayers(), com.rndmodgames.futtoboru.engine.team.ClubShape.of(game, club));
         }
         // ECO-11: the signing-on present is in the club's own money already
         Shortlists.pay(club, Shortlists.pounds(o.getSigningOnPence()), now,
@@ -800,6 +800,10 @@ public final class Signings {
             List<Player> ranked = ranked(game, club,
                     com.rndmodgames.futtoboru.engine.regen.HypeEffects.withTalk(game, club, judges::ability, root),
                     weakest, now);
+            // POS-c (D31): in a modern era a club short of a place of its shape (a centre back) looks for one first
+            ranked = com.rndmodgames.futtoboru.engine.positions.PlaceNeeds.gapFirst(ranked, club,
+                    com.rndmodgames.futtoboru.engine.positions.PlaceNeeds.shortPlace(club,
+                            com.rndmodgames.futtoboru.engine.team.ClubShape.of(game, club), day), day);
             if (ranked.isEmpty()) {
                 // AIP-02: nobody worth an offer: the trainer goes to see a man of the list, else an advert for one
                 if (inCredit(club) && (fill || !scout(game, club, judges, now, root))) {
@@ -933,8 +937,10 @@ public final class Signings {
             }
         }
         Map<Position.Line, Double> out = new EnumMap<>(Position.Line.class);
+        com.rndmodgames.futtoboru.data.TeamShape shape = com.rndmodgames.futtoboru.engine.team.ClubShape.of(club);
         for (Map.Entry<Position.Line, List<Double>> e : byLine.entrySet()) {
-            int slots = LINE_SLOTS.getOrDefault(e.getKey(), 1);
+            // POS-c: a modern shape's own lines (a 4-2-4: four backs, two halves); the old shapes keep the 2-3-5 count
+            int slots = shape.modern() ? Math.max(1, shape.count(e.getKey())) : LINE_SLOTS.getOrDefault(e.getKey(), 1);
             List<Double> v = e.getValue();
             if (v.size() >= slots) {
                 v.sort(Comparator.reverseOrder());
@@ -1166,6 +1172,15 @@ public final class Signings {
     public static int pence(BigDecimal pounds) {
         return pounds == null ? 0 : pounds.multiply(BigDecimal.valueOf(240)).setScale(0, java.math.RoundingMode.HALF_UP)
                 .intValue();
+    }
+
+    /** POL-25: as {@link #post}, recording the man and the club the letter is about so the inbox links their names */
+    public static Message postAbout(SaveGame game, Club club, LocalDateTime now, String type, String title, String body,
+            Player man, Club other) {
+        Message m = post(game, club, now, type, title, body);
+        com.rndmodgames.futtoboru.engine.messages.Mentions.club(
+                com.rndmodgames.futtoboru.engine.messages.Mentions.player(m, man), other);
+        return m;
     }
 
     /** an inbox letter (recruitment) for the player's club, opening the Shortlist */

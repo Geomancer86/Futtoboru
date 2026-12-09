@@ -252,7 +252,16 @@
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
       }
-    ]
+    ],
+    "recordGate": {
+      "date": "1949-02-26",
+      "attendance": 51385,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fratton_Park"
+      ],
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Portsmouth v Derby County, FA Cup quarter-final. Quote: \"All-time: 51,385 vs. Derby County (26 February 1949)\"."
+    }
   },
   {
     "id": "goldstone-ground",
@@ -502,7 +511,16 @@
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
       }
-    ]
+    ],
+    "recordGate": {
+      "date": "1934-03-03",
+      "attendance": 84569,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Maine_Road"
+      ],
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Manchester City v Stoke City, FA Cup 6th round. Quote: \"On 3 March 1934 84,569 watched Manchester City play Stoke City in the sixth round of the FA Cup\"."
+    }
   },
   {
     "id": "olympique-de-marseille-ground",
@@ -811,7 +829,16 @@
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
       }
-    ]
+    ],
+    "recordGate": {
+      "date": "1938-02-12",
+      "attendance": 75031,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Valley_(London)"
+      ],
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Charlton Athletic v Aston Villa, FA Cup 5th round. Quote: \"Record attendance: 75,031 vs. Aston Villa, 12 February 1938\"."
+    }
   },
   {
     "id": "vetch-field",

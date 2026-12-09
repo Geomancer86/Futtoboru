@@ -49,6 +49,9 @@ def birth_for(p: dict, season: str):
 # --- START65-02 (RP-15): rating band from the club's strength percentile --------------------------------------------
 BAND_JITTER = 0.10  # a man sits within +-0.10 R of his club's band (seeded), so an XI is a spread, not a flat line
 BAND_SOURCE = "generated START65-02: banded by club strength percentile (RP-14)"
+# H-02a (FUT-05 G3): a generated man is never a star: tier 5 (R 0.9) is left to sourced men, whose caps and honours lift
+# them there (evidence_rules). Placeholder (D30); a strong club's fillers stop at tier 4.
+GEN_MAX_TIER = 4
 
 
 def load_strength(path) -> dict:
@@ -84,7 +87,7 @@ def rating_for(pid: str, season: str, percentile: float | None = None) -> dict:
     if percentile is None:
         rng = random.Random(f"gen_rating|{pid}|{season}")
         return {"tier": rng.choice(TIERS), "roles": [], "source": RATING_SOURCE}
-    return {"tier": tier_of(band_r(pid, season, percentile)), "roles": [], "source": BAND_SOURCE}
+    return {"tier": min(GEN_MAX_TIER, tier_of(band_r(pid, season, percentile))), "roles": [], "source": BAND_SOURCE}
 
 
 def squad_target(manifest: dict | None) -> int:
@@ -118,13 +121,17 @@ def _year(d):
 
 def record_attendance(rows: list, ground: str, season: str, core_ground: dict | None = None):
     """The largest record crowd of `ground` dated no later than the season's end year, from staged ground-history rows
-    (`recordGate`: [{crowd, date}]) and the core record (`recordGate: {attendance, date}`); None when none is dated."""
+    (`recordGate`: [{crowd, date}]) and the core record (`recordGate: {attendance, date}`); None when none is dated.
+    H03-DATA: a staged row or entry flagged `conflict` (two printed figures, none decided) is ignored, else the larger
+    one would win and settle the conflict."""
     end = int(season[:4]) + 1
     crowds = []
     for r in rows:
-        if isinstance(r, dict) and r.get("ground") == ground:
+        if isinstance(r, dict) and r.get("ground") == ground and not r.get("conflict"):
             for g in r.get("recordGate") or []:
-                y = _year(g.get("date")) if isinstance(g, dict) else None
+                if not isinstance(g, dict) or g.get("conflict"):
+                    continue
+                y = _year(g.get("date"))
                 if y and y <= end and isinstance(g.get("crowd"), (int, float)):
                     crowds.append(int(g["crowd"]))
     rg = (core_ground or {}).get("recordGate")

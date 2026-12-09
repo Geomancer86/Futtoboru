@@ -42,7 +42,12 @@ class ScotlandStartEnglandUnchangedTest extends BaseTest {
     // FIX-START-HOLIDAY re-pin (was a70ddaf2ba87a011/129/129): close-season days before the desk day are lighter (instant
     // results, no open-market AiOffers.weekly bids, no regen hype, AI squads filled not strengthened), so the pre-season
     // AI market that GAPS-1 had moved no longer runs before the desk day
-    static final String PLAYED_DIGEST = "6ca8695ec85a9cde/128/128";
+    // FIX-PINS41 re-pin (was 6ca8695ec85a9cde/128/128): bisected to batch 40's FIX-REQUESTS-FLOOD merge (f8c4ffeac; green
+    // on 0ce16c068 before it): low spirits alone no longer raise a transfer or unrest request (a real cause, a cap of two
+    // a month, no new signing or man just picked), so AI squads keep other men and the AI play moves; intended rule change
+    // STAFF-HIRE-2 (8 Dec): every short list now holds a man within the committee band, so AI clubs engage staff sooner and AI play moves
+    // batch 42 (8 Dec), attributed by FIX-PINS42 (bisect): the whole move is POS-b (merged via POS-c, 545a675d4): ContractManager, Poaching, TrialMatches and PositionAssigner read each club's own shape, so 1888 2-2-6/1-2-7 AI clubs sign for it; intended. SUCC-05/08/13/17, H-02b, H03-DATA, SUCC-02/03 and H16-DATA moved nothing here (pin is identical at 545a675d4 and at the tip)
+    static final String PLAYED_DIGEST = "ebe7feb92ef129c6/129/129";
     static final String FIXTURES_DIGEST = "a556eb7bf3c3a148/132";
 
     @AfterAll

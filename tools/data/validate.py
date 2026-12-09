@@ -45,6 +45,10 @@ POSITIONS = {"goalkeeper", "full-back", "half-back", "right-wing", "inside-right
 POSITION_ALIASES = {"defender", "fullback", "midfielder", "halfback", "inside-forward", "centre-back",
                     "centre-half-back"}
 POSITIONS |= POSITION_ALIASES
+# POS-a: the stored positions an era/positions.json place reads (data ids only, no aliases, no line word)
+STORED_POSITIONS = {"goalkeeper", "full-back", "half-back", "right-wing", "inside-right", "centre-forward",
+                    "inside-left", "left-wing", "centre-half", "libero", "wing-half", "striker"}
+PLACE_LINES = {"goal", "defence", "midfield", "attack"}
 # POS-91: `forward` = the source names the line only (a forward, no slot); the game gives him a free forward slot of
 # his squad (GameData.squadPositions; same list there)
 # where a position comes from: the slot named in docs/data/history/PLAYERS_1888-89.md, only the line named there
@@ -217,6 +221,8 @@ ERA_COUNTS = {
     # DATA-DARKPARAMS: the darkness stop and the kick-off light
     "rules.darkMaxVoids": (0, 5), "rules.darkKickOffHour": (10, 20), "rules.kickOffAiMaxBand": (1, 5),
     "rules.kickOffEarliest": (0, 1439), "rules.kickOffLatest": (0, 1439), "rules.kickOffStepMinutes": (1, 240),
+    # ENG-FOGSTOP: the fog months
+    "rules.fogMonthFirst": (1, 12), "rules.fogMonthLast": (1, 12), "rules.fogThickenMinutes": (1, 90),
 }
 ERA_MONTH_DAY_RE = re.compile(r"(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])")
 BUNDLES = ("BaseBundle_en_us", "BaseBundle_en_uk", "BaseBundle_sp_sp", "BaseBundle_sp_la")
@@ -305,6 +311,9 @@ SPECS = {
                     "competition": ("str", False), "goals": ("num", False), "homeAdvantage": ("num", False),
                     "strengthExponent": ("num", False), "drawPull": ("num", False), "ecs": ("any", False),
                     "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "note": ("str", False)},
+    "era_position_row": {"id": ("str", True), "set": ("str", True), "from": ("str", True), "country": ("str", False),
+                         "confidence": ("enum:data_confidence", True), "sources": ("strs", True),
+                         "note": ("str", False)},
     "era_street_lamp": {"id": ("str", True), "kind": ("str", True), "from": ("any", True), "to": ("any", False),
                         "rgb": ("str", True), "brightness": ("num", True), "confidence": ("enum:data_confidence", True),
                         "sources": ("strs", True), "note": ("str", False)},
@@ -391,7 +400,11 @@ SPECS = {
     # RG-1a (D75, REGENS.md §6.1): names/<country>.json, built by tools/data/build_name_pools.py; first/last name counts
     # per birth decade (`origin` packs | staging | packs+staging) and the sourced full names a generator must re-draw
     "name_pool": {"country": ("ref:country", True), "generatedBy": ("str", True), "barRule": ("str", True),
-                  "decades": ("list:name_decade", True), "barred": ("strs", True), "notes": ("str", False)},
+                  "decades": ("list:name_decade", True), "barred": ("strs", True), "notes": ("str", False),
+                  # SUCC-12 (D83 Q-1): women's first names per birth decade 1850s-1960s, a source on each row
+                  "female": ("list:female_decade", False)},
+    "female_decade": {"decade": ("int", True), "source": ("str", True), "confidence": ("enum:confidence", True),
+                      "notes": ("str", False), "firstNames": ("weights", True)},
     "name_decade": {"decade": ("int", True), "origin": ("enum:name_origin", True), "people": ("int", True),
                     "firstNames": ("weights", True), "lastNames": ("weights", True)},
     "competition": {"id": ("str", True), "name": ("str", True), "longName": ("str", False),
@@ -671,6 +684,9 @@ SPECS = {
                         "weights": ("obj:delegation_weights", False),
                         "confidence": ("enum:data_confidence", True), "sources": ("strs", True),
                         "notes": ("str", False)},
+    # GP-16: the one-time help line of a letter kind (`letter` = the message type, `text` = a bundle key)
+    "letter_help": {"id": ("str", True), "letter": ("str", True), "text": ("str", True),
+                    "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
     # DEL-01a: a delegation scorer's placeholder weights (discipline; supporters' petition)
     "delegation_weights": {"absence": ("num", False), "lateTrain": ("num", False), "drink": ("num", False),
                            "repeat": ("num", False), "faPending": ("num", False), "worthScale": ("num", False),
@@ -915,6 +931,10 @@ SPECS = {
                     "detail": ("enum:league_detail", True), "playable": ("bool", True), "notes": ("str", False)},
     "detail_country": {"country": ("ref:country", True), "level": ("int", False), "detail": ("enum:league_detail", True),
                        "playable": ("bool", True), "notes": ("str", False)},
+    # SUCC-01 (D83): one succession / family rule number by country and from-year (placeholder, D30)
+    "succession_rule": {"id": ("str", True), "group": ("str", True), "key": ("str", True), "value": ("num", True),
+                        "country": ("ref:country", False), "from": ("int", True), "to": ("int", False),
+                        "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
     "language_use": {"id": ("str", True), "name": ("str", True), "value": ("num", True), "unit": ("str", True),
                      "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
     # CAREER-07: a secretary's background (starting differences, placeholder values)
@@ -1320,6 +1340,7 @@ PACK_FILES = {
     "committee/rules.json": ("committee_rule", "committee-rule"),
     "morale/rules.json": ("spirits_rule", "spirits-rule"),
     "inbox/delegation.json": ("delegation_rule", None),
+    "help/letter_help.json": ("letter_help", None),
     "discipline/rules.json": ("discipline_rule", "discipline-rule"),
     "finances/rules.json": ("finance_rule", "finance-rule"),
     "finances/bank_rate.json": ("bank_rate", None),
@@ -1342,6 +1363,8 @@ PACK_FILES = {
     "career/difficulty.json": ("difficulty_mod", None),
     "career/backgrounds.json": ("career_background", None),
     "career/language_use.json": ("language_use", None),
+    "career/succession.json": ("succession_rule", None),
+    "people/family.json": ("succession_rule", None),
     "club/stature.json": ("stature_tuning", None),
     "club/board_traits.json": ("stature_tuning", None),
     "detail/presets.json": ("detail_preset", None),
@@ -2486,6 +2509,52 @@ def check_charity_tuning(data, where: str, rep: Report):
     check_vice_tuning(data, where, rep, CHARITY_TUNING_GROUPS)
 
 
+def letter_kinds(root: Path) -> set[str]:
+    """GP-16: every quoted UPPER_CASE literal in the main Java (a letter kind is a message-type constant there)."""
+    found: set[str] = set()
+    java = root.parent.parent / "java"
+    if java.is_dir():
+        for f in java.rglob("*.java"):
+            found.update(re.findall(r'"([A-Z][A-Z0-9_]+)"', f.read_text(encoding="utf-8", errors="replace")))
+    return found
+
+
+def check_letter_help(data, where: str, rep: Report, root: Path | None):
+    """GP-16: one help line per letter kind: unique id and kind, `letter` a message-type constant of the main Java,
+    `text` a key present in the en_uk bundles (fragments included) whose line says what the game does if the letter
+    is left alone ("If you do nothing:") and runs to two sentences at most."""
+    if not isinstance(data, list):
+        return
+    bundles = read_bundle_values(root) if root is not None else None
+    english = bundles.get("BaseBundle_en_uk") if bundles else None
+    kinds = letter_kinds(root) if root is not None else set()
+    seen_ids: set = set()
+    seen_kinds: set = set()
+    for i, rec in enumerate(data):
+        if not isinstance(rec, dict):
+            continue
+        w = f"{where}[{i}]"
+        if rec.get("id") in seen_ids:
+            rep.error(w, f"duplicate id `{rec.get('id')}`")
+        seen_ids.add(rec.get("id"))
+        kind = rec.get("letter")
+        if kind in seen_kinds:
+            rep.error(w, f"letter kind `{kind}` has two help lines")
+        seen_kinds.add(kind)
+        if kinds and isinstance(kind, str) and kind not in kinds:
+            rep.error(w, f"`letter` `{kind}` is not a message type in the main Java")
+        key = rec.get("text")
+        if english is not None and isinstance(key, str):
+            line = english.get(key)
+            if line is None:
+                rep.error(w, f"`text` `{key}` is not in the language bundles")
+            else:
+                if "If you do nothing:" not in line:
+                    rep.error(w, f"`{key}` must say what happens \"If you do nothing:\"")
+                if len(re.findall(r"[.!?](?:\s|$)", line.strip())) > 2:
+                    rep.error(w, f"`{key}` runs past two sentences")
+
+
 def check_charity_cups(data, where: str, rep: Report):
     """CHARITY-01: ids once; at least two clubs, each once; a month from March to June; a source or `placeholder`."""
     seen = set()
@@ -3465,6 +3534,66 @@ def check_street_lamps(files: list, rep: Report):
 
 SCORING_KNOBS = {"goals": (0.1, 3.0), "homeAdvantage": (0.8, 1.6), "strengthExponent": (0.5, 5.0),
                  "drawPull": (-0.5, 0.5)}
+
+
+def check_positions(files: list, countries: set, rep: Report):
+    """POS-a: era/positions.json: sets of places (an id, a line goal/defence/midfield/attack, `from` stored position
+    data ids, optional `skills` names and `side` right/left) and dated rows (`set` known, `from` yyyy-mm-dd, a known
+    country or none, a source unless estimate/placeholder, no two rows of one country on one day). PositionEra.parse
+    repeats these checks."""
+    sets: set = set()
+    rows = []
+    for data, where in files:
+        if not isinstance(data, dict) or not isinstance(data.get("sets"), list) or not isinstance(data.get("rows"), list):
+            rep.error(where, "expected an object with `sets` and `rows` lists")
+            continue
+        for i, st in enumerate(data["sets"]):
+            w = f"{where}.sets[{i}]"
+            places = st.get("places") if isinstance(st, dict) else None
+            if not isinstance(st, dict) or not isinstance(st.get("id"), str) or not isinstance(places, list) or not places:
+                rep.error(w, "a set needs an `id` and a non-empty `places` list")
+                continue
+            sets.add(st["id"])
+            for j, pl in enumerate(places):
+                pw = f"{w}.places[{j}]"
+                if not isinstance(pl, dict) or not isinstance(pl.get("id"), str):
+                    rep.error(pw, "a place needs an `id`")
+                    continue
+                for k in pl:
+                    if k not in ("id", "line", "from", "skills", "side"):
+                        rep.error(pw, f"unknown field `{k}`")
+                if pl.get("line") not in PLACE_LINES:
+                    rep.error(f"{pw}.line", f"expected one of {sorted(PLACE_LINES)}")
+                frm = pl.get("from")
+                if not isinstance(frm, list) or not frm or any(x not in STORED_POSITIONS for x in frm):
+                    rep.error(f"{pw}.from", f"a non-empty list of stored positions {sorted(STORED_POSITIONS)}")
+                if "skills" in pl and not (isinstance(pl["skills"], list) and all(isinstance(x, str) for x in pl["skills"])):
+                    rep.error(f"{pw}.skills", "a list of attribute names")
+                if "side" in pl and pl["side"] not in ("right", "left"):
+                    rep.error(f"{pw}.side", "right or left")
+        for i, row in enumerate(data["rows"]):
+            rows.append((row, f"{where}.rows[{i}]"))
+    starts: dict = {}
+    for row, w in rows:
+        check_record(row, "era_position_row", w, rep, [])
+        if not isinstance(row, dict):
+            continue
+        if isinstance(row.get("set"), str) and row["set"] not in sets:
+            rep.error(f"{w}.set", f"unknown set `{row['set']}`")
+        country = row.get("country")
+        if isinstance(country, str) and country not in countries:
+            rep.error(f"{w}.country", f"unknown country `{country}`")
+        frm = row.get("from")
+        if isinstance(frm, str):
+            try:
+                date.fromisoformat(frm)
+            except ValueError:
+                rep.error(f"{w}.from", "must be a date yyyy-mm-dd")
+            key = (frm, country)
+            if key in starts and starts[key] != row.get("id"):
+                rep.error(w, f"two position rows start on {frm} for {country or 'the default'}")
+            starts[key] = row.get("id")
+        check_sourced(row, w, rep)
 
 
 def check_scoring(files: list, countries: set, competitions: set, rep: Report):
@@ -4555,6 +4684,18 @@ def era_baseline_problems(params: dict) -> list:
         out.append(f"`rules.kickOffEarliest` {early} is after `rules.kickOffLatest` {late}")
     if is_number(early) and is_number(late) and is_number(hour) and not early <= hour * 60 <= late:
         out.append(f"`rules.darkKickOffHour` {hour} is outside the kick-off choices {early} to {late} minutes")
+    # ENG-FOGSTOP: the chances are chances, the fog thickens by a positive amount, the visibility falls from the goal
+    # distance to the full one
+    for name in ("rules.fogThickenChance", "rules.fogMaxHazard"):
+        v = params.get(name)
+        if is_number(v) and not 0 <= v <= 1:
+            out.append(f"`{name}` {v} must be a chance from 0 to 1")
+    thicken = params.get("rules.fogThickenMax")
+    if is_number(thicken) and thicken < 0:
+        out.append(f"`rules.fogThickenMax` {thicken} must not be negative")
+    goal, seen = params.get("rules.fogGoalDistanceM"), params.get("rules.fogFullVisibilityM")
+    if is_number(goal) and is_number(seen) and not 0 < seen < goal:
+        out.append(f"`rules.fogFullVisibilityM` {seen} must be above 0 and below `rules.fogGoalDistanceM` {goal}")
     return out
 
 
@@ -5723,6 +5864,7 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
     era_atmo: list[tuple[object, str]] = []
     era_lamps: list[tuple[object, str]] = []
     era_scoring: list[tuple[object, str]] = []
+    era_positions: list[tuple[object, str]] = []
     era_exh: list[tuple[object, str]] = []
     era_occ: list[tuple[object, str]] = []
     continental: list[tuple[dict, str]] = []  # CONT-01: (competition, where), checked against era bodies after
@@ -5800,6 +5942,8 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
                     era_lamps.append((data, where))
                 elif f == "era/scoring.json":
                     era_scoring.append((data, where))
+                elif f == "era/positions.json":
+                    era_positions.append((data, where))
                 elif f == "era/exhibitions.json":
                     era_exh.append((data, where))
                 elif f == "era/occasions.json":
@@ -5812,7 +5956,7 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
                 else:
                     rep.error(where, "unknown era file (baseline.json, events.json, atmosphere.json, exhibitions.json, "
                                      "occasions.json, bodies.json, livinghistory.json, street_lamps.json, "
-                                     "scoring.json)")
+                                     "scoring.json, positions.json)")
                 continue
             if f == "ids.json":
                 s.registries[pack] = (data, where)
@@ -5937,6 +6081,8 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
                 check_transfer_markets(data, where, rep, era_baselines)
             if f in FILE_CHECKS:
                 FILE_CHECKS[f](data, where, rep)
+            if spec_name == "letter_help":
+                check_letter_help(data, where, rep, root)
         for sid in manifest.get("seasons", []):
             if not (pdir / "seasons" / sid / "season.json").exists():
                 rep.error(f"{pack}/pack.json", f"season `{sid}` has no seasons/{sid}/season.json")
@@ -5960,6 +6106,7 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
     check_exhibitions(era_exh, rep, refs)
     check_street_lamps(era_lamps, rep)
     check_scoring(era_scoring, set(ids["country"]), set(ids["competition"]), rep)
+    check_positions(era_positions, set(ids["country"]), rep)
     adverts_file = Path(root).resolve().parent / "gfx" / "adverts.json"
     if adverts_file.is_file() and era_atmo:  # VIEW-ADVERTS: the viewer data sits beside the gamedata folder
         check_adverts(json.loads(adverts_file.read_text(encoding="utf-8")), "gfx/adverts.json", era_atmo, rep)

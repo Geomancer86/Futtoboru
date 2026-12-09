@@ -171,7 +171,7 @@ public class GameData {
         ENUMS.put("competition_type", new TreeSet<>(Arrays.asList("LEAGUE", "CUP")));
         // W65-01: AM Aug-May, SJ Sep-Jun, CY calendar year
         ENUMS.put("country_calendar", new TreeSet<>(Arrays.asList("AM", "SJ", "CY")));
-        // E-01: the 2-3-5 slots (data/Position) and where a squad entry's position comes from
+        // E-01: every place of every shape (data/Position: the 2-3-5's and the TAC65-01 v2 ones) a squad entry may name
         Set<String> positions = new TreeSet<>();
         for (com.rndmodgames.futtoboru.data.Position p : com.rndmodgames.futtoboru.data.Position.values()) {
             positions.add(p.getDataId());
@@ -378,7 +378,10 @@ public class GameData {
         spec("names", "country", "ref:country!", "firstNames", "strs!", "lastNames", "strs!");
         // RG-1a (D75, REGENS.md §6.1): names/<country>.json from tools/data/build_name_pools.py; nothing reads it yet (RG-1b)
         spec("name_pool", "country", "ref:country!", "generatedBy", "str!", "barRule", "str!", "decades",
-                "list:name_decade!", "barred", "strs!", "notes", "str");
+                "list:name_decade!", "barred", "strs!", "notes", "str", "female", "list:female_decade");
+        // SUCC-12 (D83 Q-1): women's first names per birth decade, a source on each row
+        spec("female_decade", "decade", "int!", "source", "str!", "confidence", "enum:confidence!", "firstNames",
+                "weights!", "notes", "str");
         spec("name_decade", "decade", "int!", "origin", "enum:name_origin!", "people", "int!", "firstNames",
                 "weights!", "lastNames", "weights!");
         // G-08: the bottom clubs seek re-election at the annual meeting (seasons starting in From..Until)
@@ -733,6 +736,9 @@ public class GameData {
         spec("delegation_rule", "id", "str!", "scope", "str!", "key", "str!", "eligible", "strs!", "default", "str!",
                 "delegable", "bool!", "weights", "obj:delegation_weights", "confidence", "enum:data_confidence!",
                 "sources", "strs!", "notes", "str");
+        // GP-16: the one-time help line of a letter kind (`letter` = the message type, `text` = a bundle key)
+        spec("letter_help", "id", "str!", "letter", "str!", "text", "str!", "confidence", "enum:data_confidence!",
+                "sources", "strs!", "notes", "str");
         // DEL-01a: a delegation scorer's placeholder weights (discipline; supporters' petition)
         spec("delegation_weights", "absence", "num", "lateTrain", "num", "drink", "num", "repeat", "num", "faPending",
                 "num", "worthScale", "num", "ownMinutes", "num", "gapDays", "num", "replyDays", "num", "hearGain",
@@ -786,6 +792,9 @@ public class GameData {
         // CAREER-11: one language-use number (placeholder, D30)
         spec("language_use", "id", "str!", "name", "str!", "value", "num!", "unit", "str!", "confidence",
                 "enum:data_confidence!", "sources", "strs!", "notes", "str");
+        // SUCC-01 (D83): one succession / family rule number by country and from-year (placeholder, D30)
+        spec("succession_rule", "id", "str!", "group", "str!", "key", "str!", "value", "num!", "country", "ref:country",
+                "from", "int!", "to", "int", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
         // CAREER-07: a secretary's background (starting differences)
         spec("career_background", "id", "str!", "name", "str!", "fame", "int!", "physical", "int!", "technical", "int!",
                 "mental", "int!", "keeper", "int!", "committee", "int!", "press", "int!", "players", "int!",
@@ -952,6 +961,7 @@ public class GameData {
         PACK_FILES.put("committee/rules.json", new String[] { "committee_rule", COMMITTEE_RULE });
         PACK_FILES.put("morale/rules.json", new String[] { "spirits_rule", SPIRITS_RULE });
         PACK_FILES.put("inbox/delegation.json", new String[] { "delegation_rule", null });
+        PACK_FILES.put("help/letter_help.json", new String[] { "letter_help", null }); // GP-16
         PACK_FILES.put("discipline/rules.json", new String[] { "discipline_rule", DISCIPLINE_RULE });
         PACK_FILES.put("finances/rules.json", new String[] { "finance_rule", FINANCE_RULE });
         PACK_FILES.put("finances/bank_rate.json", new String[] { "bank_rate", null });
@@ -970,6 +980,8 @@ public class GameData {
         PACK_FILES.put("health/treatments.json", new String[] { "treatment_option", null });
         PACK_FILES.put("career/difficulty.json", new String[] { "difficulty_mod", null });
         PACK_FILES.put("career/language_use.json", new String[] { "language_use", null });
+        PACK_FILES.put("career/succession.json", new String[] { "succession_rule", null });
+        PACK_FILES.put("people/family.json", new String[] { "succession_rule", null });
         PACK_FILES.put("career/backgrounds.json", new String[] { "career_background", null });
         PACK_FILES.put("club/stature.json", new String[] { "stature_tuning", null });
         PACK_FILES.put("club/board_traits.json", new String[] { "stature_tuning", null });
@@ -1062,6 +1074,11 @@ public class GameData {
     private final List<String> streetLampWhere = new ArrayList<>();
     private com.rndmodgames.futtoboru.match.ecs.view.StreetLamps streetLamps =
             com.rndmodgames.futtoboru.match.ecs.view.StreetLamps.GAS_ONLY;
+    /** POS-a: era/positions.json of every pack in load order (the places by date and country). */
+    private final List<String> positionFiles = new ArrayList<>();
+    private final List<String> positionWhere = new ArrayList<>();
+    private com.rndmodgames.futtoboru.engine.positions.PositionEra positionEra =
+            com.rndmodgames.futtoboru.engine.positions.PositionEra.EMPTY;
     /** CAL-DATA: era/scoring.json of every pack in load order (null: none loaded, the shipped core file holds). */
     private final List<String> scoringFiles = new ArrayList<>();
     private final List<String> scoringWhere = new ArrayList<>();
@@ -1100,6 +1117,8 @@ public class GameData {
 
     /** RG-11: a regen archive in a mod folder (REGENS.md source C); never read as data records */
     public static final String ARCHIVE_FILE = "archive.json";
+    /** POS-a: the core places file on the classpath (read alone when no game data is loaded). */
+    public static final String POSITIONS_FILE = "gamedata/core/era/positions.json";
 
     /** MOD-01b: the folder {@link #loadDefault} reads mod packs from; null = none (tests, before the game starts) */
     private static volatile File modsFolder;
@@ -1263,6 +1282,16 @@ public class GameData {
      * @param squad a {@code squad} record
      */
     public Map<String, com.rndmodgames.futtoboru.data.Position> squadPositions(DataRecord squad) {
+        return squadPositions(squad, null);
+    }
+
+    /**
+     * POS-b (D31): {@link #squadPositions(DataRecord)} for a club of {@code shape} (the era's usual shape of its country
+     * and season, {@code ClubShape.eraShape}): a man named only "a forward" takes a forward place of that shape (a
+     * 4-2-4: a striker or a wing), not one of the 2-3-5's five. Null: the 2-3-5.
+     */
+    public Map<String, com.rndmodgames.futtoboru.data.Position> squadPositions(DataRecord squad,
+            com.rndmodgames.futtoboru.data.TeamShape shape) {
         Map<String, com.rndmodgames.futtoboru.data.Position> out = new LinkedHashMap<>();
         List<String> lineForwards = new ArrayList<>();
         Map<com.rndmodgames.futtoboru.data.Position, Integer> held = new java.util.EnumMap<>(
@@ -1280,11 +1309,14 @@ public class GameData {
             }
         }
         // POS-91: a man the source names only "a forward" takes the least-held forward slot of his squad (centre first,
-        // then the insides, then the wings), in the squad's order: deterministic, and the 2-3-5 stays filled
+        // then the insides, then the wings), in the squad's order: deterministic, and the shape's forward line stays
+        // filled (POS-b: the club's shape's forward places, held against what it needs of each)
+        List<com.rndmodgames.futtoboru.data.Position> order = forwardFillOrder(shape);
         for (String person : lineForwards) {
             com.rndmodgames.futtoboru.data.Position best = null;
-            for (com.rndmodgames.futtoboru.data.Position slot : FORWARD_FILL_ORDER) {
-                if (best == null || held.getOrDefault(slot, 0) < held.getOrDefault(best, 0)) {
+            for (com.rndmodgames.futtoboru.data.Position slot : order) {
+                if (best == null || heldAt(held, shape, slot) * need(shape, best)
+                        < heldAt(held, shape, best) * need(shape, slot)) {
                     best = slot;
                 }
             }
@@ -1292,6 +1324,48 @@ public class GameData {
             held.merge(best, 1, Integer::sum);
         }
         return out;
+    }
+
+    /** POS-b: the forward places of {@code shape} (null: the 2-3-5's five), centre first, then the insides, the wings */
+    public static List<com.rndmodgames.futtoboru.data.Position> forwardFillOrder(com.rndmodgames.futtoboru.data.TeamShape shape) {
+        if (shape == null || shape == com.rndmodgames.futtoboru.data.TeamShape.TWO_THREE_FIVE) {
+            return Arrays.asList(FORWARD_FILL_ORDER);
+        }
+        List<com.rndmodgames.futtoboru.data.Position> out = new ArrayList<>();
+        for (com.rndmodgames.futtoboru.data.Position rank : FORWARD_FILL_ORDER) {
+            for (com.rndmodgames.futtoboru.data.Position slot : shape.slots()) {
+                if (slot.getLine() == com.rndmodgames.futtoboru.data.Position.Line.FORWARD && slot.fits(rank)
+                        && !out.contains(slot)) {
+                    out.add(slot);
+                }
+            }
+        }
+        return out.isEmpty() ? Arrays.asList(FORWARD_FILL_ORDER) : out;
+    }
+
+    /** POS-b: the men already at {@code slot}, counting a place's old word (a centre-forward holds a striker's place) */
+    private static int heldAt(Map<com.rndmodgames.futtoboru.data.Position, Integer> held,
+            com.rndmodgames.futtoboru.data.TeamShape shape, com.rndmodgames.futtoboru.data.Position slot) {
+        if (shape == null || shape == com.rndmodgames.futtoboru.data.TeamShape.TWO_THREE_FIVE) {
+            return held.getOrDefault(slot, 0); // the 1888 rule, as it always read
+        }
+        int n = 0;
+        for (Map.Entry<com.rndmodgames.futtoboru.data.Position, Integer> e : held.entrySet()) {
+            n += e.getKey().fits(slot) ? e.getValue() : 0;
+        }
+        return n;
+    }
+
+    /** POS-b: the places {@code shape} has of {@code slot} (null shape: one, the 2-3-5's forward places) */
+    private static int need(com.rndmodgames.futtoboru.data.TeamShape shape, com.rndmodgames.futtoboru.data.Position slot) {
+        if (shape == null || shape == com.rndmodgames.futtoboru.data.TeamShape.TWO_THREE_FIVE) {
+            return 1;
+        }
+        int n = 0;
+        for (com.rndmodgames.futtoboru.data.Position p : shape.slots()) {
+            n += p == slot ? 1 : 0;
+        }
+        return Math.max(1, n);
     }
 
     /** FIX-CB65: the men (canonical person ids) whose squad position is a {@code placeholder}, not a sourced word */
@@ -2041,6 +2115,9 @@ public class GameData {
         } else if (f.equals("era/street_lamps.json")) {
             streetLampFiles.add(text);
             streetLampWhere.add(where);
+        } else if (f.equals("era/positions.json")) {
+            positionFiles.add(text);
+            positionWhere.add(where);
         } else if (f.equals("era/scoring.json")) {
             scoringFiles.add(text);
             scoringWhere.add(where);
@@ -2056,7 +2133,7 @@ public class GameData {
         } else {
             report.error(where, "unknown era file (only era/baseline.json, era/events.json, era/atmosphere.json, "
                     + "era/exhibitions.json, era/occasions.json, era/bodies.json, era/livinghistory.json, era/street_lamps.json, "
-                    + "era/scoring.json)");
+                    + "era/scoring.json, era/positions.json)");
         }
     }
 
@@ -2142,6 +2219,13 @@ public class GameData {
                 report.error(String.join(", ", streetLampWhere), "street lamps: " + e.getMessage());
             }
         }
+        if (!positionFiles.isEmpty()) {
+            try {
+                positionEra = com.rndmodgames.futtoboru.engine.positions.PositionEra.parse(positionFiles);
+            } catch (RuntimeException e) {
+                report.error(String.join(", ", positionWhere), "positions: " + e.getMessage());
+            }
+        }
         if (!scoringFiles.isEmpty()) {
             try {
                 scoring = com.rndmodgames.futtoboru.engine.simulation.EraScoring.parse(scoringFiles);
@@ -2220,6 +2304,11 @@ public class GameData {
     /** CAL-DATA: the scoring rows by date and country of the loaded packs (null when none: the shipped file holds). */
     public com.rndmodgames.futtoboru.engine.simulation.EraScoring.Table scoring() {
         return scoring;
+    }
+
+    /** POS-a: the places by date and country of the loaded packs (the old places only when none). */
+    public com.rndmodgames.futtoboru.engine.positions.PositionEra positionEra() {
+        return positionEra;
     }
 
     /** VIEW-LAMPS-ERA: the street lamps by date of the loaded packs (gas only when none). */
@@ -3205,6 +3294,7 @@ public class GameData {
         case "stature_tuning":
         case "difficulty_mod":
         case "language_use":
+        case "succession_rule":
         case "career_background":
         case "charity_tuning":
         case "travel_tuning":
@@ -3382,6 +3472,7 @@ public class GameData {
         case "training_rule":
         case "training_template":
         case "delegation_rule":
+        case "letter_help":
             checkSourced(v, where);
             break;
         case "origin_club":

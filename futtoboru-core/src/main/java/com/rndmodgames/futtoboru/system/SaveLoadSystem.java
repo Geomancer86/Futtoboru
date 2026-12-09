@@ -379,6 +379,7 @@ public class SaveLoadSystem {
         if (result.isLoaded()) {
             result.getGame().setSaveName(pending.name);
             result.getGame().setIsSaved(true);
+            OwnerAge.repairOnLoad(result.getGame()); // FIX-OWNER-AGE: saves made with an out-of-era profile
         }
         for (String problem : result.getProblems()) {
             Log.warn(Log.SYSTEM_INIT, "SaveLoadSystem",
@@ -446,6 +447,7 @@ public class SaveLoadSystem {
                 .withDifficulty(headerWorld(root, "difficulty"), headerWorld(root, "difficultyStart") != null)
                 .withRpgPicks("custom".equals(headerWorld(root, "difficulty")) ? headerWorld(root, "rpgPicks") : null)
                 .withSandboxTag(headerSandboxTag(root))
+                .withFinished(headerFinished(root))
                 .withPlayed(s != null && s.has("played") && s.get("played").isNumber() ? s.getInt("played") : null);
     }
 
@@ -456,6 +458,13 @@ public class SaveLoadSystem {
         }
         JsonValue g = root.get("game");
         return g != null && g.has("seed") && g.get("seed").isNumber() ? g.getLong("seed") : null;
+    }
+
+    /** SUCC-09: whether the player ended the career in this save (its succession offer is marked ended) */
+    static boolean headerFinished(JsonValue root) {
+        JsonValue g = root.get("game");
+        JsonValue offer = g != null ? g.get("succession") : null;
+        return offer != null && offer.isObject() && offer.getBoolean("ended", false);
     }
 
     /** W-11: the Sandbox label from the game's world options, or null */

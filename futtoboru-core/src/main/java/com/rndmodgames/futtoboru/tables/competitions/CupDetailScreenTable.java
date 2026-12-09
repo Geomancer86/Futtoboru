@@ -291,7 +291,9 @@ public class CupDetailScreenTable extends VisTable {
                     String seasonInfo = edition.getName() != null ? edition.getName() : LanguageModLoader.format("competitions_edition_n", completedCount);
                     String championName = champion != null ? champion.getName() : LanguageModLoader.getValue("unknown");
                     VisTable historyRow = new VisTable();
-                    historyRow.add(CompetitionUi.dim(seasonInfo)).width(UiTheme.size("col.label")).left();
+                    VisLabel seasonLabel = CompetitionUi.dim(seasonInfo);
+                    seasonLabel.setWrap(true); // POL-23b: "East of Scotland Charity Cup 1964-65" wraps in its column
+                    historyRow.add(seasonLabel).width(UiTheme.size("col.label")).left();
                     VisLabel champ = new WrapLabel(LanguageModLoader.format("competitions_champion", championName));
                     champ.setColor(UiTheme.color("state.winner"));
                     historyRow.add(champ).width(UiTheme.size("col.club")).left();

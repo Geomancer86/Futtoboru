@@ -32,6 +32,7 @@ import com.rndmodgames.futtoboru.engine.inbox.DelegateUndo;
 import com.rndmodgames.futtoboru.engine.inbox.DelegationCatalog;
 import com.rndmodgames.futtoboru.engine.inbox.InboxDelegate;
 import com.rndmodgames.futtoboru.engine.inbox.WhyLine;
+import com.rndmodgames.futtoboru.engine.messages.MessageManager;
 import com.rndmodgames.futtoboru.engine.injuries.InjuryManager;
 import com.rndmodgames.futtoboru.engine.injuries.Treatments;
 import com.rndmodgames.futtoboru.engine.jobs.TrainerHiring;
@@ -45,7 +46,9 @@ import com.rndmodgames.futtoboru.engine.temporal.FriendlyArranger;
 import com.rndmodgames.futtoboru.engine.temporal.GroundCalls;
 import com.rndmodgames.futtoboru.system.Log;
 import com.rndmodgames.futtoboru.system.SaveGame;
-import com.rndmodgames.futtoboru.system.data.DataRecord;
+import com.rndmodgames.futtoboru.system.data.DataRecord;
+
+
 import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
 /**
@@ -377,7 +380,8 @@ public final class CraftLearning {
             }
             double progress = c.getProgress().getOrDefault(skill, 0.0)
                     + K * e.getValue() * headroom(level) * age * rates.rate() * com.rndmodgames.futtoboru.system.newgame.RpgPicks.growthFactor(man, skill)
-                    * StaffSchool.multiplier(school, skill);
+                    * StaffSchool.multiplier(school, skill)
+                    * c.relearnFactor(skill); // SUCC-02: points lost at a succession come back faster
             int gained = c.getSeasonGain().getOrDefault(skill, 0);
             while (progress >= 1) {
                 if (level >= StaffJudgement.MAX) {
@@ -395,6 +399,7 @@ public final class CraftLearning {
                 gained++;
                 progress -= 1;
                 setLevel(man, skill, level);
+                c.spendRelearn(skill);
                 String kind = c.getLastKind().get(skill);
                 why(man, WhyLine.of("craft_why_grew", WhyLine.word(skillKey(skill)), WhyLine.word(wordKey(level)),
                         WhyLine.word(kind != null ? "craft_kind_" + kind : "craft_kind_work")));
@@ -420,6 +425,11 @@ public final class CraftLearning {
      * turns into growth.
      */
     public static void daily(SaveGame game, LocalDate today) {
+        daily(game, today, null);
+    }
+
+    /** As {@link #daily(SaveGame, LocalDate)}; a level the player's man crosses on Monday gets an inbox line (SUCC-17). */
+    public static void daily(SaveGame game, LocalDate today, MessageManager messages) {
         if (game == null || today == null) {
             return;
         }
@@ -435,13 +445,18 @@ public final class CraftLearning {
         StaffSchool.refresh(game, today); // CAREER-04c: who has been at the club long enough to teach
         CareerLanguages.monthly(game, today); // CAREER-11: living abroad teaches the language
         if (today.getDayOfWeek() == DayOfWeek.MONDAY) {
-            weekly(game, today);
+            weekly(game, today, messages);
             CareerLanguages.weekly(game, today); // CAREER-11: evening classes
         }
     }
 
     /** Mondays: every man with practice grows by it (the player's man by his level's numbers, all others Normal). */
     public static void weekly(SaveGame game, LocalDate today) {
+        weekly(game, today, null);
+    }
+
+    /** As {@link #weekly(SaveGame, LocalDate)}, announcing the player's man's level-ups (SUCC-17; AI men silently). */
+    public static void weekly(SaveGame game, LocalDate today, MessageManager messages) {
         if (game == null || game.getAllPersons() == null) {
             return;
         }
@@ -453,7 +468,11 @@ public final class CraftLearning {
                 if (mine && school == null) {
                     school = StaffSchool.forPlayer(game, today);
                 }
+                Map<String, Integer> before = mine ? CareerLevels.snapshot(p) : null;
                 grow(p, mine ? CraftRates.forMan(game, p) : normal, today, mine ? school : null);
+                if (mine) {
+                    CareerLevels.announce(game, p, CareerLevels.since(before, p), messages);
+                }
             }
         }
     }
@@ -739,7 +758,7 @@ public final class CraftLearning {
     }
 
     /** the five words cut at 7, 11, 15, 19 (DIFFICULTY.md section 2) */
-    static int band(int level) {
+    public static int band(int level) {
         return level >= 19 ? 5 : level >= 15 ? 4 : level >= 11 ? 3 : level >= 7 ? 2 : 1;
     }
 

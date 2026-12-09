@@ -1,0 +1,216 @@
+{
+  "_comment": "SUCC-12 (D83 Q-1): female first names, best-first, weight = rank. Wales shares the England and Wales registers (ONS). Only the decades listed here are sourced; the builder fills the rest from the nearest one as placeholder (D30).",
+  "countries": [
+    "england",
+    "wales"
+  ],
+  "source": "ONS, Baby names in England and Wales (historical top names by decade, 1904 onward) and GRO birth registers (earlier decades), compiled from the published lists and not yet checked line by line",
+  "decades": {
+    "1850": [
+      "Mary",
+      "Elizabeth",
+      "Sarah",
+      "Ann",
+      "Emma",
+      "Jane",
+      "Eliza",
+      "Hannah",
+      "Ellen",
+      "Margaret",
+      "Alice",
+      "Emily"
+    ],
+    "1860": [
+      "Mary",
+      "Elizabeth",
+      "Sarah",
+      "Emma",
+      "Ann",
+      "Jane",
+      "Eliza",
+      "Alice",
+      "Emily",
+      "Hannah",
+      "Annie",
+      "Ellen"
+    ],
+    "1870": [
+      "Mary",
+      "Elizabeth",
+      "Sarah",
+      "Emma",
+      "Annie",
+      "Alice",
+      "Florence",
+      "Emily",
+      "Jane",
+      "Ellen",
+      "Eliza",
+      "Ada"
+    ],
+    "1880": [
+      "Mary",
+      "Annie",
+      "Elizabeth",
+      "Florence",
+      "Alice",
+      "Sarah",
+      "Emily",
+      "Edith",
+      "Emma",
+      "Ada",
+      "Ellen",
+      "Ethel"
+    ],
+    "1890": [
+      "Mary",
+      "Florence",
+      "Annie",
+      "Alice",
+      "Edith",
+      "Elizabeth",
+      "Elsie",
+      "Emily",
+      "Ethel",
+      "Lilian",
+      "Sarah",
+      "Gladys"
+    ],
+    "1900": [
+      "Mary",
+      "Florence",
+      "Doris",
+      "Edith",
+      "Dorothy",
+      "Annie",
+      "Margaret",
+      "Alice",
+      "Elsie",
+      "Elizabeth",
+      "Gladys",
+      "Ethel"
+    ],
+    "1910": [
+      "Mary",
+      "Margaret",
+      "Doris",
+      "Dorothy",
+      "Elsie",
+      "Florence",
+      "Edith",
+      "Winifred",
+      "Kathleen",
+      "Gladys",
+      "Annie",
+      "Irene"
+    ],
+    "1920": [
+      "Margaret",
+      "Joan",
+      "Dorothy",
+      "Doris",
+      "Kathleen",
+      "Mary",
+      "Irene",
+      "Winifred",
+      "Betty",
+      "Violet",
+      "Joyce",
+      "Edna"
+    ],
+    "1930": [
+      "Margaret",
+      "Joan",
+      "Jean",
+      "Patricia",
+      "Joyce",
+      "Barbara",
+      "Doreen",
+      "Mary",
+      "Brenda",
+      "Sheila",
+      "Betty",
+      "Eileen"
+    ],
+    "1940": [
+      "Margaret",
+      "Patricia",
+      "Christine",
+      "Jean",
+      "Maureen",
+      "Sheila",
+      "Barbara",
+      "Joan",
+      "Mary",
+      "Brenda",
+      "Pamela",
+      "Ann"
+    ],
+    "1950": [
+      "Susan",
+      "Linda",
+      "Christine",
+      "Margaret",
+      "Janet",
+      "Patricia",
+      "Carol",
+      "Jennifer",
+      "Barbara",
+      "Mary",
+      "Ann",
+      "Maureen"
+    ],
+    "1960": [
+      "Susan",
+      "Julie",
+      "Karen",
+      "Jacqueline",
+      "Deborah",
+      "Tracey",
+      "Jane",
+      "Helen",
+      "Diane",
+      "Sharon",
+      "Alison",
+      "Tracy",
+      "Angela",
+      "Sarah",
+      "Caroline",
+      "Amanda",
+      "Sandra",
+      "Linda",
+      "Catherine",
+      "Elizabeth"
+    ]
+  },
+  "sourced": {
+    "1900": {
+      "source": "ONS, Top 100 baby names in England and Wales 1904 to 2024 (historicalnames2024.xlsx, Table_1 girls)",
+      "note": "ONS single-year sample: 1904"
+    },
+    "1910": {
+      "source": "ONS, Top 100 baby names in England and Wales 1904 to 2024 (historicalnames2024.xlsx, Table_1 girls)",
+      "note": "ONS single-year sample: 1914"
+    },
+    "1920": {
+      "source": "ONS, Top 100 baby names in England and Wales 1904 to 2024 (historicalnames2024.xlsx, Table_1 girls)",
+      "note": "ONS single-year sample: 1924"
+    },
+    "1930": {
+      "source": "ONS, Top 100 baby names in England and Wales 1904 to 2024 (historicalnames2024.xlsx, Table_1 girls)",
+      "note": "ONS single-year sample: 1934"
+    },
+    "1940": {
+      "source": "ONS, Top 100 baby names in England and Wales 1904 to 2024 (historicalnames2024.xlsx, Table_1 girls)",
+      "note": "ONS single-year sample: 1944"
+    },
+    "1950": {
+      "source": "ONS, Top 100 baby names in England and Wales 1904 to 2024 (historicalnames2024.xlsx, Table_1 girls)",
+      "note": "ONS single-year sample: 1954"
+    },
+    "1960": {
+      "source": "ONS, Top 100 baby names in England and Wales 1904 to 2024 (historicalnames2024.xlsx, Table_1 girls)",
+      "note": "ONS single-year sample: 1964"
+    }
+  }
+}

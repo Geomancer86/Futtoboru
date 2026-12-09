@@ -74,7 +74,16 @@
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
       }
-    ]
+    ],
+    "recordGate": {
+      "date": "1930",
+      "attendance": 68386,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/St_James%27_Park"
+      ],
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Newcastle United v Chelsea. Quote: \"The club record attendance is 68,386 set in 1930 against Chelsea, when standing was allowed on the terraces.\"."
+    }
   },
   {
     "id": "stockport-county-ground",

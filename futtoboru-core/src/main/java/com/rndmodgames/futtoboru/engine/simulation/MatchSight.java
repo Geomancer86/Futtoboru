@@ -53,8 +53,8 @@ public final class MatchSight {
      */
     static double[] dusk(MatchFixture fixture) {
         Club home = fixture.home();
-        if (home == null || fixture.kickOff() == null) {
-            return null;
+        if (home == null || fixture.kickOff() == null || fixture.continental()) {
+            return null; // FIX-CONTSLICE-b: a European tie is a floodlit night, as the darkness stop reads it
         }
         LocalDate day = fixture.kickOff().toLocalDate();
         if (!fixture.neutral() && com.rndmodgames.futtoboru.engine.grounds.Floodlights.lit(home)

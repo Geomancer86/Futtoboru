@@ -863,8 +863,8 @@
    "club": "9-de-julio-merlo-1965",
    "season": "1964-65",
    "uncertain": true,
-   "pattern": "plain",
-   "colours": ["#1c1a1c"]
+   "pattern": "sash",
+   "colours": ["#e8e4d6", "#1c3f94"]
   },
   {
    "id": "kits/1964-65/all-boys_1x",
@@ -876,8 +876,8 @@
    "club": "all-boys",
    "season": "1964-65",
    "uncertain": true,
-   "pattern": "stripes",
-   "colours": ["#e8e4d6", "#1c1a1c"]
+   "pattern": "plain",
+   "colours": ["#e8e4d6"]
   },
   {
    "id": "kits/1964-65/argentino-de-quilmes_1x",
@@ -889,8 +889,8 @@
    "club": "argentino-de-quilmes",
    "season": "1964-65",
    "uncertain": true,
-   "pattern": "halves",
-   "colours": ["#1f7a3a", "#e8e4d6"]
+   "pattern": "stripes",
+   "colours": ["#7ab7e0", "#e8e4d6"]
   },
   {
    "id": "kits/1964-65/argentinos-juniors_1x",
@@ -915,8 +915,8 @@
    "club": "arsenal-de-llavallol-1965",
    "season": "1964-65",
    "uncertain": true,
-   "pattern": "stripes",
-   "colours": ["#1c1a1c", "#e8e4d6"]
+   "pattern": "band",
+   "colours": ["#1c3f94", "#f2c200"]
   },
   {
    "id": "kits/1964-65/arsenal-de-sarandi_1x",
@@ -928,7 +928,7 @@
    "club": "arsenal-de-sarandi",
    "season": "1964-65",
    "uncertain": true,
-   "pattern": "stripes",
+   "pattern": "sash",
    "colours": ["#7ab7e0", "#c8102e"]
   },
   {
@@ -968,7 +968,7 @@
    "season": "1964-65",
    "uncertain": true,
    "pattern": "stripes",
-   "colours": ["#c8102e", "#e8e4d6"]
+   "colours": ["#e8e4d6", "#c8102e"]
   },
   {
    "id": "kits/1964-65/boca-juniors_1x",
@@ -993,8 +993,8 @@
    "club": "brown-de-adrogue-1965",
    "season": "1964-65",
    "uncertain": true,
-   "pattern": "halves",
-   "colours": ["#1c3f94", "#c8102e"]
+   "pattern": "plain",
+   "colours": ["#7ab7e0"]
   },
   {
    "id": "kits/1964-65/central-argentino-san-martin-1965_1x",
@@ -1018,9 +1018,9 @@
    "pixelsPerMetre": 5,
    "club": "central-cordoba-rosario",
    "season": "1964-65",
-   "uncertain": true,
-   "pattern": "stripes",
-   "colours": ["#1c1a1c", "#f2c200"]
+   "uncertain": false,
+   "pattern": "plain",
+   "colours": ["#1c3f94"]
   },
   {
    "id": "kits/1964-65/centro-espanol-villa-sarmiento-1965_1x",
@@ -1059,7 +1059,7 @@
    "season": "1964-65",
    "uncertain": true,
    "pattern": "stripes",
-   "colours": ["#1f7a3a", "#e8e4d6"]
+   "colours": ["#1c1a1c", "#e8e4d6"]
   },
   {
    "id": "kits/1964-65/club-almagro_1x",
@@ -1072,7 +1072,7 @@
    "season": "1964-65",
    "uncertain": true,
    "pattern": "stripes",
-   "colours": ["#1c3f94", "#e8e4d6"]
+   "colours": ["#7ab7e0", "#1c1a1c"]
   },
   {
    "id": "kits/1964-65/club-almirante-brown_1x",
@@ -1097,8 +1097,8 @@
    "club": "club-atletico-acassuso",
    "season": "1964-65",
    "uncertain": true,
-   "pattern": "stripes",
-   "colours": ["#1c3f94", "#e8e4d6"]
+   "pattern": "plain",
+   "colours": ["#1c3f94"]
   },
   {
    "id": "kits/1964-65/club-atletico-atlanta_1x",
@@ -1149,8 +1149,8 @@
    "club": "club-atletico-colegiales-argentina",
    "season": "1964-65",
    "uncertain": true,
-   "pattern": "halves",
-   "colours": ["#1c3f94", "#c8102e"]
+   "pattern": "plain",
+   "colours": ["#1c3f94"]
   },
   {
    "id": "kits/1964-65/club-atletico-defensores-de-belgrano_1x",
@@ -1163,7 +1163,7 @@
    "season": "1964-65",
    "uncertain": true,
    "pattern": "stripes",
-   "colours": ["#1c1a1c", "#e8e4d6"]
+   "colours": ["#c8102e", "#1c1a1c"]
   },
   {
    "id": "kits/1964-65/club-atletico-defensores-unidos_1x",
@@ -1175,8 +1175,8 @@
    "club": "club-atletico-defensores-unidos",
    "season": "1964-65",
    "uncertain": true,
-   "pattern": "halves",
-   "colours": ["#1f7a3a", "#e8e4d6"]
+   "pattern": "plain",
+   "colours": ["#7ab7e0"]
   },
   {
    "id": "kits/1964-65/club-atletico-ferrocarril-midland_1x",
@@ -1187,9 +1187,9 @@
    "pixelsPerMetre": 5,
    "club": "club-atletico-ferrocarril-midland",
    "season": "1964-65",
-   "uncertain": true,
-   "pattern": "hoops",
-   "colours": ["#c8102e", "#1c1a1c"]
+   "uncertain": false,
+   "pattern": "sash",
+   "colours": ["#e8e4d6", "#1c3f94"]
   },
   {
    "id": "kits/1964-65/club-atletico-huracan_1x",
@@ -1239,7 +1239,7 @@
    "pixelsPerMetre": 5,
    "club": "club-atletico-los-andes",
    "season": "1964-65",
-   "uncertain": true,
+   "uncertain": false,
    "pattern": "stripes",
    "colours": ["#c8102e", "#e8e4d6"]
   },
@@ -1254,7 +1254,7 @@
    "season": "1964-65",
    "uncertain": true,
    "pattern": "stripes",
-   "colours": ["#1c1a1c", "#e8e4d6"]
+   "colours": ["#c8102e", "#e8e4d6"]
   },
   {
    "id": "kits/1964-65/club-atletico-san-martin-tucuman_1x",
@@ -1279,8 +1279,8 @@
    "club": "club-atletico-san-telmo",
    "season": "1964-65",
    "uncertain": true,
-   "pattern": "halves",
-   "colours": ["#1f7a3a", "#e8e4d6"]
+   "pattern": "stripes",
+   "colours": ["#1c3f94", "#7ab7e0"]
   },
   {
    "id": "kits/1964-65/club-atletico-sarmiento-junin_1x",
@@ -1304,9 +1304,9 @@
    "pixelsPerMetre": 5,
    "club": "club-atletico-temperley",
    "season": "1964-65",
-   "uncertain": true,
-   "pattern": "stripes",
-   "colours": ["#7ab7e0", "#e8e4d6"]
+   "uncertain": false,
+   "pattern": "plain",
+   "colours": ["#7ab7e0"]
   },
   {
    "id": "kits/1964-65/club-atletico-tigre_1x",
@@ -1317,8 +1317,8 @@
    "pixelsPerMetre": 5,
    "club": "club-atletico-tigre",
    "season": "1964-65",
-   "uncertain": true,
-   "pattern": "stripes",
+   "uncertain": false,
+   "pattern": "band",
    "colours": ["#1c3f94", "#c8102e"]
   },
   {
@@ -1330,7 +1330,7 @@
    "pixelsPerMetre": 5,
    "club": "club-atletico-union-santa-fe",
    "season": "1964-65",
-   "uncertain": true,
+   "uncertain": false,
    "pattern": "stripes",
    "colours": ["#c8102e", "#e8e4d6"]
   },
@@ -1357,8 +1357,8 @@
    "club": "club-el-porvenir",
    "season": "1964-65",
    "uncertain": true,
-   "pattern": "plain",
-   "colours": ["#1f7a3a"]
+   "pattern": "stripes",
+   "colours": ["#e8e4d6", "#1c1a1c"]
   },
   {
    "id": "kits/1964-65/club-huracan-ingeniero-white_1x",
@@ -1384,7 +1384,7 @@
    "season": "1964-65",
    "uncertain": true,
    "pattern": "stripes",
-   "colours": ["#1c1a1c", "#e8e4d6"]
+   "colours": ["#e8e4d6", "#1f7a3a"]
   },
   {
    "id": "kits/1964-65/club-sportivo-independiente-rivadavia_1x",
@@ -1395,9 +1395,9 @@
    "pixelsPerMetre": 5,
    "club": "club-sportivo-independiente-rivadavia",
    "season": "1964-65",
-   "uncertain": true,
+   "uncertain": false,
    "pattern": "plain",
-   "colours": ["#1c3f94"]
+   "colours": ["#2c3456"]
   },
   {
    "id": "kits/1964-65/club-tristan-suarez_1x",
@@ -1409,8 +1409,8 @@
    "club": "club-tristan-suarez",
    "season": "1964-65",
    "uncertain": true,
-   "pattern": "plain",
-   "colours": ["#1c3f94"]
+   "pattern": "stripes",
+   "colours": ["#e8e4d6", "#1c3f94"]
   },
   {
    "id": "kits/1964-65/colon-santa-fe_1x",
@@ -1435,8 +1435,8 @@
    "club": "comunicaciones-buenos-aires-1965",
    "season": "1964-65",
    "uncertain": true,
-   "pattern": "stripes",
-   "colours": ["#c8102e", "#e8e4d6"]
+   "pattern": "plain",
+   "colours": ["#f2c200"]
   },
   {
    "id": "kits/1964-65/defensores-de-almagro-1965_1x",
@@ -1462,7 +1462,7 @@
    "season": "1964-65",
    "uncertain": true,
    "pattern": "plain",
-   "colours": ["#f2c200"]
+   "colours": ["#c8102e"]
   },
   {
    "id": "kits/1964-65/defensores-de-corrientes-1965_1x",
@@ -1487,8 +1487,8 @@
    "club": "deportivo-espanol-buenos-aires",
    "season": "1964-65",
    "uncertain": true,
-   "pattern": "halves",
-   "colours": ["#1c3f94", "#c8102e"]
+   "pattern": "plain",
+   "colours": ["#c8102e"]
   },
   {
    "id": "kits/1964-65/deportivo-italiano-buenos-aires_1x",
@@ -1527,7 +1527,7 @@
    "season": "1964-65",
    "uncertain": true,
    "pattern": "stripes",
-   "colours": ["#1c1a1c", "#e8e4d6"]
+   "colours": ["#e8e4d6", "#1c1a1c"]
   },
   {
    "id": "kits/1964-65/estudiantes-buenos-aires_1x",
@@ -1540,7 +1540,7 @@
    "season": "1964-65",
    "uncertain": true,
    "pattern": "stripes",
-   "colours": ["#1c3f94", "#e8e4d6"]
+   "colours": ["#e8e4d6", "#1c1a1c"]
   },
   {
    "id": "kits/1964-65/estudiantes-la-plata_1x",
@@ -1564,9 +1564,9 @@
    "pixelsPerMetre": 5,
    "club": "excursionistas-buenos-aires",
    "season": "1964-65",
-   "uncertain": true,
+   "uncertain": false,
    "pattern": "stripes",
-   "colours": ["#c8102e", "#e8e4d6"]
+   "colours": ["#1f7a3a", "#e8e4d6"]
   },
   {
    "id": "kits/1964-65/fenix-buenos-aires-1965_1x",
@@ -1683,7 +1683,7 @@
    "season": "1964-65",
    "uncertain": true,
    "pattern": "plain",
-   "colours": ["#1c3f94"]
+   "colours": ["#1f7a3a"]
   },
   {
    "id": "kits/1964-65/jj-urquiza-1965_1x",
@@ -1695,8 +1695,8 @@
    "club": "jj-urquiza-1965",
    "season": "1964-65",
    "uncertain": true,
-   "pattern": "halves",
-   "colours": ["#1f7a3a", "#e8e4d6"]
+   "pattern": "plain",
+   "colours": ["#7ab7e0"]
   },
   {
    "id": "kits/1964-65/juventud-de-bernal-1965_1x",
@@ -1708,8 +1708,8 @@
    "club": "juventud-de-bernal-1965",
    "season": "1964-65",
    "uncertain": true,
-   "pattern": "plain",
-   "colours": ["#7ab7e0"]
+   "pattern": "stripes",
+   "colours": ["#c8102e", "#e8e4d6"]
   },
   {
    "id": "kits/1964-65/juventud-unida-san-miguel-1965_1x",
@@ -1721,7 +1721,7 @@
    "club": "juventud-unida-san-miguel-1965",
    "season": "1964-65",
    "uncertain": true,
-   "pattern": "stripes",
+   "pattern": "halves",
    "colours": ["#c8102e", "#e8e4d6"]
   },
   {
@@ -1735,7 +1735,7 @@
    "season": "1964-65",
    "uncertain": true,
    "pattern": "stripes",
-   "colours": ["#1c1a1c", "#e8e4d6"]
+   "colours": ["#1f7a3a", "#e8e4d6"]
   },
   {
    "id": "kits/1964-65/la-paternal-1965_1x",
@@ -1748,7 +1748,7 @@
    "season": "1964-65",
    "uncertain": true,
    "pattern": "stripes",
-   "colours": ["#1f7a3a", "#e8e4d6"]
+   "colours": ["#2c3456", "#e8e4d6"]
   },
   {
    "id": "kits/1964-65/leandro-n-alem-1965_1x",
@@ -1773,8 +1773,8 @@
    "club": "liniers-1965",
    "season": "1964-65",
    "uncertain": true,
-   "pattern": "plain",
-   "colours": ["#f2c200"]
+   "pattern": "stripes",
+   "colours": ["#e8e4d6", "#1c1a1c"]
   },
   {
    "id": "kits/1964-65/lujan-1965_1x",
@@ -1902,9 +1902,9 @@
    "pixelsPerMetre": 5,
    "club": "quilmes-cricket-club",
    "season": "1964-65",
-   "uncertain": true,
-   "pattern": "stripes",
-   "colours": ["#e8e4d6", "#7ab7e0"]
+   "uncertain": false,
+   "pattern": "plain",
+   "colours": ["#e8e4d6"]
   },
   {
    "id": "kits/1964-65/racing-club-avellaneda_1x",
@@ -1955,8 +1955,8 @@
    "club": "sacachispas-1965",
    "season": "1964-65",
    "uncertain": true,
-   "pattern": "plain",
-   "colours": ["#1c3f94"]
+   "pattern": "stripes",
+   "colours": ["#b79ad0", "#e8e4d6"]
   },
   {
    "id": "kits/1964-65/san-lorenzo-de-almagro_1x",
@@ -1982,7 +1982,7 @@
    "season": "1964-65",
    "uncertain": true,
    "pattern": "stripes",
-   "colours": ["#1c1a1c", "#e8e4d6"]
+   "colours": ["#c8102e", "#1c1a1c"]
   },
   {
    "id": "kits/1964-65/sportivo-dock-sud_1x",
@@ -1993,9 +1993,9 @@
    "pixelsPerMetre": 5,
    "club": "sportivo-dock-sud",
    "season": "1964-65",
-   "uncertain": true,
-   "pattern": "plain",
-   "colours": ["#7ab7e0"]
+   "uncertain": false,
+   "pattern": "stripes",
+   "colours": ["#1c3f94", "#f2c200"]
   },
   {
    "id": "kits/1964-65/sportivo-palermo-villa-lynch-1965_1x",
@@ -2033,8 +2033,8 @@
    "club": "talleres-remedios-de-escalada",
    "season": "1964-65",
    "uncertain": true,
-   "pattern": "plain",
-   "colours": ["#1f7a3a"]
+   "pattern": "stripes",
+   "colours": ["#c8102e", "#e8e4d6"]
   },
   {
    "id": "kits/1964-65/velez-sarsfield_1x",
@@ -2060,7 +2060,7 @@
    "season": "1964-65",
    "uncertain": true,
    "pattern": "stripes",
-   "colours": ["#1f7a3a", "#e8e4d6"]
+   "colours": ["#e8e4d6", "#7ab7e0"]
   },
   {
    "id": "kits/1964-65/villa-dalmine_1x",
@@ -2073,7 +2073,7 @@
    "season": "1964-65",
    "uncertain": true,
    "pattern": "plain",
-   "colours": ["#1c1a1c"]
+   "colours": ["#6a3c86"]
   },
   {
    "id": "mud_1x",
@@ -3009,8 +3009,8 @@
    "club": "9-de-julio-merlo-1965",
    "season": "1964-65",
    "uncertain": true,
-   "pattern": "plain",
-   "colours": ["#1c1a1c"]
+   "pattern": "sash",
+   "colours": ["#e8e4d6", "#1c3f94"]
   },
   {
    "id": "kits/1964-65/all-boys_2x",
@@ -3022,8 +3022,8 @@
    "club": "all-boys",
    "season": "1964-65",
    "uncertain": true,
-   "pattern": "stripes",
-   "colours": ["#e8e4d6", "#1c1a1c"]
+   "pattern": "plain",
+   "colours": ["#e8e4d6"]
   },
   {
    "id": "kits/1964-65/argentino-de-quilmes_2x",
@@ -3035,8 +3035,8 @@
    "club": "argentino-de-quilmes",
    "season": "1964-65",
    "uncertain": true,
-   "pattern": "halves",
-   "colours": ["#1f7a3a", "#e8e4d6"]
+   "pattern": "stripes",
+   "colours": ["#7ab7e0", "#e8e4d6"]
   },
   {
    "id": "kits/1964-65/argentinos-juniors_2x",
@@ -3061,8 +3061,8 @@
    "club": "arsenal-de-llavallol-1965",
    "season": "1964-65",
    "uncertain": true,
-   "pattern": "stripes",
-   "colours": ["#1c1a1c", "#e8e4d6"]
+   "pattern": "band",
+   "colours": ["#1c3f94", "#f2c200"]
   },
   {
    "id": "kits/1964-65/arsenal-de-sarandi_2x",
@@ -3074,7 +3074,7 @@
    "club": "arsenal-de-sarandi",
    "season": "1964-65",
    "uncertain": true,
-   "pattern": "stripes",
+   "pattern": "sash",
    "colours": ["#7ab7e0", "#c8102e"]
   },
   {
@@ -3114,7 +3114,7 @@
    "season": "1964-65",
    "uncertain": true,
    "pattern": "stripes",
-   "colours": ["#c8102e", "#e8e4d6"]
+   "colours": ["#e8e4d6", "#c8102e"]
   },
   {
    "id": "kits/1964-65/boca-juniors_2x",
@@ -3139,8 +3139,8 @@
    "club": "brown-de-adrogue-1965",
    "season": "1964-65",
    "uncertain": true,
-   "pattern": "halves",
-   "colours": ["#1c3f94", "#c8102e"]
+   "pattern": "plain",
+   "colours": ["#7ab7e0"]
   },
   {
    "id": "kits/1964-65/central-argentino-san-martin-1965_2x",
@@ -3164,9 +3164,9 @@
    "pixelsPerMetre": 10,
    "club": "central-cordoba-rosario",
    "season": "1964-65",
-   "uncertain": true,
-   "pattern": "stripes",
-   "colours": ["#1c1a1c", "#f2c200"]
+   "uncertain": false,
+   "pattern": "plain",
+   "colours": ["#1c3f94"]
   },
   {
    "id": "kits/1964-65/centro-espanol-villa-sarmiento-1965_2x",
@@ -3205,7 +3205,7 @@
    "season": "1964-65",
    "uncertain": true,
    "pattern": "stripes",
-   "colours": ["#1f7a3a", "#e8e4d6"]
+   "colours": ["#1c1a1c", "#e8e4d6"]
   },
   {
    "id": "kits/1964-65/club-almagro_2x",
@@ -3218,7 +3218,7 @@
    "season": "1964-65",
    "uncertain": true,
    "pattern": "stripes",
-   "colours": ["#1c3f94", "#e8e4d6"]
+   "colours": ["#7ab7e0", "#1c1a1c"]
   },
   {
    "id": "kits/1964-65/club-almirante-brown_2x",
@@ -3243,8 +3243,8 @@
    "club": "club-atletico-acassuso",
    "season": "1964-65",
    "uncertain": true,
-   "pattern": "stripes",
-   "colours": ["#1c3f94", "#e8e4d6"]
+   "pattern": "plain",
+   "colours": ["#1c3f94"]
   },
   {
    "id": "kits/1964-65/club-atletico-atlanta_2x",
@@ -3295,8 +3295,8 @@
    "club": "club-atletico-colegiales-argentina",
    "season": "1964-65",
    "uncertain": true,
-   "pattern": "halves",
-   "colours": ["#1c3f94", "#c8102e"]
+   "pattern": "plain",
+   "colours": ["#1c3f94"]
   },
   {
    "id": "kits/1964-65/club-atletico-defensores-de-belgrano_2x",
@@ -3309,7 +3309,7 @@
    "season": "1964-65",
    "uncertain": true,
    "pattern": "stripes",
-   "colours": ["#1c1a1c", "#e8e4d6"]
+   "colours": ["#c8102e", "#1c1a1c"]
   },
   {
    "id": "kits/1964-65/club-atletico-defensores-unidos_2x",
@@ -3321,8 +3321,8 @@
    "club": "club-atletico-defensores-unidos",
    "season": "1964-65",
    "uncertain": true,
-   "pattern": "halves",
-   "colours": ["#1f7a3a", "#e8e4d6"]
+   "pattern": "plain",
+   "colours": ["#7ab7e0"]
   },
   {
    "id": "kits/1964-65/club-atletico-ferrocarril-midland_2x",
@@ -3333,9 +3333,9 @@
    "pixelsPerMetre": 10,
    "club": "club-atletico-ferrocarril-midland",
    "season": "1964-65",
-   "uncertain": true,
-   "pattern": "hoops",
-   "colours": ["#c8102e", "#1c1a1c"]
+   "uncertain": false,
+   "pattern": "sash",
+   "colours": ["#e8e4d6", "#1c3f94"]
   },
   {
    "id": "kits/1964-65/club-atletico-huracan_2x",
@@ -3385,7 +3385,7 @@
    "pixelsPerMetre": 10,
    "club": "club-atletico-los-andes",
    "season": "1964-65",
-   "uncertain": true,
+   "uncertain": false,
    "pattern": "stripes",
    "colours": ["#c8102e", "#e8e4d6"]
   },
@@ -3400,7 +3400,7 @@
    "season": "1964-65",
    "uncertain": true,
    "pattern": "stripes",
-   "colours": ["#1c1a1c", "#e8e4d6"]
+   "colours": ["#c8102e", "#e8e4d6"]
   },
   {
    "id": "kits/1964-65/club-atletico-san-martin-tucuman_2x",
@@ -3425,8 +3425,8 @@
    "club": "club-atletico-san-telmo",
    "season": "1964-65",
    "uncertain": true,
-   "pattern": "halves",
-   "colours": ["#1f7a3a", "#e8e4d6"]
+   "pattern": "stripes",
+   "colours": ["#1c3f94", "#7ab7e0"]
   },
   {
    "id": "kits/1964-65/club-atletico-sarmiento-junin_2x",
@@ -3450,9 +3450,9 @@
    "pixelsPerMetre": 10,
    "club": "club-atletico-temperley",
    "season": "1964-65",
-   "uncertain": true,
-   "pattern": "stripes",
-   "colours": ["#7ab7e0", "#e8e4d6"]
+   "uncertain": false,
+   "pattern": "plain",
+   "colours": ["#7ab7e0"]
   },
   {
    "id": "kits/1964-65/club-atletico-tigre_2x",
@@ -3463,8 +3463,8 @@
    "pixelsPerMetre": 10,
    "club": "club-atletico-tigre",
    "season": "1964-65",
-   "uncertain": true,
-   "pattern": "stripes",
+   "uncertain": false,
+   "pattern": "band",
    "colours": ["#1c3f94", "#c8102e"]
   },
   {
@@ -3476,7 +3476,7 @@
    "pixelsPerMetre": 10,
    "club": "club-atletico-union-santa-fe",
    "season": "1964-65",
-   "uncertain": true,
+   "uncertain": false,
    "pattern": "stripes",
    "colours": ["#c8102e", "#e8e4d6"]
   },
@@ -3503,8 +3503,8 @@
    "club": "club-el-porvenir",
    "season": "1964-65",
    "uncertain": true,
-   "pattern": "plain",
-   "colours": ["#1f7a3a"]
+   "pattern": "stripes",
+   "colours": ["#e8e4d6", "#1c1a1c"]
   },
   {
    "id": "kits/1964-65/club-huracan-ingeniero-white_2x",
@@ -3530,7 +3530,7 @@
    "season": "1964-65",
    "uncertain": true,
    "pattern": "stripes",
-   "colours": ["#1c1a1c", "#e8e4d6"]
+   "colours": ["#e8e4d6", "#1f7a3a"]
   },
   {
    "id": "kits/1964-65/club-sportivo-independiente-rivadavia_2x",
@@ -3541,9 +3541,9 @@
    "pixelsPerMetre": 10,
    "club": "club-sportivo-independiente-rivadavia",
    "season": "1964-65",
-   "uncertain": true,
+   "uncertain": false,
    "pattern": "plain",
-   "colours": ["#1c3f94"]
+   "colours": ["#2c3456"]
   },
   {
    "id": "kits/1964-65/club-tristan-suarez_2x",
@@ -3555,8 +3555,8 @@
    "club": "club-tristan-suarez",
    "season": "1964-65",
    "uncertain": true,
-   "pattern": "plain",
-   "colours": ["#1c3f94"]
+   "pattern": "stripes",
+   "colours": ["#e8e4d6", "#1c3f94"]
   },
   {
    "id": "kits/1964-65/colon-santa-fe_2x",
@@ -3581,8 +3581,8 @@
    "club": "comunicaciones-buenos-aires-1965",
    "season": "1964-65",
    "uncertain": true,
-   "pattern": "stripes",
-   "colours": ["#c8102e", "#e8e4d6"]
+   "pattern": "plain",
+   "colours": ["#f2c200"]
   },
   {
    "id": "kits/1964-65/defensores-de-almagro-1965_2x",
@@ -3608,7 +3608,7 @@
    "season": "1964-65",
    "uncertain": true,
    "pattern": "plain",
-   "colours": ["#f2c200"]
+   "colours": ["#c8102e"]
   },
   {
    "id": "kits/1964-65/defensores-de-corrientes-1965_2x",
@@ -3633,8 +3633,8 @@
    "club": "deportivo-espanol-buenos-aires",
    "season": "1964-65",
    "uncertain": true,
-   "pattern": "halves",
-   "colours": ["#1c3f94", "#c8102e"]
+   "pattern": "plain",
+   "colours": ["#c8102e"]
   },
   {
    "id": "kits/1964-65/deportivo-italiano-buenos-aires_2x",
@@ -3673,7 +3673,7 @@
    "season": "1964-65",
    "uncertain": true,
    "pattern": "stripes",
-   "colours": ["#1c1a1c", "#e8e4d6"]
+   "colours": ["#e8e4d6", "#1c1a1c"]
   },
   {
    "id": "kits/1964-65/estudiantes-buenos-aires_2x",
@@ -3686,7 +3686,7 @@
    "season": "1964-65",
    "uncertain": true,
    "pattern": "stripes",
-   "colours": ["#1c3f94", "#e8e4d6"]
+   "colours": ["#e8e4d6", "#1c1a1c"]
   },
   {
    "id": "kits/1964-65/estudiantes-la-plata_2x",
@@ -3710,9 +3710,9 @@
    "pixelsPerMetre": 10,
    "club": "excursionistas-buenos-aires",
    "season": "1964-65",
-   "uncertain": true,
+   "uncertain": false,
    "pattern": "stripes",
-   "colours": ["#c8102e", "#e8e4d6"]
+   "colours": ["#1f7a3a", "#e8e4d6"]
   },
   {
    "id": "kits/1964-65/fenix-buenos-aires-1965_2x",
@@ -3829,7 +3829,7 @@
    "season": "1964-65",
    "uncertain": true,
    "pattern": "plain",
-   "colours": ["#1c3f94"]
+   "colours": ["#1f7a3a"]
   },
   {
    "id": "kits/1964-65/jj-urquiza-1965_2x",
@@ -3841,8 +3841,8 @@
    "club": "jj-urquiza-1965",
    "season": "1964-65",
    "uncertain": true,
-   "pattern": "halves",
-   "colours": ["#1f7a3a", "#e8e4d6"]
+   "pattern": "plain",
+   "colours": ["#7ab7e0"]
   },
   {
    "id": "kits/1964-65/juventud-de-bernal-1965_2x",
@@ -3854,8 +3854,8 @@
    "club": "juventud-de-bernal-1965",
    "season": "1964-65",
    "uncertain": true,
-   "pattern": "plain",
-   "colours": ["#7ab7e0"]
+   "pattern": "stripes",
+   "colours": ["#c8102e", "#e8e4d6"]
   },
   {
    "id": "kits/1964-65/juventud-unida-san-miguel-1965_2x",
@@ -3867,7 +3867,7 @@
    "club": "juventud-unida-san-miguel-1965",
    "season": "1964-65",
    "uncertain": true,
-   "pattern": "stripes",
+   "pattern": "halves",
    "colours": ["#c8102e", "#e8e4d6"]
   },
   {
@@ -3881,7 +3881,7 @@
    "season": "1964-65",
    "uncertain": true,
    "pattern": "stripes",
-   "colours": ["#1c1a1c", "#e8e4d6"]
+   "colours": ["#1f7a3a", "#e8e4d6"]
   },
   {
    "id": "kits/1964-65/la-paternal-1965_2x",
@@ -3894,7 +3894,7 @@
    "season": "1964-65",
    "uncertain": true,
    "pattern": "stripes",
-   "colours": ["#1f7a3a", "#e8e4d6"]
+   "colours": ["#2c3456", "#e8e4d6"]
   },
   {
    "id": "kits/1964-65/leandro-n-alem-1965_2x",
@@ -3919,8 +3919,8 @@
    "club": "liniers-1965",
    "season": "1964-65",
    "uncertain": true,
-   "pattern": "plain",
-   "colours": ["#f2c200"]
+   "pattern": "stripes",
+   "colours": ["#e8e4d6", "#1c1a1c"]
   },
   {
    "id": "kits/1964-65/lujan-1965_2x",
@@ -4048,9 +4048,9 @@
    "pixelsPerMetre": 10,
    "club": "quilmes-cricket-club",
    "season": "1964-65",
-   "uncertain": true,
-   "pattern": "stripes",
-   "colours": ["#e8e4d6", "#7ab7e0"]
+   "uncertain": false,
+   "pattern": "plain",
+   "colours": ["#e8e4d6"]
   },
   {
    "id": "kits/1964-65/racing-club-avellaneda_2x",
@@ -4101,8 +4101,8 @@
    "club": "sacachispas-1965",
    "season": "1964-65",
    "uncertain": true,
-   "pattern": "plain",
-   "colours": ["#1c3f94"]
+   "pattern": "stripes",
+   "colours": ["#b79ad0", "#e8e4d6"]
   },
   {
    "id": "kits/1964-65/san-lorenzo-de-almagro_2x",
@@ -4128,7 +4128,7 @@
    "season": "1964-65",
    "uncertain": true,
    "pattern": "stripes",
-   "colours": ["#1c1a1c", "#e8e4d6"]
+   "colours": ["#c8102e", "#1c1a1c"]
   },
   {
    "id": "kits/1964-65/sportivo-dock-sud_2x",
@@ -4139,9 +4139,9 @@
    "pixelsPerMetre": 10,
    "club": "sportivo-dock-sud",
    "season": "1964-65",
-   "uncertain": true,
-   "pattern": "plain",
-   "colours": ["#7ab7e0"]
+   "uncertain": false,
+   "pattern": "stripes",
+   "colours": ["#1c3f94", "#f2c200"]
   },
   {
    "id": "kits/1964-65/sportivo-palermo-villa-lynch-1965_2x",
@@ -4179,8 +4179,8 @@
    "club": "talleres-remedios-de-escalada",
    "season": "1964-65",
    "uncertain": true,
-   "pattern": "plain",
-   "colours": ["#1f7a3a"]
+   "pattern": "stripes",
+   "colours": ["#c8102e", "#e8e4d6"]
   },
   {
    "id": "kits/1964-65/velez-sarsfield_2x",
@@ -4206,7 +4206,7 @@
    "season": "1964-65",
    "uncertain": true,
    "pattern": "stripes",
-   "colours": ["#1f7a3a", "#e8e4d6"]
+   "colours": ["#e8e4d6", "#7ab7e0"]
   },
   {
    "id": "kits/1964-65/villa-dalmine_2x",
@@ -4219,7 +4219,7 @@
    "season": "1964-65",
    "uncertain": true,
    "pattern": "plain",
-   "colours": ["#1c1a1c"]
+   "colours": ["#6a3c86"]
   },
   {
    "id": "mud_2x",

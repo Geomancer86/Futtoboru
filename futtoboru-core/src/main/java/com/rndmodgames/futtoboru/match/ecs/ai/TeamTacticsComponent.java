@@ -152,10 +152,20 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
 
     /**
      * TAC65-05: the spots per phase and duties of the shape played now; null for a small side (its own places) and for
-     * the shapes without anchors.
+     * the shapes without anchors. TAC66-01: the full backs play the duty the tactic in force orders
+     * ({@code fullBacks} stay / push / overlap); its neutral {@code asShape} step keeps the shape's own.
      */
     public Shape.Anchors anchors() {
-        return small == null ? shape.anchors() : null;
+        if (small != null) {
+            return null;
+        }
+        return shape.anchors(Shape.Duty.fullBack(orderedKnobs().fullBackDuty()));
+    }
+
+    /** TAC66-01: the tactic in force before the murk adaptation (which never touches the full backs' duty). */
+    private TacticKnobs orderedKnobs() {
+        TacticKnobs[] plan = bookSlot == CaptainBook.PLAN ? null : bookTactics[bookSlot];
+        return (plan != null ? plan : tacticByOrder)[instruction.ordinal()];
     }
 
     /** ENG-NVN: the slot of the man who kicks off. */
@@ -254,8 +264,7 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
      * ENG-SIGHT-c: as the side adapts it to the day's murk ({@link SightAdaptation}); the tactic itself on a clear day.
      */
     public TacticKnobs knobs() {
-        TacticKnobs[] plan = bookSlot == CaptainBook.PLAN ? null : bookTactics[bookSlot];
-        TacticKnobs base = (plan != null ? plan : tacticByOrder)[instruction.ordinal()];
+        TacticKnobs base = orderedKnobs();
         if (sight == null || sightLevel == 0) {
             return base;
         }

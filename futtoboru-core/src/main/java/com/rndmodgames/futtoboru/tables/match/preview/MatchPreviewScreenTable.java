@@ -1035,14 +1035,24 @@ public class MatchPreviewScreenTable extends VisTable {
         if (card.eleven().isEmpty()) {
             left.add(CompetitionUi.dim(LanguageModLoader.getValue("opp_eleven_none"))).left().colspan(4).row();
         }
+        // POS-c: their slots' places in the day's words for their country
+        Club mine = game.getSession().getGame() != null ? game.getSession().getGame().getCurrentClub() : null;
+        Long otherId = mine != null && mine.getId().equals(match.getHomeClubId()) ? match.getAwayClubId()
+                : match.getHomeClubId();
+        Club other = otherId != null ? game.getSession().database().getClubById(otherId) : null;
+        List<String> oppSlots = com.rndmodgames.futtoboru.engine.positions.PlaceWords.slotNames(
+                card.eleven().stream().map(OppositionData.Man::slot).collect(java.util.stream.Collectors.toList()),
+                com.rndmodgames.futtoboru.engine.country.CountryContext.of(other), dayOf(match));
+        int oppSlot = 0;
         for (OppositionData.Man man : card.eleven()) {
-            VisLabel pos = new WrapLabel(LanguageModLoader.getValue(man.slot().labelKey(dayOf(match)))); // TAC65-13
+            VisLabel pos = new WrapLabel(oppSlots.get(oppSlot++)); // TAC65-13
             pos.setColor(UiTheme.color("text.secondary"));
             left.add(pos).left().width(UiTheme.size("preview.col.pos"));
             // LINK-04: their man's name opens his player page (plain text for an empty place or without a live menu)
             VisLabel oppMan = man.player() != null
                     ? com.rndmodgames.futtoboru.tables.widgets.PlayerLink.to(menu(), man.player(), name(man.player()))
                     : new WrapLabel(LanguageModLoader.getValue("preview_empty_place"));
+            oppMan.setName(PREVIEW_MAN_OPP);
             left.add(oppMan).left().width(UiTheme.size("preview.col.name"));
             if (man.view().seen()) {
                 left.add(PerceptionCard.strong(LanguageModLoader.getValue(man.wordKey()))).left();
@@ -1077,11 +1087,31 @@ public class MatchPreviewScreenTable extends VisTable {
         for (OppositionData.Text t : card.out()) {
             right.add(wrapped(OppositionData.render(t), "text.primary")).left().growX().row();
         }
+        addNamedMen(right, card.named());
 
         // TAC65-13: the form and the fear under the eleven in a narrow panel
         body.add(new com.rndmodgames.futtoboru.ui.SideBySide(left, right, UiTheme.space("md"), UiTheme.size("col.xwide"), false)).top().left();
         this.row();
         this.add(body).center().top().pad(UiTheme.space("sm"));
+    }
+
+    /** POL-25: name of the card's list of the men its fear and out lines name (each a link to his page) */
+    public static final String NAMED_MEN_NAME = "hub-opposition-named";
+
+    /** POL-25: the men the card's lines name (to fear, out) as links to their pages, under a small caption. */
+    private void addNamedMen(VisTable right, java.util.List<Player> named) {
+        if (named == null || named.isEmpty()) {
+            return;
+        }
+        VisTable men = new VisTable(true);
+        men.setName(NAMED_MEN_NAME);
+        men.add(CompetitionUi.dim(LanguageModLoader.getValue("opp_named_men"))).left().row();
+        for (Player p : named) {
+            VisLabel link = com.rndmodgames.futtoboru.tables.widgets.PlayerLink.to(menu(), p, name(p));
+            link.setName(PREVIEW_MAN_OPP);
+            men.add(link).left().row();
+        }
+        right.add(men).left().padTop(UiTheme.space("xs")).row();
     }
 
     /** OPP-WATCH: name of the watcher's line on the opposition card, and prefix of the send buttons (index follows). */
@@ -1431,6 +1461,10 @@ public class MatchPreviewScreenTable extends VisTable {
             }
         }
         int place = 0;
+        // POS-c: the slots' places in the day's words for the club's country (CB, RB... in a modern era)
+        List<String> slotNames = com.rndmodgames.futtoboru.engine.positions.PlaceWords.slotNames(
+                eleven.stream().map(MatchPreviewData.Line::slot).collect(java.util.stream.Collectors.toList()),
+                com.rndmodgames.futtoboru.engine.country.CountryContext.of(club), date);
         for (MatchPreviewData.Line line : eleven) {
             int slot = place++;
             boolean marked = nights[0] != null && slot == nights[0].getSlot()
@@ -1449,6 +1483,12 @@ public class MatchPreviewScreenTable extends VisTable {
             VisLabel man;
             if (line.player() != null && !line.unavailable() && !marked) {
                 man = com.rndmodgames.futtoboru.tables.widgets.PlayerLink.to(menu(), line.player(), shown);
+            } else if (line.player() != null && line.unavailable() && !marked && menu() != null) {
+                // POL-25: a man who cannot play is still a man to look up: a link that keeps the warning colour
+                Player out = line.player();
+                man = new com.rndmodgames.futtoboru.tables.widgets.EntityLink(shown,
+                        () -> com.rndmodgames.futtoboru.tables.widgets.EntityLink.openPlayer(menu(), out),
+                        "state.critical");
             } else {
                 man = new WrapLabel(shown);
                 if (line.unavailable()) {
@@ -1459,7 +1499,7 @@ public class MatchPreviewScreenTable extends VisTable {
             }
             man.setName(own ? PREVIEW_MAN_OWN : PREVIEW_MAN_OPP);
             column.add(man).left().width(UiTheme.size("preview.col.name"));
-            VisLabel pos = new WrapLabel(LanguageModLoader.getValue(line.slot().labelKey(date))); // TAC65-13: "Midfield" from 1965
+            VisLabel pos = new WrapLabel(slotNames.get(slot)); // TAC65-13, POS-c: the day's place
             pos.setColor(UiTheme.color("text.secondary"));
             column.add(pos).left().width(UiTheme.size("preview.col.pos"));
             column.add(manStars(save, club, line, judges)).left().width(UiTheme.size("preview.col.rating"));
@@ -1472,7 +1512,7 @@ public class MatchPreviewScreenTable extends VisTable {
         VisTable bench = com.rndmodgames.futtoboru.tables.squad.BenchSlots.rows(club, sheet,
                 com.rndmodgames.futtoboru.engine.team.Bench.size(match, save),
                 com.rndmodgames.futtoboru.engine.team.Bench.reason(match, save), own && !frozen,
-                this::updateDynamicComponents);
+                this::updateDynamicComponents, menu());
         if (bench != null) {
             column.add(section("preview_bench_heading")).left().colspan(4);
             column.row();

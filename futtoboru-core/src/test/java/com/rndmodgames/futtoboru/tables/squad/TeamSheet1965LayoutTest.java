@@ -127,8 +127,10 @@ class TeamSheet1965LayoutTest extends BaseTest {
         TeamSheet sheet = TeamSelector.pick(club.getId(), TeamShape.FOUR_TWO_FOUR, ClubStyle.COMBINATION,
                 TeamSheets.available(club), null);
         assertEquals(TeamShape.SLOTS, sheet.selectedCount(), "the 1888 squad fills the 4-2-4");
-        String midfield = LanguageModLoader.getValue("position_wing_half_modern");
-        String striker = LanguageModLoader.getValue("position_striker");
+        // POS-c: the 4-2-4's slots read the modern places in 1965 (a holding and a central midfielder, two strikers)
+        String midfield = LanguageModLoader.getValue("position_place_dm");
+        String centre = LanguageModLoader.getValue("position_place_cm");
+        String striker = LanguageModLoader.getValue("position_place_st");
         for (int[] size : new int[][] { { 1280, 720 }, { 960, 540 } }) {
             Stage stage = stage(size[0], size[1]);
             try {
@@ -157,7 +159,7 @@ class TeamSheet1965LayoutTest extends BaseTest {
                                 size[0] + "x" + size[1] + ": a man picker inside the width: " + x + "+" + a.getWidth());
                     } else if (a instanceof Label l) {
                         String text = l.getText().toString();
-                        midfieldLabels += text.equals(midfield) ? 1 : 0;
+                        midfieldLabels += text.equals(midfield) || text.equals(centre) ? 1 : 0;
                         strikerLabels += text.equals(striker) ? 1 : 0;
                     }
                 }
@@ -168,7 +170,7 @@ class TeamSheet1965LayoutTest extends BaseTest {
                 float sx = stageX(shapeBox);
                 assertTrue(sx >= -0.5f && sx + shapeBox.getWidth() <= size[0] + 0.5f, "the shape box inside the width");
                 assertTrue(menBoxes >= TeamShape.SLOTS, "eleven men pickers (and the captain): " + menBoxes);
-                assertTrue(midfieldLabels >= 2, "the two wing-halves read Midfield in 1965: " + midfieldLabels);
+                assertTrue(midfieldLabels >= 2, "the two wing-halves read the modern midfield places in 1965: " + midfieldLabels);
                 assertTrue(strikerLabels >= 2, "two strikers: " + strikerLabels);
             } finally {
                 stage.dispose();

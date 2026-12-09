@@ -122,7 +122,7 @@ public final class CommitteeManager {
             return;
         }
         SecretaryFame.monthly(game); // CAREER-02: out of work, a name slowly fades
-        com.rndmodgames.futtoboru.engine.jobs.Succession.monthly(game, root, staff); // CAREER-12: retirements, succession
+        com.rndmodgames.futtoboru.engine.jobs.Succession.monthly(game, root, staff, messages); // CAREER-12: retirements, succession
         Map<Long, List<Club>> tables = new HashMap<>();
         for (Club club : new ArrayList<>(game.getAllClubs())) {
             if (club != null && club.getId() != null
@@ -222,6 +222,11 @@ public final class CommitteeManager {
                 m -> com.rndmodgames.futtoboru.engine.fans.Derbies.isDerby(game, m));
         // RET-02g: a man let go against the advice who has done well elsewhere is held against the secretary
         delta -= com.rndmodgames.futtoboru.engine.contracts.RetainedMemory.weekly(game, club, c, today, movers);
+        // SUCC-11: the old man on the committee backs (or, disgraced, weighs on) the player's man for his first seasons
+        Person judged = game.getOwner();
+        if (judged != null && judged.getId() != null && judged.getId().equals(holder)) {
+            delta += com.rndmodgames.futtoboru.engine.jobs.SuccessionCare.backingWeekly(judged, today, movers);
+        }
         c.addMovers(byWeight(movers)); // WHY-01a: what moved them, kept for the Committee screen
         int mood = root.fork("committee-week:" + key(club) + ":" + today.toLocalDate()).nextInt(3) - 1;
         // a quiet week: the committee drifts back towards an even temper

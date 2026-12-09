@@ -50,6 +50,12 @@ public final class BenchSlots {
      */
     public static VisTable rows(Club club, TeamSheet sheet, int size, SubstituteReason reason, boolean editable,
             Runnable onChange) {
+        return rows(club, sheet, size, reason, editable, onChange, null);
+    }
+
+    /** POL-25: as {@link #rows(Club, TeamSheet, int, SubstituteReason, boolean, Runnable)}; a read-only man links to his page through {@code menu} */
+    public static VisTable rows(Club club, TeamSheet sheet, int size, SubstituteReason reason, boolean editable,
+            Runnable onChange, com.rndmodgames.futtoboru.menu.MainMenuManager menu) {
         if (size <= 0 || club == null || sheet == null) {
             return null;
         }
@@ -75,7 +81,8 @@ public final class BenchSlots {
                 slot = box(club, sheet, i, id, eligible, size, reason, onChange);
             } else {
                 Player p = id != null ? squad.get(id) : null;
-                slot = new WrapLabel(p != null ? name(p) : LanguageModLoader.getValue("team_sheet_bench_none"));
+                slot = p != null ? com.rndmodgames.futtoboru.tables.widgets.PlayerLink.to(menu, p, name(p))
+                        : new WrapLabel(LanguageModLoader.getValue("team_sheet_bench_none"));
             }
             slot.setName(BOX_NAME + i);
             table.add(slot).left().width(UiTheme.size("col.wide"));
@@ -89,7 +96,7 @@ public final class BenchSlots {
         Array<Choice> items = new Array<>();
         Choice selected = null;
         for (Player p : eligible) {
-            Choice c = new Choice(p.getId(), name(p) + position(p));
+            Choice c = new Choice(p.getId(), name(p) + position(p, club));
             items.add(c);
             if (p.getId().equals(current)) {
                 selected = c;
@@ -113,9 +120,9 @@ public final class BenchSlots {
         return box;
     }
 
-    private static String position(Player p) {
+    private static String position(Player p, Club club) {
         return p.getPosition() != null
-                ? " (" + LanguageModLoader.getValue(TeamSheetEditor.abbreviationKey(p.getPosition())) + ")" : "";
+                ? " (" + com.rndmodgames.futtoboru.engine.positions.PlaceWords.abbreviation(p, club) + ")" : ""; // POS-c
     }
 
     private static String name(Player p) {

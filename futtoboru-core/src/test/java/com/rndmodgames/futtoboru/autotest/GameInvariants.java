@@ -144,11 +144,11 @@ public final class GameInvariants {
     /**
      * FIX-UNPLAYED90: a fixture played on {@code day}, stopped by the referee for bad light before its score could
      * stand and voided (DarkStops.voidAndReplay): it is back in the scheduled lists, unplayed, on a later day with the
-     * why "darkness". Not a match left unplayed.
+     * why "darkness" (ENG-FOGSTOP: or "fog"). Not a match left unplayed.
      */
     static boolean voidedForDarkness(Match m, LocalDate day) {
         return com.rndmodgames.futtoboru.engine.simulation.DarkStops.voids(m) > 0
-                && com.rndmodgames.futtoboru.engine.simulation.DarkStops.WHY.equals(m.getPostponedWhy())
+                && com.rndmodgames.futtoboru.engine.simulation.DarkStops.isStopWhy(m.getPostponedWhy())
                 && m.getDarkVoidMinute() != null && !Boolean.TRUE.equals(m.getIsPlayed())
                 && m.getMatchDateTime() != null && m.getMatchDateTime().toLocalDate().isAfter(day);
     }
@@ -690,13 +690,15 @@ public final class GameInvariants {
                 }
                 // FIX-UNPLAYED90: the journey to a match stopped for bad light and voided was made and paid on its
                 // first day; the void clears the match's travel (DarkStops.clearPlay), the replay books its own
-                // FIX-ALLIANCE-AM: a match first called off by frost keeps that first day in postponedFrom, so the
-                // voided day may be any day from it up to (not on) the replay (Derby Midland v Newcastle West End: put
-                // off 7 Dec 1889 to the 9th, stopped for bad light on the 9th, replayed the 11th)
+                // FIX-PINS41: a voided match may have been put off before it was stopped (postponedFrom keeps the
+                // first day, not the voided one): its fare is tied to it by the record's tag (Travel.tagOf)
                 if (c.getId().equals(m.getAwayClubId()) && m.getDarkVoids() != null && m.getDarkVoids() > 0
-                        && m.getPostponedFrom() != null && m.getMatchDateTime() != null
-                        && !e.getPeriodStart().toLocalDate().isBefore(m.getPostponedFrom().toLocalDate())
-                        && e.getPeriodStart().toLocalDate().isBefore(m.getMatchDateTime().toLocalDate())) {
+                        && com.rndmodgames.futtoboru.engine.travel.Travel.tagOf(m).equals(e.getTag())) {
+                    return true;
+                }
+                if (c.getId().equals(m.getAwayClubId()) && m.getDarkVoids() != null && m.getDarkVoids() > 0
+                        && m.getPostponedFrom() != null
+                        && m.getPostponedFrom().toLocalDate().equals(e.getPeriodStart().toLocalDate())) {
                     return true;
                 }
                 if (c.getId().equals(m.getHomeClubId()) && m.getMatchType() != null

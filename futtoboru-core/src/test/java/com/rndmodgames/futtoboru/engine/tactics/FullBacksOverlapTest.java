@@ -28,9 +28,9 @@ class FullBacksOverlapTest {
     }
 
     @Test
-    void theSettingIsInTheCatalogueWithStayAsTheNeutralDefault() {
+    void theSettingIsInTheCatalogueWithAsShapeAsTheNeutralDefault() {
         TacticCatalogue.Setting s = CAT.setting("fullBacks");
-        assertEquals("stay", s.defaultId());
+        assertEquals("asShape", s.defaultId()); // TAC66-01
         assertEquals(Integer.valueOf(1958), s.fromSeason());
         TacticCatalogue.Instant stay = s.defaultStep().instant();
         assertEquals(1.0, stay.attack());
@@ -43,7 +43,7 @@ class FullBacksOverlapTest {
         TacticEffect base = compile(TeamShape.FOUR_TWO_FOUR, null, 1965);
         TacticEffect stay = compile(TeamShape.FOUR_TWO_FOUR, "stay", 1965);
         TacticEffect overlap = compile(TeamShape.FOUR_TWO_FOUR, "overlap", 1965);
-        assertEquals("stay", base.step("fullBacks"));
+        assertEquals("asShape", base.step("fullBacks")); // TAC66-01
         assertEquals(base.attack(), stay.attack(), 1e-12);
         assertEquals("overlap", overlap.step("fullBacks"));
         assertTrue(overlap.plays("fullBacks:overlap"));
@@ -54,9 +54,9 @@ class FullBacksOverlapTest {
     }
 
     @Test
-    void before1958OverlapPlaysAsStay() {
+    void before1958OverlapPlaysTheDefault() {
         TacticEffect early = compile(TeamShape.W_M, "overlap", 1957);
-        assertEquals("stay", early.step("fullBacks"));
+        assertEquals("asShape", early.step("fullBacks")); // TAC66-01
         assertEquals(1, early.fallbacks().size());
         assertEquals(compile(TeamShape.W_M, null, 1957).attack(), early.attack(), 1e-12);
     }

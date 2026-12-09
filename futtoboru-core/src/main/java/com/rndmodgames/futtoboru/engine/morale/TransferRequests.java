@@ -71,12 +71,10 @@ public final class TransferRequests {
 
     /** @return his reason for asking, or null when he is content: low spirits (his main cause) or outgrowing the club */
     public static String discontent(SaveGame game, Club club, Player p, LocalDateTime today) {
-        double spirits = Spirits.of(p);
-        if (spirits < BELOW) {
-            return UnrestRequests.reasonOf(game, club, p, today);
-        }
-        if (spirits < NOT_CONTENT && ContractTerms.ability(p) >= meanAbility(club) + OUTGROWN_BY) {
-            return BIGGER_CLUB;
+        // FIX-REQUESTS-FLOOD: low spirits alone are no cause; he names a real one (wage gap, no place, broken promise,
+        // results). Outgrowing the club no longer asks by itself (OUTGROWN_BY/NOT_CONTENT kept for the reason text only).
+        if (Spirits.of(p) < BELOW) {
+            return UnrestRequests.causeOf(game, club, p, today);
         }
         return null;
     }

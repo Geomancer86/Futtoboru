@@ -1,6 +1,11 @@
 package com.rndmodgames.futtoboru.tables.club;
 
+import java.time.LocalDateTime;
+import java.util.HashMap;
+import java.util.HashSet;
 import java.util.List;
+import java.util.Map;
+import java.util.Set;
 
 import com.badlogic.gdx.Game;
 import com.badlogic.gdx.scenes.scene2d.Actor;
@@ -9,7 +14,9 @@ import com.kotcrab.vis.ui.widget.VisScrollPane;
 import com.kotcrab.vis.ui.widget.VisTable;
 import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.engine.jobs.StaffHire;
 import com.rndmodgames.futtoboru.engine.jobs.StaffOverview;
+import com.rndmodgames.futtoboru.engine.jobs.TrainerHiring;
 import com.rndmodgames.futtoboru.engine.jobs.StaffOverview.Row;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.menu.MainMenuManager;
@@ -31,9 +38,16 @@ public class StaffScreenTable extends VisTable {
     public static final String CARD_NAME = "staff-card-";
     public static final String VACANCY_NAME = "staff-vacancy-";
     public static final String HIRE_NAME = "staff-hire-";
+    /** STAFF-HIRE: the short-list button of a vacant post's card, the list's lines and each man's Hire button */
+    public static final String SHORTLIST_NAME = "staff-shortlist-";
+    public static final String CANDIDATE_NAME = "staff-candidate-";
+    public static final String ENGAGE_NAME = "staff-engage-";
 
     private final Game game;
     private final VisTable content = new VisTable(false);
+    /** STAFF-HIRE: the posts whose short list is open, and the committee's last answer for a post */
+    private final Set<String> open = new HashSet<>();
+    private final Map<String, String> answers = new HashMap<>();
 
     public StaffScreenTable(Game parent) {
         super(true);
@@ -70,6 +84,79 @@ public class StaffScreenTable extends VisTable {
         content.add().height(UiTheme.space("lg")).row();
     }
 
+    private SaveGame saveOf() {
+        return game instanceof Futtoboru ? ((Futtoboru) game).getSession().getGame() : null;
+    }
+
+    private Club clubOf() {
+        SaveGame save = saveOf();
+        return save != null ? save.getCurrentClub() : null;
+    }
+
+    /** STAFF-HIRE: "Hire a man now" opens the post's short list in the card; each man has his why line and a Hire button */
+    private void shortlist(VisTable card, Row row, int index, float wide) {
+        SaveGame save = saveOf();
+        Club club = clubOf();
+        String post = row.post();
+        VisTextButton toggle = new VisTextButton(LanguageModLoader.getValue(
+                open.contains(post) ? "staff_hire_hide" : "staff_hire_show"));
+        toggle.setName(SHORTLIST_NAME + index);
+        toggle.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                if (!open.remove(post)) {
+                    open.add(post);
+                }
+                answers.remove(post);
+                updateDynamicComponents();
+            }
+        });
+        card.add(toggle).left().colspan(2).row();
+        String answer = answers.get(post);
+        if (answer != null) {
+            card.add(Cards.prose(answer, "state.warning")).left().colspan(2).width(wide)
+                    .minWidth(WrapLabel.narrowest()).row();
+        }
+        if (!open.contains(post)) {
+            return;
+        }
+        LocalDateTime today = save.getGameDate();
+        List<StaffHire.Candidate> men = StaffHire.candidates(save, club, post, today,
+                Futtoboru.randomOf((Futtoboru) game));
+        if (men.isEmpty()) {
+            card.add(Cards.prose(LanguageModLoader.getValue("staff_hire_nobody"), "text.secondary")).left().colspan(2)
+                    .width(wide).minWidth(WrapLabel.narrowest()).row();
+        }
+        for (int i = 0; i < men.size(); i++) {
+            StaffHire.Candidate man = men.get(i);
+            VisTable line = new VisTable(true);
+            line.setName(CANDIDATE_NAME + index + "-" + i);
+            line.add(Cards.heading(man.name(), "subheading")).left();
+            line.add(PerceptionCard.stars(man.stars())).left().row();
+            line.add(Cards.prose(man.why(), "text.primary")).left().colspan(2).width(wide)
+                    .minWidth(WrapLabel.narrowest()).row();
+            VisTextButton engage = new VisTextButton(LanguageModLoader.getValue("staff_hire_engage"));
+            engage.setName(ENGAGE_NAME + index + "-" + i);
+            engage.addListener(new ChangeListener() {
+                @Override
+                public void changed(ChangeEvent event, Actor actor) {
+                    TrainerHiring.Outcome out = StaffHire.hire(save, club, post, man.id(), today);
+                    if (out.result() == TrainerHiring.Result.ENGAGED) {
+                        open.remove(post);
+                        answers.remove(post);
+                    } else {
+                        answers.put(post, out.result() == TrainerHiring.Result.VOTED_DOWN
+                                ? TrainerHiring.refusalText(save, club, post, man.id(), out)
+                                : LanguageModLoader.getValue("staff_hire_gone"));
+                    }
+                    updateDynamicComponents();
+                }
+            });
+            line.add(engage).left().colspan(2).row();
+            card.add(line).left().colspan(2).padBottom(UiTheme.space("xs")).row();
+        }
+    }
+
     private VisTable card(Row row, int index) {
         VisTable card = Cards.card();
         float wide = UiTheme.size("text.wrap");
@@ -87,6 +174,9 @@ public class StaffScreenTable extends VisTable {
             com.kotcrab.vis.ui.widget.VisLabel line = Cards.prose(row.vacancy(), "text.primary");
             line.setName(VACANCY_NAME + index);
             card.add(line).left().colspan(2).width(wide).minWidth(WrapLabel.narrowest()).row();
+            if (StaffHire.emptyPosts(saveOf(), clubOf()).contains(row.post())) {
+                shortlist(card, row, index, wide);
+            }
             if (row.hireScreen() != null) {
                 VisTextButton hire = new VisTextButton(LanguageModLoader.getValue("staff_overview_hire"));
                 hire.setName(HIRE_NAME + index);

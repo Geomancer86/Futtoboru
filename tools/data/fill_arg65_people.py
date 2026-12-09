@@ -693,9 +693,14 @@ def _upgrade_birth(r: dict, ex: dict, row: dict, squads: list, rep: dict, taken:
     else:
         how = f"tied by the RP-ARG65S overlap list (his exact id) and his article ({span})"
     ex["born"], ex["confidence"] = born, "unverified"
-    ex["sources"] = list(ex["sources"]) + [u for u in (r["article_url"], AFA_PDF) if u not in ex["sources"]]
-    ex["notes"] = (ex.get("notes", "") + f" BIRTH65-ID: identity {how}, not by a sourced birth on the old record; birth {born} "
-                   f"(one full date) from his own article {r['article_url']}, unverified; replaces the placeholder '{was}'.").strip()
+    if tie == "page":  # ARG65S7-DATA: an aggregator club-season page row; the page is the only source added
+        ex["sources"] = list(ex["sources"]) + [u for u in (r["article_url"],) if u not in ex["sources"]]
+        ex["notes"] = (ex.get("notes", "") + f" {S7_TAG}: {S7_NOTE}; birth {born} (full date as printed on the page, "
+                       f"{r['article_url']}) replaces the placeholder '{was}'.").strip()
+    else:
+        ex["sources"] = list(ex["sources"]) + [u for u in (r["article_url"], AFA_PDF) if u not in ex["sources"]]
+        ex["notes"] = (ex.get("notes", "") + f" BIRTH65-ID: identity {how}, not by a sourced birth on the old record; birth {born} "
+                       f"(one full date) from his own article {r['article_url']}, unverified; replaces the placeholder '{was}'.").strip()
     new = old
     m = re.search(r"-(\d{4})(-\d+)?$", old)
     if m and m.group(1) != born[:4]:
@@ -708,7 +713,8 @@ def _upgrade_birth(r: dict, ex: dict, row: dict, squads: list, rep: dict, taken:
         rep.setdefault("renames", []).append((old, new))
         rep.setdefault("_dedupe_rows", []).append({
             "keep": new, "drop": old, "confidence": "certain", "sources": [r["article_url"]], "applied": True,
-            "notes": f"BIRTH65-ID: same man; the id carried a wrong year, born {born} per his own article."})
+            "notes": f"BIRTH65-ID: same man; the id carried a wrong year, born {born} per "
+                     + ("the club-season page." if tie == "page" else "his own article.")})
         for sq in squads:
             sq["players"] = [new if x == old else x for x in sq["players"]]
             for key in ("positions", "ratings"):
@@ -912,6 +918,63 @@ def apply_squad_men(staging: Path = STAGING, write: bool = True) -> dict:
             dpath = proposed / "dedupe.json"
             st.write(dpath, _read(dpath) + rep["_dedupe_rows"])
             st.repoint_merged(staging)  # the renamed man in every other staged season too (1963/1964 Libertadores XIs)
+    return rep
+
+
+S7_FILE = "identities_1965_RP-ARG65S7.json"
+S7_TAG = "ARG65S7-DATA"
+S7_NOTE = ("aggregator club-season page (national-football-teams.com); also in the AFA 1965 line-ups at the club")
+
+
+def apply_s7_upgrades(staging: Path = STAGING, write: bool = True) -> dict:
+    """ARG65S7-DATA: each RP-ARG65S7 row (a national-football-teams.com club-season page) upgrades the SAME club's 1965 line-up
+    man with the same printed name (exact first name + surname, accents folded) to a dated identity: the full birth from the
+    page, the page joins his sources, the id year follows (the pack build aliases the `-u` id to it, number kept). A row with a
+    birth year only adds the page as a source, birth unchanged. Never a name + year link: one record per man, found in that
+    club's squad only. A record with a sourced birth, no such record, or two are held and listed. A second run changes nothing."""
+    path = staging / "proposed" / S7_FILE
+    rep = {"upgraded": [], "sourced": [], "held": [], "linked": []}
+    if not path.exists():
+        return rep
+    people, other_ids, retired = _known_people(staging)
+    sq_path = staging / "seasons" / SEASON / "squads.json"
+    squads = _read(sq_path)
+    rows = {r["club"]: r for r in squads}
+    taken = set(people) | other_ids | retired
+    for r in _read(path)["identities"]:
+        club, row = r["club"], rows.get(r["club"])
+        cands = [m for m in (row or {}).get("players", []) if m in people and people[m].get("generated") is not True
+                 and _same_printed_name(r, people[m])]
+        if len(cands) != 1:
+            rep["held"].append((club, r["printed"], f"{len(cands)} same-named records in the club's 1965 squad"))
+            continue
+        pid = cands[0]
+        ex = people[pid]
+        if r["article_url"] in ex.get("sources", []):
+            continue  # done on an earlier run
+        if not _FULL_DATE.match(str(r.get("birth_date") or "")) or (ex.get("confidence") != "placeholder" and ex.get("born") == r["birth_date"]):
+            why = "the page prints only the birth year" if not r.get("birth_date") else "the record already holds the page's sourced birth date"
+            ex["sources"] = list(ex["sources"]) + [r["article_url"]]
+            ex["notes"] = (ex.get("notes", "") + f" {S7_TAG}: {S7_NOTE}; {why}, so the birth "
+                           f"{ex['born']} is unchanged ({r['article_url']}).").strip()
+            rep["sourced"].append((club, r["printed"], pid))
+            continue
+        if ex.get("confidence") != "placeholder":
+            rep["held"].append((club, r["printed"], f"{pid} has a sourced birth {ex.get('born')} ({ex.get('confidence')}): kept"))
+            continue
+        _upgrade_birth({**r, "position": None}, ex, row, squads, rep, taken, "page")
+        nid = ex["id"]
+        if nid != pid:
+            items = [(nid if k == pid else k, v) for k, v in people.items()]
+            people.clear()
+            people.update(items)
+    if write and (rep["upgraded"] or rep["sourced"]):
+        st.write_people(staging / "people.json", list(people.values()))
+        st.write(sq_path, squads)
+        if rep.get("_dedupe_rows"):
+            dpath = staging / "proposed" / "dedupe.json"
+            st.write(dpath, _read(dpath) + rep["_dedupe_rows"])
+            st.repoint_merged(staging)
     return rep
 
 
@@ -1505,6 +1568,10 @@ def main(argv=None) -> int:
         print(f"  {c}: real {cs['before']} -> {cs['after']}, full births {cs['births_before']} -> {cs['births_after']} "
               f"(+{cs['added']} new, {cs['upgraded']} upgraded, held {cs['held']})")
     print(f"  A.S. undecided ({len(lu['as_undecided'])}): " + "; ".join(f"{c}: {pr} ({n})" for c, pr, n in lu["as_undecided"]))
+    s7 = apply_s7_upgrades(write=not a.dry_run)
+    print(f"{S7_TAG}: {len(s7['upgraded'])} line-up men upgraded, {len(s7['sourced'])} sourced only, {len(s7['held'])} held")
+    for c, p, why in s7["held"]:
+        print(f"  held {c}: {p}: {why}")
     import dedupe_same_man  # noqa: E402  ARG-DEDUPE65: the same-man rules run after every fill, so a re-fill keeps the links
     dd = dedupe_same_man.apply(STAGING, write=not a.dry_run)
     print(f"ARG-DEDUPE65: {len(dd['linked'])} same-man links, {len(dd['near'])} near-misses")

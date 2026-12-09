@@ -75,6 +75,13 @@ public final class UnrestRequests {
     /** Share of AI secretaries that simply refuse (placeholder). */
     static final double AI_REFUSE = 0.2;
 
+    /** FIX-REQUESTS-FLOOD: most letters a club's men may raise in {@link #CAP_DAYS} days, all kinds together (placeholder, D30). */
+    static final int CAP_PER_MONTH = 2;
+    /** The window of that cap, in days (placeholder). */
+    static final int CAP_DAYS = 30;
+    /** A man signed this recently never asks (placeholder). */
+    static final int NEW_SIGNING_DAYS = 56;
+
     private UnrestRequests() {
     }
 
@@ -132,7 +139,8 @@ public final class UnrestRequests {
                 p.setLowSince(today);
                 continue;
             }
-            if (made != null || ChronoUnit.DAYS.between(p.getLowSince(), today) < LOW_DAYS || !mayWrite(game, club, p, today)) {
+            if (made != null || ChronoUnit.DAYS.between(p.getLowSince(), today) < LOW_DAYS || !mayWrite(game, club, p, today)
+                    || causeOf(game, club, p, today) == null) {
                 continue;
             }
             RandomSource r = root.fork("unrest:" + club.getId() + ":" + p.getId() + ":" + today.toLocalDate());
@@ -145,9 +153,48 @@ public final class UnrestRequests {
         return made;
     }
 
+    /** FIX-REQUESTS-FLOOD: his real cause (wage, left out, broken promise, results), or null: low spirits alone are no cause. */
+    static String causeOf(SaveGame game, Club club, Player p, LocalDateTime today) {
+        String why = reasonOf(game, club, p, today);
+        return GENERAL.equals(why) ? null : why;
+    }
+
+    /** A man picked for the club's last match, or signed lately, never asks. */
+    static boolean settledOrPicked(Club club, Player p, LocalDateTime today) {
+        var c = club.getContractForPlayer(p.getId());
+        if (c != null && c.getStartDate() != null && ChronoUnit.DAYS.between(c.getStartDate(), today) < NEW_SIGNING_DAYS) {
+            return true;
+        }
+        Match last = null;
+        if (club.getPlayedMatches() != null) {
+            for (Match m : club.getPlayedMatches()) {
+                if (m != null && m.getMatchDateTime() != null && !m.getMatchDateTime().isAfter(today)
+                        && (last == null || m.getMatchDateTime().isAfter(last.getMatchDateTime()))) {
+                    last = m;
+                }
+            }
+        }
+        if (last == null) {
+            return false;
+        }
+        boolean home = club.getId() != null && club.getId().equals(last.getHomeClubId());
+        TeamSheet sheet = home ? last.getHomeSheet() : last.getAwaySheet();
+        return sheet != null && sheet.slotOf(p.getId()) >= 0;
+    }
+
     static boolean mayWrite(SaveGame game, Club club, Player p, LocalDateTime today) {
         if (p.getAwayUntil() != null || club.getPlayers().size() <= MidSeasonRelease.MIN_MEN
-                || club.getContractForPlayer(p.getId()) == null) {
+                || club.getContractForPlayer(p.getId()) == null || settledOrPicked(club, p, today)) {
+            return false;
+        }
+        int lately = 0;
+        for (UnrestRequest q : game.getUnrestRequests()) {
+            if (club.getId().equals(q.getClubId()) && q.getRaisedOn() != null
+                    && ChronoUnit.DAYS.between(q.getRaisedOn(), today) < CAP_DAYS && !q.getRaisedOn().isAfter(today)) {
+                lately++;
+            }
+        }
+        if (lately >= CAP_PER_MONTH) {
             return false;
         }
         for (UnrestRequest q : game.getUnrestRequests()) {

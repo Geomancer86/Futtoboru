@@ -216,7 +216,7 @@ public final class LoansCard {
         VisLabel name = new WrapLabel(TeamSheets.nameOf(p));
         name.setEllipsis(true);
         row.add(name).left().width(UiTheme.size("col.label"));
-        VisLabel pos = new WrapLabel(p.getPosition() != null ? text(p.getPosition().labelKey()) : "-");
+        VisLabel pos = new WrapLabel(p.getPosition() != null ? com.rndmodgames.futtoboru.engine.positions.PlaceWords.name(p) : "-");
         pos.setColor(UiTheme.color("text.secondary"));
         row.add(pos).left();
         row.add(new WrapLabel(text(Perception.bandKey(view)))).left();

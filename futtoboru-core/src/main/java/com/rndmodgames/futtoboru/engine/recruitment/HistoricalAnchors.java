@@ -154,9 +154,10 @@ public final class HistoricalAnchors {
     /** The player's club is the buyer: a letter tells the secretary the man is to be had; signing him is his choice. */
     private static void letterToPlayer(SaveGame game, Anchor a, Club seller, Club mine, Player p, LocalDateTime now) {
         String name = CandidateSources.name(p.getPerson());
-        Signings.post(game, mine, now, MSG_MOVE, LanguageModLoader.format("anchor_title", name, seller.getName()),
+        Signings.postAbout(game, mine, now, MSG_MOVE, LanguageModLoader.format("anchor_title", name, seller.getName()),
                 LanguageModLoader.format("anchor_body", name, seller.getName())
-                        + (a.feeText() != null ? "\n\n" + LanguageModLoader.format("anchor_fee", a.feeText()) : ""));
+                        + (a.feeText() != null ? "\n\n" + LanguageModLoader.format("anchor_fee", a.feeText()) : ""),
+                p, seller);
         Log.info(Log.ENGINE_GAME, "HistoricalAnchors", "anchor " + a.id() + ": letter to the player, " + a.person() + " is to be had");
     }
 

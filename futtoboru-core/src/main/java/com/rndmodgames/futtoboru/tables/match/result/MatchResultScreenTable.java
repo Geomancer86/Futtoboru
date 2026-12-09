@@ -1123,6 +1123,7 @@ public class MatchResultScreenTable extends VisTable {
         addFact(facts, LanguageModLoader.getValue("match_venue"), venueName);
         addFact(facts, LanguageModLoader.getValue("match_type_label"), matchType);
         addFact(facts, LanguageModLoader.getValue("match_attendance"), attendance);
+        addGateFacts(facts, match, homeClub); // POST-MATCH-GATE: the secretary's own home matches only
         if (ground != null && ground.getCapacity() != null) {
             // STARS-04 (D46): the ground's size as a word (and its stars), the figure only with "Show figures"
             addFact(facts, LanguageModLoader.getValue("match_capacity"), com.rndmodgames.futtoboru.tables.club.GroundRating
@@ -1282,11 +1283,13 @@ public class MatchResultScreenTable extends VisTable {
         SaveGame save = game.getSession().getGame();
         MatchOfficials.Crew crew = MatchOfficials.of(save, match);
         java.util.Map<String, Integer> seen = MatchOfficials.exposure(save, save.getCurrentClub());
-        OfficialsCard.addRow(facts, LanguageModLoader.getValue("official_referee"), crew.referee(), save.getCurrentClub(), seen);
+        java.util.Map<String, Integer> season = MatchOfficials.exposureInSeasonOf(save, save.getCurrentClub(), match);
+        OfficialsCard.addRow(facts, LanguageModLoader.getValue("official_referee"), crew.referee(), save.getCurrentClub(), seen,
+                season);
         OfficialsCard.addRow(facts, OfficialsCard.umpireLabel(homeClub, crew.linesmen()), crew.homeUmpire(),
-                save.getCurrentClub(), seen);
+                save.getCurrentClub(), seen, season);
         OfficialsCard.addRow(facts, OfficialsCard.umpireLabel(awayClub, crew.linesmen()), crew.awayUmpire(),
-                save.getCurrentClub(), seen);
+                save.getCurrentClub(), seen, season);
     }
 
     /** MD-01h: the full-time lines of the captain and the trainer; empty when the match is not the secretary's */
@@ -1455,6 +1458,34 @@ public class MatchResultScreenTable extends VisTable {
         MatchPreviewData.Forecast f = MatchPreviewData.forecast(new MatchWeather(surfaces[in.surface()], in.wetness()));
         return LanguageModLoader.format("match_weather_value", LanguageModLoader.getValue(f.skyKey()),
                 LanguageModLoader.getValue(f.groundKey()));
+    }
+
+    /** POST-MATCH-GATE: the name of the gate-money fact value and of the assistant's note (tests) */
+    static final String GATE_NAME = "result-gate-money";
+    static final String GATE_NOTE_NAME = "result-gate-note";
+
+    /** POST-MATCH-GATE: for the secretary's home match, the gate money and the assistant's crowd note (display only). */
+    private void addGateFacts(VisTable facts, Match match, Club homeClub) {
+        com.rndmodgames.futtoboru.system.SaveGame save = game.getSession().getGame();
+        if (save == null || homeClub == null || homeClub != save.getCurrentClub() || NeutralVenues.isNeutral(match)
+                || match.getMatchRevenue() == null || match.getAttendance() == null) {
+            return;
+        }
+        com.rndmodgames.futtoboru.engine.finances.GateNote.Note note =
+                com.rndmodgames.futtoboru.engine.finances.GateNote.of(save, homeClub, match);
+        WrapLabel money = new WrapLabel(com.rndmodgames.futtoboru.engine.finances.GateNote.gateText(homeClub, match));
+        money.setName(GATE_NAME);
+        facts.add(CompetitionUi.dim(LanguageModLoader.getValue("pmg_gate_label"))).left().width(UiTheme.size("col.long"))
+                .padTop(UiTheme.space("xxs"));
+        facts.add(money).left().padTop(UiTheme.space("xxs")).row();
+        if (note != null) {
+            WrapLabel words = WrapLabel.wrapped(com.rndmodgames.futtoboru.engine.finances.GateNote.words(homeClub, note));
+            words.setName(GATE_NOTE_NAME);
+            facts.add(CompetitionUi.dim(LanguageModLoader.getValue("pmg_note_label"))).left().top()
+                    .width(UiTheme.size("col.long")).padTop(UiTheme.space("xxs"));
+            // POL-23b: the assistant's crowd note is a sentence: it wraps in what the picture leaves
+            facts.add(words).left().growX().minWidth(WrapLabel.narrowest()).padTop(UiTheme.space("xxs")).row();
+        }
     }
 
     /** a label/value line of the match facts */

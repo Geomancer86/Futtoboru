@@ -115,7 +115,7 @@ def test_h06_everton_hughes_derby_placeholder_with_longson_anchor():
     assert fp.pick(rows, "everton", True)[0]["name"] == "E. Holland Hughes"
     # no general "later start wins": a two-row conflict at a club not on the list stays unset (placeholder)
     assert fp.pick(rows, "some-other-club", True) == (None, None)
-    assert fp.pick(rows)[0]["name"] == "E. Holland Hughes"  # managers keep the old last-row pick
+    assert fp.pick(rows) == (None, None)  # MGR-DECIDED: managers follow the same rule
 
 
 def test_sourced_chairmen_rp17d_e_replace_generated():
@@ -130,3 +130,14 @@ def test_sourced_chairmen_rp17d_e_replace_generated():
     # RP-17c's presidente and missed-manager rows are not chairmen
     assert setup["grimsby-town"]["chairmanSource"]["kind"] == "generated"
     assert fp.parse_range("1965-06") == (date(1965, 6, 1), date(1965, 6, 30))
+
+
+def test_mgr_decided_two_different_men_in_post_stay_unset():
+    """MGR-DECIDED: two different managers both proven in post on 21 Aug 1965 set NEITHER; the same man printed
+    twice is no conflict; DECIDED_MANAGERS starts empty."""
+    row = lambda n, f, t: {"nameAsPrinted": n, "from": f, "to": t}  # noqa: E731
+    two = [row("A", "1 July 1964", "1 June 1966"), row("B", "1 January 1965", "1 June 1967")]
+    assert fp.pick(two, "nowhere") == (None, None) and len(fp.conflicting(two)) == 2
+    same = [row("A", "1 July 1964", "1 June 1966"), row("A", "1 January 1965", "1 June 1967")]
+    assert fp.pick(same, "nowhere")[0]["nameAsPrinted"] == "A"
+    assert fp.DECIDED_MANAGERS == {}

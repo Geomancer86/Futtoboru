@@ -71,7 +71,7 @@ public final class OppositionData {
 
     /** The whole card. {@code why} is null when their last match left no why line. */
     public record Card(String clubName, TeamShape shape, ClubStyle style, List<Man> eleven, Text form,
-            List<Text> results, Text why, List<Text> toFear, List<Text> out) {
+            List<Text> results, Text why, List<Text> toFear, List<Text> out, List<Player> named) {
 
         /** @return the hub's one line for step 1: "Preston North End, 2-3-5 (Combination). Unbeaten in their last 4." */
         public Text hubLine() {
@@ -134,7 +134,27 @@ public final class OppositionData {
         return new Card(opponent.getName(), sheet != null ? sheet.getShape() : null,
                 sheet != null ? sheet.getStyle() : null, eleven, form(MatchPreviewData.recentForm(opponent)), results,
                 why(opponent, last.isEmpty() ? null : last.get(last.size() - 1), clubName),
-                toFear(opponent, season, fanTier), out(opponent));
+                toFear(opponent, season, fanTier), out(opponent), named(opponent, season, fanTier));
+    }
+
+    /** POL-25: the men the fear and out lines name (scorer, favourite, the men out), one entry each, for their links. */
+    static List<Player> named(Club club, String season, ToIntFunction<Player> fanTier) {
+        List<Player> men = new ArrayList<>();
+        for (Named n : fearEntries(club, season, fanTier)) {
+            if (!men.contains(n.man())) {
+                men.add(n.man());
+            }
+        }
+        for (Named n : outEntries(club)) {
+            if (!men.contains(n.man())) {
+                men.add(n.man());
+            }
+        }
+        return men;
+    }
+
+    /** a line of the card and the man it names */
+    record Named(Player man, Text text) {
     }
 
     /** Their last {@code n} played matches with a score, oldest first (as {@link MatchPreviewData#recentForm}). */
@@ -232,6 +252,17 @@ public final class OppositionData {
      */
     static List<Text> toFear(Club club, String season, ToIntFunction<Player> fanTier) {
         List<Text> out = new ArrayList<>();
+        for (Named n : fearEntries(club, season, fanTier)) {
+            out.add(n.text());
+        }
+        if (out.isEmpty()) {
+            out.add(Text.of("opp_fear_none"));
+        }
+        return out;
+    }
+
+    private static List<Named> fearEntries(Club club, String season, ToIntFunction<Player> fanTier) {
+        List<Named> out = new ArrayList<>();
         Map<Long, Player> squad = TeamSheets.squadById(club);
         Map<Long, Integer> goals = new LinkedHashMap<>();
         if (club.getPlayedMatches() != null && club.getId() != null) {
@@ -262,8 +293,8 @@ public final class OppositionData {
         if (top != null) {
             int n = goals.get(top);
             String name = TeamSheets.nameOf(squad.get(top));
-            out.add(n == 1 ? Text.of("opp_fear_scorer_one", name)
-                    : Text.of("opp_fear_scorer", name, GameFormat.integer(n)));
+            out.add(new Named(squad.get(top), n == 1 ? Text.of("opp_fear_scorer_one", name)
+                    : Text.of("opp_fear_scorer", name, GameFormat.integer(n))));
         }
         Player favourite = null;
         int best = FAVOURITE_TIER - 1;
@@ -277,10 +308,8 @@ public final class OppositionData {
             }
         }
         if (favourite != null) {
-            out.add(Text.of("opp_fear_favourite", TeamSheets.nameOf(favourite), Text.of(HistoryFacts.tierKey(best))));
-        }
-        if (out.isEmpty()) {
-            out.add(Text.of("opp_fear_none"));
+            out.add(new Named(favourite, Text.of("opp_fear_favourite", TeamSheets.nameOf(favourite),
+                    Text.of(HistoryFacts.tierKey(best)))));
         }
         return out;
     }
@@ -288,16 +317,24 @@ public final class OppositionData {
     /** Who cannot play and why ("Ross: injured"); "nobody known to be out" otherwise. */
     static List<Text> out(Club club) {
         List<Text> out = new ArrayList<>();
+        for (Named n : outEntries(club)) {
+            out.add(n.text());
+        }
+        if (out.isEmpty()) {
+            out.add(Text.of("opp_out_none"));
+        }
+        return out;
+    }
+
+    private static List<Named> outEntries(Club club) {
+        List<Named> out = new ArrayList<>();
         List<Player> men = new ArrayList<>(TeamSheets.squadById(club).values());
         men.sort(Comparator.comparing(Player::getId));
         for (Player p : men) {
             Availability.Reason r = TeamSheets.reasonOut(p);
             if (r != Availability.Reason.AVAILABLE) {
-                out.add(Text.of("opp_out_line", TeamSheets.nameOf(p), Text.of(r.labelKey())));
+                out.add(new Named(p, Text.of("opp_out_line", TeamSheets.nameOf(p), Text.of(r.labelKey()))));
             }
-        }
-        if (out.isEmpty()) {
-            out.add(Text.of("opp_out_none"));
         }
         return out;
     }
