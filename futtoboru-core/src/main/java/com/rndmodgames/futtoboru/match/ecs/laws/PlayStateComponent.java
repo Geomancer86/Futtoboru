@@ -89,6 +89,14 @@ public final class PlayStateComponent implements Component, HashedComponent {
      */
     public long deadTicksThisHalf, addedFirst, addedSecond;
     public boolean addedDecided;
+    /**
+     * TAC66-08: the ticks a leading side added to its own dead balls ({@code ai.LeadPlay}): this half's (counted from
+     * 1898, the referee adds a share back) and each side's in the match, and each side's cautions for wasting time
+     * (where the era takes names). All stay 0, and out of the state hash, unless a side ahead plays "when ahead".
+     */
+    public long wastedTicksThisHalf;
+    public final long[] wastedTicks = new long[2];
+    public final int[] wasteCautions = new int[2];
 
     /** RULE-EFF2: the tick the second half begins (the first half and its added time). */
     public long secondHalfFrom() {
@@ -211,6 +219,14 @@ public final class PlayStateComponent implements Component, HashedComponent {
             h.mix("play.addedFirst", addedFirst);
             h.mix("play.addedSecond", addedSecond);
             h.mix("play.addedDecided", addedDecided ? 1 : 0);
+        }
+        if (wastedTicks[0] != 0 || wastedTicks[1] != 0 || wasteCautions[0] != 0 || wasteCautions[1] != 0
+                || wastedTicksThisHalf != 0) { // TAC66-08: only a side ahead playing "when ahead"
+            h.mix("play.wastedThisHalf", wastedTicksThisHalf);
+            h.mix("play.wastedHome", wastedTicks[0]);
+            h.mix("play.wastedAway", wastedTicks[1]);
+            h.mix("play.wasteCautionsHome", wasteCautions[0]);
+            h.mix("play.wasteCautionsAway", wasteCautions[1]);
         }
     }
 }

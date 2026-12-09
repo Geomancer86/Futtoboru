@@ -156,6 +156,31 @@ public final class LawsParams {
     /** Before a kick-off after a goal or at half-time, s (D). */
     public double kickOffDelaySeconds = 10.0;
 
+    // ---- TAC66-08: the side that leads takes its time (the catalogue's leadPlay row) --------------------------------
+
+    /**
+     * TAC66-08 (placeholder D30): seconds a side ahead adds to each of its own dead balls per unit of the tactic's
+     * {@code keepBall} knob (it takes its time over a throw-in or a goal kick), on top of {@code restartDelayS}.
+     */
+    public double keepBallDelaySeconds = 2.0;
+    /**
+     * TAC66-08 (placeholder D30): from IFAB 1898 ({@link RulesProfile#addedTime}) the share of the time a leading side
+     * wasted at its dead balls (the delay above {@link #restartDelaySeconds}) that the referee adds back; the rest of
+     * the dead time keeps {@link #addedTimeShare}. Both under {@link #addedTimeMaxSeconds}.
+     */
+    public double wastedTimeShare = 0.5;
+    /**
+     * TAC66-08: the referee cautions a time-waster (takes his name), from the era's {@code rules.timeWastingCaution}
+     * (dated data, {@code PhysicsParams#withEra}); false: he only adds the time back.
+     */
+    public boolean timeWastingCaution;
+    /** TAC66-08 (placeholder D30): the chance one slowed dead ball draws a caution where the era takes names. */
+    public double wasteCautionChance = 0.08;
+    /** TAC66-08 (placeholder D30): the most cautions for time-wasting one side takes in a match (no more draws). */
+    public int maxWasteCautions = 2;
+    /** TAC66-08 (placeholder D30): a cautioned side keeps this share of its time-wasting delay for each caution. */
+    public double cautionedDelayShare = 0.5;
+
     /** CAL-E: a copy with every field of this one. */
     public LawsParams copy() {
         LawsParams to = new LawsParams();
@@ -191,6 +216,8 @@ public final class LawsParams {
                 && p(advantageShare) && p(addedTimeShare) && addedTimeMaxSeconds >= 0
                 && p(instinctiveHandballEvidence), "appeals");
         req(restartDelaySeconds >= 0 && kickOffDelaySeconds >= 0, "restart delays");
+        req(keepBallDelaySeconds >= 0 && maxWasteCautions >= 0 && p(wastedTimeShare) && p(wasteCautionChance) && p(cautionedDelayShare),
+                "time-wasting");
         req(p(penaltyAwardShare), "penalty award share");
         return this;
     }

@@ -2155,6 +2155,32 @@
     ]
   },
   {
+    "id": "ifab-1938-caution-time-wasting",
+    "kind": "rule",
+    "authority": "ifab",
+    "announced": "1938-06-01",
+    "effective": "1938-09-01",
+    "dateCertainty": "year",
+    "effects": [
+      {
+        "param": "rules.timeWastingCaution",
+        "op": "set",
+        "value": true
+      }
+    ],
+    "message": {
+      "key": "era.ifab-1938-caution-time-wasting",
+      "silent": true
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)"
+    ],
+    "notes": "TAC66-08 (D84 Q-5): placeholder (D30): from the 1938 rewrite of the Laws the referee takes the name of a player who wastes time (a caution for ungentlemanly conduct, spoken: no cards before 1970); the date is the rewrite's, not researched for time-wasting. Read by the ECS engine (PhysicsParams.withEra, LawsSystem): a leading side that slows its dead balls may be cautioned, and a cautioned side wastes less. Unscoped (IFAB)."
+  },
+  {
     "id": "league-1939-numbered-shirts",
     "kind": "equipment",
     "authority": "football-league",
