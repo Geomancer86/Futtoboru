@@ -38,7 +38,8 @@ class LetterHelpTest {
         assertFalse(rows.isEmpty(), "the help file loads");
         Set<String> kinds = new HashSet<>();
         for (DataRecord r : rows) {
-            assertTrue(kinds.add(r.str("letter")), "one line per kind: " + r.str("letter"));
+            String kind = r.str("letter") != null ? r.str("letter") : r.str("kindPrefix") + "*" + r.str("kindSuffix");
+            assertTrue(kinds.add(kind), "one line per kind: " + kind);
             String key = r.str("text");
             String words = LanguageModLoader.getValue(key);
             assertNotEquals(key, words, key + " resolves");
@@ -107,5 +108,26 @@ class LetterHelpTest {
     @Test
     void anOldSaveWithNoSeenKindsStartsEmpty() {
         assertTrue(new SaveGame().getSeenLetterKinds().isEmpty());
+    }
+
+    /** QOL-B3a: the prefix rows cover the families built at runtime, each with a truthful lapse line. */
+    @Test
+    void theRuntimeBuiltFamiliesTakeTheirPrefixRowAndAnExactRowWins() {
+        GameData data = GameData.loadDefault();
+        String council = LetterHelp.textKey(data, com.rndmodgames.futtoboru.engine.era.Council.FA.msgInvite());
+        assertEquals("letter_help_council_invite", council);
+        assertEquals("letter_help_council_question",
+                LetterHelp.textKey(data, com.rndmodgames.futtoboru.engine.era.Council.FA.msgQuestion()));
+        assertNull(LetterHelp.textKey(data, com.rndmodgames.futtoboru.engine.era.Council.FA.msgResult()),
+                "the result letter asks nothing");
+        assertEquals("letter_help_committee_invite", LetterHelp.textKey(data, "COMMITTEE_INVITE"), "exact wins");
+        assertEquals("letter_help_preseason", LetterHelp.textKey(data, "PRESEASON_TRAINING"));
+        assertEquals("letter_help_preseason", LetterHelp.textKey(data, "PRESEASON_REMINDER"));
+        assertEquals("letter_help_trainer_applicants",
+                LetterHelp.textKey(data, com.rndmodgames.futtoboru.engine.jobs.TrainerHiring.MSG_APPLICANTS));
+        assertNull(LetterHelp.textKey(data, "STAFF_POST_APPLICANTS"));
+        SaveGame game = new SaveGame();
+        assertNotNull(LetterHelp.take(data, game, letter("PRESEASON_REGISTER")));
+        assertNull(LetterHelp.take(data, game, letter("PRESEASON_REGISTER")), "shows once");
     }
 }

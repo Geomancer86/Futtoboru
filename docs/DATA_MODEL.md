@@ -732,6 +732,12 @@ The first time the secretary opens a letter of a kind in a career, the inbox sho
 from the desk: ..."); the kind is then saved as seen (`SaveGame.seenLetterKinds`, optional, no save version bump) and
 shows no help again. A kind with no record shows none. `validate.py` checks the kind is a known message type, the key
 exists, and the line says "If you do nothing:". Engine: `LetterHelp`.
+**Prefix form (QOL-B3a):** a kind whose type is built at runtime (`PRESEASON_` + item id; a seat's `<prefix>_INVITE` /
+`_QUESTION`) has a row with `kindPrefix` (UPPER_CASE, ends in `_`) and optional `kindSuffix` (starts with `_`) in place
+of `letter`; exactly one of the two forms per row. The row covers every type that starts with the prefix and ends with the
+suffix; an exact `letter` row wins over a prefix row. `validate.py` checks the prefix is a literal of the main Java
+(`"PRESEASON_"`, or its lower-case stem `"council"`, the seat's bundle prefix the engine upper-cases) and the suffix is one too.
+Keys for these rows are in `fragments/en_uk/QOL-B3a.properties`.
 
 ## Rename log
 | Date | Kind | Old id | New id | Why | Approved by |
