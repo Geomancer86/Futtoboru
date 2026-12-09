@@ -18174,13 +18174,13 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
     },
-    "ground": "instituto-atletico-central-cordoba-ground",
     "currency": "ars-mn",
     "balance": 2645000,
     "wageBill": 9521000,
     "socios": 8500,
     "manager": "francisco-soriva-1922",
-    "president": "luis-zumelzu-1908"
+    "president": "luis-zumelzu-1908",
+    "ground": "instituto-atletico-central-cordoba-ground"
   },
   {
     "club": "club-atletico-general-paz-juniors",
@@ -19042,13 +19042,13 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
     },
-    "ground": "club-atletico-tucuman-ground",
     "currency": "ars-mn",
     "balance": 2645000,
     "wageBill": 9521000,
     "socios": 8500,
     "manager": "jose-diaz-1909",
-    "president": "vicente-canteli-1919"
+    "president": "vicente-canteli-1919",
+    "ground": "club-atletico-tucuman-ground"
   },
   {
     "club": "sportivo-guzman-1965",
@@ -20344,13 +20344,13 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
     },
-    "ground": "club-atletico-central-norte-salta-ground",
     "currency": "ars-mn",
     "balance": 2645000,
     "wageBill": 9521000,
     "socios": 8500,
     "manager": "alberto-cucchiaroni-1913",
-    "president": "ennis-vivaldo-1899"
+    "president": "ennis-vivaldo-1899",
+    "ground": "club-atletico-central-norte-salta-ground"
   },
   {
     "club": "argentinos-del-norte-salta-1965",
