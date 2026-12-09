@@ -1,0 +1,11 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1976,1,deportivo-espanol-buenos-aires,18,10,6,2,31,15,26,Clasificó a la Zona Campeonato,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_C_1976_(Argentina)
+1976,2,deportivo-armenio-ar-unresolved,18,10,5,3,44,20,25,Clasificó a la Zona Campeonato,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_C_1976_(Argentina)
+1976,3,argentino-de-quilmes,18,8,6,4,27,19,22,Clasificó a la Zona Campeonato,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_C_1976_(Argentina)
+1976,4,barracas-central,18,7,7,4,32,23,21,Clasificó a la Zona Campeonato,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_C_1976_(Argentina)
+1976,5,fenix-buenos-aires-1965,18,6,5,7,18,24,17,"Disputó un desempate para determinar a qué zona clasificaría; RSSSF 1976 (arg76) lists Victoriano Arenas 5th and Fenix 6th on 17 points each; the page lists Fenix 5th but prints that Victoriano Arenas won the playoff for the last Zona Campeonato place (desempate-por-el-5to-puesto, 27 Jul 1976)",SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_C_1976_(Argentina)
+1976,6,victoriano-arenas-1965,18,7,3,8,23,31,17,Disputó un desempate para determinar a qué zona clasificaría; see Fenix row: page order vs RSSSF order on equal points; Arenas won the 5th-place playoff 2-2 (9-8 on penalties),SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_C_1976_(Argentina)
+1976,7,villa-san-carlos-ar-unresolved,18,6,3,9,24,32,15,Debió disputar la Zona Descenso,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_C_1976_(Argentina)
+1976,8,brown-de-adrogue-1965,18,4,5,9,31,38,13,Debió disputar la Zona Descenso,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_C_1976_(Argentina)
+1976,9,deportivo-riestra,18,3,7,8,18,31,13,Debió disputar la Zona Descenso,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_C_1976_(Argentina)
+1976,10,club-tristan-suarez,18,2,7,9,14,29,11,Debió disputar la Zona Descenso,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_C_1976_(Argentina)
