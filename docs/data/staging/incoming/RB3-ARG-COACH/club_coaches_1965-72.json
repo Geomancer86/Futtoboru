@@ -17,7 +17,7 @@
  },
  {
   "club": "argentinos-juniors",
-  "person": "jose-antonio-morales-u",
+  "person": "jose-antonio-morales-argentinos-juniors-coach",
   "nameAsPrinted": "José Antonio Morales",
   "from": "1965-10-03",
   "to": "1966-04-10",
@@ -29,7 +29,7 @@
    "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf#page=10"
   ],
   "confidence": "unverified",
-  "notes": "other DTs printed in between: Jorge Elmer Banki 1965-11-07"
+  "notes": "other DTs printed in between: Jorge Elmer Banki 1965-11-07; possibleSameAs jose-antonio-morales-u (develop): same club, same printed name; not linked: no printed link"
  },
  {
   "club": "argentinos-juniors",
@@ -49,7 +49,7 @@
  },
  {
   "club": "argentinos-juniors",
-  "person": "jose-antonio-morales-u",
+  "person": "jose-antonio-morales-argentinos-juniors-coach",
   "nameAsPrinted": "José Antonio Morales",
   "from": "1967-04-16",
   "to": "1967-04-16",
@@ -60,7 +60,7 @@
    "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=17"
   ],
   "confidence": "unverified",
-  "notes": ""
+  "notes": "possibleSameAs jose-antonio-morales-u (develop): same club, same printed name; not linked: no printed link"
  },
  {
   "club": "argentinos-juniors",
@@ -128,7 +128,7 @@
  },
  {
   "club": "argentinos-juniors",
-  "person": "jose-antonio-morales-u",
+  "person": "jose-antonio-morales-argentinos-juniors-coach",
   "nameAsPrinted": "José Antonio Morales",
   "from": "1968-04-07",
   "to": "1968-04-07",
@@ -139,7 +139,7 @@
    "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=15"
   ],
   "confidence": "unverified",
-  "notes": ""
+  "notes": "possibleSameAs jose-antonio-morales-u (develop): same club, same printed name; not linked: no printed link"
  },
  {
   "club": "argentinos-juniors",
@@ -396,7 +396,7 @@
  },
  {
   "club": "banfield-athletic-club",
-  "person": "benicio-jose-acosta-u",
+  "person": "benicio-jose-acosta-banfield-athletic-club-coach",
   "nameAsPrinted": "Benicio José Acosta",
   "from": "1965-04-18",
   "to": "1965-07-04",
@@ -408,7 +408,7 @@
    "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf#page=24"
   ],
   "confidence": "unverified",
-  "notes": ""
+  "notes": "possibleSameAs benicio-jose-acosta-u (develop): same club, same printed name; not linked: no printed link"
  },
  {
   "club": "banfield-athletic-club",
@@ -507,7 +507,7 @@
  },
  {
   "club": "banfield-athletic-club",
-  "person": "benicio-jose-acosta-u",
+  "person": "benicio-jose-acosta-banfield-athletic-club-coach",
   "nameAsPrinted": "Benicio José Acosta",
   "from": "1969-02-23",
   "to": "1969-06-29",
@@ -519,7 +519,7 @@
    "https://www.historical-lineups.com/wp-content/uploads/2019/11/1969.pdf#page=46"
   ],
   "confidence": "unverified",
-  "notes": ""
+  "notes": "possibleSameAs benicio-jose-acosta-u (develop): same club, same printed name; not linked: no printed link"
  },
  {
   "club": "banfield-athletic-club",
@@ -742,7 +742,7 @@
  },
  {
   "club": "boca-juniors",
-  "person": "nestor-rossi-1925",
+  "person": "nestor-raul-rossi-boca-juniors-coach",
   "nameAsPrinted": "Néstor Raúl Rossi",
   "from": "1965-04-18",
   "to": "1966-04-03",
@@ -755,7 +755,7 @@
    "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Boca_Juniors"
   ],
   "confidence": "sourced",
-  "notes": "es Wikipedia coach list names him at the club in these years (years only)"
+  "notes": "es Wikipedia coach list names him at the club in these years (years only); possibleSameAs nestor-rossi-1925 (develop): same club, same printed name; not linked: no printed link"
  },
  {
   "club": "boca-juniors",
@@ -776,7 +776,7 @@
  },
  {
   "club": "boca-juniors",
-  "person": "nestor-rossi-1925",
+  "person": "nestor-raul-rossi-boca-juniors-coach",
   "nameAsPrinted": "Néstor Raúl Rossi",
   "from": "1966-05-08",
   "to": "1966-10-02",
@@ -789,7 +789,7 @@
    "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Boca_Juniors"
   ],
   "confidence": "sourced",
-  "notes": "es Wikipedia coach list names him at the club in these years (years only); other DTs printed in between: Adolfo Alfredo Pedernera 1966-08-21"
+  "notes": "es Wikipedia coach list names him at the club in these years (years only); other DTs printed in between: Adolfo Alfredo Pedernera 1966-08-21; possibleSameAs nestor-rossi-1925 (develop): same club, same printed name; not linked: no printed link"
  },
  {
   "club": "boca-juniors",
@@ -1046,7 +1046,7 @@
  },
  {
   "club": "chacarita-juniors",
-  "person": "juan-jose-pizzuti-1927",
+  "person": "juan-jose-pizzuti-chacarita-juniors-coach",
   "nameAsPrinted": "Juan José Pizzuti",
   "from": "1965-04-18",
   "to": "1965-09-12",
@@ -1058,7 +1058,7 @@
    "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf#page=27"
   ],
   "confidence": "unverified",
-  "notes": ""
+  "notes": "possibleSameAs juan-jose-pizzuti-1927 (develop): same club, same printed name; not linked: no printed link"
  },
  {
   "club": "chacarita-juniors",
@@ -1077,7 +1077,7 @@
  },
  {
   "club": "chacarita-juniors",
-  "person": "benicio-jose-acosta-u",
+  "person": "benicio-jose-acosta-chacarita-juniors-coach",
   "nameAsPrinted": "Benicio José Acosta",
   "from": "1965-09-26",
   "to": "1966-06-05",
@@ -1089,7 +1089,7 @@
    "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf#page=23"
   ],
   "confidence": "unverified",
-  "notes": ""
+  "notes": "possibleSameAs benicio-jose-acosta-u (develop): same club, same printed name; not linked: no printed link"
  },
  {
   "club": "chacarita-juniors",
@@ -1475,7 +1475,7 @@
  },
  {
   "club": "club-atletico-atlanta",
-  "person": "luis-raul-cardoso-u",
+  "person": "luis-raul-cardoso-club-atletico-atlanta-coach",
   "nameAsPrinted": "Luis Raúl Cardoso",
   "from": "1965-04-25",
   "to": "1965-12-19",
@@ -1487,7 +1487,7 @@
    "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf#page=46"
   ],
   "confidence": "unverified",
-  "notes": ""
+  "notes": "possibleSameAs luis-raul-cardoso-u (develop): same club, same printed name; not linked: no printed link"
  },
  {
   "club": "club-atletico-atlanta",
@@ -1904,7 +1904,7 @@
  },
  {
   "club": "club-atletico-huracan",
-  "person": "ernesto-bernardo-cucchiaroni-u",
+  "person": "ernesto-bernardo-cucchiaroni-club-atletico-huracan-coach",
   "nameAsPrinted": "Ernesto Bernardo Cucchiaroni",
   "from": "1965-04-18",
   "to": "1965-10-10",
@@ -1916,11 +1916,11 @@
    "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf#page=32"
   ],
   "confidence": "unverified",
-  "notes": "other DTs printed in between: Julio Elías Musimessi 1965-09-19"
+  "notes": "other DTs printed in between: Julio Elías Musimessi 1965-09-19; possibleSameAs ernesto-bernardo-cucchiaroni-u (develop): same club, same printed name; not linked: no printed link"
  },
  {
   "club": "club-atletico-huracan",
-  "person": "emilio-baldonedo-u",
+  "person": "emilio-baldonedo-club-atletico-huracan-coach",
   "nameAsPrinted": "Emilio Baldonedo",
   "from": "1965-10-17",
   "to": "1966-05-15",
@@ -1932,7 +1932,7 @@
    "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf#page=18"
   ],
   "confidence": "unverified",
-  "notes": ""
+  "notes": "possibleSameAs emilio-baldonedo-u (develop): same club, same printed name; not linked: no printed link"
  },
  {
   "club": "club-atletico-huracan",
@@ -1984,7 +1984,7 @@
  },
  {
   "club": "club-atletico-huracan",
-  "person": "emilio-baldonedo-u",
+  "person": "emilio-baldonedo-club-atletico-huracan-coach",
   "nameAsPrinted": "Emilio Baldonedo",
   "from": "1967-04-10",
   "to": "1967-09-24",
@@ -1996,7 +1996,7 @@
    "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=101"
   ],
   "confidence": "unverified",
-  "notes": ""
+  "notes": "possibleSameAs emilio-baldonedo-u (develop): same club, same printed name; not linked: no printed link"
  },
  {
   "club": "club-atletico-huracan",
@@ -2207,7 +2207,7 @@
  },
  {
   "club": "club-atletico-huracan",
-  "person": "emilio-baldonedo-u",
+  "person": "emilio-baldonedo-club-atletico-huracan-coach",
   "nameAsPrinted": "Emilio Baldonedo",
   "from": "1971-11-07",
   "to": "1971-11-21",
@@ -2219,7 +2219,7 @@
    "https://www.historical-lineups.com/wp-content/uploads/2019/11/1971.pdf#page=130"
   ],
   "confidence": "unverified",
-  "notes": ""
+  "notes": "possibleSameAs emilio-baldonedo-u (develop): same club, same printed name; not linked: no printed link"
  },
  {
   "club": "club-atletico-huracan",
@@ -2239,7 +2239,7 @@
  },
  {
   "club": "club-atletico-independiente",
-  "person": "manuel-giudice-1917",
+  "person": "manuel-jose-giudice-club-atletico-independiente-coach",
   "nameAsPrinted": "Manuel José Giúdice",
   "from": "1965-04-18",
   "to": "1965-10-10",
@@ -2252,11 +2252,11 @@
    "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Independiente"
   ],
   "confidence": "sourced",
-  "notes": "es Wikipedia coach list names him at the club in these years (years only); other DTs printed in between: Antonio Mario Imbelloni 1965-05-25; Antonio Mario Imbelloni 1965-05-29; Vicente De la Mata 1965-07-18; Vicente De la Mata 1965-09-12"
+  "notes": "es Wikipedia coach list names him at the club in these years (years only); other DTs printed in between: Antonio Mario Imbelloni 1965-05-25; Antonio Mario Imbelloni 1965-05-29; Vicente De la Mata 1965-07-18; Vicente De la Mata 1965-09-12; possibleSameAs manuel-giudice-1917 (develop): same club, same printed name; not linked: no printed link"
  },
  {
   "club": "club-atletico-independiente",
-  "person": "vicente-de-la-mata-u",
+  "person": "vicente-de-la-mata-club-atletico-independiente-coach",
   "nameAsPrinted": "Vicente De la Mata",
   "from": "1965-10-17",
   "to": "1965-12-19",
@@ -2269,7 +2269,7 @@
    "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Independiente"
   ],
   "confidence": "unverified",
-  "notes": "not on the es Wikipedia coach list read (list omits short spells); other DTs printed in between: José D’Amico 1965-12-04"
+  "notes": "not on the es Wikipedia coach list read (list omits short spells); other DTs printed in between: José D’Amico 1965-12-04; possibleSameAs vicente-de-la-mata-u (develop): same club, same printed name; not linked: no printed link"
  },
  {
   "club": "club-atletico-independiente",
@@ -2425,7 +2425,7 @@
  },
  {
   "club": "club-atletico-independiente",
-  "person": "manuel-giudice-1917",
+  "person": "manuel-jose-giudice-club-atletico-independiente-coach",
   "nameAsPrinted": "Manuel José Giúdice",
   "from": "1970-03-22",
   "to": "1970-07-27",
@@ -2438,7 +2438,7 @@
    "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Independiente"
   ],
   "confidence": "differs",
-  "notes": "es Wikipedia lists him at the club only (1963, 1966); the AFA chronicle prints him 1970-03-22..1970-07-27"
+  "notes": "es Wikipedia lists him at the club only (1963, 1966); the AFA chronicle prints him 1970-03-22..1970-07-27; possibleSameAs manuel-giudice-1917 (develop): same club, same printed name; not linked: no printed link"
  },
  {
   "club": "club-atletico-independiente",
@@ -4170,7 +4170,7 @@
  },
  {
   "club": "estudiantes-la-plata",
-  "person": "osvaldo-zubeldia-1926",
+  "person": "osvaldo-juan-zubeldia-estudiantes-la-plata-coach",
   "nameAsPrinted": "Osvaldo Juan Zubeldía",
   "from": "1965-04-18",
   "to": "1969-09-28",
@@ -4183,7 +4183,7 @@
    "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Estudiantes_de_La_Plata"
   ],
   "confidence": "sourced",
-  "notes": "es Wikipedia coach list names him at the club in these years (years only); other DTs printed in between: Juan Eulogio Urriolabeitia 1968-12-15; Juan Eulogio Urriolabeitia 1969-09-07"
+  "notes": "es Wikipedia coach list names him at the club in these years (years only); other DTs printed in between: Juan Eulogio Urriolabeitia 1968-12-15; Juan Eulogio Urriolabeitia 1969-09-07; possibleSameAs osvaldo-zubeldia-1926 (develop): same club, same printed name; not linked: no printed link"
  },
  {
   "club": "estudiantes-la-plata",
@@ -4204,7 +4204,7 @@
  },
  {
   "club": "estudiantes-la-plata",
-  "person": "osvaldo-zubeldia-1926",
+  "person": "osvaldo-juan-zubeldia-estudiantes-la-plata-coach",
   "nameAsPrinted": "Osvaldo Juan Zubeldía",
   "from": "1969-11-02",
   "to": "1970-12-16",
@@ -4217,7 +4217,7 @@
    "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Estudiantes_de_La_Plata"
   ],
   "confidence": "sourced",
-  "notes": "es Wikipedia coach list names him at the club in these years (years only)"
+  "notes": "es Wikipedia coach list names him at the club in these years (years only); possibleSameAs osvaldo-zubeldia-1926 (develop): same club, same printed name; not linked: no printed link"
  },
  {
   "club": "estudiantes-la-plata",
@@ -4387,7 +4387,7 @@
  },
  {
   "club": "ferro-carril-oeste",
-  "person": "pedro-dellacha-1924",
+  "person": "pedro-rodolfo-dellacha-ferro-carril-oeste-coach",
   "nameAsPrinted": "Pedro Rodolfo Dellacha",
   "from": "1965-04-18",
   "to": "1965-12-19",
@@ -4399,7 +4399,7 @@
    "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf#page=46"
   ],
   "confidence": "unverified",
-  "notes": ""
+  "notes": "possibleSameAs pedro-dellacha-1924 (develop): same club, same printed name; not linked: no printed link"
  },
  {
   "club": "ferro-carril-oeste",
@@ -4706,7 +4706,7 @@
  },
  {
   "club": "gimnasia-y-esgrima-la-plata",
-  "person": "alejandro-galan-1912",
+  "person": "alejandro-jim-lopez-galan-gimnasia-y-esgrima-la-plata-coach",
   "nameAsPrinted": "Alejandro \"Jim López\" Galán",
   "from": "1965-04-18",
   "to": "1965-05-25",
@@ -4718,7 +4718,7 @@
    "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf#page=16"
   ],
   "confidence": "unverified",
-  "notes": ""
+  "notes": "possibleSameAs alejandro-galan-1912 (develop): same club, same printed name; not linked: no printed link"
  },
  {
   "club": "gimnasia-y-esgrima-la-plata",
@@ -4737,7 +4737,7 @@
  },
  {
   "club": "gimnasia-y-esgrima-la-plata",
-  "person": "horacio-amable-torres-u",
+  "person": "horacio-amable-torres-gimnasia-y-esgrima-la-plata-coach",
   "nameAsPrinted": "Horacio Amable Torres",
   "from": "1965-06-13",
   "to": "1965-12-19",
@@ -4749,7 +4749,7 @@
    "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf#page=46"
   ],
   "confidence": "unverified",
-  "notes": ""
+  "notes": "possibleSameAs horacio-amable-torres-u (develop): same club, same printed name; not linked: no printed link"
  },
  {
   "club": "gimnasia-y-esgrima-la-plata",
@@ -5085,7 +5085,7 @@
  },
  {
   "club": "newells-old-boys",
-  "person": "geronimo-diaz-1905",
+  "person": "geronimo-diaz-newells-old-boys-coach",
   "nameAsPrinted": "Gerónimo Díaz",
   "from": "1965-04-18",
   "to": "1965-05-25",
@@ -5098,7 +5098,7 @@
    "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Newell's_Old_Boys"
   ],
   "confidence": "sourced",
-  "notes": "es Wikipedia coach list names him at the club in these years (years only)"
+  "notes": "es Wikipedia coach list names him at the club in these years (years only); possibleSameAs geronimo-diaz-1905 (develop): same club, same printed name; not linked: no printed link"
  },
  {
   "club": "newells-old-boys",
@@ -5118,7 +5118,7 @@
  },
  {
   "club": "newells-old-boys",
-  "person": "angel-tulio-zof-1928",
+  "person": "angel-tulio-zof-newells-old-boys-coach",
   "nameAsPrinted": "Angel Tulio Zof",
   "from": "1965-06-13",
   "to": "1967-07-16",
@@ -5131,7 +5131,7 @@
    "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Newell's_Old_Boys"
   ],
   "confidence": "sourced",
-  "notes": "es Wikipedia coach list names him at the club in these years (years only)"
+  "notes": "es Wikipedia coach list names him at the club in these years (years only); possibleSameAs angel-tulio-zof-1928 (develop): same club, same printed name; not linked: no printed link"
  },
  {
   "club": "newells-old-boys",
@@ -5203,7 +5203,7 @@
  },
  {
   "club": "newells-old-boys",
-  "person": "angel-tulio-zof-1928",
+  "person": "angel-tulio-zof-newells-old-boys-coach",
   "nameAsPrinted": "Angel Tulio Zof",
   "from": "1969-02-23",
   "to": "1969-05-18",
@@ -5216,7 +5216,7 @@
    "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Newell's_Old_Boys"
   ],
   "confidence": "differs",
-  "notes": "es Wikipedia lists him at the club only (1965, 1967); the AFA chronicle prints him 1969-02-23..1969-05-18"
+  "notes": "es Wikipedia lists him at the club only (1965, 1967); the AFA chronicle prints him 1969-02-23..1969-05-18; possibleSameAs angel-tulio-zof-1928 (develop): same club, same printed name; not linked: no printed link"
  },
  {
   "club": "newells-old-boys",
@@ -5555,7 +5555,7 @@
  },
  {
   "club": "platense",
-  "person": "antonio-faldutti-u",
+  "person": "antonio-faldutti-platense-coach",
   "nameAsPrinted": "Antonio Faldutti",
   "from": "1965-04-18",
   "to": "1965-12-19",
@@ -5567,7 +5567,7 @@
    "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf#page=46"
   ],
   "confidence": "unverified",
-  "notes": ""
+  "notes": "possibleSameAs antonio-faldutti-u (develop): same club, same printed name; not linked: no printed link"
  },
  {
   "club": "platense",
@@ -6121,7 +6121,7 @@
  },
  {
   "club": "racing-club-avellaneda",
-  "person": "jose-garcia-perez-1921",
+  "person": "jose-manuel-garcia-perez-racing-club-avellaneda-coach",
   "nameAsPrinted": "José Manuel García Pérez",
   "from": "1965-04-18",
   "to": "1965-06-13",
@@ -6134,11 +6134,11 @@
    "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Racing_Club"
   ],
   "confidence": "sourced",
-  "notes": "es Wikipedia coach list names him at the club in these years (years only); other DTs printed in between: José Manuel Pérez García 1965-05-09; Remigio Iriondo 1965-05-25"
+  "notes": "es Wikipedia coach list names him at the club in these years (years only); other DTs printed in between: José Manuel Pérez García 1965-05-09; Remigio Iriondo 1965-05-25; possibleSameAs jose-garcia-perez-1921 (develop): same club, same printed name; not linked: no printed link"
  },
  {
   "club": "racing-club-avellaneda",
-  "person": "juan-carlos-gimenez-u",
+  "person": "juan-carlos-gimenez-racing-club-avellaneda-coach",
   "nameAsPrinted": "Juan Carlos Giménez",
   "from": "1965-06-17",
   "to": "1965-07-18",
@@ -6151,7 +6151,7 @@
    "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Racing_Club"
   ],
   "confidence": "unverified",
-  "notes": "not on the es Wikipedia coach list read (list omits short spells)"
+  "notes": "not on the es Wikipedia coach list read (list omits short spells); possibleSameAs juan-carlos-gimenez-u (develop): same club, same printed name; not linked: no printed link"
  },
  {
   "club": "racing-club-avellaneda",
@@ -6171,7 +6171,7 @@
  },
  {
   "club": "racing-club-avellaneda",
-  "person": "juan-jose-pizzuti-1927",
+  "person": "juan-jose-pizzuti-racing-club-avellaneda-coach",
   "nameAsPrinted": "Juan José Pizzuti",
   "from": "1965-09-19",
   "to": "1969-12-14",
@@ -6184,7 +6184,7 @@
    "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Racing_Club"
   ],
   "confidence": "sourced",
-  "notes": "es Wikipedia coach list names him at the club in these years (years only)"
+  "notes": "es Wikipedia coach list names him at the club in these years (years only); possibleSameAs juan-jose-pizzuti-1927 (develop): same club, same printed name; not linked: no printed link"
  },
  {
   "club": "racing-club-avellaneda",
@@ -6340,7 +6340,7 @@
  },
  {
   "club": "river-plate-buenos-aires",
-  "person": "renato-cesarini-1916",
+  "person": "renato-cesarini-river-plate-buenos-aires-coach",
   "nameAsPrinted": "Renato Cesarini",
   "from": "1965-04-18",
   "to": "1966-12-04",
@@ -6353,7 +6353,7 @@
    "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_River_Plate"
   ],
   "confidence": "sourced",
-  "notes": "es Wikipedia coach list names him at the club in these years (years only)"
+  "notes": "es Wikipedia coach list names him at the club in these years (years only); possibleSameAs renato-cesarini-1916 (develop): same club, same printed name; not linked: no printed link"
  },
  {
   "club": "river-plate-buenos-aires",
@@ -6525,7 +6525,7 @@
  },
  {
   "club": "rosario-central",
-  "person": "jose-damico-1914",
+  "person": "jose-d-amico-rosario-central-coach",
   "nameAsPrinted": "José D’Amico",
   "from": "1965-04-18",
   "to": "1965-06-20",
@@ -6538,7 +6538,7 @@
    "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Rosario_Central"
   ],
   "confidence": "sourced",
-  "notes": "es Wikipedia coach list names him at the club in these years (years only)"
+  "notes": "es Wikipedia coach list names him at the club in these years (years only); possibleSameAs jose-damico-1914 (develop): same club, same printed name; not linked: no printed link"
  },
  {
   "club": "rosario-central",
@@ -6559,7 +6559,7 @@
  },
  {
   "club": "rosario-central",
-  "person": "jose-maria-casullo-u",
+  "person": "jose-maria-casullo-rosario-central-coach",
   "nameAsPrinted": "José María Casullo",
   "from": "1965-09-26",
   "to": "1965-12-19",
@@ -6572,7 +6572,7 @@
    "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Rosario_Central"
   ],
   "confidence": "sourced",
-  "notes": "es Wikipedia coach list names him at the club in these years (years only)"
+  "notes": "es Wikipedia coach list names him at the club in these years (years only); possibleSameAs jose-maria-casullo-u (develop): same club, same printed name; not linked: no printed link"
  },
  {
   "club": "rosario-central",
@@ -6762,7 +6762,7 @@
  },
  {
   "club": "san-lorenzo-de-almagro",
-  "person": "nicolas-palma-u",
+  "person": "nicolas-palma-san-lorenzo-de-almagro-coach",
   "nameAsPrinted": "Nicolás Palma",
   "from": "1965-04-18",
   "to": "1965-05-02",
@@ -6775,11 +6775,11 @@
    "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_San_Lorenzo_de_Almagro"
   ],
   "confidence": "sourced",
-  "notes": "es Wikipedia coach list names him at the club in these years (years only)"
+  "notes": "es Wikipedia coach list names him at the club in these years (years only); possibleSameAs nicolas-palma-u (develop): same club, same printed name; not linked: no printed link"
  },
  {
   "club": "san-lorenzo-de-almagro",
-  "person": "roberto-resquin-1929",
+  "person": "roberto-resquin-san-lorenzo-de-almagro-coach",
   "nameAsPrinted": "Roberto Resquín",
   "from": "1965-05-09",
   "to": "1965-06-27",
@@ -6792,11 +6792,11 @@
    "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_San_Lorenzo_de_Almagro"
   ],
   "confidence": "unverified",
-  "notes": "not on the es Wikipedia coach list read (list omits short spells)"
+  "notes": "not on the es Wikipedia coach list read (list omits short spells); possibleSameAs roberto-resquin-1929 (develop): same club, same printed name; not linked: no printed link"
  },
  {
   "club": "san-lorenzo-de-almagro",
-  "person": "juan-carlos-lorenzo-1922",
+  "person": "juan-carlos-lorenzo-san-lorenzo-de-almagro-coach",
   "nameAsPrinted": "Juan Carlos Lorenzo",
   "from": "1965-07-04",
   "to": "1966-04-24",
@@ -6809,7 +6809,7 @@
    "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_San_Lorenzo_de_Almagro"
   ],
   "confidence": "sourced",
-  "notes": "es Wikipedia coach list names him at the club in these years (years only)"
+  "notes": "es Wikipedia coach list names him at the club in these years (years only); possibleSameAs juan-carlos-lorenzo-1922 (develop): same club, same printed name; not linked: no printed link"
  },
  {
   "club": "san-lorenzo-de-almagro",
@@ -7034,7 +7034,7 @@
  },
  {
   "club": "san-lorenzo-de-almagro",
-  "person": "juan-carlos-lorenzo-1922",
+  "person": "juan-carlos-lorenzo-san-lorenzo-de-almagro-coach",
   "nameAsPrinted": "Juan Carlos Lorenzo",
   "from": "1972-03-26",
   "to": "1972-12-10",
@@ -7047,7 +7047,7 @@
    "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_San_Lorenzo_de_Almagro"
   ],
   "confidence": "sourced",
-  "notes": "es Wikipedia coach list names him at the club in these years (years only)"
+  "notes": "es Wikipedia coach list names him at the club in these years (years only); possibleSameAs juan-carlos-lorenzo-1922 (develop): same club, same printed name; not linked: no printed link"
  },
  {
   "club": "san-lorenzo-mar-del-plata-1965",
@@ -7146,7 +7146,7 @@
  },
  {
   "club": "velez-sarsfield",
-  "person": "jorge-ismael-ruiz-1911",
+  "person": "jorge-ismael-ruiz-velez-sarsfield-coach",
   "nameAsPrinted": "Jorge Ismael Ruíz",
   "from": "1965-04-18",
   "to": "1965-12-19",
@@ -7158,7 +7158,7 @@
    "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf#page=46"
   ],
   "confidence": "unverified",
-  "notes": ""
+  "notes": "possibleSameAs jorge-ismael-ruiz-1911 (develop): same club, same printed name; not linked: no printed link"
  },
  {
   "club": "velez-sarsfield",
@@ -7305,7 +7305,7 @@
  },
  {
   "club": "velez-sarsfield",
-  "person": "jorge-ismael-ruiz-1911",
+  "person": "jorge-ismael-ruiz-velez-sarsfield-coach",
   "nameAsPrinted": "Jorge Ismael Ruíz",
   "from": "1970-03-22",
   "to": "1970-05-03",
@@ -7317,7 +7317,7 @@
    "https://www.historical-lineups.com/wp-content/uploads/2019/11/1970.pdf#page=18"
   ],
   "confidence": "unverified",
-  "notes": ""
+  "notes": "possibleSameAs jorge-ismael-ruiz-1911 (develop): same club, same printed name; not linked: no printed link"
  },
  {
   "club": "velez-sarsfield",

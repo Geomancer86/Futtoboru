@@ -39,3 +39,6 @@
 1. Second reads for the 41 other clubs (es Wikipedia coach annexes, one per club; RSSSF).
 2. Births for the 341 new persons (non-Wikidata pages printing a full date).
 3. Fold into `staff/anchors.json` style in-season changes for 1965 (develop has 1965 only).
+
+## Re-key (PM fix, B3 handover)
+The 38 spells that reused develop person ids (27 persons) now each have a NEW person `<name>-<club id>-coach` in people.json (368 persons) with `possibleSameAs` = the develop id (same club, same printed name; not linked: no printed link).
