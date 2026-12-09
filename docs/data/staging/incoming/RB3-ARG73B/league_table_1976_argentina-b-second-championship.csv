@@ -1,0 +1,20 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1976,1,club-atletico-lanus,37,18,11,8,67,40,47,Promotion Tournament,SRC:https://www.rsssf.org/tablesa/arg2-76.html
+1976,2,club-almirante-brown,37,18,10,9,58,45,46,Promotion Tournament,SRC:https://www.rsssf.org/tablesa/arg2-76.html
+1976,3,club-atletico-tigre,37,17,11,9,53,42,45,Promotion Tournament,SRC:https://www.rsssf.org/tablesa/arg2-76.html
+1976,4,villa-dalmine,37,17,10,10,70,50,44,Promotion Tournament,SRC:https://www.rsssf.org/tablesa/arg2-76.html
+1976,5,central-cordoba-rosario,37,13,17,7,49,31,43,Promotion Tournament,SRC:https://www.rsssf.org/tablesa/arg2-76.html
+1976,6,club-atletico-los-andes,37,15,13,9,65,53,43,Promotion Tournament,SRC:https://www.rsssf.org/tablesa/arg2-76.html
+1976,7,club-almagro,37,14,14,9,63,53,42,,SRC:https://www.rsssf.org/tablesa/arg2-76.html
+1976,8,talleres-remedios-de-escalada,37,12,18,7,46,40,42,,SRC:https://www.rsssf.org/tablesa/arg2-76.html
+1976,9,nueva-chicago,37,13,13,11,55,52,39,,SRC:https://www.rsssf.org/tablesa/arg2-76.html
+1976,10,arsenal-de-sarandi,37,11,14,12,47,45,36,,SRC:https://www.rsssf.org/tablesa/arg2-76.html
+1976,11,club-deportivo-moron,37,12,12,13,58,62,36,,SRC:https://www.rsssf.org/tablesa/arg2-76.html
+1976,12,estudiantes-buenos-aires,37,9,18,10,47,54,36,,SRC:https://www.rsssf.org/tablesa/arg2-76.html
+1976,13,club-el-porvenir,37,8,17,12,55,62,33,playoff,SRC:https://www.rsssf.org/tablesa/arg2-76.html
+1976,14,sportivo-dock-sud,37,10,13,14,41,51,33,playoff,SRC:https://www.rsssf.org/tablesa/arg2-76.html
+1976,15,club-atletico-sarmiento-junin,37,9,14,14,53,69,32,to Relegation Group,SRC:https://www.rsssf.org/tablesa/arg2-76.html
+1976,16,flandria-1965,37,10,11,16,61,73,31,to Relegation Group,SRC:https://www.rsssf.org/tablesa/arg2-76.html
+1976,17,deportivo-italiano-buenos-aires,37,5,17,15,38,63,27,to Relegation Group,SRC:https://www.rsssf.org/tablesa/arg2-76.html
+1976,18,comunicaciones-buenos-aires-1965,37,11,2,24,50,76,24,to Relegation Group,SRC:https://www.rsssf.org/tablesa/arg2-76.html
+1976,19,club-atletico-defensores-de-belgrano,37,4,9,24,49,75,17,to Relegation Group,SRC:https://www.rsssf.org/tablesa/arg2-76.html

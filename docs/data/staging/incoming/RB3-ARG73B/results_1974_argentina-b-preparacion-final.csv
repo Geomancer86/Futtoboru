@@ -1,0 +1,7 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+1974-10-26,central-cordoba-rosario,nueva-chicago,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-74.html,Rosario Central,preparacion-final,1,
+1974-10-26,club-atletico-union-santa-fe,club-atletico-temperley,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-74.html,Sarmiento (Junín),preparacion-final,1,
+1974-11-02,nueva-chicago,club-atletico-temperley,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-74.html,Ferro Carril Oeste,preparacion-final,2,
+1974-11-02,central-cordoba-rosario,club-atletico-union-santa-fe,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-74.html,Rosario Central,preparacion-final,2,
+1974-11-08,club-atletico-temperley,central-cordoba-rosario,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-74.html,Huracán,preparacion-final,3,
+1974-11-08,nueva-chicago,club-atletico-union-santa-fe,0,4,,SRC:https://www.rsssf.org/tablesa/arg2-74.html,Ferro Carril Oeste,preparacion-final,3,
