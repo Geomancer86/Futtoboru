@@ -35,8 +35,9 @@ import com.rndmodgames.localization.LanguageModLoader;
  * ({@code gamedata/core/internationals/home_championship.json}) each country's selectors call up the best men of its
  * nationality playing for the game's clubs, every club alike (D31). {@link #NOTICE_DAYS} before the match the man is
  * chosen and his club's secretary gets a letter naming the match, the day and a why line ("Ross is wanted for
- * Scotland against England at Kennington Oval, London"); on the day itself he is away ({@link Availability.Reason#CALLED_UP})
- * and gains {@link #REPUTATION_GAIN}; the day after, the call-up is cleared. The choice draws no random numbers:
+ * Scotland against England at Kennington Oval, London"); from the assemble to the release day of his away window
+ * (NAT-05, {@link AwayWindows}; the match day alone by default) he is away ({@link Availability.Reason#CALLED_UP}),
+ * gaining {@link #REPUTATION_GAIN} as he leaves; the day after, the call-up is cleared. The choice draws no random numbers:
  * the same world gives the same men.
  */
 public final class CallUps {
@@ -122,6 +123,17 @@ public final class CallUps {
      */
     public static List<Pick> daily(SaveGame game, LocalDateTime today, MessageManager messages, List<Fixture> fixtures,
             Function<String, String> countryName) {
+        return daily(game, today, messages, fixtures, countryName, AwayWindows.current());
+    }
+
+    /**
+     * NAT-05 (D88): as above, each man away from his window's assemble day to its release day ({@link AwayWindows}):
+     * the letter goes {@link #NOTICE_DAYS} before the assemble day, he is away (and gains his standing) from the
+     * assemble day, and back the day after the release day.
+     */
+    public static List<Pick> daily(SaveGame game, LocalDateTime today, MessageManager messages, List<Fixture> fixtures,
+            Function<String, String> countryName, AwayWindows windows) {
+        AwayWindows w = windows != null ? windows : AwayWindows.NONE;
         List<Pick> picked = new ArrayList<>();
         if (game == null || today == null || fixtures == null || fixtures.isEmpty()) {
             return picked;
@@ -131,7 +143,7 @@ public final class CallUps {
         Set<String> chosen = new HashSet<>();
         for (Club club : clubs) {
             for (Player p : squad(club)) {
-                if (p.getCallUpDate() != null && p.getCallUpDate().toLocalDate().isBefore(day)) {
+                if (p.getCallUpDate() != null && p.callUpAwayUntil().isBefore(day)) {
                     p.setCallUp(null, null);
                 }
                 if (p.getCallUpMatch() != null) {
@@ -141,7 +153,10 @@ public final class CallUps {
         }
         List<Club> pool = null;
         for (Fixture f : fixtures) {
-            if (f.date().isBefore(day) || f.date().isAfter(day.plusDays(NOTICE_DAYS)) || chosen.contains(f.id())) {
+            AwayWindows.Span home = w.span(f, f.home());
+            AwayWindows.Span away = w.span(f, f.away());
+            LocalDate assemble = home.assemble().isBefore(away.assemble()) ? home.assemble() : away.assemble();
+            if (f.date().isBefore(day) || assemble.isAfter(day.plusDays(NOTICE_DAYS)) || chosen.contains(f.id())) {
                 continue;
             }
             pool = pool != null ? pool : withMen(game, clubs);
@@ -149,6 +164,10 @@ public final class CallUps {
             picks.addAll(choose(pool, f, f.away()));
             for (Pick pick : picks) {
                 pick.player().setCallUp(f.date().atStartOfDay(), f.id());
+                AwayWindows.Span span = pick.country().equals(f.home()) ? home : away;
+                boolean matchDayOnly = span.assemble().equals(f.date()) && span.release().equals(f.date());
+                pick.player().setCallUpWindow(matchDayOnly ? null : span.assemble().atStartOfDay(),
+                        matchDayOnly ? null : span.release().atStartOfDay()); // NAT-05: null = the old one-day save
                 if (messages != null && pick.club() == game.getCurrentClub()) {
                     messages.deliverMessage(letter(pick, countryName));
                 }
@@ -157,7 +176,8 @@ public final class CallUps {
         }
         for (Club club : clubs) {
             for (Player p : squad(club)) {
-                if (p.getCallUpDate() != null && p.getCallUpDate().toLocalDate().equals(day) && !p.isCallUpActive()) {
+                if (p.getCallUpDate() != null && !day.isBefore(p.callUpAwayFrom()) && !day.isAfter(p.callUpAwayUntil())
+                        && !p.isCallUpActive()) {
                     p.setCallUpActive(true);
                     Person person = p.getPerson();
                     if (person != null && p.getInjury() == null) { // a man hurt since the letter does not play

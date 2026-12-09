@@ -164,6 +164,12 @@ public class GameData {
             "acceleration", "jumping", "dexterity", "concentration", "courage", "determination", "leadership",
             "perception", "positioning", "teamwork"));
     static final Map<String, Set<String>> ENUMS = new HashMap<>();
+
+    /** NAT-05: the values of a schema enum (empty when unknown), e.g. {@code national_match_kind}. */
+    public static Set<String> enumValues(String name) {
+        Set<String> v = ENUMS.get(name);
+        return v == null ? Set.of() : java.util.Collections.unmodifiableSet(v);
+    }
     static {
         ENUMS.put("confidence", new TreeSet<>(Arrays.asList("verified", "unverified", "placeholder")));
         ENUMS.put("occupation_category", new TreeSet<>(Arrays.asList("TEXTILE", "RAILWAY", "MINING", "CONSTRUCTION",

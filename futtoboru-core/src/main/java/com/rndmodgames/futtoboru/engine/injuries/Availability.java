@@ -135,9 +135,17 @@ public final class Availability {
                     player.getDefectorBarUntil().toLocalDate());
             return new Status(Reason.DEFECTOR_BAR, null, (int) Math.max(1, left));
         }
-        if (player != null && player.getCallUpDate() != null && (date == null ? player.isCallUpActive()
-                : date.toLocalDate().equals(player.getCallUpDate().toLocalDate()))) {
-            return new Status(Reason.CALLED_UP, null, 1);
+        // NAT-05 (D88): away with his country from the assemble day to the release day (the match day alone when
+        // his call-up has no window)
+        if (player != null && player.getCallUpDate() != null) {
+            java.time.LocalDate from = player.callUpAwayFrom();
+            java.time.LocalDate until = player.callUpAwayUntil();
+            if (date == null ? player.isCallUpActive()
+                    : !date.toLocalDate().isBefore(from) && !date.toLocalDate().isAfter(until)) {
+                long left = date == null ? 1
+                        : java.time.temporal.ChronoUnit.DAYS.between(date.toLocalDate(), until) + 1;
+                return new Status(Reason.CALLED_UP, null, (int) Math.max(1, left));
+            }
         }
         if (injury == null || injury.getUntil() == null || date == null) {
             return AVAILABLE;
@@ -153,7 +161,7 @@ public final class Availability {
     /**
      * Today's availability without a date: he is out while he has an injury record (the daily recovery clears it on
      * the day he is fit, before that day's matches), he is suspended by the club (DIS-01, cleared the day after the
-     * match he is left out of), he is away with his country (CALL-UP, the match day only) or his registration is pending (R-07: approved on the day, before
+     * match he is left out of), he is away with his country (CALL-UP; NAT-05: from the assemble to the release day) or his registration is pending (R-07: approved on the day, before
      * that day's matches). Used by G-01 {@code TeamSheets.isAvailable}.
      */
     public static boolean isAvailable(Player player) {
