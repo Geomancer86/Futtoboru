@@ -28,7 +28,9 @@ class Engrev1516Tests extends BaseTest {
     void onlyTheOwnLeagueSendsItsDraw() {
         EngineTestWorld world = new EngineTestWorld(application, 4);
         Club mine = world.club(0);
-        world.game.setCurrentClub(mine);
+        com.rndmodgames.futtoboru.data.Person owner = new com.rndmodgames.futtoboru.data.Person();
+        owner.setCurrentClubId(mine.getId());
+        world.game.setOwner(owner);
         assertTrue(ScriptsManager.leagueDrawConcernsPlayer(world.game, world.league));
         League other = new League();
         other.setName("Elsewhere");

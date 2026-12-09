@@ -609,7 +609,7 @@ public final class Signings {
      * ENGREV-15: the letter's body key: "short of a side" only when the club really had fewer men than a side
      * (MidSeasonRelease.MIN_MEN); with more men it lacked a line to field its shape.
      */
-    static String keptBodyKey(int menBefore) {
+    public static String keptBodyKey(int menBefore) {
         return menBefore < com.rndmodgames.futtoboru.engine.contracts.MidSeasonRelease.MIN_MEN
                 ? "scotreg_kept_eleven_body" : "engrev15_kept_shape_body";
     }
