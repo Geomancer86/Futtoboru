@@ -27,3 +27,7 @@ Search results (no fitbastats season URL surfaced):
 
 ## Recommendation
 Nothing to build from these sources; the birth-bearing databases that surfaced all block automated fetches. Identity rule for any later build: only pages that name the man at the club in 1965-66 (the URL-season sites above would satisfy it, but are blocked). Keep the 1965-66 Div 2 and Scottish shortfall on the existing sourced routes (club histories, Wikipedia squad/season pages, museum/archive pages).
+
+## Fold (RP-SRC65, 2026-12-09)
+- `incoming/RP-SRC65/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.
