@@ -5,6 +5,7 @@ import java.util.List;
 
 import com.badlogic.gdx.graphics.Color;
 import com.badlogic.gdx.graphics.g2d.Batch;
+import com.badlogic.gdx.scenes.scene2d.Actor;
 import com.badlogic.gdx.scenes.scene2d.ui.WidgetGroup;
 import com.badlogic.gdx.scenes.scene2d.utils.Drawable;
 import com.badlogic.gdx.utils.Align;
@@ -30,7 +31,7 @@ public class TacticBoard extends WidgetGroup {
             MAN = "tactic-man-", ROLE = "tactic-role-";
 
     /** One place of the shape: where it stands and what to write on its disc (all text is read from the model). */
-    public record Slot(int index, double depth, double lateral, String place, String man, String role) {
+    public record Slot(int index, double depth, double lateral, String place, String man, String role, Long manId) {
     }
 
     /** What the board draws: the shape's name and its eleven slots. */
@@ -46,6 +47,7 @@ public class TacticBoard extends WidgetGroup {
     private final Model model;
     private final List<VisTable> discs = new ArrayList<>();
     private final List<VisLabel> labels = new ArrayList<>();
+    private int cursorSlot = -1, heldSlot = -1;
 
     public TacticBoard(Model model) {
         this.model = model;
@@ -77,6 +79,29 @@ public class TacticBoard extends WidgetGroup {
 
     public Model model() {
         return model;
+    }
+
+    /** TB-02: the disc of place {@code index} (the drag source and target of the editing panel) */
+    public Actor disc(int index) {
+        return discs.get(index);
+    }
+
+    /** TB-02: marks the place the keyboard stands on and the one whose man was picked up (-1: none) */
+    public void mark(int cursor, int held) {
+        cursorSlot = cursor;
+        heldSlot = held;
+        for (int i = 0; i < discs.size(); i++) {
+            String key = i == held ? "state.warning" : i == cursor ? "text.heading" : "pitch.line";
+            discs.get(i).setBackground(CompetitionUi.card(UiTheme.color(key)));
+        }
+    }
+
+    public int cursorSlot() {
+        return cursorSlot;
+    }
+
+    public int heldSlot() {
+        return heldSlot;
     }
 
     @Override

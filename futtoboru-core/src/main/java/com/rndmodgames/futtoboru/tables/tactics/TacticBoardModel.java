@@ -64,7 +64,7 @@ public final class TacticBoardModel {
             RoleCatalogue.Role role = tactic.getRole(i) == null ? null : roles.role(tactic.getRole(i));
             slots.add(new TacticBoard.Slot(i, spot.depth(), spot.lateral(),
                     LanguageModLoader.getValue(places.get(i).labelKey(day)), man,
-                    role == null ? "" : LanguageModLoader.getValue(role.labelKey())));
+                    role == null ? "" : LanguageModLoader.getValue(role.labelKey()), p == null ? null : p.getId()));
         }
         return new TacticBoard.Model(shape.label(), slots);
     }

@@ -298,7 +298,8 @@
     "tactics.board.w": 520,
     "tactics.board.h": 380,
     "tactics.board.min.w": 300,
-    "tactics.board.disc.min": 56
+    "tactics.board.disc.min": 56,
+    "tactics.squad.w": 220
   },
   "styles": {
     "button.primary": "blue",
